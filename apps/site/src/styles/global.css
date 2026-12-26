@@ -1719,16 +1719,6 @@ body[data-area="all"] {
     line-height: 1.05;
     letter-spacing: -0.045em;
   }
-  /* Beside the number, so that the number stays above the middle of its word. */
-  .figures sup {
-    position: absolute;
-    top: auto;
-    margin: 0.12em 0 0 0.04em;
-    font-size: 0.6em;
-    font-weight: 600;
-    line-height: 1;
-    vertical-align: top;
-  }
   .figures span {
     font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1.0625rem);
     text-decoration: underline;
@@ -1850,10 +1840,6 @@ body[data-area="all"] {
     font-weight: 700;
     letter-spacing: -0.04em;
   }
-  .share .star {
-    font-size: 0.85em;
-    font-weight: 600;
-  }
   /* Smaller rings side by side, one for each part of a field. */
   .ring-row {
     display: grid;
@@ -1930,7 +1916,7 @@ body[data-area="all"] {
   .ring-card:hover .ring-all {
     text-decoration: underline;
   }
-  .ring-card :is(.title, .fields, .ring-parts, .ring-note, .dim) a {
+  .ring-card :is(.title, .fields, .ring-parts, .dim) a {
     position: relative;
     z-index: 1;
   }
@@ -1992,15 +1978,6 @@ body[data-area="all"] {
   }
   .ring-parts path {
     stroke-width: 2;
-  }
-  p.ring-note {
-    margin: 0.125rem 0 0;
-    font-size: 0.8125rem;
-    line-height: 1.25rem;
-    color: var(--ink-2);
-  }
-  .ring-note a {
-    color: inherit;
   }
 
   /* waits: a line from the question to its answer */

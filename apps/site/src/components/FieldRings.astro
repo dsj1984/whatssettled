@@ -21,9 +21,8 @@ const hasCollections = collections.length > 0;
         <h2>How much is settled here?</h2>
         <p><a class="ring-all" href={own.href}>{percentSettled(own)}% settled, {own.problems}</a></p>
         <RingParts share={own} />
-        <RingNote share={own} />
         <p class="dim">
-          This counts the problems on this site. Recently means {own.period}.{!own.isAdjusted && <Fragment> <a href="/how-it-works#how-much-is-settled">How we count</a></Fragment>}
+          This counts the problems on this site. Recently means {own.period}.{' '}<RingNote />
         </p>
         {own.medical && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
       </div>

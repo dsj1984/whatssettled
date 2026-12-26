@@ -137,8 +137,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   rings, the bars under the fields on the home page and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that
-  collections count in small groups. Where they do, the percentage has an asterisk, and
-  `RingNote` below the key links to the explanation. The solid part is
+  collections count in small groups. `RingNote` links to the explanation, once on
+  each page. The solid part is
   settled, the striped part was settled recently, and the color is the area.
 - Every ring has its own key beside it (`RingParts`), and `whatARingIs` stands before
   the first one of a page. The home page leaves that

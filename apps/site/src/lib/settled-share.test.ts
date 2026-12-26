@@ -114,13 +114,12 @@ it('calls a group settled only when all its entries are', () => {
   expect(total).toBe(complete.total);
 });
 
-it('marks a percentage only where a group counts as one', () => {
+it('counts groups in a field, and entries in the ring of a collection', () => {
   const field = 'mathematics/number-theory';
-  expect(fieldShares(states, field).own?.isAdjusted).toBe(false);
   const { own, collections } = fieldShares(withPlanets(400, field), field);
-  expect(own?.isAdjusted).toBe(true);
+  expect(own?.total).toBeLessThan(400);
   // The ring of a collection is about its entries.
-  expect(collections[0]).toMatchObject({ isAdjusted: false, total: 400 });
+  expect(collections[0]).toMatchObject({ total: 400 });
 });
 
 it('shows a collection on the page of its field', () => {
@@ -209,10 +208,9 @@ it('never rounds up to everything or down to nothing', () => {
 });
 
 it('counts every problem at most once in the overall share', () => {
-  const { settled, total, isAdjusted } = overallShare(states);
+  const { settled, total } = overallShare(states);
   expect(total).toBeLessThan(activeProblems(states).length);
   expect(total).toBeGreaterThan(Math.max(...areaShares(states).map((area) => area.total)));
   expect(settled).toBeGreaterThan(0);
   expect(settled).toBeLessThan(total);
-  expect(isAdjusted).toBe(true);
 });

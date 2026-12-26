@@ -31,8 +31,6 @@ export interface SettledShare {
   /** The part of it that was settled recently. */
   fresh: number;
   total: number;
-  /** Some problems count together, so the percentage is not a plain division. */
-  isAdjusted: boolean;
   /** How many problems there really are, in words. */
   problems: string;
   /** What "recently" means here, such as "in 2026". */
@@ -376,7 +374,6 @@ function shareOf(
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
     ...share,
-    isAdjusted: share.total !== entries.length,
     problems: inProblems(entries.length),
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
@@ -402,18 +399,10 @@ export const areaShares = perIndex((index): AreaShare[] => {
 });
 
 /** Every problem on the site once, counted as in the rings. Only good for a percentage. */
-export const overallShare = perIndex(
-  (index): Pick<SettledShare, 'settled' | 'total' | 'isAdjusted'> => {
-    const entries = allEntries(index);
-    const units = unitsOf(entries);
-    const total = weigh(units);
-    return {
-      settled: weigh(units.filter(({ isSettled }) => isSettled)),
-      total,
-      isAdjusted: total !== entries.length,
-    };
-  },
-);
+export const overallShare = perIndex((index): Pick<SettledShare, 'settled' | 'total'> => {
+  const units = unitsOf(allEntries(index));
+  return { settled: weigh(units.filter(({ isSettled }) => isSettled)), total: weigh(units) };
+});
 
 /** A percentage of fewer problems than this would say nothing. */
 export const LEAST_PROBLEMS = 5;
