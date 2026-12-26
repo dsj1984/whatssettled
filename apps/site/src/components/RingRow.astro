@@ -8,10 +8,12 @@ interface Props {
 /** The key in one line, such as "39% settled, 3% recently". Without news, the first half alone. */
 const rows = Astro.props.shares.map((share) => {
   const fresh = share.parts.find(({ part }) => part === 'fresh');
-  const recent = fresh?.href && {
-    href: fresh.href,
-    text: fresh.text.replace('recently settled', 'recently'),
-  };
+  // Groups can round a few entries down to nothing.
+  const recent = fresh?.href &&
+    !fresh.text.startsWith('0%') && {
+      href: fresh.href,
+      text: fresh.text.replace('recently settled', 'recently').replace('under 1%', '<1%'),
+    };
   return { ...share, recent };
 });
 /** A collection has the field of its page, so only the address is its own. */
@@ -26,7 +28,7 @@ const slugOf = (href: string) => href.replaceAll(/[^a-z]+/g, '-');
         <a class="ring-all" href={share.href}>{share.problems}</a>
         <p class="ring-line">
           <a href={share.settledHref}>{percentSettled(share)}% settled</a>{share.recent && (
-            <>, <a href={share.recent.href}><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="fresh" x="1" y="1" width="14" height="14" rx="4" /><path d="M3 13 13 3M2 7 7 2M9 14l5-5" /></svg>{share.recent.text}</a></>
+            <>, <a href={share.recent.href}>{share.recent.text}</a></>
           )}
         </p>
       </li>

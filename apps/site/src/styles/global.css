@@ -1969,7 +1969,7 @@ body[data-area="all"] {
   .ring-row {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-    gap: 1.75rem 1.25rem;
+    gap: 1.75rem 0.875rem;
     margin: 0;
     padding: 0;
   }
@@ -2096,9 +2096,13 @@ body[data-area="all"] {
   /* The same key in one line. */
   .ring-line {
     margin: 0;
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
     line-height: 1.5rem;
     color: var(--ink);
+  }
+  .band-links > .ring-line {
+    font-size: inherit;
+    color: inherit;
   }
   .ring-line a {
     display: inline-block;
@@ -2872,6 +2876,23 @@ body[data-area="all"] {
     .checks td[data-l="Health"]::before,
     .checks td:is([data-l="Fields"], [data-l="Last new data"], [data-l="Records"]) {
       display: none;
+    }
+    .checks tbody tr {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 0.75rem;
+      font-size: 0.875rem;
+    }
+    .checks tbody th,
+    .license[open] {
+      flex-basis: 100%;
+      font-size: 0.9375rem;
+    }
+    .checks td:has(> .license) {
+      margin-left: auto;
+    }
+    .checks td:has(> .license[open]) {
+      flex-basis: 100%;
     }
     .license > div {
       position: static;
