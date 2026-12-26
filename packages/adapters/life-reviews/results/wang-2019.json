@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/agronomy9120793",
+  "published": "2019-11-22",
+  "title": "Mulching-Induced Changes in Tuber Yield and Nitrogen Use Efficiency in Potato in China: A Meta-Analysis",
+  "authors": "Wang et al. (2019)",
+  "results": {
+    "potatoes": {
+      "title": "Does covering the soil with straw or film give more potatoes?",
+      "topic": "Growing vegetables",
+      "subfield": "1108",
+      "result": "confirmed",
+      "word": "Mulching significantly increased both tuber yield",
+      "finding": "Mulching significantly increased both tuber yield and NUE [use of nitrogen] by an average of 24% compared to no mulching, respectively.",
+      "studies": 169
+    }
+  }
+}

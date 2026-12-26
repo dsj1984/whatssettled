@@ -97,6 +97,8 @@ export interface ListedQuestion {
   /** What the source writes about it, copied. It takes the place of a question. */
   readonly quote?: { readonly text: string; readonly license: string } | undefined;
   readonly subfield: string;
+  /** More subfields that it belongs to, in the same tier. */
+  readonly also?: readonly string[] | undefined;
   readonly tier: Tier;
   readonly value:
     | 'proved'
@@ -152,7 +154,7 @@ export function listedFacts(question: ListedQuestion): FactsInput {
       key: page,
       title,
       names: [...names],
-      subfields: [question.subfield],
+      subfields: [question.subfield, ...(question.also ?? [])],
       ...(question.replaces ? { replaces: [...question.replaces] } : {}),
       // The other source named its page, and that name stays.
       ...(page === key ? { opens: question.opens ?? true } : { opens: 'alone' as const }),

@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/jcm11247389",
+  "published": "2022-12-13",
+  "title": "Effects of Low-Load Blood Flow Restriction Resistance Training on Muscle Strength and Hypertrophy Compared with Traditional Resistance Training in Healthy Adults Older Than 60 Years: Systematic Review and Meta-Analysis",
+  "authors": "Fabero-Garrido et al. (2022)",
+  "results": {
+    "cuffs": {
+      "title": "Do heavy weights build more strength in older people than light weights with cuffs that slow the blood?",
+      "topic": "Muscles",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "lower muscle strength gains than HL",
+      "finding": "LL-BFR [low-load, with less blood flow] resistance training results in lower muscle strength gains than HL resistance training and greater than traditional LL resistance training in healthy adults older than 60 years.",
+      "studies": 14
+    }
+  }
+}

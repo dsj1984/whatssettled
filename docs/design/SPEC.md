@@ -182,7 +182,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `va-dod-guidelines` | 727 recommendations of 28 treatment guidelines of the US Departments of Veterans Affairs and Defense, in this repository | Copied once | Pages for whether a treatment helps, positions | Root |
 | `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
 | `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
-| `life-reviews` | The conclusions of 120 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
+| `life-reviews` | The conclusions of 139 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
+| `body-reviews` | The conclusions of 24 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
 | `esa-delistings` | The US Fish and Wildlife Service's list of species taken off the endangered list | Once a month | Pages for species that recovered or died out, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
 | `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
@@ -216,7 +217,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `designed-binders` | Counts from the data of Overath et al. (2025), in this repository | Copied once | Pages for targets that a protein designed by computer has bound, positions | Root |
 | `biology-millennium` | One page, The Millennium Problems for Biology | Once a week | Pages for open challenges in biological design, positions | Root |
 | `astronomy-questions` | The open questions of 336 papers in astronomy, in this repository | Copied once | Pages for open questions of the universe, galaxies, stars, planets and life beyond Earth, positions | Root |
-| `biology-questions` | The open questions of 299 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
+| `biology-questions` | The open questions of 302 review articles in biology, in this repository | Copied once | Pages for open questions of cells, plants, animals, microbes and the brain, positions | Root |
 | `earth-questions` | The open questions of 76 papers on the Earth, farming and the environment, in this repository | Copied once | Pages for open questions of soil, seas, weather, rivers, forests, crops and livestock, positions | Root |
 | `environment-reviews` | The conclusions of 104 reviews of studies, in this repository | Copied once | Pages for what works in farming, soil, forests, rivers and seas, positions | Root |
 | `us-faults` | The named faults of the US Geological Survey's database, in this repository | Copied once | Pages for faults that moved in the past 1.6 million years, or may have, positions | Root |

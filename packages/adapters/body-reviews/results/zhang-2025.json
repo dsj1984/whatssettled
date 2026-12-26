@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/braincomms/fcaf309",
+  "published": "2025-08-28",
+  "title": "Sleep deprivation affects memory function, depression and anxiety-like behaviours in rats and mice: a systematic review and meta-analysis",
+  "authors": "Zhang et al. (2025)",
+  "results": {
+    "memory": {
+      "title": "Do rats and mice remember worse after losing sleep?",
+      "topic": "Sleep and behavior",
+      "subfield": "2802",
+      "result": "confirmed",
+      "word": "consistently impaired memory function",
+      "finding": "The meta-analysis revealed that sleep deprivation consistently impaired memory function, irrespective of the paradigms, durations and species involved",
+      "studies": 164
+    }
+  }
+}

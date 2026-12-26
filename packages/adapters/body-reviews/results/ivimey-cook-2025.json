@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/acel.70131",
+  "published": "2025-06-18",
+  "title": "Rapamycin, Not Metformin, Mirrors Dietary Restriction‐Driven Lifespan Extension in Vertebrates: A Meta‐Analysis",
+  "authors": "Ivimey-Cook et al. (2025)",
+  "results": {
+    "restriction": {
+      "title": "Do animals with a backbone live longer when they eat less?",
+      "topic": "Aging",
+      "subfield": "1302",
+      "result": "confirmed",
+      "word": "robustly extends lifespan",
+      "finding": "We find that DR [dietary restriction] robustly extends lifespan across log-response means and medians and, importantly, rapamycin-but not metformin-produced a significant lifespan extension."
+    },
+    "rapamycin": {
+      "title": "Does the drug rapamycin make animals live longer?",
+      "topic": "Aging",
+      "subfield": "1302",
+      "result": "confirmed",
+      "word": "rapamycin-but not metformin-produced a significant lifespan extension",
+      "finding": "We find that DR [dietary restriction] robustly extends lifespan across log-response means and medians and, importantly, rapamycin-but not metformin-produced a significant lifespan extension."
+    }
+  }
+}

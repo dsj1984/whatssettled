@@ -13,6 +13,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'bible-places',
   'biology-questions',
   'bird-lists',
+  'body-reviews',
   'chemical-accidents',
   'chemistry-questions',
   'civic',

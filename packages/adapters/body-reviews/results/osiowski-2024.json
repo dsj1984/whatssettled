@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00701-024-06327-0",
+  "published": "2024-10-29",
+  "title": "The prevalence and anatomy of recurrent artery of Heubner: a meta analysis with neurosurgical considerations",
+  "authors": "Osiowski et al. (2024)",
+  "results": {
+    "heubner": {
+      "title": "Is the artery of Heubner found in nearly every human brain?",
+      "topic": "Blood vessels",
+      "subfield": "2702",
+      "result": "confirmed",
+      "word": "present in 97.5%",
+      "finding": "The analysis revealed that the RAH [recurrent artery of Heubner] was present in 97.5% (95%CI: 95.5-98.6) of the hemispheres",
+      "studies": 34
+    }
+  }
+}

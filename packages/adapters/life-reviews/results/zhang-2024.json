@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/plants13172508",
+  "published": "2024-09-06",
+  "title": "Meta-Analysis of the Impact of Far-Red Light on Vegetable Crop Growth and Quality",
+  "authors": "Zhang et al. (2024)",
+  "results": {
+    "far-red": {
+      "title": "Do vegetables grow bigger with extra far-red light?",
+      "topic": "Growing vegetables",
+      "subfield": "1108",
+      "result": "confirmed",
+      "word": "increasing the fresh weight (+25.27%)",
+      "finding": "The results showed that FR [far-red light] treatment had significant effects on most growth indicators, including increasing the fresh weight (+25.27%), dry weight (+21.99%), plant height (+81.87%), stem diameter (+12.91%), leaf area (+18.57%), as well as reducing the content of chlorophyll (-11.88%) and soluble protein (-11.66%), while increasing soluble sugar content (+19.12%).",
+      "studies": 55
+    }
+  }
+}

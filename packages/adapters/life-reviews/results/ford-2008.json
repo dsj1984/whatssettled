@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pbio.0060033",
+  "published": "2008-02-12",
+  "title": "A Global Assessment of Salmon Aquaculture Impacts on Wild Salmonids",
+  "authors": "Ford et al. (2008)",
+  "results": {
+    "salmon-farms": {
+      "title": "Do fewer wild salmon and trout survive where salmon are farmed?",
+      "topic": "Fish and fishing",
+      "subfield": "own:fisheries",
+      "result": "confirmed",
+      "word": "significant and negative",
+      "finding": "Meta-analytic estimates of the mean effect are significant and negative, suggesting that salmon farming has reduced survival of wild salmon and trout in many populations and countries."
+    }
+  }
+}

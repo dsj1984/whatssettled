@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s40168-025-02231-6",
+  "title": "One Health, One Microbiome",
+  "authors": "Muhummed et al.",
+  "year": "2025",
+  "published": "2025-10-23",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Microbes for health and harvests",
+  "subfield": "2402",
+  "questions": {
+    "4": "What are the seeding sources of each microbiome and how can we restore disturbed microbiomes to allow for better health?",
+    "5": "Which bacteria impede or confer resistance of crops and livestock to heat stress, thus allowing for better crop yields, better food safety, and ultimately better human health?",
+    "6": "Which microorganisms can protect aquatic environments from climate change, thus allowing for functioning nutrient cycles, food safety, and planetary health?",
+    "7": "Can we deduce general rules to engineer microbiomes to protect given environments from climate threats?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1038/s41598-021-01433-w",
+  "published": "2021-11-11",
+  "title": "A global meta-analysis of yield and water productivity responses of vegetables to deficit irrigation",
+  "authors": "Singh et al. (2021)",
+  "results": {
+    "irrigation": {
+      "title": "Do vegetables yield less when they get less water than they need?",
+      "topic": "Growing vegetables",
+      "subfield": "1108",
+      "result": "confirmed",
+      "word": "overall yield decline was 6.9 to 51.1%",
+      "finding": "Moving from the highest (> 80%FI) to the lowest (< 35%FI) irrigation level, the overall yield decline was 6.9 to 51.1% compared to FI, respectively.",
+      "studies": 185
+    }
+  }
+}
