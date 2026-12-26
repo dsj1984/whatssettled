@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1748-9326/ad3285",
+  "published": "2024-04-01",
+  "title": "Impacts of ride-hailing on energy and the environment: a systematic review",
+  "authors": "Sheldon and Dua (2024)",
+  "results": {
+    "rides": {
+      "title": "Did ride-hailing apps such as Uber increase traffic?",
+      "topic": "Traffic",
+      "subfield": "3322",
+      "result": "confirmed",
+      "word": "ride-hailing has increased congestion",
+      "finding": "In general, empirical papers find that ride-hailing has increased congestion, vehicle miles traveled, and emissions"
+    }
+  }
+}

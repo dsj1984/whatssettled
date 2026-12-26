@@ -1,0 +1,24 @@
+{
+  "doi": "10.1596/1813-9450-6745",
+  "published": "2014-02-03",
+  "title": "Can You Help Someone Become Financially Capable? A Meta-Analysis of the Literature",
+  "authors": "Miller et al. (2014)",
+  "results": {
+    "saving": {
+      "title": "Do courses on money management get people to save more?",
+      "topic": "Money skills",
+      "subfield": "2003",
+      "result": "candidate",
+      "word": "can have a positive impact in some areas",
+      "finding": "The results from the meta analysis indicate that financial literacy and capability interventions can have a positive impact in some areas (increasing savings and promoting financial skills such as record keeping) but not in others (credit default)"
+    },
+    "default": {
+      "title": "Do courses on money management keep people from defaulting on loans?",
+      "topic": "Money skills",
+      "subfield": "2003",
+      "result": "not_replicated",
+      "word": "not in others (credit default)",
+      "finding": "The results from the meta analysis indicate that financial literacy and capability interventions can have a positive impact in some areas (increasing savings and promoting financial skills such as record keeping) but not in others (credit default)"
+    }
+  }
+}

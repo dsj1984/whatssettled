@@ -1,0 +1,24 @@
+{
+  "doi": "10.1088/1755-1315/588/5/052031",
+  "published": "2020-11-01",
+  "title": "A systematic review of the scientifically demonstrated effects of densification",
+  "authors": "Berghauser Pont et al. (2020)",
+  "results": {
+    "economy": {
+      "title": "Is denser building good for transport and the economy of a city?",
+      "topic": "Dense cities",
+      "subfield": "3322",
+      "result": "confirmed",
+      "word": "Positive correlations with higher density",
+      "finding": "Positive correlations with higher density are reported for transport and economics, while ecology, social impact and health show mainly negative correlations with higher density"
+    },
+    "social": {
+      "title": "Is denser building good for nature and social life in a city?",
+      "topic": "Dense cities",
+      "subfield": "3322",
+      "result": "not_replicated",
+      "word": "mainly negative correlations with higher density",
+      "finding": "Positive correlations with higher density are reported for transport and economics, while ecology, social impact and health show mainly negative correlations with higher density"
+    }
+  }
+}

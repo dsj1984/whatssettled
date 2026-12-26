@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1748-9326/abc4ae",
+  "published": "2020-12-01",
+  "title": "Meta-analytic evidence for a robust and positive association between individuals’ pro-environmental behaviors and their subjective wellbeing",
+  "authors": "Zawadzki et al. (2020)",
+  "results": {
+    "happy": {
+      "title": "Are people who live in an environmentally friendly way happier?",
+      "topic": "Green behavior",
+      "subfield": "2308",
+      "result": "confirmed",
+      "word": "significant, positive relation (overall r = .243)",
+      "finding": "Across multiple indicators of pro-environmental behaviors and subjective wellbeing, we found a significant, positive relation (overall r = .243), and this relation did not meaningfully differ across study characteristics (e.g. sample, design)"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1098/rsos.190522",
+  "published": "2020-01-15",
+  "title": "Communicating the effectiveness and ineffectiveness of government policies and their impact on public support: a systematic review with meta-analysis",
+  "authors": "Reynolds et al. (2020)",
+  "results": {
+    "works": {
+      "title": "Do people support a policy more when told that it works?",
+      "topic": "Winning support",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "increased support for the policy",
+      "finding": "Random effects meta-analysis revealed that communicating evidence of a policy's effectiveness increased support for the policy (SMD = 0.11, 95% CI [0.07, 0.15], p < 0.0001), equivalent to support increasing from 50% to 54% (95% CI [53%, 56%])"
+    },
+    "fails": {
+      "title": "Do people support a policy less when told that it does not work?",
+      "topic": "Winning support",
+      "subfield": "3321",
+      "result": "confirmed",
+      "word": "decreased policy support",
+      "finding": "Communicating evidence of ineffectiveness decreased policy support (SMD = -0.14, 95% CI [-0.22, -0.06], p < 0.001), equivalent to support decreasing from 50% to 44% (95% CI [41%, 47%])"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.irfa.2018.11.012",
+  "published": "2019-01-01",
+  "title": "Business cycle synchronisation and currency unions: A review of the econometric evidence using meta-analysis",
+  "authors": "Campos et al. (2019)",
+  "results": {
+    "euro": {
+      "title": "Did business cycles in Europe move closer together after the euro came?",
+      "topic": "Currency unions",
+      "subfield": "2002",
+      "result": "mixed",
+      "word": "occurred in both euro and non-euro countries",
+      "finding": "We find that: (1) synchronisation increased from about 0.4 before the introduction of the euro in 1999 to 0.6 afterwards; (2) this increase occurred in both euro and non-euro countries (larger in former); and (3) there is evidence of country-specific publication bias"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/urbansci9060199",
+  "published": "2025-06-01",
+  "title": "Will Telework Reduce Travel? An Evaluation of Empirical Evidence with Meta-Analysis",
+  "authors": "Kappler et al. (2025)",
+  "results": {
+    "commutes": {
+      "title": "Does working from home cut commuting trips?",
+      "topic": "Working from home",
+      "subfield": "3313",
+      "result": "confirmed",
+      "word": "telework reduces commuting",
+      "finding": "Our research suggests that while telework reduces commuting and business trips, particularly for full-time teleworkers, it may increase commuting distances"
+    },
+    "distance": {
+      "title": "Does working from home cut how far people travel in total?",
+      "topic": "Working from home",
+      "subfield": "3313",
+      "result": "mixed",
+      "word": "Total distance traveled presents mixed results",
+      "finding": "Total distance traveled presents mixed results, heavily dependent on research design"
+    }
+  }
+}

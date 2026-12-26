@@ -1,0 +1,24 @@
+{
+  "doi": "10.1177/14034948261422934",
+  "published": "2026-03-11",
+  "title": "Interventions to improve work ability and reduce early exit from the labor market: a systematic review and meta-analysis among midlife and older workers",
+  "authors": "Poutanen et al. (2026)",
+  "results": {
+    "age": {
+      "title": "Do people work longer when the retirement age goes up?",
+      "topic": "Retirement and disability",
+      "subfield": "3317",
+      "result": "confirmed",
+      "word": "increased employment by 12 percentage points",
+      "finding": "A meta-analysis of non-randomized studies showed policy reforms raising the eligible retirement age increased employment by 12 percentage points (pps) (95% CI 7-17) and decreased retirement by 29 pps (95% CI 8-50), but increased disability benefits by 6 pps (95% CI 1-11), unemployment by 7 pps (95% CI 2-12), and economic inactivity by 6 pps (95% CI 5-8)"
+    },
+    "other": {
+      "title": "Do more people claim disability benefits when the retirement age goes up?",
+      "topic": "Retirement and disability",
+      "subfield": "3317",
+      "result": "confirmed",
+      "word": "increased disability benefits by 6 pps",
+      "finding": "A meta-analysis of non-randomized studies showed policy reforms raising the eligible retirement age increased employment by 12 percentage points (pps) (95% CI 7-17) and decreased retirement by 29 pps (95% CI 8-50), but increased disability benefits by 6 pps (95% CI 1-11), unemployment by 7 pps (95% CI 2-12), and economic inactivity by 6 pps (95% CI 5-8)"
+    }
+  }
+}

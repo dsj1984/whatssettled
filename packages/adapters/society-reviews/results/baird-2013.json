@@ -1,0 +1,16 @@
+{
+  "doi": "10.4073/csr.2013.8",
+  "published": "2013-09-02",
+  "title": "Relative Effectiveness of Conditional and Unconditional Cash Transfers for Schooling Outcomes in Developing Countries: A Systematic Review",
+  "authors": "Baird et al. (2013)",
+  "results": {
+    "conditional": {
+      "title": "Do more children go to school when their families get cash on that condition?",
+      "topic": "Cash transfers",
+      "subfield": "own:poverty",
+      "result": "confirmed",
+      "word": "have a significant effect on enrollment",
+      "finding": "Our findings suggest that both CCTs (Odds Ratio (OR) 1.41, 95% Confidence Interval (CI) 1.27–1.56) and UCTs (OR 1.23, 95% CI 1.08–1.41) have a significant effect on enrollment"
+    }
+  }
+}

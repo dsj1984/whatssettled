@@ -1,0 +1,24 @@
+{
+  "doi": "10.7341/20242011",
+  "published": "2024-01-01",
+  "title": "Entrepreneurial experience and venture success: A comprehensive meta-analysis of performance determinants",
+  "authors": "Grežo (2024)",
+  "results": {
+    "size": {
+      "title": "Do founders with earlier startup experience build more successful companies?",
+      "topic": "Entrepreneurship",
+      "subfield": "1405",
+      "result": "confirmed",
+      "word": "strongest significant relationship with start-up experience",
+      "finding": "Venture performance showed to have the strongest significant relationship with start-up experience, followed by industrial, working, and managerial experience"
+    },
+    "growth": {
+      "title": "Do the companies of experienced founders grow faster?",
+      "topic": "Entrepreneurship",
+      "subfield": "1405",
+      "result": "not_replicated",
+      "word": "effect on growth was non-significant",
+      "finding": "Experience significantly affected two types of venture performance, namely the size of venture and profitability, while the effect on growth was non-significant"
+    }
+  }
+}

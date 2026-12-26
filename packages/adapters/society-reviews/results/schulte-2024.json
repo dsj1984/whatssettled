@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/apps.12528",
+  "published": "2024-03-17",
+  "title": "Do ethnic, migration‐based, and regional language varieties put applicants at a disadvantage? A meta‐analysis of biases in personnel selection",
+  "authors": "Schulte et al. (2024)",
+  "results": {
+    "accent": {
+      "title": "Are applicants with an accent seen as less capable?",
+      "topic": "Hiring",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "rated as less competent",
+      "finding": "Non‐standard speakers were rated as less competent (δ = −0.70), less warm (δ = −0.17), and less hirable (δ = −0.51) compared to standard speakers"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.socec.2023.102081",
+  "published": "2023-12-01",
+  "title": "On the limits of hierarchy in public goods games: A survey and meta-analysis on the effects of design variables on cooperation",
+  "authors": "Billinger and Rosenbaum (2023)",
+  "results": {
+    "managers": {
+      "title": "Does a leader get a group to cooperate better over time?",
+      "topic": "Cooperation",
+      "subfield": "own:behavioral-economics",
+      "result": "not_replicated",
+      "word": "may not improve upon levels observed in the leaderless",
+      "finding": "Contrary to popular conception, our results suggest that leaders/managers’ ability to facilitate group cooperation over time may not improve upon levels observed in the leaderless baseline experiments"
+    }
+  }
+}

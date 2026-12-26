@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.envsci.2020.06.024",
+  "published": "2020-10-01",
+  "title": "Property price effects of green interventions in cities: A meta-analysis and implications for gentrification",
+  "authors": "Bockarjova et al. (2020)",
+  "results": {
+    "prices": {
+      "title": "Does new nature in a city raise the price of homes nearby?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "Urban nature has positive impacts on house value",
+      "finding": "Urban nature has positive impacts on house value in the areas surrounding it, which depend on population density, distance to, and the type of, urban nature"
+    }
+  }
+}

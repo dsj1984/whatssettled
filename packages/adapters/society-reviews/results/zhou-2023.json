@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10111-023-00746-2",
+  "published": "2023-11-07",
+  "title": "The effect of moderate broadband noise on cognitive performance: a systematic review",
+  "authors": "Zhou et al. (2023)",
+  "results": {
+    "noise": {
+      "title": "Does moderate steady noise make people think worse?",
+      "topic": "Noise",
+      "subfield": "3307",
+      "result": "not_replicated",
+      "word": "minimal evidence for a negative effect",
+      "finding": "Reviewed results offered minimal evidence for a negative effect of moderate broadband noise on cognitive performance"
+    }
+  }
+}

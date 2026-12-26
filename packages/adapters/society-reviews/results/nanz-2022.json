@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/joc/jqac008",
+  "published": "2022-03-17",
+  "title": "Democratic Consequences of Incidental Exposure to Political Information: A Meta-Analysis",
+  "authors": "Nanz and Matthes (2022)",
+  "results": {
+    "chance": {
+      "title": "Do people learn about politics by coming across news by accident?",
+      "topic": "News",
+      "subfield": "3315",
+      "result": "confirmed",
+      "word": "remain significant for panel studies",
+      "finding": "These effects shrink substantially but remain significant for panel studies"
+    },
+    "act": {
+      "title": "Does coming across news by accident get people to take part in politics?",
+      "topic": "News",
+      "subfield": "3315",
+      "result": "not_replicated",
+      "word": "was not significant for experiments",
+      "finding": "While we found a stronger relationship with knowledge for experiments compared to surveys, the relationship between IE and discussion and participation was not significant for experiments"
+    }
+  }
+}

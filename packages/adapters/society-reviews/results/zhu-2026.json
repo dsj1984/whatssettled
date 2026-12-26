@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/su182211775",
+  "published": "2026-11-19",
+  "title": "Digital Policies and Urban Environmental Outcomes: A Meta-Analysis",
+  "authors": "Zhu et al. (2026)",
+  "results": {
+    "digital": {
+      "title": "Do digital policies cut the carbon emissions of cities?",
+      "topic": "Cities and climate",
+      "subfield": "3322",
+      "result": "confirmed",
+      "word": "associated with changes of −5.91%",
+      "finding": "Digital policies were associated with changes of −5.91% in inventory-based total CO2 emissions (95% CI −7.81% to −3.97%), −5.75% in CO2 emission intensity (95% CI −7.07% to −4.42%), and −2.49% in PM2.5 concentrations (95% CI −3.73% to −1.24%)"
+    }
+  }
+}

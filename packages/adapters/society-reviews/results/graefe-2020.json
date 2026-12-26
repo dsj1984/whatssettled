@@ -1,0 +1,24 @@
+{
+  "doi": "10.17645/mac.v8i3.3019",
+  "published": "2020-07-10",
+  "title": "Automated Journalism: A Meta-Analysis of Readers’ Perceptions of Human-Written in Comparison to Automated News",
+  "authors": "Graefe and Bohlken (2020)",
+  "results": {
+    "robots": {
+      "title": "Do readers find news written by software less credible?",
+      "topic": "News",
+      "subfield": "3315",
+      "result": "not_replicated",
+      "word": "no difference in readers’ perceptions of credibility",
+      "finding": "Overall, the results, which are based on experimental and descriptive evidence from 12 studies with a total of 4,473 participants, showed no difference in readers’ perceptions of credibility, a small advantage for human-written news in terms of quality, and a huge advantage for human-written news with respect to readability"
+    },
+    "readable": {
+      "title": "Do readers find news written by people easier to read?",
+      "topic": "News",
+      "subfield": "3315",
+      "result": "confirmed",
+      "word": "huge advantage for human-written news",
+      "finding": "Overall, the results, which are based on experimental and descriptive evidence from 12 studies with a total of 4,473 participants, showed no difference in readers’ perceptions of credibility, a small advantage for human-written news in terms of quality, and a huge advantage for human-written news with respect to readability"
+    }
+  }
+}

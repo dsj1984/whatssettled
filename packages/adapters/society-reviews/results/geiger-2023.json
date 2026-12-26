@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpsyg.2023.1139427",
+  "published": "2023-08-15",
+  "title": "Hopium or empowering hope? A meta-analysis of hope and climate engagement",
+  "authors": "Geiger et al. (2023)",
+  "results": {
+    "hope": {
+      "title": "Do hopeful messages about society get people to act on climate change?",
+      "topic": "Climate communication",
+      "subfield": "3315",
+      "result": "not_replicated",
+      "word": "did not significantly or substantially boost",
+      "finding": "In contrast, messages suggesting societal efficacy (i.e., providing a sense of possibility that climate change could be addressed) did not significantly or substantially boost (nor discourage) engagement (d = 0.05), and status quo-framed messages (i.e., messages highlighting that environmental conditions could stay the same if climate action is taken) had a marginally significant negative effect on engagement (d = -0.18)"
+    }
+  }
+}

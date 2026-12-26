@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12544-021-00505-2",
+  "published": "2021-09-03",
+  "title": "Takeover performance evaluation using driving simulation: a systematic review and meta-analysis",
+  "authors": "Soares et al. (2021)",
+  "results": {
+    "simulators": {
+      "title": "Do simple driving simulators make drivers look quicker to take back control than they are?",
+      "topic": "Automated cars",
+      "subfield": "3307",
+      "result": "candidate",
+      "word": "associated with lower takeover times",
+      "finding": "Less complex experiments without secondary task engagement and conducted in low-fidelity simulators are associated with lower takeover times and crash rates"
+    }
+  }
+}

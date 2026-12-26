@@ -1,0 +1,24 @@
+{
+  "doi": "10.1017/s1930297500009220",
+  "published": "2023-01-01",
+  "title": "Gender differences in lying in sender-receiver games: A meta-analysis",
+  "authors": "Capraro (2023)",
+  "results": {
+    "lies": {
+      "title": "Do men lie more than women when it benefits themselves?",
+      "topic": "Honesty",
+      "subfield": "own:behavioral-economics",
+      "result": "confirmed",
+      "word": "males are significantly more likely than females to tell black lies",
+      "finding": "The results show that: males are significantly more likely than females to tell black lies (N=4,173); males are significantly more likely than females to tell altruistic white (N=2,940); and results are inconclusive in the case of Pareto white lies (N=1,615)"
+    },
+    "white-lies": {
+      "title": "Do men tell more white lies that help somebody else and cost themselves?",
+      "topic": "Honesty",
+      "subfield": "own:behavioral-economics",
+      "result": "confirmed",
+      "word": "males are significantly more likely than females to tell altruistic white",
+      "finding": "The results show that: males are significantly more likely than females to tell black lies (N=4,173); males are significantly more likely than females to tell altruistic white (N=2,940); and results are inconclusive in the case of Pareto white lies (N=1,615)"
+    }
+  }
+}

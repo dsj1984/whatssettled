@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.trf.2025.04.003",
+  "published": "2025-08-01",
+  "title": "Systematic review and meta-analysis of take-over time from automated driving at SAE levels 2 and 3 to manual control",
+  "authors": "Sekadakis and Yannis (2025)",
+  "results": {
+    "takeover": {
+      "title": "Do warning signals help drivers take back control of an automated car faster?",
+      "topic": "Automated cars",
+      "subfield": "3307",
+      "result": "candidate",
+      "word": "associated with shorter TOT",
+      "finding": "Heads-Up Displays (–14.8 %), TOR alerts (–64.7 %), and higher traffic volumes (–10.8 % per increase from free flow to high traffic volume) were associated with shorter TOT, while urgent TORs (+36.7 %), unequal gender distribution (+14.3 %), increased time budgets (+1.8 % per second), and additional lanes (+14.2 % per lane) were associated with longer TOT"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpsyg.2019.01117",
+  "title": "Individual Differences in Attributes of Trust in Automation: Measurement and Application to System Design",
+  "authors": "Sheridan",
+  "year": "2019",
+  "published": "2019-05-21",
+  "license": "CC-BY-4.0",
+  "topic": "Automation",
+  "subfield": "3307",
+  "questions": {
+    "1": "Should a computer explain its actions to the person who has to trust it?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It is an open question for research as to whether the computer should convey back to the user the reasons for such actions.",
+      "word": "It is an open question"
+    }
+  }
+}

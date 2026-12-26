@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.joep.2024.102740",
+  "published": "2024-08-01",
+  "title": "A meta-analysis of loss aversion in risky contexts",
+  "authors": "Walasek et al. (2024)",
+  "results": {
+    "losses": {
+      "title": "Do losses weigh twice as much as gains when people take risks?",
+      "topic": "Risk",
+      "subfield": "own:behavioral-economics",
+      "result": "not_replicated",
+      "word": "small λ of 1.31",
+      "finding": "Third, using a random-effect meta-analysis upon the available data, we found a small λ of 1.31, 95% CI [1.10, 1.53]"
+    }
+  }
+}

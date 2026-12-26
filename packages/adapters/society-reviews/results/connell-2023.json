@@ -1,0 +1,24 @@
+{
+  "doi": "10.1186/s40352-023-00217-w",
+  "published": "2023-03-14",
+  "title": "Effectiveness of interventions to improve employment for people released from prison: systematic review and meta-analysis",
+  "authors": "Connell et al. (2023)",
+  "results": {
+    "prison": {
+      "title": "Do job programs help people released from prison find some work?",
+      "topic": "Unemployment",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "2.5 times more likely to work at least one day",
+      "finding": "Intervention participants were 2.5 times more likely to work at least one day (95% CI:1.82-3.43) and worked more days over 12 months (MD = 59.07, 95% CI:15.83-102.32) compared to controls"
+    },
+    "lasting": {
+      "title": "Do job programs keep people released from prison in work?",
+      "topic": "Unemployment",
+      "subfield": "own:jobs",
+      "result": "not_replicated",
+      "word": "no effect on average employment status",
+      "finding": "There was no effect on average employment status or employment at study end"
+    }
+  }
+}

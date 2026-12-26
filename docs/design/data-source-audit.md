@@ -1211,6 +1211,39 @@ Checked 2026-12-25. Few works in these fields list their open questions, and man
 - **Religious texts that some scholars defend or only suspect,** such as the letters of Leo III and Umar II, the Monita Secreta and who wrote the letter to the Hebrews.
 - **Etruscan warriors, the Ludovisi Throne and other forgeries** that have a page already, or that some scholars defend.
 
+### Policy and society, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review found crime and policing to be 81% of law and politics, and little on development, housing, cities, migration, media and work. A review of studies says what is known and what is not, so it gives answers as well as open questions.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 305 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 336 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
+| 55 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 55 open questions | Many papers call a question open and then answer it. Those were left out |
+
+**How `society-reviews` was made.** Claude read the summaries of about 500 reviews and chose the questions a stranger might ask. The question is in our words, and the page shows the sentence that answers it.
+
+- **Confirmed:** a clear average effect or link over many studies, with no serious doubt stated.
+- **Likely:** few studies, weak evidence, or a small effect that the review itself calls tentative.
+- **Mixed:** the answer depends on something, or the studies disagree.
+- **Not found:** the review looked for an effect and found none, or found the opposite.
+- **Open:** the review says that the evidence does not allow an answer.
+
+A link between two things is asked as a link where the wording allows it, because most of these studies do not test causes. Medical results are left out. Never rename a file or a result, because both are part of the key of a page.
+
+**How `society-questions` was made.** A search for phrases such as "remains an open question" gave about 860 papers in journals on society. Claude read those sentences and chose. All questions are in our words, with the sentence of the paper beside them.
+
+**Looked at and not used:**
+
+- **[What Works for Health](https://www.countyhealthrankings.org/strategies-and-solutions/what-works-for-health)** of County Health Rankings. It turns away automated readers, and its content is not for commercial use.
+- **The expert polls of the [Kent Clark Center](https://kentclarkcenter.org).** No reproduction without consent.
+- **The case list of the [International Court of Justice](https://www.icj-cij.org).** Not for commercial use.
+- **The [guidebook of the Early Intervention Foundation](https://guidebook.eif.org.uk).** Text mining is forbidden.
+- **The High-Risk List of the [US Government Accountability Office](https://www.gao.gov/high-risk-list).** It turns away automated readers.
+- **Wikipedia's list of territorial disputes.** Marked there as doubtful, and it names no answers.
+- **AidGrade.** Behind a check for robots.
+
+**Still thin:** open questions on housing and international relations. Few papers on them name any.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1007/s10640-021-00536-2",
+  "published": "2021-02-24",
+  "title": "Systematic Variation in Waste Site Effects on Residential Property Values: A Meta-Regression Analysis and Benefit Transfer",
+  "authors": "Schütt (2021)",
+  "results": {
+    "toxic": {
+      "title": "Do heavily contaminated sites lower the price of homes nearby?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "supremely negative impact on residential property values",
+      "finding": "Proximity to severely contaminated waste sites has a supremely negative impact on residential property values, whereas on average the distance from non-hazardous waste sites has no effect"
+    },
+    "landfill": {
+      "title": "Do ordinary waste sites lower the price of homes nearby?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "not_replicated",
+      "word": "distance from non-hazardous waste sites has no effect",
+      "finding": "Proximity to severely contaminated waste sites has a supremely negative impact on residential property values, whereas on average the distance from non-hazardous waste sites has no effect"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.leaqua.2026.101989",
+  "published": "2026-10-01",
+  "title": "At what Price? A Meta-analysis of experiments assessing the impact of leader pay on employees and stakeholders",
+  "authors": "Steffens et al. (2026)",
+  "results": {
+    "employees": {
+      "title": "Does very high pay for bosses put employees off?",
+      "topic": "Leadership",
+      "subfield": "1407",
+      "result": "candidate",
+      "word": "significant negative effect on employee outcomes",
+      "finding": "Results indicate that higher leader pay has a significant negative effect on employee outcomes ( g = −0.53, 95%CIs [−0.68, −0.38], k studies = 12, n effect sizes = 83) as well as on external stakeholder outcomes ( g = −0.38, 95%CIs [−0.51, −0.26], k studies = 11, n effect sizes = 57)"
+    },
+    "justifying": {
+      "title": "Does explaining why a boss is paid so much make people accept it?",
+      "topic": "Leadership",
+      "subfield": "1407",
+      "result": "not_replicated",
+      "word": "providing justification for high pay was ineffective",
+      "finding": "Counterintuitively, providing justification for high pay was ineffective in eliciting more positive responses"
+    }
+  }
+}

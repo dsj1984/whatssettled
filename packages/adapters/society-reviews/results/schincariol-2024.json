@@ -1,0 +1,16 @@
+{
+  "doi": "10.1017/mem.2024.14",
+  "published": "2024-08-14",
+  "title": "Fake memories: A meta-analysis on the effect of fake news on the creation of false memories and false beliefs",
+  "authors": "Schincariol et al. (2024)",
+  "results": {
+    "memories": {
+      "title": "Can false news make people remember things that never happened?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "candidate",
+      "word": "reported at least one false memory",
+      "finding": "Thirteen articles were included in the final analysis, revealing that nearly 40% and 60% of the participants reported at least one false memory and belief (respectively) after fake news exposure, while each participant remembered or believed 22% of the total number of fake news presented"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-026-39950-1",
+  "title": "The effect of punishment on cooperation in a multilevel public goods game: compositional data analysis",
+  "authors": "Kitakaji and Inaba",
+  "year": "2026",
+  "published": "2026-03-02",
+  "license": "CC-BY-4.0",
+  "topic": "Cooperation",
+  "subfield": "own:behavioral-economics",
+  "questions": {
+    "1": "Does punishing freeloaders make people give more, or mainly show who breaks the rules?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It remains an open question whether punishment primarily affects the first step of increasing overall contributions or whether it also influences the second step through norms and the identification of who is punished.",
+      "word": "remains an open question"
+    }
+  }
+}

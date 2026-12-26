@@ -1,0 +1,24 @@
+{
+  "doi": "10.1080/15487733.2023.2222595",
+  "published": "2023-07-07",
+  "title": "Working less for more? A systematic review of the social, economic, and ecological effects of working time reduction policies in the global North",
+  "authors": "Hanbury et al. (2023)",
+  "results": {
+    "wellbeing": {
+      "title": "Are people better off when they work shorter hours?",
+      "topic": "Shorter working hours",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "well-substantiated positive effects",
+      "finding": "The studies we reviewed on social sustainability (n = 18) suggest that WTRs have generally well-substantiated positive effects on well-being, health, and work-family conflict"
+    },
+    "output": {
+      "title": "Do people get as much done in shorter working hours?",
+      "topic": "Shorter working hours",
+      "subfield": "own:jobs",
+      "result": "stated_open",
+      "word": "unclear productivity effects",
+      "finding": "Regarding economic effects (n = 14), however, the findings are mixed: WTRs appear to have small, positive employment effects and unclear productivity effects, on one hand, as well as negative career-trajectory effects, on the other"
+    }
+  }
+}

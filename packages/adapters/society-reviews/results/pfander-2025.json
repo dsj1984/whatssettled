@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41562-024-02086-1",
+  "published": "2025-02-21",
+  "title": "Spotting false news and doubting true news: a systematic review and meta-analysis of news judgements",
+  "authors": "Pfänder and Altay (2025)",
+  "results": {
+    "skeptical": {
+      "title": "Do people doubt true news more than they believe false news?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "confirmed",
+      "word": "erred on the side of skepticism",
+      "finding": "In other words, participants were able to discern true from false news and erred on the side of skepticism rather than credulity"
+    },
+    "politics": {
+      "title": "Are people worse at judging news that suits their politics?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "not_replicated",
+      "word": "no evidence that the political concordance",
+      "finding": "We found no evidence that the political concordance of the news had an effect on discernment, but participants were more skeptical of politically discordant news (Cohen's d = 0.78 [0.62, 0.94])"
+    }
+  }
+}

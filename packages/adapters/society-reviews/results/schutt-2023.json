@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10640-023-00809-y",
+  "published": "2023-12-07",
+  "title": "Wind Turbines and Property Values: A Meta-Regression Analysis",
+  "authors": "Schütt (2023)",
+  "results": {
+    "wind": {
+      "title": "Do wind turbines lower the price of homes nearby?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "average reduction in property values",
+      "finding": "In economic terms, I find an average reduction in property values of $$-0.68\\%$$ - 0.68 % for properties 1.89 miles away, which turns to zero beyond 2.8 miles"
+    }
+  }
+}

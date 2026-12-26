@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.healthplace.2019.102161",
+  "published": "2019-07-01",
+  "title": "Title: Can changing the physical environment promote walking and cycling? A systematic review of what works and how",
+  "authors": "Panter et al. (2019)",
+  "results": {
+    "streets": {
+      "title": "Do changes to streets get people to walk and cycle more?",
+      "topic": "Cycling",
+      "subfield": "3322",
+      "result": "candidate",
+      "word": "6 reported significant positive effects",
+      "finding": "We identified 13 evaluations of interventions specifically targeting walking and cycling and used 46 related sources. 70% (n = 9 evaluations) scored 3 or less on the credibility criteria for effectiveness. 6 reported significant positive effects, but higher quality evaluations were more likely to report positive effects"
+    }
+  }
+}

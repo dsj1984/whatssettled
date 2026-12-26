@@ -41,6 +41,7 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'policy-reviews': 'evidence',
   'research-methods': 'evidence',
   'road-safety': 'evidence',
+  'society-reviews': 'evidence',
   uspstf: 'advice',
   'weather-attribution': 'evidence',
   'wwc-guides': 'evidence',

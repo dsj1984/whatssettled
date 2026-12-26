@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13643-024-02454-y",
+  "published": "2024-02-03",
+  "title": "A systematic review and meta-analysis on the effects of ill health and health shocks on labour supply",
+  "authors": "Shawa et al. (2024)",
+  "results": {
+    "illness": {
+      "title": "Do people work less after their health gets worse?",
+      "topic": "Retirement and disability",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "negative and statistically significant pooled estimate",
+      "finding": "We found a negative and statistically significant pooled estimate of the effect of ill health and health shocks on labour supply (partial r = -0.05, p < .001)"
+    }
+  }
+}

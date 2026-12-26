@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0300497",
+  "title": "Discovering why people believe disinformation about healthcare",
+  "authors": "George",
+  "year": "2024",
+  "published": "2024-03-21",
+  "license": "CC-BY-4.0",
+  "topic": "Misinformation",
+  "subfield": "own:misinformation",
+  "questions": {
+    "1": "Do people spot false information better when they take more time?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It is an open question as to whether more time for evaluation actually leads to more successful detection of disinformation.",
+      "word": "It is an open question"
+    }
+  }
+}

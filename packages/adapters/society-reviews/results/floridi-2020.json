@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.labeco.2020.101925",
+  "published": "2020-12-01",
+  "title": "Shedding light on the shadows of informality: A meta-analysis of formalization interventions targeted at informal firms",
+  "authors": "Floridi et al. (2020)",
+  "results": {
+    "formal": {
+      "title": "Do policies get informal companies to register?",
+      "topic": "Informal work",
+      "subfield": "3303",
+      "result": "not_replicated",
+      "word": "no evidence for increased formalization",
+      "finding": "Overall, we find no evidence for increased formalization associated with the so far implemented interventions"
+    }
+  }
+}
