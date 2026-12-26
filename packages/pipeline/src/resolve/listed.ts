@@ -157,9 +157,13 @@ export function pagesOfLists(
         continue;
       }
     }
-    // Those that had a page of their own under the key they still give their statement.
+    // Those that had a page of their own under the key they still give their statement, and
+    // those that a record says it replaces.
     const absorbs = group
-      .flatMap((entry) => entry.facts.statements.map((statement) => pageKey(statement.key)))
+      .flatMap(({ facts }) => [
+        ...facts.statements.map((statement) => pageKey(statement.key)),
+        ...(facts.page?.replaces ?? []).map(pageKey),
+      ])
       .filter((each) => each !== key && ledger.find(each) !== null);
     pages.push({
       key,

@@ -133,6 +133,11 @@ export const pageInput = z.strictObject({
    */
   also: z.array(pageKeyInput).default([]),
   /**
+   * Keys of pages that are gone because this one asks the same. Their addresses lead here.
+   * A page that some record still opens stays.
+   */
+  replaces: z.array(pageKeyInput).default([]),
+  /**
    * Measured values that show two records are about one thing, such as `period_days`. A
    * record stays off a page when both give a value and one is over 1.5 times the other.
    */

@@ -236,6 +236,25 @@ describe('ingest', () => {
     expect(await versionsOf('n0')).toHaveLength(1);
   });
 
+  it('marks a record gone at once when its file was in this repository', async () => {
+    const sweep = async () => {
+      clock += 12 * 3_600_000;
+      const adapter = withPages(demo);
+      const file = { dir: 'packages/adapters/demo/results', extensions: ['.json'] };
+      const copied = { ...adapter, manifest: defineManifest({ ...manifest, kind: 'file', file }) };
+      const now = () => new Date(clock);
+      return (await ingest([copied], { store, snapshots, repoRoot: REPO_ROOT, now }))[0];
+    };
+    await sweep();
+    demo.set(
+      demo.entries((e) => (e.id === 'n0' ? null : e)),
+      'v2',
+    );
+    expect(await sweep()).toMatchObject({ outcome: 'ok', counts: { missing: 1, gone: 1 } });
+    expect((await record('n0'))?.gone_at).not.toBeNull();
+    expect((await sweep())?.outcome).toBe('unchanged');
+  });
+
   describe('holds a broken read, and publishes nothing from it', () => {
     const cases: [string, () => void, string][] = [
       [

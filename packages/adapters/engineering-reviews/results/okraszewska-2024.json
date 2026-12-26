@@ -8,9 +8,10 @@
       "title": "Do transport measures get people to use their cars less?",
       "topic": "Travel habits",
       "subfield": "3313",
-      "result": "confirmed",
+      "result": "candidate",
       "word": "significant reduction in car usage",
-      "finding": "The pooled estimates of the effects showed a significant reduction in car usage with a mean effect size of Hedges’ g = -0.117 (p = 0.024)."
+      "finding": "The pooled estimates of the effects showed a significant reduction in car usage with a mean effect size of Hedges’ g = -0.117 (p = 0.024).",
+      "replaces": ["society-review:okraszewska-2024-car-use"]
     }
   }
 }

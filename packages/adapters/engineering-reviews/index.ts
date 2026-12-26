@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * by tests that many laboratories took part in. Only what a paper itself concludes is read. */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'engineering-review',
   // Each result names its own.
   subfield: null,

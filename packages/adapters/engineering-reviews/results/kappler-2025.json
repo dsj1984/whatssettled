@@ -10,7 +10,8 @@
       "subfield": "3313",
       "result": "confirmed",
       "word": "telework reduces commuting and business trips",
-      "finding": "Our research suggests that while telework reduces commuting and business trips, particularly for full-time teleworkers, it may increase commuting distances."
+      "finding": "Our research suggests that while telework reduces commuting and business trips, particularly for full-time teleworkers, it may increase commuting distances.",
+      "replaces": ["society-review:kappler-2025-commutes"]
     },
     "telework-distance": {
       "title": "Do people who work from home travel less in total?",
@@ -18,7 +19,8 @@
       "subfield": "3313",
       "result": "mixed",
       "word": "Total distance traveled presents mixed results",
-      "finding": "Total distance traveled presents mixed results, heavily dependent on research design."
+      "finding": "Total distance traveled presents mixed results, heavily dependent on research design.",
+      "replaces": ["society-review:kappler-2025-distance"]
     }
   }
 }

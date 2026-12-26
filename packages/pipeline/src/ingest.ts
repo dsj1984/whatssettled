@@ -311,7 +311,9 @@ async function ingestSource(
     const complete = read.failures.length === 0;
     const missing = complete ? changes.missing : [];
     const absentBefore = new Set(state.missing);
-    const gone = missing.filter((nativeId) => absentBefore.has(nativeId));
+    // A site can lose a record for a day. Files in this repository were removed on purpose.
+    const isCopied = manifest.kind === 'file' && 'dir' in manifest.file;
+    const gone = isCopied ? missing : missing.filter((nativeId) => absentBefore.has(nativeId));
     const counts = {
       items: items.length,
       records: read.records.size,
@@ -387,9 +389,7 @@ async function ingestSource(
         upstream_version: complete && missing.length === gone.length ? version : null,
         parser_version: adapter.parserVersion,
         shape: read.shape,
-        missing: complete
-          ? missing.filter((nativeId) => !absentBefore.has(nativeId))
-          : state.missing,
+        missing: complete ? missing.filter((nativeId) => !gone.includes(nativeId)) : state.missing,
         holds: 0,
       },
     );

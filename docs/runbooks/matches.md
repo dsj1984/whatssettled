@@ -32,6 +32,11 @@ A page of `solved-physics`, `nobel-physics` or another list has a key, such as
 `packages/adapters/solved-physics/index.ts` does. The old address then leads to the
 page they share.
 
+When two sources copied the same review, keep it in one of them. Delete its file in the
+other, and name the key of the lost page under `replaces` in the result that stays, as
+`packages/adapters/engineering-reviews/results/ma-2025.json` does. Raise the
+`parserVersion` of both sources, or the next run may not read them.
+
 ## Attach a claim to a problem
 
 A claim is joined by itself when Formal Conjectures links to its proof. To join

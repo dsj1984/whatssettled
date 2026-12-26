@@ -11,6 +11,8 @@ const resultSchema = z.strictObject({
   /** What was tested, as a question in our words. */
   title: z.string().endsWith('?'),
   topic: z.string().min(1),
+  /** Keys of pages that asked the same and are gone. Their addresses lead to this one. */
+  replaces: z.array(z.string().min(1)).optional(),
   /** Where the page stands, for a source whose reviews are about more than one subject. */
   subfield: z
     .string()
@@ -108,6 +110,7 @@ export function defineReviewAdapter({
       if (!subfield) throw new Error(`${record.native_id} has no subfield`);
       return listedFacts({
         key: `${keyPrefix}:${record.native_id}`,
+        replaces: result.replaces,
         title: record.title ?? '',
         label: 'The question',
         question: null,
