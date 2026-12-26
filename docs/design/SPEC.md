@@ -226,6 +226,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `salesman-tours` | Four pages of the University of Waterloo | Once a week | Pages for shortest round trips, positions | Root |
 | `knotinfo` | One table of KnotInfo, in this repository | Copied once | Pages for the unknotting numbers of knots, positions | Root |
 | `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
+| `mathlib`, `metamath`, `isabelle-afp` | The named theorems of three proof libraries, in this repository | Copied once | Pages for well-known theorems that no other source has, positions | Root |
+| `vibemathed` | One file of VibeMathed | Once a week | Pages for questions of mathematics that people and AI models settled, positions | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
@@ -1535,7 +1537,7 @@ As built for cryptography and archaeology on 2026-12-24. Both are live under the
 
 - **History of science.** No open list of its questions or disputes was found in a form that a program can read. Wikipedia has lists of disputed discoveries, as text and under a license we do not copy.
 - **The other humanities.** The same. A page needs two named views on one question, and only the dating of periods is recorded that way.
-- **Verified software.** The [Archive of Formal Proofs](https://www.isa-afp.org) is open and could be read. It holds finished proofs that a computer has checked, and no second source says anything about the same ones. Every page would say the same thing and compare nothing.
+- **Verified software.** The [Archive of Formal Proofs](https://www.isa-afp.org) is open and could be read. It holds finished proofs that a computer has checked, and no second source says anything about the same ones. Every page would say the same thing and compare nothing. Its well-known theorems of mathematics are read since 2026-12-26, by `isabelle-afp`.
 
 #### Worked example: ego depletion
 

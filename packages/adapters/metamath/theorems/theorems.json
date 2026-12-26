@@ -1,0 +1,486 @@
+[
+  {
+    "page": "named-theorem:alexander-subbase-theorem",
+    "name": "Alexander subbase theorem",
+    "subject": "54",
+    "statement": "A space is compact if every cover by sets of a chosen subbase has a finite subcover.",
+    "item": "alexsub"
+  },
+  {
+    "page": "named-theorem:bernoullis-inequality",
+    "name": "Bernoulli's inequality",
+    "subject": "26",
+    "statement": "For a real number x of at least -1 and a whole number n, (1 + x) to the power n is at least 1 + nx.",
+    "item": "bernneq"
+  },
+  {
+    "page": "named-theorem:bezouts-identity",
+    "name": "Bézout's identity",
+    "subject": "11",
+    "statement": "The greatest common divisor of two whole numbers is a sum of whole multiples of the two.",
+    "item": "bezout"
+  },
+  {
+    "page": "named-theorem:boundedness-of-continuous-functions",
+    "name": "Boundedness of continuous functions",
+    "subject": "26",
+    "statement": "A continuous function on a closed interval is bounded.",
+    "item": "bndth"
+  },
+  {
+    "page": "named-theorem:brahmaguptafibonacci-identity",
+    "name": "Brahmagupta–Fibonacci identity",
+    "subject": "11",
+    "statement": "The product of two sums of two squares is a sum of two squares.",
+    "item": "bhmafibid1cn"
+  },
+  {
+    "page": "named-theorem:cantor-normal-form-theorem",
+    "name": "Cantor normal form theorem",
+    "subject": "03",
+    "statement": "Every ordinal number can be written in one way as a finite sum of falling powers of omega.",
+    "item": "cantnf"
+  },
+  {
+    "page": "named-theorem:cauchyschwarz-inequality",
+    "name": "Cauchy–Schwarz inequality",
+    "subject": "15",
+    "statement": "The inner product of two vectors is never larger than the product of their lengths.",
+    "item": "ipcau2"
+  },
+  {
+    "page": "named-theorem:derangements-formula",
+    "name": "Derangements formula",
+    "subject": "05",
+    "statement": "The number of ways to rearrange n things so that none stays in place is n factorial divided by e, rounded to the nearest whole number.",
+    "item": "derangfmla"
+  },
+  {
+    "page": "named-theorem:divergence-of-the-harmonic-series",
+    "name": "Divergence of the harmonic series",
+    "subject": "40",
+    "statement": "The sum 1 + 1/2 + 1/3 + 1/4 and so on grows beyond every bound.",
+    "item": "harmonic"
+  },
+  {
+    "page": "named-theorem:divergence-of-the-sum-of-the-reciprocals-of-the-primes",
+    "name": "Divergence of the sum of the reciprocals of the primes",
+    "subject": "11",
+    "statement": "The sum 1/2 + 1/3 + 1/5 + 1/7 + 1/11 and so on over all primes grows beyond every bound.",
+    "item": "prmrec"
+  },
+  {
+    "page": "named-theorem:eisensteins-lemma",
+    "name": "Eisenstein's lemma",
+    "subject": "11",
+    "statement": "Whether a number is a square modulo an odd prime can be read from the parity of a sum of rounded quotients.",
+    "item": "lgseisen"
+  },
+  {
+    "page": "named-theorem:eulers-four-square-identity",
+    "name": "Euler's four-square identity",
+    "subject": "11",
+    "statement": "The product of two sums of four squares is a sum of four squares.",
+    "item": "mul4sq"
+  },
+  {
+    "page": "named-theorem:eulers-identity",
+    "name": "Euler's identity",
+    "subject": "30",
+    "statement": "e to the power iπ, plus 1, is 0.",
+    "item": "eulerid"
+  },
+  {
+    "page": "named-theorem:herons-formula",
+    "name": "Heron's formula",
+    "subject": "51",
+    "statement": "The area of a triangle follows from the lengths of its three sides alone.",
+    "item": "heron"
+  },
+  {
+    "page": "named-theorem:inclusionexclusion-principle",
+    "name": "Inclusion–exclusion principle",
+    "subject": "05",
+    "statement": "The size of a union of finite sets follows from the sizes of all their intersections, added and subtracted in turn.",
+    "item": "incexc"
+  },
+  {
+    "page": "named-theorem:irrationality-of-the-square-root-of-2",
+    "name": "Irrationality of the square root of 2",
+    "subject": "11",
+    "statement": "No fraction of whole numbers has the square 2.",
+    "item": "sqrt2irr"
+  },
+  {
+    "page": "named-theorem:jensens-inequality",
+    "name": "Jensen's inequality",
+    "subject": "26",
+    "statement": "A convex function of an average is at most the average of the function.",
+    "item": "jensen"
+  },
+  {
+    "page": "named-theorem:konigsberg-bridge-problem",
+    "name": "Königsberg bridge problem",
+    "subject": "05",
+    "statement": "No walk through the old city of Königsberg crossed each of its seven bridges exactly once.",
+    "item": "konigsberg"
+  },
+  {
+    "page": "named-theorem:law-of-cosines",
+    "name": "Law of cosines",
+    "subject": "51",
+    "statement": "The square of one side of a triangle follows from the other two sides and the angle between them.",
+    "item": "lawcos"
+  },
+  {
+    "page": "named-theorem:leibniz-formula-for-pi",
+    "name": "Leibniz formula for pi",
+    "subject": "40",
+    "statement": "A quarter of π is 1 - 1/3 + 1/5 - 1/7 and so on.",
+    "item": "leibpi"
+  },
+  {
+    "page": "named-theorem:lhopitals-rule",
+    "name": "L'Hôpital's rule",
+    "subject": "26",
+    "statement": "The limit of a quotient in which both parts go to zero is the limit of the quotient of the derivatives, when that exists.",
+    "item": "lhop"
+  },
+  {
+    "page": "named-theorem:liouvilles-theorem-on-approximation",
+    "name": "Liouville's theorem on approximation",
+    "subject": "11",
+    "statement": "An irrational algebraic number cannot be approximated too well by fractions.",
+    "item": "aaliou"
+  },
+  {
+    "page": "named-theorem:pocklingtons-criterion",
+    "name": "Pocklington's criterion",
+    "subject": "11",
+    "statement": "A number can be proved prime from a partial factorization of the number before it.",
+    "item": "pockthg"
+  },
+  {
+    "page": "named-theorem:projection-theorem-in-a-hilbert-space",
+    "name": "Projection theorem in a Hilbert space",
+    "subject": "46",
+    "statement": "A Hilbert space is the sum of any closed subspace and the vectors at right angles to it.",
+    "item": "pjth"
+  },
+  {
+    "page": "named-theorem:russells-paradox",
+    "name": "Russell's paradox",
+    "subject": "03",
+    "statement": "There is no set of all sets that are not members of themselves.",
+    "item": "ru"
+  },
+  {
+    "page": "named-theorem:selbergs-symmetry-formula",
+    "name": "Selberg's symmetry formula",
+    "subject": "11",
+    "statement": "A weighted count of primes and products of two primes grows in a very regular way.",
+    "item": "selberg"
+  },
+  {
+    "page": "named-theorem:transcendence-of-e",
+    "name": "Transcendence of e",
+    "subject": "11",
+    "statement": "The number e is not a root of any polynomial with whole-number coefficients, apart from zero.",
+    "item": "etransc"
+  },
+  {
+    "page": "named-theorem:zorns-lemma",
+    "name": "Zorn's lemma",
+    "subject": "03",
+    "statement": "A partially ordered set in which every chain has an upper bound has a maximal member.",
+    "item": "zorn2g"
+  },
+  {
+    "page": "theorem:Q1033910",
+    "name": "Cantor–Bernstein–Schroeder theorem",
+    "subject": "03",
+    "item": "sbth"
+  },
+  {
+    "page": "theorem:Q1052678",
+    "name": "Baire category theorem",
+    "subject": "54",
+    "item": "bcth"
+  },
+  {
+    "page": "theorem:Q1057919",
+    "name": "Sylow theorems",
+    "subject": "20",
+    "item": "sylow1"
+  },
+  {
+    "page": "theorem:Q1082910",
+    "name": "Euler's partition theorem",
+    "subject": "11",
+    "item": "eulerpart"
+  },
+  {
+    "page": "theorem:Q1137206",
+    "name": "Taylor's theorem",
+    "subject": "26",
+    "item": "taylth"
+  },
+  {
+    "page": "theorem:Q11518",
+    "name": "Pythagorean theorem",
+    "subject": "51",
+    "item": "pythag"
+  },
+  {
+    "page": "theorem:Q1217677",
+    "name": "Fundamental theorem of calculus",
+    "subject": "26",
+    "item": "ftc1"
+  },
+  {
+    "page": "theorem:Q1227703",
+    "name": "Dirichlet's approximation theorem",
+    "subject": "11",
+    "item": "irrapx1"
+  },
+  {
+    "page": "theorem:Q1426292",
+    "name": "Banach–Steinhaus theorem",
+    "subject": "46",
+    "item": "ubth"
+  },
+  {
+    "page": "theorem:Q1472120",
+    "name": "Hellinger–Toeplitz theorem",
+    "subject": "46",
+    "item": "htth"
+  },
+  {
+    "page": "theorem:Q1506253",
+    "name": "Euclid's theorem",
+    "subject": "11",
+    "item": "prminf"
+  },
+  {
+    "page": "theorem:Q179208",
+    "name": "Cayley's theorem",
+    "subject": "20",
+    "item": "cayley"
+  },
+  {
+    "page": "theorem:Q18206266",
+    "name": "Euclid–Euler theorem",
+    "subject": "11",
+    "item": "perfect"
+  },
+  {
+    "page": "theorem:Q188295",
+    "name": "Fermat's little theorem",
+    "subject": "11",
+    "item": "fermltl"
+  },
+  {
+    "page": "theorem:Q189136",
+    "name": "Mean value theorem",
+    "subject": "26",
+    "item": "mvth"
+  },
+  {
+    "page": "theorem:Q190556",
+    "name": "De Moivre's theorem",
+    "subject": "30",
+    "item": "demoivre"
+  },
+  {
+    "page": "theorem:Q192760",
+    "name": "Fundamental theorem of algebra",
+    "subject": "30",
+    "item": "fta"
+  },
+  {
+    "page": "theorem:Q193286",
+    "name": "Rolle's theorem",
+    "subject": "26",
+    "item": "rolle"
+  },
+  {
+    "page": "theorem:Q193878",
+    "name": "Chinese remainder theorem",
+    "subject": "11",
+    "item": "crth"
+  },
+  {
+    "page": "theorem:Q193910",
+    "name": "Euler's theorem",
+    "subject": "11",
+    "item": "eulerth"
+  },
+  {
+    "page": "theorem:Q22952648",
+    "name": "Uncountability of the continuum",
+    "subject": "03",
+    "item": "ruc"
+  },
+  {
+    "page": "theorem:Q245098",
+    "name": "Intermediate value theorem",
+    "subject": "26",
+    "item": "ivth"
+  },
+  {
+    "page": "theorem:Q253214",
+    "name": "Heine–Borel theorem",
+    "subject": "26",
+    "item": "cnheibor"
+  },
+  {
+    "page": "theorem:Q26708",
+    "name": "Binomial theorem",
+    "subject": "05",
+    "item": "binom"
+  },
+  {
+    "page": "theorem:Q276082",
+    "name": "Wilson's theorem",
+    "subject": "11",
+    "item": "wilth"
+  },
+  {
+    "page": "theorem:Q2919401",
+    "name": "Ostrowski's theorem",
+    "subject": "11",
+    "item": "ostth"
+  },
+  {
+    "page": "theorem:Q318767",
+    "name": "Abel's theorem",
+    "subject": "26",
+    "item": "abelth"
+  },
+  {
+    "page": "theorem:Q3527205",
+    "name": "Dimension theorem for vector spaces",
+    "subject": "15",
+    "item": "lvecdim"
+  },
+  {
+    "page": "theorem:Q386292",
+    "name": "Prime number theorem",
+    "subject": "11",
+    "item": "pnt"
+  },
+  {
+    "page": "theorem:Q459547",
+    "name": "Ptolemy's theorem",
+    "subject": "51",
+    "item": "ptolemy"
+  },
+  {
+    "page": "theorem:Q468391",
+    "name": "Bolzano–Weierstrass theorem",
+    "subject": "26",
+    "item": "bwth"
+  },
+  {
+    "page": "theorem:Q470877",
+    "name": "Stirling's theorem",
+    "subject": "26",
+    "item": "stirling"
+  },
+  {
+    "page": "theorem:Q472883",
+    "name": "Quadratic reciprocity theorem",
+    "subject": "11",
+    "item": "lgsquad"
+  },
+  {
+    "page": "theorem:Q474881",
+    "name": "Cantor's theorem",
+    "subject": "03",
+    "item": "canth"
+  },
+  {
+    "page": "theorem:Q505798",
+    "name": "Lagrange's theorem (group theory)",
+    "subject": "20",
+    "item": "lagsubg"
+  },
+  {
+    "page": "theorem:Q536640",
+    "name": "Hall's marriage theorem",
+    "subject": "05",
+    "item": "marypha1"
+  },
+  {
+    "page": "theorem:Q550402",
+    "name": "Dirichlet's theorem on arithmetic progressions",
+    "subject": "11",
+    "item": "dirith"
+  },
+  {
+    "page": "theorem:Q5504427",
+    "name": "Friendship theorem",
+    "subject": "05",
+    "item": "friendship"
+  },
+  {
+    "page": "theorem:Q632546",
+    "name": "Bertrand's postulate",
+    "subject": "11",
+    "item": "bpos"
+  },
+  {
+    "page": "theorem:Q656772",
+    "name": "Cayley–Hamilton theorem",
+    "subject": "15",
+    "item": "cayleyhamilton"
+  },
+  {
+    "page": "theorem:Q670235",
+    "name": "Fundamental theorem of arithmetic",
+    "subject": "11",
+    "item": "1arith2"
+  },
+  {
+    "page": "theorem:Q752375",
+    "name": "Extreme value theorem",
+    "subject": "26",
+    "item": "evth"
+  },
+  {
+    "page": "theorem:Q756946",
+    "name": "Lagrange's four-square theorem",
+    "subject": "11",
+    "item": "4sq"
+  },
+  {
+    "page": "theorem:Q764287",
+    "name": "Van der Waerden's theorem",
+    "subject": "05",
+    "item": "vdw"
+  },
+  {
+    "page": "theorem:Q810431",
+    "name": "Basel problem",
+    "subject": "26",
+    "item": "basel"
+  },
+  {
+    "page": "theorem:Q914517",
+    "name": "Fermat's theorem on sums of two squares",
+    "subject": "11",
+    "item": "2sq"
+  },
+  {
+    "page": "theorem:Q918099",
+    "name": "Ramsey's theorem",
+    "subject": "05",
+    "item": "ramsey"
+  },
+  {
+    "page": "theorem:Q976607",
+    "name": "Erdős–Szekeres theorem",
+    "subject": "52",
+    "item": "erdsze"
+  }
+]

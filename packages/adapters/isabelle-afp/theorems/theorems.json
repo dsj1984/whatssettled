@@ -1,0 +1,814 @@
+[
+  {
+    "page": "named-theorem:abels-limit-theorem",
+    "name": "Abel's limit theorem",
+    "subject": "40",
+    "statement": "If a power series converges at a point on the edge of its disk, its sum there is the limit of its values inside.",
+    "item": "Abel_Limit_Theorem"
+  },
+  {
+    "page": "named-theorem:archimedes-cattle-problem",
+    "name": "Archimedes' cattle problem",
+    "subject": "11",
+    "statement": "The puzzle about the herds of the Sun has a solution, and its smallest one is a number of cattle with more than 200,000 digits.",
+    "item": "Archimedes_Cattle"
+  },
+  {
+    "page": "named-theorem:balogszemeredigowers-theorem",
+    "name": "Balog–Szemerédi–Gowers theorem",
+    "subject": "11",
+    "statement": "A set in which many pairs have few different sums holds a large part whose sums are all few.",
+    "item": "Balog_Szemeredi_Gowers"
+  },
+  {
+    "page": "named-theorem:budans-theorem",
+    "name": "Budan's theorem",
+    "subject": "26",
+    "statement": "The number of real roots of a polynomial in an interval is bounded by a change in the number of sign changes of its derivatives.",
+    "item": "Budan_Fourier"
+  },
+  {
+    "page": "named-theorem:buffons-needle-problem",
+    "name": "Buffon's needle problem",
+    "subject": "60",
+    "statement": "A needle as long as the gap between parallel lines crosses a line with probability 2/π.",
+    "item": "Buffons_Needle"
+  },
+  {
+    "page": "named-theorem:cauchydavenport-theorem",
+    "name": "Cauchy–Davenport theorem",
+    "subject": "11",
+    "statement": "For two sets of remainders modulo a prime p, the number of different sums is at least the sizes added together minus 1, or p if that is smaller.",
+    "item": "Cauchy_Davenport_Vosper"
+  },
+  {
+    "page": "named-theorem:cauchyschwarz-inequality",
+    "name": "Cauchy–Schwarz inequality",
+    "subject": "15",
+    "statement": "The inner product of two vectors is never larger than the product of their lengths.",
+    "item": "Cauchy"
+  },
+  {
+    "page": "named-theorem:chvatals-theorem-on-trees-and-complete-graphs",
+    "name": "Chvátal's theorem on trees and complete graphs",
+    "subject": "05",
+    "statement": "The Ramsey number of a triangle and a tree with m points is 2m - 1.",
+    "item": "Chvatal_Tree_Ramsey"
+  },
+  {
+    "page": "named-theorem:cube-dissection-theorem",
+    "name": "Cube dissection theorem",
+    "subject": "52",
+    "statement": "A cube cannot be cut into finitely many smaller cubes that all have different sizes.",
+    "item": "Cube_Dissection"
+  },
+  {
+    "page": "named-theorem:delta-system-lemma",
+    "name": "Delta system lemma",
+    "subject": "03",
+    "statement": "An uncountable family of finite sets has an uncountable part in which all pairs share exactly the same members.",
+    "item": "Delta_System_Lemma"
+  },
+  {
+    "page": "named-theorem:derangements-formula",
+    "name": "Derangements formula",
+    "subject": "05",
+    "statement": "The number of ways to rearrange n things so that none stays in place is n factorial divided by e, rounded to the nearest whole number.",
+    "item": "Derangements"
+  },
+  {
+    "page": "named-theorem:divergence-of-the-sum-of-the-reciprocals-of-the-primes",
+    "name": "Divergence of the sum of the reciprocals of the primes",
+    "subject": "11",
+    "statement": "The sum 1/2 + 1/3 + 1/5 + 1/7 + 1/11 and so on over all primes grows beyond every bound.",
+    "item": "Prime_Harmonic_Series"
+  },
+  {
+    "page": "named-theorem:eulermaclaurin-formula",
+    "name": "Euler–Maclaurin formula",
+    "subject": "65",
+    "statement": "The difference between a sum and an integral can be written with Bernoulli numbers and derivatives at the ends.",
+    "item": "Euler_MacLaurin"
+  },
+  {
+    "page": "named-theorem:farkas-lemma",
+    "name": "Farkas' lemma",
+    "subject": "52",
+    "statement": "Either a system of linear inequalities has a solution or there is a simple proof that it has none.",
+    "item": "Farkas"
+  },
+  {
+    "page": "named-theorem:fishers-inequality",
+    "name": "Fisher's inequality",
+    "subject": "05",
+    "statement": "A balanced block design has at least as many blocks as points.",
+    "item": "Fishers_Inequality"
+  },
+  {
+    "page": "named-theorem:freimans-3k-4-theorem",
+    "name": "Freiman's 3k - 4 theorem",
+    "subject": "11",
+    "statement": "A set of k whole numbers with at most 3k - 4 different sums lies in a short arithmetic progression.",
+    "item": "Freiman_3k_4"
+  },
+  {
+    "page": "named-theorem:galestewart-theorem",
+    "name": "Gale–Stewart theorem",
+    "subject": "03",
+    "statement": "In an infinite game in which the first player's winning plays form a closed or open set, one of the players has a winning strategy.",
+    "item": "GaleStewart_Games"
+  },
+  {
+    "page": "named-theorem:girth-and-chromatic-number-theorem-of-erdos",
+    "name": "Girth and chromatic number theorem of Erdős",
+    "subject": "05",
+    "statement": "There are graphs without short cycles that need as many colors as one likes.",
+    "item": "Girth_Chromatic"
+  },
+  {
+    "page": "named-theorem:hensels-lemma",
+    "name": "Hensel's lemma",
+    "subject": "13",
+    "statement": "A simple root of a polynomial modulo a prime can be lifted to a root in the p-adic integers.",
+    "item": "Padic_Ints"
+  },
+  {
+    "page": "named-theorem:hoeffdings-inequality",
+    "name": "Hoeffding's inequality",
+    "subject": "60",
+    "statement": "A sum of independent bounded random quantities rarely strays far from its mean.",
+    "item": "Concentration_Inequalities"
+  },
+  {
+    "page": "named-theorem:irrationality-of-pi",
+    "name": "Irrationality of pi",
+    "subject": "11",
+    "statement": "No fraction of whole numbers equals π.",
+    "item": "Pi_Irrational"
+  },
+  {
+    "page": "named-theorem:irrationality-of-zeta-5",
+    "name": "Irrationality of zeta(5)",
+    "subject": "11",
+    "statement": "The sum of the reciprocals of all fifth powers is not a fraction of whole numbers.",
+    "item": "Zeta_5_Irrational"
+  },
+  {
+    "page": "named-theorem:jordan-decomposition-of-signed-measures",
+    "name": "Jordan decomposition of signed measures",
+    "subject": "28",
+    "statement": "Every signed measure is the difference of two measures that live on separate sets.",
+    "item": "Hahn_Jordan_Decomposition"
+  },
+  {
+    "page": "named-theorem:khovanskiis-theorem",
+    "name": "Khovanskii's theorem",
+    "subject": "11",
+    "statement": "The number of different sums of n members of a finite set of an abelian group is a polynomial in n once n is large.",
+    "item": "Khovanskii_Theorem"
+  },
+  {
+    "page": "named-theorem:kolmogorovchentsov-theorem",
+    "name": "Kolmogorov–Chentsov theorem",
+    "subject": "60",
+    "statement": "A random process with small enough average jumps has a version whose paths are continuous.",
+    "item": "Kolmogorov_Chentsov"
+  },
+  {
+    "page": "named-theorem:konigs-edge-coloring-theorem",
+    "name": "König's edge coloring theorem",
+    "subject": "05",
+    "statement": "The edges of a bipartite graph can be colored with as many colors as the most edges at one point.",
+    "item": "Koenig_Edge_Colouring"
+  },
+  {
+    "page": "named-theorem:konigsberg-bridge-problem",
+    "name": "Königsberg bridge problem",
+    "subject": "05",
+    "statement": "No walk through the old city of Königsberg crossed each of its seven bridges exactly once.",
+    "item": "Koenigsberg_Friendship"
+  },
+  {
+    "page": "named-theorem:kuratowskis-closure-complement-theorem",
+    "name": "Kuratowski's closure-complement theorem",
+    "subject": "54",
+    "statement": "Taking closures and complements of a set of points, again and again, gives at most 14 different sets.",
+    "item": "Kuratowski_Closure_Complement"
+  },
+  {
+    "page": "named-theorem:lovasz-local-lemma",
+    "name": "Lovász local lemma",
+    "subject": "05",
+    "statement": "If bad events are unlikely and each depends on few others, there is a chance that none of them happens.",
+    "item": "Lovasz_Local"
+  },
+  {
+    "page": "named-theorem:lucaslehmer-test",
+    "name": "Lucas–Lehmer test",
+    "subject": "11",
+    "statement": "A Mersenne number is prime if a short sequence of squarings modulo that number ends in zero.",
+    "item": "Mersenne_Primes"
+  },
+  {
+    "page": "named-theorem:mostowski-collapse-lemma",
+    "name": "Mostowski collapse lemma",
+    "subject": "03",
+    "statement": "Every well-founded and extensional relation is a copy of membership in one transitive set.",
+    "item": "Mostowski_Collapse"
+  },
+  {
+    "page": "named-theorem:nash-williams-partition-theorem",
+    "name": "Nash-Williams partition theorem",
+    "subject": "05",
+    "statement": "When a thin family of finite sets of numbers is split into two parts, some infinite set of numbers meets only one of them.",
+    "item": "Nash_Williams"
+  },
+  {
+    "page": "named-theorem:parikhs-theorem",
+    "name": "Parikh's theorem",
+    "subject": "68",
+    "statement": "For every context-free language there is a regular one whose words have the same counts of letters.",
+    "item": "Parikh"
+  },
+  {
+    "page": "named-theorem:perrons-formula",
+    "name": "Perron's formula",
+    "subject": "11",
+    "statement": "The partial sums of an arithmetic function can be recovered from its Dirichlet series by an integral.",
+    "item": "Perrons_Formula"
+  },
+  {
+    "page": "named-theorem:plunneckeruzsa-inequality",
+    "name": "Plünnecke–Ruzsa inequality",
+    "subject": "11",
+    "statement": "If adding a set to another makes it only a little larger, then adding many copies does so too.",
+    "item": "Pluennecke_Ruzsa_Inequality"
+  },
+  {
+    "page": "named-theorem:polyavinogradov-inequality",
+    "name": "Pólya–Vinogradov inequality",
+    "subject": "11",
+    "statement": "Sums of consecutive values of a Dirichlet character modulo q stay below about the square root of q times its logarithm.",
+    "item": "Gauss_Sums"
+  },
+  {
+    "page": "named-theorem:robbins-problem-on-boolean-algebras",
+    "name": "Robbins problem on Boolean algebras",
+    "subject": "06",
+    "statement": "Every Robbins algebra is a Boolean algebra.",
+    "item": "Robbins-Conjecture"
+  },
+  {
+    "page": "named-theorem:rogersramanujan-identities",
+    "name": "Rogers–Ramanujan identities",
+    "subject": "11",
+    "statement": "Partitions of a number with parts that differ by at least 2 are as many as those with parts that leave the remainder 1 or 4 when divided by 5.",
+    "item": "Rogers_Ramanujan"
+  },
+  {
+    "page": "named-theorem:roths-theorem-on-arithmetic-progressions",
+    "name": "Roth's theorem on arithmetic progressions",
+    "subject": "11",
+    "statement": "A set that holds a fixed share of the numbers up to N has three evenly spaced members once N is large.",
+    "item": "Roth_Arithmetic_Progressions"
+  },
+  {
+    "page": "named-theorem:sauershelah-lemma",
+    "name": "Sauer–Shelah lemma",
+    "subject": "05",
+    "statement": "A family of sets with a small VC dimension has at most polynomially many members.",
+    "item": "Sauer_Shelah_Lemma"
+  },
+  {
+    "page": "named-theorem:schur-number-s-4-44",
+    "name": "Schur number S(4) = 44",
+    "subject": "05",
+    "statement": "The numbers 1 to 44 can be put into four groups without a sum a + b = c inside a group, and 1 to 45 cannot.",
+    "item": "Schur_Number_Four"
+  },
+  {
+    "page": "named-theorem:strong-law-of-large-numbers",
+    "name": "Strong law of large numbers",
+    "subject": "60",
+    "statement": "The average of independent repeats of a random quantity tends to its mean with probability one.",
+    "item": "Laws_of_Large_Numbers"
+  },
+  {
+    "page": "named-theorem:sunflower-lemma",
+    "name": "Sunflower lemma",
+    "subject": "05",
+    "statement": "A large enough family of sets of one size has several members whose pairwise intersections are all the same.",
+    "item": "Sunflowers"
+  },
+  {
+    "page": "named-theorem:szemeredis-regularity-lemma",
+    "name": "Szemerédi's regularity lemma",
+    "subject": "05",
+    "statement": "The points of any large graph can be split into a bounded number of parts so that the edges between most pairs of parts look random.",
+    "item": "Szemeredi_Regularity"
+  },
+  {
+    "page": "named-theorem:teichmullertukey-lemma",
+    "name": "Teichmüller–Tukey lemma",
+    "subject": "03",
+    "statement": "Every collection of sets that is decided by the finite subsets of its members has a largest member.",
+    "item": "Teichmuller_Tukey_Lemma"
+  },
+  {
+    "page": "named-theorem:theorem-of-three-circles",
+    "name": "Theorem of three circles",
+    "subject": "26",
+    "statement": "Counting sign changes of coefficients in the Bernstein basis tells when a polynomial has no root or one root in an interval.",
+    "item": "Three_Circles"
+  },
+  {
+    "page": "named-theorem:transcendence-of-e",
+    "name": "Transcendence of e",
+    "subject": "11",
+    "statement": "The number e is not a root of any polynomial with whole-number coefficients, apart from zero.",
+    "item": "E_Transcendental"
+  },
+  {
+    "page": "named-theorem:transcendence-of-pi",
+    "name": "Transcendence of pi",
+    "subject": "11",
+    "statement": "The number π is not a root of any polynomial with whole-number coefficients, apart from zero.",
+    "item": "Pi_Transcendental"
+  },
+  {
+    "page": "named-theorem:trisecting-an-angle-and-doubling-the-cube",
+    "name": "Trisecting an angle and doubling the cube",
+    "subject": "12",
+    "statement": "With ruler and compass alone, neither every angle can be cut into three equal parts nor a cube doubled in volume.",
+    "item": "Impossible_Geometry"
+  },
+  {
+    "page": "named-theorem:tsirelsons-bound",
+    "name": "Tsirelson's bound",
+    "subject": "81",
+    "statement": "Quantum mechanics lets the CHSH quantity reach twice the square root of 2, and no more.",
+    "item": "TsirelsonBound"
+  },
+  {
+    "page": "named-theorem:uncertainty-principle-for-operators",
+    "name": "Uncertainty principle for operators",
+    "subject": "81",
+    "statement": "The spreads of two observables in a quantum state cannot both be smaller than their commutator allows.",
+    "item": "Uncertainty_Principle"
+  },
+  {
+    "page": "named-theorem:von-neumannmorgenstern-utility-theorem",
+    "name": "Von Neumann–Morgenstern utility theorem",
+    "subject": "91",
+    "statement": "Choices among gambles that meet a few simple conditions are those of somebody who looks for the largest average utility.",
+    "item": "Neumann_Morgenstern_Utility"
+  },
+  {
+    "page": "named-theorem:vospers-theorem",
+    "name": "Vosper's theorem",
+    "subject": "11",
+    "statement": "Sets of remainders modulo a prime with the fewest possible sums are, apart from simple cases, arithmetic progressions with the same step.",
+    "item": "Cauchy_Davenport_Vosper"
+  },
+  {
+    "page": "named-theorem:wetzels-problem",
+    "name": "Wetzel's problem",
+    "subject": "30",
+    "statement": "A family of analytic functions that takes only countably many values at each point must be countable exactly when the continuum hypothesis is false.",
+    "item": "Wetzels_Problem"
+  },
+  {
+    "page": "named-theorem:wieferichkempner-theorem",
+    "name": "Wieferich–Kempner theorem",
+    "subject": "11",
+    "statement": "Every positive whole number is a sum of at most nine cubes.",
+    "item": "Wieferich_Kempner"
+  },
+  {
+    "page": "named-theorem:youngs-inequality-for-products",
+    "name": "Young's inequality for products",
+    "subject": "26",
+    "statement": "The product of two numbers is at most the area under an increasing function up to the first plus the area beside it up to the second.",
+    "item": "Youngs_Inequality"
+  },
+  {
+    "page": "theorem:Q1032886",
+    "name": "Hales–Jewett theorem",
+    "subject": "05",
+    "item": "Hales_Jewett"
+  },
+  {
+    "page": "theorem:Q1047749",
+    "name": "Turán's theorem",
+    "subject": "05",
+    "item": "Turans_Graph_Theorem"
+  },
+  {
+    "page": "theorem:Q1048874",
+    "name": "Gauss's Theorema Egregium",
+    "subject": "53",
+    "item": "Theorema_Egregium"
+  },
+  {
+    "page": "theorem:Q1082910",
+    "name": "Euler's partition theorem",
+    "subject": "11",
+    "item": "Euler_Partition"
+  },
+  {
+    "page": "theorem:Q1095330",
+    "name": "Apéry's theorem",
+    "subject": "11",
+    "item": "Zeta_3_Irrational"
+  },
+  {
+    "page": "theorem:Q1097021",
+    "name": "Minkowski's theorem",
+    "subject": "11",
+    "item": "Minkowskis_Theorem"
+  },
+  {
+    "page": "theorem:Q1134776",
+    "name": "Dilworth's theorem",
+    "subject": "05",
+    "item": "Dilworth"
+  },
+  {
+    "page": "theorem:Q1146791",
+    "name": "Fermat polygonal number theorem",
+    "subject": "11",
+    "item": "Polygonal_Number_Theorem"
+  },
+  {
+    "page": "theorem:Q1149458",
+    "name": "Compactness theorem",
+    "subject": "03",
+    "item": "FOL_Compactness"
+  },
+  {
+    "page": "theorem:Q1186808",
+    "name": "Lucas's theorem",
+    "subject": "11",
+    "item": "Lucas_Theorem"
+  },
+  {
+    "page": "theorem:Q1188392",
+    "name": "Zeckendorf's theorem",
+    "subject": "11",
+    "item": "Zeckendorf"
+  },
+  {
+    "page": "theorem:Q1357684",
+    "name": "Riesz representation theorem",
+    "subject": "46",
+    "item": "Riesz_Representation"
+  },
+  {
+    "page": "theorem:Q1426292",
+    "name": "Banach–Steinhaus theorem",
+    "subject": "46",
+    "item": "Banach_Steinhaus"
+  },
+  {
+    "page": "theorem:Q1506253",
+    "name": "Euclid's theorem",
+    "subject": "11",
+    "item": "Furstenberg_Topology"
+  },
+  {
+    "page": "theorem:Q1564541",
+    "name": "Perron–Frobenius theorem",
+    "subject": "15",
+    "item": "Perron_Frobenius"
+  },
+  {
+    "page": "theorem:Q1572474",
+    "name": "Lindemann–Weierstrass theorem",
+    "subject": "11",
+    "item": "Hermite_Lindemann"
+  },
+  {
+    "page": "theorem:Q16251580",
+    "name": "Matiyasevich's theorem",
+    "subject": "03",
+    "item": "DPRM_Theorem"
+  },
+  {
+    "page": "theorem:Q1632301",
+    "name": "Sturm's theorem",
+    "subject": "12",
+    "item": "Sturm_Sequences"
+  },
+  {
+    "page": "theorem:Q17005116",
+    "name": "Birkhoff's representation theorem",
+    "subject": "06",
+    "item": "Birkhoff_Finite_Distributive_Lattices"
+  },
+  {
+    "page": "theorem:Q1765521",
+    "name": "Doob's martingale convergence theorems",
+    "subject": "60",
+    "item": "Doob_Convergence"
+  },
+  {
+    "page": "theorem:Q200787",
+    "name": "Gödel's incompleteness theorem",
+    "subject": "03",
+    "item": "Incompleteness"
+  },
+  {
+    "page": "theorem:Q213603",
+    "name": "Ceva's theorem",
+    "subject": "51",
+    "item": "Ceva"
+  },
+  {
+    "page": "theorem:Q2190744",
+    "name": "Feuerbach's theorem",
+    "subject": "51",
+    "item": "Feuerbach"
+  },
+  {
+    "page": "theorem:Q2226691",
+    "name": "Kirchhoff's theorem",
+    "subject": "05",
+    "item": "Kirchhoff_Matrix_Tree"
+  },
+  {
+    "page": "theorem:Q2266397",
+    "name": "Intersecting chords theorem",
+    "subject": "51",
+    "item": "Chord_Segments"
+  },
+  {
+    "page": "theorem:Q2411312",
+    "name": "Shannon's source coding theorem",
+    "subject": "94",
+    "item": "Source_Coding_Theorem"
+  },
+  {
+    "page": "theorem:Q2449984",
+    "name": "Miquel's theorem",
+    "subject": "51",
+    "item": "Miquel"
+  },
+  {
+    "page": "theorem:Q248931",
+    "name": "Poincaré–Bendixson theorem",
+    "subject": "37",
+    "item": "Poincare_Bendixson"
+  },
+  {
+    "page": "theorem:Q2525646",
+    "name": "Jordan–Hölder theorem",
+    "subject": "20",
+    "item": "Jordan_Hoelder"
+  },
+  {
+    "page": "theorem:Q282649",
+    "name": "Pentagonal number theorem",
+    "subject": "11",
+    "item": "Pentagonal_Number_Theorem"
+  },
+  {
+    "page": "theorem:Q303402",
+    "name": "Rank–nullity theorem",
+    "subject": "15",
+    "item": "Rank_Nullity_Theorem"
+  },
+  {
+    "page": "theorem:Q321237",
+    "name": "Green's theorem",
+    "subject": "26",
+    "item": "Green"
+  },
+  {
+    "page": "theorem:Q3443426",
+    "name": "Bondy's theorem",
+    "subject": "05",
+    "item": "Bondy"
+  },
+  {
+    "page": "theorem:Q3527040",
+    "name": "Chomsky–Schützenberger representation theorem",
+    "subject": "68",
+    "item": "Chomsky_Schuetzenberger"
+  },
+  {
+    "page": "theorem:Q3527162",
+    "name": "Sophie Germain's theorem",
+    "subject": "11",
+    "item": "Sophie_Germain"
+  },
+  {
+    "page": "theorem:Q372037",
+    "name": "Seifert–van Kampen theorem",
+    "subject": "55",
+    "item": "Seifert-Van-Kampen"
+  },
+  {
+    "page": "theorem:Q377276",
+    "name": "Cook's theorem",
+    "subject": "68",
+    "item": "Cook_Levin"
+  },
+  {
+    "page": "theorem:Q386292",
+    "name": "Prime number theorem",
+    "subject": "11",
+    "item": "Prime_Number_Theorem"
+  },
+  {
+    "page": "theorem:Q420714",
+    "name": "Akra–Bazzi theorem",
+    "subject": "68",
+    "item": "Akra_Bazzi"
+  },
+  {
+    "page": "theorem:Q422187",
+    "name": "Myhill–Nerode theorem",
+    "subject": "68",
+    "item": "Myhill-Nerode"
+  },
+  {
+    "page": "theorem:Q459547",
+    "name": "Ptolemy's theorem",
+    "subject": "51",
+    "item": "Ptolemys_Theorem"
+  },
+  {
+    "page": "theorem:Q467205",
+    "name": "Fundamental theorems of welfare economics",
+    "subject": "91",
+    "item": "First_Welfare_Theorem"
+  },
+  {
+    "page": "theorem:Q470877",
+    "name": "Stirling's theorem",
+    "subject": "26",
+    "item": "Stirling_Formula"
+  },
+  {
+    "page": "theorem:Q5282247",
+    "name": "Disintegration theorem",
+    "subject": "28",
+    "item": "Disintegration"
+  },
+  {
+    "page": "theorem:Q536640",
+    "name": "Hall's marriage theorem",
+    "subject": "05",
+    "item": "Marriage"
+  },
+  {
+    "page": "theorem:Q550402",
+    "name": "Dirichlet's theorem on arithmetic progressions",
+    "subject": "11",
+    "item": "Dirichlet_L"
+  },
+  {
+    "page": "theorem:Q5504427",
+    "name": "Friendship theorem",
+    "subject": "05",
+    "item": "Koenigsberg_Friendship"
+  },
+  {
+    "page": "theorem:Q608294",
+    "name": "Max flow min cut theorem",
+    "subject": "05",
+    "item": "Flow_Networks"
+  },
+  {
+    "page": "theorem:Q617417",
+    "name": "Isoperimetric theorem",
+    "subject": "51",
+    "item": "Isoperimetric"
+  },
+  {
+    "page": "theorem:Q632546",
+    "name": "Bertrand's postulate",
+    "subject": "11",
+    "item": "Bertrands_Postulate"
+  },
+  {
+    "page": "theorem:Q637418",
+    "name": "Napoleon's theorem",
+    "subject": "51",
+    "item": "Napoleon"
+  },
+  {
+    "page": "theorem:Q646523",
+    "name": "Pick's theorem",
+    "subject": "51",
+    "item": "Picks_Theorem"
+  },
+  {
+    "page": "theorem:Q656645",
+    "name": "Hilbert's basis theorem",
+    "subject": "13",
+    "item": "Hilbert_Basis"
+  },
+  {
+    "page": "theorem:Q656772",
+    "name": "Cayley–Hamilton theorem",
+    "subject": "15",
+    "item": "Cayley_Hamilton"
+  },
+  {
+    "page": "theorem:Q657482",
+    "name": "Abel–Ruffini theorem",
+    "subject": "12",
+    "item": "Unsolvable_Quintic"
+  },
+  {
+    "page": "theorem:Q6783821",
+    "name": "Mason–Stothers theorem",
+    "subject": "12",
+    "item": "Mason_Stothers"
+  },
+  {
+    "page": "theorem:Q720469",
+    "name": "Chevalley–Warning theorem",
+    "subject": "12",
+    "item": "Chevalley_Warning"
+  },
+  {
+    "page": "theorem:Q737851",
+    "name": "Banach–Tarski theorem",
+    "subject": "28",
+    "item": "Banach_Tarski"
+  },
+  {
+    "page": "theorem:Q739403",
+    "name": "Stewart's theorem",
+    "subject": "51",
+    "item": "Stewart_Apollonius"
+  },
+  {
+    "page": "theorem:Q7433182",
+    "name": "Schwartz–Zippel theorem",
+    "subject": "12",
+    "item": "Schwartz_Zippel"
+  },
+  {
+    "page": "theorem:Q764287",
+    "name": "Van der Waerden's theorem",
+    "subject": "05",
+    "item": "Van_der_Waerden"
+  },
+  {
+    "page": "theorem:Q7894110",
+    "name": "Universal approximation theorem",
+    "subject": "68",
+    "item": "Sigmoid_Universal_Approximation"
+  },
+  {
+    "page": "theorem:Q852973",
+    "name": "Euler's polyhedron theorem",
+    "subject": "51",
+    "item": "Euler_Polyhedron_Formula"
+  },
+  {
+    "page": "theorem:Q869647",
+    "name": "Szpilrajn extension theorem",
+    "subject": "03",
+    "item": "Szpilrajn"
+  },
+  {
+    "page": "theorem:Q877489",
+    "name": "Apollonius's theorem",
+    "subject": "51",
+    "item": "Stewart_Apollonius"
+  },
+  {
+    "page": "theorem:Q913447",
+    "name": "Morley's trisector theorem",
+    "subject": "51",
+    "item": "Morley_Theorem"
+  },
+  {
+    "page": "theorem:Q918099",
+    "name": "Ramsey's theorem",
+    "subject": "05",
+    "item": "Ramsey-Infinite"
+  },
+  {
+    "page": "theorem:Q928813",
+    "name": "Menger's theorem",
+    "subject": "05",
+    "item": "Menger"
+  },
+  {
+    "page": "theorem:Q96375449",
+    "name": "Conway circle theorem",
+    "subject": "51",
+    "item": "Conway_Circle"
+  },
+  {
+    "page": "theorem:Q976033",
+    "name": "Gelfond–Schneider theorem",
+    "subject": "11",
+    "item": "Gelfond_Schneider"
+  }
+]

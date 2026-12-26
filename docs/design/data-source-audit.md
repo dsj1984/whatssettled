@@ -661,6 +661,26 @@ The part of the same review on mathematics and computing was checked the same da
 - **[CVRPLIB](http://vrp.galgos.inf.puc-rio.br).** Best known delivery routes. Its terms allow research use only.
 - **The Institute for Replication** was checked with the sources on society.
 
+### Proof libraries and results found with AI
+
+Checked 2026-12-26, from a second list of suggestions. The proof libraries hold far more lemmas than questions that a reader would look for, so only the theorems with a name of their own get a page. A theorem that already has a page gets the proof as one more source.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [Mathlib](https://github.com/leanprover-community/mathlib4) (Apache 2.0) | `mathlib` | 355 named theorems proved in Lean, 149 of them on a new page | A theorem that Mathlib describes by name may be a special case of the famous one. The choice was made by hand, and the links were checked against the documentation. Pages are matched by Mathlib's own Wikidata numbers, because two theorems can share a name, such as the two of Liouville |
+| [Metamath](https://us.metamath.org) (`set.mm`, CC0) | `metamath` | 76 named theorems, 28 of them on a new page | Theorems in the "mathboxes" of single authors are not used |
+| [Archive of Formal Proofs](https://www.isa-afp.org) (BSD or LGPL, by entry; titles and links only) | `isabelle-afp` | 126 named theorems, 56 of them on a new page | An entry can cover a part of the theorem in its title |
+| [VibeMathed](https://vibemathed.com) (CC BY 4.0 for its own classifications, [not for the statements](https://vibemathed.com/data-license)) | `vibemathed` | 176 results that people and AI models found, each checked by an expert, by Lean or by the site. 74 are on a new page | It has 1,546 entries, and most are candidates that nobody checked. "Proved" can stand for "solved" where the answer to a problem of Erdős was no |
+
+The first three share a parser, `defineProofLibrary`, and were copied once, because a proof that a computer has checked stays checked. The sentences on the new pages are ours.
+
+**Not used:**
+
+- **The rest of the libraries.** On that day Mathlib had 196,105 theorems and lemmas, `set.mm` had 48,756 proofs, and the Archive had about 325,000 lemmas, 8,317 of them called a theorem and given a name.
+- **SV-COMP 2025.** The results are CC BY 4.0. The reason above still holds: the authors of a task state the right answer before any tool runs, so the 28,990 correct answers say how good the tools are.
+
 ## Settled questions outside mathematics
 
 Checked 2026-12-24. Wikipedia, CC BY-SA 4.0, so only names, people, years and links are stored.
@@ -1186,7 +1206,7 @@ For quantum information, computing theory and mathematical physics, checked 2026
 - [Open Problem Garden](http://www.openproblemgarden.org): 13 problems in computing theory among much spam.
 - OpenFrontiers: copies of other lists, under mixed licenses.
 
-For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. The [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
+For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. For verified software, the [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.
 
 **ClinicalTrials.gov** has the results of trials, and its `robots.txt` forbids automated readers to use its API. **PubMed's** API host (eutils) forbids them everything. By the rule in [Add a source](../runbooks/add-a-source.md) neither gets an adapter. Checked 2026-12-24.
 

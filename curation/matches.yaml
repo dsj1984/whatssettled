@@ -148,3 +148,80 @@
   statement: S5816
   answer: same
   on: "2026-12-25"
+
+# Results that VibeMathed calls settled and Formal Conjectures states. Claude read both sides.
+
+- record: "vibemathed:crouzeix-s-conjecture"
+  statement: S5870
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:generalized-riemann-hypothesis"
+  statement: S4505
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:green-open-problem-57"
+  statement: S4238
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:grothendieck-finite-flat-group-schemes"
+  statement: S5468
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:hadamard-matrix-of-order-668"
+  statement: S6002
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:jacobian-conjecture"
+  statement: S6052
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:kourovka-19-25-totient-sums"
+  statement: S4401
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:petersen-coloring-conjecture"
+  statement: S6236
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:riemann-hypothesis"
+  statement: S4504
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:schiffer-conjecture"
+  statement: S6247
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:sendov-s-conjecture"
+  statement: S6348
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:wow-conjecture-103"
+  statement: S6529
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:wow-conjecture-109"
+  statement: S6533
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:wow-conjecture-143"
+  statement: S6547
+  answer: same
+  on: "2026-12-26"
+
+- record: "vibemathed:wow-graph-conjecture-2"
+  statement: S6582
+  answer: same
+  on: "2026-12-26"

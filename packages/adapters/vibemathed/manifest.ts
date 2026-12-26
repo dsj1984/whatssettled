@@ -1,0 +1,40 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'vibemathed',
+  name: 'VibeMathed',
+  homeUrl: 'https://vibemathed.com/',
+  role: 'registry',
+  kind: 'file',
+  state: 'live',
+  cadence: 'weekly',
+  minIntervalMs: 0,
+  staleAfterHours: 24 * 16,
+  upstream: null,
+  tiers: ['formal'],
+  file: { url: 'https://vibemathed.com/api/dataset' },
+  license: {
+    spdx: 'CC-BY-4.0',
+    note: 'For its own classifications. The wordings of problems belong to others and are not read',
+    checkedAt: '2026-12-26',
+  },
+  access: {
+    termsUrl: 'https://vibemathed.com/data-license',
+    robotsAllowed: true,
+    checkedAt: '2026-12-26',
+  },
+  attribution: 'VibeMathed, vibemathed.com',
+  stores: [
+    'title',
+    'asked_by',
+    'asked_in',
+    'checked',
+    'erdos',
+    'group',
+    'model',
+    'people',
+    'result',
+    'settled_on',
+    'source',
+  ],
+});
