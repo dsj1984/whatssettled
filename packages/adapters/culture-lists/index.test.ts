@@ -50,3 +50,10 @@ it('says who made a forgery', () => {
     positions: [{ value: 'solved_unspecified', original_word: 'literary forgery' }],
   });
 });
+
+it('settles who wrote a religious text', () => {
+  expect(factsOf('donation-of-constantine')).toMatchObject({
+    page: { key: 'culture:donation-of-constantine', subfields: ['1212'] },
+    positions: [{ value: 'solved_unspecified', original_word: 'document forgery' }],
+  });
+});
