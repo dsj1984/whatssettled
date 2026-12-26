@@ -1,5 +1,5 @@
 // The site's own mark: two sources, and the part on which they agree. The circles
-// carry the colors of the four areas of science. Not a status mark, and it never
+// carry the colors of the four areas that the site began with. Not a status mark, and it never
 // stands for one.
 
 export const INK = '#101218';
@@ -21,7 +21,7 @@ interface Colors {
   second: readonly [string, string];
   lens: string;
 }
-/** `--area` of the four areas, in the light and the dark theme of global.css. */
+/** `--area` of these four, in the light and the dark theme of global.css. */
 export const LIGHT: Colors = {
   first: ['#2f4bd8', '#0096a6'],
   second: ['#8c1f72', '#c06a00'],

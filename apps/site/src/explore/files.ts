@@ -12,7 +12,7 @@ export const CATALOG = '/data/catalog/latest.json';
  * Raise the number when the layout of `Columns` changes. A page that was open during
  * a deploy then finds nothing to read, and does not read the new layout as the old one.
  */
-export const COLUMNS = 'columns-3.gz';
+export const COLUMNS = 'columns-4.gz';
 
 /** Problems in one file of rows. */
 export const ROWS_PER_FILE = 64;
@@ -56,9 +56,24 @@ export const RING_PARTS: Readonly<Record<string, string>> = {
   recent90: '3',
 };
 
+/** Numbers of 32 bits that hold the statuses of one problem. */
+export const STATUS_WORDS = 2;
+
+/** The statuses, by their places in STATUS_GROUPS, as bits. */
+export function statusBits(places: Iterable<number>): Uint32Array {
+  const bits = new Uint32Array(STATUS_WORDS);
+  for (const place of places) {
+    const word = place >> 5;
+    if (word >= STATUS_WORDS) throw new Error(`No room for status ${place}`);
+    // Reading the number back makes it positive again.
+    bits[word] = (bits[word] ?? 0) | (1 << (place & 31));
+  }
+  return bits;
+}
+
 /** One entry per problem in each column, in the order "Suggested". */
 export interface Columns {
-  /** One bit for each of STATUS_GROUPS, so there is room for 32. */
+  /** One bit for each of STATUS_GROUPS, in STATUS_WORDS numbers for each problem. */
   statuses: Uint32Array;
   /** One bit for each of WITH_GROUPS. */
   having: Uint8Array;
@@ -112,7 +127,7 @@ export function unpackColumns(buffer: ArrayBuffer, total: number): Columns {
   };
   const byName = fromGaps(new Int32Array(buffer, take(4 * total), total));
   const fieldStart = fromGaps(new Uint32Array(buffer, take(4 * (total + 1)), total + 1));
-  const statuses = new Uint32Array(buffer, take(4 * total), total);
+  const statuses = new Uint32Array(buffer, take(4 * STATUS_WORDS * total), STATUS_WORDS * total);
   const changed = new Uint16Array(buffer, take(2 * total), total);
   const fieldTotal = fieldStart[total] ?? 0;
   const fields = new Uint16Array(buffer, take(2 * fieldTotal), fieldTotal);

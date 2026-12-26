@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.1324",
+  "published": "2023-07-19",
+  "title": "Functional Family Therapy for families of youth (age 11-18) with behaviour problems: A systematic review and meta-analysis",
+  "authors": "Littell et al. (2023)",
+  "results": {
+    "fft": {
+      "title": "Does Functional Family Therapy help young people with behaviour problems?",
+      "topic": "Young people",
+      "subfield": "3312",
+      "result": "not_replicated",
+      "word": "does not produce consistent benefits",
+      "finding": "FFT [Functional Family Therapy] does not produce consistent benefits or harms for youth with behavioural problems and their families",
+      "studies": 15,
+      "certainty": "very low"
+    }
+  }
+}

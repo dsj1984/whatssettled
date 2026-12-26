@@ -164,10 +164,16 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
-| `policy-reviews` | The conclusions of 68 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety and crime, positions | Root |
+| `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
+| `crime-solutions` | The ratings of CrimeSolutions, in this repository | Copied once | Pages for what works against crime, positions | Root |
+| `job-programs` | The ratings of the US Pathways to Work Evidence Clearinghouse, in this repository | Copied once | Pages for what helps people find work and earn more, positions | Root |
+| `family-programs` | The ratings of the US Title IV-E Prevention Services Clearinghouse, in this repository | Copied once | Pages for what helps families keep their children safe at home, positions | Root |
+| `youth-violence` | One page of the Youth Endowment Fund | Once a month | Pages for what keeps young people from violence, positions | Root |
+| `bible-places` | One file of OpenBible.info on GitHub | Once a month | Pages for places in the Bible that are not plain to find, positions | Root |
+| `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for paintings whose painter is in doubt, positions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
 | `rtaloop` | One page of the RTA List of Open Problems | Once a week | Pages for problems in rewriting, positions | Root |
 | `tlca` | One page of the TLCA List of Open Problems | Once a week | Pages for problems in lambda calculus, positions | Root |
@@ -1396,14 +1402,23 @@ These rules come first when a source with a list of its own takes a position:
 | E23 | Listed as `discarded` | Discarded by science, according to {source}. |
 | E22 | Listed as `solved_unspecified` | Settled, according to {source}. |
 | E24 | `awarded` | Recognized with the {prize}. |
+| E26 | `confirmed` by reviews of the evidence only | Supported by the evidence, according to {source}. |
+| E28 | `confirmed` by panels that give advice only | Recommended by {source}. |
+| E29 | `not_replicated` by such panels only | Advised against by {source}. |
+| E30 | `confirmed` by regulators only | Approved by {source}. |
+| E31 | `refuted` by regulators only | Rejected by {source}. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
+| E27 | `candidate` by reviews of the evidence only, and nothing above | Some evidence supports it, according to {source}. That is not enough to be sure. |
 | E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
 | E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
+| E32 | Only listed as `stated_open`, by reviews or panels | Too little evidence to say, according to {source}. |
+
+What a source's word rests on is in `packages/core/src/verdict-kinds.ts`, since 2026-12-26, after an outside review: a review of the evidence, the advice of a panel, or the decision of a regulator. A source without a line there keeps a list. The positions stay the same, so the rings, the disagreements and the API do not depend on it. The consensus of experts who rate how sure they are is E18, and early approvals of drugs are E19 to E21.
 
 A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
 
@@ -1479,6 +1494,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **History is a field of its own** since 2026-12-25, for questions that evidence can settle. "Why did Rome fall?" is not one. OpenAlex has it as subfield 1202 of the humanities, which is mapped to our field. Its parts are "Authorship", "Coded documents", "Lost ships and treasures" and "Doubtful finds". Archaeology, with its lost places, periods and Roman roads, is a field beside it, and ancient scripts are in linguistics.
 - **Fields follow what readers look for, and not only OpenAlex,** since 2026-12-25, after an outside review. Climate science, ecology and evolution, public health and nutrition, education, law and politics, archaeology and anthropology, and statistics and probability are fields of their own. Each takes over subfields that OpenAlex files in up to three places. The mapping is in `packages/core/src/fields.ts`, and old list addresses redirect.
 - **A field that is too small stands inside a larger one.** Nursing, dentistry, the health professions and pharmacology are parts of medicine, and veterinary medicine is a part of agriculture. They keep the rules for medicine, which go by the OpenAlex number of the part. Decision sciences is a part of psychology, "Judgment and decisions", because nearly all of its papers test how people judge and choose. To give one its own place again, take it out of `FOLDED_FIELDS`.
+- **Education and crime are sorted by the words of a title,** since 2026-12-26, because their sources name only the whole subject. The rules are in `packages/core/src/parts-by-title.ts`, narrowest first. A title that fits none stays in the field itself.
 - **A broad subject gives way to a narrow one.** When OpenAlex files a paper under "Developmental and Educational Psychology" and also under "Education", it is in education. Papers under "Sociology and Political Science" move to law, politics or public policy in the same way.
 - **Artificial intelligence has eight parts of our own:** abilities and scaling, how models work inside, safety and alignment, tests and scores, AI in society, machine learning, language and speech, and computer vision. The last takes over OpenAlex subfield 1707. The questions were sorted once, by hand, by the sections of the paper that lists them.
 - **Statistics is in both fields,** like class 68 below. Classes 60 and 62 stay in mathematics.
@@ -1876,11 +1892,11 @@ Lists have their own addresses under `/browse` and `/disagreements`. The full se
 
 Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: About, API and data, a way to report an error on GitHub or by email, the day of the last check, and the license of the data. The owner asked for a simpler one on 2026-12-25. The code and its license are on About only. What the menu holds is not repeated there. Corrections are linked from How it works, and recent changes from the home page. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
-**Four areas.** With 24 fields in use, a flat list no longer helps. Every field belongs to one of four areas: Mathematics and computing, Physical world, Life and health, Mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
+**Six areas.** With more than 30 fields in use, a flat list no longer helps. Every field belongs to one of six areas: Mathematics and computing, Physical world, Engineering and technology, Life and health, Mind and society, Humanities and history. There were four until 2026-12-26, when an outside review asked for more. Engineering, energy, materials and chemical engineering left the physical world, and history, archaeology, the arts, philosophy and linguistics left mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and four yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
 
-**Seven groups of statuses.** The 32 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
+**Seven groups of statuses.** The 38 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
 
 ### 6.2 Design language
 
@@ -1914,10 +1930,12 @@ Body text is 17 px on 1.6 line height, at most 66 characters wide. Titles in lis
 | --- | --- | --- | --- |
 | Mathematics and computing | `#2f4bd8`, `#8ea2ff` | `#1d2f96`, `#b9c5ff` | Prime numbers on a spiral |
 | Physical world | `#0096a6`, `#35bccb` | `#044e57`, `#9be4ec` | Orbits |
+| Engineering and technology | `#5c6b80`, `#cbd5e1` | `#36414f`, `#dde4ec` | A lattice of beams |
 | Life and health | `#8c1f72`, `#e07cc4` | `#701a5b`, `#f5b8e2` | Two strands |
 | Mind and society | `#c06a00`, `#f0a04b` | `#743600`, `#ffcf9a` | People and their ties |
+| Humanities and history | `#6b3a1f`, `#a9805f` | `#572d16`, `#e3c4ae` | Arches of an aqueduct |
 
-There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The four can be told apart by readers who do not see all colors. "Sources disagree" is bold ink with its own mark.
+There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The six were compared as readers see them who do not see all colors. "Sources disagree" is bold ink with its own mark.
 
 ### 6.3 Showing status
 
@@ -1955,7 +1973,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then three recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the six areas, three in a row on a desktop, one short line with the number of problems, then three recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
 - **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
 - **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards that holds the total. The same day they cut the line to that and a link to `/settled`, and then asked for the number of sources in it. That is the number the Sources page opens with, and it links there. What the bars show, the period that "recently" means, how we count and that this is not medical advice are on `/settled` and How it works, and medical pages carry their own caution.
 - **Recent changes** have their own page, `/changes`, with the latest 50. The home page shows three, one per problem (`topChanges` in `lib/lists.ts`). Each area with news in the last 30 days has one before any area has two. Within that, those that took a problem out of "Open" come first, then the newest. A mark on each row says how well it is checked by now, so that a proof checked by a computer and a claim in a new paper do not look alike: "Claimed, not checked" for the second, although the problem still counts as open. `/changes/{area}` has the changes of one area, and `/changes/feed/` an Atom feed for everything, each area and each whole field (`lib/feeds.ts`). Each row says who did what (`lib/change-text.ts`), such as "Jason Fang and Jason Bell claimed a counterexample in a new arXiv paper", and never whether they are right. The kind of answer is named only where the title of the paper names it. Both hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
@@ -2033,7 +2051,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **What it is not:** a share of a whole science. It moves with the lists we read, so each page says that it counts the problems on this site, and nothing ranks fields by it.
 - **Settled:** the families "Settled", "Held up" and "Did not hold up" of `lib/status-groups.ts`. Open, waiting for a check, disputed or mixed, and under review are not settled. Neither is a question that any list we read still calls open or only claimed, even with a computer-checked proof: otherwise the Riemann hypothesis would count. A problem with several main parts is settled when all of them are.
 - **Large collections:** entries that ask the same question and change only the name, such as "Is this planet real?", count in small groups of related entries. A group is one problem, and it is settled when all its entries are. The owner chose this on 2026-12-25, in place of a cap of 100 problems for each collection. The site should hold every entry, no collection should decide the number of an area, and finishing a group should show as progress.
-- **Groups:** `lib/groups.ts` says what sorts each collection, such as the family of a protein. It is something the entries had from the start and that tends to settle them together. It is never a word about how settled they are, because the percentage would then be arranged and not measured. A group has at least five entries, and smaller ones join the next wider group. Roman roads and lost ancient places have nothing to sort them by, so each still counts as at most 100 problems, in proportion to how many are settled. Which source belongs to which collection is in `lib/series.ts`, their names in `explore/series.ts`. A list whose entries ask different things, such as theorems, open questions or psychology findings, is no collection.
+- **Groups:** `lib/groups.ts` says what sorts each collection, such as the family of a protein. It is something the entries had from the start and that tends to settle them together. It is never a word about how settled they are, because the percentage would then be arranged and not measured. A group has at least five entries, and smaller ones join the next wider group. Roman roads and ancient places have nothing to sort them by, so each still counts as at most 100 problems, in proportion to how many are settled. Which source belongs to which collection is in `lib/series.ts`, their names in `explore/series.ts`. A list whose entries ask different things, such as theorems, open questions or psychology findings, is no collection.
 - **Numbers beside a ring:** the parts are percentages, because a settled count over the total would not give the percentage of the ring. The number of problems is always the real one, and links open all of them. A collection has its own ring on the page of its field, which shows the share of its entries.
 - **Asterisk:** a percentage that counts groups has one, with "How we calculate this" below its key. It opens the paragraph on How it works. The owner chose this on 2026-12-25 over plain division and over a separate count for catalog entries, because readers would have to ask what a catalog entry is.
 - **Two fields:** a problem counts in each field and area it belongs to, as in the lists.
@@ -2043,7 +2061,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Dates:** only from sources whose dates mean "settled then", listed in `DATES`, and from checks, repeats and retractions. A date of an edit does not count. What has no date counts as settled earlier, unless we saw its source change from open to settled. A first import never counts as new.
 - **Home cards:** every field of an area is a small link, with nothing folded away, over a bar that shows its settled share. The bar takes the place of the dividers that the owner asked for on 2026-12-24, and they picked it on 2026-12-25. A field with fewer than five problems has a thin line and no share. The fields stay in the order of the menu and are never sorted by share. The names are short (`SHORT_NAMES` in `lib/areas.ts`), and the full one is in the link for screen readers.
 - **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
-- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there but the note of an asterisk.
+- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there but the note of an asterisk. On the home page one note under the cards serves all of them, so that the page fits a window.
 
 #### How long an answer takes
 

@@ -53,6 +53,23 @@ describe('inline markup', () => {
     expect(inlineToText('**Is** $y^2 = x^{10} - 1$ `ok`?')).toBe('Is y² = x¹⁰ − 1 ok?');
     expect(inlineToText('$A^x + B^{2n}$')).toBe('Aˣ + B²ⁿ');
   });
+
+  it.each([
+    ['5, 11, 17, \\ldots', '5, 11, 17, …'],
+    ['1\\times2\\times\\cdots\\times n', '1×2×…× n'],
+    ['n\\sqrt{n} \\ge \\sqrt{2n+1}', 'n√n ≥ √(2n+1)'],
+    ['\\sqrt[3]{N}', '³√N'],
+    ['\\left(\\frac{1+\\sqrt{5}}{2}\\right)^L', '((1+√5)/2)^L'],
+    ['1+\\frac12+\\dots+\\frac1{n-2}', '1+1/2+…+1/(n−2)'],
+    ['22\\frac12 + \\frac{1}n', '22 1/2 + 1/n'],
+    ['n^{2/3} + x^{2n-1}', 'n^(2/3) + x²ⁿ⁻¹'],
+    ['a_0 + a_{n-1}', 'a₀ + a_(n−1)'],
+    ['30^\\circ', '30°'],
+    ['n\\log\\log n + (\\sin^2 n)', 'n log log n + (sin² n)'],
+    ['\\nosuch{x}', '\\nosuch{x}'],
+  ])('writes the formula %s without TeX', (formula, text) => {
+    expect(inlineToText(`$${formula}$`)).toBe(text);
+  });
 });
 
 describe('dates', () => {

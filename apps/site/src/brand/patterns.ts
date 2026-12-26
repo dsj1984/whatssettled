@@ -98,11 +98,64 @@ function ties(): string {
   return `<path fill="none" stroke="#000" stroke-width="1.3" d="${lines.join('')}"/>${points.map(({ x, y, r }) => circle(x, y, r)).join('')}`;
 }
 
+/** A lattice of beams, as in a bridge. */
+function lattice(): string {
+  const STEP = 50;
+  const HEIGHT = 43.3;
+  const rows = Array.from({ length: 10 }, (_, row) =>
+    Array.from({ length: 9 }, (_, i) => ({
+      x: i * STEP + (row % 2) * (STEP / 2),
+      y: 5 + row * HEIGHT,
+    })),
+  );
+  const lines = rows.flatMap((row, r) =>
+    row.flatMap(({ x, y }, i) => {
+      const next = i < row.length - 1 ? `M${n(x)} ${n(y)}h${STEP}` : '';
+      const below =
+        r < rows.length - 1
+          ? `M${n(x)} ${n(y)}l${STEP / 2} ${HEIGHT}M${n(x)} ${n(y)}l${-STEP / 2} ${HEIGHT}`
+          : '';
+      return [next, below];
+    }),
+  );
+  const joints = rows.flatMap((row, r) =>
+    row.map(({ x, y }, i) => circle(x, y, (r * 3 + i) % 4 === 0 ? 7 : 3.4)),
+  );
+  return `<path fill="none" stroke="#000" stroke-width="1.6" d="${lines.join('')}"/>${joints.join('')}`;
+}
+
+/** Tiers of arches, as in an aqueduct. */
+function arches(): string {
+  const tiers = [
+    { y: 130, width: 50, count: 8 },
+    { y: 270, width: 66.7, count: 6 },
+    { y: 400, width: 100, count: 4 },
+  ];
+  const lines = tiers.map(({ y, width, count }) => {
+    const bottom = y;
+    return Array.from({ length: count }, (_, i) =>
+      [6, 13, 20]
+        .map((inset) => {
+          const r = width / 2 - inset;
+          const x = i * width + inset;
+          return r > 2
+            ? `M${n(x)} ${bottom}V${n(bottom - 60 - (width - 50) * 0.4)}a${n(r)} ${n(r)} 0 0 1 ${n(2 * r)} 0V${bottom}`
+            : '';
+        })
+        .join(''),
+    ).join('');
+  });
+  const floors = tiers.map(({ y }) => `M0 ${y}h${SIZE}M0 ${y + 7}h${SIZE}`).join('');
+  return `<path fill="none" stroke="#000" stroke-width="1.8" d="${lines.join('')}${floors}"/>`;
+}
+
 const DRAWINGS: Record<AreaSlug, () => string> = {
   math: spiral,
   physical: orbits,
+  engineering: lattice,
   life: strands,
   society: ties,
+  humanities: arches,
 };
 
 /** The files in src/styles/patterns/, by name. */

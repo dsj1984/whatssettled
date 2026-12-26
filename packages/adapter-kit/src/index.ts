@@ -19,6 +19,7 @@ export * from './papers.ts';
 export * from './periods.ts';
 export * from './planets.ts';
 export * from './question-papers.ts';
+export * from './ratings.ts';
 export * from './record.ts';
 export * from './refs.ts';
 export * from './reviews.ts';

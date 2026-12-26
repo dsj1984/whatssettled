@@ -25,9 +25,9 @@ for the health of a source on `/sources`, which the owner asked for. They speak 
 checks and never of a problem. Each has a shape of its own (disc, triangle, square) and its
 name in words beside it. `LEVEL_OF` in `lib/source-health.ts` says which is which.
 
-Color means the area of science, and nothing else. The logo alone has all four. `data-area` on an element gives it
+Color means the area of science, and nothing else. The logo has four of the six. `data-area` on an element gives it
 `--area` for fills and `--area-ink` for text. Always put the name of the field or area
-beside it. Never color a status, and never use these four for the series of a chart
+beside it. Never color a status, and never use these for the series of a chart
 that is not about areas. `apps/site/src/lib/areas.ts` says which field is in which
 area, and a test fails for a new field without one. The drawings come from
 `apps/site/src/brand/patterns.ts`, through the same `icons` command as the logo.
@@ -56,7 +56,7 @@ loads only the files that its formulas need. A sign that none has comes from the
 ## Logo
 
 Two circles, and the solid lens where they meet: two sources, and the part on which
-they agree. The circles carry the colors of the four areas. The name beside it is in
+they agree. The circles carry the colors of four areas. The name beside it is in
 Figtree Bold.
 
 - `apps/site/src/brand/mark.ts` holds the drawing. Everything else comes from it:
@@ -67,7 +67,7 @@ Figtree Bold.
   the site.
 - In color on a plain ground. On a ground with a color of its own, `drawPlainMark`
   draws it in one color. Do not turn, outline or animate it.
-- This is the one place where the four colors appear together and name no area.
+- This is the one place where several of the colors appear together and name no area.
 - It never stands for a status, and no status icon has two circles.
 - The 404 page shows it with one circle missing.
 - Link preview pictures name the problem and what it asks, and never its status.

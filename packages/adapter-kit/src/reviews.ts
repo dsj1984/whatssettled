@@ -14,7 +14,7 @@ const resultSchema = z.strictObject({
   /** Where the page stands, for a source whose reviews are about more than one subject. */
   subfield: z
     .string()
-    .regex(/^\d{4}$/)
+    .regex(/^(?:\d{4}|own:[a-z-]+)$/)
     .optional(),
   /** How the audit's rules read the finding. */
   result: z.enum(['confirmed', 'mixed', 'not_replicated', 'stated_open']),

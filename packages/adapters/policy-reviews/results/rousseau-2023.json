@@ -1,0 +1,35 @@
+{
+  "doi": "10.1002/cl2.1370",
+  "published": "2023-12-11",
+  "title": "Does chief executive compensation predict financial performance or inaccurate financial reporting in listed companies",
+  "authors": "Rousseau et al. (2023)",
+  "results": {
+    "bonuses": {
+      "title": "Do bonuses for chief executives raise a company’s return on its assets?",
+      "topic": "Executive pay",
+      "subfield": "1408",
+      "result": "confirmed",
+      "word": "small positive effect",
+      "finding": "Bonuses, the most commonly studied incentive, had a small positive effect on next year's accounting performance metric Return on Assets",
+      "effect": "+0.046",
+      "studies": 7
+    },
+    "options": {
+      "title": "Do stock options for chief executives raise a company’s profits or share price?",
+      "topic": "Executive pay",
+      "subfield": "1408",
+      "result": "not_replicated",
+      "word": "no predictive effect",
+      "finding": "indicating no predictive effect for Stock Options on either accounting or market-related performance"
+    },
+    "restatement": {
+      "title": "Do pay incentives for chief executives lead to false financial reports?",
+      "topic": "Executive pay",
+      "subfield": "1402",
+      "result": "not_replicated",
+      "word": "does not support a direct relationship",
+      "finding": "current evidence does not support a direct relationship between CEO financial incentives and Restatement",
+      "studies": 3
+    }
+  }
+}

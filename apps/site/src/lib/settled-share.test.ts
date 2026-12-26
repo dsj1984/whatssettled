@@ -93,7 +93,7 @@ it('counts a group of a collection as one problem, and says how many problems th
   const large = at('physical', withPlanets(400));
   expect(large.total).toBe(without.total + 1);
   expect(large.settled).toBe(without.settled + 1);
-  expect(large.problems).toBe(`${without.total + 400} problems`);
+  expect(large.problems).toBe(`${Number.parseInt(without.problems, 10) + 400} problems`);
 });
 
 it('calls a group settled only when all its entries are', () => {

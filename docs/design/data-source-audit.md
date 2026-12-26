@@ -570,9 +570,42 @@ The owner asked for education on the same day, once it had a field of its own.
 
 **Not usable:** the [Teaching and Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit) of the Education Endowment Foundation turns away programs.
 
-## Sources from the third review: mathematics and computing
+### Society and humanities, from the third review of 2026-12-26
 
-A third outside review came on 2026-12-26. Its part on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.
+A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| [CrimeSolutions](https://crimesolutions.ojp.gov) of the US National Institute of Justice ([public domain](https://www.justice.gov/legalpolicies)) | `crime-solutions` | 1,093 ratings of programs and practices against crime. Copied once | The site says that it is no longer updated. "Promising" often rests on one study, so it is a candidate. Two programs without a rating are left out, and so are practices that it rates twice for the same outcome |
+| [Pathways to Work Evidence Clearinghouse](https://pathwaystowork.acf.gov) of the US Department of Health and Human Services (work of the US government) | `job-programs` | 379 ratings of what programs do for work, pay and benefits. Copied once from the download of October 2026 | "Supported" can rest on one study, so it is a candidate. The 644 ratings of "insufficient evidence" have no page |
+| [Title IV-E Prevention Services Clearinghouse](https://preventionservices.acf.hhs.gov) of the same department (work of the US government) | `family-programs` | 122 ratings of programs for families whose children might be taken into care. Copied once | "Supported" and "promising" are candidates. Of the programs that do not meet its criteria, only those are here whose studies count and found no good effect. The other 98 have no study that counts |
+| [Youth Endowment Fund Toolkit](https://youthendowmentfund.org.uk/toolkit/) (no license stated, so facts and links only) | `youth-violence` | 44 ways to keep young people from violence, each with its effect and the quality of the evidence | Only evidence of quality 4 or 5 is confirmed. With quality 1 the Toolkit has "very low confidence", so the question is open |
+| 37 more reviews under CC BY of the Campbell Collaboration, through Europe PMC | `policy-reviews` | 49 questions on homelessness, poverty, crime, extremism, schools and companies. Copied once | Each quotes the words that decide it |
+| [Bible Geocoding Data](https://github.com/openbibleinfo/Bible-Geocoding-Data) of OpenBible.info (CC BY 4.0) | `bible-places` | About 930 places named in the Bible, with what atlases and dictionaries propose | It speaks of high confidence from a total of 500 votes, and we ask the same of its figure for today. Regions and cities that nobody looks for have no page, nor have names that are most likely no place |
+| Open data of [the Met](https://github.com/metmuseum/openaccess) and the [National Gallery of Art](https://github.com/NationalGalleryOfArt/opendata) (CC0) | `museum-paintings` | 337 paintings that a museum gives to a painter with doubt, or no longer gives to them. Copied once | "Attributed to" is open, and "formerly attributed to" is answered with no. Many paintings from Asia have no title in the file, and those are left out |
+
+The page on [The Polish Rider](https://whatssettled.com/p/P65290-did-rembrandt-paint-the-polish-rider) now says what the Frick Collection writes, and links the Rembrandt Database.
+
+**Already covered:** Grambank's test of rules of grammar comes through `grammar-universals`, and Pleiades, PeriodO and Itiner-e have adapters.
+
+**Not usable:**
+
+- **College of Policing toolkit.** The site turns away programs. CrimeSolutions covers the same ground.
+- **Centre for Homelessness Impact.** Its terms forbid copying. Reviews of the Campbell Collaboration take its place.
+- **Education Endowment Foundation, J-PAL, 3ie.** As in the second review: closed to programs, or not free to reuse.
+- **PhilPapers Survey.** It needs permission.
+- **CLEAR of the US Department of Labor.** It rates studies, and not whether a program works.
+- **What Works Centre for Local Economic Growth.** Its copyright notice forbids reproduction.
+- **Bach Digital.** It answers programs with an error. The **Josquin Research Project** is for noncommercial use only.
+- **Rembrandt Database.** Its documents are for noncommercial use, and it makes no attributions of its own. We link to it.
+- **Replication Wiki** of the University of Göttingen. `robots.txt` closes the whole site.
+- **World Atlas of Language Structures.** It could not be reached.
+
+### Mathematics and computing, from the third review of 2026-12-26
+
+The part of the same review on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.
 
 **Added:**
 

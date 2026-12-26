@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/cl2.1173",
+  "published": "2021-05-24",
+  "title": "Public sector reforms and their impact on the level of corruption",
+  "authors": "Mugellini et al. (2021)",
+  "results": {
+    "corruption": {
+      "title": "Do reforms such as audits and fines reduce corruption among officials?",
+      "topic": "Corruption",
+      "subfield": "3320",
+      "result": "confirmed",
+      "word": "decrease the level of corruption",
+      "finding": "the identified interventions decrease the level of corruption",
+      "studies": 29,
+      "spread": 92
+    }
+  }
+}

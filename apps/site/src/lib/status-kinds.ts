@@ -63,7 +63,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   open: {
     mark: 'none',
     note: 'We know of no live claim of a full answer. Some lists only say that it was open when they were written',
-    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'C10', 'I6'],
+    rules: ['H11', 'H15', 'H12', 'H14', 'H17', 'H13', 'E25', 'E32', 'C10', 'I6'],
   },
   retracted: {
     mark: 'problem',
@@ -111,6 +111,42 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     mark: 'listed',
     note: 'A list that specialists keep says so, and no list says otherwise',
     rules: ['E8'],
+    finding: true,
+  },
+  'evidence-supports': {
+    mark: 'other',
+    note: 'Somebody weighed the studies together and found that they support it',
+    rules: ['E26'],
+    finding: true,
+  },
+  recommended: {
+    mark: 'other',
+    note: 'A panel weighed benefits and harms. That is advice, and not a measured result',
+    rules: ['E28'],
+    finding: true,
+  },
+  'advised-against': {
+    mark: 'problem',
+    note: 'A panel found no benefit, or more harm than benefit',
+    rules: ['E29'],
+    finding: true,
+  },
+  approved: {
+    mark: 'listed',
+    note: 'An office allows it under its own rules. That is a decision, and not a study',
+    rules: ['E30'],
+    finding: true,
+  },
+  rejected: {
+    mark: 'problem',
+    note: 'An office refused it under its own rules, which can also mean that proof was missing',
+    rules: ['E31'],
+    finding: true,
+  },
+  'some-evidence': {
+    mark: 'none',
+    note: 'A review of the studies found support for it, but not enough to be sure',
+    rules: ['E27'],
     finding: true,
   },
   candidate: {
@@ -190,8 +226,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
 /** What each family means, by its slug. Browsers get it with the catalog. */
 export const FAMILY_NOTES: Readonly<Record<string, string>> = {
   settled: 'A source we name lists it as settled, or the field has accepted it',
-  'held-up':
-    'Others checked it, or repeated it and got the same result, or lists of specialists agree',
+  'held-up': 'Others checked it, or repeated it and got the same result, or specialists agree',
   open: 'We know of no live claim of a full answer',
   waiting: 'Someone reported it, and we know of no outside check yet',
   disputed: 'Later checks or sources give different answers',

@@ -389,7 +389,7 @@ function shareOf(
   };
 }
 
-/** The four rings of the home page. A problem in two areas counts in both, as in the lists. */
+/** The rings of the home page. A problem in two areas counts in both, as in the lists. */
 export const areaShares = perIndex((index): AreaShare[] => {
   const all = allEntries(index);
   const period = periodFor(index, all);

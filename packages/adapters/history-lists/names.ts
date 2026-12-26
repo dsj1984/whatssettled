@@ -584,3 +584,21 @@ export const QUESTIONS: Readonly<Record<string, Category>> = {
     ]),
   },
 };
+
+/** What others say about a question on these lists, checked on 2026-12-26. */
+export const MORE_FACTS: Readonly<
+  Record<string, readonly { readonly name: string; readonly value: string; readonly url: string }[]>
+> = {
+  'polish-rider-author': [
+    {
+      name: 'What its museum says',
+      value: 'By Rembrandt, about 1655 (The Frick Collection)',
+      url: 'https://collections.frick.org/objects/239/the-polish-rider',
+    },
+    {
+      name: 'Studies of the painting',
+      value: 'The Rembrandt Database has photographs, reports and a list of books and papers',
+      url: 'https://rembrandtdatabase.org/in-focus/46-the-frick-collection-adds-five-paintings-to-the-rembrandt-database.html',
+    },
+  ],
+};

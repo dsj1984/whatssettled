@@ -25,10 +25,11 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-25',
   },
   attribution:
-    'The authors of 68 reviews, 45 of them in Campbell Systematic Reviews, each named on its page',
+    'The authors of 105 reviews, 82 of them in Campbell Systematic Reviews, each named on its page',
   stores: [
     'title',
     'authors',
+    'certainty',
     'doi',
     'effect',
     'finding',
@@ -36,9 +37,11 @@ export const manifest = defineManifest({
     'published',
     'result',
     'review',
+    'spread',
     'studies',
     'subfield',
     'topic',
+    'trials',
     'word',
   ],
 });

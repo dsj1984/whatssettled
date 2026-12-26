@@ -11,7 +11,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 
 | Address | Shows |
 | --- | --- |
-| `/` | Search, the four areas with their fields and how much is settled, and links to three other pages |
+| `/` | Search, the six areas with their fields and how much is settled, and links to three other pages |
 | `/search?q=` | Search results, with the filters below. Needs JavaScript; links to `/browse` without it |
 | `/p/{id}-{slug}` | One problem, all levels of detail |
 | `/browse` | Every problem, with filters |
@@ -26,7 +26,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/settled` | How much is settled: a ring for each whole field |
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/changes` | Statuses that moved because of news, newest first |
-| `/changes/{area}` | The same for one of the four areas: `math`, `physical`, `life` or `society` |
+| `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |
 | `/changes/ours` | Statuses that changed only because of our own work |
 | `/how-it-works` | Methods, marks and headline rules |

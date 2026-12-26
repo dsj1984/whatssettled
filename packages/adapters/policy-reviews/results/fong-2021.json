@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.1185",
+  "published": "2021-07-03",
+  "title": "Interventions for improving employment outcomes for persons with autism spectrum disorders: A systematic review update",
+  "authors": "Fong et al. (2021)",
+  "results": {
+    "jobs": {
+      "title": "Do job programs help people with autism find work?",
+      "topic": "Disability",
+      "subfield": "own:jobs",
+      "result": "stated_open",
+      "word": "may have positive impacts",
+      "finding": "All three studies identified in the review suggest that vocation-focused programs may have positive impacts on the employment outcomes for individuals with ASD [autism]",
+      "studies": 3
+    }
+  }
+}

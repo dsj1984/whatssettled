@@ -5,6 +5,8 @@ import {
   type Source,
   type Statement,
   statementPath,
+  VERDICT_WORDS,
+  verdictKindOf,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { perIndex } from './per-index.ts';
@@ -126,7 +128,12 @@ export const POSITION_WORDS: Record<string, string> = {
 };
 
 export function positionWord(position: Position): string {
-  return POSITION_WORDS[position.value] ?? position.value;
+  const kind = verdictKindOf(position.source_id);
+  return (
+    (kind && VERDICT_WORDS[kind][position.value]) ??
+    POSITION_WORDS[position.value] ??
+    position.value
+  );
 }
 
 /** What each source says now, with the ones that speak for themselves first. */

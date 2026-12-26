@@ -7,7 +7,6 @@ import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import { sourcesRead } from '../lib/source-health.ts';
 import Ring from './Ring.astro';
-import RingNote from './RingNote.astro';
 import RingParts from './RingParts.astro';
 
 interface Props {
@@ -45,7 +44,6 @@ const cards = Astro.props.areas.map((area) => ({
               <div class="says">
                 <p><a class="ring-all" href={share.href}><span class="vh">{percentSettled(share)}% settled, </span>{share.problems}</a></p>
                 <RingParts share={share} />
-                <RingNote share={share} />
               </div>
             </>
           )}
@@ -69,5 +67,6 @@ const cards = Astro.props.areas.map((area) => ({
   </ul>
   <p class="areas-note">
     Browse <a class="total" href="/browse">all {count(total)} problems</a> from <a href="/sources">{count(sourcesRead(siteIndex()))} sources</a> or see <a href="/settled">how many are settled</a> in each field.
+    {shares.some((share) => share.isAdjusted) && <span class="star-note">* <a href="/how-it-works#percentages">How we calculate this</a></span>}
   </p>
 </section>

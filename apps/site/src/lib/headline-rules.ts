@@ -232,6 +232,27 @@ export const LISTED_HEADLINE_TABLE = [
     when: 'The discovery earned a prize. That honors the work, and does not say that the answer is final',
   },
   {
+    rule: 'E26',
+    say: 'Supported by the evidence, according to (source).',
+    when: 'A review weighed the studies together and says yes',
+  },
+  {
+    rule: 'E28',
+    say: 'Recommended by (source).',
+    when: 'A panel of experts weighed benefits and harms and advises it',
+  },
+  {
+    rule: 'E29',
+    say: 'Advised against by (source).',
+    when: 'The same, and the panel advises against it',
+  },
+  {
+    rule: 'E30',
+    say: 'Approved by (source).',
+    when: 'An office allows it. That is a decision, and not a study',
+  },
+  { rule: 'E31', say: 'Rejected by (source).', when: 'An office refused it' },
+  {
     rule: 'E8',
     say: 'Listed as confirmed by (source).',
     when: 'A list says so, and no list says otherwise',
@@ -254,9 +275,19 @@ export const LISTED_HEADLINE_TABLE = [
     when: 'A group of experts rates how sure it is',
   },
   {
+    rule: 'E27',
+    say: 'Some evidence supports it, according to (source). That is not enough to be sure.',
+    when: 'A review weighed the studies and found them too few or too weak for a clear yes',
+  },
+  {
     rule: 'E12',
     say: 'Listed as a candidate by (source). Not confirmed yet.',
     when: 'No list has confirmed it',
+  },
+  {
+    rule: 'E32',
+    say: 'Too little evidence to say, according to (source).',
+    when: 'A review or a panel looked, and the studies do not allow an answer',
   },
   {
     rule: 'E25',

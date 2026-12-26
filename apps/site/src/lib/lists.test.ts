@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { STATUS_WORDS } from '../explore/files.ts';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
 import { areaOf } from './areas.ts';
 import { ALL_HEADLINES } from './headline-rules.ts';
@@ -40,8 +41,8 @@ describe('browse groups', () => {
     const rules = ALL_HEADLINES.map((r) => r.rule);
     expect(STATUS_GROUPS.flatMap((g) => kindOf(g).rules).sort()).toEqual([...rules].sort());
     expect(Object.keys(STATUS_KINDS)).toEqual(STATUS_GROUPS.map(({ slug }) => slug));
-    // The catalog keeps them as the bits of a 32-bit number.
-    expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32);
+    // The catalog keeps them as the bits of 32-bit numbers.
+    expect(STATUS_GROUPS.length).toBeLessThanOrEqual(32 * STATUS_WORDS);
   });
 
   it('put every status in exactly one family', () => {

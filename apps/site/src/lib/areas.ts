@@ -1,6 +1,6 @@
 import { AREA_NAMES, type AreaSlug } from './area-names.ts';
 
-// Readers know four kinds of science before they know our field names. An area has a
+// Readers know six kinds of knowledge before they know our field names. An area has a
 // color and a drawing, so that a page shows at a glance where it belongs.
 
 export interface Area {
@@ -25,18 +25,12 @@ export const AREAS: readonly Area[] = [
   {
     slug: 'physical',
     name: AREA_NAMES.physical,
-    fields: [
-      'physics',
-      'astronomy',
-      'chemistry',
-      'materials',
-      'earth-science',
-      'climate',
-      'environment',
-      'energy',
-      'engineering',
-      'chemical-engineering',
-    ],
+    fields: ['physics', 'astronomy', 'chemistry', 'earth-science', 'climate', 'environment'],
+  },
+  {
+    slug: 'engineering',
+    name: AREA_NAMES.engineering,
+    fields: ['engineering', 'energy', 'materials', 'chemical-engineering'],
   },
   {
     slug: 'life',
@@ -59,13 +53,14 @@ export const AREAS: readonly Area[] = [
       'social-sciences',
       'education',
       'law-and-politics',
-      'linguistics',
-      'history',
-      'archaeology',
-      'arts-and-humanities',
-      'business',
       'economics',
+      'business',
     ],
+  },
+  {
+    slug: 'humanities',
+    name: AREA_NAMES.humanities,
+    fields: ['history', 'archaeology', 'arts', 'arts-and-humanities', 'linguistics'],
   },
 ];
 
@@ -87,6 +82,7 @@ export const SHORT_NAMES: Readonly<Record<string, string>> = {
   'social-sciences': 'Social science',
   'law-and-politics': 'Law, politics',
   archaeology: 'Archaeology',
+  arts: 'Arts',
   'arts-and-humanities': 'Philosophy',
   business: 'Business',
   economics: 'Economics',
