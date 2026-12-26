@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.cub.2020.07.046",
+  "published": "2020-08-13",
+  "title": "Pre-extinction Demographic Stability and Genomic Signatures of Adaptation in the Woolly Rhinoceros",
+  "authors": "Lord et al. (2020)",
+  "results": {
+    "rhino": {
+      "title": "Did the woolly rhinoceros decline as soon as people arrived?",
+      "topic": "Ice age animals",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "remained steady for more than 13 ka following the arrival of humans",
+      "finding": "Analysis of the nuclear genome from a ∼18.5-ka-old specimen did not indicate any increased inbreeding or reduced genetic diversity, suggesting that the population size remained steady for more than 13 ka following the arrival of humans [4]."
+    }
+  }
+}

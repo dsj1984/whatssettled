@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acs.analchem.4c05403",
+  "published": "2025-04-17",
+  "title": "Interlaboratory Comparison Reveals State of the Art in Microplastic Detection and Quantification Methods",
+  "authors": "Ciornii et al. (2025)",
+  "results": {
+    "heat": {
+      "title": "Do laboratories agree when they weigh microplastics by heating them?",
+      "topic": "Microplastics",
+      "subfield": "own:measurement",
+      "result": "not_replicated",
+      "word": "ranged from 62%-117% (for PE)",
+      "finding": "The reproducibility, SR, in thermo-analytical experiments ranged from 62%-117% (for PE) and 45.9%-62% (for PET)."
+    }
+  }
+}

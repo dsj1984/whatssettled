@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.foreco.2022.120718",
+  "published": "2022-12-16",
+  "title": "A global synthesis of hydrological sensitivities to deforestation and forestation",
+  "authors": "Hou et al. (2022)",
+  "results": {
+    "planting": {
+      "title": "Does planting trees change a river's flow more than cutting them down?",
+      "topic": "Rivers",
+      "subfield": "own:rivers",
+      "result": "confirmed",
+      "word": "significantly larger than those to deforestation",
+      "finding": "The key findings are: (1) hydrological sensitivities to forestation are significantly larger than those to deforestation, with an average value of 1.24% and 0.91% change in annual streamflow following 1% forestation and deforestation, respectively; (2) annual climate dryness (defined by PET/P at the annual scale) is the primary contributor to HSf to deforestation and forestation, with a relative importance of 75.5% and 60.6%, respectively, but intra-annual synchronicity of water and energy (i.e., greater matching in the timing of maximum P and maximum PET at the monthly scale) produces a significant impact on HSf to forestation; (3) leaf area index (LAI) has a contrasting effect on HSf to deforestation (negative response) versus forestation (positive response); (4) water retention index (IR) has a negative role in HSf, demonstrating that watersheds with larger water retention capacities are less hydrologically sensitive, particularly in the forestation group; (5) contrast to our general expectation, hydrological sensitivities to forestation are significantly greater in larger watersheds; and (6) hydrological responses are more sensitive to deforestation in watersheds with pure forest types and are more sensitive to forest cover change in Lithosols-dominated watersheds."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.8922",
+  "published": "2022-06-03",
+  "title": "Meta‐analysis suggests negative, but pCO2‐specific, effects of ocean acidification on the structural and functional properties of crustacean biomaterials",
+  "authors": "Siegel et al. (2022)",
+  "results": {
+    "crabs": {
+      "title": "Does a more acid ocean weaken the shells of crabs and shrimps?",
+      "topic": "Acid in the ocean",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "also significantly decreased",
+      "finding": "Exoskeleton biomechanics, such as resistance to deformation (microhardness) and shell strength, also significantly decreased under pCO2 regimes of 500-999 µatm and 1500-1999 µatm, indicating functional exoskeletal change coincident with decreases in calcification."
+    }
+  }
+}

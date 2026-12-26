@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/srep19124",
+  "published": "2016-01-11",
+  "title": "Multi-decadal trends in global terrestrial evapotranspiration and its components",
+  "authors": "Zhang et al. (2016)",
+  "results": {
+    "evaporation": {
+      "title": "Is more water evaporating from the land than a few decades ago?",
+      "topic": "The water cycle",
+      "subfield": "2312",
+      "result": "candidate",
+      "word": "ET over land has increased significantly",
+      "finding": "During this period, ET over land has increased significantly (p < 0.01), caused by increases in Et and Ei, which are partially counteracted by Es decreasing."
+    }
+  }
+}

@@ -229,6 +229,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `engineering-reviews` | The conclusions of 99 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
 | `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |
 | `climate-answers` | 58 answers of Skeptical Science, in this repository | Copied once | Pages for old claims about the climate, positions | Root |
+| `earth-answers` | 101 answers of the US Geological Survey, NOAA and the World Meteorological Organization, in this repository | Copied once | Pages for common beliefs about earthquakes, volcanoes, the ocean and storms, and for weather records, positions | Root |
+| `earth-reviews` | The conclusions of 129 papers, in this repository | Copied once | Pages for water, oceans, weather, natural hazards, maps and fossils, positions | Root |
+| `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |

@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/bg-15-5847-2018",
+  "published": "2018-10-05",
+  "title": "Reviews and syntheses: Ocean iron fertilization experiments – past, present, and future looking to a future Korean Iron Fertilization Experiment in the Southern Ocean (KIFES) project",
+  "authors": "Yoon et al. (2018)",
+  "results": {
+    "iron": {
+      "title": "Does feeding the ocean iron send more carbon to the deep sea?",
+      "topic": "Carbon in the ocean",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "no significant change in the effectiveness of aOIF",
+      "finding": "However, except in the Southern Ocean (SO) European Iron Fertilization Experiment (EIFEX), no significant change in the effectiveness of aOIF (i.e., the amount of iron-induced carbon export flux below the winter mixed layer depth, MLD) has been detected."
+    }
+  }
+}

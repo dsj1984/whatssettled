@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/bes2.1336",
+  "published": "2017-09-29",
+  "title": "The Accuracy of Citizen Science Data: A Quantitative Review",
+  "authors": "Aceves‐Bueno et al. (2017)",
+  "results": {
+    "volunteers": {
+      "title": "Are measurements by volunteers as good as those by professionals?",
+      "topic": "Volunteer measurements",
+      "subfield": "own:measurement",
+      "result": "mixed",
+      "word": "not significantly different from professional data in 62% of the cases",
+      "finding": "For those studies reporting P values, we found that citizen science was not significantly different from professional data in 62% of the cases."
+    }
+  }
+}

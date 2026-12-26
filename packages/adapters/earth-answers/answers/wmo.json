@@ -1,0 +1,78 @@
+{
+  "by": {
+    "id": "wmo",
+    "name": "World Meteorological Organization"
+  },
+  "list": "Weather and climate extremes",
+  "url": "https://wmo.int/",
+  "topic": "Weather records",
+  "decided": null,
+  "subfield": "own:extreme-weather",
+  "answers": {
+    "freddy": {
+      "title": "Was Freddy in 2023 the longest-lasting tropical cyclone on record?",
+      "verdict": "settled",
+      "word": "the new world record for the longest tropical cyclone duration",
+      "url": "https://wmo.int/media/press-release/tropical-cyclone-freddy-longest-tropical-cyclone-record-36-days-wmo",
+      "decided": "2024"
+    },
+    "freddy-distance": {
+      "title": "Did cyclone Freddy travel farther than any other on record?",
+      "verdict": "not_found",
+      "word": "This is a close second to TC John",
+      "url": "https://wmo.int/media/press-release/tropical-cyclone-freddy-longest-tropical-cyclone-record-36-days-wmo",
+      "decided": "2024"
+    },
+    "lightning-length": {
+      "title": "Can a single lightning flash be more than 800 kilometers long?",
+      "verdict": "settled",
+      "word": "a new world record for the longest lightning flash",
+      "url": "https://wmo.int/media/press-release/wmo-certifies-megaflash-lightning-record-usa",
+      "topic": "Lightning",
+      "decided": "2025"
+    },
+    "lightning-time": {
+      "title": "Can a single lightning flash last more than 17 seconds?",
+      "verdict": "settled",
+      "word": "The greatest duration for a single lightning flash of 17.102",
+      "url": "https://wmo.int/media/press-release/wmo-certifies-megaflash-lightning-record-usa",
+      "topic": "Lightning",
+      "decided": "2025"
+    },
+    "europe": {
+      "title": "Was it 48.8 °C in Sicily in 2021, a record for mainland Europe?",
+      "verdict": "settled",
+      "word": "has officially confirmed a new record temperature",
+      "url": "https://wmo.int/media/press-release/wmo-confirms-verification-of-new-continental-european-temperature-record",
+      "decided": "2024"
+    },
+    "arctic": {
+      "title": "Did it reach 38 °C north of the Arctic Circle in 2020?",
+      "verdict": "settled",
+      "word": "has been recognized as a new Arctic temperature record",
+      "url": "https://wmo.int/media/press-release/wmo-recognizes-new-arctic-temperature-record-of-380c",
+      "decided": "2021"
+    },
+    "greenland": {
+      "title": "Was it -69.6 °C in Greenland in 1991, a record for the northern half of the world?",
+      "verdict": "settled",
+      "word": "the panel unanimously recommended acceptance of the observation as valid",
+      "url": "https://wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record",
+      "decided": "2020"
+    },
+    "antarctica": {
+      "title": "Did it reach 18.3 °C on the Antarctic mainland in 2020?",
+      "verdict": "settled",
+      "word": "has recognized a new record high temperature for the Antarctic continent of 18.3",
+      "url": "https://wmo.int/media/press-release/wmo-verifies-one-temperature-record-antarctic-continent-and-rejects-another",
+      "decided": "2021"
+    },
+    "seymour": {
+      "title": "Did it reach 20.75 °C on an Antarctic island in 2020?",
+      "verdict": "not_found",
+      "word": "it rejected an even higher temperature, of 20.75°C",
+      "url": "https://wmo.int/media/press-release/wmo-verifies-one-temperature-record-antarctic-continent-and-rejects-another",
+      "decided": "2021"
+    }
+  }
+}

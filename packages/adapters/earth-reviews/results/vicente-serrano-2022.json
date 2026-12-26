@@ -1,0 +1,24 @@
+{
+  "doi": "10.1098/rsta.2021.0285",
+  "published": "2022-10-24",
+  "title": "Global drought trends and future projections",
+  "authors": "Vicente-Serrano et al. (2022)",
+  "results": {
+    "rain": {
+      "title": "Have spells of low rainfall become worse around the world over the last century?",
+      "topic": "Droughts",
+      "subfield": "own:droughts",
+      "result": "not_replicated",
+      "word": "do not show any substantial changes at the global scale",
+      "finding": "Meteorological droughts do not show any substantial changes at the global scale in at least the last 120 years, but an increase in the severity of agricultural and ecological droughts seems to emerge as a consequence of the increase in the severity of AED."
+    },
+    "crops": {
+      "title": "Is a thirstier atmosphere making droughts worse for farms and nature?",
+      "topic": "Droughts",
+      "subfield": "own:droughts",
+      "result": "candidate",
+      "word": "seems to emerge as a consequence of the increase in the severity of AED",
+      "finding": "Meteorological droughts do not show any substantial changes at the global scale in at least the last 120 years, but an increase in the severity of agricultural and ecological droughts seems to emerge as a consequence of the increase in the severity of AED."
+    }
+  }
+}

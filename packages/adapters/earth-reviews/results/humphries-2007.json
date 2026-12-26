@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pbio.0050204",
+  "published": "2007-07-24",
+  "title": "Did Pterosaurs Feed by Skimming? Physical Modelling and Anatomical Evaluation of an Unusual Feeding Method",
+  "authors": "Humphries et al. (2007)",
+  "results": {
+    "skimming": {
+      "title": "Did flying reptiles catch fish by skimming the water with their beaks?",
+      "topic": "Flying reptiles",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "refute the hypothesis that some pterosaurs commonly used skimming",
+      "finding": "Our results refute the hypothesis that some pterosaurs commonly used skimming as a foraging method and illustrate the pitfalls involved in extrapolating from limited morphological convergence."
+    }
+  }
+}

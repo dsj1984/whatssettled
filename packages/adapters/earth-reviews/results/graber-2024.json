@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41612-024-00698-y",
+  "published": "2024-06-21",
+  "title": "The regionality and seasonality of tornado trends in the United States",
+  "authors": "Graber et al. (2024)",
+  "results": {
+    "outbreaks": {
+      "title": "Are days with many tornadoes at once becoming more common in the American Southeast?",
+      "topic": "Tornadoes",
+      "subfield": "own:extreme-weather",
+      "result": "confirmed",
+      "word": "long-term increases in days of tornado outbreaks have occurred",
+      "finding": "In contrast, long-term increases in days of tornado outbreaks have occurred over this period, particularly within the Southeast U.S. and during warm- as well as cool-season months."
+    },
+    "plains": {
+      "title": "Are summer days with tornadoes becoming rarer in the southern Great Plains?",
+      "topic": "Tornadoes",
+      "subfield": "own:extreme-weather",
+      "result": "confirmed",
+      "word": "long-term decreases in tornado days from 1960 to 2022 have occurred",
+      "finding": "We have temporally and geospatially disaggregated annual tornado reports in the United States and revealed that significant, long-term decreases in tornado days from 1960 to 2022 have occurred over the months of June through August, primarily within the Southern Great Plains."
+    }
+  }
+}

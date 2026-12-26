@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/geosciences2040221",
+  "published": "2012-09-28",
+  "title": "Ocean Acidification and the End-Permian Mass Extinction: To What Extent does Evidence Support Hypothesis?",
+  "authors": "Kershaw et al. (2012)",
+  "results": {
+    "cause": {
+      "title": "Did a more acid ocean help cause the greatest extinction of all?",
+      "topic": "Mass extinctions",
+      "subfield": "own:ancient-life",
+      "result": "stated_open",
+      "word": "is therefore inconclusive",
+      "finding": "Sedimentary evidence that the extinction was partly due to ocean acidification is therefore inconclusive; (2) Fossils of marine animals potentially affected by ocean acidification are imperfect records of past conditions; selective extinction of hypercalcifying organisms is uncertain evidence for acidification; (3) The current high rates of acidification may not reflect past rates, which cannot be measured directly, and whose temporal resolution decreases in older rocks."
+    }
+  }
+}

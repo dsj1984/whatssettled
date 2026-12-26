@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.watres.2026.125970",
+  "published": "2026-04-20",
+  "title": "Effect of separation distance between on-site sanitation systems and groundwater sources on faecal contamination: A systematic review and meta-analysis",
+  "authors": "Putri et al. (2026)",
+  "results": {
+    "latrines": {
+      "title": "Is well water cleaner when toilets are farther away?",
+      "topic": "Groundwater",
+      "subfield": "own:groundwater",
+      "result": "confirmed",
+      "word": "greater horizontal distance is associated with lower FIB contamination",
+      "finding": "Meta-analyses consistently found greater horizontal distance is associated with lower FIB contamination."
+    }
+  }
+}

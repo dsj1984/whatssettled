@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-020-61136-6",
+  "published": "2020-03-10",
+  "title": "The Global Flood Protection Benefits of Mangroves",
+  "authors": "Menéndez et al. (2020)",
+  "results": {
+    "mangroves": {
+      "title": "Do mangrove forests protect people from coastal floods?",
+      "topic": "Coastal floods",
+      "subfield": "own:floods",
+      "result": "confirmed",
+      "word": "flood protection benefits exceeding $US 65 billion per year",
+      "finding": "We couple spatially-explicit 2-D hydrodynamic analyses with economic models, and find that mangroves provide flood protection benefits exceeding $US 65 billion per year."
+    }
+  }
+}

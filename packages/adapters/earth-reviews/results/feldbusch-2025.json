@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.envint.2025.109746",
+  "published": "2025-08-23",
+  "title": "Assessing the effectiveness of the heat health warning system in preventing mortality in 15 German cities: A difference-in-differences approach",
+  "authors": "Feldbusch et al. (2025)",
+  "results": {
+    "heat": {
+      "title": "Do heat alerts save lives in German cities?",
+      "topic": "Heat waves",
+      "subfield": "own:disaster-prevention",
+      "result": "confirmed",
+      "word": "a significant but small protective effect of heat alerts",
+      "finding": "However, when controlling for the meta-variables recreational area per person, total population, and population density, we found a significant but small protective effect of heat alerts across all cities studied (RR = 0.85, 95 %CI:0.75 to0.97)."
+    }
+  }
+}

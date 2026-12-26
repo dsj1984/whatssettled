@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-017-09269-z",
+  "published": "2017-08-31",
+  "title": "The Value of Coastal Wetlands for Flood Damage Reduction in the Northeastern USA",
+  "authors": "Narayan et al. (2017)",
+  "results": {
+    "marshes": {
+      "title": "Do salt marshes lower the cost of floods?",
+      "topic": "Coastal floods",
+      "subfield": "own:floods",
+      "result": "confirmed",
+      "word": "16% average reduction in annual flood losses",
+      "finding": "The local study combines these models with a database of synthetic storms in Ocean County and estimates a 16% average reduction in annual flood losses by salt marshes with higher reductions at lower elevations."
+    }
+  }
+}
