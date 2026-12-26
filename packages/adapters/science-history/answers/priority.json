@@ -1,0 +1,436 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Scientific priority disputes",
+  "url": "https://en.wikipedia.org/wiki/List_of_scientific_priority_disputes",
+  "topic": "Who was first",
+  "decided": null,
+  "subfield": "1207",
+  "answers": {
+    "sunspots": {
+      "title": "Who first saw sunspots with a telescope?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Sunspot",
+      "details": {
+        "The answer": "Thomas Harriot drew them in 1610, before Galileo and Scheiner, who argued about it."
+      }
+    },
+    "neptune": {
+      "title": "Did John Couch Adams find Neptune together with Le Verrier?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+      "details": {
+        "What is known": "Le Verrier’s sums led to the planet in 1846. How much credit Adams should have is disputed."
+      }
+    },
+    "haumea": {
+      "title": "Who discovered the dwarf planet Haumea?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Controversy_over_the_discovery_of_Haumea",
+      "details": {
+        "What is known": "A Spanish and a US team both claim it, and the official list names nobody."
+      }
+    },
+    "geoheliocentric": {
+      "title": "Did Ursus steal Tycho Brahe’s model of the planets?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Tychonic_system",
+      "details": {
+        "What is known": "Tycho said so. Several people came near the same idea then."
+      }
+    },
+    "lymphatic": {
+      "title": "Who discovered the lymphatic system?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Lymphatic_system",
+      "details": {
+        "What is known": "Olof Rudbeck and Thomas Bartholin both published in the 1650s."
+      }
+    },
+    "blood-transfusion": {
+      "title": "Who gave a human the first blood transfusion?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Blood_transfusion",
+      "details": {
+        "The answer": "Jean-Baptiste Denys, in Paris in June 1667. Richard Lower followed in London in November."
+      }
+    },
+    "evolution-darwin-wallace": {
+      "title": "Did Darwin take the idea of natural selection from Wallace?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Publication_of_Darwin's_theory",
+      "details": {
+        "The answer": "No. His notes and drafts show it years before Wallace’s letter of 1858."
+      }
+    },
+    "patrick-matthew": {
+      "title": "Did Patrick Matthew publish natural selection before Darwin?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Matthew",
+      "details": {
+        "The answer": "Yes, in a book on ship timber of 1831. Darwin said so himself. Few people had noticed."
+      }
+    },
+    "malaria-mosquito": {
+      "title": "Who showed how mosquitoes carry human malaria?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Ross",
+      "details": {
+        "The answer": "Ronald Ross showed it for birds in 1898, and Giovanni Battista Grassi for people soon after."
+      }
+    },
+    "photo-51": {
+      "title": "Did Watson and Crick use Rosalind Franklin’s data without telling her?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Photo_51",
+      "details": {
+        "The answer": "Yes. They saw her results through colleagues, and did not say so clearly in 1953."
+      }
+    },
+    "franklin-credit": {
+      "title": "How near was Rosalind Franklin to the structure of DNA?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+      "details": {
+        "What is known": "Her notes show that she had most of it. Historians weigh them in different ways."
+      }
+    },
+    "opiate-receptor": {
+      "title": "Did Candace Pert deserve a share of the prize for the opiate receptor?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Candace_Pert",
+      "details": {
+        "What is known": "The Lasker Award of 1978 went to her professor and two others."
+      }
+    },
+    "mri": {
+      "title": "Who invented magnetic resonance imaging?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Damadian",
+      "details": {
+        "What is known": "The Nobel Prize of 2003 went to Lauterbur and Mansfield. Raymond Damadian protested."
+      }
+    },
+    "hiv": {
+      "title": "Who discovered HIV?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/History_of_HIV/AIDS",
+      "details": {
+        "The answer": "The team of Luc Montagnier and Françoise Barré-Sinoussi in Paris, in 1983. Robert Gallo’s team showed that it causes AIDS."
+      }
+    },
+    "oxygen": {
+      "title": "Who discovered oxygen?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Oxygen",
+      "details": {
+        "What is known": "Scheele made it first, Priestley published first, and Lavoisier understood what it was."
+      }
+    },
+    "periodic-table": {
+      "title": "Why does Mendeleev have the credit for the periodic table, and not Meyer?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+      "details": {
+        "The answer": "He published first, and predicted elements that were then found."
+      }
+    },
+    "transfermium": {
+      "title": "Who may name elements 104 to 109?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Transfermium_Wars",
+      "details": {
+        "The answer": "The chemists’ union settled the names in 1997, after more than thirty years."
+      }
+    },
+    "cubic-equation": {
+      "title": "Who first solved the cubic equation?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Cubic_equation",
+      "details": {
+        "The answer": "Scipione del Ferro did, before Tartaglia and Cardano, and kept it secret."
+      }
+    },
+    "lhopital": {
+      "title": "Did l’Hôpital find the rule that has his name?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/L'Hôpital's_rule",
+      "details": {
+        "The answer": "No. Johann Bernoulli did, and was paid for it. Letters show it."
+      }
+    },
+    "calculus": {
+      "title": "Did Leibniz copy calculus from Newton?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Leibniz–Newton_calculus_controversy",
+      "details": {
+        "The answer": "No. Historians agree that each found it on his own."
+      }
+    },
+    "prime-number-theorem": {
+      "title": "Who found the elementary proof of the prime number theorem?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Atle_Selberg",
+      "details": {
+        "What is known": "Selberg and Erdős both had a part in 1949, and fell out over it."
+      }
+    },
+    "poincare-perelman": {
+      "title": "Who proved the Poincaré conjecture?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Grigori_Perelman",
+      "details": {
+        "The answer": "Grigori Perelman did. Others who filled in details said so in the end."
+      }
+    },
+    "inverse-square": {
+      "title": "Did Newton take the law of gravity from Hooke?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Hooke–Newton_inverse_square_law_controversy",
+      "details": {
+        "The answer": "No. Hooke had the idea of the inverse square, and Newton proved what it means."
+      }
+    },
+    "bernoulli-principle": {
+      "title": "Did Johann Bernoulli steal from his son Daniel?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Johann_Bernoulli",
+      "details": {
+        "The answer": "Yes, in part. He dated his book on water back to before his son’s."
+      }
+    },
+    "least-action": {
+      "title": "Did Leibniz know the principle of least action before Maupertuis?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Stationary-action_principle",
+      "details": {
+        "What is known": "The letter that was to prove it in 1751 has never been found."
+      }
+    },
+    "joule-mayer": {
+      "title": "Who first found how much work makes how much heat?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat",
+      "details": {
+        "What is known": "Mayer published in 1842, and Joule measured it better from 1843."
+      }
+    },
+    "hughes-radio": {
+      "title": "Did David Hughes detect radio waves before Hertz?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/David_Edward_Hughes",
+      "details": {
+        "What is known": "He did in 1879 what may have been that. Experts told him that it was something else."
+      }
+    },
+    "relativity-poincare": {
+      "title": "Did Poincaré find special relativity before Einstein?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Relativity_priority_dispute",
+      "details": {
+        "What is known": "He had much of the mathematics. Most historians give the theory to Einstein."
+      }
+    },
+    "general-relativity-hilbert": {
+      "title": "Did Hilbert find the equations of general relativity before Einstein?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/General_relativity_priority_dispute",
+      "details": {
+        "The answer": "No. Printer’s proofs found in 1997 show that his first version was not yet the final one."
+      }
+    },
+    "chandrasekhar-limit": {
+      "title": "Did Chandrasekhar first find the limit for white dwarfs?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+      "details": {
+        "The answer": "Not alone. Wilhelm Anderson and Edmund Stoner had published a limit before him."
+      }
+    },
+    "balance-spring": {
+      "title": "Who invented the balance spring of the watch?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Balance_spring",
+      "details": {
+        "What is known": "Huygens had one built in 1675. Hooke said that he had it first."
+      }
+    },
+    "telephone-bell-gray": {
+      "title": "Did Alexander Graham Bell steal the telephone from Elisha Gray?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy",
+      "details": {
+        "What is known": "Both went to the patent office on the same day in 1876."
+      }
+    },
+    "telephone-meucci": {
+      "title": "Did Antonio Meucci invent the telephone before Bell?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Meucci",
+      "details": {
+        "What is known": "He filed a notice in 1871. How well his device worked is disputed."
+      }
+    },
+    "light-bulb": {
+      "title": "Did Edison invent the light bulb?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+      "details": {
+        "The answer": "No. More than twenty people had one before. His was the first that was practical to sell."
+      }
+    },
+    "first-flight": {
+      "title": "Did the Wright brothers fly first?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight",
+      "details": {
+        "The answer": "Yes, most historians say, in 1903. Theirs was the first that was powered and controlled."
+      }
+    },
+    "whitehead-flight": {
+      "title": "Did Gustave Whitehead fly before the Wright brothers?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Whitehead",
+      "details": {
+        "The answer": "No, historians of flight say. There is no photograph, and he never repeated it."
+      }
+    },
+    "pearse-flight": {
+      "title": "Did Richard Pearse of New Zealand fly before the Wright brothers?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Richard_Pearse",
+      "details": {
+        "What is known": "He made hops around 1903. The dates and the control are not sure."
+      }
+    },
+    "radio": {
+      "title": "Who invented radio?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Invention_of_radio",
+      "details": {
+        "What is known": "Marconi made it work over long distances, with ideas of Tesla, Lodge, Bose and Popov."
+      }
+    },
+    "television": {
+      "title": "Who invented electronic television?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth",
+      "details": {
+        "The answer": "Philo Farnsworth, by a US decision of 1934 against Vladimir Zworykin. Others also had a part."
+      }
+    },
+    "integrated-circuit": {
+      "title": "Who invented the integrated circuit?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit",
+      "details": {
+        "The answer": "Jack Kilby and Robert Noyce, each on his own, in 1958 and 1959."
+      }
+    },
+    "laser-gould": {
+      "title": "Did Gordon Gould have a right to patents on the laser?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Gordon_Gould",
+      "details": {
+        "The answer": "Yes. He won them in 1977 and later, after a fight of nearly thirty years."
+      }
+    },
+    "peary-pole": {
+      "title": "Did Robert Peary reach the North Pole in 1909?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Robert_Peary",
+      "details": {
+        "What is known": "His records are thin, and most experts think that he stopped short."
+      }
+    },
+    "cook-pole": {
+      "title": "Did Frederick Cook reach the North Pole in 1908?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Frederick_Cook",
+      "details": {
+        "The answer": "No, nearly all historians say."
+      }
+    },
+    "cook-mckinley": {
+      "title": "Did Frederick Cook climb Denali in 1906?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Frederick_Cook",
+      "details": {
+        "The answer": "No. The photograph of the summit was taken on a small peak miles away."
+      }
+    },
+    "byrd-pole": {
+      "title": "Did Richard Byrd fly over the North Pole in 1926?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Richard_E._Byrd",
+      "details": {
+        "What is known": "His diary has erased numbers that do not fit his report."
+      }
+    },
+    "stored-program": {
+      "title": "Who had the idea of a computer that stores its program?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Stored-program_computer",
+      "details": {
+        "What is known": "John von Neumann wrote it down in 1945. Eckert and Mauchly said that it was theirs."
+      }
+    },
+    "first-film": {
+      "title": "Did Louis Le Prince make the first moving picture on film?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+      "details": {
+        "The answer": "Yes, most historians of film say. His garden scene is of 1888."
+      }
+    }
+  }
+}

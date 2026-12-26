@@ -1300,6 +1300,34 @@ A link between two things is asked as a link where the wording allows it, becaus
 
 **Still thin:** open questions on housing and international relations. Few papers on them name any.
 
+### Provenance, manuscripts and disputed history
+
+Checked 2026-12-26. An outside review found that a few large lists made up most of history and the arts. These sources ask other things, and most of them record answers as well as open questions. All were copied or written once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| Wikipedia's [list of claims for art that the Nazis looted](https://en.wikipedia.org/wiki/List_of_claims_for_restitution_for_Nazi-looted_art) and its articles on [objects that countries ask for](https://en.wikipedia.org/wiki/Art_repatriation) (facts only) | `looted-art` | CC BY-SA 4.0, so only names, years and links are stored | 171 claims and 40 disputes over objects | A return, a payment and a refusal all settle a claim. Rows that give no result are left out. Court cases that moved in 2025 and 2026 were checked in the news, and two that still change every few months are left out |
+| [Spoliation Advisory Panel](https://www.gov.uk/government/groups/spoliation-advisory-panel) of the UK | `spoliation-panel` | Open Government Licence | 21 claims against British museums | The answer is the advice of the panel, from the summary of each report |
+| [RISM](https://rism.info), the international catalog of musical sources, its [monthly export](https://rism.digital/exports/) | `music-manuscripts` | CC BY 3.0 | 468 manuscripts whose composer is wrong, with the right one, and 173 whose composer is doubtful | Only 22 well-known composers. rism.online turns programs away, so it is linked and never read. Bach and others set the same words more than once, so each question names the manuscript and not the work |
+| Wikipedia's lists of common misconceptions about [history](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_history) and about [arts and culture](https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture), with the part on words (facts only) | `history-myths` | CC BY-SA 4.0, facts only | 165 old beliefs and what historians say | The questions and the answers are in our words |
+| Wikipedia's articles on unidentified people, unexplained deaths, lost ships and planes and the origins of peoples (facts only) | `historical-mysteries` | The same | 129 questions, 48 of them answered | Ordinary crimes of recent decades are left out. A mystery that `open-questions` or `history-lists` has gets no second page |
+| Wikipedia's articles on verses that modern Bibles leave out, letters and books under a famous name, disputed documents and plays once given to Shakespeare (facts only) | `doubtful-texts` | The same | 131 questions, 86 of them answered | "Most scholars" counts as an answer only where the article says that nearly all of the field agrees, or names the reason |
+| Wikipedia's [list of priority disputes](https://en.wikipedia.org/wiki/List_of_scientific_priority_disputes) and its articles on hoaxes in science (facts only) | `science-history` | The same | 79 questions, 48 of them answered | A priority dispute is settled when documents show who was first |
+
+**Looked at and not used:**
+
+- **[Explaining Human Culture](https://hraf.yale.edu/ehc/)**, tested ideas about human societies. The best source for anthropology, but for teaching only.
+- **France's list of recovered art (Rose Valland, MNR).** It is not among the open data of the ministry of culture.
+- **Open Restitution Africa.** Its files are non-commercial.
+- **The Dutch Restitutions Committee and the Lost Plays Database.** Both turn automated readers away.
+- **Regesta Imperii**, on real and forged charters of the Middle Ages. Its robots.txt closes it to us.
+- **The Database of Religious History.** CC BY, but its robots.txt closes the interface that holds the answers.
+- **Medieval Manuscripts in Dutch Collections.** CC0, but only 13 of 11,749 entries have a doubtful author.
+- **The Epigraphic Database Falsae**, on forged Latin inscriptions. It did not answer.
+- **Missing aircraft.** One long list of the same question, like the missing ships.
+
+**Still without a source:** conservation, museums, ethics and settled questions of philosophy.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.

@@ -1,0 +1,262 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Verses left out of modern translations",
+  "url": "https://en.wikipedia.org/wiki/List_of_New_Testament_verses_not_included_in_modern_English_translations",
+  "topic": "Text of the New Testament",
+  "decided": null,
+  "subfield": "own:manuscripts",
+  "answers": {
+    "matthew-17-21": {
+      "title": "Does Matthew 17:21, on prayer and fasting, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it, and it seems to come from Mark 9:29."
+      }
+    },
+    "matthew-18-11": {
+      "title": "Does Matthew 18:11, on saving what was lost, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it, and it seems to come from Luke 19:10."
+      }
+    },
+    "matthew-23-14": {
+      "title": "Does Matthew 23:14, on widows’ houses, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it, and it seems to come from Mark or Luke."
+      }
+    },
+    "mark-7-16": {
+      "title": "Does Mark 7:16, on ears to hear, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No, most editors say. The oldest manuscripts do not have it."
+      }
+    },
+    "mark-9-44-46": {
+      "title": "Do Mark 9:44 and 9:46, on the worm that does not die, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. They repeat verse 48, and the oldest manuscripts do not have them."
+      }
+    },
+    "mark-11-26": {
+      "title": "Does Mark 11:26, on forgiving, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it, and it seems to come from Matthew 6:15."
+      }
+    },
+    "mark-15-28": {
+      "title": "Does Mark 15:28, on being counted with criminals, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it, and it seems to come from Luke 22:37."
+      }
+    },
+    "luke-17-36": {
+      "title": "Does Luke 17:36, on two men in a field, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. Few Greek manuscripts have it, and it seems to come from Matthew 24:40."
+      }
+    },
+    "john-5-3-4": {
+      "title": "Does John 5:4, on the angel who stirs the water, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it."
+      }
+    },
+    "acts-8-37": {
+      "title": "Does Acts 8:37, on believing before baptism, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it."
+      }
+    },
+    "acts-15-34": {
+      "title": "Does Acts 15:34, on Silas staying behind, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it."
+      }
+    },
+    "acts-24-6-8": {
+      "title": "Does the passage on Lysias in Acts 24:6–8 belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No, most editors say. The oldest manuscripts do not have it."
+      }
+    },
+    "acts-28-29": {
+      "title": "Does Acts 28:29, on the dispute among Paul’s visitors, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it."
+      }
+    },
+    "romans-16-24": {
+      "title": "Does Romans 16:24, a blessing, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it there."
+      }
+    },
+    "comma-johanneum": {
+      "title": "Does the sentence on the Trinity in 1 John 5:7 belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Johannine_Comma",
+      "details": {
+        "The answer": "No. No Greek manuscript before the 14th century has it in its text."
+      }
+    },
+    "matthew-20-16": {
+      "title": "Did Jesus say “many be called, but few chosen” in Matthew 20:16?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "Not there. The oldest manuscripts have the words only in Matthew 22:14."
+      }
+    },
+    "mark-6-11": {
+      "title": "Does the sentence on Sodom and Gomorrah belong in Mark 6:11?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. It seems to come from Matthew 10:15."
+      }
+    },
+    "luke-4-8": {
+      "title": "Does “Get thee behind me, Satan” belong in Luke 4:8?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it there."
+      }
+    },
+    "luke-9-55-56": {
+      "title": "Does “the Son of man is not come to destroy men’s lives” belong in Luke 9:56?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No, most editors say. The oldest manuscripts have a shorter text."
+      }
+    },
+    "luke-23-17": {
+      "title": "Does Luke 23:17, on releasing a prisoner at the feast, belong in the Bible’s text?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No, most editors say. It is missing from some of the oldest manuscripts."
+      }
+    },
+    "acts-9-5-6": {
+      "title": "Does “it is hard for thee to kick against the pricks” belong in Acts 9:5?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. No Greek manuscript has it there. It comes from Acts 26:14."
+      }
+    },
+    "acts-23-9": {
+      "title": "Does “let us not fight against God” belong in Acts 23:9?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "No. The oldest manuscripts do not have it. It comes from Acts 5:39."
+      }
+    },
+    "mark-16-ending": {
+      "title": "Did the Gospel of Mark first end with verses 9 to 20?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mark_16",
+      "details": {
+        "The answer": "No, nearly all scholars say. The two oldest whole manuscripts end at verse 8."
+      }
+    },
+    "mark-16-lost-ending": {
+      "title": "Did Mark mean to end the gospel at 16:8?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Mark_16",
+      "details": {
+        "What is known": "Some think so. Others think that the last page was lost."
+      }
+    },
+    "pericope-adulterae": {
+      "title": "Did the story of the woman taken in adultery belong to the Gospel of John?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery",
+      "details": {
+        "The answer": "No, nearly all scholars say. The oldest manuscripts do not have it."
+      }
+    },
+    "pericope-origin": {
+      "title": "Where does the story of the woman taken in adultery come from?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery",
+      "details": {
+        "What is known": "It is old, and some think that it was first told in another gospel."
+      }
+    },
+    "luke-22-43": {
+      "title": "Does the sweat like drops of blood belong in Luke 22:44?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Christ's_agony_at_Gethsemane",
+      "details": {
+        "What is known": "Early manuscripts are split, and so are scholars."
+      }
+    },
+    "luke-23-34": {
+      "title": "Did Luke write “Father, forgive them”?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Sayings_of_Jesus_on_the_cross",
+      "details": {
+        "What is known": "Some of the oldest manuscripts have it, and others do not."
+      }
+    },
+    "1cor-14-34": {
+      "title": "Did Paul write that women should be silent in churches?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+      "details": {
+        "What is known": "Some scholars think that somebody else added 1 Corinthians 14:34–35."
+      }
+    },
+    "romans-doxology": {
+      "title": "Did Paul’s letter to the Romans have its last chapter from the start?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+      "details": {
+        "What is known": "Some old copies end earlier. Most scholars take the chapter for Paul’s."
+      }
+    }
+  }
+}

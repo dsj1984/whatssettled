@@ -1,0 +1,585 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "List of common misconceptions about history",
+  "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_history",
+  "topic": "History",
+  "decided": null,
+  "subfield": "own:historical-events",
+  "answers": {
+    "pyramid-slaves": {
+      "title": "Were the pyramids of Egypt built by slaves?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Finds show skilled workers, and farmers who worked there in the off-season and were paid."
+      }
+    },
+    "galley-slaves": {
+      "title": "Were ancient galleys rowed by chained slaves?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Not usually. Paid workers or soldiers rowed them, and slaves only in times of crisis."
+      }
+    },
+    "tutankhamun-curse": {
+      "title": "Is there a curse written in the tomb of Tutankhamun?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Newspapers of the 20th century made it up."
+      }
+    },
+    "minoans-thera": {
+      "title": "Did the eruption of Thera destroy the Minoan civilization?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It destroyed some towns, such as Akrotiri, but the civilization went on."
+      }
+    },
+    "greek-idiot": {
+      "title": "Did the ancient Greeks call people who stayed out of politics idiots?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The Greek word meant a private citizen, and was no insult."
+      }
+    },
+    "roman-salute": {
+      "title": "Did the ancient Romans use the Roman salute?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It was first linked with Rome in a French painting of 1784."
+      }
+    },
+    "vomitorium": {
+      "title": "Did wealthy Romans have rooms for throwing up at dinner?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. A vomitorium was a passage through which a crowd left a stadium."
+      }
+    },
+    "carthage-salt": {
+      "title": "Did the Romans sow salt over the ruins of Carthage?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Scipio Aemilianus did not do so after he defeated the city."
+      }
+    },
+    "caesar-caesarean": {
+      "title": "Was Julius Caesar born by caesarean section?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It would have killed his mother, and she was alive when he was 45."
+      }
+    },
+    "et-tu-brute": {
+      "title": "Did Julius Caesar say “Et tu, Brute?” when he was killed?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no proof of it. He may have said nothing, or a few words in Greek."
+      }
+    },
+    "soldiers-salt": {
+      "title": "Were Roman soldiers paid in salt?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No, although the word salary comes from the Latin word for salt."
+      }
+    },
+    "dark-ages": {
+      "title": "Were the Middle Ages a dark age?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Historians of today reject the name."
+      }
+    },
+    "medieval-lifespan": {
+      "title": "Did most adults in the Middle Ages die in their thirties?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The average was low because so many children died. Adults often lived much longer."
+      }
+    },
+    "canute-tide": {
+      "title": "Did King Canute think that he could stop the tide?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. In the story, he wants to show his courtiers that a king is not all-powerful."
+      }
+    },
+    "first-night": {
+      "title": "Did medieval lords have a right to the wedding night of a bride?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no evidence that it ever existed."
+      }
+    },
+    "medieval-bathing": {
+      "title": "Did people in the Middle Ages avoid baths?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They feared bad air, but they did bathe."
+      }
+    },
+    "iron-maiden": {
+      "title": "Were iron maidens used for torture in the Middle Ages?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They were put together in the 18th century from pieces found in museums."
+      }
+    },
+    "spiral-stairs": {
+      "title": "Were castle stairs built clockwise to hinder attackers?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Clockwise stairs were just as common in buildings that nobody had to defend."
+      }
+    },
+    "armor-crane": {
+      "title": "Did knights need a crane to get onto their horses?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They could move, mount and fight on foot in their armor."
+      }
+    },
+    "flat-earth": {
+      "title": "Did medieval scholars believe that the Earth is flat?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Scholars have known that it is round since about the sixth century BC."
+      }
+    },
+    "here-be-dragons": {
+      "title": "Did old maps warn that “here be dragons”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Hardly ever. The words are known from only two globes."
+      }
+    },
+    "columbus-flat-earth": {
+      "title": "Did people oppose Columbus because they thought the Earth was flat?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They thought, rightly, that Asia was much farther away than he said."
+      }
+    },
+    "columbus-first": {
+      "title": "Was Columbus the first European to reach the Americas?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Norse settlers were at L’Anse aux Meadows in Canada long before."
+      }
+    },
+    "iceland-name": {
+      "title": "Did the Norse call Iceland by that name to keep settlers away?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The sagas say that a traveler named it after the ice that he saw there."
+      }
+    },
+    "plague-doctor": {
+      "title": "Did plague doctors wear beaked masks in the Middle Ages?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The costume is of the 17th and 18th centuries, and was rare even then."
+      }
+    },
+    "viking-horns": {
+      "title": "Did Vikings wear helmets with horns?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no evidence of it."
+      }
+    },
+    "viking-skulls": {
+      "title": "Did Vikings drink from the skulls of their enemies?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The idea comes from a poem that was translated wrongly."
+      }
+    },
+    "cortes-god": {
+      "title": "Did the Aztecs take Hernán Cortés for a god?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The story comes from a writer who never went to Mexico."
+      }
+    },
+    "dutch-black": {
+      "title": "Did the Dutch of the Golden Age wear black out of modesty?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Mostly not. Black cloth was hard to dye, and it showed that its wearer was rich."
+      }
+    },
+    "taj-mahal-hands": {
+      "title": "Did Shah Jahan cut off the hands of the builders of the Taj Mahal?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No."
+      }
+    },
+    "newton-apple": {
+      "title": "Did an apple fall on Newton’s head?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1207",
+      "details": {
+        "The answer": "Almost certainly not. He said only that he saw one fall while he was thinking."
+      }
+    },
+    "eat-cake": {
+      "title": "Did Marie Antoinette say “Let them eat cake”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Rousseau wrote the words down when she was a child."
+      }
+    },
+    "pilgrim-buckles": {
+      "title": "Did the Pilgrims wear black clothes and buckled hats?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Not usually, and their hats had no buckles."
+      }
+    },
+    "salem-burned": {
+      "title": "Were people burned at the stake in the Salem witch trials?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Nineteen were hanged, one man was crushed to death, and others died in prison."
+      }
+    },
+    "washington-teeth": {
+      "title": "Did George Washington have wooden teeth?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. His false teeth were made of ivory, metal and real teeth."
+      }
+    },
+    "washington-cherry": {
+      "title": "Did the young George Washington admit to cutting down a cherry tree?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. A biographer invented the story."
+      }
+    },
+    "independence-july-4": {
+      "title": "Was the Declaration of Independence signed on July 4, 1776?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The text was approved on that day, and signed later."
+      }
+    },
+    "franklin-turkey": {
+      "title": "Did Benjamin Franklin want the turkey to be the symbol of the United States?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. He never proposed it."
+      }
+    },
+    "german-one-vote": {
+      "title": "Did German miss becoming the language of the United States by one vote?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. There was never such a bill."
+      }
+    },
+    "ninja-black": {
+      "title": "Did ninjas dress in black?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is little evidence of it. They were mainly spies, and dressed so as not to be noticed."
+      }
+    },
+    "napoleon-short": {
+      "title": "Was Napoleon short?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. He was as tall as an average Frenchman of his time."
+      }
+    },
+    "sphinx-nose": {
+      "title": "Did Napoleon’s soldiers shoot the nose off the Sphinx?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It has been missing since the 10th century at the latest."
+      }
+    },
+    "cinco-de-mayo": {
+      "title": "Is Cinco de Mayo the independence day of Mexico?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It recalls a battle that Mexico won against France in 1862."
+      }
+    },
+    "einstein-math": {
+      "title": "Did Albert Einstein fail mathematics at school?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1207",
+      "details": {
+        "The answer": "No. He knew calculus before he was fifteen."
+      }
+    },
+    "nobel-mathematics": {
+      "title": "Is there no Nobel Prize in mathematics because of a rival in love?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1207",
+      "details": {
+        "The answer": "No. There is little evidence that Nobel even met the mathematician in the story."
+      }
+    },
+    "princip-sandwich": {
+      "title": "Was Gavrilo Princip eating a sandwich before he shot Franz Ferdinand?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no evidence of it. The story probably comes from a novel of 2001."
+      }
+    },
+    "rasputin-death": {
+      "title": "Did Rasputin survive poison and bullets before he drowned?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. An autopsy at the time found that he was shot dead."
+      }
+    },
+    "bolsheviks-tsar": {
+      "title": "Did the Bolsheviks overthrow the Tsar?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. He had given up the throne months earlier, after the February Revolution."
+      }
+    },
+    "mussolini-trains": {
+      "title": "Did Mussolini make the trains run on time?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Much of the work was done before him, and the trains were often late."
+      }
+    },
+    "polish-cavalry": {
+      "title": "Did Polish cavalry charge German tanks in 1939?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no evidence of it. The story may come from German propaganda."
+      }
+    },
+    "christian-x-star": {
+      "title": "Did the King of Denmark wear a yellow star?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Jews in Denmark were never made to wear one."
+      }
+    },
+    "kamikaze-fuel": {
+      "title": "Were kamikaze pilots sent out without the fuel to return?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. A pilot who found no target was allowed to come back."
+      }
+    },
+    "left-right-bible": {
+      "title": "Do the political terms left and right come from the Bible?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They come from France."
+      }
+    },
+    "betsy-ross": {
+      "title": "Did Betsy Ross make the first flag of the United States?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Her grandson first said so a century later."
+      }
+    },
+    "gettysburg-envelope": {
+      "title": "Did Lincoln write the Gettysburg Address on the back of an envelope?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Most of it was finished before he left Washington."
+      }
+    },
+    "emancipation-all": {
+      "title": "Did the Emancipation Proclamation free all slaves in the United States?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It applied only to the states in rebellion. The Thirteenth Amendment ended slavery in 1865."
+      }
+    },
+    "alaska-folly": {
+      "title": "Did Americans think that buying Alaska was a folly?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Mostly not. The press and the public were for it, or did not mind."
+      }
+    },
+    "cowboy-hats": {
+      "title": "Did the cowboys of the Old West wear cowboy hats?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Not at first. Bowler hats were more common."
+      }
+    },
+    "chicago-cow": {
+      "title": "Did Mrs. O’Leary’s cow start the Great Chicago Fire?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. A reporter admitted that he had made the story up."
+      }
+    },
+    "hearst-war": {
+      "title": "Did Hearst telegraph “You furnish the pictures, and I’ll furnish the war”?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "There is no evidence that he did."
+      }
+    },
+    "topsy-edison": {
+      "title": "Did Edison electrocute the elephant Topsy to win the war of the currents?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "subfield": "1207",
+      "details": {
+        "The answer": "No. He was not there, and that dispute was over about ten years earlier."
+      }
+    },
+    "ellis-island-names": {
+      "title": "Did officers at Ellis Island change the names of immigrants?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They worked from lists that were made where the ships set out."
+      }
+    },
+    "prohibition-drinking": {
+      "title": "Was it illegal to drink alcohol in the United States during Prohibition?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Making, moving and selling it was illegal."
+      }
+    },
+    "war-of-the-worlds": {
+      "title": "Did the 1938 broadcast of The War of the Worlds cause a mass panic?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Few people listened to it, and there was no wide panic."
+      }
+    },
+    "interstate-evacuation": {
+      "title": "Were the US interstates built to empty cities in a nuclear war?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "Not only for that. The main reasons were civilian."
+      }
+    },
+    "rosa-parks-seat": {
+      "title": "Did Rosa Parks sit in the seats for white people?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. She sat in the part of the bus that was open to all."
+      }
+    },
+    "ich-bin-ein-berliner": {
+      "title": "Did John F. Kennedy call himself a jelly donut in Berlin?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. His sentence is correct German for “I am a citizen of Berlin”."
+      }
+    },
+    "kitty-genovese": {
+      "title": "Did 38 neighbors watch the murder of Kitty Genovese and do nothing?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. The first reports were wrong."
+      }
+    },
+    "bra-burning": {
+      "title": "Did women burn their bras at the Miss America contest?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. They threw them into a trash can."
+      }
+    },
+    "apollo-support": {
+      "title": "Did most Americans support the Moon program in the 1960s?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. Support was at 51 percent for a few months after the landing, and lower before."
+      }
+    },
+    "jonestown-kool-aid": {
+      "title": "Was Kool-Aid the drink of the Jonestown massacre?",
+      "verdict": "settled",
+      "word": "common misconceptions",
+      "details": {
+        "The answer": "No. It was a similar product, Flavor Aid."
+      }
+    }
+  }
+}

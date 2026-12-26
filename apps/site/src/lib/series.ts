@@ -84,6 +84,9 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   psplib: 'projects',
   qaplib: 'layouts',
   'scheduling-theory': 'schedule-rules',
+  'music-manuscripts': 'music-manuscripts',
+  'looted-art': 'looted-art',
+  'spoliation-panel': 'looted-art',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

@@ -1,0 +1,369 @@
+{
+  "by": {
+    "id": "wikipedia",
+    "name": "Wikipedia"
+  },
+  "list": "Disputes over the return of cultural objects",
+  "url": "https://en.wikipedia.org/wiki/Art_repatriation",
+  "topic": "Disputed heritage",
+  "decided": null,
+  "subfield": "own:provenance",
+  "answers": {
+    "parthenon-marbles": {
+      "title": "Should the Parthenon marbles in London go back to Greece?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Elgin_Marbles",
+      "details": {
+        "What is known": "Greece asks for them. The British Museum says that it owns them, and that a law stops it from giving them away."
+      }
+    },
+    "rosetta-stone": {
+      "title": "Should the Rosetta Stone go back to Egypt?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+      "details": {
+        "What is known": "Egyptian archaeologists ask for it. The British Museum keeps it."
+      }
+    },
+    "nefertiti-bust": {
+      "title": "Should the bust of Nefertiti go back to Egypt?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Nefertiti_Bust",
+      "details": {
+        "What is known": "Egypt has asked for it since the 1920s. Berlin says that it was exported legally."
+      }
+    },
+    "dendera-zodiac": {
+      "title": "Should the zodiac of Dendera go back to Egypt?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Dendera_zodiac",
+      "details": {
+        "What is known": "It was cut out of the temple in the 1820s and is in the Louvre."
+      }
+    },
+    "koh-i-noor": {
+      "title": "Should the Koh-i-Noor diamond go back to India?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Koh-i-Noor",
+      "details": {
+        "What is known": "India, Pakistan, Iran and Afghanistan have asked for it. The United Kingdom says that it was given legally by treaty."
+      }
+    },
+    "benin-bronzes-london": {
+      "title": "Should the Benin Bronzes in the British Museum go back to Nigeria?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+      "details": {
+        "What is known": "Germany and several museums have handed theirs over. The British Museum has not."
+      }
+    },
+    "benin-bronzes-germany": {
+      "title": "Should the Benin Bronzes in German museums go back to Nigeria?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Benin_Bronzes",
+      "details": {
+        "The answer": "Yes. Germany signed over its Benin Bronzes to Nigeria in 2022. Some stay on loan."
+      }
+    },
+    "hoa-hakananaia": {
+      "title": "Should the statue Hoa Hakananai’a go back to Easter Island?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Hoa_Hakananai'a",
+      "details": {
+        "What is known": "The islanders ask for it. The British Museum keeps it."
+      }
+    },
+    "priams-treasure": {
+      "title": "Who should have Priam’s Treasure?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Priam's_Treasure",
+      "details": {
+        "What is known": "It is in Moscow, which took it from Berlin in 1945. Germany, Turkey and Russia have all claimed it."
+      }
+    },
+    "quimbaya-treasure": {
+      "title": "Should the Quimbaya treasure go back to Colombia?",
+      "verdict": "open",
+      "word": "disputed",
+      "details": {
+        "What is known": "Colombia gave it to the queen of Spain in 1893, and has asked for it back."
+      }
+    },
+    "moctezuma-headdress": {
+      "title": "Should the feather headdress of Moctezuma go back to Mexico?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Moctezuma's_headdress",
+      "details": {
+        "What is known": "It is in Vienna. Specialists think that it is too fragile to travel."
+      }
+    },
+    "victorious-youth": {
+      "title": "Should the bronze “Victorious Youth” go back to Italy?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Victorious_Youth",
+      "details": {
+        "What is known": "Italian courts ordered its return, and the European Court of Human Rights upheld that in 2024. The Getty Museum keeps it."
+      }
+    },
+    "pergamon-altar": {
+      "title": "Should the Pergamon Altar go back to Turkey?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+      "details": {
+        "What is known": "Turkey has asked for it. Berlin says that it was exported with permission."
+      }
+    },
+    "maqdala-treasures": {
+      "title": "Should the treasures of Maqdala in British collections go back to Ethiopia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Maqdala",
+      "details": {
+        "What is known": "British troops took them in 1868. A few have gone back."
+      }
+    },
+    "sultanganj-buddha": {
+      "title": "Should the Sultanganj Buddha go back to India?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Sultanganj_Buddha",
+      "details": {
+        "What is known": "It has been in Birmingham since the 1860s."
+      }
+    },
+    "bangwa-queen": {
+      "title": "Should the Bangwa Queen go back to Cameroon?",
+      "verdict": "open",
+      "word": "disputed",
+      "details": {
+        "What is known": "The Bangwa ask for it. It was sold to a foundation in Paris."
+      }
+    },
+    "ishtar-gate": {
+      "title": "Should the Ishtar Gate in Berlin go back to Iraq?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Ishtar_Gate",
+      "details": {
+        "What is known": "Iraq has asked for it since 2002."
+      }
+    },
+    "gweagal-shield": {
+      "title": "Should the Gweagal shield go back to Australia?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Gweagal_shield",
+      "details": {
+        "What is known": "The Gweagal people ask for it. The British Museum doubts that it is the shield taken in 1770."
+      }
+    },
+    "cullinan-diamonds": {
+      "title": "Should the Cullinan diamonds go back to South Africa?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Cullinan_Diamond",
+      "details": {
+        "What is known": "The largest stones are in the British crown jewels."
+      }
+    },
+    "codex-borbonicus": {
+      "title": "Should the Codex Borbonicus go back to Mexico?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Codex_Borbonicus",
+      "details": {
+        "What is known": "It is in the library of the French National Assembly."
+      }
+    },
+    "codex-sinaiticus": {
+      "title": "Was the Codex Sinaiticus taken from its monastery rightly?",
+      "verdict": "open",
+      "word": "disputed",
+      "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+      "details": {
+        "What is known": "Tischendorf took it to Russia in the 19th century. The monastery and historians disagree about what was agreed."
+      }
+    },
+    "obelisk-axum": {
+      "title": "Should the Obelisk of Axum go back to Ethiopia?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
+      "details": {
+        "The answer": "Yes. Italy returned it in 2005, and it was put up again in 2008."
+      }
+    },
+    "stone-of-scone": {
+      "title": "Should the Stone of Scone go back to Scotland?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Stone_of_Scone",
+      "details": {
+        "The answer": "Yes. It was moved from Westminster Abbey to Scotland in 1996, and is lent for coronations."
+      }
+    },
+    "euphronios-krater": {
+      "title": "Should the Euphronios Krater go back to Italy?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Euphronios_Krater",
+      "details": {
+        "The answer": "Yes. The Metropolitan Museum agreed in 2006, and it went back in 2008."
+      }
+    },
+    "lydian-hoard": {
+      "title": "Should the Lydian Hoard go back to Turkey?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Lydian_Hoard",
+      "details": {
+        "The answer": "Yes. The Metropolitan Museum returned it in 1993, after six years in court."
+      }
+    },
+    "machu-picchu-yale": {
+      "title": "Should the finds from Machu Picchu at Yale go back to Peru?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "details": {
+        "The answer": "Yes. Yale and Peru agreed in 2010, and they went back by 2012."
+      }
+    },
+    "morgantina-goddess": {
+      "title": "Should the goddess of Morgantina go back to Sicily?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "Yes. The Getty Museum returned it in 2011."
+      }
+    },
+    "crown-of-saint-stephen": {
+      "title": "Should the Holy Crown go back from the United States to Hungary?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Holy_Crown_of_Hungary",
+      "details": {
+        "The answer": "Yes. The United States returned it in 1978."
+      }
+    },
+    "icelandic-manuscripts": {
+      "title": "Should the Icelandic manuscripts in Denmark go back to Iceland?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Flateyjarbók",
+      "details": {
+        "The answer": "Yes, in part. Denmark returned many of them from 1971 to 1997, and kept others."
+      }
+    },
+    "djidji-ayokwe": {
+      "title": "Should the talking drum Djidji Ayôkwé go back to Ivory Coast?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Djidji_Ayôkwé",
+      "details": {
+        "The answer": "Yes. France passed a law for its return in 2025."
+      }
+    },
+    "abomey-treasures": {
+      "title": "Should the royal treasures of Abomey go back to Benin?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+      "details": {
+        "The answer": "Yes. France returned 26 of them in 2021."
+      }
+    },
+    "sarah-baartman": {
+      "title": "Should the remains of Sarah Baartman go back to South Africa?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Baartman",
+      "details": {
+        "The answer": "Yes. France returned them in 2002, and she was buried there."
+      }
+    },
+    "el-negro": {
+      "title": "Should “El Negro” of Banyoles go back to Africa?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Negro_of_Banyoles",
+      "details": {
+        "The answer": "Yes. He was buried in Botswana in 2000."
+      }
+    },
+    "kennewick-man": {
+      "title": "Should Kennewick Man be given to Native American tribes?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Kennewick_Man",
+      "details": {
+        "The answer": "Yes. DNA showed the relation in 2015, and he was buried by the tribes in 2017."
+      }
+    },
+    "gilgamesh-tablet": {
+      "title": "Should the Gilgamesh Dream Tablet go back to Iraq?",
+      "verdict": "settled",
+      "word": "answered",
+      "details": {
+        "The answer": "Yes. The United States returned it in 2021."
+      }
+    },
+    "sevso-treasure": {
+      "title": "Who should have the Seuso Treasure?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Seuso_Treasure",
+      "details": {
+        "The answer": "Hungary bought it back, in 2014 and 2017. Courts had turned down its earlier claim."
+      }
+    },
+    "scythian-gold": {
+      "title": "Should the Crimean gold lent to Amsterdam go to Ukraine or to Crimea?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Scythian_gold",
+      "details": {
+        "The answer": "To Ukraine. The highest Dutch court decided so in 2023."
+      }
+    },
+    "guelph-treasure": {
+      "title": "Should the Guelph Treasure go to the heirs of the dealers who sold it in 1935?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Welfenschatz",
+      "details": {
+        "The answer": "No. A German panel said in 2014 that the sale was not forced, and US courts dismissed the case."
+      }
+    },
+    "mona-lisa-theft": {
+      "title": "Who stole the Mona Lisa in 1911?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+      "details": {
+        "The answer": "Vincenzo Peruggia, who had worked in the Louvre. He was caught in 1913."
+      }
+    },
+    "horses-saint-mark": {
+      "title": "Should the Horses of Saint Mark go back from Paris to Venice?",
+      "verdict": "settled",
+      "word": "answered",
+      "url": "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark",
+      "details": {
+        "The answer": "Yes. They were returned in 1815, after Napoleon’s defeat."
+      }
+    }
+  }
+}

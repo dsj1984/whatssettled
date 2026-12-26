@@ -1,3 +1,4 @@
+import { placeOfCode } from '@whatssettled/core';
 import { z } from 'zod';
 import { defineAdapter } from './define.ts';
 import type { SourceManifest } from './manifest.ts';
@@ -65,16 +66,31 @@ const VERDICTS = {
   settled: 'solved_unspecified',
 } as const;
 
+function tierOf(subfield: string): 'empirical' | 'interpretive' {
+  const tier = placeOfCode(subfield)?.tier;
+  if (tier === 'empirical' || tier === 'interpretive') return tier;
+  throw new Error(`${subfield} is no subject of tests or judgment`);
+}
+
 const listOf = (item: RawItem) => listSchema.parse(JSON.parse(item.body));
 
 export interface AnswerSource extends Pick<Adapter, 'guards' | 'parserVersion'> {
   readonly manifest: SourceManifest;
   /** What the keys of its pages start with. */
   readonly keyPrefix: string;
+  /** What an answer rests on. Without it, tests. Most fields that study the past judge texts and art. */
+  readonly tier?: 'empirical' | 'by subject';
+  /** False for a list that many people edit, which does not speak for one organization. */
+  readonly speaks?: boolean;
 }
 
 /** An adapter for answers copied into this repository, one file for each list. */
-export function defineAnswerLists({ keyPrefix, ...source }: AnswerSource) {
+export function defineAnswerLists({
+  keyPrefix,
+  tier = 'empirical',
+  speaks = true,
+  ...source
+}: AnswerSource) {
   return defineAdapter({
     ...source,
 
@@ -104,13 +120,13 @@ export function defineAnswerLists({ keyPrefix, ...source }: AnswerSource) {
         label: 'The question',
         question: null,
         subfield: answer.subfield,
-        tier: 'empirical',
+        tier: tier === 'empirical' ? tier : tierOf(answer.subfield),
         value: readStatus(VERDICTS, answer.verdict),
         word,
         url: record.url,
         article: record.url,
         on: decided,
-        saidBy: { id: agency_id, name: agency, kind: 'organization' },
+        ...(speaks ? { saidBy: { id: agency_id, name: agency, kind: 'organization' } } : {}),
         facts: [
           { name: 'Subject', value: answer.topic },
           ...(entry ? [{ name: 'Entry', value: entry }] : []),
