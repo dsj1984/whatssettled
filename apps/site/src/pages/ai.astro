@@ -27,6 +27,7 @@ const saysOf = new Map(CHECKERS.map(({ word, says }) => [word, says]));
 const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No date'))];
 ---
 <Page
+  section="settled"
   title="How AI is speeding up answers | What’s Settled"
   description="Questions that AI helped answer, month by month, and who checked each answer."
 >
