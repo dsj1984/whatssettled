@@ -1133,6 +1133,9 @@ body[data-area="all"] {
   .band .ask {
     margin-bottom: 0;
   }
+  .band .evidence {
+    margin-top: 0.75rem;
+  }
   .band.full .ask {
     max-width: none;
   }

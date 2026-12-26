@@ -2110,14 +2110,16 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
 - **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there.
 
-#### Is AI speeding up answers?
+#### How AI is speeding up answers
 
+- **Title:** the owner chose this wording on 2026-12-26, in place of a question. The links to it say "See how AI is speeding up answers".
 - **Purpose:** show what AI has helped answer so far, and who checked it. The owner chose this page on 2026-12-26 in place of `/waits`, which showed how long answers took and was hard to connect with the rest of the site. `/waits` leads here.
 - **Way in:** one line below the cards of the home page, and a link on `/settled`.
 - **What counts:** an answer to the whole question, in `vibemathed`, that an expert, Lean with a reader of the statement, or the keepers of that list checked. It counts only if our page shows the whole question as settled. That leaves out questions another list still has as open or claimed, such as the Riemann hypothesis, and answers to a variant or a part. The page says how many it leaves out.
 - **Unchecked claims:** counted by month in a chart of their own, because they outnumber the checked answers and a fall in checked answers can be a wait for checks. They give no page and no status.
 - **With and without AI:** the problems of Erdős are the one list that dates all its answers, so the page shows which part of them AI helped answer. The dates say when the database marked a problem, not when it was solved.
-- **What it does not say:** that AI makes a field faster. No record shows what people would have found without it. There is no forecast, because the record starts in 2025 (owner's choice, 2026-12-26).
+- **Opening:** the owner's view, worded as our hypothesis (2026-12-26): AI speeds up answers and will keep doing so as it spreads and improves. The evidence so far follows, apart from it.
+- **Limits:** the page gives counts and no measured speed-up. No record shows what people would have found without AI, and the page says so beside the Erdős problems. There is no forecast, because the record starts in 2025 (owner's choice, 2026-12-26).
 - **Only mathematics:** no other source we read records the part that AI had in an answer.
 - **How long the questions had waited:** the best of the old page. The solved problems of the Kourovka Notebook and of physics stand beside it for comparison. Early drug approvals left the page, because they have nothing to do with AI. Their statuses still have lists.
 - **Counts:** these are an exception to "no solved totals", like the rings. The page never ranks AI models or labs.
