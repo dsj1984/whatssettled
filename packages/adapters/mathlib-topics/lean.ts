@@ -22,7 +22,7 @@ const TOKEN = new RegExp(
     /^[ \t]*namespace[ \t]+(?<namespace>\S+)/,
     /^[ \t]*(?:(?:public|noncomputable|meta|@\[expose\])[ \t]+)*(?<section>section|mutual)\b[^\n]*/,
     /^[ \t]*(?<end>end)\b(?![ \t]*[:=.(])[^\n]*/,
-    /^[ \t]*(?:@\[[^\]\n]*(?:\][^\]\n]*)?\][ \t]*)*(?<modifiers>(?:(?:protected|private|nonrec|noncomputable|public)[ \t]+)*)(?:theorem|lemma)\s+(?<result>(?:«[^»]*»|[^\s:({[⦃«])+)/,
+    /^[ \t]*(?:@\[[^\n]*\][ \t]*)?(?<modifiers>(?:(?:protected|private|nonrec|noncomputable|public)[ \t]+)*)(?:theorem|lemma)\s+(?<result>(?:«[^»]*»|[^\s:({[⦃«])+)/,
   ]
     .map(({ source }) => source)
     .join('|'),
