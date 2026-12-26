@@ -175,6 +175,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `busy-beaver` | The table of holdouts on the wiki of bbchallenge, one page | Once a week | Pages for busy beaver numbers, positions | Root |
 | `vista-enhancers` | The table of VISTA enhancers at the UCSC Genome Browser, one request | Once a week | Pages for stretches of DNA tested as switches for genes, positions | Root |
 | `gene-control-proteins` | One table of Jolma et al. (2026), in this repository | Copied once | Pages for human proteins that may control genes, and the DNA each one recognizes, positions | Root |
+| `medicine-questions` | The open questions of 209 medical papers, in this repository | Copied once | Pages for open questions of 40 medical specialties, positions | Root |
 | `minimal-cell` | One table of Breuer et al. (2019), in this repository | Copied once | Pages for genes of unclear function in the minimal cell, positions | Root |
 | `designed-binders` | Counts from the data of Overath et al. (2025), in this repository | Copied once | Pages for targets that a protein designed by computer has bound, positions | Root |
 | `biology-millennium` | One page, The Millennium Problems for Biology | Once a week | Pages for open challenges in biological design, positions | Root |

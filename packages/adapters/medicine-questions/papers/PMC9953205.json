@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.3390/biomedicines11020420",
+  "title": "A Century of Progress on Wilson Disease and the Enduring Challenges of Genetics, Diagnosis, and Treatment",
+  "authors": "Penning et al.",
+  "published": "2023-02-01",
+  "license": "CC-BY-4.0",
+  "word": "outstanding questions",
+  "topic": "Wilson disease",
+  "subfield": "2721",
+  "questions": {
+    "29": "Wilson disease: Can we discover additional modifier genes?",
+    "30": "Wilson disease: How can we improve monitoring the effects of copper chelation [drugs that remove copper]?",
+    "32": "How can we improve diagnostics in neurological WD [Wilson disease]?",
+    "34": "What is the role for autoimmune antibodies in WD [Wilson disease]?"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.1016/j.nbd.2021.105327",
+  "title": "Single molecule imaging of protein aggregation in Dementia: Methods, insights and prospects",
+  "authors": "Danial and Klenerman",
+  "published": "2021-03-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Alzheimer's disease",
+  "subfield": "2728",
+  "questions": {
+    "1": "What causes protein aggregation in sporadic Alzheimer's disease?",
+    "2": "What is the relationship between aggregation and disease progression [in dementia]: does aggregation cause disease, disease cause aggregation or a complex feedback loop regulates both?"
+  }
+}

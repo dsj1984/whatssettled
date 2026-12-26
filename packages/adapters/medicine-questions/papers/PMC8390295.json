@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.1055/a-1306-7590",
+  "title": "Establishing key research questions for the implementation of artificial intelligence in colonoscopy: a modified Delphi method",
+  "authors": "Ahmad et al.",
+  "published": "2021-01-13",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "AI in colonoscopy",
+  "subfield": "2715",
+  "questions": {
+    "3": "How do we reduce false-positive rates for detection systems [in colonoscopy] to avoid the user developing “alert fatigue”?",
+    "8": "How do we demonstrate that AI/CAD [artificial intelligence and computer-aided] detection systems have an impact on interval colorectal cancer [cancer found between two screenings] rates?"
+  }
+}

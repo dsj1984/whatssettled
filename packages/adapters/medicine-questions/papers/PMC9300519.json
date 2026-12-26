@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.1007/s00066-022-01925-2",
+  "title": "Radiotherapy in oligometastatic prostate cancer-a pattern of care survey among members of the German Society for Radiation Oncology (DEGRO)",
+  "authors": "Rogowski et al.",
+  "published": "2022-04-01",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Prostate cancer that has spread to a few places",
+  "subfield": "2748",
+  "questions": {
+    "5": "Does MDT [radiation or surgery aimed at each metastasis] provide an OS [overall survival] benefit in OMPC [prostate cancer with only a few metastases]?",
+    "6": "Can MDT [radiation or surgery aimed at each metastasis] defer systemic therapy without compromising OS [overall survival]?"
+  }
+}

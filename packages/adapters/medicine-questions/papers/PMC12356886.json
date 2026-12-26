@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.1038/s41420-025-02686-4",
+  "title": "Dual role mechanisms of regulated cell death in apical periodontitis: from pathogenic destruction to therapeutic potential",
+  "authors": "Cao et al.",
+  "published": "2025-08-15",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Infection at the root of a tooth",
+  "subfield": "3500",
+  "questions": {
+    "2": "Under what conditions do RCD [regulated cell death] pathways transition from protective to destructive roles in AP [apical periodontitis, an infection at the root tip] progression, and how is this balance regulated?",
+    "3": "Can therapeutic modulation of RCD [regulated cell death] crosstalk (e.g., inhibiting detrimental pathways while sparing beneficial ones) mitigate bone destruction without compromising bacterial clearance in AP [apical periodontitis, an infection at the root tip]?"
+  }
+}

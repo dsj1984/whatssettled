@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1186/s13049-021-00835-z",
+  "title": "Consensus on research priorities for Essex & Herts Air Ambulance: a Delphi study",
+  "authors": "McLachlan and Bungay",
+  "published": "2021-01-29",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Air ambulances",
+  "subfield": "2711",
+  "questions": {
+    "1": "How does a pre-hospital doctor-paramedic team affect the outcome of patients with severe head injuries?",
+    "8": "How can patients with non-compressible haemorrhage [bleeding that pressure can't stop] be identified during the emergency call?",
+    "9": "Does intubation of profoundly hypovolaemic [short of blood] (Code Red) patients in the pre-hospital setting improve outcome?"
+  }
+}

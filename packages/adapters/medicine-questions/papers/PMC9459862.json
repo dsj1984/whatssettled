@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.1259/bjro.20210060",
+  "title": "Deep learning in breast imaging",
+  "authors": "Bhowmik and Eskreis-Winkler",
+  "published": "2022-05-13",
+  "license": "CC-BY-4.0",
+  "word": "future directions",
+  "topic": "AI in breast imaging",
+  "subfield": "2741",
+  "questions": {
+    "2": "Who is liable when the AI tool misses a cancer?",
+    "3": "AI in breast imaging: How much human oversight should be required?"
+  }
+}

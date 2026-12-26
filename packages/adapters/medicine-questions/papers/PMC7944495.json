@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.1093/bjsopen/zraa025",
+  "title": "Identifying the research priorities of healthcare professionals in UK vascular surgery: modified Delphi approach",
+  "authors": "Smith et al.",
+  "published": "2021-03-01",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Surgery of the blood vessels",
+  "subfield": "2746",
+  "questions": {
+    "2": "Can we optimize wound healing in vascular patients?",
+    "3": "How can we reduce surgical-site infection in vascular surgery?",
+    "4": "What is the optimal revascularization [restoring of blood flow] strategy in diabetic patients?",
+    "5": "How can we improve outcomes in diabetic patients with foot sepsis [severe infection]?"
+  }
+}

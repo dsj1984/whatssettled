@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.3390/genes17080981",
+  "title": "BMAL1-Mediated Circadian Regulation of Oocyte Quality and IVF Outcomes",
+  "authors": "Voros et al.",
+  "published": "2026-08-21",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "The body clock and IVF",
+  "subfield": "2743",
+  "questions": {
+    "1": "Does timing oocyte retrieval or embryo transfer to the patient’s circadian/follicular clock phase improve IVF [in vitro fertilization] outcomes?",
+    "4": "Does shift-work status independently predict IVF [in vitro fertilization] outcomes, and does endometrial clock desynchronization impair implantation?"
+  }
+}
