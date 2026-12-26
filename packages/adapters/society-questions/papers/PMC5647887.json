@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/safety2040020",
+  "title": "Learning to Drive Safely: Reasonable Expectations and Future Directions for the Learner Period",
+  "authors": "Simons-Morton and Ehsani",
+  "year": "2016",
+  "published": "2016-10-19",
+  "license": "CC-BY-4.0",
+  "topic": "Learning to drive",
+  "subfield": "3311",
+  "questions": {
+    "1": "What do new drivers learn with practice that makes them safer?",
+    "2": "How much practice does a new driver need to be safe?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While it is evident that risk is greatest among those with the least experience, it is not clear what novices learn with experience that improves their safety.",
+      "word": "is not clear"
+    },
+    "2": {
+      "quote": "It is largely unknown how much practice and training is required for these advanced skills to develop to assure safe driving capabilities; nor is it known the extent to which they are learned as part of driver training, supervised practice or independent driving.",
+      "word": "is largely unknown"
+    }
+  }
+}

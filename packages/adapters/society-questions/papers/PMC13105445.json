@@ -1,0 +1,19 @@
+{
+  "doi": "10.2196/79930",
+  "title": "Dynamic Balance Control and Postural Adaptation in Human-Robot Collaborative Manipulation: Within-Subject Experimental Study",
+  "authors": "de Nobile et al.",
+  "year": "2026",
+  "published": "2026-04-23",
+  "license": "CC-BY-4.0",
+  "topic": "Working beside robots",
+  "subfield": "3307",
+  "questions": {
+    "1": "Does working beside a robot for years harm the back and the balance?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Moreover, the study focused on short-term cobot interactions, leaving open questions about the long-term effects of repeated exposure, which might influence postural stability and increase the risk of developing musculoskeletal disorders.",
+      "word": "open questions"
+    }
+  }
+}

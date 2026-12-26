@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0135225",
+  "published": "2015-08-25",
+  "title": "Workplace Bullying and Mental Health: A Meta-Analysis on Cross-Sectional and Longitudinal Data",
+  "authors": "Verkuil et al. (2015)",
+  "results": {
+    "bullying": {
+      "title": "Does bullying at work wear people down over time?",
+      "topic": "Bullying at work",
+      "subfield": "1410",
+      "result": "confirmed",
+      "word": "related to mental health complaints over time",
+      "finding": "Pooling the literature that investigated longitudinal relationships (26 effect sizes, N = 54.450) showed that workplace bullying was related to mental health complaints over time (r = 0.21, 95% CI = 0.13-0.21)"
+    }
+  }
+}

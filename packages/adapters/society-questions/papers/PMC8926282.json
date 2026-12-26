@@ -1,0 +1,24 @@
+{
+  "doi": "10.1371/journal.pone.0264330",
+  "title": "Dropping diversity of products of large US firms: Models and measures",
+  "authors": "Nambiar et al.",
+  "year": "2022",
+  "published": "2022-03-16",
+  "license": "CC-BY-4.0",
+  "topic": "What companies sell",
+  "subfield": "1403",
+  "questions": {
+    "1": "Why do large US companies sell fewer different products than they used to?",
+    "2": "Do small companies and those outside the US also narrow what they sell?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Even if we restrict our attention to large US firms, it also remains an open question how to explain the dropping diversity trend.",
+      "word": "an open question"
+    },
+    "2": {
+      "quote": "Since large US firms are an unrepresentative sample of all of the firms that contribute to the economy, so whether the dropping product diversity trend also holds for smaller firms and firms outside the US remains an open question.",
+      "word": "an open question"
+    }
+  }
+}

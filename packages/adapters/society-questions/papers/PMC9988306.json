@@ -1,0 +1,19 @@
+{
+  "doi": "10.1080/13669877.2022.2142952",
+  "title": "When information security depends on font size: how the saliency of warnings affects protection behavior",
+  "authors": "Ebert et al.",
+  "year": "2022",
+  "published": "2022-11-14",
+  "license": "CC-BY-4.0",
+  "topic": "Security warnings",
+  "subfield": "1404",
+  "questions": {
+    "1": "Does a warning in larger type make people think harder about it, or only seem more important?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Hence, it remains an open question whether these two factors act simultaneously or sequentially – and, in case of the latter, in which sequence the effects operate.",
+      "word": "an open question"
+    }
+  }
+}

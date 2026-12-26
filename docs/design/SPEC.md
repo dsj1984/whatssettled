@@ -161,13 +161,13 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
 | `humanities-questions` | The open questions of 133 papers, in this repository | Copied once | Pages for open questions of philosophy, religion, literature, music, art, museums, dates, accounting, development and geography, positions | Root |
 | `culture-answers` | What 72 papers found, in this repository | Copied once | Pages for Roman roads, wrecks, scripts, manuscripts, films, historical events, museums and conservation, positions | Root |
-| `society-questions` | The open questions of 55 papers, in this repository | Copied once | Pages for open questions on cooperation, politics, families, migration, media and cities, positions | Root |
+| `society-questions` | The open questions of 151 papers, in this repository | Copied once | Pages for open questions on learning, work, families, business, media, politics, migration and cities, positions | Root |
 | `chemistry-questions` | Open questions from 229 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
-| `society-reviews` | The conclusions of 300 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
+| `society-reviews` | The conclusions of 320 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |

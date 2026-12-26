@@ -1338,8 +1338,10 @@ Checked 2026-12-26. The review found crime and policing to be 81% of law and pol
 
 | Source | Adapter | Terms | What it gives | Trap |
 | --- | --- | --- | --- | --- |
-| 300 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 330 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
-| 55 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 55 open questions | Many papers call a question open and then answer it. Those were left out |
+| 320 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 350 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
+| 151 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 171 open questions | Many papers call a question open and then answer it. Those were left out |
+
+**Second round, 2026-12-26.** 96 papers and 20 reviews were added for subjects of mind and society that lacked open questions or settled answers. Each open question was read in its paper first. Two subjects stay short: tutoring and cultural studies have too few reviews under CC BY that answer a question a stranger would ask, and no weak ones were added to reach a number.
 
 **How `society-reviews` was made.** Claude read the summaries of about 500 reviews and chose the questions a stranger might ask. The question is in our words, and the page shows the sentence that answers it.
 

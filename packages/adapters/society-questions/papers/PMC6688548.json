@@ -1,0 +1,29 @@
+{
+  "doi": "10.5334/joc.58",
+  "title": "Working Memory and Attention – A Conceptual Analysis and Review",
+  "authors": "Oberauer",
+  "year": "2019",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Working memory",
+  "subfield": "3205",
+  "questions": {
+    "1": "Is the limit on what we can attend to the same as the limit on what we can hold in mind?",
+    "2": "Does attending to something we see push out what we hold in mind?",
+    "3": "Why do people who can hold more in mind also control their attention better?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Is the capacity limit of perceptual attention caused by the same limiting factors as the capacity limit of WM?",
+      "word": "Is the capacity limit"
+    },
+    "2": {
+      "quote": "Is the focus of attention in WM the same as the focus of perceptual attention, so that directing attention to a perceived stimulus diverts the focus from its current content in WM, and vice versa?",
+      "word": "Is the focus of"
+    },
+    "3": {
+      "quote": "What causal relation underlies the correlation between WM capacity and measures of attention control (e.g., filtering in visual WM tasks; anti-saccade performance, mind wandering)?",
+      "word": "What causal relation underlies"
+    }
+  }
+}

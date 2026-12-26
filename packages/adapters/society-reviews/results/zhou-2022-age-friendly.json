@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph192113813",
+  "published": "2022-10-24",
+  "title": "A Meta-Analysis on the Influence of Age-Friendly Environments on Older Adults’ Physical and Mental Well-Being",
+  "authors": "Zhou et al. (2022)",
+  "results": {
+    "mood": {
+      "title": "Do older people feel better in places designed with them in mind?",
+      "topic": "Growing older",
+      "subfield": "3319",
+      "result": "confirmed",
+      "word": "small but significant correlation",
+      "finding": "A random-effects model showed a small but significant correlation between [age-friendly environments] and the mental well-being of older adults (r = 0.160, 95% CI [0.084, 0.224], p < 0.001), and the correlation between [age-friendly environments] and physical well-being was also significant (r = 0.072, 95% CI [0.026, 0.118], p < 0.01)"
+    }
+  }
+}

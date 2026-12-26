@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.respol.2021.104226",
+  "title": "The fall of the innovation empire and its possible rise through open science",
+  "authors": "Gold",
+  "year": "2021",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "topic": "Open science partnerships",
+  "subfield": "1405",
+  "questions": {
+    "1": "Can research partnerships without patents repair how new medicines are invented?",
+    "2": "Who will pay for open science partnerships outside of medicine?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There remain significant unanswered questions concerning the role of OSPs in overcoming the deficits in the existing innovation system.",
+      "word": "significant unanswered questions"
+    },
+    "2": {
+      "quote": "How OSPs will attract funding in these areas remains an open question.",
+      "word": "an open question"
+    }
+  }
+}

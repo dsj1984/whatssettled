@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12984-026-02106-3",
+  "title": "Why inverse simulations overestimate optimal ankle exoskeleton assistance: the role of bi-articular coordination and joint stiffness",
+  "authors": "Luis et al.",
+  "year": "2026",
+  "published": "2026-07-21",
+  "license": "CC-BY-4.0",
+  "topic": "Suits that help to walk",
+  "subfield": "3307",
+  "questions": {
+    "1": "Do people who get used to a powered ankle brace need more help from it?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether the stiffness-effort trade-off identified here persists when gait mechanics adapt to assistance remains an open question, but existing evidence points in that direction.",
+      "word": "an open question"
+    }
+  }
+}

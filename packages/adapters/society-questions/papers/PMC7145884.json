@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s41235-020-00218-5",
+  "title": "Why does peer instruction benefit student learning?",
+  "authors": "Tullis and Goldstone",
+  "year": "2020",
+  "published": "2020-04-09",
+  "license": "CC-BY-4.0",
+  "topic": "Students teaching each other",
+  "subfield": "own:teaching-methods",
+  "questions": {
+    "1": "Do mistakes that students correct in discussion with each other stay corrected?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For example, whether errors that are corrected during peer instruction stay corrected on later retests of the material remains an open question.",
+      "word": "an open question"
+    }
+  }
+}

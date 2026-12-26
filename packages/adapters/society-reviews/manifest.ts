@@ -16,7 +16,7 @@ export const manifest = defineManifest({
   file: { dir: 'packages/adapters/society-reviews/results', extensions: ['.json'] },
   license: {
     spdx: 'CC-BY-4.0',
-    note: 'The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review',
+    note: 'The license is the one that OpenAlex and Crossref give for each review. A few are under CC BY 3.0. Each page names and links its review. Words in square brackets replace an abbreviation',
     checkedAt: '2026-12-26',
   },
   access: {
@@ -24,7 +24,7 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-26',
   },
-  attribution: 'The authors of 300 reviews, each named on its page',
+  attribution: 'The authors of 320 reviews, each named on its page',
   stores: [
     'title',
     'authors',

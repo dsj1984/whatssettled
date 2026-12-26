@@ -1,0 +1,34 @@
+{
+  "doi": "10.12688/f1000research.159551.1",
+  "title": "Research trends in mobile payment adoption: Research trends and agenda",
+  "authors": "Valencia-Arias et al.",
+  "year": "2025",
+  "published": "2025-03-31",
+  "license": "CC-BY-4.0",
+  "topic": "Paying by phone",
+  "subfield": "1404",
+  "questions": {
+    "1": "How do emotions influence whether people pay by phone?",
+    "2": "What leads small businesses to accept payments by phone?",
+    "3": "Does paying by phone make customers more loyal?",
+    "4": "How do governments adopt and use payments by phone?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How do emotional aspects influence the adoption of mobile payments?",
+      "word": "How do emotional aspects"
+    },
+    "2": {
+      "quote": "What factors influence the adoption of mobile payments in small and medium businesses?",
+      "word": "What factors influence the"
+    },
+    "3": {
+      "quote": "How does the adoption of mobile payments influence customer loyalty?",
+      "word": "How does the adoption"
+    },
+    "4": {
+      "quote": "How are mobile payments adopted and used in government?",
+      "word": "How are mobile payments"
+    }
+  }
+}
