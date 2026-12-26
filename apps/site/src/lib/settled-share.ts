@@ -401,6 +401,20 @@ export const areaShares = perIndex((index): AreaShare[] => {
     .map(({ area, entries }) => ({ area, ...shareOf(entries, period, { area }) }));
 });
 
+/** Every problem on the site once, counted as in the rings. Only good for a percentage. */
+export const overallShare = perIndex(
+  (index): Pick<SettledShare, 'settled' | 'total' | 'isAdjusted'> => {
+    const entries = allEntries(index);
+    const units = unitsOf(entries);
+    const total = weigh(units);
+    return {
+      settled: weigh(units.filter(({ isSettled }) => isSettled)),
+      total,
+      isAdjusted: total !== entries.length,
+    };
+  },
+);
+
 /** A percentage of fewer problems than this would say nothing. */
 export const LEAST_PROBLEMS = 5;
 /** More rings than this in one field would hide its list. */

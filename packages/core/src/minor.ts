@@ -78,6 +78,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'settled-debates',
   'smithsonian-volcanoes',
   'solar-cells',
+  'solid-reactions',
   'tlca',
   'tsunamis',
   'uk-research-questions',

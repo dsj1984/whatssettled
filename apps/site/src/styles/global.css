@@ -73,6 +73,13 @@
   --yellow: light-dark(#d99a00, #facc15);
   --red: light-dark(#c81e1e, #f87171);
   --shade: light-dark(rgb(16 18 24 / 24%), rgb(0 0 0 / 70%));
+  /* The six areas. */
+  --math: light-dark(#2f4bd8, #8ea2ff);
+  --physical: light-dark(#0096a6, #35bccb);
+  --engineering: light-dark(#5c6b80, #cbd5e1);
+  --life: light-dark(#8c1f72, #e07cc4);
+  --society: light-dark(#c06a00, #f0a04b);
+  --humanities: light-dark(#6b3a1f, #a9805f);
   --area: var(--ink-2);
   --area-ink: light-dark(#1d2f96, #b9c5ff);
   --link: var(--area-ink);
@@ -87,32 +94,32 @@
 /* Readers who cannot tell all colors apart can tell these apart, and the name is always beside one.
    src/social/preview.ts holds the light ink colors for link previews. */
 [data-area="math"] {
-  --area: light-dark(#2f4bd8, #8ea2ff);
+  --area: var(--math);
   --area-ink: light-dark(#1d2f96, #b9c5ff);
   --pattern: url(patterns/math.svg);
 }
 [data-area="physical"] {
-  --area: light-dark(#0096a6, #35bccb);
+  --area: var(--physical);
   --area-ink: light-dark(#044e57, #9be4ec);
   --pattern: url(patterns/physical.svg);
 }
 [data-area="engineering"] {
-  --area: light-dark(#5c6b80, #cbd5e1);
+  --area: var(--engineering);
   --area-ink: light-dark(#36414f, #dde4ec);
   --pattern: url(patterns/engineering.svg);
 }
 [data-area="life"] {
-  --area: light-dark(#8c1f72, #e07cc4);
+  --area: var(--life);
   --area-ink: light-dark(#701a5b, #f5b8e2);
   --pattern: url(patterns/life.svg);
 }
 [data-area="society"] {
-  --area: light-dark(#c06a00, #f0a04b);
+  --area: var(--society);
   --area-ink: light-dark(#743600, #ffcf9a);
   --pattern: url(patterns/society.svg);
 }
 [data-area="humanities"] {
-  --area: light-dark(#6b3a1f, #a9805f);
+  --area: var(--humanities);
   --area-ink: light-dark(#572d16, #e3c4ae);
   --pattern: url(patterns/humanities.svg);
 }
@@ -1537,7 +1544,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 73rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 66rem) * 0.18, 3.5rem);
     }
   }
   .hero {
@@ -1551,23 +1558,36 @@ body[data-area="all"] {
     letter-spacing: -0.045em;
     text-wrap: balance;
   }
-  .hero p {
-    max-width: none;
-    margin: 0.875rem auto calc(1.375rem + var(--air) * 0.5);
-    font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
-    line-height: 1.4;
-    text-wrap: balance;
-    color: var(--ink-2);
-  }
   .hero + section {
     padding-bottom: 0;
   }
+  /* The cards and the numbers fit a window. This part may start below it. */
   .hero ~ section:last-child {
-    padding-block: calc(1rem + var(--air)) var(--air);
+    margin-top: calc(clamp(2.5rem, 4vw, 3.5rem) + var(--air));
+    padding-block: 0 1.5rem;
+    border: 0;
+  }
+  .hero ~ section:last-child::before {
+    content: "";
+    display: block;
+    height: 3px;
+    margin-bottom: clamp(2rem, 3.2vw, 2.75rem);
+    border-radius: 3px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      var(--math),
+      var(--physical),
+      var(--engineering),
+      var(--life),
+      var(--society),
+      var(--humanities),
+      transparent
+    );
   }
   .hero form {
-    max-width: 42rem;
-    margin-inline: auto;
+    max-width: 46rem;
+    margin: calc(1.875rem + var(--air) * 0.5) auto 0;
   }
   /* home: an area, how much of it is settled, and its fields */
   .areas {
@@ -1674,25 +1694,65 @@ body[data-area="all"] {
       padding-top: 0.4375rem;
     }
   }
+  .figures {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 0 clamp(1rem, 5vw, 4.75rem);
+    margin: 0 0 1.75rem;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+  }
+  .figures li {
+    margin: 0;
+  }
+  .figures a {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .figures strong {
+    display: block;
+    font-size: clamp(1.5rem, 0.9rem + 3vw, 3.25rem);
+    font-weight: 750;
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+  }
+  /* Beside the number, so that the number stays above the middle of its word. */
+  .figures sup {
+    position: absolute;
+    top: auto;
+    margin: 0.12em 0 0 0.04em;
+    font-size: 0.6em;
+    font-weight: 600;
+    line-height: 1;
+    vertical-align: top;
+  }
+  .figures span {
+    font-size: clamp(0.875rem, 0.8rem + 0.3vw, 1.0625rem);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
+    text-underline-offset: 0.2em;
+    color: var(--ink-2);
+  }
+  .figures a:hover span {
+    text-decoration-color: currentColor;
+  }
   .areas-note {
     max-width: none;
-    margin: 1rem 0 0;
-    font-size: 0.9375rem;
+    margin: 1.25rem 0 0;
+    font-size: 1rem;
     text-align: center;
     text-wrap: balance;
     color: var(--ink-2);
   }
-  .star-note {
-    margin-left: 0.5rem;
-    white-space: nowrap;
-  }
-  .areas-note .total {
-    font-weight: 650;
-  }
   /* home: the latest changes, one line each where there is room */
   .news-title {
-    margin-bottom: 0.25rem;
-    font-size: 1.1875rem;
+    margin-bottom: 0.75rem;
+    font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
+    letter-spacing: -0.03em;
   }
   .news-more {
     max-width: none;
@@ -1706,7 +1766,7 @@ body[data-area="all"] {
     gap: 0 1.5rem;
     align-items: baseline;
     margin: 0;
-    padding-block: 0.375rem;
+    padding-block: 0.5625rem;
     border-top: 1px solid var(--line);
     font-size: 0.9375rem;
     line-height: 1.45;
