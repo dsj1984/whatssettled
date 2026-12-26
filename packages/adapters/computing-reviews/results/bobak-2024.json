@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2407.11996",
+  "published": "2024-06-12",
+  "title": "From Top-Right to User-Right: Perceptual Prioritization of Point-Feature Label Positions",
+  "authors": "Bobák et al. (2024)",
+  "results": {
+    "labels": {
+      "title": "Do people like the labels of a map best at the top right of a point?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "not_replicated",
+      "word": "contrary to the conventional top-right position",
+      "finding": "A key finding is that labels placed above point features are significantly preferred by users, contrary to the conventional top-right position."
+    }
+  }
+}

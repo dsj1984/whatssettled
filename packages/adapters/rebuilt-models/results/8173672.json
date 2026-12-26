@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173672",
+  "published": "2023-07-20",
+  "title": "[Re] On the Reproducibility of CartoonX",
+  "authors": "Dubbeldam et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Can a cartoon-like picture show what an image program looks at?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
+      "result": "confirmed",
+      "word": "support the claims",
+      "finding": "Our results support the claims made by the original authors."
+    }
+  }
+}

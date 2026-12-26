@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arxiv.2602.00248",
+  "published": "2026-01-30",
+  "title": "The Impact of Uncertainty Visualization on Trust in Thematic Maps",
+  "authors": "Srivastava et al. (2026)",
+  "results": {
+    "maps": {
+      "title": "Do people trust a map less when it shows how uncertain its data are?",
+      "topic": "People and machines",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "generally reduces trust",
+      "finding": "We find that uncertainty visualization generally reduces trust, with greater reductions observed as uncertainty levels increase.",
+      "participants": 161
+    }
+  }
+}

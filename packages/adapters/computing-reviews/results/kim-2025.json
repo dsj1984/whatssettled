@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2505.21733",
+  "published": "2025-05-27",
+  "title": "Scrapers selectively respect robots.txt directives: evidence from a large-scale empirical study",
+  "authors": "Kim et al. (2025)",
+  "results": {
+    "robots": {
+      "title": "Do AI search bots check whether a website wants to be read?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "not_replicated",
+      "word": "rarely check",
+      "finding": "We find that bots are less likely to comply with stricter robots.txt directives, and that certain categories of bots, including AI search crawlers, rarely check robots.txt at all."
+    }
+  }
+}

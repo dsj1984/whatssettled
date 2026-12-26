@@ -117,7 +117,7 @@ const FIELDS: Readonly<
   '17': {
     id: 'computer-science',
     name: 'Computer science',
-    tier: 'computational',
+    tier: 'empirical',
     subfields: {
       '1702': 'Artificial Intelligence',
       '1703': 'Computational Theory and Mathematics',
@@ -453,7 +453,7 @@ const FIELDS: Readonly<
 const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_id?: string }>> = {
   'artificial-intelligence': {
     name: 'Artificial intelligence',
-    tier: 'computational',
+    tier: 'empirical',
     openalex_id: 'subfields/1702',
   },
   aerospace: {
@@ -501,7 +501,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
     tier: 'empirical',
     openalex_id: 'subfields/3312',
   },
-  software: { name: 'Software engineering and verification', tier: 'computational' },
+  software: { name: 'Software engineering and verification', tier: 'empirical' },
   statistics: { name: 'Statistics and probability', tier: 'formal' },
   transportation: {
     name: 'Transportation and mobility',
@@ -597,17 +597,15 @@ const OWN_PARTS: Readonly<
   Record<string, { name: string; field: string; tier?: Tier; openalex_id?: string }>
 > = {
   theory: { name: 'Theory of computing', field: '17', tier: 'formal' },
-  games: { name: 'Games', field: '17' },
-  security: { name: 'Security and privacy', field: '17' },
-  systems: { name: 'Computer systems', field: '17' },
+  // These hold what a program computed. In the rest of the field, answers come from studies.
+  games: { name: 'Games', field: '17', tier: 'computational' },
+  security: { name: 'Security and privacy', field: '17', tier: 'computational' },
+  systems: { name: 'Computer systems', field: '17', tier: 'computational' },
   robotics: { name: 'Robotics', field: '17' },
   'software-verification': { name: 'Software verification', field: 'software', tier: 'formal' },
-  'software-studies': { name: 'Studies of software work', field: 'software', tier: 'empirical' },
-  'search-studies': { name: 'Studies of search and data', field: '17', tier: 'empirical' },
   'computational-science': {
     name: 'Simulation and computational science',
     field: '17',
-    tier: 'empirical',
   },
   'automated-reasoning': { name: 'Automated reasoning', field: '17', tier: 'formal' },
   databases: { name: 'Databases and search', field: '17' },
@@ -685,7 +683,11 @@ const OWN_PARTS: Readonly<
   'ai-abilities': { name: 'Abilities and scaling', field: 'artificial-intelligence' },
   'ai-inner-workings': { name: 'How models work inside', field: 'artificial-intelligence' },
   'ai-safety': { name: 'Safety and alignment', field: 'artificial-intelligence' },
-  'ai-tests': { name: 'Tests and scores', field: 'artificial-intelligence' },
+  'ai-tests': {
+    name: 'Tests and scores',
+    field: 'artificial-intelligence',
+    tier: 'computational',
+  },
   'ai-in-society': { name: 'AI in society', field: 'artificial-intelligence' },
   'machine-learning': { name: 'Machine learning', field: 'artificial-intelligence' },
   'ai-language': { name: 'Language and speech', field: 'artificial-intelligence' },
@@ -962,8 +964,16 @@ function ownField(id: string): Field | null {
     : null;
 }
 
+/** Subfields of OpenAlex that another covers for our readers: the same ground under two names. */
+const JOINED_SUBFIELDS: Readonly<Record<string, string>> = {
+  '1706': '1709', // Its papers here are on how people learn and work with computers.
+  '1710': '1802',
+};
+
 /** Where a subfield such as `3106` belongs, or null when OpenAlex has no such number. */
 export function placeOfSubfield(subfield: string): Place | null {
+  const joined = JOINED_SUBFIELDS[subfield];
+  if (joined !== undefined) return placeOfSubfield(joined);
   const own = OWN_ID_OF_SUBFIELD[subfield];
   if (own !== undefined) return placeOfOwnField(own);
   for (const [number, { subfields }] of Object.entries(FIELDS)) {

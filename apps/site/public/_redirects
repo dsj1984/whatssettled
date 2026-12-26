@@ -71,7 +71,10 @@
 /browse/field/agriculture-and-biology/plant-science /browse/field/plant-science 301
 /browse/field/computer-science/software-engineering /browse/field/software/software-engineering 301
 /browse/field/computer-science/software-verification /browse/field/software/software-verification 301
-/browse/field/computer-science/software-studies /browse/field/software/software-studies 301
+/browse/field/computer-science/software-studies /browse/field/software/software-engineering 301
+/browse/field/software/software-studies /browse/field/software/software-engineering 301
+/browse/field/computer-science/search-studies /browse/field/computer-science/databases 301
+/browse/field/computer-science/information-systems /browse/field/decision-sciences/information-systems-and-management 301
 /browse/field/engineering/aerospace-engineering /browse/field/aerospace 301
 /browse/field/engineering/civil-and-structural-engineering /browse/field/civil-engineering/structures 301
 /browse/field/engineering/building-and-construction /browse/field/civil-engineering/buildings 301
@@ -157,7 +160,10 @@
 /browse/field/agriculture-and-biology/plant-science/* /browse/field/plant-science 301
 /browse/field/computer-science/software-engineering/* /browse/field/software/software-engineering 301
 /browse/field/computer-science/software-verification/* /browse/field/software/software-verification 301
-/browse/field/computer-science/software-studies/* /browse/field/software/software-studies 301
+/browse/field/computer-science/software-studies/* /browse/field/software/software-engineering 301
+/browse/field/software/software-studies/* /browse/field/software/software-engineering 301
+/browse/field/computer-science/search-studies/* /browse/field/computer-science/databases 301
+/browse/field/computer-science/information-systems/* /browse/field/decision-sciences/information-systems-and-management 301
 /browse/field/engineering/aerospace-engineering/* /browse/field/aerospace 301
 /browse/field/engineering/civil-and-structural-engineering/* /browse/field/civil-engineering/structures 301
 /browse/field/engineering/building-and-construction/* /browse/field/civil-engineering/buildings 301

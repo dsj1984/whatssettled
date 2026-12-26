@@ -7,6 +7,7 @@
     "result": {
       "title": "Do choices by trial and error get better when similar options are grouped?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "confirms the advantage provided by clustering",
       "finding": "With this in mind, our reproduction confirms the advantage provided by clustering over the assumption of independent arms, as well as the newly proposed algorithms outperforming the referenced benchmarks."

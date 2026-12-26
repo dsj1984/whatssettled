@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173759",
+  "published": "2023-07-20",
+  "title": "[Re] A Replication Study of Compositional Generalization Works on Semantic Parsing",
+  "authors": "Sun, Williams and Hupkes (2023)",
+  "results": {
+    "result": {
+      "title": "Is a language program that does best on one made-up test also best on real questions?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
+      "result": "not_replicated",
+      "word": "does not maintain its high performance",
+      "finding": "Claim 1 is verified: the model with the highest performance on SCAN does not maintain its high performance on other datasets"
+    }
+  }
+}

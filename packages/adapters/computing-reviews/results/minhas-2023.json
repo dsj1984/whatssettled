@@ -7,7 +7,7 @@
     "prioritization": {
       "title": "Can a search engine’s method choose which software tests to run first?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "mixed",
       "word": "partially replicable",
       "finding": "We conclude that the study by Kwon et al. is partially replicable for small software programs and could be automated to facilitate software practitioners, given the availability of required information."

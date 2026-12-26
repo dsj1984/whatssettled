@@ -7,6 +7,7 @@
     "result": {
       "title": "Does practice without labels help a computer learn from only a few examples?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "verify the claim that SSL regularizes",
       "finding": "On the ResNet-18 architecture and a high input resolution that the paper uses throughout, our results on 6 datasets overall verify the claim that SSL regularizes few-shot learners and provides higher gains with difficult tasks."

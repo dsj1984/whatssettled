@@ -7,7 +7,7 @@
     "negation": {
       "title": "Can AI search engines handle questions with “not” as well as people?",
       "topic": "Search and data",
-      "subfield": "own:search-studies",
+      "subfield": "own:databases",
       "result": "not_replicated",
       "word": "still underperforms human performance",
       "finding": "Our findings show that a recently emerging category-listwise Large Language Model (LLM) re-rankers-outperforms other models but still underperforms human performance."

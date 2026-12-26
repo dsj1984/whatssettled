@@ -7,6 +7,7 @@
     "result": {
       "title": "Can the 3D shape of an object be read from one image, using an image generator?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "mixed",
       "word": "varying degrees of success",
       "finding": "We replicate the results of Pan et al. on a subset of the LSUN Cat, LSUN Car and CelebA datasets and observe varying degrees of success."

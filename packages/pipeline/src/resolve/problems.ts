@@ -20,7 +20,7 @@ import {
 } from './groups.ts';
 import { cleanTitle, compareStatements, distinctLabels, labelOf } from './names.ts';
 import { plainMath } from './plain-math.ts';
-import { placesOfSubject, ROOT_FIELD, subjectOf, subjectOfTag } from './subjects.ts';
+import { moreClasses, placesOfSubject, ROOT_FIELD, subjectOf, subjectOfTag } from './subjects.ts';
 
 type ProblemTables = Pick<
   Dataset,
@@ -282,7 +282,7 @@ class ProblemBuilder {
     if (/\b(?:conjecture|problem|hypothesis|theorem)\b/i.test(remark)) {
       this.#addAlias(problemId, remark, 'name');
     }
-    if (items.length > 0 || numbered) this.#setSubjects(problemId, items, numbered);
+    if (items.length > 0 || numbered) this.#setSubjects(problemId, title, items, numbered);
   }
 
   /** Old names stay, so a link or a search for one still works. */
@@ -292,14 +292,20 @@ class ProblemBuilder {
   }
 
   /** The classes of the main statements, or the tags of the numbered list if there are none. */
-  #setSubjects(problemId: string, items: readonly Item[], numbered: Entry | null): void {
+  #setSubjects(
+    problemId: string,
+    title: string,
+    items: readonly Item[],
+    numbered: Entry | null,
+  ): void {
     const mains = items.filter(({ role }) => role === 'main');
     const classes = (mains.length > 0 ? mains : items).flatMap(({ entry }) =>
       fieldList(entry, 'subjects').map(subjectOf),
     );
     const tags = numbered ? fieldList(numbered, 'tags').map(subjectOfTag) : [];
     const chosen = classes.some((subject) => subject !== null) ? classes : tags;
-    const places = chosen.flatMap((subject) => (subject ? placesOfSubject(subject) : []));
+    const named = chosen.flatMap((subject) => (subject ? placesOfSubject(subject) : []));
+    const places = [...named, ...moreClasses(named, title)];
     if (!this.#fields.has(ROOT_FIELD.id)) this.#fields.set(ROOT_FIELD.id, ROOT_FIELD);
     for (const row of places.flatMap(({ rows }) => rows)) this.#fields.set(row.id, row);
     const own = new Set(places.flatMap(({ rows }) => rows.at(-1)?.id ?? []));

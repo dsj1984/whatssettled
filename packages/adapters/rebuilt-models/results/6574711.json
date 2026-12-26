@@ -7,6 +7,7 @@
     "result": {
       "title": "Can made-up data free of bias replace real data that is biased?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "mixed",
       "word": "numerically not comparable",
       "finding": "However, while the fairness metrics generally match the original paper they are numerically not comparable in absolute or relative terms."

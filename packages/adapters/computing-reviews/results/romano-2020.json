@@ -7,7 +7,7 @@
     "tdd-feelings": {
       "title": "Do new programmers dislike writing the tests before the code?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "not_replicated",
       "word": "do not show any difference",
       "finding": "The results of the replicated experiment do not show any difference in the affective reactions of novice developers."

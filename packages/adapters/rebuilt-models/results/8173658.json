@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173658",
+  "published": "2023-07-20",
+  "title": "[Re] Exploring the Representation of Word Meanings in Context",
+  "authors": "Brivio and Çöltekin (2023)",
+  "results": {
+    "result": {
+      "title": "Do language programs tell the unrelated meanings of a word from the related ones?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
+      "result": "confirmed",
+      "word": "still corroborated",
+      "finding": "We only manage to partially reproduce the original scores. Nonetheless, the hypothesis formulated in the original paper are still corroborated."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2208.02166",
+  "published": "2022-08-03",
+  "title": "FauxThrow: Exploring the Effects of Incorrect Point of Release in Throwing Motions",
+  "authors": "Yamac and O'Sullivan (2022)",
+  "results": {
+    "throw": {
+      "title": "Do people spot a late release in an animated overarm throw more easily than an early one?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "confirmed",
+      "word": "are detected more easily",
+      "finding": "We found that errors in overarm throws with a late PoR are detected more easily than an early PoR, while the opposite is true for underarm throws."
+    }
+  }
+}

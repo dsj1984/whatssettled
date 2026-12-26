@@ -7,6 +7,7 @@
     "result": {
       "title": "Can one hire fairly from a line of candidates who must be judged one by one?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "confirmed",
       "word": "support all claims",
       "finding": "The reproduced results support all claims made in [the paper]."

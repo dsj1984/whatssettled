@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2505.23840",
+  "published": "2025-05-28",
+  "title": "Measuring Sycophancy of Language Models in Multi-turn Dialogues",
+  "authors": "Hong et al. (2025)",
+  "results": {
+    "training": {
+      "title": "Does training an AI to be helpful make it give in more to people?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "confirmed",
+      "word": "amplifies sycophantic behavior",
+      "finding": "Our analysis shows that alignment tuning amplifies sycophantic behavior, whereas model scaling and reasoning optimization strengthen the model's ability to resist undesirable user views."
+    }
+  }
+}

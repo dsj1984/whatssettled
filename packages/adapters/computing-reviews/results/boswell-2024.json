@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2402.14632",
+  "published": "2024-02-22",
+  "title": "Measuring NAT64 Usage in the Wild",
+  "authors": "Boswell et al. (2024)",
+  "results": {
+    "nat64": {
+      "title": "Are connections slower when they pass through a translator between old and new addresses?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "confirmed",
+      "word": "higher round-trip times",
+      "finding": "Using 34 dual stack probes, that have both NAT64 and native IPv4 access, to compare performance, we find that NAT64 paths are, on average, 23.13% longer, with 17.47% higher round-trip times."
+    }
+  }
+}

@@ -61,6 +61,19 @@ it.each([
     'Which salt makes a sodium-ion battery last?',
     ['electrical-engineering/energy-storage'],
   ],
+  ['2705', 'Do robots make surgery on the heart safer?', ['computer-science/robotics']],
+  ['3304', 'Does ChatGPT help students learn?', ['artificial-intelligence/ai-in-society']],
+  [
+    '3203',
+    'Does virtual reality calm a fear of heights?',
+    ['computer-science/human-computer-interaction'],
+  ],
+  [
+    '1408',
+    'Do companies with agile supply chains perform better?',
+    ['decision-sciences/management-science-and-operations-research'],
+  ],
+  ['1710', 'The role of comments in software readability', ['software/software-engineering']],
 ])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
 });
@@ -71,4 +84,7 @@ it('adds nothing where the word means something else, or the page has another ti
   // Ethics argues, and this was an experiment.
   expect(addedTo('3205', 'Emotion and moral judgment')).toEqual([]);
   expect(addedTo('1603', 'What makes a fuel cell age?')).toEqual([]);
+  expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
+  // Its pages say what a program computed, and not what a study found.
+  expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);
 });

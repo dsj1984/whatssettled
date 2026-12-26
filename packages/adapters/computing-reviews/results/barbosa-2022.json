@@ -7,7 +7,7 @@
     "cognitive": {
       "title": "Does limiting the mental load of each piece of code make it more readable?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "mixed",
       "word": "conflicting results",
       "finding": "We observed some conflicting results."

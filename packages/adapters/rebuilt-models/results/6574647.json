@@ -7,6 +7,7 @@
     "result": {
       "title": "Can altered pictures protect private photos when computers learn together?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-safety",
       "result": "confirmed",
       "word": "can defend against gradient reconstruction attacks",
       "finding": "Overall we find the original results to be reproducible; transformation policies found using Gao et al.’s method can defend against gradient reconstruction attacks, and these transformations have negligible impact on training efficiency and model accuracy."

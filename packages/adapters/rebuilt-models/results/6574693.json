@@ -7,6 +7,7 @@
     "result": {
       "title": "Does a transformer plan routes better than older learned planners?",
       "topic": "Artificial intelligence",
+      "subfield": "own:robotics",
       "result": "not_replicated",
       "word": "fails to support the paper",
       "finding": "We reproduced the accuracy for the SPT planner module to within 14.7% of reported value, which, while outperforming the baselines in select cases, fails to support the paper’s conclusion that it outperforms the baselines."

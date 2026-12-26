@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2505.22787",
+  "published": "2025-05-28",
+  "title": "Can Large Language Models Match the Conclusions of Systematic Reviews?",
+  "authors": "Polzak et al. (2025)",
+  "results": {
+    "reviews": {
+      "title": "Could the AI models of 2025 judge weak medical studies as experts do?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "lack of scientific skepticism",
+      "finding": "Instead, most models exhibit similar behavior: performance tends to degrade as token length increases, their responses show overconfidence, and, contrary to human experts, all models show a lack of scientific skepticism toward low-quality findings."
+    }
+  }
+}

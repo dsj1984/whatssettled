@@ -7,7 +7,7 @@
     "quality": {
       "title": "Do programmers get more done when the code is of better quality?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "tend to be followed by increased perceived developer productivity",
       "finding": "We find that increases in perceived code quality tend to be followed by increased perceived developer productivity, but not vice versa, providing the strongest evidence to date that code quality affects individual developer productivity."

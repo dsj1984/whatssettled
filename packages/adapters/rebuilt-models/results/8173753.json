@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173753",
+  "published": "2023-07-20",
+  "title": "[Re] On Explainability of Graph Neural Networks via Subgraph Explorations",
+  "authors": "Mahlau, Kayser and Berg (2023)",
+  "results": {
+    "result": {
+      "title": "Do parts of a network explain a program’s choice better than single links?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
+      "result": "confirmed",
+      "word": "better performance than GNNExplainer",
+      "finding": "We were able to reproduce the main claims on the MUTAG dataset, where SubgraphX has a better performance than GNNExplainer."
+    }
+  }
+}

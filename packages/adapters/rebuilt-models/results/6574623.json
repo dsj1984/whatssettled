@@ -7,6 +7,7 @@
     "result": {
       "title": "Do all sources of chance change a trained network about equally much?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "have similar effects on model variability",
       "finding": "With our tests and the obtained results, we confirm that all individual and combined sources of nondeterminism have similar effects on model variability and that instability in neural network optimization is the main reason for this phenomenon."

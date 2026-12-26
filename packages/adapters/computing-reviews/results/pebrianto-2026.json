@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2610.23941",
+  "published": "2026-10-08",
+  "title": "A Group-Aware Comparative Study of Classical Machine Learning and Deep Learning Methods for Sensor-Based Human Activity Recognition",
+  "authors": "Pebrianto (2026)",
+  "results": {
+    "activity": {
+      "title": "Does deep learning always read movement sensors better than older methods?",
+      "topic": "Sound and signals",
+      "subfield": "1711",
+      "result": "not_replicated",
+      "word": "did not consistently outperform",
+      "finding": "The results show that deep learning did not consistently outperform classical machine learning."
+    }
+  }
+}

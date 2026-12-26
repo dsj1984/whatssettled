@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2508.07197",
+  "published": "2025-08-10",
+  "title": "Mind the IP Gap: Measuring the impact of IPv6 on DNS censorship",
+  "authors": "Martiny et al. (2025)",
+  "results": {
+    "ipv6": {
+      "title": "Is the newer kind of internet address censored as thoroughly as the old one?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "not_replicated",
+      "word": "less effective than",
+      "finding": "We observe that while nearly all censors support blocking IPv6, their policies are inconsistent with and frequently less effective than their IPv4 censorship infrastructure."
+    }
+  }
+}

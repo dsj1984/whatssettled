@@ -7,6 +7,7 @@
     "result": {
       "title": "Do others get the same numbers for a fair program that may say “I don’t know”?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "mixed",
       "word": "not able to fully reproduce",
       "finding": "We were not able to fully reproduce the results of the original paper in this setting."

@@ -7,6 +7,7 @@
     "result": {
       "title": "Can people understand what an image generator shows about a program’s choices?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
       "result": "confirmed",
       "word": "providing human-interpretable explanations",
       "finding": "In addition, we verify the paper’s claim of providing human-interpretable explanations, by reproducing the two user studies outlined in the original paper."

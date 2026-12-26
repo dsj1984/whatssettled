@@ -7,6 +7,7 @@
     "result": {
       "title": "Can training make a chat program less biased about men and women?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "confirmed",
       "word": "can effectively control the amount of gender bias",
       "finding": "However, our findings and the trend similarities between our results and those obtained by Dinan et al. demonstrate that bias controlled training or combining all three bias mitigation techniques can effectively control the amount of gender bias present in the model generated responses, supporting Dinan et al.’s claims."

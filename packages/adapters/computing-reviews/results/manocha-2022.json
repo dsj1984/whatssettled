@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2206.13411",
+  "published": "2022-06-27",
+  "title": "Audio Similarity is Unreliable as a Proxy for Audio Quality",
+  "authors": "Manocha et al. (2022)",
+  "results": {
+    "quality": {
+      "title": "Do scores of how close a sound is to the original tell how good it sounds?",
+      "topic": "Sound and signals",
+      "subfield": "1711",
+      "result": "not_replicated",
+      "word": "unreliable proxy for audio quality",
+      "finding": "We conclude therefore that similarity serves as an unreliable proxy for audio quality."
+    }
+  }
+}

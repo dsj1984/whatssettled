@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a network foresee which newly found proteins bind to each other?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "partially) confirm all authors claims",
       "finding": "Even with these discrepancies we still managed to (at least partially) confirm all authors claims."

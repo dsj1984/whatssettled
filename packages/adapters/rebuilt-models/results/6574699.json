@@ -7,6 +7,7 @@
     "result": {
       "title": "Do goals and waypoints help to foresee where people walk far ahead?",
       "topic": "Artificial intelligence",
+      "subfield": "own:robotics",
       "result": "mixed",
       "word": "were quite different",
       "finding": "However, certain results such as long-term predictions on the Intersection Drone (InD) dataset were quite different; the probable reasons for which have been discussed."

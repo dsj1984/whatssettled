@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2606.08594",
+  "published": "2026-06-07",
+  "title": "How Much Capacity Does EEG Denoising Need? Ultra-Compact Networks reveal Benchmark Saturation and Metric-Utility Gap",
+  "authors": "Bindra and Panwar (2026)",
+  "results": {
+    "eeg": {
+      "title": "Does cleaning brain signals with AI always make them easier to read?",
+      "topic": "Sound and signals",
+      "subfield": "1711",
+      "result": "not_replicated",
+      "word": "significantly degraded",
+      "finding": "Downstream evaluation exposed a classifier-dependent metric-utility gap: reconstruction-optimized denoising significantly degraded CSP+LDA classification across all nine subjects and three artifact types (best denoised accuracy 0.547 vs. 0.612 noisy baseline; Bonferroni p=0.0488), persisting on naturally recorded trials (Delta=-0.047; BH-FDR q=0.0049)."
+    }
+  }
+}

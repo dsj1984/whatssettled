@@ -7,6 +7,7 @@
     "result": {
       "title": "Are the word lists that measure bias in language programs biased themselves?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "confirmed",
       "word": "seed sets often suffer from biases",
       "finding": "We reproduce most of the results supporting the original authors’ general claim: seed sets often suffer from biases that affect their performance as a baseline for bias metrics."

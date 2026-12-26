@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173713",
+  "published": "2023-07-20",
+  "title": "[Re] Reproducibility study of ``Explaining Deep Convolutional Neural Networks via Latent Visual-Semantic Filter Attention''",
+  "authors": "Buis, Dijkstra and Heijermans (2023)",
+  "results": {
+    "result": {
+      "title": "Can words describe what the single filters of an image program react to?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
+      "result": "confirmed",
+      "word": "validate all claims",
+      "finding": "Our recall scores and qualitative experiments validate all claims of the authors: the framework creates an accurate mapping between the visual and semantic space, can analyze any trained CNN regardless of original training data availability, and is able to generate novel out-of-dataset descriptions for filters."
+    }
+  }
+}

@@ -7,7 +7,7 @@
     "smells": {
       "title": "Does badly designed code change and fail more often?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "higher change- and fault-proneness",
       "finding": "The results show that smells characterized by long and/or complex code (e.g., Complex Class ) are highly diffused, and that smelly classes have a higher change- and fault-proneness than smell-free classes."

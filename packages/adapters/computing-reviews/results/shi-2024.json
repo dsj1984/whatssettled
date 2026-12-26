@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2404.10952",
+  "published": "2024-04-16",
+  "title": "Can Language Models Solve Olympiad Programming?",
+  "authors": "Shi et al. (2024)",
+  "results": {
+    "olympiad": {
+      "title": "Could GPT-4 solve the problems of a programming olympiad?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "only achieves a 8.7%",
+      "finding": "We find GPT-4 only achieves a 8.7% pass@1 accuracy with zero-shot chain-of-thought prompting, and our best inference method improves it to 20.2% using a combination of self-reflection and retrieval over episodic knowledge. However, this is far from solving the benchmark."
+    }
+  }
+}

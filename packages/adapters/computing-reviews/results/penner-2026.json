@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arxiv.2603.15796",
+  "published": "2026-03-16",
+  "title": "Perceptual Requirements for Low-Latency Head-Mounted Displays",
+  "authors": "Penner et al. (2026)",
+  "results": {
+    "latency": {
+      "title": "Do people prefer a headset with a delay of 14 milliseconds to one with 23 when they catch a ball?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "confirmed",
+      "word": "are preferred over",
+      "finding": "Across two user studies and 57 participants we find that 2 and 14.3 millisecond latencies are preferred over 23 and 29 milliseconds when attempting to catch a ball.",
+      "participants": 57
+    }
+  }
+}

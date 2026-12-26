@@ -7,7 +7,7 @@
     "anonymous": {
       "title": "Can reviewers guess who wrote a piece of code when the name is hidden?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "can frequently guess",
       "finding": "Our results suggest that during anonymous author code review, reviewers can frequently guess authors’ identities; that focus is reduced on reviewer-author power dynamics; and that the practice poses a barrier to offline, high-bandwidth conversations."

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2412.10558",
+  "published": "2024-12-13",
+  "title": "Too Big to Fool: Resisting Deception in Language Models",
+  "authors": "Samsami et al. (2024)",
+  "results": {
+    "larger": {
+      "title": "Are larger language models harder to mislead than smaller ones?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "confirmed",
+      "word": "exhibit higher resilience",
+      "finding": "Our experiments demonstrate that larger models exhibit higher resilience to deceptive prompts, showcasing an advanced ability to interpret and integrate prompt information with their internal knowledge."
+    }
+  }
+}

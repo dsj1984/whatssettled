@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2302.01368",
+  "published": "2023-02-02",
+  "title": "Towards Attention-aware Foveated Rendering",
+  "authors": "Krajancich et al. (2023)",
+  "results": {
+    "attention": {
+      "title": "Do people see less at the edge of the view when they focus on the middle?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "confirmed",
+      "word": "drops significantly",
+      "finding": "We conduct user studies to measure contrast sensitivity under different attention distributions and show that sensitivity in the periphery drops significantly when the user is required to allocate attention to the fovea."
+    }
+  }
+}

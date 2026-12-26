@@ -7,6 +7,7 @@
     "result": {
       "title": "Are human labeling mistakes harder for a computer to learn from than random ones?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "mixed",
       "word": "reproduce some of the claims",
       "finding": "We successfully reproduce some of the claims but identify some quantitative discrepancies."

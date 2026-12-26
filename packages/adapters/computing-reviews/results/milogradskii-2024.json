@@ -7,7 +7,7 @@
     "bpr": {
       "title": "Are newer recommendation systems clearly better than one from 2009?",
       "topic": "Search and data",
-      "subfield": "own:search-studies",
+      "subfield": "own:databases",
       "result": "not_replicated",
       "word": "close to state-of-the-art methods",
       "finding": "Furthermore, through extensive experiments on real-world datasets under modern evaluation settings, we demonstrate that with proper tuning of its hyperparameters, the BPR model can achieve performance levels close to state-of-the-art methods on the top-n recommendation tasks and even outperform them on specific datasets."

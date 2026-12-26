@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173763",
+  "published": "2023-07-20",
+  "title": "[Re] Pure Noise to the Rescue of Insufficient Data",
+  "authors": "Lee and Lee (2023)",
+  "results": {
+    "result": {
+      "title": "Do pictures of pure noise help a program learn rare kinds of images?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
+      "result": "confirmed",
+      "word": "improves generalization",
+      "finding": "We reproduced the main claims that (i) oversampling with pure noise improves generalization by improving the minority-class accuracy, (ii) the proposed batch normalization (BN) method outperforms baselines, (iii) and this improvement is robust across data augmentations."
+    }
+  }
+}

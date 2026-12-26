@@ -7,6 +7,7 @@
     "result": {
       "title": "Does learning from near-collisions help robots foresee where people walk?",
       "topic": "Artificial intelligence",
+      "subfield": "own:robotics",
       "result": "confirmed",
       "word": "reproduce majority of the results",
       "finding": "We were able to reproduce majority of the results claimed in the paper except the SocialLSTM and Directional-LSTM models due to lack of time, and got a maximum of 2% deviation from that of the original paper."

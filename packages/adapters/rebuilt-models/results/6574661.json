@@ -7,6 +7,7 @@
     "result": {
       "title": "Does learning causes help a program with images of a new kind, as reported?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "confirmed",
       "word": "closely match the reported results",
       "finding": "Most of our results closely match the reported results in the original paper for the RotatedMNIST, Fashion-MNIST, PACS, and Chest-Xray datasets."

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2506.21876",
+  "published": "2025-06-27",
+  "title": "Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation",
+  "authors": "Gao et al. (2025)",
+  "results": {
+    "motion": {
+      "title": "Did the image models of 2025 understand how things move?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "near-random accuracy",
+      "finding": "Through 660 experiments on 15 latest commercial and open-source VLMs, we find that these models exhibit striking limitations in basic world modeling abilities. For instance, almost all models perform at near-random accuracy when distinguishing motion trajectories."
+    }
+  }
+}

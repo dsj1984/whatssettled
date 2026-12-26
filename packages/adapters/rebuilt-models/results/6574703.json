@@ -7,6 +7,7 @@
     "result": {
       "title": "Can one program learn to count things of any kind in a photo?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "confirmed",
       "word": "outperforms the baselines",
       "finding": "However, the differences are within standard error and our results support the claim that the model outperforms the baselines."

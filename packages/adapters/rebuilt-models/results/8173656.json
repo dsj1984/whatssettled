@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173656",
+  "published": "2023-07-20",
+  "title": "[Re] Label-Free Explainability for Unsupervised Models",
+  "authors": "Langezaal et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Can one explain a program that learned without labels?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
+      "result": "confirmed",
+      "word": "hold true",
+      "finding": "We find that the three main claims of the paper hold true as we were able to successfully reproduce each corresponding experiment."
+    }
+  }
+}

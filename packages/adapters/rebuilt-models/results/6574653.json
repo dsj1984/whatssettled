@@ -7,6 +7,7 @@
     "result": {
       "title": "Can data be sorted into groups fairly without losing much quality?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "confirmed",
       "word": "three of the four claims",
       "finding": "We found that that three of the four claims made by Ziko et al. are supported, and that one claim is partially supported."

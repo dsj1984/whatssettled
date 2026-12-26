@@ -7,6 +7,7 @@
     "result": {
       "title": "Do altered pictures still protect private photos when the attacker knows the trick?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-safety",
       "result": "not_replicated",
       "word": "does not generalize to an attacker",
       "finding": "However, the reproduced results show that the claimed protection does not generalize to an attacker that has knowledge over the augmentations used."

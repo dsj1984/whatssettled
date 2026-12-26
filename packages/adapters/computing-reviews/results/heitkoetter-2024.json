@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2405.12999",
+  "published": "2024-05-10",
+  "title": "An Assessment of Model-On-Model Deception",
+  "authors": "Heitkoetter et al. (2024)",
+  "results": {
+    "misled": {
+      "title": "Can one AI mislead another with a false explanation?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "confirmed",
+      "word": "significantly deceived",
+      "finding": "We find that, when models read these explanations, they are all significantly deceived. Worryingly, models of all capabilities are successful at misleading others, while more capable models are only slightly better at resisting deception."
+    }
+  }
+}

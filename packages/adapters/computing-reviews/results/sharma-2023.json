@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2310.13548",
+  "published": "2023-10-20",
+  "title": "Towards Understanding Sycophancy in Language Models",
+  "authors": "Sharma et al. (2023)",
+  "results": {
+    "sycophancy": {
+      "title": "Do AI assistants tell people what they want to hear?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "confirmed",
+      "word": "sycophancy is a general behavior",
+      "finding": "Overall, our results indicate that sycophancy is a general behavior of state-of-the-art AI assistants, likely driven in part by human preference judgments favoring sycophantic responses."
+    }
+  }
+}

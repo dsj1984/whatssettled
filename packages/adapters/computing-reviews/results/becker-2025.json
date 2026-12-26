@@ -7,7 +7,7 @@
     "speed": {
       "title": "Did AI tools of early 2025 make experienced programmers faster?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "not_replicated",
       "word": "increases completion time by 19%",
       "finding": "Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down."

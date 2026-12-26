@@ -7,7 +7,7 @@
     "confirmation": {
       "title": "Do software testers mostly try to confirm that a program works?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "significantly more confirmatory test cases",
       "finding": "We observed, overall, participants designed significantly more confirmatory test cases as compared to disconfirmatory ones, which is in line with previous research.",
@@ -16,7 +16,7 @@
     "pressure": {
       "title": "Does time pressure make software testers look less for failures?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "not_replicated",
       "word": "did not observe time pressure as an antecedent",
       "finding": "However, we did not observe time pressure as an antecedent to an increased rate of confirmatory testing behaviour.",

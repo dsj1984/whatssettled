@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173755",
+  "published": "2023-07-20",
+  "title": "[Re] \"Towards Understanding Grokking\"",
+  "authors": "Alexander, Ildus and Evgeniy (2023)",
+  "results": {
+    "result": {
+      "title": "Can a network suddenly grasp a rule long after it has learned the examples by heart?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
+      "result": "confirmed",
+      "word": "similar to the one from the paper",
+      "finding": "We succeeded in reproducing phase diagrams for the toy example. For the MNIST dataset, we observed a behavior similar to the one from the paper."
+    }
+  }
+}

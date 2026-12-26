@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.14953654",
+  "published": "2025-02-27",
+  "title": "[Re] When Does Label Smoothing Help?",
+  "authors": "Wagner et al. (2025)",
+  "results": {
+    "result": {
+      "title": "Does label smoothing make programs that sort images less sure of wrong answers?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
+      "result": "confirmed",
+      "word": "align with the authors’ conclusions",
+      "finding": "Moreover, we evaluate the experiments on additional datasets and models, which align with the authors’ conclusions."
+    }
+  }
+}

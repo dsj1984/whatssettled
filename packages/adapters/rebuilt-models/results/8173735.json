@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173735",
+  "published": "2023-07-20",
+  "title": "[Re] A Reproduction of Automatic Multi-Label Prompting: Simple and Interpretable Few-Shot Classification",
+  "authors": "Livernoche and Sujaya (2023)",
+  "results": {
+    "result": {
+      "title": "Can a program choose for itself the words that stand for each answer?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
+      "result": "confirmed",
+      "word": "validate the original paper’s claims",
+      "finding": "We validate the original paper’s claims by reproducing its metrics within the reported standard deviation, proving the method’s competitiveness."
+    }
+  }
+}

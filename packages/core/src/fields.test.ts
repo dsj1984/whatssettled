@@ -233,3 +233,9 @@ it('writes every name in Title Case and leaves the IDs alone', () => {
     ['criminology/forensic-science', 'Forensic Science'],
   ]);
 });
+
+it('joins two subfields of OpenAlex that cover the same ground', () => {
+  const idOf = (code: string) => placeOfCode(code)?.rows.at(-1)?.id;
+  expect(idOf('1710')).toBe('decision-sciences/information-systems-and-management');
+  expect(idOf('1706')).toBe('computer-science/human-computer-interaction');
+});

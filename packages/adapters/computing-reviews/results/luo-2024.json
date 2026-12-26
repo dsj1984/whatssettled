@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2406.13080",
+  "published": "2024-06-18",
+  "title": "An Experimental Characterization of Combined RowHammer and RowPress Read Disturbance in Modern DRAM Chips",
+  "authors": "Luo et al. (2024)",
+  "results": {
+    "combined": {
+      "title": "Do two ways of disturbing a memory chip work faster together than one alone?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "confirmed",
+      "word": "significantly smaller amount of time",
+      "finding": "Our key results show that 1) this combined RowHammer and RowPress pattern takes significantly smaller amount of time (up to 46.1% faster) to induce the first bitflip compared to the state-of-the-art RowPress pattern, and 2) at the minimum aggressor row activation count to induce at least one bitflip, the bits that flip are different across RowHammer, RowPress, and the combined patterns."
+    }
+  }
+}

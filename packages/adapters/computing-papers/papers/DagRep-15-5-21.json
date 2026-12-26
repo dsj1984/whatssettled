@@ -7,7 +7,7 @@
   "license": "CC-BY-4.0",
   "word": "research questions",
   "topic": "Business processes run by AI",
-  "subfield": "1710",
+  "subfield": "1802",
   "questions": {
     "12": "Business processes run by AI: how can user validation be incorporated in real-time adaptation without bottlenecking autonomy?",
     "15": "Business processes run by AI: what are the data quality and coverage thresholds for safe, autonomous decision-making?",

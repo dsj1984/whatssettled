@@ -8,6 +8,10 @@
   "word": "open questions",
   "topic": "Learning from games",
   "subfield": "own:machine-learning",
+  "elsewhere": {
+    "0": "own:games",
+    "3": "own:games"
+  },
   "questions": {
     "0": "How do we generalize skills and agents’ abilities across games?",
     "3": "AI trained on games: how do we evaluate whether the skills trained / tested with a game transfer to real world applications?"

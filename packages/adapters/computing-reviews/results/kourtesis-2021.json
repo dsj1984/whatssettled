@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arxiv.2101.08123",
+  "published": "2021-01-20",
+  "title": "Technological Competence is a Precondition for Effective Implementation of Virtual Reality Head Mounted Displays in Human Neuroscience: A Technological Review and Meta-analysis",
+  "authors": "Kourtesis et al. (2021)",
+  "results": {
+    "sickness": {
+      "title": "Do newer virtual reality headsets make fewer people feel sick?",
+      "topic": "People and machines",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "significantly less VRISE",
+      "finding": "The meta-analysis of the VR studies demonstrated that new generation HMDs induced significantly less VRISE and marginally fewer dropouts.",
+      "studies": 44
+    }
+  }
+}
