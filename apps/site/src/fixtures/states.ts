@@ -1020,11 +1020,28 @@ function addAiAnswers(b: DatasetBuilder): void {
       });
     }
   });
-  for (const [i, claimed_on] of ['2025-11-30', '2025-12-01', '2025-12'].entries()) {
-    b.record(list, `claim-${i}:unchecked`, `${EXAMPLE}/claim-${i}`, {
-      claimed_on,
-      group: 'Number theory',
-    });
+  const claims = [
+    ['unreviewed', '2025-11-30', 'openai-math-2026-10'],
+    ['lean-checked', '2025-12-01', null],
+    // Checked, and still not accepted by the list of the problem.
+    ['lean-verified', '2025-12', null],
+  ] as const;
+  for (const [i, [checked, claimed_on, release]] of claims.entries()) {
+    const fields = { checked, claimed_on, group: 'Number theory', release };
+    b.record(list, `claim-${i}:claim`, `${EXAMPLE}/claim-${i}`, fields);
+  }
+  const releases: Record<string, JsonObject[]> = {
+    'openai-math': [{ manuscripts: [{}, {}] }, { kind: 'withdrawn' }],
+    'left-to-solve': [
+      { collection: 'OEIS conjectures (not formalized)', kind: 'open', solved: true },
+      { collection: 'MathOverflow (not formalized)', kind: 'open', solved: true },
+      { collection: 'MathOverflow (not formalized)', kind: 'known', solved: true },
+      { collection: 'Erdős Problems', kind: 'open', solved: true },
+    ],
+  };
+  // The sample has these two sources.
+  for (const [id, records] of Object.entries(releases)) {
+    for (const [i, fields] of records.entries()) b.record(id, `${i}`, `${EXAMPLE}/${i}`, fields);
   }
 }
 

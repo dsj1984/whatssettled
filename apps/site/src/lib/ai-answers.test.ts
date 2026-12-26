@@ -10,26 +10,30 @@ it('counts only answers that no other list calls open', () => {
   expect(ai.answers.map(({ askedIn }) => askedIn)).not.toContain(1859);
 });
 
-it('puts an answer in its month, and one with only a year in none', () => {
-  const counts = new Map(ai.byMonth.map(({ month, count }) => [month, count]));
-  expect(ai.first).toBe('2025-10');
-  expect(counts.get('2025-10')).toBe(1);
-  expect(counts.get('2025-11')).toBe(0);
-  expect(counts.get('2025-12')).toBe(3);
-  expect(ai.withoutMonth).toBe(1);
+it('counts every claim once, and keeps the kinds of check apart', () => {
+  // Six with a position, of which one is disputed by another list, and three without.
+  expect(ai.claims).toMatchObject({ count: 9, byComputer: 5, byOthers: 7, unchecked: 1 });
 });
 
-it('counts unchecked claims apart from the answers', () => {
-  expect(ai.unchecked).toBe(3);
-  const counts = new Map(ai.uncheckedByMonth.map(({ month, count }) => [month, count]));
-  expect([counts.get('2025-11'), counts.get('2025-12')]).toEqual([1, 2]);
+it('puts a claim in its month, and one with only a year in none', () => {
+  const months = new Map(ai.claims.byMonth.map((each) => [each.month, each]));
+  expect(ai.claims.first).toBe('2025-10');
+  expect(months.get('2025-11')).toMatchObject({ count: 2, part: 1, middle: 0 });
+  expect(months.get('2025-12')).toMatchObject({ count: 5, part: 4, middle: 1 });
+  expect(ai.claims.withoutMonth).toBe(1);
 });
 
-it('says who checked the answers of each branch', () => {
-  expect(ai.byBranch).toEqual([
-    { branch: 'Number theory', count: 3, checked: [3, 0, 0] },
-    { branch: 'Combinatorics', count: 2, checked: [0, 1, 1] },
+it('counts the claims of each branch', () => {
+  expect(ai.claims.byBranch).toEqual([
+    { branch: 'Number theory', count: 7, byComputer: 5, byOthers: 5 },
+    { branch: 'Combinatorics', count: 2, byComputer: 0, byOthers: 2 },
   ]);
+});
+
+it('never takes papers for questions, and counts the work of agents apart', () => {
+  expect(ai.release).toEqual({ papers: 2, topics: 1, claims: 1 });
+  // Neither a known result nor a problem of Erdős.
+  expect(ai.agents).toEqual({ count: 2, sequences: 1 });
 });
 
 it('compares with the list that dates all its answers', () => {
