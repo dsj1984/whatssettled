@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/joes.12269",
+  "published": "2018-05-14",
+  "title": "The effectiveness of active labor market policies: A meta-analysis",
+  "authors": "Vooren et al. (2018)",
+  "results": {
+    "long": {
+      "title": "Do subsidized jobs help unemployed people in the long run?",
+      "topic": "Unemployment",
+      "subfield": "own:jobs",
+      "result": "candidate",
+      "word": "gradually turn positive in the longer run",
+      "finding": "After correcting for publication bias and country‐specific macroeconomic characteristics, subsidized labor and public employment programs have negative short‐term impacts, which gradually turn positive in the longer run"
+    },
+    "training": {
+      "title": "Do training and help with the job search get unemployed people into work?",
+      "topic": "Unemployment",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "stay positive from 6 until 36 months",
+      "finding": "Schemes with enhanced services including job‐search assistance and training programs do not have these negative short‐term effects, and stay positive from 6 until 36 months after program start"
+    }
+  }
+}

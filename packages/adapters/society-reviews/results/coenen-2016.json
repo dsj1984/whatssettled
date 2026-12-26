@@ -1,0 +1,16 @@
+{
+  "doi": "10.1136/bjsports-2016-096795",
+  "published": "2016-11-24",
+  "title": "Associations of occupational standing with musculoskeletal symptoms: a systematic review with meta-analysis",
+  "authors": "Coenen et al. (2016)",
+  "results": {
+    "standing": {
+      "title": "Is standing for hours at work linked to back trouble?",
+      "topic": "Ergonomics",
+      "subfield": "3307",
+      "result": "candidate",
+      "word": "associated with the occurrence of low-back",
+      "finding": "In the meta-analysis, 'substantial' (>4 hours/workday) occupational standing was associated with the occurrence of low-back symptoms (pooled OR (95% CI) 1.31 (1.10 to 1.56))"
+    }
+  }
+}

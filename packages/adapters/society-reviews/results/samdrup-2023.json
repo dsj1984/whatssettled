@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.eap.2023.10.012",
+  "published": "2023-12-01",
+  "title": "Does FDI in agriculture in developing countries promote food security? Evidence from meta-regression analysis",
+  "authors": "Samdrup et al. (2023)",
+  "results": {
+    "food": {
+      "title": "Does foreign investment in farming improve food security in poorer countries?",
+      "topic": "Foreign investment",
+      "subfield": "3303",
+      "result": "not_replicated",
+      "word": "similar to zero",
+      "finding": "The overall pooled estimate of the impact of FDI on food security is similar to zero"
+    }
+  }
+}

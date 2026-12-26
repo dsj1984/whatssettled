@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.ssresearch.2018.07.008",
+  "published": "2018-11-01",
+  "title": "The diversity Wave:A meta-analysis of the native-born white response to ethnic diversity",
+  "authors": "Kaufmann and Goodwin (2018)",
+  "results": {
+    "change": {
+      "title": "Do white residents feel more threatened when their area becomes more diverse?",
+      "topic": "Diversity",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "linear association between ethnic change and elevated threat",
+      "finding": "We find a linear association between ethnic change and elevated threat"
+    },
+    "neighborhood": {
+      "title": "Do white residents of diverse neighborhoods feel more threatened?",
+      "topic": "Diversity",
+      "subfield": "own:migration",
+      "result": "not_replicated",
+      "word": "associated with reduced threat",
+      "finding": "This takes the form of a 'wave', with higher diversity predicting threat responses at the smallest and largest scales, whereas in units of 5000-10,000 people (such as tracts or neighbourhoods), diversity is associated with reduced threat"
+    }
+  }
+}

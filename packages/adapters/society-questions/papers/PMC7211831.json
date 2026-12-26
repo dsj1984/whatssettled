@@ -1,0 +1,19 @@
+{
+  "doi": "10.1098/rsos.191739",
+  "title": "Uncovering the behaviour of road accidents in urban areas",
+  "authors": "Cabrera-Arnau et al.",
+  "year": "2020",
+  "published": "2020-04-15",
+  "license": "CC-BY-4.0",
+  "topic": "Road traffic",
+  "subfield": "3313",
+  "questions": {
+    "1": "Do traffic jams cause more road accidents?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether traffic congestion has an impact on the frequency of road accidents still remains as an open question, due to the different conclusions reached by different studies.",
+      "word": "still remains as an open question"
+    }
+  }
+}

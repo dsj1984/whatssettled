@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.neubiorev.2022.104905",
+  "published": "2022-11-01",
+  "title": "Does stress make us more—or less—prosocial? A systematic review and meta-analysis of the effects of acute stress on prosocial behaviours using economic games",
+  "authors": "Nitschke et al. (2022)",
+  "results": {
+    "stress": {
+      "title": "Does stress make people less helpful?",
+      "topic": "Generosity",
+      "subfield": "own:behavioral-economics",
+      "result": "not_replicated",
+      "word": "no overall differences between stress and control",
+      "finding": "We included 23 studies, 77 individual effects, and 2197 participants in the meta-analysis and found no overall differences between stress and control groups in prosocial behaviours (SMD=-0.06), or costly punishment (SMD=-0.11)"
+    }
+  }
+}

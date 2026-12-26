@@ -1,0 +1,16 @@
+{
+  "doi": "10.1126/sciadv.aaw2612",
+  "published": "2019-07-05",
+  "title": "Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials",
+  "authors": "Dunning et al. (2019)",
+  "results": {
+    "campaigns": {
+      "title": "Do neutral voter information campaigns change how people vote?",
+      "topic": "Elections",
+      "subfield": "3320",
+      "result": "not_replicated",
+      "word": "no evidence overall that typical",
+      "finding": "We find no evidence overall that typical, nonpartisan voter information campaigns shape voter behavior, although exploratory and subgroup analyses suggest conditions under which informational campaigns could be more effective"
+    }
+  }
+}

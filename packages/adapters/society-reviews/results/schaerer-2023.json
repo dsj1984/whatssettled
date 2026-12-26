@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.obhdp.2023.104280",
+  "published": "2023-11-01",
+  "title": "On the trajectory of discrimination: A meta-analysis and forecasting survey capturing 44 years of field experiments on gender and hiring decisions",
+  "authors": "Schaerer et al. (2023)",
+  "results": {
+    "women": {
+      "title": "Are women still passed over for jobs that men usually do?",
+      "topic": "Hiring",
+      "subfield": "3318",
+      "result": "not_replicated",
+      "word": "selection bias in favor of male over female candidates was eliminated",
+      "finding": "Instead, selection bias in favor of male over female candidates was eliminated and, if anything, slightly reversed in sign starting in 2009 for mixed-gender and male-stereotypical jobs in our sample"
+    },
+    "men": {
+      "title": "Are men still passed over for jobs that women usually do?",
+      "topic": "Hiring",
+      "subfield": "3318",
+      "result": "confirmed",
+      "word": "would remain stable across the decades",
+      "finding": "Forecasters further failed to anticipate that discrimination against male candidates for stereotypically female jobs would remain stable across the decades"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1596/1813-9450-6402",
+  "published": "2013-04-18",
+  "title": "Entrepreneurship Programs in Developing Countries: A Meta Regression Analysis",
+  "authors": "Cho and Honorati (2013)",
+  "results": {
+    "knowledge": {
+      "title": "Do business courses in poorer countries teach people how to run a business?",
+      "topic": "Small business",
+      "subfield": "3303",
+      "result": "confirmed",
+      "word": "positive and large impact for youth",
+      "finding": "Overall, entrepreneurship programs have a positive and large impact for youth and on business knowledge and practice, but no immediate translation into business set-up and expansion or increased income"
+    },
+    "income": {
+      "title": "Do business courses in poorer countries raise people's income?",
+      "topic": "Small business",
+      "subfield": "3303",
+      "result": "not_replicated",
+      "word": "no immediate translation into business set-up",
+      "finding": "Overall, entrepreneurship programs have a positive and large impact for youth and on business knowledge and practice, but no immediate translation into business set-up and expansion or increased income"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/su11226303",
+  "published": "2019-11-09",
+  "title": "Meta-Analysis of Price Premiums in Housing with Energy Performance Certificates (EPC)",
+  "authors": "Cespedes-Lopez et al. (2019)",
+  "results": {
+    "premium": {
+      "title": "Do homes with an energy certificate sell for more?",
+      "topic": "House prices",
+      "subfield": "own:housing",
+      "result": "candidate",
+      "word": "overall price premium of 4.20%",
+      "finding": "The results suggest that: 1) Globally speaking, it is estimated that housing with an EPC has an overall price premium of 4.20%, on a continent level, with premiums of 5.36% being obtained in North America, 4.81% in Asia, and 2.32% in Europe; 2) in Europe, the results are not conclusive with regards to the ABCDEFG qualification, since there is no consensus as to the letter base to be used as a reference for comparisons, thereby generating small comparable samples"
+    }
+  }
+}

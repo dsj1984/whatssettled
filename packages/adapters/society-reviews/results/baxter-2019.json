@@ -1,0 +1,16 @@
+{
+  "doi": "10.1136/jech-2018-210981",
+  "published": "2019-02-18",
+  "title": "Effects of Housing First approaches on health and well-being of adults who are homeless or at risk of homelessness: systematic review and meta-analysis of randomised controlled trials",
+  "authors": "Baxter et al. (2019)",
+  "results": {
+    "housed": {
+      "title": "Do homeless people stay housed when they get a home without conditions?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "candidate",
+      "word": "more likely to be housed at 18-24 months",
+      "finding": "In all studies intervention participants spent more days housed (SMD=1.24; 95% CI 0.86 to 1.62) and were more likely to be housed at 18-24 months (risk ratio=2.46; 95% CI 1.58 to 3.84)"
+    }
+  }
+}

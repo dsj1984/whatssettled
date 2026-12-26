@@ -1,0 +1,24 @@
+{
+  "doi": "10.1186/s41073-023-00127-3",
+  "published": "2023-05-03",
+  "title": "Gender differences in peer reviewed grant applications, awards, and amounts: a systematic review and meta-analysis",
+  "authors": "Schmaling and Gallo (2023)",
+  "results": {
+    "grants": {
+      "title": "Do women win fewer research grants than men when they apply?",
+      "topic": "Women in research",
+      "subfield": "3318",
+      "result": "not_replicated",
+      "word": "not significantly different from women",
+      "finding": "Award acceptance rates were 1% higher for men, which was not significantly different from women (95% CI 3% more for men to 1% more for women, k = 36, n = 303,795 awards and 1,277,442 applications, I2 = 84%)"
+    },
+    "again": {
+      "title": "Do men win more often than women when they apply for a grant again?",
+      "topic": "Women in research",
+      "subfield": "3318",
+      "result": "candidate",
+      "word": "significantly higher for men",
+      "finding": "Reapplication award acceptance rates were significantly higher for men (9%, 95% CI 18% to 1%, k = 7, n = 7319 applications and 3324 awards, I2 = 63%)"
+    }
+  }
+}

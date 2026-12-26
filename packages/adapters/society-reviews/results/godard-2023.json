@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/jcmc/zmad055",
+  "published": "2023-11-08",
+  "title": "Are active and passive social media use related to mental health, wellbeing, and social support outcomes? A meta-analysis of 141 studies",
+  "authors": "Godard and Holtzman (2023)",
+  "results": {
+    "wellbeing": {
+      "title": "Are people who use social media more actively much happier?",
+      "topic": "Social media",
+      "subfield": "3315",
+      "result": "not_replicated",
+      "word": "Most ESs were negligible",
+      "finding": "Most ESs were negligible (|r| < .10), with the exception of between-person associations for active SMU and greater online support (r = .34), wellbeing (r = .15), positive affect (r = .11), and symptoms of anxiety (r = .12), and passive SMU and greater online support (r = .15)"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pmed.1003698",
+  "published": "2021-09-28",
+  "title": "Effectiveness of cash-plus programmes on early childhood outcomes compared to cash transfers alone: A systematic review and meta-analysis in low- and middle-income countries",
+  "authors": "Little et al. (2021)",
+  "results": {
+    "plus": {
+      "title": "Do cash payments help young children more when food comes with them?",
+      "topic": "Cash transfers",
+      "subfield": "own:poverty",
+      "result": "confirmed",
+      "word": "more effective in improving height-for-age",
+      "finding": "Comparing cash-plus to cash alone, meta-analysis results suggest Cash + Food Transfers are more effective in improving height-for-age (d = 0.08 SD (0.03, 0.14), p = 0.02) with significantly reduced odds of stunting (OR = 0.82 (0.74, 0.92), p = 0.01), but had no added impact in improving weight-for-height (d = -0.13 (-0.42, 0.16), p = 0.24) or weight-for-age z-scores (d = -0.06 (-0.28, 0.15), p = 0.43)"
+    }
+  }
+}

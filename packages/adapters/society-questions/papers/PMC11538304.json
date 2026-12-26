@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-024-78112-z",
+  "title": "Uncovering migration systems through spatio-temporal tensor co-clustering",
+  "authors": "Almquist et al.",
+  "year": "2024",
+  "published": "2024-11-06",
+  "license": "CC-BY-4.0",
+  "topic": "Moving away",
+  "subfield": "own:migration",
+  "questions": {
+    "1": "How can groups of countries that exchange migrants be identified?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Identifying migration systems in the international context remains an open problem in the field.",
+      "word": "remains an open problem"
+    }
+  }
+}

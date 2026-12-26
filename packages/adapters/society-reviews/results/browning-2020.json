@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpsyg.2020.02200",
+  "published": "2020-09-30",
+  "title": "An Actual Natural Setting Improves Mood Better Than Its Virtual Counterpart: A Meta-Analysis of Experimental Data",
+  "authors": "Browning et al. (2020)",
+  "results": {
+    "virtual": {
+      "title": "Does real nature lift the mood more than nature on a screen?",
+      "topic": "Nature in cities",
+      "subfield": "3322",
+      "result": "candidate",
+      "word": "increased in the actual settings but not in their simulated",
+      "finding": "Random effects meta-analysis of pooled effects showed that positive affect increased in the actual settings but not in their simulated counterparts (Hedge's g = 0.87; 95% CI, 0.54, 1.20)"
+    }
+  }
+}

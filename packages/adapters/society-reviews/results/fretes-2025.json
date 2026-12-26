@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/app15084128",
+  "published": "2025-04-09",
+  "title": "The Impact of Noise on Learning in Children and Adolescents: A Meta-Analysis",
+  "authors": "Fretes and Palau (2025)",
+  "results": {
+    "noise": {
+      "title": "Do children learn worse in noise?",
+      "topic": "Noise",
+      "subfield": "3307",
+      "result": "confirmed",
+      "word": "moderate negative impact of noise",
+      "finding": "The Restricted Maximum Likelihood (REML) method was used to estimate the overall effect size, resulting in a value of −0.46 (95% CI: −0.54 to −0.38), indicating the moderate negative impact of noise on performance"
+    }
+  }
+}

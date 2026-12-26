@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11127-020-00784-8",
+  "published": "2020-02-17",
+  "title": "Does economic globalization affect government spending? A meta-analysis",
+  "authors": "Heimberger (2020)",
+  "results": {
+    "spending": {
+      "title": "Does globalization shrink government spending?",
+      "topic": "Globalization",
+      "subfield": "2002",
+      "result": "not_replicated",
+      "word": "rejects theoretical views predicting strong unidirectional effects",
+      "finding": "By applying meta-analysis and meta-regression methods to a unique data set consisting of 1182 observations from 79 peer-reviewed articles, we find that the evidence rejects theoretical views predicting strong unidirectional effects of economic globalization on government spending"
+    }
+  }
+}

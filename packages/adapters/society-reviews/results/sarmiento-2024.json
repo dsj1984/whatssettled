@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/scan/nsae069",
+  "published": "2024-10-04",
+  "title": "Do stress hormones influence choice? A systematic review of pharmacological interventions on the HPA axis and/or SAM system",
+  "authors": "Sarmiento et al. (2024)",
+  "results": {
+    "gamble": {
+      "title": "Does a surge of stress hormones make people shy away from risk?",
+      "topic": "Risk",
+      "subfield": "own:behavioral-economics",
+      "result": "not_replicated",
+      "word": "had no impact on risk aversion",
+      "finding": "Integrating the evidence, we found that SAM system stimulation had no impact on risk aversion, loss aversion or intertemporal choice, while SAM system inhibition showed a tentative reduction in sensitivity to losses"
+    }
+  }
+}

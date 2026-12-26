@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0348291",
+  "title": "Trust the crowd: Crowdsourced fact-checking is as effective at reducing confidence in misinformation as expert fact-checking",
+  "authors": "Vu and Saling",
+  "year": "2026",
+  "published": "2026-05-20",
+  "license": "CC-BY-4.0",
+  "topic": "Misinformation",
+  "subfield": "own:misinformation",
+  "questions": {
+    "1": "Does fact-checking by a crowd of users work on every topic and platform?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It therefore remains an open empirical question whether the observed effects would replicate across a broader range of topics, platforms, and fact-checking implementations.",
+      "word": "remains an open empirical question"
+    }
+  }
+}

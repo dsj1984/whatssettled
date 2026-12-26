@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10961-022-09954-w",
+  "published": "2022-07-13",
+  "title": "The performance effects of corporate venture capital: A meta-analysis",
+  "authors": "Haslanger et al. (2022)",
+  "results": {
+    "venture": {
+      "title": "Do companies gain financially from investing in startups?",
+      "topic": "Investing",
+      "subfield": "2003",
+      "result": "not_replicated",
+      "word": "no significant relationship between CVC investments and financial",
+      "finding": "We combine and analyze the results of 32 CVC studies, including 105,950 observations: Our results suggest that while CVC investments are positively linked to start-ups’ and investors’ as well as strategic performance, we find no significant relationship between CVC investments and financial outcomes"
+    }
+  }
+}
