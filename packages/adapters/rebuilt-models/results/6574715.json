@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a program for networks explain its choices in a way that holds up to noise?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
       "result": "confirmed",
       "word": "outperformed the other methods on fidelity and robustness",
       "finding": "The retrained RCExplainer outperformed the other methods on fidelity and robustness, which corresponds with the results of the original authors."

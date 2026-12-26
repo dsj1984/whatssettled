@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2406.07302",
+  "published": "2024-06-11",
+  "title": "BertaQA: How Much Do Language Models Know About Local Culture?",
+  "authors": "Etxaniz et al. (2024)",
+  "results": {
+    "culture": {
+      "title": "Did the language models of 2024 know as much about local culture as about the world?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "struggle with local cultural knowledge",
+      "finding": "We find that state-of-the-art LLMs struggle with local cultural knowledge, even as they excel on global topics."
+    }
+  }
+}

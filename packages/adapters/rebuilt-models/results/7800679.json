@@ -7,6 +7,7 @@
     "result": {
       "title": "Does common knowledge help a program find objects in photos?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "not_replicated",
       "word": "can not be confirmed",
       "finding": "The claim of the authors of [the paper] can not be confirmed for both described approaches."

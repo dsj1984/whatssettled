@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8206607",
+  "published": "2023-07-20",
+  "title": "[¬Re] A Reproducibility Case Study of “Fairness Guarantees under Demographic Shift”",
+  "authors": "Agafonov et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Can a program be sure to stay fair when the people it judges change?",
+      "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
+      "result": "confirmed",
+      "word": "strongly confirmed",
+      "finding": "The claim that Shifty guarantees fairness with high confidence is strongly confirmed by the reproduction results of this study."
+    }
+  }
+}

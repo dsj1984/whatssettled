@@ -7,7 +7,7 @@
     "bloat": {
       "title": "Does useless extra code make programs harder to understand?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "statistically significant differences in comprehension correctness and efficiency",
       "finding": "The replicated experiment was conducted with undergraduate students from two universities, showing statistically significant differences in comprehension correctness and efficiency between attribute grammars without code bloat and attribute grammars with code bloat, although the participants perceived attribute grammars with code bloat as simple as attribute grammars without code bloat."

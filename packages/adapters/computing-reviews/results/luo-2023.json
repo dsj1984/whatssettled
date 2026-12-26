@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2306.17061",
+  "published": "2023-06-29",
+  "title": "RowPress: Amplifying Read Disturbance in Modern DRAM Chips",
+  "authors": "Luo et al. (2023)",
+  "results": {
+    "rowpress": {
+      "title": "Can a program change data in memory chips by holding a neighboring row open?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "confirmed",
+      "word": "affects chips from all three major DRAM manufacturers",
+      "finding": "Our detailed characterization of 164 real DDR4 DRAM chips shows that RowPress 1) affects chips from all three major DRAM manufacturers, 2) gets worse as DRAM technology scales down to smaller node sizes, and 3) affects a different set of DRAM cells from RowHammer and behaves differently from RowHammer as temperature and access pattern changes."
+    }
+  }
+}

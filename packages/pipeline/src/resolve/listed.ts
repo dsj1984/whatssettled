@@ -14,7 +14,7 @@ import { mentionsAny, type Named } from './mentions.ts';
 import type { Page } from './pages.ts';
 import { plainMath } from './plain-math.ts';
 import type { ResolvedProblems } from './problems.ts';
-import { type IsOpen, isOpenField, placesOfCode } from './subjects.ts';
+import { type IsOpen, isOpenField, moreClasses, placesOfCode } from './subjects.ts';
 
 const PREFIX = 'page:';
 
@@ -128,7 +128,7 @@ export function pagesOfLists(
     const named = page.subfields
       .flatMap(placesOfCode)
       .map((place) => narrowedByTitle(place, page.title));
-    const places = [...named, ...alsoByTitle(named, page.title)];
+    const places = [...named, ...alsoByTitle(named, page.title), ...moreClasses(named, page.title)];
     const [{ tier, field } = { tier: null, field: '' }] = places;
     const wrong = [
       ...places.map((place) => place.tier),

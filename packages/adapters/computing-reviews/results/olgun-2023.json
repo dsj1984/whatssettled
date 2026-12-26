@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2305.17918",
+  "published": "2023-05-29",
+  "title": "An Experimental Analysis of RowHammer in HBM2 DRAM Chips",
+  "authors": "Olgun et al. (2023)",
+  "results": {
+    "stacked": {
+      "title": "Are all layers of stacked memory equally easy to disturb?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "not_replicated",
+      "word": "significantly different levels of RH vulnerability",
+      "finding": "We show that 1) different 3D-stacked channels of HBM2 memory exhibit significantly different levels of RH vulnerability (up to 79% difference in bit error rate), 2) the DRAM rows at the end of a DRAM bank (rows with the highest addresses) exhibit significantly fewer RH bitflips than other rows, and 3) a modern HBM2 DRAM chip implements undisclosed RH defenses that are triggered by periodic refresh operations."
+    }
+  }
+}

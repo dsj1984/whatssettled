@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2504.06435",
+  "published": "2025-04-08",
+  "title": "Human Trust in AI Search: A Large-Scale Experiment",
+  "authors": "Li and Aral (2025)",
+  "results": {
+    "links": {
+      "title": "Do links to sources make people trust AI search, even when the links are wrong?",
+      "topic": "People and machines",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "significantly increase trust",
+      "finding": "We then use a preregistered, randomized experiment on a large study sample representative of the U.S. population to show that while participants trust GenAI search less than traditional search on average, reference links and citations significantly increase trust in GenAI, even when those links and citations are incorrect or hallucinated."
+    }
+  }
+}

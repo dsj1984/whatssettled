@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2206.09999",
+  "published": "2022-06-20",
+  "title": "Understanding RowHammer Under Reduced Wordline Voltage: An Experimental Study Using Real DRAM Devices",
+  "authors": "Yağlıkçı et al. (2022)",
+  "results": {
+    "voltage": {
+      "title": "Does a lower voltage make memory chips harder to attack?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "confirmed",
+      "word": "reduces a DRAM chip's RowHammer vulnerability",
+      "finding": "This is the first work to experimentally demonstrate on 272 real DRAM chips that lowering VPP reduces a DRAM chip's RowHammer vulnerability."
+    }
+  }
+}

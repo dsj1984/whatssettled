@@ -7,6 +7,7 @@
     "result": {
       "title": "Does knowing the mood of a text help a program find hate speech?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
       "result": "not_replicated",
       "word": "appears to hurt the performance",
       "finding": "In particular, in our reproduction experiments, including sentiment features appears to hurt the performance of the model in the hate speech detection task (approximately 0.5 to 2.0 F1-score) in the setting we could reproduce based on the description in the original paper and published source code."

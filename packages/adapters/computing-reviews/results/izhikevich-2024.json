@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2409.09846",
+  "published": "2024-09-15",
+  "title": "A Global Perspective on the Past, Present, and Future of Video Streaming over Starlink",
+  "authors": "Izhikevich et al. (2024)",
+  "results": {
+    "video": {
+      "title": "Do films stream as well over Starlink satellites as over other networks?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "confirmed",
+      "word": "matches that of traditional networks",
+      "finding": "Our findings reveal that while overall video quality on Starlink matches that of traditional networks, the inherent variability in LEO conditions -- such as throughput fluctuations and packet loss -- leads to an increase in bitrate switches and rebuffers."
+    }
+  }
+}

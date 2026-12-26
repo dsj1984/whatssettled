@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2505.22946",
+  "published": "2025-05-28",
+  "title": "NegVQA: Can Vision Language Models Understand Negation?",
+  "authors": "Zhang et al. (2025)",
+  "results": {
+    "negation": {
+      "title": "Did the image models of 2025 understand the word “not”?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "struggle significantly with negation",
+      "finding": "Evaluating 20 state-of-the-art VLMs across seven model families, we find that these models struggle significantly with negation, exhibiting a substantial performance drop compared to their responses to the original questions."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arxiv.2402.09448",
+  "published": "2024-01-31",
+  "title": "A Comparative Study of Conventional and Tripolar EEG for High-Performance Reach-to-Grasp BCI Systems",
+  "authors": "Rabiee et al. (2024)",
+  "results": {
+    "tripolar": {
+      "title": "Do three-part electrodes read brain signals for grasping better than usual ones?",
+      "topic": "Sound and signals",
+      "subfield": "1711",
+      "result": "candidate",
+      "word": "superior performance over conventional EEG",
+      "finding": "Our results indicated that tEEG demonstrated superior performance over conventional EEG in various aspects.",
+      "participants": 10
+    }
+  }
+}

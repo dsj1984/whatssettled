@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173715",
+  "published": "2023-07-20",
+  "title": "[Re] Reproducibility Study of \"Quantifying Societal Bias Amplification in Image Captioning\"",
+  "authors": "Baratov et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Do programs that caption images make bias about men and women worse?",
+      "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
+      "result": "confirmed",
+      "word": "support all four main claims",
+      "finding": "The reproduced results are close to the original results and support all four main claims."
+    }
+  }
+}

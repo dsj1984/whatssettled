@@ -7,7 +7,7 @@
     "datasets": {
       "title": "Which index finds the most papers that cite a set of data?",
       "topic": "Search and data",
-      "subfield": "own:search-studies",
+      "subfield": "own:databases",
       "result": "confirmed",
       "word": "most comprehensive source",
       "finding": "GS emerged as the most comprehensive source while Crossref lagged significantly behind the other major sources."

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2306.05836",
+  "published": "2023-06-09",
+  "title": "Can Large Language Models Infer Causation from Correlation?",
+  "authors": "Jin et al. (2023)",
+  "results": {
+    "causes": {
+      "title": "Could the AI models of 2023 tell a cause from a mere link?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "almost close to random performance",
+      "finding": "Through our experiments, we identify a key shortcoming of LLMs in terms of their causal inference skills, and show that these models achieve almost close to random performance on the task."
+    }
+  }
+}

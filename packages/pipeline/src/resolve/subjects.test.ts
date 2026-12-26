@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { placesOfCode } from './subjects.ts';
+import { moreClasses, placesOfCode } from './subjects.ts';
 
 const leaves = (code: string) => placesOfCode(code).map(({ rows }) => rows.at(-1)?.id);
 
@@ -31,4 +31,21 @@ it('files questions of cognitive neuroscience beside the papers, which are in ps
     'neuroscience/cognitive-neuroscience',
     'psychology/cognitive-neuroscience',
   ]);
+});
+
+const added = (code: string, title: string) =>
+  moreClasses(placesOfCode(code), title).map(({ rows }) => rows.at(-1)?.id);
+
+it.each([
+  ['msc:53', 'Uniqueness of rotating black holes', ['mathematics/relativity-and-gravitation']],
+  ['msc:28', "Harnack's theorem", ['mathematics/potential-theory']],
+  ['msc:11', "Harnack's theorem and more", []],
+  ['msc:11', 'Fourier transforms', ['mathematics/integral-transforms']],
+  ['msc:44', 'Fourier transforms', []],
+])('adds the class of mathematics that a title names, to %s: "%s"', (code, title, ids) => {
+  expect(added(code, title)).toEqual(ids);
+});
+
+it('adds a class only to what is in mathematics', () => {
+  expect(added('3103', 'Do black holes evaporate?')).toEqual([]);
 });

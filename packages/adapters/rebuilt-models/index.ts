@@ -7,9 +7,9 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'rebuilt-model',
   subfield: 'own:computational-science',
   calledPaper: true,
-  guards: { minRecords: 55, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 70, maxChangePct: 10, maxGonePct: 5 },
 });

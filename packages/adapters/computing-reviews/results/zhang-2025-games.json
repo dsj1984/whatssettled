@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2505.18134",
+  "published": "2025-05-23",
+  "title": "VideoGameBench: Can Vision-Language Models complete popular video games?",
+  "authors": "Zhang et al. (2025)",
+  "results": {
+    "games": {
+      "title": "Could the AI models of 2025 finish video games of the 1990s?",
+      "topic": "What AI can do",
+      "subfield": "own:ai-abilities",
+      "result": "not_replicated",
+      "word": "struggle to progress beyond the beginning",
+      "finding": "Our experiments show that frontier vision-language models struggle to progress beyond the beginning of each game."
+    }
+  }
+}

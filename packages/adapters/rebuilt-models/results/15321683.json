@@ -7,6 +7,7 @@
     "result": {
       "title": "Does “network deconvolution” train image programs better than the usual method?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "confirm that network deconvolution improves",
       "finding": "Our reproduced results confirm that network deconvolution improves model performance compared with batch normalization."

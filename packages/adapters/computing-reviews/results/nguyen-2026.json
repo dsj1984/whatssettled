@@ -7,7 +7,7 @@
     "obfuscation": {
       "title": "Does scrambled code take people longer to understand?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "generally increases the time required",
       "finding": "Our results show that obfuscation generally increases the time required to reason about code and tends to reduce prediction accuracy."

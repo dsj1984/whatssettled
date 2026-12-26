@@ -7,7 +7,7 @@
     "coverage": {
       "title": "Do coverage scores show how well AI-written tests find real bugs?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "mixed",
       "word": "highly context-dependent",
       "finding": "We show that the usefulness of coverage and mutation is highly context-dependent: in regression-style settings where the code provided to the LLM can be reasonably assumed bug-free, these metrics can provide meaningful signals when comparing across models; in another common scenario where the code-under-test may already be buggy and the goal is to expose the bug within the code-under-test, they no longer serve as reliable indicators."

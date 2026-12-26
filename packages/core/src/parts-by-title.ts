@@ -471,6 +471,162 @@ const ALSO_BY_TITLE: readonly {
     words: /\b(?:virus\w*|viral|HIV|influenza|COVID-19|SARS-CoV-2|measles|hepatitis [BC])\b/i,
     from: ['biology', 'medicine/infectious-diseases'],
   },
+  // Studies of robots, AI and screens come from every field that uses them.
+  {
+    part: 'own:robotics',
+    words: /\b(?:robot\w*|exoskeletons?|driverless|self-driving|drones?)\b/i,
+    from: [
+      'aerospace',
+      'education',
+      'engineering',
+      'labor',
+      'medicine',
+      'psychology',
+      'social-sciences',
+      'transportation',
+    ],
+  },
+  {
+    part: 'own:ai-in-society',
+    // "Ai" is also a place in the Bible and a painter.
+    words: /\bAI\b|\b(?:[Aa]rtificial intelligence|[Cc]hatbots?|[Ll]anguage models?|ChatGPT)\b/,
+    from: [
+      'business',
+      'decision-sciences',
+      'economics',
+      'education',
+      'labor',
+      'law-and-politics',
+      'medicine',
+      'psychology',
+      'public-health',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:machine-learning',
+    words: /\bAI\b|\b(?:[Mm]achine learning|[Dd]eep learning|[Nn]eural networks?)\b/,
+    from: [
+      'civil-engineering',
+      'electrical-engineering',
+      'energy',
+      'engineering',
+      'materials',
+      'physics',
+      'transportation',
+      'weather',
+    ],
+  },
+  {
+    part: '1709',
+    words:
+      /\b(?:virtual reality|augmented reality|smartphones?|video games?|touchscreens?|brain-computer|humanlike character|user interfaces?|computer explain)\b/i,
+    from: [
+      'education',
+      'engineering',
+      'medicine',
+      'psychology',
+      'public-health',
+      'mental-health',
+      'social-sciences',
+      'transportation',
+    ],
+  },
+  {
+    part: '1708',
+    words:
+      /\b(?:(?<!film on )computer chips?|memory chips?|earlier chips|transistors?|processors?|build a computer)\b/i,
+    from: ['electrical-engineering', 'materials', 'physics'],
+  },
+  {
+    part: '1705',
+    words:
+      /\b(?:wireless|5G|6G|radio (?:beams?|sensors?)|low-power radio|satellite internet|broadband|(?<!the )internet architecture)\b/i,
+    from: [
+      'civil-engineering',
+      'economics',
+      'electrical-engineering',
+      'engineering',
+      'law-and-politics',
+    ],
+  },
+  {
+    part: '1711',
+    words:
+      /\b(?:muscle signals?|brain signals?|brain-computer|radio (?:beams?|sensors?)|radar|speech recognition|noise cancel\w*|without a speed sensor|clip-on sensors)\b/i,
+    from: ['aerospace', 'electrical-engineering', 'engineering', 'medicine', 'transportation'],
+  },
+  {
+    part: 'own:software-engineering',
+    words:
+      /\b(?:software|code review|continuous integration|defects? (?:reports?|using)|design patterns|CodeBERT|co-changes)\b/i,
+    from: ['computer-science', 'decision-sciences'],
+  },
+  {
+    part: 'own:computational-science',
+    words:
+      /\b(?:simulat(?:e|ed|es|ing|ions?)|computer models?|digital twins?|computational (?:model\w*|tools|toxicology))\b/i,
+    from: [
+      'aerospace',
+      'chemical-engineering',
+      'electrical-engineering',
+      'energy',
+      'engineering',
+      'environment',
+      'materials',
+      'physics',
+      'weather',
+    ],
+  },
+  {
+    part: 'own:decisions',
+    words:
+      /\b(?:decision[- ]making|(?<!clinical )decision support|particular policy decisions|(?:people’s|individuals’|participant’s|public’s) decisions?|policy makers decide|nudges?)\b/i,
+    from: [
+      'business',
+      'criminology',
+      'economics',
+      'environment',
+      'hydrology',
+      'law-and-politics',
+      'medicine',
+      'public-health',
+      'social-sciences',
+    ],
+  },
+  {
+    part: '1803',
+    words:
+      /\b(?:supply chains?|suppliers|procurement|logistics|scheduling|waiting times?|operations be optimized)\b/i,
+    from: [
+      'aerospace',
+      'business',
+      'climate',
+      'energy',
+      'engineering/industrial-and-manufacturing-engineering',
+      'immunology-and-microbiology',
+      'medicine',
+      'public-health',
+    ],
+  },
+  {
+    part: '1802',
+    words:
+      /\b(?:digital (?:technolog\w+|services?|systems?|platforms?|tools?)|data (?:sharing|systems?)|electronic communication|information systems?|blockchain|clinical decision support)\b/i,
+    from: [
+      'agriculture-and-biology',
+      'business',
+      'criminology',
+      'education',
+      'electrical-engineering',
+      'law-and-politics',
+      'medicine',
+      'public-health',
+      'social-sciences',
+      'transportation',
+    ],
+  },
   {
     part: 'own:birds',
     words: /\b(?:birds?|avian|seabirds?|songbirds?|waterfowl|raptors)\b/i,

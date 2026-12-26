@@ -7,6 +7,7 @@ import {
   placeOfOwnField,
   titleCase,
 } from '@whatssettled/core';
+import { classesByTitle } from './classes-by-title.ts';
 
 /** Whether a field, by its number, may have pages. */
 export type IsOpen = (field: string) => boolean;
@@ -162,6 +163,16 @@ export function placesOfSubject(subject: Subject): Place[] {
   const own: Place = { field: '26', tier: 'formal', rows: [ROOT_FIELD, fieldRow(subject)] };
   const other = placeOfOwnField(ALSO_IN[subject.code] ?? '');
   return other ? [own, other] : [own];
+}
+
+/** The classes of mathematics that a title adds to a problem that has one already. */
+export function moreClasses(places: readonly Place[], title: string): Place[] {
+  const ids = new Set(places.map(({ rows }) => rows.at(-1)?.id ?? ''));
+  if (![...ids].some((id) => id.startsWith(`${ROOT_FIELD.id}/`))) return [];
+  return classesByTitle(title)
+    .flatMap((code) => subjectOf(code) ?? [])
+    .filter(({ id }) => !ids.has(id))
+    .flatMap(placesOfSubject);
 }
 
 /** OpenAlex files the study of the mind through the brain under neuroscience. */

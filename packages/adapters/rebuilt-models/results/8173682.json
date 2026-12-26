@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173682",
+  "published": "2023-07-20",
+  "title": "[Re] DialSummEval - Evaluation of automatic summarization evaluation metrics",
+  "authors": "Camara et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Do automatic scores of dialogue summaries agree with people only in part?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
+      "result": "confirmed",
+      "word": "main claims were reproduced",
+      "finding": "The original paper’s main claims were reproduced. While not all original authors’ arguments were replicated (e.g. ROUGE scoring higher for relevance), the correlation between metrics and human judgments showed similar tendencies as in [1]."
+    }
+  }
+}

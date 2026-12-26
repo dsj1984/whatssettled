@@ -7,7 +7,7 @@
     "comments": {
       "title": "Do comments make code easier to understand?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "mixed",
       "word": "varies significantly",
       "finding": "Our findings reveal that the effect of comments on supporting program comprehension varies significantly across code snippets, ranging from a 30% decrease to a 34% increase in performance."

@@ -7,7 +7,7 @@
     "genes": {
       "title": "Do spreadsheets put errors into published lists of genes?",
       "topic": "Search and data",
-      "subfield": "own:search-studies",
+      "subfield": "own:databases",
       "result": "confirmed",
       "word": "erroneous gene name conversions",
       "finding": "A programmatic scan of leading genomics journals reveals that approximately one-fifth of papers with supplementary Excel gene lists contain erroneous gene name conversions."

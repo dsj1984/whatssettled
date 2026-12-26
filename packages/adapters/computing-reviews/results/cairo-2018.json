@@ -7,7 +7,7 @@
     "bugs": {
       "title": "Do signs of bad design in code go with more bugs?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "more influential in the occurrence of bugs",
       "finding": "Based on evidence of 16 studies covered in this SLR, we conclude that 24 code smells are more influential in the occurrence of bugs relative to the remaining smells analyzed.",

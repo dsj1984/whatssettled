@@ -7,6 +7,7 @@
     "result": {
       "title": "Does going back to an earlier training speed help to shrink a network?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "reproduce the exact results",
       "finding": "We were able to reproduce the exact results reported by the authors in all originally reported scenarios."

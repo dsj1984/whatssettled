@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2401.03729",
+  "published": "2024-01-08",
+  "title": "The Butterfly Effect of Altering Prompts: How Small Changes and Jailbreaks Affect Large Language Model Performance",
+  "authors": "Salinas and Morstatter (2024)",
+  "results": {
+    "space": {
+      "title": "Does an AI give the same answer when only a space is added to the question?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "not_replicated",
+      "word": "can cause the LLM to change its answer",
+      "finding": "We find that even the smallest of perturbations, such as adding a space at the end of a prompt, can cause the LLM to change its answer."
+    }
+  }
+}

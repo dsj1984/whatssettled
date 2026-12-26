@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2410.03791",
+  "published": "2024-10-03",
+  "title": "People are poorly equipped to detect AI-powered voice clones",
+  "authors": "Barrington et al. (2024)",
+  "results": {
+    "voices": {
+      "title": "Can people reliably tell a voice made by AI from a real one?",
+      "topic": "Language and speech",
+      "subfield": "own:ai-language",
+      "result": "not_replicated",
+      "word": "cannot consistently identify",
+      "finding": "We find human participants cannot consistently identify recordings of AI-generated voices. Specifically, participants perceived the identity of an AI-voice to be the same as its real counterpart approximately 80% of the time, and correctly identified a voice as AI generated only about 60% of the time."
+    }
+  }
+}

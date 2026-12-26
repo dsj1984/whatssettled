@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2203.10117",
+  "published": "2022-03-18",
+  "title": "On the role of Lip Articulation in Visual Speech Perception",
+  "authors": "Aldeneh et al. (2022)",
+  "results": {
+    "lips": {
+      "title": "Do people prefer animated lips that move too much to lips that move too little?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "confirmed",
+      "word": "viewers prefer over-articulated lip motion",
+      "finding": "Our results show that viewers prefer over-articulated lip motion consistently more than under-articulated lip motion and that this preference generalizes across different speakers and embodiments."
+    }
+  }
+}

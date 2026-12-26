@@ -7,6 +7,7 @@
     "result": {
       "title": "Can simple steps in an image generator change one feature, such as age, at a time?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "confirmed",
       "word": "verify the claims made by the authors",
       "finding": "We were able to reproduce the results and verify the claims made by the authors for the StyleGAN and StyleGAN2 models by recreating the modified images, given the seed and other configuration parameters."

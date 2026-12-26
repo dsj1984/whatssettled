@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2402.10260",
+  "published": "2024-02-15",
+  "title": "A StrongREJECT for Empty Jailbreaks",
+  "authors": "Souly et al. (2024)",
+  "results": {
+    "jailbreaks": {
+      "title": "Do tricks to get past the safety rules of an AI work as well as reported?",
+      "topic": "AI safety",
+      "subfield": "own:ai-safety",
+      "result": "not_replicated",
+      "word": "significantly overstate jailbreak effectiveness",
+      "finding": "Notably, we find that existing evaluation methods significantly overstate jailbreak effectiveness compared to human judgments and the StrongREJECT evaluator."
+    }
+  }
+}

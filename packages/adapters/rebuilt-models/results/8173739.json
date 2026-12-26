@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173739",
+  "published": "2023-07-20",
+  "title": "[Re] Exploring the Role of Grammar and Word Choice in Bias Toward African American English (AAE) in Hate Speech Classification",
+  "authors": "Bose, Pandey and Fund (2023)",
+  "results": {
+    "result": {
+      "title": "Do swear words make programs more likely to see hate speech in African American English?",
+      "topic": "Fairness of computers",
+      "subfield": "own:ai-language",
+      "result": "confirmed",
+      "word": "less often classified as hate speech",
+      "finding": "Our results are consistent with the claim that the censored text (without swear words) is less often classified as hate speech, offensive, or abusive than the same text with swear words."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2509.17803",
+  "published": "2025-09-22",
+  "title": "Effect of Appearance and Animation Realism on the Perception of Emotionally Expressive Virtual Humans",
+  "authors": "Amadou et al. (2025)",
+  "results": {
+    "realism": {
+      "title": "Do virtual people feel more present when they look and move more realistically?",
+      "topic": "Computer graphics",
+      "subfield": "1704",
+      "result": "confirmed",
+      "word": "leads to higher social presence",
+      "finding": "We found that higher appearance realism and higher animation realism leads to higher social presence and higher attractiveness ratings."
+    }
+  }
+}

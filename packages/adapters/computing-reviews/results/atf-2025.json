@@ -1,0 +1,17 @@
+{
+  "doi": "10.48550/arxiv.2504.12529",
+  "published": "2025-04-16",
+  "title": "Is Trust Correlated With Explainability in AI? A Meta-Analysis",
+  "authors": "Atf and Lewis (2025)",
+  "results": {
+    "explain": {
+      "title": "Do people trust an AI more when it can explain itself?",
+      "topic": "People and machines",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "statistically significant but moderate positive correlation",
+      "finding": "Our analysis, incorporating data from 90 studies, reveals a statistically significant but moderate positive correlation between the explainability of AI systems and the trust they engender among users.",
+      "studies": 90
+    }
+  }
+}

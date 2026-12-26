@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2607.29005",
+  "published": "2026-07-31",
+  "title": "Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment",
+  "authors": "Wickramasinghe et al. (2026)",
+  "results": {
+    "tls": {
+      "title": "Does encryption that resists quantum computers slow down web connections?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "not_replicated",
+      "word": "no meaningful latency increase",
+      "finding": "Contrary to early experimental studies suggesting measurable overhead, we find that PQ-TLS introduces no meaningful latency increase in Internet settings, although it is frequently deployed alongside legacy TLS configurations."
+    }
+  }
+}

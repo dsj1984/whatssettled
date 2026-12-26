@@ -7,7 +7,7 @@
     "agents": {
       "title": "Do AI agents write better organized tests than people working with AI?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "not_replicated",
       "word": "collaborative workflows produce higher-quality",
       "finding": "In contrast, collaborative workflows produce higher-quality, better-organized test suites."

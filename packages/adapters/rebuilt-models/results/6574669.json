@@ -7,6 +7,7 @@
     "result": {
       "title": "Can attackers make a program less fair by adding bad data?",
       "topic": "Fairness of computers",
+      "subfield": "own:ai-in-society",
       "result": "mixed",
       "word": "support 3 out of 5 claims",
       "finding": "However, in a specific setting motivated by the authors’ code (more details in section 3), we managed to obtain results that support 3 out of 5 claims."

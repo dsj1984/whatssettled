@@ -7,7 +7,7 @@
     "labels": {
       "title": "Does naming the algorithm help people understand code?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "confirmed",
       "word": "significantly improves program comprehension",
       "finding": "Annotating source code with algorithm labels significantly improves program comprehension (p=0.040), with a median improvement of 6 points (~23%), but does not affect completion times (p=0.991)."

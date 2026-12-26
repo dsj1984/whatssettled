@@ -7,6 +7,7 @@
     "result": {
       "title": "Does the training method AdaBelief do as well as reported?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "largely support the claims",
       "finding": "All of the results largely support the claims made in the paper."

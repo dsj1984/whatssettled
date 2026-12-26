@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2502.13075",
+  "published": "2025-02-18",
+  "title": "Variable Read Disturbance: An Experimental Analysis of Temporal Variation in DRAM Read Disturbance",
+  "authors": "Olgun et al. (2025)",
+  "results": {
+    "variable": {
+      "title": "Is the number of reads that a row of memory withstands always the same?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "not_replicated",
+      "word": "significantly and unpredictably changes over time",
+      "finding": "We experimentally demonstrate for the first time that the RDT of a DRAM row significantly and unpredictably changes over time."
+    }
+  }
+}

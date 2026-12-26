@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173678",
+  "published": "2023-07-20",
+  "title": "[Re] FOCUS: Flexible Optimizable Counterfactual Explanations for Tree Ensembles",
+  "authors": "Morita (2023)",
+  "results": {
+    "result": {
+      "title": "Can one always find the small change that would have altered a program’s decision?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:ai-inner-workings",
+      "result": "confirmed",
+      "word": "able to replicate",
+      "finding": "This study was able to replicate the results of the original paper in terms of finding counterfactual explanations for all instances in datasets."
+    }
+  }
+}

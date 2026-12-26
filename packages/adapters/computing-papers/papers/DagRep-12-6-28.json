@@ -8,6 +8,9 @@
   "word": "open questions",
   "topic": "People and AI in games",
   "subfield": "1709",
+  "elsewhere": {
+    "2": "own:games"
+  },
   "questions": {
     "2": "AI in games: how does content representation affect explainability?"
   }

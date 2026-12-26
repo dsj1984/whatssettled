@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a few questions show whether a robot shares a person’s aims?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-safety",
       "result": "confirmed",
       "word": "can successfully address the value alignment verification problem",
       "finding": "The techniques proposed by authors in [the paper] can successfully address the value alignment verification problem in different settings."

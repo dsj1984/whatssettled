@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a generator of flat face images learn to show faces from the side?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "confirmed",
       "word": "validates the claims",
       "finding": "Although our experimental results are not identical with the original paper, they are consistent and validates the claims made by the original work."

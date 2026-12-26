@@ -7,7 +7,7 @@
     "sequence": {
       "title": "Does the attention-based recommender SASRec always beat the older GRU4Rec?",
       "topic": "Search and data",
-      "subfield": "own:search-studies",
+      "subfield": "own:databases",
       "result": "not_replicated",
       "word": "does not consistently outperform",
       "finding": "For instance, SASRec does not consistently outperform GRU4Rec."

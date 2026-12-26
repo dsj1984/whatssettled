@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2509.04792",
+  "published": "2025-09-05",
+  "title": "Where Have All the Firewalls Gone? Security Consequences of Residential IPv6 Transition",
+  "authors": "Rye et al. (2025)",
+  "results": {
+    "firewall": {
+      "title": "Does the move to new internet addresses open more home devices to attack?",
+      "topic": "Networks",
+      "subfield": "1705",
+      "result": "confirmed",
+      "word": "opening up new devices to attack",
+      "finding": "Collectively, our results show that NAT has indeed acted as the de facto firewall of the Internet, and the IPv4-to-IPv6 transition of residential networks is opening up new devices to attack."
+    }
+  }
+}

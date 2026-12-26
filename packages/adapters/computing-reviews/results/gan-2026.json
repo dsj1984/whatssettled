@@ -7,7 +7,7 @@
     "defects": {
       "title": "Does deep learning predict faulty code better than older methods?",
       "topic": "Writing software",
-      "subfield": "own:software-studies",
+      "subfield": "own:software-engineering",
       "result": "mixed",
       "word": "supports a conditional",
       "finding": "The evidence therefore supports a conditional, not universal, DL advantage whose practical value depends on architecture, validation protocol, data distri-bution, tuning quality, and deployment cost."

@@ -1,0 +1,18 @@
+{
+  "doi": "10.31234/osf.io/cw85p_v2",
+  "published": "2025-10-19",
+  "title": "How Does the Anthropomorphism of Automated Vehicles Shape Human Trust? A Systematic Review and Meta-Analysis",
+  "authors": "Arabian et al. (2025)",
+  "results": {
+    "cars": {
+      "title": "Do people trust a self-driving car more when it seems human?",
+      "topic": "People and machines",
+      "subfield": "1709",
+      "result": "not_replicated",
+      "word": "do not significantly improve trust",
+      "finding": "The results revealed that anthropomorphic interfaces, compared to non-anthropomorphic interfaces, do not significantly improve trust in AVs (Standardized Mean Difference (SMD) = 0.04, not significant).",
+      "studies": 66,
+      "participants": 5903
+    }
+  }
+}

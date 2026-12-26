@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.8173751",
+  "published": "2023-07-20",
+  "title": "[Re] Masked Autoencoders Are Small Scale Vision Learners: A Reproduction Under Resource Constraints",
+  "authors": "Charisoudis, Huth and Jansson (2023)",
+  "results": {
+    "result": {
+      "title": "Can a program learn to see by filling in the hidden parts of images?",
+      "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
+      "result": "confirmed",
+      "word": "generalize well to new datasets",
+      "finding": "We show that models trained with this framework generalize well to new datasets and conclude that the MAE is reproducible with exception for some hyperparameter choices."
+    }
+  }
+}

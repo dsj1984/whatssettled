@@ -7,6 +7,7 @@
     "result": {
       "title": "Does spreading out word meanings more evenly make a language program better?",
       "topic": "Artificial intelligence",
+      "subfield": "own:ai-language",
       "result": "mixed",
       "word": "better than the global method in some and worse in other tasks",
       "finding": "However, when it comes to semantic tasks, we found that the cluster-based method performs better than the global method in some and worse in other tasks, or that the improvements are within margin of error."

@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2510.14750",
+  "published": "2025-10-16",
+  "title": "ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems",
+  "authors": "Yüksel et al. (2025)",
+  "results": {
+    "column": {
+      "title": "Can reading one row of a memory chip damage data thousands of rows away?",
+      "topic": "Computer chips",
+      "subfield": "1708",
+      "result": "confirmed",
+      "word": "affects chips from all three major manufacturers",
+      "finding": "First, ColumnDisturb affects chips from all three major manufacturers and worsens as DRAM technology scales down to smaller node sizes (e.g., the minimum time to induce the first ColumnDisturb bitflip reduces by up to 5.06x)."
+    }
+  }
+}

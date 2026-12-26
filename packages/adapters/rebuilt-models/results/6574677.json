@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a computer learn to outline objects from simple boxes around them?",
       "topic": "Artificial intelligence",
+      "subfield": "own:computer-vision",
       "result": "confirmed",
       "word": "verified all the central claims",
       "finding": "We reproduced and verified all the central claims made by the authors in the paper, confirming the intuition behind the novel methodologies introduced in the paper."

@@ -30,7 +30,7 @@ it('quotes the question and names the report that lists it', () => {
       title: 'How fast does the average developer read code?',
       subfields: ['own:software-engineering'],
     },
-    positions: [{ value: 'stated_open', tier: 'computational' }],
+    positions: [{ value: 'stated_open', tier: 'empirical' }],
     actors: [{ kind: 'team' }],
   });
 });

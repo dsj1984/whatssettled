@@ -88,6 +88,29 @@ it.each([
   expect(addedTo(code, title)).toEqual(ids);
 });
 
+it.each([
+  ['2705', 'Do robots make surgery on the heart safer?', ['computer-science/robotics']],
+  ['3304', 'Does ChatGPT help students learn?', ['artificial-intelligence/ai-in-society']],
+  [
+    '3203',
+    'Does virtual reality calm a fear of heights?',
+    ['computer-science/human-computer-interaction'],
+  ],
+  [
+    '1408',
+    'Do companies with agile supply chains perform better?',
+    ['decision-sciences/management-science-and-operations-research'],
+  ],
+  ['1710', 'The role of comments in software readability', ['software/software-engineering']],
+])('adds a subject of computing or of decisions, to %s: "%s"', (code, title, ids) => {
+  expect(addedTo(code, title)).toEqual(ids);
+});
+
+it('leaves other meanings of AI alone, and pages on what a program computed', () => {
+  expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
+  expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);
+});
+
 it('adds nothing where the word means something else, or the page has another tier', () => {
   expect(addedTo('2104', 'Do plants need rules about emergency diesel generators?')).toEqual([]);
   expect(addedTo('2716', 'Does the gene KRT14 cause a skin disease?')).toEqual([]);

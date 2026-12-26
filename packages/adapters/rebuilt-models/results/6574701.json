@@ -7,6 +7,7 @@
     "result": {
       "title": "Can a network learn how one graph turns into another?",
       "topic": "Artificial intelligence",
+      "subfield": "own:machine-learning",
       "result": "confirmed",
       "word": "perfect scores on synthetic data sets",
       "finding": "We were able to reproduce GEN’s out-performance of a chosen baseline and its perfect scores on synthetic data sets."

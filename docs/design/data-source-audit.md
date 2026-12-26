@@ -688,6 +688,20 @@ A third outside review asked for sources that record answers in medicine, health
 - **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
 - **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
 
+### Mathematics and computing subjects that fell short, from the fifth review of 2026-12-26
+
+On that day 47 of 91 subjects in mathematics and computing were well covered. Most of the rest lacked settled findings, or had problems that stood only under a broader subject.
+
+| Source | Terms | What we take |
+| --- | --- | --- |
+| 42 papers under CC BY, found through Europe PMC and arXiv | CC BY | 42 findings on networks, chips, graphics, screens, signals and AI, added to `computing-reviews` |
+| [ReScience C](https://rescience.github.io/) | CC BY 4.0 | 16 more papers, most of them on machine learning, added to `rebuilt-models` |
+
+**Not covered, and why:**
+
+- **Mathematics of biology** (class 92) has open questions and almost no settled ones. Its named theorems stand under other classes, and what is settled about living things is in the life sciences.
+- **Cryptography** has no open questions. Its sources list broken and unbroken schemes, and "no attack is known" is not an open question.
+
 ### Planning, software and forecasts, from the fourth review of 2026-12-26
 
 Checked 2026-12-26. The review asked for decision science, software verification, data and search, computing in science, and forecasting. Sources that record answers came first.
@@ -719,7 +733,7 @@ Checked 2026-12-26. The review asked for decision science, software verification
 - **SV-COMP and the hardware checking contest** test the tools. The answers are known in advance.
 - **QPLIB** overlaps with MINLPLib. **SNDlib** shows its results only through a program in the page.
 - **Metaculus and Manifold** do not allow their questions to be copied into another collection without permission.
-- **The other papers of ReScience C,** about 150, are not read yet. They can be added to `rebuilt-models` in the same form.
+- **The other papers of ReScience C,** about 135, are not read yet. They can be added to `rebuilt-models` in the same form.
 
 ### Mathematics and computing, from the third review of 2026-12-26
 

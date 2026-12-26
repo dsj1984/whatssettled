@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2310.15672",
+  "published": "2023-10-24",
+  "title": "How Much Context Does My Attention-Based ASR System Need?",
+  "authors": "Flynn and Ragni (2023)",
+  "results": {
+    "context": {
+      "title": "Does speech recognition improve when it learns from minutes of sound at a time?",
+      "topic": "Sound and signals",
+      "subfield": "1711",
+      "result": "confirmed",
+      "word": "demonstrate a benefit",
+      "finding": "Results demonstrate a benefit from training with up to 21.8 minutes of acoustic context, showing up to a 14.5% relative improvement from a baseline trained with 10 seconds of context."
+    }
+  }
+}
