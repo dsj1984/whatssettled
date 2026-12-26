@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/tac.2025.3538775",
+  "title": "Chattering Phenomena in Time-Optimal Control for High-Order Chain-of-Integrator Systems With Full State Constraints",
+  "authors": "Wang and others",
+  "year": "2025",
+  "published": "2025-02-05",
+  "license": "CC-BY-4.0",
+  "topic": "Control theory",
+  "subfield": "2207",
+  "questions": {
+    "1": "What is the fastest way to steer a complex system within limits on every state?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Time-optimal control for high-order chain-of-integrator systems with full state constraints remains an open and challenging problem within the discipline of optimal control.",
+      "word": "open and challenging problem"
+    }
+  }
+}

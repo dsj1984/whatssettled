@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.powtec.2026.122630",
+  "title": "Metal powder atomization: A literature review and experimental comparison",
+  "authors": "Erich and others",
+  "year": "2026",
+  "published": "2026-05-08",
+  "license": "CC-BY-4.0",
+  "topic": "Metal powder",
+  "subfield": "2210",
+  "questions": {
+    "1": "How does molten metal break up into powder?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the mechanisms underlying this process are intricate, differ for each atomization technique, and are not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

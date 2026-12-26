@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s11116-025-10653-2",
+  "title": "Multimodality in the Swiss new normal: data collection methods and response behavior in a multi-stage survey with linked stated preference designs",
+  "authors": "Heimgartner and Axhausen",
+  "year": "2025",
+  "published": "2025-07-22",
+  "license": "CC-BY-4.0",
+  "topic": "Working from home",
+  "subfield": "3313",
+  "questions": {
+    "1": "Does working from home save energy once all its side effects are counted?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The net benefits of telework for energy consumption and its climate impact remain ambiguous, as the potential higher-order effects that might offset energy savings from reduced commuting are still under debate.",
+      "word": "still under debate"
+    }
+  }
+}

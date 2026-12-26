@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s41315-022-00262-y",
+  "title": "An imitation learning approach for the control of a low-cost low-accuracy robotic arm for unstructured environments",
+  "authors": "Bonsignorio and others",
+  "year": "2022",
+  "published": "2022-11-11",
+  "license": "CC-BY-4.0",
+  "topic": "Robot arms",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can a cheap robot arm be steered reliably by camera?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The image-based control of manipulation arms is still an unsolved problem, at least under challenging conditions such as those here addressed.",
+      "word": "unsolved problem"
+    }
+  }
+}

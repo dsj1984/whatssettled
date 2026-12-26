@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/tcad.2025.3644293",
+  "title": "An Updated Assessment of Reinforcement Learning for Macro Placement",
+  "authors": "Cheng and others",
+  "year": "2025",
+  "published": "2025-12-15",
+  "license": "CC-BY-4.0",
+  "topic": "Chip design",
+  "subfield": "2208",
+  "questions": {
+    "1": "Does AI trained on earlier chips get better at laying out new ones?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Our study affords insights into reproducibility and reporting in the research literature, and points out still-missing confirmations (e.g., of CT’s scalability and pre-training methodology) that remain open questions for the research community.",
+      "word": "open questions"
+    }
+  }
+}

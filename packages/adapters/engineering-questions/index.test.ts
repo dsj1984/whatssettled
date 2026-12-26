@@ -58,9 +58,13 @@ it.each([
   ['renewable energy', '2105', 25],
   ['devices for the body', '2204', 15],
   ['structures and roads', '2205', 20],
-  ['electronics', '2208', 10],
+  ['electronics', '2208', 30],
   ['manufacturing', '2209', 15],
-  ['machines', '2210', 10],
+  ['machines', '2210', 30],
+  ['robots and control', '2207', 15],
+  ['signals', '1711', 6],
+  ['architecture', '2216', 4],
+  ['chips and light', 'own:semiconductors', 3],
   ['buildings', '2215', 5],
 ])('has questions on %s', (_, code, least) => {
   const found = records.filter(({ fields }) => fields.subfield === code);

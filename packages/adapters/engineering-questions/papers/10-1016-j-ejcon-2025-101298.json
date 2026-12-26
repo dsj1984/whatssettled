@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.ejcon.2025.101298",
+  "title": "Robust stability and performance analysis in the presence of LTI and LTV uncertainties with bounded rates of variation",
+  "authors": "Casati and others",
+  "year": "2025",
+  "published": "2025-07-30",
+  "license": "CC-BY-4.0",
+  "topic": "Control theory",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can we check that a system stays stable when its uncertainties change slowly?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The assessment of robust stability and performance of systems affected by Linear Time-Invariant (LTI) and Linear Time-Varying (LTV) uncertainties with bounded rates of variation is still an open problem and yet of importance.",
+      "word": "open problem"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/iros55552.2023.10341520",
+  "title": "Non-Parametric Self-Identification and Model Predictive Control of Dexterous In-Hand Manipulation",
+  "authors": "Chanrungmaneekul and others",
+  "year": "2023",
+  "published": "2023-10-01",
+  "license": "CC-BY-4.0",
+  "topic": "Robot hands",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can a robot hand learn a model of the object it is turning in its fingers?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Building hand-object models for dexterous in-hand manipulation remains a crucial and open problem.",
+      "word": "open problem"
+    }
+  }
+}

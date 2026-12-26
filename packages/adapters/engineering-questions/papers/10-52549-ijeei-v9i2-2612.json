@@ -1,0 +1,19 @@
+{
+  "doi": "10.52549/ijeei.v9i2.2612",
+  "title": "A Novel Approach for the Power Ramping Metrics",
+  "authors": "Eltohamy and others",
+  "year": "2021",
+  "published": "2021-06-10",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2208",
+  "questions": {
+    "1": "What counts as a ramp, a sudden change in wind or solar power?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "So far, there is no consensus on a precise definition for the ramp event and so far there are hardly any metrics describing the ramping features of a power system.",
+      "word": "no consensus"
+    }
+  }
+}

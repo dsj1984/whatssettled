@@ -1,0 +1,19 @@
+{
+  "doi": "10.1088/2515-7655/ac0c04",
+  "title": "Degradation in lithium ion battery current collectors",
+  "authors": "Guo and others",
+  "year": "2021",
+  "published": "2021-07-01",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "How do the metal foils inside lithium batteries corrode?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Corrosion of these metal foils is significantly detrimental to the overall performance of an LIB, however the mechanisms of this degradation are poorly understood.",
+      "word": "poorly understood"
+    }
+  }
+}

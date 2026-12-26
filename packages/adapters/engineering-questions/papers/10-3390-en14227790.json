@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/en14227790",
+  "title": "Two-Coil Receiver for Electrical Vehicles in Dynamic Wireless Power Transfer",
+  "authors": "Campi and others",
+  "year": "2021",
+  "published": "2021-11-21",
+  "license": "CC-BY-4.0",
+  "topic": "Wireless power",
+  "subfield": "2208",
+  "questions": {
+    "1": "How can a road charge a moving car evenly as it passes from coil to coil?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An open problem with this technology is the variation of the coupling factor as a vehicle switches from one transmitting coil to another during its motion.",
+      "word": "open problem"
+    }
+  }
+}

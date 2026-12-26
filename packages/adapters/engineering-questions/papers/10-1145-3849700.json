@@ -1,0 +1,19 @@
+{
+  "doi": "10.1145/3849700",
+  "title": "Multi-Level Text Alignment for Interpretable and Uncertainty-Aware Time Series Forecasting with LLMs",
+  "authors": "Zhao and others",
+  "year": "2026",
+  "published": "2026-11-05",
+  "license": "CC-BY-4.0",
+  "topic": "Time series",
+  "subfield": "1711",
+  "questions": {
+    "1": "Can language models forecast time series accurately and still explain themselves?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While LLMs have shown success on natural language tasks, aligning time series tokens with the semantic space of LLMs while preserving both accuracy and interpretability remains an open problem.",
+      "word": "open problem"
+    }
+  }
+}

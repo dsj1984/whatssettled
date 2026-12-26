@@ -1,0 +1,19 @@
+{
+  "doi": "10.17794/rgn.2026.1.14",
+  "title": "A Review on Recent Studies in the Area of Conjugate Heat Transfer Modelling in Transformers",
+  "authors": "Cukrov and others",
+  "year": "2026",
+  "published": "2026-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Transformers",
+  "subfield": "2210",
+  "questions": {
+    "1": "Where is the hottest spot in a power transformer, and how hot does it get?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Still, the determination of the hot-spot temperature in the transformer is an open problem.",
+      "word": "open problem"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s24020664",
+  "title": "Fingerprint Recognition in Forensic Scenarios",
+  "authors": "Martins and others",
+  "year": "2024",
+  "published": "2024-01-20",
+  "license": "CC-BY-4.0",
+  "topic": "Fingerprints",
+  "subfield": "1711",
+  "questions": {
+    "1": "How can fingerprints be matched reliably in large databases?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The design of a system that can match the details of different images is still an open problem, especially when applied to large databases or, to real-time applications in forensic scenarios using mobile devices.",
+      "word": "open problem"
+    }
+  }
+}

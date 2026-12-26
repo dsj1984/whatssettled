@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/pip.3240",
+  "title": "Development of advanced hydrogenation processes for silicon solar cells via an improved understanding of the behaviour of hydrogen in silicon",
+  "authors": "Hallam and others",
+  "year": "2020",
+  "published": "2020-01-10",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "own:semiconductors",
+  "questions": {
+    "1": "How does hydrogen behave inside silicon solar cells?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Hydrogen passivation is incorporated into virtually all silicon solar cells, yet the properties of hydrogen in silicon are still poorly understood.",
+      "word": "still poorly understood"
+    }
+  }
+}

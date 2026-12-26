@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/engproc2026168027",
+  "title": "The Energy-Dispersion Index: A Unified Metric for Automated Variational Mode Decomposition in Bearing Fault Diagnosis",
+  "authors": "Bagri and others",
+  "year": "2026",
+  "published": "2026-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Machine monitoring",
+  "subfield": "1711",
+  "questions": {
+    "1": "How should the settings be chosen when splitting a vibration signal into its parts?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "To this day, there exists no consensus method for automating the selection of the main VMD parameters: the mode count (K), the penalty factor (α) and the reconstruction tolerance (τ).",
+      "word": "no consensus"
+    }
+  }
+}
