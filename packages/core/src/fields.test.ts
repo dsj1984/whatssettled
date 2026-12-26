@@ -37,7 +37,10 @@ it('has history as a field with parts of our own, and archaeology beside it', ()
 
 it('has linguistics as one field, which OpenAlex files in two places', () => {
   for (const subfield of ['1203', '3310'])
-    expect(placeOfSubfield(subfield)?.rows).toMatchObject([{ id: 'linguistics' }]);
+    expect(placeOfSubfield(subfield)?.rows).toMatchObject([
+      { id: 'linguistics' },
+      { id: 'linguistics/language-use' },
+    ]);
   expect(OPEN_FIELDS.has('linguistics')).toBe(true);
   // Scholars argue for a reading of a script, and test a rule of grammar.
   expect(placeOfOwnField('writing-systems')).toMatchObject({
@@ -214,7 +217,7 @@ it('has the arts beside philosophy and religion', () => {
   for (const [subfield, id] of [
     ['1208', 'arts/literature'],
     ['1210', 'arts/music'],
-    ['1213', 'art-history'],
+    ['1213', 'art-history/works-of-art'],
     ['1211', 'arts-and-humanities/philosophy'],
   ] as const) {
     const place = placeOfSubfield(subfield);

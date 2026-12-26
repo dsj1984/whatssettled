@@ -2,6 +2,7 @@ import type { Source } from '@whatssettled/core';
 import { expect, it } from 'vitest';
 import { AREAS, areaOf } from './areas.ts';
 import { coverage, LEAST_OF_EACH, publisherOf, subjectCoverage } from './coverage.ts';
+import { familyGroups, fieldGroups } from './lists.ts';
 import { states } from './testing.ts';
 
 const source = (id: string, home_url: string, upstream_id: string | null = null) =>
@@ -40,4 +41,19 @@ it('counts a subject once, and as covered only with enough of all three', () => 
   expect(whole.all).toBeLessThanOrEqual(Math.min(whole.open, whole.settled, whole.sources));
   for (const { publishers } of subjects)
     for (const count of publishers.values()) expect(count).toBeGreaterThanOrEqual(LEAST_OF_EACH);
+});
+
+it('calls open what the filter does', () => {
+  const open = new Set(
+    familyGroups(states).find(({ filter }) => filter.group === 'open')?.problems,
+  );
+  const lists = new Map(
+    fieldGroups(states).map(({ filter, problems }) => [filter.field, problems]),
+  );
+  const subjects = subjectCoverage(states);
+  for (const { field, open: count } of subjects)
+    expect(count).toBe(lists.get(field)?.filter((problem) => open.has(problem)).length);
+  // Not everything unsettled is open.
+  const unsettled = subjects.map((each) => (lists.get(each.field)?.length ?? 0) - each.settled);
+  expect(subjects.some(({ open: count }, i) => count < (unsettled[i] ?? 0))).toBe(true);
 });

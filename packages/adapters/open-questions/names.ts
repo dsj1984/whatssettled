@@ -1763,7 +1763,7 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
     ]),
   ),
   List_of_unsolved_historical_mysteries_and_proposed_explanations: Object.fromEntries(
-    list('1202', [
+    list('own:historical-events', [
       [
         'sea-peoples',
         'Sea Peoples',
