@@ -2,6 +2,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { canonicalJson } from '@whatssettled/core';
 import { z } from 'zod';
+import { ROUNDS } from './money.ts';
 import { draftSchema } from './schema.ts';
 
 const usd = z.number().nonnegative();
@@ -24,7 +25,7 @@ export const batchSchema = z.strictObject({
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
   /** Left out for a batch that the monthly cap covers. */
-  round: z.enum(['lists', 'texts', 'settled', 'arxiv', 'arxiv-rest', 'field-texts']).optional(),
+  round: z.enum(ROUNDS).optional(),
 });
 
 export type BatchRecord = z.infer<typeof batchSchema>;

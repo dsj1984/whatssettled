@@ -1,6 +1,6 @@
 import type { Dataset } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
-import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
+import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from '../model.ts';
 import { spentInMonth } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { addVersion, fakeReader, sampleData } from '../testing.ts';
@@ -326,6 +326,60 @@ describe('QuestionWriter', () => {
       'arxiv-rest',
       'arxiv-rest',
     ]);
+  });
+
+  it('reads what MathOverflow asks, and pays with the extra key alone', async () => {
+    const data = sampleData(1);
+    for (const row of data.statement_versions) {
+      const source_record_version_id = `mathoverflow:${row.statement_id.slice(1)}@1`;
+      Object.assign(row, { kind: 'natural', language: 'en', body: null, source_record_version_id });
+    }
+    const read: string[] = [];
+    const readAsked = async (id: string) => {
+      read.push(id);
+      return 'Is it true?';
+    };
+    const run = async (more: Partial<Parameters<typeof setup>[0]['more']>, has = true) => {
+      const model = Object.assign(new FakeModel(), {
+        has: (key: string) => key === 'usual' || has,
+      });
+      const { state, writer } = setup({
+        data: structuredClone(data),
+        model,
+        more: { reader: fakeReader({ readAsked }), ...more },
+      });
+      await finish(writer);
+      return { state, model };
+    };
+    // The usual key has nothing left under its ceiling, which must not matter.
+    const charge = { submitted_at: '2026-12-25T20:00:00Z', reserved_usd: 0 };
+    const usual = { ...charge, settled: { usd: 110 }, round: 'texts' as const };
+    const { state, model } = await run({ otherCharges: () => [usual] });
+    expect(model.batches.flat()[0]?.user).toContain('<asked>\nIs it true?');
+    expect(new Set(read).size).toBe(1);
+    expect(state.batches.map((batch) => batch.round)).toEqual(['mathoverflow', 'mathoverflow']);
+
+    expect((await run({}, false)).model.batches).toEqual([]);
+    const extra = { ...charge, settled: { usd: 199.99 }, round: 'mathoverflow' as const };
+    expect((await run({ otherCharges: () => [extra] })).model.batches).toEqual([]);
+  });
+
+  it('goes on with the usual key when the extra one is refused', async () => {
+    const data = sampleData(2);
+    for (const row of data.statement_versions.filter((each) => each.statement_id < 'S2')) {
+      const source_record_version_id = `mathoverflow:${row.statement_id.slice(1)}@1`;
+      Object.assign(row, { kind: 'natural', language: 'en', body: null, source_record_version_id });
+    }
+    const model = new FakeModel();
+    const submit = model.submit.bind(model);
+    model.submit = async (requests, key?: string) => {
+      if (key === 'extra') throw new BatchRejected('no credit');
+      return submit(requests);
+    };
+    const { state, writer } = setup({ data, model });
+    await finish(writer);
+    expect(data.questions.map((row) => row.problem_id)).toEqual(['P2']);
+    expect(state.batches.every((batch) => batch.round === undefined)).toBe(true);
   });
 
   it('stays under the ceiling over all spending until it ends', async () => {

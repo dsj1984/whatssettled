@@ -11,6 +11,7 @@ import { createAnthropicModel } from './model.ts';
 import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
 import { buildPack } from './pack.ts';
 import { draftRequest, PROMPTS } from './prompts.ts';
+import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand } from './questions/cli.ts';
 import { questionState } from './questions/state.ts';
 import { createReferenceReader } from './references.ts';
@@ -97,6 +98,10 @@ async function main(): Promise<void> {
         ...createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
         read: createReferenceReader(createHttpClient({ minIntervalMs: PAPER_INTERVAL_MS })).read,
         ...createArticleReader(createHttpClient({ minIntervalMs: ARTICLE_INTERVAL_MS })),
+        ...createAskedReader(
+          createHttpClient({ minIntervalMs: ARTICLE_INTERVAL_MS }),
+          mathOverflowIds(await store.read('source_records')),
+        ),
       },
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
       writers: values.writers,

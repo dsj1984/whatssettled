@@ -66,7 +66,11 @@ their names, so the model reads their Wikipedia article. Of the open problems fr
 the 1,500 whose papers are cited most have $42, once, as `arxiv`, and the rest from there
 have $37, once, as `arxiv-rest`. They are fixed in `questions/arxiv-papers.json`, and the model reads the abstract too. Until
 January 17, 2027 a ceiling (`CEILING` in `money.ts`) holds for all rounds and months
-together. A question
+together. The
+questions from MathOverflow have $35, once, as `mathoverflow`, on a key of their own
+(`ANTHROPIC_API_KEY_DAN_ORG`), which stops at $200 for all its rounds and does not count
+toward the ceiling. We keep only the title of such a question, so the model reads its
+text on MathOverflow, and we never store that. A question
 costs about $0.03, so count a field's problems, and have the cost approved,
 before you add it.
 

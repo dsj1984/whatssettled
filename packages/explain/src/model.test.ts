@@ -115,23 +115,23 @@ describe('createAnthropicModel', () => {
       [`GET ${URL_ROOT}/b1/results`]: () =>
         new Response(lines.map((line) => `${JSON.stringify(line)}\n`).join('')),
     });
-    expect(await model.submit([request])).toBe('b1');
-    const replies = await model.collect('b1');
+    expect(await model.submit([request], 'usual')).toBe('b1');
+    const replies = await model.collect('b1', 'usual');
     expect(replies?.get('P1-check-1')?.json).toEqual({ issues: [] });
     expect(replies?.get('P2-check-1')).toMatchObject({ json: null, reason: 'expired' });
   });
 
   it('says when a batch is still running', async () => {
     expect(
-      await modelFor({ [`GET ${URL_ROOT}/b1`]: batch('in_progress') }).collect('b1'),
+      await modelFor({ [`GET ${URL_ROOT}/b1`]: batch('in_progress') }).collect('b1', 'usual'),
     ).toBeNull();
   });
 
   it('tells a refused batch from one that may have started', async () => {
     const failing = (status: number) =>
       modelFor({ [`POST ${URL_ROOT}`]: () => Response.json({ type: 'error' }, { status }) });
-    await expect(failing(401).submit([request])).rejects.toThrow(BatchRejected);
-    await expect(failing(500).submit([request])).rejects.not.toThrow(BatchRejected);
+    await expect(failing(401).submit([request], 'usual')).rejects.toThrow(BatchRejected);
+    await expect(failing(500).submit([request], 'usual')).rejects.not.toThrow(BatchRejected);
   });
 
   it('repeats why the API refused a batch', async () => {
@@ -139,6 +139,8 @@ describe('createAnthropicModel', () => {
     const model = modelFor({
       [`POST ${URL_ROOT}`]: () => Response.json({ type: 'error', error }, { status: 400 }),
     });
-    await expect(model.submit([request])).rejects.toThrow(/400 .*The usage limit is reached/);
+    await expect(model.submit([request], 'usual')).rejects.toThrow(
+      /400 .*The usage limit is reached/,
+    );
   });
 });

@@ -1,7 +1,13 @@
 import { type Dataset, parseId } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, leftInRound, MONTHLY_CAP_USD, spentInMonth } from '../money.ts';
+import {
+  type Charge,
+  leftInRound,
+  leftOnExtraKey,
+  MONTHLY_CAP_USD,
+  spentInMonth,
+} from '../money.ts';
 import { QUESTION_PROMPT, writeRequest } from './prompts.ts';
 import { type QuestionState, questionState } from './state.ts';
 import { parseWriters, spread, Trial } from './trial.ts';
@@ -49,6 +55,8 @@ function readOnce(reader: QuestionReader): QuestionReader {
     readSourceFile: (url, commit) =>
       once(`${url} ${commit}`, () => reader.readSourceFile(url, commit)),
     readArticle: (url) => once(url, () => reader.readArticle(url)),
+    // It keeps what it has read, a hundred questions at a time.
+    readAsked: (id) => reader.readAsked(id),
   };
 }
 
@@ -62,6 +70,8 @@ function describeStatus(data: Dataset, state: QuestionState, others: readonly Ch
     `Left of the money for settled problems: $${leftInRound(state.batches, 'settled').toFixed(3)}`,
     `Left of the money for problems from arXiv: $${leftInRound(state.batches, 'arxiv').toFixed(3)}`,
     `Left of the money for the rest of them: $${leftInRound(state.batches, 'arxiv-rest').toFixed(3)}`,
+    `Left of the money for MathOverflow: $${leftInRound(state.batches, 'mathoverflow').toFixed(3)}`,
+    `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,

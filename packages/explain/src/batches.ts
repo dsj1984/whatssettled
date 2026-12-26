@@ -2,7 +2,10 @@ import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } fr
 import {
   addUsage,
   type Charge,
+  type Key,
+  keyOf,
   leftInRound,
+  leftOnExtraKey,
   leftUnderCeiling,
   MONTHLY_CAP_USD,
   NO_USAGE,
@@ -38,6 +41,8 @@ export interface BatchesOptions<R> {
  */
 export class Batches<R = ModelRequest> {
   readonly #options: BatchesOptions<R>;
+  /** The provider turned the extra key down, which must not stop the work on the usual one. */
+  #extraRefused = false;
 
   constructor(options: BatchesOptions<R>) {
     this.#options = options;
@@ -51,8 +56,15 @@ export class Batches<R = ModelRequest> {
     this.#options.log?.(line);
   }
 
+  /** Without the batches of a key that this run does not hold, for which waiting is no use. */
   get running(): boolean {
-    return this.#options.batches.some((batch) => batch.settled === null);
+    return this.#options.batches.some(
+      (batch) => batch.settled === null && this.#holds(keyOf(batch.round)),
+    );
+  }
+
+  #holds(key: Key): boolean {
+    return this.#options.model.has?.(key) ?? true;
   }
 
   /** A run died while creating a batch. It may be running, so its price stays on the books. */
@@ -77,7 +89,9 @@ export class Batches<R = ModelRequest> {
   ): Promise<void> {
     for (const batch of this.#options.batches) {
       if (batch.settled !== null || batch.id === null) continue;
-      const replies = await this.#options.model.collect(batch.id);
+      const key = keyOf(batch.round);
+      if (!this.#holds(key)) continue;
+      const replies = await this.#options.model.collect(batch.id, key);
       if (replies === null) continue;
       const all = [...replies.values()];
       const usage = all.reduce((sum, each) => addUsage(sum, each.usage), NO_USAGE);
@@ -93,7 +107,17 @@ export class Batches<R = ModelRequest> {
   /** Whether this much more is sure to stay under the cap, or within the round that pays. */
   hasRoomFor(usd: number, round?: Round): boolean {
     const everything = [...this.#options.batches, ...(this.#options.otherCharges?.() ?? [])];
-    if (usd > leftUnderCeiling(everything, this.#now)) {
+    if (keyOf(round) === 'extra') {
+      if (this.#extraRefused) return false;
+      if (!this.#holds('extra')) {
+        this.#log(`There is no key for the round "${round}". It waits.`);
+        return false;
+      }
+      if (usd > leftOnExtraKey(everything)) {
+        this.#log('The money on the extra key is used up. The rest waits.');
+        return false;
+      }
+    } else if (usd > leftUnderCeiling(everything, this.#now)) {
       this.#log('The ceiling over all spending is reached. The rest waits.');
       return false;
     }
@@ -128,11 +152,16 @@ export class Batches<R = ModelRequest> {
     await save();
     let id: string;
     try {
-      id = await model.submit(requests);
+      id = await model.submit(requests, keyOf(round));
     } catch (error) {
       if (error instanceof BatchRejected) {
         batches.splice(batches.indexOf(batch), 1);
         await save();
+        if (keyOf(round) === 'extra') {
+          this.#extraRefused = true;
+          this.#log(`The extra key was refused, so its work waits. ${error.message}`);
+          return;
+        }
       }
       throw error;
     }

@@ -1,4 +1,4 @@
-import type { Dataset, Question } from '@whatssettled/core';
+import type { Dataset, Question, StatementVersion } from '@whatssettled/core';
 import type { ArticleReader } from '../article.ts';
 import { Batches, MISSING } from '../batches.ts';
 import { lintQuestion } from '../lint.ts';
@@ -6,6 +6,7 @@ import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../mod
 import { type Charge, type Round, worstCost } from '../money.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
+import { type AskedReader, askedByProblem, describeAsked } from './asked.ts';
 import { describeNamed, type NamedProblem, namedByProblem } from './named.ts';
 import {
   checkRequest,
@@ -35,7 +36,9 @@ export const CHECKER: ModelSettings = {
 };
 
 /** What the writer and the checker read about a problem. */
-export type QuestionReader = Pick<ReferenceReader, 'read' | 'readSourceFile'> & ArticleReader;
+export type QuestionReader = Pick<ReferenceReader, 'read' | 'readSourceFile'> &
+  ArticleReader &
+  AskedReader;
 
 export interface QuestionWork {
   readonly data: Dataset;
@@ -64,6 +67,8 @@ export class QuestionWriter {
   readonly #wordings: ReadonlyMap<string, readonly Wording[]>;
   /** Those that we know only by name. */
   readonly #named: ReadonlyMap<string, NamedProblem>;
+  /** Those that MathOverflow asks, whose text stays there. */
+  readonly #asked: ReadonlyMap<string, StatementVersion>;
   readonly #batches: Batches;
   readonly #listed: ReadonlyMap<string, Round | null>;
   readonly #names: (problemId: string) => { aliases: string[]; fields: string[] };
@@ -75,6 +80,7 @@ export class QuestionWriter {
     this.#versions = new CurrentVersions(work.data);
     this.#wordings = wordingsByProblem(work.data, this.#versions);
     this.#named = namedByProblem(work.data, this.#versions);
+    this.#asked = askedByProblem(work.data, this.#versions);
     this.#listed = listedProblems(work.data);
     this.#batches = new Batches({ ...work, batches: work.state.batches });
     this.#names = namesOf(work.data);
@@ -108,6 +114,7 @@ export class QuestionWriter {
   get #basis(): ReadonlyMap<string, readonly string[]> {
     const basis = new Map<string, readonly string[]>();
     for (const [id, { version }] of this.#named) basis.set(id, [version.id]);
+    for (const [id, version] of this.#asked) basis.set(id, [version.id]);
     // Last, so that a wording comes before a name.
     for (const [id, list] of this.#wordings) {
       basis.set(
@@ -143,7 +150,9 @@ export class QuestionWriter {
       (row) =>
         row.state === 'ai_checked' &&
         row.prompt_version !== QUESTION_PROMPT_VERSION &&
-        (this.#wordings.has(row.problem_id) || this.#named.has(row.problem_id)) &&
+        (this.#wordings.has(row.problem_id) ||
+          this.#named.has(row.problem_id) ||
+          this.#asked.has(row.problem_id)) &&
         !busy.has(row.problem_id),
     );
     for (const row of old) {
@@ -167,10 +176,12 @@ export class QuestionWriter {
     const problem = this.#work.data.problems.find((row) => row.id === problemId);
     const wordings = this.#wordings.get(problemId);
     const named = this.#named.get(problemId);
+    const asked = this.#asked.get(problemId);
     const names = this.#names(problemId);
     const { reader } = this.#work;
     if (problem && wordings) return describeProblem(problem, wordings, names, reader);
     if (problem && named) return describeNamed(problem, named, names, reader);
+    if (problem && asked) return describeAsked(problem, asked, names, reader);
     throw new Error(`${problemId} has no wording to ask about`);
   }
 
@@ -297,7 +308,7 @@ export class QuestionWriter {
       return null;
     }
     if (description === null) {
-      this.#drop(item, ['there is no article to read']);
+      this.#drop(item, ['there is no text to read']);
       return null;
     }
     const checking = item.stage === 'question-check';
@@ -318,6 +329,7 @@ export class QuestionWriter {
     await this.#submitFor('settled');
     await this.#submitFor('arxiv');
     await this.#submitFor('arxiv-rest');
+    await this.#submitFor('mathoverflow');
   }
 
   /** One batch for the problems that this round pays for, or that the monthly cap covers. */
