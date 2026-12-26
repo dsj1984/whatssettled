@@ -27,14 +27,19 @@ const saysOf = new Map(CHECKERS.map(({ word, says }) => [word, says]));
 const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No date'))];
 ---
 <Page
-  title="Is AI speeding up answers? | What’s Settled"
+  title="How AI is speeding up answers | What’s Settled"
   description="Questions that AI helped answer, month by month, and who checked each answer."
 >
   <div class="band full">
-    <h1>Is AI speeding up answers?</h1>
+    <h1>How AI is speeding up answers</h1>
     <p class="ask">
+      Our hypothesis: AI is speeding up answers, and will keep doing so as more people use it and
+      its abilities improve.
+    </p>
+    <p class="ask evidence">
+      <strong>The evidence so far.</strong>{' '}
       {answers.length > 0
-        ? `In mathematics, AI has helped answer ${count(answers.length)} questions since ${since}, each checked by someone other than its authors. Whether answers come faster overall is not known, as no record shows what people would have found without it.`
+        ? `In mathematics, AI has helped answer ${count(answers.length)} questions since ${since}, each checked by someone other than its authors.${compared.withAi > 0 ? ` It helped with ${share}% of the Erdős problems marked as settled in that time.` : ''}`
         : 'No checked answer that AI helped find is on record yet.'}
     </p>
     <div class="band-links">
@@ -108,7 +113,8 @@ const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No da
           />
           <p class="fine dim">
             Dark: AI helped, and the answer was checked. Pale: no checked part of AI is on record. The month is when
-            the database marked it, which can be long after the answer was found.
+            the database marked it, which can be long after the answer was found. No record shows which answers
+            people would have found without AI, or how soon.
           </p>
         </Section>
       )}
