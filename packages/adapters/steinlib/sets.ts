@@ -45,7 +45,7 @@ export const SETS: Readonly<Record<string, string>> = {
   PUC: 'networks built to be hard',
   SP: 'networks built by hand',
   TAQ: CHIPS,
-  TSPFST: 'point sets of the traveling salesman problem',
+  TSPFST: 'points of well-known round trips',
   WRP3: WIRES,
   WRP4: WIRES,
   X: 'maps of sights and cities',

@@ -35,7 +35,7 @@ const describe = ({ points, to_join, shortest, is_solved }: Network) =>
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     Object.entries(tableOf(item)).map(([set, rows]) => ({
