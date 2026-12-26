@@ -79,7 +79,7 @@ function programsIn(item: RawItem): { id: string; title: string; fields: Fields 
 /** Programs and methods that were proved correct, with each step of the proof checked by computer. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     programsIn(item).map(({ id, title, fields }) => ({
@@ -105,7 +105,9 @@ export const adapter = defineAdapter({
       on,
       facts: [
         { name: 'About', value: topic },
-        { name: 'Checked by', value: 'The proof assistant Isabelle' },
+        ...(status === 'proved'
+          ? [{ name: 'Checked by', value: 'The proof assistant Isabelle' }]
+          : []),
         ...(note ? [{ name: 'What it leaves out', value: note }] : []),
       ],
     });

@@ -45,6 +45,10 @@ it('keeps what the proofs of a kernel do not cover open', () => {
     value: 'open',
     original_word: 'Unverified',
   });
+  // Nobody has checked a proof that does not exist.
+  expect(factsOf('sel4-boot').statements[0]?.context_json).toMatchObject({
+    facts: [{ name: 'About', value: 'The seL4 operating system' }],
+  });
 });
 
 it('asks nothing twice', () => {
