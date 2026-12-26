@@ -109,6 +109,7 @@ it('files small fields about care as parts of a larger one, which keep the rules
     '3616': 'medicine/health-professions',
     '2713': 'public-health/epidemiology',
     '2739': 'public-health/population-health',
+    '2307': 'public-health/chemical-hazards',
     '2916': 'public-health/nutrition',
     '3306': 'public-health/social-care',
   };
@@ -138,4 +139,28 @@ it('has an open field for every one of our own that a subfield leads to', () => 
   }
   // Scholars argue about dates, and test a claim about people.
   expect(placeOfSubfield('3314')).toMatchObject({ field: 'archaeology', tier: 'empirical' });
+});
+
+it('has a place for the subjects of the third outside review', () => {
+  const places = {
+    'automated-reasoning': 'computer-science',
+    birds: 'ecology',
+    crime: 'law-and-politics',
+    'extreme-weather': 'climate',
+    'forensic-science': 'law-and-politics',
+    housing: 'social-sciences',
+    jobs: 'economics',
+    'marine-life': 'ecology',
+    measurement: 'physics',
+    meteorites: 'earth-science',
+    minerals: 'earth-science',
+    poverty: 'economics',
+    reading: 'education',
+    'road-safety': 'engineering',
+  };
+  for (const [part, field] of Object.entries(places)) {
+    const place = placeOfCode(`own:${part}`);
+    expect(place?.rows.at(-1)).toMatchObject({ id: `${field}/${part}`, parent_id: field });
+    expect(OPEN_FIELDS.has(place?.field ?? ''), part).toBe(true);
+  }
 });
