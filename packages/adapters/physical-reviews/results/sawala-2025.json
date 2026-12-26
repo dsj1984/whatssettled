@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41550-025-02563-1",
+  "published": "2025-06-02",
+  "title": "No certainty of a Milky Way–Andromeda collision",
+  "authors": "Sawala et al. (2025)",
+  "results": {
+    "andromeda": {
+      "title": "Is it certain that the Milky Way and the Andromeda galaxy will collide?",
+      "topic": "The future of the Milky Way",
+      "subfield": "own:galaxies",
+      "result": "not_replicated",
+      "word": "close to 50%",
+      "finding": "In the full system, we found that uncertainties in the present positions, motions and masses of all galaxies leave room for drastically different outcomes and a probability of close to 50% that there will be no Milky Way–Andromeda merger during the next 10 billion years."
+    }
+  }
+}

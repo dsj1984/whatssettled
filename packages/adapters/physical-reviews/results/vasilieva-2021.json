@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-020-80082-x",
+  "published": "2021-01-12",
+  "title": "Laser-induced melting of two-dimensional dusty plasma system in RF discharge",
+  "authors": "Vasilieva et al. (2021)",
+  "results": {
+    "melting": {
+      "title": "Does a flat crystal of dust in plasma melt in two steps?",
+      "topic": "Melting in two dimensions",
+      "subfield": "own:soft-matter",
+      "result": "confirmed",
+      "word": "clear evidence of a two-stage melting process",
+      "finding": "We present a detailed analysis of experimental study, which shows clear evidence of a two-stage melting process of a quasi-two-dimensional dusty plasma system in a high-frequency gas discharge."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/acp-24-3009-2024",
+  "published": "2024-03-08",
+  "title": "Individual coal mine methane emissions constrained by eddy covariance measurements: low bias and missing sources",
+  "authors": "Qin et al. (2024)",
+  "results": {
+    "coal-mines": {
+      "title": "Do global lists of emissions get the methane from coal mines in Shanxi right?",
+      "topic": "Coal",
+      "subfield": "2103",
+      "result": "mixed",
+      "word": "they underestimate CMM in general on a mine-by-mine basis",
+      "finding": "Second, both datasets have a very large amount of emissions which occur where there are no coal mines and no CH4-emitting industry, indicating that there are significant spatial disparities, with the overlapped portion of CMM emissions where mines exist consistently close to the 30th percentile of this work's emissions, meaning they underestimate CMM in general on a mine-by-mine basis."
+    }
+  }
+}

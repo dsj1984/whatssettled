@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fenvs.2024.1413047",
+  "published": "2024-06-07",
+  "title": "Meta-analysis compares the effectiveness of modified biochar on cadmium availability",
+  "authors": "Liu et al. (2024)",
+  "results": {
+    "cadmium": {
+      "title": "Does treated charcoal in soil keep cadmium out of plants?",
+      "topic": "Metals in soil",
+      "subfield": "2304",
+      "result": "confirmed",
+      "word": "significant reduction",
+      "finding": "On average, the application of modified biochar results in a significant reduction in soil Cd availability by 65.01% and Cd content in plants by 70.72%."
+    }
+  }
+}

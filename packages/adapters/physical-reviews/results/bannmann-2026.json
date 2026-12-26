@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/q59k-8m26",
+  "published": "2026-07-01",
+  "title": "Tokamak level performance in the optimized stellarator Wendelstein 7-X with stable peaked density profiles",
+  "authors": "Bannmann et al. (2026)",
+  "results": {
+    "stellarator": {
+      "title": "Can a stellarator hold plasma as well as a tokamak of its size?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "confirmed",
+      "word": "in line with H-mode performance in similar sized tokamaks",
+      "finding": "This marks an important step in stellarator core plasma performance and puts it in line with H-mode performance in similar sized tokamaks."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/app14083512",
+  "published": "2024-04-22",
+  "title": "A Meta-Analysis of the Effect of Moisture Content of Recycled Concrete Aggregate on the Compressive Strength of Concrete",
+  "authors": "Cho et al. (2024)",
+  "results": {
+    "recycled": {
+      "title": "Does soaking recycled rubble weaken the concrete made from it?",
+      "topic": "Concrete",
+      "subfield": "2211",
+      "result": "confirmed",
+      "word": "negatively impacted strength",
+      "finding": "Additionally, it was found that maintaining moisture conditions of RCA typically between 0.0 and 0.8 was crucial for maximizing strength, whereas extreme moisture conditions, like fully saturated surface dry (SSD) state, negatively impacted strength."
+    }
+  }
+}

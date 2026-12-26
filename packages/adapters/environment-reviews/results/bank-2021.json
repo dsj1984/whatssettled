@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.envpol.2021.117843",
+  "published": "2021-07-26",
+  "title": "Rapid temporal decline of mercury in Greenland halibut (Reinhardtius hippoglossoides)",
+  "authors": "Bank et al. (2021)",
+  "results": {
+    "mercury": {
+      "title": "Did the mercury in Greenland halibut fall from 2006 to 2015?",
+      "topic": "Mercury",
+      "subfield": "2304",
+      "result": "confirmed",
+      "word": "decreased by ~35-50 %",
+      "finding": "Our fish length and stable isotope (δ15N and δ13C) normalized data of Greenland halibut (GH) (Reinhardtius hippoglossoides) showed that Hg bioaccumulation in fillet tissue decreased by ~35-50 %, over a ten-year period from 2006 to 2015 (n = 7 individual sampling years)."
+    }
+  }
+}

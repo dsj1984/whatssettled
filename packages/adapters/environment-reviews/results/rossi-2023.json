@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fenvs.2023.1153133",
+  "published": "2023-05-26",
+  "title": "Land development and road salt usage drive long-term changes in major-ion chemistry of streamwater in six exurban and suburban watersheds, southeastern Pennsylvania, 1999–2019",
+  "authors": "Rossi et al. (2023)",
+  "results": {
+    "road-salt": {
+      "title": "Did streams in southeastern Pennsylvania get saltier over 20 years?",
+      "topic": "Salt in rivers",
+      "subfield": "2304",
+      "result": "confirmed",
+      "word": "increased in all six watersheds",
+      "finding": "Flow-normalized annual and baseflow (August ̶ November) concentrations for Ca2+, Mg2+, Na+, and Cl− increased in all six watersheds over the 20-year study, providing evidence of FSS’s impacts on groundwater that sustains streamflow."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3847/2041-8213/ac6674",
+  "published": "2022-05-01",
+  "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way",
+  "authors": "Event Horizon Telescope Collaboration et al. (2022)",
+  "results": {
+    "sgr-a": {
+      "title": "Does the picture of the center of the Milky Way fit a giant black hole?",
+      "topic": "Giant black holes",
+      "subfield": "own:galaxies",
+      "result": "confirmed",
+      "word": "direct evidence for the presence of a supermassive black hole",
+      "finding": "Our results provide direct evidence for the presence of a supermassive black hole at the center of the Milky Way, and for the first time we connect the predictions from dynamical measurements of stellar orbits on scales of 10 3 –10 5 gravitational radii to event-horizon-scale images and variability."
+    }
+  }
+}

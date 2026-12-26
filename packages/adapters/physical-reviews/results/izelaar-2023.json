@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/acscatal.2c04491",
+  "published": "2023-01-12",
+  "title": "Revisiting the Electrochemical Nitrogen Reduction on Molybdenum and Iron Carbides: Promising Catalysts or False Positives?",
+  "authors": "Izelaar et al. (2023)",
+  "results": {
+    "carbides": {
+      "title": "Can carbides of iron and molybdenum make ammonia from nitrogen with electricity?",
+      "topic": "Making ammonia",
+      "subfield": "1603",
+      "result": "not_replicated",
+      "word": "not active for the NRR",
+      "finding": "These findings are in contradiction with earlier literature studies and show that these carbide materials are not active for the NRR under the employed conditions."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1021/jasms.2c00196",
+  "published": "2022-09-01",
+  "title": "Comparability of Steroid Collision Cross Sections Using Three Different IM-HRMS Technologies: An Interplatform Study",
+  "authors": "Feuerstein et al. (2022)",
+  "results": {
+    "steroids": {
+      "title": "Do the instruments of different makers agree on the size of steroid ions?",
+      "topic": "Ion mobility",
+      "subfield": "1602",
+      "result": "confirmed",
+      "word": "excellent interlaboratory performance for 95% of the ions",
+      "finding": "Besides delivering three instrument-specific CCS databases, systematic comparisons revealed excellent interlaboratory performance for 95% of the ions with CCS biases within ±1% for TIM-MS and within ±2% for TWIM-MS with respect to DTIM-MS values."
+    }
+  }
+}

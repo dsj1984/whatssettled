@@ -1101,6 +1101,20 @@ Checked 2026-12-26. Electrical, mechanical, biomedical and control engineering h
 
 **Open questions for the thin branches.** On 2026-12-26, 78 questions from 78 more papers went into `engineering-questions`, which now holds 284: robots and control 17, machines and metals 15, electronics, networks and power 15, batteries and heat storage 8, signals 6, wave power, wrecks and tidal lagoons 4, architecture 4, and a few on vehicles, travel, solar cells, chips and devices for the body. The sentences come from the abstracts of 5,522 papers that OpenAlex marks CC BY. Each license was then checked at Crossref or at the copy that carries it. Left out: papers that only say they discuss open problems, papers that go on to answer the question, and four whose license was in doubt. Architecture stays thin, because its papers rarely call anything open.
 
+### Physical and engineering subjects that fell just short
+
+Checked 2026-12-26. A subject counts as well covered with five open problems, five settled ones and two independent sources (SPEC 6.5). Forty subjects in the physical world and in engineering fell short, most by one of the three. Papers were searched one subject at a time in OpenAlex, and each license was checked in Crossref.
+
+| Source | Adapter | Terms | What it gives |
+| --- | --- | --- | --- |
+| Papers, mostly reviews and tests by many laboratories | `physical-reviews`, `earth-reviews`, `engineering-reviews`, `environment-reviews` | CC BY | About a hundred findings on waves, fluids, plasma, measurement, sound, vacuum, landslides, floods, buildings, fuels and more |
+| [Tsunami questions](https://www.tsunami.gov/?page=tsunamiFAQ), US Tsunami Warning Centers | `earth-answers` | Work of the US government | 8 answers |
+| 5 papers that name a gap in knowledge | `engineering-questions`, `chemistry-questions` | CC BY | Open questions on algal fuel, wood and heat in buildings, and chemical analysis |
+
+**Problems we already had were filed too narrowly.** Twelve rules in `parts-by-title.ts` add a second subject by the words of a title, such as tsunamis for a problem that sat only under oceanography.
+
+**Subjects without a good open source:** chemical health and safety, filtration, process chemistry, bioengineering, computational mechanics, radiation, media technology and general energy. Their papers either promise results or repeat advice, and few say that a question is open.
+
 ### Computing, AI, robotics and applied mathematics
 
 Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.

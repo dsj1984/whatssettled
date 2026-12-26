@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/srep37665",
+  "published": "2016-11-24",
+  "title": "Questioning the Mpemba effect: hot water does not cool more quickly than cold",
+  "authors": "Burridge et al. (2016)",
+  "results": {
+    "mpemba": {
+      "title": "Does hot water cool faster than cold water?",
+      "topic": "Water and ice",
+      "subfield": "own:soft-matter",
+      "result": "not_replicated",
+      "word": "no evidence",
+      "finding": "We conclude, somewhat sadly, that there is no evidence to support meaningful observations of the Mpemba effect."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/en15051706",
+  "published": "2022-02-24",
+  "title": "Impact of Hydrogen/Natural Gas Blends on Partially Premixed Combustion Equipment: NOx Emission and Operational Performance",
+  "authors": "Glanville et al. (2022)",
+  "results": {
+    "hydrogen": {
+      "title": "Do gas heaters give off more nitrogen oxides when hydrogen is mixed in?",
+      "topic": "Hydrogen",
+      "subfield": "2103",
+      "result": "not_replicated",
+      "word": "flat or decline",
+      "finding": "The equipment was successfully operated with up to 30% hydrogen-blended fuels, with limited visual changes to flames, and key trends emerged: (a) a decrease in the input rate from 0 to 30% H2 up to 11%, often in excess of the Wobbe Index-based predictions; (b) NOx and CO emissions are flat or decline (air-free or energy-adjusted basis) with increasing hydrogen blending; and (c) a minor decrease (1.2%) or increase (0.9%) in efficiency from 0 to 30% hydrogen blends for standard versus ultra-low NOx-type water heaters, respectively."
+    }
+  }
+}

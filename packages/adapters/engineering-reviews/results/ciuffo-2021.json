@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.trc.2021.103305",
+  "published": "2021-07-30",
+  "title": "Requiem on the positive effects of commercial adaptive cruise control on motorway traffic and recommendations for future automated driving systems",
+  "authors": "Ciuffo et al. (2021)",
+  "results": {
+    "cruise": {
+      "title": "Does adaptive cruise control in cars on sale make jams worse?",
+      "topic": "Cars that steer themselves",
+      "subfield": "2207",
+      "result": "confirmed",
+      "word": "string instability of the ACC",
+      "finding": "Results confirm the previous findings in terms of string instability of the ACC and highlight that in the present form, ACC systems will possibly lead to higher energy consumption and introduce new safety risks when their penetration in the fleet increases."
+    }
+  }
+}

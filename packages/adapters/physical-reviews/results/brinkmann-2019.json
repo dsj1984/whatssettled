@@ -1,0 +1,16 @@
+{
+  "doi": "10.1121/1.5096178",
+  "published": "2019-04-01",
+  "title": "A round robin on room acoustical simulation and auralization",
+  "authors": "Brinkmann et al. (2019)",
+  "results": {
+    "rooms": {
+      "title": "Can computer programs predict exactly how a room will sound?",
+      "topic": "Sound in rooms",
+      "subfield": "3102",
+      "result": "not_replicated",
+      "word": "plausible but not authentic",
+      "finding": "In the perceptual domain, the algorithms under test could generate mostly plausible but not authentic auralizations, i.e., the difference between simulated and measured impulse responses of the same scene was always clearly audible."
+    }
+  }
+}

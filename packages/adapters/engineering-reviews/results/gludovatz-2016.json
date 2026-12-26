@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/ncomms10602",
+  "published": "2016-02-02",
+  "title": "Exceptional damage-tolerance of a medium-entropy alloy CrCoNi at cryogenic temperatures",
+  "authors": "Gludovatz et al. (2016)",
+  "results": {
+    "crconi": {
+      "title": "Is there a metal that gets both stronger and tougher in extreme cold?",
+      "topic": "Alloys",
+      "subfield": "2211",
+      "result": "confirmed",
+      "word": "strength, ductility and toughness of the CrCoNi alloy improve",
+      "finding": "At room temperature, the alloy shows tensile strengths of almost 1 GPa, failure strains of ∼70% and KJIc fracture-toughness values above 200 MPa m(1/2); at cryogenic temperatures strength, ductility and toughness of the CrCoNi alloy improve to strength levels above 1.3 GPa, failure strains up to 90% and KJIc values of 275 MPa m(1/2)."
+    }
+  }
+}

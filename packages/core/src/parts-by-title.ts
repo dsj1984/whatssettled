@@ -100,6 +100,80 @@ const ALSO_BY_TITLE: readonly {
   readonly from: readonly string[];
 }[] = [
   {
+    part: 'own:tsunamis',
+    words: /\btsunamis?\b/i,
+    from: ['natural-hazards/disaster-prevention'],
+  },
+  {
+    part: 'own:landslides',
+    words: /\b(?:landslides?|debris flows?)\b/i,
+    from: ['earth-science/earth-surface-processes', 'physics/soft-matter'],
+  },
+  {
+    part: 'own:gravitational-waves',
+    words: /\b(?:gravitational[- ]waves?|merging black holes|black hole mergers|GW\d{6})\b/i,
+    from: ['astronomy'],
+  },
+  {
+    part: 'own:plasma',
+    words: /\b(?:magnetohydrodynamics|gases conduct electricity)\b/i,
+    from: ['physics'],
+  },
+  {
+    part: 'own:soft-matter',
+    words: /\b(?:liquid crystals?|colloid\w*)\b/i,
+    from: ['physics/condensed-matter-physics'],
+  },
+  {
+    part: 'own:architecture',
+    words: /\bopen-plan offices?\b/i,
+    from: ['social-sciences'],
+  },
+  {
+    // Electrochemistry.
+    part: '1603',
+    words: /\b(?:electrochemical\w*|theory of electron transfer)\b/i,
+    from: ['chemistry/physical-and-theoretical-chemistry'],
+  },
+  {
+    // Spectroscopy.
+    part: '1607',
+    words:
+      /\b(?:Raman effect|spectral lines|structure of the hydrogen spectrum|Mössbauer effect)(?!\w)/i,
+    from: ['physics'],
+  },
+  {
+    // Fuel technology.
+    part: '2103',
+    words: /\b(?:biodiesel|diesel from algae)\b/i,
+    from: ['energy', 'transportation/vehicles'],
+  },
+  {
+    // Control engineering.
+    part: '2207',
+    words: /\b(?:on Autopilot|electronic stability control|self-driving cars?)\b/i,
+    from: ['transportation'],
+  },
+  {
+    // Acoustics.
+    part: '3102',
+    words: /\b(?:noise|sonar)\b/i,
+    from: [
+      'agriculture-and-biology/aquatic-science',
+      'civil-engineering/architecture',
+      'energy',
+      'engineering',
+      'oceanography',
+      'social-sciences/human-factors-and-ergonomics',
+    ],
+  },
+  {
+    // Statistical physics.
+    part: '3109',
+    words: /\b(?:dissipative structures|reciprocal relations)\b/i,
+    from: ['chemistry'],
+  },
+  {
     part: 'own:authorship',
     words: /^(?:Did .+ write (?!of )|Who wrote )/,
     from: ['arts-and-humanities/classics', 'history/manuscripts'],

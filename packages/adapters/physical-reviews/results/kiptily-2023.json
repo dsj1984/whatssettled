@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/physrevlett.131.075101",
+  "published": "2023-08-14",
+  "title": "Evidence of Electron Heating by Alpha Particles in JET Deuterium-Tritium Plasmas",
+  "authors": "Kiptily et al. (2023)",
+  "results": {
+    "alphas": {
+      "title": "Do the helium nuclei made by fusion heat the electrons of the plasma?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "confirmed",
+      "word": "first direct evidence for electron heating",
+      "finding": "This allowed the first direct evidence for electron heating of plasmas by fusion-born alphas to be obtained."
+    }
+  }
+}

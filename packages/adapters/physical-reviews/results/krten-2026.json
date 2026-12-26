@@ -1,0 +1,16 @@
+{
+  "doi": "10.1126/sciadv.aec8906",
+  "published": "2026-04-24",
+  "title": "Narrowing down the cause of the hard-sphere nucleation discrepancy: The free energy of precritical nuclei is consistent with predictions",
+  "authors": "Kürten et al. (2026)",
+  "results": {
+    "nuclei": {
+      "title": "Do experiments and simulations agree on the energy it takes to start a crystal of hard spheres?",
+      "topic": "Crystals of small spheres",
+      "subfield": "own:soft-matter",
+      "result": "confirmed",
+      "word": "in agreement with computer simulation",
+      "finding": "These are in agreement with computer simulation."
+    }
+  }
+}
