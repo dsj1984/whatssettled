@@ -1133,6 +1133,26 @@ body[data-area="all"] {
   .band .ask {
     margin-bottom: 0;
   }
+  .band.full .ask {
+    max-width: none;
+  }
+  /* One quiet line under the words, with the date of the last check at its end. */
+  .band-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1.75rem;
+    margin-top: 1rem;
+    font-size: 0.9375rem;
+    color: var(--ink-2);
+  }
+  .band-links > * {
+    margin: 0;
+  }
+  @media (min-width: 60rem) {
+    .band-links > .dates {
+      margin-left: auto;
+    }
+  }
   .band + .ask {
     margin-top: 0;
   }
