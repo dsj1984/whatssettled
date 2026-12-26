@@ -67,6 +67,6 @@ const cards = Astro.props.areas.map((area) => ({
   </ul>
   <p class="areas-note">
     Browse <a class="total" href="/browse">all {count(total)} problems</a> from <a href="/sources">{count(sourcesRead(siteIndex()))} sources</a> or see <a href="/settled">how many are settled</a> in each field.
-    {shares.some((share) => share.isAdjusted) && <span class="star-note">* <a href="/how-it-works#percentages">How we calculate this</a></span>}
+    {shares.some((share) => share.isAdjusted) && <span class="star-note">* See <a href="/how-it-works#percentages">how we calculate completion</a>.</span>}
   </p>
 </section>
