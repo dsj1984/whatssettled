@@ -9,7 +9,12 @@ import { putInWords, sampleData } from './testing.ts';
 import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 
-function select(data = sampleData(5), limit = 10, wellKnown: string[] = []) {
+function select(
+  data = sampleData(5),
+  limit = 10,
+  wellKnown: string[] = [],
+  more?: ReadonlySet<string>,
+) {
   return selectProblems(
     data,
     emptyState(),
@@ -18,6 +23,7 @@ function select(data = sampleData(5), limit = 10, wellKnown: string[] = []) {
     { formal: 'v1', words: 'w1' },
     limit,
     wellKnown,
+    more,
   ).map((each) => [each.problem_id, each.reason]);
 }
 
@@ -109,7 +115,16 @@ describe('selectProblems outside mathematics', () => {
     for (const id of ids.slice(0, 150)) putInWords(data, id);
     const chosen = select(data, MAX_EXPLAINED, ids).map(([id]) => Number(id?.slice(1)));
     expect(chosen.filter((n) => n > 150)).toHaveLength(126);
-    expect(chosen).toHaveLength(MAX_EXPLAINED);
+    expect(chosen).toHaveLength(276);
+  });
+
+  it('gives the long list a number of its own, whatever the wording', () => {
+    const data = sampleData(300);
+    const ids = data.problems.map((problem) => problem.id);
+    for (const problem of data.problems) problem.featured_rank = null;
+    for (const id of ids.slice(0, 150)) putInWords(data, id);
+    const chosen = select(data, MAX_EXPLAINED, ids, new Set(ids.slice(140))).map(([id]) => id);
+    expect(chosen).toEqual(ids);
   });
 });
 
@@ -147,10 +162,13 @@ describe('ExtraReading', () => {
     expect(extra.unmatched).toEqual(['Twin', 'Missing']);
   });
 
-  it.each(['references.yaml', 'well-known-fields.yaml'])('can read %s', async (name) => {
-    const file = path.resolve(import.meta.dirname, '../../../curation', name);
-    const names = (await readExtraReading(file)).map((each) => each.problem);
-    expect(names.length).toBeGreaterThan(0);
-    expect(new Set(names).size).toBe(names.length);
-  });
+  it.each(['references.yaml', 'well-known-fields.yaml', 'well-known-more.yaml'])(
+    'can read %s',
+    async (name) => {
+      const file = path.resolve(import.meta.dirname, '../../../curation', name);
+      const names = (await readExtraReading(file)).map((each) => each.problem);
+      expect(names.length).toBeGreaterThan(0);
+      expect(new Set(names).size).toBe(names.length);
+    },
+  );
 });

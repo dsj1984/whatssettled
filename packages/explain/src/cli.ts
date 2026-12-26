@@ -76,6 +76,7 @@ function describeStatus(state: ExplainState): string {
   return [
     `This month: ${dollars(spentInMonth(state.batches, new Date()))} of $${MONTHLY_CAP_USD}`,
     `Left for the 100 well-known problems: ${dollars(leftInRound(state.batches, 'texts'))}`,
+    `Left for the long list of well-known problems: ${dollars(leftInRound(state.batches, 'more-texts'))}`,
     `Left for well-known problems outside mathematics: ${dollars(leftInRound(state.batches, 'field-texts'))}`,
     `Published: ${costs.length}${average}`,
     `Tokens so far: ${tokens('input_tokens')} in, ${tokens('output_tokens')} out`,
@@ -147,10 +148,13 @@ async function main(): Promise<void> {
   const state = await explainState.read(values.data);
   const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
   const fields = await readExtraReading(path.join(repoRoot, 'curation/well-known-fields.yaml'));
-  const extra = new ExtraReading([...file, ...fields], data);
+  const long = await readExtraReading(path.join(repoRoot, 'curation/well-known-more.yaml'));
+  const extra = new ExtraReading([...file, ...fields, ...long], data);
   const mathematics = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
-  const names = [...mathematics, ...fields.map((each) => each.problem)];
+  const longNames = long.map((each) => each.problem);
+  const names = [...mathematics, ...fields.map((each) => each.problem), ...longNames];
   const wellKnown = findWellKnown(names, data);
+  const more = new Set(findWellKnown(longNames, data).ids);
   const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
 
@@ -164,6 +168,7 @@ async function main(): Promise<void> {
       { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
       limit,
       wellKnown.ids,
+      more,
     );
     for (const each of chosen) {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
@@ -194,7 +199,8 @@ async function main(): Promise<void> {
     model: createAnthropicModel(),
     limit,
     wellKnown: wellKnown.ids,
-    rounds: { formal: 'texts', words: 'field-texts' },
+    more,
+    rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts' },
     otherCharges: () => [...questions.batches, ...checkable.batches],
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
