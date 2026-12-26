@@ -17,7 +17,7 @@ export interface Props {
   title: string;
   description: string;
   /** Which menu item this page belongs to. */
-  section?: 'browse' | 'settled' | 'how-it-works' | 'sources' | 'donate';
+  section?: 'browse' | 'evidence' | 'settled' | 'about' | 'donate';
   /** Gives the page the color and the drawing of an area. `all` has every color. */
   area?: AreaSlug | 'all' | null | undefined;
   /** False on pages that carry their own search box. */
@@ -38,9 +38,9 @@ const {
 } = Astro.props;
 const { asOf, sample, hasClaims, menu } = Astro.props.info;
 const links = [
+  { id: 'evidence', text: 'Evidence' },
   { id: 'settled', text: 'Progress' },
-  { id: 'how-it-works', text: 'How it works' },
-  { id: 'sources', text: 'Sources' },
+  { id: 'about', text: 'About' },
   { id: 'donate', text: 'Donate' },
 ] as const;
 const canonical = new URL(
@@ -122,7 +122,7 @@ const canonical = new URL(
     <footer>
       <div class="wrap">
         <ul>
-          <li><a href="/about">About</a></li>
+          <li><a href="/sources">Sources</a></li>
           <li><a href="/api">API and data</a></li>
           <li>
             <a href={reportUrl(canonical.pathname)}>Report an error</a> or

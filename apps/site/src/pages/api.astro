@@ -1,5 +1,5 @@
 ---
-import { SITE_ORIGIN } from '@whatssettled/core';
+import { HEADLINE_RULE_VERSION, SITE_ORIGIN } from '@whatssettled/core';
 import { ADVICE } from '../api/advice.ts';
 import { ERROR_TABLE } from '../api/errors.ts';
 import { statusExample } from '../api/example.ts';
@@ -152,12 +152,12 @@ const FILES = [
       A field is an ID such as <code>mathematics/number-theory</code>, and
       <code>mathematics</code> covers all of its parts. <code>since</code> is a date.
     </p>
-    <table class="stack" role="table">
-      <caption>Values of headline</caption>
-      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">Headline</th></tr></thead>
+    <table class="stack" role="table" id="headlines">
+      <caption>Values of headline. The first one of its kind that fits is used. Rules version {HEADLINE_RULE_VERSION}</caption>
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Rule</th><th role="columnheader" scope="col">Headline</th><th role="columnheader" scope="col">When</th></tr></thead>
       <tbody role="rowgroup">
-        {ALL_HEADLINES.map(({ rule, say }) => (
-          <tr role="row"><th role="rowheader" scope="row"><code>{rule}</code></th><td role="cell">{say}</td></tr>
+        {ALL_HEADLINES.map(({ rule, say, when }) => (
+          <tr role="row"><th role="rowheader" scope="row"><code>{rule}</code></th><td role="cell">{say}</td><td role="cell">{when}</td></tr>
         ))}
       </tbody>
     </table>
