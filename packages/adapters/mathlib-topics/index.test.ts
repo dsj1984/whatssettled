@@ -1,11 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { emitFacts, readItem } from '@whatssettled/adapter-kit';
+import { emitFacts, readItem, readLean } from '@whatssettled/adapter-kit';
 import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { topicOf } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { adapter } from './index.ts';
-import { readLean } from './lean.ts';
+
 import { manifest } from './manifest.ts';
 import { subjectOf } from './subjects.ts';
 

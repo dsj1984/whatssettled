@@ -168,6 +168,24 @@ const ALSO_BY_TITLE: readonly {
     ],
   },
   {
+    // Analytical chemistry.
+    part: '1602',
+    words:
+      /\blaborator(?:y|ies) .*\b(?:pesticides|plastic a microplastic|radioactivity of|isotopes|titanium dioxide)\b/i,
+    from: ['physics/measurement'],
+  },
+  {
+    part: 'own:measurement',
+    words:
+      /\b(?:be measured|reliably measure|ways of measuring|instruments disagree|laboratories find different|no calibration)\b/i,
+    from: [
+      'chemistry/analytical-chemistry',
+      'engineering/mechanics-of-materials',
+      'engineering/ocean-engineering',
+      'materials/ceramics-and-composites',
+    ],
+  },
+  {
     // Statistical physics.
     part: '3109',
     words: /\b(?:dissipative structures|reciprocal relations)\b/i,
@@ -200,7 +218,7 @@ const ALSO_BY_TITLE: readonly {
   {
     part: 'own:semiconductors',
     words:
-      /\b(?:semiconductor\w*|transistors?|photonic\w*|lasers?|LEDs?|light-emitting|optical fib\w+)\b/i,
+      /\b(?:semiconductor\w*|band gaps?|transistors?|photonic\w*|lasers?|LEDs?|light-emitting|optical fib\w+)\b/i,
     from: [
       'chemistry',
       'electrical-engineering',

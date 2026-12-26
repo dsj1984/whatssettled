@@ -57,6 +57,7 @@ export const SERIES = [
   { slug: 'solid-reactions', name: 'reactions between solids' },
   { slug: 'grammar-questions', name: 'questions about grammar' },
   { slug: 'proof-topics', name: 'topics of a proof library' },
+  { slug: 'english-waters', name: 'waters of one English catchment' },
   { slug: 'marine-families', name: 'families of marine species' },
   { slug: 'rare-diseases', name: 'medicines for a rare disease' },
   { slug: 'investigations', name: 'accidents and blackouts' },
