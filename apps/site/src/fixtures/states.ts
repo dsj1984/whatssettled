@@ -418,6 +418,7 @@ export function buildStates(): Dataset {
   addApprovals(b);
   addResults(b);
   addSettled(b);
+  addVerdicts(b);
   addWaits(b);
   addShares(b);
   return b.build();
@@ -651,6 +652,36 @@ function addListed(b: DatasetBuilder): void {
     if (left && right) {
       b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
     }
+  });
+}
+
+/** What reviews, panels and offices say. The rules know them by the IDs of real sources. */
+function addVerdicts(b: DatasetBuilder): void {
+  for (const [id, name] of [
+    ['policy-reviews', 'Example review'],
+    ['community-guide', 'Example panel'],
+    ['crypto-status', 'Example office'],
+  ] as const) {
+    b.source({ id, name, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  const verdicts = [
+    ['that a review supports', 'policy-reviews', 'confirmed', 'effective'],
+    ['with weak support', 'policy-reviews', 'candidate', 'moderate evidence'],
+    ['with too few studies', 'policy-reviews', 'stated_open', 'very uncertain'],
+    ['that a panel recommends', 'community-guide', 'confirmed', 'Recommended'],
+    ['that a panel advises against', 'community-guide', 'not_replicated', 'Recommended against'],
+    ['that an office approved', 'crypto-status', 'confirmed', 'authorised'],
+    ['that an office rejected', 'crypto-status', 'refuted', 'non-authorised'],
+  ] as const;
+  verdicts.forEach(([name, source, value, word], i) => {
+    const id = `S${1280 + i}`;
+    b.problem({
+      id: `P${1280 + i}`,
+      title: `Example: a measure ${name}`,
+      fields: ['physics'],
+      statements: [{ id, label: 'The question', finding: `Does a measure ${name} work?` }],
+    });
+    b.position({ statement: id, source, value, word, url: `${EXAMPLE}/${id}` });
   });
 }
 

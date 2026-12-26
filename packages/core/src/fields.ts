@@ -655,6 +655,7 @@ const OWN_PARTS: Readonly<
   'college-and-careers': { name: 'College and careers', field: 'education' },
   jobs: { name: 'Jobs and wages', field: '20' },
   poverty: { name: 'Poverty and aid', field: '20' },
+  families: { name: 'Families and child welfare', field: '33' },
   housing: { name: 'Housing and homelessness', field: '33' },
   periods: { name: 'Periods and dates', field: 'archaeology' },
   'lost-places': { name: 'Lost places', field: 'archaeology' },

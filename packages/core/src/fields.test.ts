@@ -147,6 +147,7 @@ it('has a place for the subjects of the third outside review', () => {
     birds: 'ecology',
     crime: 'law-and-politics',
     'extreme-weather': 'climate',
+    families: 'social-sciences',
     'forensic-science': 'law-and-politics',
     housing: 'social-sciences',
     jobs: 'economics',

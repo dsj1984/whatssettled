@@ -1,6 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { deriveDiscrepancies } from './discrepancy.ts';
+import type { Listed } from './headline.ts';
+import { listedHeadline } from './listed-headline.ts';
 import { World } from './testing.ts';
+import type { VerdictKind } from './verdict-kinds.ts';
 
 let world: World;
 beforeEach(() => {
@@ -122,5 +125,42 @@ describe('disagreements between lists', () => {
   ])('%j make %i', (values, count) => {
     headline(...values);
     expect(world.data.discrepancies).toHaveLength(count);
+  });
+});
+
+describe('a word that rests on more than a list', () => {
+  const said = (value: string, kind: VerdictKind | null, name = 'Registry A'): Listed => ({
+    name,
+    value,
+    word: value,
+    by_list: true,
+    kind,
+  });
+
+  it.each([
+    ['confirmed', 'evidence', 'E26', 'Supported by the evidence, according to Registry A.'],
+    [
+      'candidate',
+      'evidence',
+      'E27',
+      'Some evidence supports it, according to Registry A. That is not enough to be sure.',
+    ],
+    ['stated_open', 'evidence', 'E32', 'Too little evidence to say, according to Registry A.'],
+    ['not_replicated', 'evidence', 'E15', 'Tested and not found, according to Registry A.'],
+    ['confirmed', 'advice', 'E28', 'Recommended by Registry A.'],
+    ['not_replicated', 'advice', 'E29', 'Advised against by Registry A.'],
+    ['confirmed', 'regulator', 'E30', 'Approved by Registry A.'],
+    ['refuted', 'regulator', 'E31', 'Rejected by Registry A.'],
+  ] as const)('says %s of %s', (value, kind, rule, text) => {
+    expect(listedHeadline({ listed: [said(value, kind)], dissent: [] })).toEqual({
+      rule,
+      text,
+      best_claim: null,
+    });
+  });
+
+  it('keeps the plain word when the sources rest on different things', () => {
+    const listed = [said('confirmed', 'evidence'), said('confirmed', null, 'Registry B')];
+    expect(listedHeadline({ listed, dissent: [] })?.rule).toBe('E8');
   });
 });

@@ -8,7 +8,7 @@ export interface StatusGroup {
 
 /**
  * One group per kind of evidence on record. Settled comes first, and then the strongest
- * disagreement. The catalog keeps one bit for each in 32, so there is no room for another.
+ * disagreement. The catalog keeps one bit for each, see `Columns.statuses`.
  */
 export const STATUS_GROUPS: readonly StatusGroup[] = [
   {
@@ -112,6 +112,36 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Listed as confirmed',
   },
   {
+    slug: 'evidence-supports',
+    name: 'Supported by a review of the evidence',
+    short: 'Evidence supports it',
+  },
+  {
+    slug: 'recommended',
+    name: 'Recommended by an expert panel',
+    short: 'Experts recommend it',
+  },
+  {
+    slug: 'advised-against',
+    name: 'Advised against by an expert panel',
+    short: 'Experts advise against it',
+  },
+  {
+    slug: 'approved',
+    name: 'Approved by a regulator',
+    short: 'Regulator approved it',
+  },
+  {
+    slug: 'rejected',
+    name: 'Rejected by a regulator',
+    short: 'Regulator rejected it',
+  },
+  {
+    slug: 'some-evidence',
+    name: 'Supported by some evidence',
+    short: 'Some evidence',
+  },
+  {
     slug: 'candidate',
     name: 'Listed as a candidate',
     short: 'Candidate',
@@ -193,6 +223,9 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'read-by-an-expert',
       'independently-checked',
       'listed-as-confirmed',
+      'evidence-supports',
+      'recommended',
+      'approved',
       'approved-and-confirmed',
       'agencies-agree',
       'no-difference',
@@ -208,6 +241,7 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'not-checked',
       'not-public',
       'candidate',
+      'some-evidence',
       'approved-early',
     ],
   },
@@ -230,6 +264,8 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
     groups: [
       'not-found-again',
       'listed-as-refuted',
+      'advised-against',
+      'rejected',
       'retracted',
       'broken',
       'quantum-breakable',

@@ -10,11 +10,12 @@ import type { Paper, Position, StatementStatus, StatusVector } from './records.t
 import { securityHeadline } from './security-headline.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
+import { type VerdictKind, verdictKindOf } from './verdict-kinds.ts';
 import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 11;
+export const HEADLINE_RULE_VERSION = 12;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -47,6 +48,8 @@ export interface Listed {
   readonly word: string;
   /** The list says it in its own name, and not in the name of somebody else. */
   readonly by_list: boolean;
+  /** Set when its word rests on more than a list. */
+  readonly kind?: VerdictKind | null;
 }
 
 export interface Headline {
@@ -262,6 +265,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
       value: position.value,
       word: position.original_word,
       by_list: position.said_by === null,
+      kind: verdictKindOf(position.source_id),
     };
     listed.set(position.statement_id, [...(listed.get(position.statement_id) ?? []), row]);
   }

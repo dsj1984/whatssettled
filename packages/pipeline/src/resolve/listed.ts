@@ -1,4 +1,10 @@
-import { type IdLedger, MINOR_SOURCES, normalizeAlias, type Row } from '@whatssettled/core';
+import {
+  type IdLedger,
+  MINOR_SOURCES,
+  narrowedByTitle,
+  normalizeAlias,
+  type Row,
+} from '@whatssettled/core';
 import type { Entry } from './entries.ts';
 import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
@@ -106,7 +112,9 @@ export function pagesOfLists(
     // A page keeps its number when a source with another name for the thing takes it over.
     const keys = [opener, ...group].flatMap((entry) => pageKey(entry.facts.page?.key ?? ''));
     const key = keys.find((each) => ledger.find(each) !== null) ?? pageKey(page.key);
-    const places = page.subfields.flatMap(placesOfCode);
+    const places = page.subfields
+      .flatMap(placesOfCode)
+      .map((place) => narrowedByTitle(place, page.title));
     const [{ tier, field } = { tier: null, field: '' }] = places;
     const wrong = [
       ...places.map((place) => place.tier),
