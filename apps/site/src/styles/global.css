@@ -1604,6 +1604,11 @@ body[data-area="all"] {
     max-width: 69rem;
     margin: 0 auto;
   }
+  /* A problem page has its own side margins. */
+  article .bar {
+    width: fit-content;
+    margin-inline: 0;
+  }
 
   /* home */
   /*
