@@ -1,0 +1,24 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2301.11316",
+  "title": "Open Problems in Applied Deep Learning",
+  "authors": "Raissi",
+  "published": "2023-01-26",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Neural networks and physics",
+  "subfield": "own:machine-learning",
+  "elsewhere": {
+    "b": "own:computer-vision"
+  },
+  "questions": {
+    "a": "Neural networks that learn physics: how to balance the trade-off between fitting the data and respecting the laws of physics in the absence of validation data?",
+    "b": "Learning from few examples: which measures of success suit tasks beyond sorting pictures, such as finding objects or estimating depth?"
+  },
+  "quotes": {
+    "b": {
+      "quote": "More importantly, it is still unclear what performance metrics we should use for other applications of few-shot learning beyond classification such as semantic segmentation, object detection, pose estimation, depth estimation, etc.",
+      "word": "unclear"
+    }
+  }
+}

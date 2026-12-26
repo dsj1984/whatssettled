@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.5.25",
+  "title": "Causal Inference for Spatial Data Analytics",
+  "authors": "Tomko and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Cause and effect in space",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "1": "Cause and effect in space: should average/individual treatment effect (ATE/ITE) be extended to add spatial and/or temporal parameters, e.g., lagged ATE?"
+  }
+}

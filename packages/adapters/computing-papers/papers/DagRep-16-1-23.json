@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.16.1.23",
+  "title": "Software Contracts Meet System Contracts",
+  "authors": "Cimatti and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Contracts for software",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "0": "Contracts for software: should one aim for a single unified contract formalism capable of expressing functional, temporal, probabilistic, and physical properties in a common semantic framework?",
+    "2": "Contracts for software: how can qualitative and quantitative arguments be combined modularly?",
+    "9": "Contracts for software: what classes of specifications are useful and can be automated well at the same time?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.6.22",
+  "title": "Privacy Protection of Automated and Self-Driving Vehicles",
+  "authors": "Kargl and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "challenges",
+  "topic": "Privacy in connected cars",
+  "subfield": "own:security",
+  "questions": {
+    "3": "Should there be any restrictions on what [law enforcement] can access from [automated vehicles]?"
+  }
+}

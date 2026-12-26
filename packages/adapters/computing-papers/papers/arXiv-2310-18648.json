@@ -1,0 +1,29 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2310.18648",
+  "title": "Generative Artificial Intelligence for Software Engineering -- A Research Agenda",
+  "authors": "Nguyen-Duc and others",
+  "published": "2023-10-28",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "AI that helps to write software",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "a": "Software requirements: how can GenAI facilitate the automatic validation of requirements against domain-specific constraints and regulations?",
+    "b": "Software design: what strategies can be employed to enable GenAI to adapt and evolve system architectures over time, considering changing requirements, technologies, and business contexts?",
+    "c": "Software design: how can GenAI optimize the trade-offs between different quality attributes, such as performance, scalability, security, and maintainability?",
+    "d": "Code written by AI: how can GenAI models be specialized for specific software domains, such as web development, game development, or embedded systems, to generate domain-specific code more effectively?",
+    "e": "Writing software with AI: how can software companies both leverage the capacity of LLMs and secure their private data in software development?",
+    "f": "What needs to be done to achieve a Natural Language Interface for Coding where non-IT people can also interact and develop their wanted software?",
+    "g": "What methods can be employed to validate AI-generated code against functional and non-functional requirements?",
+    "h": "To what extent [can] GenAI replace developers in code reviews?",
+    "i": "Are there common error patterns of AI-generated code?",
+    "j": "What strategies can be employed to ensure that the generated test cases by GenAI are reliable, effective, and representative of real-world usage scenarios?",
+    "k": "How to improve code correctness in code translation tasks?",
+    "l": "How can GenAI be leveraged to migrate an entire codebase to another language or framework?",
+    "m": "To what degree do GenAI tools improve developer productivity?",
+    "n": "What are the implications for team sizes and dynamics of the use of GenAI in software development?",
+    "o": "To what extent should experience[d] developers be retrained to adapt to GenAI use in their work?",
+    "p": "What is the economic impact of incorporating GenAI in software development processes, considering factors such as cost savings, productivity gains, and overall return on investment?"
+  }
+}

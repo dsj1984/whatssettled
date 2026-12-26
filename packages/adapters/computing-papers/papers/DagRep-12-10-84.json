@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.10.84",
+  "title": "Theory and Practice of SAT and Combinatorial Solving",
+  "authors": "Beyersdorff and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Solving logic puzzles by computer",
+  "subfield": "own:theory",
+  "questions": {
+    "0": "Can computational complexity theory be extended to shed light on real-world settings that go beyond worst case?",
+    "1": "Can more powerful methods of reasoning developed in theoretical research be harnessed to yield improvements in practical performance?"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "year": "2019",
+  "doi": "10.48550/arXiv.1908.02624",
+  "title": "A 20-Year Community Roadmap for Artificial Intelligence Research in the US",
+  "authors": "Gil and Selman",
+  "published": "2019-08-07",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Machine learning you can trust",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "AI and values: if we are designing an inscrutable AI system, how do we transparently incorporate values into the design?",
+    "b": "Explaining AI: how do we formally define and capture the different types of explanation and interpretation depending on the setting (explanation for recourse, explanation for understanding, explanation for persuasion, and so on)?",
+    "c": "Machine learning: if the data were collected in a biased way, or if some of the attributes are missing in some of the data, how can we quantify the resulting uncertainty?",
+    "d": "Machine learning: when different models disagree, how should decisions be made about gathering more data or rebuilding the model?",
+    "e": "How should an intelligent system be organized overall: as one whole, in fixed modules, or in modules that change over time?",
+    "f": "How can diversity in training data be defined and captured?"
+  },
+  "quotes": {
+    "e": {
+      "quote": "A key open question is what is the best overall organizational approach: homogenous, non-modular systems; fixed, static modular organizations; dynamically modular systems that can be reconfigured over time; or some other variation.",
+      "word": "key open question"
+    },
+    "f": {
+      "quote": "Diversity in the training data is the key to success, but defining and capturing an effective notion of diversity remains an open research challenge.",
+      "word": "remains an open research challenge"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2018",
+  "doi": "10.3389/frobt.2018.00012",
+  "title": "Embodied Evolution in Collective Robotics: A Review",
+  "authors": "Bredeche and others",
+  "published": "2018-02-22",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Robots that evolve",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Groups of robots that evolve: what are the key elements that make it possible to evolve collective behaviors, and what are their limits?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2020",
+  "doi": "10.3390/e23010016",
+  "title": "An Optimality Summary: Secret Key Agreement with Physical Unclonable Functions",
+  "authors": "Günlü and Schaefer",
+  "published": "2020-12-24",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Secret keys from chips",
+  "subfield": "msc:94",
+  "questions": {
+    "a": "Keys from the physics of a chip: are the [Wyner-Ziv] problem and the [generated-secret] model operationally equivalent?"
+  }
+}

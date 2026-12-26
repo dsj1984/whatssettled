@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.1.216",
+  "title": "Perception in Network Visualization",
+  "authors": "Klein and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Drawing networks",
+  "subfield": "1704",
+  "questions": {
+    "0": "What are the main features that support orientation and navigation in large networks?",
+    "1": "Pictures of networks: how can we visually prove properties of graphs?",
+    "4": "Drawings of graphs: what is the relationship between visual complexity and complexity theory?",
+    "5": "Proofs by picture: what classes of properties [of graphs] are visually provable?",
+    "13": "Pictures of networks: what types of incorrect inferences can occur in layouts?",
+    "14": "Pictures of networks: what experiments with human observers can measure how the correct interpretation of the data depends on the layout?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.16.1.51",
+  "title": "Storage Systems and I/O for Emerging Workloads on HPC Systems",
+  "authors": "Wang and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Storage for supercomputers",
+  "subfield": "own:systems",
+  "questions": {
+    "0": "Tracing storage in supercomputers: if exhaustive tracing in prod[uction] is infeasible, what information must remain observable to avoid losing explainability?",
+    "2": "Storage in supercomputers: what minimal set of metrics is sufficient to explain performance variation and workload intent across heterogeneous execution models?",
+    "13": "Storage in supercomputers: how can AI-driven methods automate optimization without burdening application developers?"
+  }
+}

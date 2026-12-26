@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.15.2.126",
+  "title": "Tradeoffs in Reactive Systems Design",
+  "authors": "Castrillón-Mazo and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Systems that must react in time",
+  "subfield": "own:systems",
+  "questions": {
+    "1": "Computers that must react in time: what methodologies can be used to manage accuracy vs. timeliness tradeoffs?",
+    "4": "Computers that must react in time: what is the role of resource scaling (e.g., parallelism) in trading accuracy for time?"
+  }
+}

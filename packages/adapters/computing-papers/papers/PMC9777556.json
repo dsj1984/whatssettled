@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.3390/e24121802",
+  "title": "Multisensor Estimation Fusion on Statistical Manifold",
+  "authors": "Chen and Zhou",
+  "published": "2022-12-09",
+  "license": "CC-BY-4.0",
+  "topic": "Geometry of probability",
+  "subfield": "msc:62",
+  "questions": {
+    "a": "Is there a closed form of the Rao distance on the MED manifold for m>1?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, in the general case for m>1, how to obtain the closed form of Rao distance on the MED manifold M remains an unsolved problem, except for some submanifolds with a constant mean vector or constant scatter matrix.",
+      "word": "remains an unsolved problem"
+    }
+  }
+}

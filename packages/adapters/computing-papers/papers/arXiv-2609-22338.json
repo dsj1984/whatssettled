@@ -1,0 +1,29 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.22338",
+  "title": "Learning and Control Beyond Linearity: Towards a Non-asymptotic Theory for Bilinear Systems",
+  "authors": "Sattar and others",
+  "published": "2026-09-16",
+  "license": "CC-BY-4.0",
+  "topic": "Learning to control bilinear systems",
+  "subfield": "msc:93",
+  "questions": {
+    "a": "Can guarantees for learning bilinear systems be extended to systems that are only just stable?",
+    "b": "Can methods for learning a linear system be extended to bilinear observations?",
+    "c": "How can uncertainty estimates from Gaussian processes be built directly into the design of a controller while the problem stays convex?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Extending the presented guarantees beyond uniformly stable bilinear systems, even to the marginally stable case, remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "b": {
+      "quote": "Extending these approaches to bilinear observations is still an open question.",
+      "word": "an open question"
+    },
+    "c": {
+      "quote": "Open Question: It remains open how to combine a GP or RKHS uncertainty quantification directly with the LMI or SOS controller synthesis of §7, replacing the quadratic residual bound Q∆ (or QΨ ) with a state-dependent, data-adaptive counterpart derived from the posterior covariance, while retaining a convex synthesis problem.",
+      "word": "remains open"
+    }
+  }
+}

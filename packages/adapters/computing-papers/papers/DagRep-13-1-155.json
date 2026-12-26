@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.1.155",
+  "title": "Integrated Rigorous Analysis in Cyber-Physical Systems Engineering",
+  "authors": "Abraham and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Machines run by software",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "0": "How far can we go with formal methods in the area of extra-functional system properties?"
+  }
+}

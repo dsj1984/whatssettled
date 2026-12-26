@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.3389/frobt.2021.788242",
+  "title": "Does the Correspondence Bias Apply to Social Robots?: Dispositional and Situational Attributions of Human Versus Robot Behavior",
+  "authors": "Edwards and Edwards",
+  "published": "2022-01-04",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "How people judge robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "Do people over-apply situational theory to robots?",
+    "3": "How exactly is responsibility handled differently with robots than humans?"
+  }
+}

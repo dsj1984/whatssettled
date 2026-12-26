@@ -1,0 +1,29 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2102.07548",
+  "title": "Player-Centered AI for Automatic Game Personalization: Open Problems",
+  "authors": "Zhu and Ontañón",
+  "published": "2021-02-15",
+  "license": "CC-BY-4.0",
+  "topic": "Games that adapt to the player",
+  "subfield": "own:games",
+  "questions": {
+    "a": "How can a game's rules be written down so that a computer makes levels and puzzles with the desired properties?",
+    "b": "How can a model of the player be used to create content that suits that player?",
+    "c": "How can a game weigh several goals and preferences of one player that contradict each other?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Although there has been some work in this direction (such as some reported above), the general problems of how to algorithmically specify the desired properties of the content we want a PCG algorithm to generate, and how to guide the algorithms to generate it is still unsolved.",
+      "word": "unsolved"
+    },
+    "b": {
+      "quote": "Additionally, how to exploit player models in general to create personalized content is still an open problem, even though some work exists [50, 55, 62, 63, 67].",
+      "word": "an open problem"
+    },
+    "c": {
+      "quote": "As personalized adaptive games become more sophisticated, another open problem is to algorithmically reconcile multiple goals and preferences of an individual, some of which may be contradictory to one another.",
+      "word": "open problem"
+    }
+  }
+}

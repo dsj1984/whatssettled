@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2608.24245",
+  "title": "Synchronizing Automata: Open Problems",
+  "authors": "Szykuła",
+  "published": "2026-08-25",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Synchronizing automata",
+  "subfield": "msc:68",
+  "questions": {
+    "a": "Synchronizing automata: given A under a fixed alphabet, is there a faster algorithm than O(n[²]) checking whether it is synchronizing?",
+    "b": "Synchronizing automata: what are the tight upper bounds for the initial dimensions of the subspace of vectors of subsets appearing from an iterative application of the linear-algebraic method for constructing a word?"
+  }
+}

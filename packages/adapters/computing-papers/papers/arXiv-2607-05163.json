@@ -1,0 +1,21 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2607.05163",
+  "title": "Open Problems in AI Incident Governance",
+  "authors": "Sidhu and others",
+  "published": "2026-07-06",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "When AI goes wrong",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "a": "AI incidents: where does a realised incident end and a near miss begin, and should events with potential but unrealised harm count as incidents?",
+    "b": "AI incidents: when does a single AI incident begin and end, and when the same failure recurs, should repeat occurrences count as one incident or many?",
+    "c": "AI incidents: when the harm from one model is spread across many people, or across many separate deployments of that model, how should it be counted as an incident?",
+    "d": "AI incidents: can incident taxonomies be made mutually exclusive and collectively exhaustive without becoming too coarse to be informative?",
+    "e": "AI incidents: how should different actors share responsibility for AI incident monitoring when incident signals are so fragmented across the AI ecosystem?",
+    "f": "AI incidents: how can monitoring systems balance the need for comprehensive user data with privacy protection?",
+    "g": "AI incidents: what should be the scope of mandatory incident reporting, and how should voluntary reporting be supported outside this scope?",
+    "h": "AI incidents: how can forecasting approaches identify indicators of emerging risks, particularly for novel failure modes?"
+  }
+}

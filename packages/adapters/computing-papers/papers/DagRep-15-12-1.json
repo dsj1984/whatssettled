@@ -1,0 +1,20 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.12.1",
+  "title": "From Psychology Enabled Visualization to Visualization Enabled Psychology",
+  "authors": "Borgo and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Psychology of charts",
+  "subfield": "1704",
+  "questions": {
+    "6": "How prevalent are illusion-like effects in visualization?",
+    "7": "Illusions in charts: which designs, encodings, and contexts are most susceptible, and under what conditions?",
+    "8": "Illusions in charts: how do chart type, visual encoding (e.g., position, area, color), layout, task, and framing interact to amplify or mitigate illusion effects?",
+    "9": "What are the measurable impacts of visualization illusions?",
+    "11": "Reading charts: in what visual tasks do LLMs outperform humans, and what are the visual deficiencies of the LLMs?",
+    "12": "Can AI-based methods be made aware of visual metaphors, abstraction, and analogy?",
+    "5": "What is the role of interindividual differences in visual communication for the masses (e.g. visualization literacy, attitudes)?"
+  }
+}

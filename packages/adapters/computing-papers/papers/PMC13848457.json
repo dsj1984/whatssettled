@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.3389/frai.2026.1931148",
+  "title": "Modeling legal ontologies with a validation based LLM pipeline",
+  "authors": "Sartor and others",
+  "published": "2026-11-25",
+  "license": "CC-BY-4.0",
+  "topic": "Language models and knowledge",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "How can ontologies made independently by different language models be kept compatible?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Ensuring that independently generated ontologies from different LLMs remain mutually compatible is a non-trivial open problem; structured output constraints (JSON schemas, grammar-constrained decoding) are a candidate mechanism worth evaluating.",
+      "word": "open problem"
+    }
+  }
+}

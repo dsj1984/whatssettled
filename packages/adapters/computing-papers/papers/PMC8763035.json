@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.1098/rsta.2021.0101",
+  "title": "Editorial: Scaling the Turbulence Edifice",
+  "authors": "Bec and others",
+  "published": "2022-01-17",
+  "license": "CC-BY-4.0",
+  "topic": "Turbulence",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Is there a stationary measure for the three-dimensional Navier–Stokes equations of fluid flow?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Indeed, while the statistical theory of turbulence is based on the notion of ensembles averages, the existence of a stationary measure for the three-dimensional Navier–Stokes equations remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

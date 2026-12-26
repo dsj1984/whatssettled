@@ -1,0 +1,19 @@
+{
+  "year": "2020",
+  "doi": "10.3389/frai.2020.00052",
+  "title": "Exploratory-Phase-Free Estimation of GP Hyperparameters in Sequential Design Methods-At the Example of Bayesian Inverse Problems",
+  "authors": "Sinsbeck and others",
+  "published": "2020-08-13",
+  "license": "CC-BY-4.0",
+  "topic": "Designing computer experiments",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Can Gaussian process settings be estimated without an exploratory phase in Bayesian optimization?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It remains an open question whether the results can be transferred to other problem types, such as Bayesian optimization or estimation of failure probabilities.",
+      "word": "remains an open question"
+    }
+  }
+}

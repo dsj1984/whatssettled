@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.3389/fnbot.2021.755723",
+  "title": "Hierarchical Control of Visually-Guided Movements in a 3D-Printed Robot Arm",
+  "authors": "Matić and others",
+  "published": "2021-10-29",
+  "license": "CC-BY-4.0",
+  "topic": "Robot arms",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How should contact forces be modeled when controlling a robot arm?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Modeling contact forces in model-based control and optimal feedback control is still an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

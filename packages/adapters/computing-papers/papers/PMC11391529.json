@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.3389/frai.2024.1436350",
+  "title": "Software engineering education in the era of conversational AI: current trends and future directions",
+  "authors": "Sengul and others",
+  "published": "2024-08-29",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Learning software engineering with AI",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "1": "Learning to program with AI: what are the implications of reversing the learning process—producing software to understand concepts rather than understanding concepts to produce software—on creativity, problem-solving abilities, and decision-making?",
+    "3": "Is social interaction still crucial, or can conversational agents replace group work in computer science education?",
+    "4": "How will AI-human interaction change human-human interaction within software teams?"
+  }
+}

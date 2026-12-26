@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.8.1",
+  "title": "Recent Trends in Graph Decomposition",
+  "authors": "Karypis and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Cutting up graphs",
+  "subfield": "msc:68",
+  "questions": {
+    "0": "Is connected partition in planar graphs easier than in general graphs?",
+    "2": "Cutting graphs and sparse matrices into parts: how good is heuristic bipartitioning compared to exact bipartitioning?",
+    "3": "Cutting graphs and sparse matrices into parts: how good is recursive bipartitioning into k parts compared to direct k-way partitioning?"
+  }
+}

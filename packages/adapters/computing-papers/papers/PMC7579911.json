@@ -1,0 +1,19 @@
+{
+  "year": "2020",
+  "doi": "10.1186/s12859-020-03808-8",
+  "title": "Using optimal control to understand complex metabolic pathways",
+  "authors": "Tsiantis and Banga",
+  "published": "2020-10-21",
+  "license": "CC-BY-4.0",
+  "topic": "Optimal control",
+  "subfield": "msc:49",
+  "questions": {
+    "a": "Can the global solution of nonlinear optimal control problems be found with guarantees?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It is important to note that finding the global solution of nonlinear optimal control problems with guarantees (i.e. certificate of global optimality) remains an open question of research.",
+      "word": "remains an open question"
+    }
+  }
+}

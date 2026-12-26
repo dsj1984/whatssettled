@@ -1,0 +1,15 @@
+{
+  "year": "2016",
+  "doi": "10.4230/DagRep.6.5.94",
+  "title": "Algorithms for Optimization Problems in Planar Graphs",
+  "authors": "Erickson and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open problems",
+  "topic": "Planar graphs",
+  "subfield": "msc:68",
+  "questions": {
+    "5": "Is there a polytime algorithm to find an independent set of size n/4 + 1 [in a planar graph]?",
+    "4": "Is there an FPT algorithm, parameterized by k, to find an independent set of size n/4 + k in a planar graph?"
+  }
+}

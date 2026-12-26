@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.7.17",
+  "title": "Automated Machine Learning For Computational Mechanics",
+  "authors": "Raponi and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Machine learning in mechanics",
+  "subfield": "2206",
+  "questions": {
+    "4": "Computer simulation in mechanics: how can [automated machine learning] improve the quality of the solutions?",
+    "8": "Computer simulation in mechanics: when to use ML tools and when is it better to use physics-based models?",
+    "9": "Computer simulation in mechanics: how to perform proper verification and validation of the ML-based models?"
+  }
+}

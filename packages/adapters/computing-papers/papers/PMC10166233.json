@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.3389/frobt.2023.1134841",
+  "title": "Recent trends in robot learning and evolution for swarm robotics",
+  "authors": "Kuckling",
+  "published": "2023-04-24",
+  "license": "CC-BY-4.0",
+  "topic": "Robot swarms",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Should the behavior of a robot swarm be described at the level of the group, of the individual, or both?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Furthermore, it remains open whether the behavioral characteristics of a collective behavior should be defined on a collective level, on an individual level, or with a combination of the two.",
+      "word": "remains open"
+    }
+  }
+}

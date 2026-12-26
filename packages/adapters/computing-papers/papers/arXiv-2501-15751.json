@@ -1,0 +1,24 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2501.15751",
+  "title": "Adversarially Robust Bloom Filters: Privacy, Reductions, and Open Problems",
+  "authors": "Tirmazi",
+  "published": "2025-01-27",
+  "license": "CC-BY-4.0",
+  "topic": "Filters that remember what they saw",
+  "subfield": "own:security",
+  "questions": {
+    "a": "Bloom filters, which test whether something is in a set: can they protect the privacy of that set with a strict guarantee?",
+    "b": "Bloom filters, which test whether something is in a set: can they withstand an attacker who may ask the same thing again?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "An open problem is exploring rigorous privacy guarantees based on the notion of differential privacy for Bloom filters.",
+      "word": "open problem"
+    },
+    "b": {
+      "quote": "Lotan and Naor [LN25] (and Naor and Oved [NO22] but with less details) pose an open problem regarding the robustness of Bloom filters when query repetition is allowed.",
+      "word": "an open problem"
+    }
+  }
+}

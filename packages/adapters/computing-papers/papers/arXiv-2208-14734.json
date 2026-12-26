@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2208.14734",
+  "title": "Open Challenges in Musical Metacreation",
+  "authors": "Carnovalini",
+  "published": "2022-08-31",
+  "license": "CC-BY-4.0",
+  "word": "open challenges",
+  "topic": "Machines that make music",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "a": "Machines that make music: how can one assess whether an algorithm is more or less creative?"
+  }
+}

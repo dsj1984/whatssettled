@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.5.1",
+  "title": "Generalization by People and Machines",
+  "authors": "Hammer and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Generalization",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "1": "What is the human inductive bias which leads to useful generalizations?",
+    "2": "Generalizing, in people and machines: what is the relation between implicit and explicit learning?"
+  }
+}

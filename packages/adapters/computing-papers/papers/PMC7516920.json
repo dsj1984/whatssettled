@@ -1,0 +1,15 @@
+{
+  "year": "2020",
+  "doi": "10.3390/e22040438",
+  "title": "Towards a Unified Theory of Learning and Information",
+  "authors": "Alabdulmohsin",
+  "published": "2020-04-13",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Theory of learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Theory of learning: while a finite VC dimension implies a small variational information, when does the converse also hold?",
+    "2": "Is there a non-trivial relation between the VC dimension of the 0–1 loss that is being minimized and the induced VC dimension of the ERM learning algorithm?"
+  }
+}

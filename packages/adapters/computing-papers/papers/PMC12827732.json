@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.1016/j.patter.2025.101473",
+  "title": "Recalibrating academic expertise in the age of generative AI",
+  "authors": "Lin and Sohail",
+  "published": "2026-01-09",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "AI and expertise",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "0": "Relying on AI: can we identify early behavioral markers of maladaptive dependence before atrophy becomes entrenched?",
+    "1": "How do meta-skill requirements shift as AI systems advance from pattern recognition toward advanced reasoning?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1007/s10462-026-11578-7",
+  "title": "Quantum adversarial machine learning: from classical adaptations to quantum-native methods",
+  "authors": "Razavi-Far and others",
+  "published": "2026-05-11",
+  "license": "CC-BY-4.0",
+  "topic": "Quantum machine learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Why are quantum machine learning models vulnerable to attacks?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "A central open question is why QML models are vulnerable in the first place.",
+      "word": "central open question"
+    }
+  }
+}

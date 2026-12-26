@@ -1,0 +1,21 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2205.03336",
+  "title": "Statistical Data Privacy: A Song of Privacy and Utility",
+  "authors": "Slavkovic and Seeman",
+  "published": "2022-05-06",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Statistics that keep people private",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Private statistics: how do the methods that protect people in data match what the laws demand?",
+    "b": "Private statistics: how can we tell which framework is better suited for a particular use case?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The legal operationalization of SDP remains an open problem, as there is much debate as to how SDP approaches capture different legal statutes.",
+      "word": "remains an open problem"
+    }
+  }
+}

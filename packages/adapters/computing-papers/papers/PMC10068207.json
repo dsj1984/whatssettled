@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.1007/s10462-023-10465-9",
+  "title": "Knowledge Graphs: Opportunities and Challenges",
+  "authors": "Peng and others",
+  "published": "2023-04-03",
+  "license": "CC-BY-4.0",
+  "topic": "Knowledge graphs",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "How can recommendations be personal while protecting the privacy of users?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "How to achieve personalized recommendations while protecting the privacy of users is still an unsolved problem.",
+      "word": "unsolved problem"
+    }
+  }
+}

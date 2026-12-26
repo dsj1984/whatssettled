@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.10.173",
+  "title": "Secure Compilation",
+  "authors": "Chisnall and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Safe programming languages",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "1": "Programming languages: what properties should be statically or dynamically enforced and in which contexts?",
+    "4": "Safe software: are there core abstractions that are both efficient to implement in hardware and provide useful guarantees for software engineering?"
+  }
+}

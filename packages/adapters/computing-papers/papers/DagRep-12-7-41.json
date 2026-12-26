@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.7.41",
+  "title": "Security of Machine Learning",
+  "authors": "Biggio and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open challenges",
+  "topic": "Attacks on machine learning",
+  "subfield": "own:security",
+  "questions": {
+    "0": "Defenses for machine learning: Can machine learning be secure in all settings?",
+    "2": "Foundations of secure learning: Can we formalize “adversarial robustness”?",
+    "4": "Explainability of machine learning: What is the relationship between attacks and explanations?",
+    "1": "Attacks on machine learning: what threat models are most likely to occur in practice?"
+  }
+}

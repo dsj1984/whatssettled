@@ -1,0 +1,29 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2604.23775",
+  "title": "Vision-Language-Action Safety: Threats, Challenges, Evaluations, and Mechanisms",
+  "authors": "Li and others",
+  "published": "2026-04-26",
+  "license": "CC-BY-4.0",
+  "topic": "Safety of robots driven by AI",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Robots driven by AI models: can their resistance to attacks be guaranteed, as it can for programs that sort pictures?",
+    "b": "Robots driven by AI models: what is the best balance between refusing unsafe requests and getting the job done?",
+    "c": "How can robots that work and hand things over at home be kept safe at close range?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "While certified robustness methods have been applied to image classifiers and language models, their adaptation to VLA models remains an open challenge due to the sequential and multi-modal nature of robotic decision-making.",
+      "word": "remains an open challenge"
+    },
+    "b": {
+      "quote": "Current evaluations consistently reveal that improving safety awareness (e.g., higher RejR) often comes at the cost of reduced task success, and finding the optimal operating point remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "c": {
+      "quote": "Although Mobile ALOHA demonstrates the feasibility of household-scale mobile manipulation and handover tasks [15], ensuring safety during such close physical interaction remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

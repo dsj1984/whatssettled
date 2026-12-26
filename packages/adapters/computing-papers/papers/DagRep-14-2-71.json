@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.2.71",
+  "title": "Beyond-Planar Graphs: Models, Structures and Geometric Representations",
+  "authors": "Dujmović and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Drawings of graphs",
+  "subfield": "msc:68",
+  "questions": {
+    "2": "Is there a directed outerpath that does not admit an upward 1-planar drawing?",
+    "0": "What is the complexity of testing whether a graph has an outer-1-string, a constrained outer-1-string, or a constrained outer-string representation?"
+  }
+}

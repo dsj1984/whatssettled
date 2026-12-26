@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.11.7.16",
+  "title": "Understanding I/O Behavior in Scientific and Data-Intensive Computing",
+  "authors": "Carns and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Slow programs on supercomputers",
+  "subfield": "own:systems",
+  "questions": {
+    "1": "Supercomputers: can we detect the root cause of individual application performance degradation and slowdowns?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.1073/pnas.2320007121",
+  "title": "Recurrent flow patterns as a basis for two-dimensional turbulence: Predicting statistics from structures",
+  "authors": "Page and others",
+  "published": "2024-05-31",
+  "license": "CC-BY-4.0",
+  "topic": "Turbulence",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Can an arbitrary turbulent flow be expanded in terms of its unstable periodic orbits?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "At this point, even determining whether an expansion of an arbitrary turbulent flow in terms of UPOs is possible is an open question in fluid mechanics.",
+      "word": "an open question"
+    }
+  }
+}

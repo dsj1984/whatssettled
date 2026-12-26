@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.11.4.34",
+  "title": "Serverless Computing",
+  "authors": "Abad and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Serverless computing",
+  "subfield": "own:systems",
+  "questions": {
+    "9": "Serverless computing: what is the trade-off between simplicity and expressiveness?",
+    "18": "Serverless computing: can we make [remote execution] easier and more beneficial [than local execution]?",
+    "22": "Serverless computing: can we achieve near-zero waste, scale to zero (cost)?"
+  }
+}

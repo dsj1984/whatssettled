@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2603.20509",
+  "title": "Lessons and Open Questions from a Unified Study of Camera-Trap Species Recognition Over Time",
+  "authors": "Jeon and others",
+  "published": "2026-03-20",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Recognizing animals in camera traps",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "Recognizing animals in pictures: how can practitioners predict if a foundation model’s zero-shot performance will be sufficient at a new, unseen site?",
+    "b": "Recognizing animals in pictures: must the model be updated at every interval, or is there an effective mechanism to determine when adapting at a given interval is actually necessary?"
+  }
+}

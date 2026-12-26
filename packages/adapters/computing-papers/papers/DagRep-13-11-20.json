@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.11.20",
+  "title": "Human-AI Interaction for Work",
+  "authors": "Boll and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "AI at work",
+  "subfield": "1709",
+  "questions": {
+    "1": "How can human-automation interaction technology support both work and worker well-being?",
+    "2": "How do we allocate tasks between humans and automation?",
+    "3": "How can interfaces allow for the appropriate level of human trust in machines, and reduce incorrect use and confusion?",
+    "5": "Can Sensing Technologies Augment Remote and Hybrid Work Without Crossing Ethical Lines?",
+    "7": "Does the use of LLMs in Brainwriting enhance the ideation process and its outcome?",
+    "10": "What are the skills humans and AI need for successful collaboration?"
+  }
+}

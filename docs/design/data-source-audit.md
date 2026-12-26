@@ -795,6 +795,32 @@ Checked 2026-12-25. Searches of [Europe PMC](https://europepmc.org) for reviews 
 - **Lists of 50 or 100 questions** on [palaeoecology](https://doi.org/10.1111/1365-2745.12195) and [microbial ecology](https://doi.org/10.1093/femsec/fix044) (CC BY-NC and CC BY-NC-ND), and on [plant science](https://doi.org/10.1111/nph.18771), whose record names no open license.
 - **A second opinion on which birds, fish, reptiles or plants are species.** A page needs two lists that can disagree, as mammals have. ITIS covers the others too, but every second list that was found turns readers away.
 
+### Computing, AI, robotics and applied mathematics
+
+Checked 2026-12-25. Three open collections were searched by script, and Claude read what they gave and chose. Everything was copied once into `computing-papers`, so nothing needs upkeep.
+
+| Where the papers came from | Terms | What it gives |
+| --- | --- | --- |
+| [Reports of the Dagstuhl workshops](https://drops.dagstuhl.de), about 1,040 read | CC BY 3.0 or 4.0, named in each report. The oldest manifestos are CC BY-NC-ND and were left out | Databases, software engineering, privacy, charts, robots, networks and theory, as groups of researchers wrote them down |
+| Papers on arXiv under CC BY 4.0, found through [DataCite](https://api.datacite.org), about 200 read | CC BY 4.0 | AI, how models work inside, robotics, control, statistics and software |
+| Journal papers in the [open bucket](https://registry.opendata.aws/ncbi-pmc/) of PubMed Central, about 34,000 searched | CC BY 2.5 or 4.0 | Robots and people, statistical methods, fluids, codes and signals |
+
+Together 253 papers give 657 questions.
+
+**New parts:** "Robotics", "Databases and search" and "Software engineering" under computer science, and "Machine learning", "Language and speech" and "Computer vision" under artificial intelligence. Questions for proof are filed by class of the Mathematics Subject Classification, such as 76 for fluids and 93 for control.
+
+**Which questions were left out:** those that a stranger could not follow, those that the paper answers itself, matters of organizing a field, and most theory questions from before 2017, because many are solved by now.
+
+**Traps:**
+
+- **"It remains unclear" is mostly the reason for the study that says it.** Such a sentence counts only where the paper does not go on to answer it.
+- **arXiv shows its own default license for most papers,** so well-known lists in machine learning are missing. Only papers under CC BY were read.
+- **The key of a page holds the place of the question in its file.** Never renumber them.
+
+**Looked at and not used:**
+
+- **Journals of MDPI and Springer** refuse automated reading. Their papers were read only where PubMed Central has them.
+
 ### Gene regulation and genome design
 
 Checked 2026-12-25. Two sources are read every week. The others were copied once, so nothing needs upkeep. The quoted questions follow the rules of "Open questions outside mathematics".

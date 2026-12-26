@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.16.3.150",
+  "title": "Driver State Modelling: Cognitive and Computational Challenges",
+  "authors": "McCall and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research agenda",
+  "topic": "Driver state modelling",
+  "subfield": "1709",
+  "questions": {
+    "7": "Driver monitoring: how precise do models need to be, and at what cost can efficiency still be justified?",
+    "10": "How can developers ensure that driver monitoring systems perform fairly across different demographic groups, including differences in skin tone, age, disability, eyewear use, and cultural driving behaviors?",
+    "11": "What consent, transparency, and user control mechanisms are ethically appropriate when driver monitoring systems operate continuously in personal or shared vehicles?",
+    "12": "Driver monitoring: for which applications are statistical population models sufficient, and when do we truly need individual-level models?"
+  }
+}

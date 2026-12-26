@@ -1,0 +1,17 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.10.139",
+  "title": "Ensuring the Reliability and Robustness of Database Management Systems",
+  "authors": "Mühleisen and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Testing databases",
+  "subfield": "own:databases",
+  "questions": {
+    "1": "Testing databases: how can we design test oracles to verify concurrent transactions?",
+    "2": "Testing databases: given a particular test case (e.g. a set of concurrent transactions) at what point will running more tests stop providing additional information about the system’s behavior?",
+    "4": "Databases: can a reference engine be used to validate weaker transactional semantics than strict serializability?",
+    "7": "Testing databases: can we build a general reduction tool across database systems?"
+  }
+}

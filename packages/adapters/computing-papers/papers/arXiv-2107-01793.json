@@ -1,0 +1,24 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2107.01793",
+  "title": "MIMO Operations in Molecular Communications: Theory, Prototypes, and Open Challenges",
+  "authors": "Koo and others",
+  "published": "2021-07-05",
+  "license": "CC-BY-4.0",
+  "topic": "Networks that send molecules",
+  "subfield": "1705",
+  "questions": {
+    "a": "Networks that send molecules: is there an exact formula for a channel in which one receiver takes molecules from another?",
+    "b": "Networks that send molecules: how does turbulent flow change the channel?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "In MIMO configurations, molecular absorption at one receiver antenna induces dependency on the others, and finding a closed-form channel model remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "b": {
+      "quote": "The turbulent flow complicates the analysis of the theoretical channel model, and study on the case is a notable open problem.",
+      "word": "open problem"
+    }
+  }
+}

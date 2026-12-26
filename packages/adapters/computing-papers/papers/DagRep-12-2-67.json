@@ -1,0 +1,16 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.12.2.67",
+  "title": "New Perspectives in Symbolic Computation and Satisfiability Checking",
+  "authors": "Abraham and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Algebra and logic by computer",
+  "subfield": "own:theory",
+  "questions": {
+    "0": "Decision procedures in logic: how to efficiently leverage [computer algebra systems for solving logic formulas] over hard arithmetical theories?",
+    "4": "Optimization: Can SMT and symbolic computation be combined for successfully attacking non-linear optimization problems?",
+    "8": "How best to encode formulae for deep ML?"
+  }
+}

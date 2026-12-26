@@ -1,0 +1,20 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.35719",
+  "title": "AI Agent Swarms as Researchers: Progress, Challenges, and Open Questions",
+  "authors": "Gusev and Neira",
+  "published": "2026-09-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "AI as a researcher",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "a": "AI as a researcher: what can agents, or anyone, build on and check against, when part of the published record cannot be reached?",
+    "b": "AI as a researcher: if one researcher can produce more results than they can review themselves, what happens to publication and peer review?",
+    "c": "AI as a researcher: when the only human input is a prompt, who is the author, does it matter, and what does a publication count measure when production is nearly free?",
+    "d": "AI as a researcher: why would a university, a company, or a funder pay a person a salary when the same money buys tokens that produce more?",
+    "e": "AI as a researcher: if results scale with the computation committed to a model, does the best researcher become the one with the largest budget?",
+    "f": "AI as a researcher: how do we motivate someone to spend years becoming competent when the machine already exceeds the competence they are working toward, what should they learn, and how can it be taught?",
+    "g": "AI as a researcher: if people cannot keep up with what agents produce, and nobody can slow the agents down, how do people stay in control, and where are guardrails needed?"
+  }
+}

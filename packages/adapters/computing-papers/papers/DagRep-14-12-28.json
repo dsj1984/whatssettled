@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.12.28",
+  "title": "Human in the Loop Learning through Grounded Interaction in Games",
+  "authors": "Bernardi and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Learning from games",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "How do we generalize skills and agents’ abilities across games?",
+    "3": "AI trained on games: how do we evaluate whether the skills trained / tested with a game transfer to real world applications?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2610.09740",
+  "title": "Healthy skepticism in AI: a data visualization research agenda",
+  "authors": "Marai and others",
+  "published": "2026-10-07",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Charts about AI",
+  "subfield": "1704",
+  "questions": {
+    "a": "How can data visualization mitigate blind trust in AI models?"
+  }
+}

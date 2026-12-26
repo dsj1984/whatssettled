@@ -1,0 +1,19 @@
+{
+  "year": "2020",
+  "doi": "10.4230/DagRep.10.1.1",
+  "title": "Spoken Language Interaction with Virtual Agents and Robots (SLIVAR): Towards Effective and Ethical Interaction",
+  "authors": "Devillers and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open research questions",
+  "topic": "Robots that talk",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "Robots that talk: are there representations that better enable adaptivity to users?",
+    "8": "What decisions can and cannot be delegated to a machine learning system?",
+    "10": "How can a robot allow humans to employ the strategies developed from human-human interaction?",
+    "15": "Robots that talk: are there basic dialogue acts (e.g., for initiating and ending an interaction) that can be reused in many different HRI usage contexts?",
+    "20": "Testing talking robots on virtual ones: to what degree is it similar to using actual robots?",
+    "22": "Is dialogue modelling perhaps not a task that is usefully approached end-to-end?"
+  }
+}

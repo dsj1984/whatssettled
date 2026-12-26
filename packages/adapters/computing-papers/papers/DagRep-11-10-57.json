@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.10.57",
+  "title": "Unambiguity in Automata Theory",
+  "authors": "Colcombet and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Theory of automata",
+  "subfield": "msc:68",
+  "questions": {
+    "0": "Are languages accepted by unambiguous register automata with guessing closed under complement?",
+    "3": "Given a counter language, how many counters does it require to be recognizable by an unambiguous counter machine?"
+  }
+}

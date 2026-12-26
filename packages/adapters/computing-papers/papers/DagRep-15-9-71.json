@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.9.71",
+  "title": "Retrieval-Augmented Generation - The Future of Search?",
+  "authors": "Hagen and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Search with language models",
+  "subfield": "own:databases",
+  "questions": {
+    "3": "Can the methodologies that underpin RAG solve the enterprise search problems that sparse retrieval struggled to deal with?",
+    "4": "How can biases in the responses of [retrieval-augmented] systems be detected?",
+    "17": "How do we design [retrieval-augmented] architectures that foster users’ critical thinking abilities?",
+    "20": "Should [the presentation of results by retrieval-augmented AI] be adaptive and dynamically adjust for different users and information needs (e.g., learning and fact finding vs creative tasks) or should we rather have different [systems] for different purposes?",
+    "26": "Search with AI: what opportunities and risks emerge when [retrieval-augmented] systems move beyond text, particularly regarding accuracy, bias, interpretability, and user trust?",
+    "32": "What is the limit (if any) of the number of federated systems participating in a [federated search with a language model], considering query planning and overall performance?",
+    "34": "Search with AI: will federated systems be more efficient and as effective as centralized systems?",
+    "35": "Search with AI: could clean and curated data help to make federated [retrieval-augmented generation] more effective than centralized systems?",
+    "39": "What happens to the individual/to groups/society when humans play less of a role in the transformation of information into knowledge?"
+  }
+}

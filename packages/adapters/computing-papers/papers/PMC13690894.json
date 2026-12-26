@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.1007/s00205-026-02262-9",
+  "title": "Global Rigidity of Two-Dimensional Bubbles",
+  "authors": "Niebel",
+  "published": "2026-10-22",
+  "license": "CC-BY-4.0",
+  "topic": "Bubbles and drops",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Do all axisymmetric irrotational bubble solutions with sufficiently small Weber number belong to one branch?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It remains open whether every axisymmetric irrotational solution with sufficiently small Weber number belongs to this branch.",
+      "word": "remains open"
+    }
+  }
+}

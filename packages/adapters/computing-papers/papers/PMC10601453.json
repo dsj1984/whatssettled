@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.3389/fdata.2023.1249997",
+  "title": "Differential privacy in collaborative filtering recommender systems: a review",
+  "authors": "Müllner and others",
+  "published": "2023-10-12",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Privacy in recommender systems",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "Recommender systems: how does applying [differential privacy] impact fairness?",
+    "b": "Recommender systems with differential privacy: how to quantify the user’s perceived privacy?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2607.10294",
+  "title": "Soft Eversion Robots for Colonoscopy: Challenges, Open Problems, and Emerging Solutions",
+  "authors": "Suulker and others",
+  "published": "2026-07-11",
+  "license": "CC-BY-4.0",
+  "topic": "Robots for looking inside the body",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Soft robots that grow through the bowel: how can steering and carrying tools fit together in a narrow tube?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Internal-channel payload delivery and tip-steering are promising directions, but their co-design within a constrained diameter remains unresolved.",
+      "word": "remains unresolved"
+    }
+  }
+}

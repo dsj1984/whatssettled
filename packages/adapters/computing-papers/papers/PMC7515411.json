@@ -1,0 +1,14 @@
+{
+  "year": "2019",
+  "doi": "10.3390/e21090881",
+  "title": "The Poincaré-Shannon Machine: Statistical Physics and Machine Learning Aspects of Information Cohomology",
+  "authors": "Baudot",
+  "published": "2019-09-01",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Entropy and symmetry",
+  "subfield": "msc:94",
+  "questions": {
+    "0": "Can we derive a Noether theorem for random discrete processes in general, that is, for all the symmetric groups using the present construction?"
+  }
+}

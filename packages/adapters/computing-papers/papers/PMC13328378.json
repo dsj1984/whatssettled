@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.3389/frai.2026.1844765",
+  "title": "Beyond uncertainty in modern active learning for trustworthy AI",
+  "authors": "Horchani",
+  "published": "2026-06-19",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Active learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Active learning [where a machine chooses the examples to be labeled]: when should querying stop?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.12.24",
+  "title": "Model Learning for Improved Trustworthiness in Autonomous Systems",
+  "authors": "Enkel and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Models of autonomous systems",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "2": "What types of models can be used to provide understandable explanations for AI-enabled and autonomous systems?"
+  }
+}

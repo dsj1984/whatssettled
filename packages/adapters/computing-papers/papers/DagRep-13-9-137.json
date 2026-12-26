@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.13.9.137",
+  "title": "Visualization and the Humanities: Towards a Shared Research Agenda",
+  "authors": "Drucker and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Visualization and the humanities",
+  "subfield": "1704",
+  "questions": {
+    "0": "How do humanistic approaches impact visualization research and practice?",
+    "1": "How does visualization impact knowledge production in the humanities?",
+    "4": "What data does not lend itself to visualization – or can all data be visualized?"
+  }
+}

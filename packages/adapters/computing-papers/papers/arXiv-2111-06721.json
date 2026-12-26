@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2111.06721",
+  "title": "Causal Multi-Agent Reinforcement Learning: Review and Open Problems",
+  "authors": "Grimbly and others",
+  "published": "2021-11-12",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Learning to act",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "AI that learns by doing: when can we feasibly apply a policy learned under one set of conditions when operating under a different set of conditions?"
+  }
+}

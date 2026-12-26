@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagMan.11.1.19",
+  "title": "Conversational Agents: A Framework for Evaluation (CAFE)",
+  "authors": "Bauer and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Search by conversation",
+  "subfield": "own:databases",
+  "questions": {
+    "0": "What do users really expect from [systems that answer by conversation]?",
+    "3": "Which types of users can benefit substantially from [systems that answer by conversation] and how?",
+    "7": "What common characteristics do complex tasks have that can benefit significantly from [systems that answer by conversation]?"
+  }
+}

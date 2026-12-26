@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.9.200",
+  "title": "Cognitive Robotics",
+  "authors": "Heintz and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Robots that think",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "How does a robot know when [slow, deliberate thinking] is needed (meta cognition)?",
+    "2": "How can a robot be taught like a human or, how to transfer conceptual representations of a human to a robot?",
+    "4": "How can we build systems where it is possible for people to have an accurate model of the robot’s capabilities and internal state?"
+  }
+}

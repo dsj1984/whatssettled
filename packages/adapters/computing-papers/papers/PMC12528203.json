@@ -1,0 +1,19 @@
+{
+  "year": "2025",
+  "doi": "10.1007/s00526-025-03144-w",
+  "title": "Steady bubbles and drops in inviscid fluids",
+  "authors": "Meyer and others",
+  "published": "2025-10-15",
+  "license": "CC-BY-4.0",
+  "topic": "Bubbles and drops",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "Do traveling wave solutions for bubbles and drops in ideal fluids exist outside of the perturbative setting?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It is an interesting open question whether, outside of the perturbative setting, traveling wave solutions exist.",
+      "word": "an interesting open question"
+    }
+  }
+}

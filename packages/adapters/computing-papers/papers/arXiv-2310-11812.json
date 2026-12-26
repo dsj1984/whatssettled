@@ -1,0 +1,32 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2310.11812",
+  "title": "Open Problems in (Hyper)Graph Decomposition",
+  "authors": "Ajwani and others",
+  "published": "2023-10-18",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Splitting networks into parts",
+  "subfield": "own:theory",
+  "questions": {
+    "a": "Splitting a graph in equal halves: does Edge Bisection admit an algorithm with running time 2^O(k) n^O(1)?",
+    "b": "Splitting a graph in equal halves: does Edge Bisection admit a polynomial α-lossy kernel, for some α > 1?",
+    "c": "Splitting a graph in equal halves: does Vertex Bisection admit an FPT-approximation algorithm?",
+    "d": "Splitting a graph: does GlobalECC have a constant-constant bicriteria approximation?",
+    "e": "Splitting a graph into groups with small domination number: can the corresponding decomposition be computed in truly linear FPT time for d = 1?",
+    "f": "Splitting a graph: can a Weihe-width k decomposition of a graph of size n be computed in truly linear FPT time?",
+    "g": "Splitting large networks: are there more and highly effective data reduction rules for balanced (hyper)graph partitioning problems?",
+    "h": "Splitting the edges of a network: how can both edges and nodes be balanced with the fewest copies of nodes?",
+    "i": "How well do methods that split a network while reading it cope with a hostile order of its nodes and edges?"
+  },
+  "quotes": {
+    "h": {
+      "quote": "The open problem is to achieve an edge partitioning that is balanced both in the number of edges and vertices while minimizing the vertex replication factor.",
+      "word": "open problem"
+    },
+    "i": {
+      "quote": "Therefore, it is an open problem to experimentally test streaming partitioning algorithms under adversarial node and edge orderings, particularly in the context of buffered streaming algorithms, where locality has a large impact on the quality of the result.",
+      "word": "an open problem"
+    }
+  }
+}

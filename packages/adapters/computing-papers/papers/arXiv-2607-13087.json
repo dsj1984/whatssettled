@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2607.13087",
+  "title": "GDM AI Control Roadmap",
+  "authors": "Phuong and others",
+  "published": "2026-07-13",
+  "license": "CC-BY-4.0",
+  "topic": "Keeping AI under control",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "How can we measure how well an AI model could carry out an attack?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Attack execution evaluations and metrics We have significant uncertainty about how to measure a model’s attack execution capability, as this is an open problem in the field.",
+      "word": "an open problem"
+    }
+  }
+}

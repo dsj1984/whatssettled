@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2206.15475",
+  "title": "Causal Machine Learning: A Survey and Open Problems",
+  "authors": "Kaddour and others",
+  "published": "2022-06-30",
+  "license": "CC-BY-4.0",
+  "topic": "Cause and effect in machine learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "When, and by how much, do invented what-if examples help machine learning to generalize?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Exploring when and by how much CFDA using causal generative models improves generalization remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

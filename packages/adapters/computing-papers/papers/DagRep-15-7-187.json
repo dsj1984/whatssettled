@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.7.187",
+  "title": "Linguistics and Language Models: What Can They Learn from Each Other?",
+  "authors": "Rogers and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Linguistics and language models",
+  "subfield": "own:ai-language",
+  "questions": {
+    "0": "What evidence, if any, do [language models] provide about human language, world knowledge and/or cognition?",
+    "2": "How can linguistics be brought to bear on interpreting the operation of [language models]?"
+  }
+}

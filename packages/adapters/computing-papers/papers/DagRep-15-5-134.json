@@ -1,0 +1,14 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.15.5.134",
+  "title": "Metric Sketching and Dynamic Algorithms for Geometric and Topological Graphs",
+  "authors": "Bhore and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Graphs and distances",
+  "subfield": "msc:68",
+  "questions": {
+    "3": "Dynamic subgraph connectivity: does there exist an algorithm with worst-case update time of Õ(m^(2/3)) and worst-case query time Õ(m^(1/3))?"
+  }
+}

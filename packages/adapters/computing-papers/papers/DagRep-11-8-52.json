@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.8.52",
+  "title": "Behavioural Types: Bridging Theory and Practice",
+  "authors": "Dezani and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Software that recovers from failure",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "4": "Programs that talk to each other: can we extend session types to reason usefully about failures of different kinds?",
+    "5": "Failures of software: can we make a fundamental calculus of failures?"
+  }
+}

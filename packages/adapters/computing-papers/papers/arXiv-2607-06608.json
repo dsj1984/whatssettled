@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2607.06608",
+  "title": "Security and Privacy in Agentic AI: Grand Challenges and Future Directions",
+  "authors": "Jenkins and others",
+  "published": "2026-07-07",
+  "license": "CC-BY-4.0",
+  "topic": "AI agents that act for people",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "When should an AI agent hand a decision back to a person, without defeating the point of delegating?",
+    "b": "Do AI agents need new categories of security and privacy risk?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Determining when and which of the actions within the sequence an AI agent should defer to a human and how it can do so without disrupting the very delegation that is sought remains an open challenge.",
+      "word": "remains an open challenge"
+    },
+    "b": {
+      "quote": "Whether the existing vocabulary of security and privacy is sufficient for the agentic AI era or whether new categories of risk need to be named and theorized alongside existing ones remains an open question for the research community to address.",
+      "word": "remains an open question"
+    }
+  }
+}

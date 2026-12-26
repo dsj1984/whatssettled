@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.3390/e23091148",
+  "title": "A Refutation of Finite-State Language Models through Zipf's Law for Factual Knowledge",
+  "authors": "Dębowski",
+  "published": "2021-09-01",
+  "license": "CC-BY-4.0",
+  "topic": "Statistics of language",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "Is there a computable function of finite texts whose estimates converge to the power-law exponent of the facts a text describes?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Namely, the open question is whether there exists a computable function of finite texts that returns some estimates converging to β+ almost surely.",
+      "word": "open question"
+    }
+  }
+}

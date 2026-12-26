@@ -1,0 +1,18 @@
+{
+  "year": "2019",
+  "doi": "10.3389/frobt.2019.00059",
+  "title": "Automatic Off-Line Design of Robot Swarms: A Manifesto",
+  "authors": "Birattari and others",
+  "published": "2019-07-19",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Robot swarms",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "Can we conceive a method to automatically design a swarm for any mission within a given class?",
+    "1": "Robot swarms: what is the class of missions for which a given method can design an appropriate swarm?",
+    "2": "Robot swarms: how can a given [design] method be generalized to solve a larger class of missions?",
+    "3": "Robot swarms: given a class of missions, which is the most appropriate design method?",
+    "4": "Robot swarms: what elements or characteristics of a design method influence its ability to handle missions of a given class?"
+  }
+}

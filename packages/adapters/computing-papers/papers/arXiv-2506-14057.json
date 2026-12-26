@@ -1,0 +1,21 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2506.14057",
+  "title": "SoK: Advances and Open Problems in Web Tracking",
+  "authors": "Vekaria and others",
+  "published": "2025-06-16",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Being tracked on the web",
+  "subfield": "own:security",
+  "questions": {
+    "a": "Web tracking: can we automatically assign the purposes of trackers to determine fingerprinting intent and block only tracking use cases while allowing the benign ones?",
+    "b": "Recognizing people by their browser: what is the real impact of fingerprinting at scale, on vulnerable populations (e.g., minorities, children, marginalized), and paired with other techniques?",
+    "c": "Web tracking: can browsers move from reactive patching to proactive side-channel auditing of new APIs and architectural changes before deployment?",
+    "d": "Recognizing people by their browser: can a perturbation scheme be designed with an output distribution provably indistinguishable from the natural device population?",
+    "e": "Web tracking: could a browser bound the cumulative information any page extracts about a user across its entire interaction and enforce this bound natively?",
+    "f": "Web tracking: can we develop a reproducible framework that measures aggregate tracking resistance under realistic defense compositions?",
+    "g": "Will advertising and tracking shift to AI platforms, creating new tracking surfaces or amplifying the existing ones?",
+    "h": "Web tracking: what new privacy-preserving technologies can be built by learning from issues in prior proposals?"
+  }
+}

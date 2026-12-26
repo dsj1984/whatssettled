@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2611.41006",
+  "title": "Statistical Inference with LLM-Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions",
+  "authors": "Hou and Wang",
+  "published": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Surveys answered by AI",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Surveys answered by AI: which discrepancies persist when generated responses are used to estimate means, associations, subgroup contrasts, and experimental effects?",
+    "b": "Surveys answered by AI: under which conditions can human survey data correct bias and support valid uncertainty statements?"
+  }
+}

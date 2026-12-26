@@ -1,0 +1,19 @@
+{
+  "year": "2011",
+  "doi": "10.1371/journal.pone.0024333",
+  "title": "Inferring network connectivity by delayed feedback control",
+  "authors": "Yu and Parlitz",
+  "published": "2011-09-28",
+  "license": "CC-BY-4.0",
+  "topic": "Finding a network from its behavior",
+  "subfield": "msc:93",
+  "questions": {
+    "a": "How should the phase of complex systems be defined?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Furthermore, how to define the phase of complex systems still remains an open problem.",
+      "word": "remains an open problem"
+    }
+  }
+}

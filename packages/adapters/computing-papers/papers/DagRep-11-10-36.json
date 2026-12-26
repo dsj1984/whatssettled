@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.10.36",
+  "title": "Managing Industrial Control Systems Security Risks for Cyber Insurance",
+  "authors": "Dejung and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Attacks on industrial plants",
+  "subfield": "own:security",
+  "questions": {
+    "1": "Attacks on industrial plants: what are the opportunities and limitations of transferring [their] cyber risks to insurers?",
+    "2": "Cyberattacks on industrial plants: which hard (e.g., technological security measures) and soft (e.g., information sharing, regulations, funding) factors increase or reduce the attack likelihood and severity?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.9.167",
+  "title": "Greening Networking: Toward a Net Zero Internet",
+  "authors": "Clemm and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Energy use of the internet",
+  "subfield": "1705",
+  "questions": {
+    "0": "To what extent can Generative AI impact the energy consumption of a video streaming pipeline?",
+    "1": "Internet: what is the effect of emerging protocols (e.g., QUIC) on energy consumption?",
+    "5": "Streaming video: can caching strategies be used to improve energy-efficiency?"
+  }
+}

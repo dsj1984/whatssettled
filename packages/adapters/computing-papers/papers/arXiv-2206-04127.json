@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2206.04127",
+  "title": "Open questions asked to analysis and numerics concerning the Hausdorff moment problem",
+  "authors": "Gerth and Hofmann",
+  "published": "2022-06-08",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Finding a function from its moments",
+  "subfield": "msc:65",
+  "questions": {
+    "a": "Finding a function from its moments: is the operator equation (4) [of the paper] with the composite operator A from (5) moderately ill-posed or, in contrast, even exponentially ill-posed?"
+  }
+}
