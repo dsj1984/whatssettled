@@ -1,49 +1,73 @@
 ---
 import DateLine from '../../components/DateLine.astro';
+import Section from '../../components/Section.astro';
 import { count } from '../../explore/view.ts';
 import Page from '../../layouts/Page.astro';
 import { ownUpdates } from '../../lib/lists.ts';
+import type { OwnReason } from '../../lib/movement.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 
 const MOST_UPDATES = 50;
-const updates = ownUpdates(siteIndex()).slice(0, MOST_UPDATES);
+const PARTS: { reason: OwnReason; title: string; note: string }[] = [
+  {
+    reason: 'correction',
+    title: 'Corrections',
+    note: 'We had a source’s answer wrong or out of date, and fixed it.',
+  },
+  {
+    reason: 'repeat',
+    title: 'Sources that caught up',
+    note: 'A source noted a claim that another one already had.',
+  },
+  {
+    reason: 'reading',
+    title: 'First readings and new names',
+    note: 'We read a source for the first time, or name it differently.',
+  },
+];
+const updates = ownUpdates(siteIndex());
+const parts = PARTS.map((part) => ({
+  ...part,
+  updates: updates.filter(({ reason }) => reason === part.reason).slice(0, MOST_UPDATES),
+}));
 ---
 <Page
-  title="Our own updates | What’s Settled"
-  description="Statuses that changed because of our own work, and not because of news."
+  title="Corrections and updates | What’s Settled"
+  description="Statuses that changed because we corrected or added to our records, and not because of news."
 >
   <div class="band">
-    <h1>Our own updates</h1>
+    <h1>Corrections and updates</h1>
     <p class="ask">
-      Statuses that changed because we read a source for the first time or named it differently.
-      Nothing new happened to these problems. <a href="/changes">See recent changes</a>
+      Statuses that changed because our records did. None of these is a new finding. Those are
+      under <a href="/changes">Recent changes</a>.
     </p>
     <DateLine asOf={siteIndex().asOf} />
   </div>
-  <section>
-    <h2 class="vh">Updates</h2>
-    {updates.length === 0 && <p>None on record.</p>}
-    <ol class="time">
-      {
-        updates.map(({ date, iso, before, after, others, total, examples }) => (
-          <li>
-            <time class="when" datetime={iso}>{date}</time>
-            <div>
-              <b>{count(total)} {total === 1 ? 'part of a problem' : 'parts of problems'}</b>
-              <p class="dim">
-                {before && <>Before: “{before}” </>}Now: “{after}”
-                {others > 0 && ` And ${count(others)} other ${others === 1 ? 'wording' : 'wordings'}.`}
-              </p>
-              <p class="dim">
-                {total > examples.length ? 'Such as ' : ''}
-                {examples.map(({ title, path }, i) => (
-                  <>{i > 0 && ', '}<a href={path}>{title}</a></>
-                ))}
-              </p>
-            </div>
-          </li>
-        ))
-      }
-    </ol>
-  </section>
+  {
+    parts.map(({ reason, title, note, updates }) => (
+      <Section title={title} note={note} id={reason}>
+        {updates.length === 0 && <p>None on record.</p>}
+        <ol class="time">
+          {updates.map(({ date, iso, before, after, others, total, examples }) => (
+            <li>
+              <time class="when" datetime={iso}>{date}</time>
+              <div>
+                <b>{count(total)} {total === 1 ? 'part of a problem' : 'parts of problems'}</b>
+                <p class="dim">
+                  {before && <>Before: “{before}” </>}Now: “{after}”
+                  {others > 0 && ` And ${count(others)} other ${others === 1 ? 'wording' : 'wordings'}.`}
+                </p>
+                <p class="dim">
+                  {total > examples.length ? 'Such as ' : ''}
+                  {examples.map(({ title, path }, i) => (
+                    <>{i > 0 && ', '}<a href={path}>{title}</a></>
+                  ))}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </Section>
+    ))
+  }
 </Page>

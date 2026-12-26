@@ -34,8 +34,9 @@ const title = area ? `Recent changes: ${area.name}` : 'Recent changes';
   <div class="band">
     <h1>{title}</h1>
     <p class="ask">
-      Problems whose status moved because a source, a paper or a check said something new.
-      Newest first.
+      What happened outside this site: a source gave a new answer, somebody checked a claim, or a
+      paper came out. Newest first. When we correct our own records, it is under
+      <a href="/changes/ours">Corrections and updates</a> instead.
     </p>
     <DateLine asOf={siteIndex().asOf} />
   </div>
@@ -62,9 +63,7 @@ const title = area ? `Recent changes: ${area.name}` : 'Recent changes';
       <a href={feed}>Follow this list in a feed reader</a>
     </p>
     <p class="small dim">
-      The mark shows how well each one has been checked by now. Statuses that changed only because
-      of our own work, such as reading a source for the first time, are not news.
-      <a href="/changes/ours">See our own updates</a>
+      The mark shows how well each one has been checked by now.
     </p>
   </section>
 </Page>
