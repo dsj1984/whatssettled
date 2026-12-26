@@ -872,6 +872,16 @@ CREATE TABLE questions (                          -- one line for lists, see 4.6
   created_at      TEXT NOT NULL,
   PRIMARY KEY (problem_id, language)
 );
+CREATE TABLE computer_checks (                    -- open problems a computer could settle, see 4.6
+  problem_id      TEXT PRIMARY KEY REFERENCES problems(id),
+  kind            TEXT NOT NULL CHECK (kind IN ('calculation','example')),
+  object          TEXT NOT NULL,                  -- what the program would check
+  based_on_json   TEXT NOT NULL,                  -- statement version IDs used
+  state           TEXT NOT NULL CHECK (state IN ('ai_checked','out_of_date','withdrawn')),
+  model           TEXT NOT NULL,
+  prompt_version  TEXT NOT NULL,
+  created_at      TEXT NOT NULL
+);
 CREATE TABLE corrections (
   id              TEXT PRIMARY KEY,
   subject_ref     TEXT NOT NULL,
@@ -1257,6 +1267,8 @@ There is **no field for status**. "What is still open" on the page is rendered f
 So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. The round of 100 has $15 outside that cap, and the round of about 150 in other fields has $23. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
 **One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. Three lists have that approval: `qiqcop`, `open-quantum` and `topp` share $12, once, outside the monthly cap. Settled problems that a list knows only by name have $50, once: those of `thousand-theorems`, `solved-conjectures`, `solved-physics` and `discarded-theories`. For these the model reads the Wikipedia article instead of a statement, and only the address of the article is on record. A change of the article does not cause a new question. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. Any other problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
+
+**Problems a computer could settle.** The list "Good for AI" also needs open problems of mathematics that nobody wrote in Lean. A model finds them, with $25 of its own, once. A cheap reader turns away the plain cases. The rest are read twice by a better model, separately, and both must name either a finite calculation that gives the full answer, or one finite object that would settle the problem and that a program could check completely. One in 25 of those turned away is read all the same, to measure what the cheap reader misses. The result is one row per problem in `computer_checks`. No page shows its text. It goes out of date with the statement. Lists of test cases (`miplib`, `minlplib`, `salesman-tours`, `scheduling-benchmarks`) are on the list by rule, without a model.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 

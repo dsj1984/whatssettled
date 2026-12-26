@@ -346,7 +346,7 @@ export const WITH_GROUPS = [
   {
     slug: 'good-for-ai',
     name: 'Good for AI',
-    note: 'Open problems that are written in Lean, a language for proofs, so a computer can check every step of an answer. That does not make them easy',
+    note: 'Open problems where a computer can check an answer. That does not make them easy',
   },
 ] as const;
 export type WithSlug = (typeof WITH_GROUPS)[number]['slug'];

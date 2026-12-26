@@ -1,3 +1,4 @@
+import type { ComputerCheck } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import type { SiteIndex } from './dataset.ts';
 import { must } from './dataset.ts';
@@ -54,5 +55,44 @@ describe('the filter "Good for AI"', () => {
     expect(isGoodForAi(asking('yes_no'), problem)).toBe(true);
     expect(isGoodForAi(asking(null), problem)).toBe(true);
     expect(isGoodForAi(asking('value'), problem)).toBe(false);
+  });
+
+  it('has open problems that a program could settle', () => {
+    const open = states.data.problems.find(
+      (problem) =>
+        !isGoodForAi(states, problem) &&
+        leadStatements(states, problem.id).some((statement) =>
+          isOpen(headlineOf(states, statement).headline_rule),
+        ),
+    );
+    const settled = states.data.problems.find(
+      (problem) =>
+        leadStatements(states, problem.id).length > 0 &&
+        leadStatements(states, problem.id).every(
+          (statement) => !isOpen(headlineOf(states, statement).headline_rule),
+        ),
+    );
+    if (!open || !settled) throw new Error('The fixtures have no such problems');
+    const row = { kind: 'example', state: 'ai_checked' } as ComputerCheck;
+    const computerCheckByProblem = new Map([open, settled].map(({ id }) => [id, row]));
+    expect(isGoodForAi({ ...states, computerCheckByProblem }, open)).toBe(true);
+    expect(isGoodForAi({ ...states, computerCheckByProblem }, settled)).toBe(false);
+  });
+
+  it('has open test cases', () => {
+    const tour = 'salesman-tours:x@1';
+    const [problem] = listed;
+    if (!problem) throw new Error('The fixtures have no such problem');
+    const versionsByStatement = new Map(
+      [...states.versionsByStatement].map(([id, versions]) => [
+        id,
+        versions.map((version) => ({
+          ...version,
+          kind: 'natural' as const,
+          source_record_version_id: tour,
+        })),
+      ]),
+    );
+    expect(isGoodForAi({ ...states, versionsByStatement }, problem)).toBe(true);
   });
 });

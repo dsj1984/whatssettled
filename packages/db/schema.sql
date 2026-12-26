@@ -92,6 +92,20 @@ CREATE TABLE `claims` (
 	CONSTRAINT "claims_kind" CHECK("claims"."kind" IN ('result', 'fidelity', 'relation'))
 );
 
+CREATE TABLE `computer_checks` (
+	`problem_id` text PRIMARY KEY NOT NULL,
+	`kind` text NOT NULL,
+	`object` text NOT NULL,
+	`based_on_json` text NOT NULL,
+	`state` text NOT NULL,
+	`model` text NOT NULL,
+	`prompt_version` text NOT NULL,
+	`created_at` text NOT NULL,
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "computer_checks_kind" CHECK("computer_checks"."kind" IN ('calculation', 'example')),
+	CONSTRAINT "computer_checks_state" CHECK("computer_checks"."state" IN ('ai_checked', 'out_of_date', 'withdrawn'))
+);
+
 CREATE TABLE `corrections` (
 	`id` text PRIMARY KEY NOT NULL,
 	`subject_ref` text NOT NULL,

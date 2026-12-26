@@ -5,6 +5,7 @@ export * from './discrepancy.ts';
 export * from './empirical-headline.ts';
 export * from './evaluate-claim.ts';
 export * from './fields.ts';
+export * from './finite-cases.ts';
 export * from './hash.ts';
 export * from './headline.ts';
 export * from './ids.ts';

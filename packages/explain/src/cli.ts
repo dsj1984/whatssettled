@@ -5,6 +5,8 @@ import { createHttpClient } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
 import { createArticleReader } from './article.ts';
+import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
+import { checkableState } from './checkable/state.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
@@ -12,7 +14,7 @@ import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.t
 import { buildPack } from './pack.ts';
 import { draftRequest, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
-import { QUESTIONS_USAGE, questionsCommand } from './questions/cli.ts';
+import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
 import { questionState } from './questions/state.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
@@ -29,6 +31,7 @@ const USAGE = `Usage:
   pnpm explain rewrite <explanation>               asks for a better version in the next run
   pnpm explain withdraw <explanation>              takes it off its page
 ${QUESTIONS_USAGE}
+${CHECKABLE_USAGE}
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
 $${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
@@ -89,9 +92,12 @@ async function keepGoing(advance: () => Promise<boolean>): Promise<void> {
 
 async function main(): Promise<void> {
   const store = new RecordStore(values.data);
-  if (command === 'questions') {
-    const { batches } = await explainState.read(values.data);
-    await questionsCommand(subject, third, {
+  // Every kind of work keeps its own books, and all of them share the limits.
+  const texts = await explainState.read(values.data);
+  const questions = await questionState.read(values.data);
+  const checkable = await checkableState.read(values.data);
+  if (command === 'questions' || command === 'checkable') {
+    const common = {
       store,
       root: values.data,
       reader: {
@@ -104,10 +110,15 @@ async function main(): Promise<void> {
         ),
       },
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
-      writers: values.writers,
-      otherCharges: () => batches,
       keepGoing,
-    });
+    };
+    if (command === 'checkable') {
+      const otherCharges = () => [...texts.batches, ...questions.batches];
+      await checkableCommand(subject, { ...common, reader: readOnce(common.reader), otherCharges });
+      return;
+    }
+    const otherCharges = () => [...texts.batches, ...checkable.batches];
+    await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
     return;
   }
   if (command === 'status') {
@@ -175,7 +186,6 @@ async function main(): Promise<void> {
   }
   if (command !== 'run') throw new Error(USAGE);
 
-  const { batches: questionBatches } = await questionState.read(values.data);
   const explainer = new Explainer({
     data,
     state,
@@ -185,7 +195,7 @@ async function main(): Promise<void> {
     limit,
     wellKnown: wellKnown.ids,
     rounds: { formal: 'texts', words: 'field-texts' },
-    otherCharges: () => questionBatches,
+    otherCharges: () => [...questions.batches, ...checkable.batches],
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
     save: async () => {

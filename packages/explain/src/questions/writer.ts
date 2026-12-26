@@ -111,7 +111,7 @@ export class QuestionWriter {
   }
 
   /** The versions that a question about each problem rests on. */
-  get #basis(): ReadonlyMap<string, readonly string[]> {
+  get basis(): ReadonlyMap<string, readonly string[]> {
     const basis = new Map<string, readonly string[]>();
     for (const [id, { version }] of this.#named) basis.set(id, [version.id]);
     for (const [id, version] of this.#asked) basis.set(id, [version.id]);
@@ -130,7 +130,7 @@ export class QuestionWriter {
     const chosen = selectQuestions(
       data,
       state,
-      this.#basis,
+      this.basis,
       this.#versions,
       QUESTION_PROMPT_VERSION,
     );

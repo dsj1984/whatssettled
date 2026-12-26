@@ -385,6 +385,23 @@ export const question = z.strictObject({
   created_at: timestamp,
 });
 
+/**
+ * An open problem that a computer could settle, found by a model. `calculation`: a finite
+ * calculation gives the full answer. `example`: one finite object would settle it, and a
+ * program could check that object completely. One row per problem.
+ */
+export const computerCheck = z.strictObject({
+  problem_id: problemId,
+  kind: z.enum(['calculation', 'example']),
+  /** What the program would check or calculate. */
+  object: text,
+  based_on_json: z.array(statementVersionId),
+  state: z.enum(['ai_checked', 'out_of_date', 'withdrawn']),
+  model: text,
+  prompt_version: text,
+  created_at: timestamp,
+});
+
 export const correction = z.strictObject({
   id: text,
   subject_ref: text,
@@ -482,6 +499,7 @@ export type Relation = z.infer<typeof relation>;
 export type MatchDecision = z.infer<typeof matchDecision>;
 export type Prize = z.infer<typeof prize>;
 export type Paper = z.infer<typeof paper>;
+export type ComputerCheck = z.infer<typeof computerCheck>;
 export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;

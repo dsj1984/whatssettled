@@ -32,8 +32,9 @@ export const MONTHLY_CAP_USD = 10;
  * for full explanations of about 150 well-known problems outside mathematics.
  *
  * `mathoverflow` and the rounds after it belong to the $200 that the owner approved on
- * 2026-12-26 on a key of its own. Each has room above its estimate, and `EXTRA_KEY_USD`
- * holds them all together.
+ * 2026-12-26 on a key of its own. Two of them can run at the same time without seeing each
+ * other's costs, so together they must not come to more than `EXTRA_KEY_USD`. `mathoverflow`
+ * is for plain questions, and `checkable` for finding problems that a computer could settle.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -42,7 +43,8 @@ const ROUNDS_USD = {
   arxiv: 42,
   'arxiv-rest': 37,
   'field-texts': 23,
-  mathoverflow: 35,
+  mathoverflow: 42,
+  checkable: 25,
 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
@@ -52,7 +54,10 @@ export const ROUNDS = Object.keys(ROUNDS_USD) as [Round, ...Round[]];
 export const KEYS = { usual: 'ANTHROPIC_API_KEY', extra: 'ANTHROPIC_API_KEY_DAN_ORG' } as const;
 export type Key = keyof typeof KEYS;
 
-const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set(['mathoverflow'] as const);
+const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set([
+  'mathoverflow',
+  'checkable',
+] as const);
 
 /** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
 export function keyOf(round: Round | undefined): Key {
