@@ -44,7 +44,7 @@ interface Wording {
   readonly own: string;
   readonly says: string;
   readonly advice: string;
-  /** The section of "How it works" about it. */
+  /** The part of the About page about it. */
   readonly anchor: string;
 }
 

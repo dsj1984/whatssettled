@@ -190,7 +190,7 @@ export function questionOf(index: SiteIndex, problemId: string): string | null {
   );
 }
 
-/** Only a text that describes an earlier statement needs a note. How it works says who writes them. */
+/** Only a text that describes an earlier statement needs a note. The About page says who writes them. */
 function explanationNote(index: SiteIndex, row: Explanation): string | null {
   if (row.state !== 'out_of_date') return null;
   const based = new Set(

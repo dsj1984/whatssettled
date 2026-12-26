@@ -1,11 +1,23 @@
 ---
 import ContactEmail from '../components/ContactEmail.astro';
+import MarkKey from '../components/MarkKey.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
+import { MOST_WITHOUT_GROUPS } from '../lib/groups.ts';
 import { INTRO_LINE } from '../lib/intro.ts';
 import { REPOSITORY, reportUrl } from '../lib/links.ts';
+import { familyGroups } from '../lib/lists.ts';
+import { siteIndex } from '../lib/site-data.ts';
+
+// Problem pages, the API and other sites link to the ids on this page, and to the same ones on
+// /how-it-works, which was folded into it on 2026-12-26. Move an id with its text; never drop one.
+const families = familyGroups(siteIndex()).filter(({ problems }) => problems.length > 0);
 ---
-<Page title="About | What’s Settled" description="Who runs What’s Settled, and what it is for.">
+<Page
+  section="about"
+  title="About | What’s Settled"
+  description="What “settled” means here, how we count it, where the records come from, and who runs the site."
+>
   <div class="band full">
     <h1>About</h1>
     <p class="ask">{INTRO_LINE}</p>
@@ -14,8 +26,8 @@ import { REPOSITORY, reportUrl } from '../lib/links.ts';
     <p>
       The answers are spread over many lists, registries and papers, which do not always agree.
       What’s Settled brings them together. Each question has one page that says what is asked, what
-      has been claimed, who checked it and where sources disagree. We report what
-      <a href="/sources">our sources</a> say and <a href="/how-it-works">do not judge who is right</a>.
+      has been claimed, who checked it and where sources disagree. We record who said what, when and
+      where. We do not judge who is right.
     </p>
     <p>
       The site is run by <a href="https://github.com/dsj1984">Dan</a>. It has no accounts, no
@@ -24,6 +36,172 @@ import { REPOSITORY, reportUrl } from '../lib/links.ts';
       follow people from site to site.
     </p>
   </section>
+  <Section title="What “settled” means" id="statuses" prose>
+    <p>
+      A question is settled when it has a clear answer, yes or no. Someone other than the person who
+      claimed it has checked it, or a source that we name lists it as answered. If any list we read
+      still calls the question open, it does not count as settled. We have not checked the answers
+      ourselves, and a question can look open because we missed a result.
+    </p>
+    <dl class="meanings">
+      {families.map(({ path, name, note }) => (
+        <div><dt><a href={`/browse/${path}`}>{name}</a></dt><dd>{note}</dd></div>
+      ))}
+    </dl>
+    <p>Settled, Held up and Did not hold up count as settled. The others do not.</p>
+    <h3 id="marks">Kinds of check</h3>
+    <p>
+      A computer can check every step of a proof and still be checking the wrong statement. An expert
+      can read a proof and miss a gap. So we keep the kinds of check apart.
+    </p>
+    <MarkKey />
+  </Section>
+  <Section title="How much is settled" id="how-much-is-settled" prose>
+    <p id="percentages">
+      The percentage is the settled problems out of all the problems we list. Nobody can count how
+      much of a whole science is settled. A list of open questions makes our number smaller, and a
+      list of known theorems makes it larger.
+    </p>
+    <p>
+      Some lists ask the same question thousands of times, such as whether a planet is real. We sort
+      them into small groups that belong together, such as proteins of one family. Each group counts
+      as one problem, and is settled when all its entries are. Otherwise a few long lists would
+      decide the number of a whole field. Roman roads and ancient places have nothing to sort them
+      by, so each counts as at most {MOST_WITHOUT_GROUPS} problems.
+    </p>
+    <p>
+      A problem in two fields counts in both, and once in the overall number.
+      <a href="/settled">Progress</a> also shows the overall percentage with every entry counted on
+      its own. The striped part of a ring was settled recently, and that page says since when.
+    </p>
+  </Section>
+  <Section title="Where it comes from" id="matching" prose>
+    <p>
+      Every fact links to one of <a href="/sources">our sources</a>. Two records become one problem
+      only through an exact identifier or a direct link, and never because their titles look alike.
+    </p>
+    <p id="papers">
+      Several times a day a program also looks for listed problems in new mathematics papers on arXiv,
+      and in posts by AI labs and mathematicians. An AI model reads what it finds. That is early
+      news, and never settles a problem here.
+    </p>
+    <p id="explanations">
+      An AI model writes the explanations and the one-line questions, and a second pass looks for
+      mistakes. It has no say in whether a problem is settled. <span id="headlines">The sentence at the
+      top of each problem is made from the records by <a href="/api#headlines">fixed rules</a>.</span>
+    </p>
+  </Section>
+  <Section title="How we read each kind of evidence" id="evidence">
+    <p class="prose">
+      Mathematics has proofs. Most fields do not, so their pages show the kind of check that exists there.
+    </p>
+    <details class="fold" id="findings">
+      <summary>Studies that were repeated</summary>
+      <div class="prose">
+        <p>
+          The page of a finding lists the studies that tried it again, and what each one found. The
+          results come from FORRT and the Institute for Replication, and retractions from Crossref and
+          Retraction Watch. A repeat by the paper’s own authors is shown, but does not count as an
+          outside check. A repeat that was itself retracted does not count at all.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="lists">
+      <summary>Expert lists, reviews and regulators</summary>
+      <div class="prose">
+        <p>
+          We show what each list says, in our word and in its own, with a link and a date. A review
+          weighs studies, a panel gives advice and a regulator decides, so the page says which of
+          them it was. None is the same as a proof or a repeated study.
+        </p>
+        <p>
+          When two lists differ, the page says so and takes no side.
+          <a href="/browse/with/a-disagreement">Sources disagree</a> because one missed a later change,
+          because a prize has its own rules, or because they mean different versions of a question.
+        </p>
+        <p>
+          Three rules are our own. A climate statement with several ratings gets the least sure one.
+          A gravitational wave is “confirmed” when its team gives it a chance of 99% or more. Of the
+          settled questions on Wikipedia, we leave out recent ones and those it calls disputed.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="topics">
+      <summary>Whole topics</summary>
+      <div class="prose">
+        <p>
+          Some sources hold hundreds of thousands of small entries, such as the steps in a library of
+          proofs. These have a page for each topic. A topic is settled when the source has no doubt
+          about any entry in it, and settled in part when it doubts some.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="medicine">
+      <summary>Medicine and health</summary>
+      <div class="prose">
+        <p>
+          These pages are not medical advice. They have no text written by AI, and none is about doses.
+          For drugs that were approved early, we show what the FDA and the European Medicines Agency
+          list. The FDA’s lists do not say why an approval was withdrawn, and they keep drugs that are
+          no longer sold.
+        </p>
+        <p id="diseases">
+          The page of a common disease says whether its cause is known, and whether it can be
+          prevented, treated and cured, in the words of US health agencies. It is settled only when
+          they say that it can be cured or was wiped out. For a rare genetic disease we show the
+          genes on record at Orphanet and look for approved medicines by name. We can miss one that
+          was approved under another name.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="results">
+      <summary>Computing and AI</summary>
+      <div class="prose">
+        <p>
+          A page says who reported a result, who else ran it and what came out. Running the same code
+          again and rebuilding it from its description are kept apart, because the second shows more.
+          Checks by the authors do not count as outside checks.
+        </p>
+        <p>
+          For AI models we compare the score that the makers reported with the one that Epoch AI got
+          on the same test. It counts as lower only when chance does not explain the gap. We never
+          rank systems.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="security">
+      <summary>Cryptography</summary>
+      <div class="prose">
+        <p>
+          Nobody can prove that a scheme is safe, and we never say that one is. A page says who lists an
+          attack, who does not, and what national agencies advise. A mistake in submitted code is not
+          an attack on the design.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="periods">
+      <summary>Dates in archaeology</summary>
+      <div class="prose">
+        <p>
+          Scholars often mean different years by the same name, such as “Late Bronze Age”. A page lists
+          the dates that each author gives and how far apart they are. We compare only the same name
+          for the same area, and count each author once.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="good-for-ai">
+      <summary>Problems that are good for AI</summary>
+      <div class="prose">
+        <p>
+          <a href="/browse/with/good-for-ai">This filter</a> shows open problems where a computer can
+          check a proposed answer. The question is written in Lean, a language for proofs, or it is a
+          test case from a published list, or one object or a finite calculation would settle it. For
+          the last kind, two separate readings by AI models had to agree. It does not mean that a
+          problem is easy.
+        </p>
+      </div>
+    </details>
+  </Section>
   <Section title="Reuse" prose>
     <p>
       The data and explanations are free to reuse under
@@ -33,13 +211,21 @@ import { REPOSITORY, reportUrl } from '../lib/links.ts';
       <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL</a>. The name and logo are not
       included, so please do not use them for a site or product of your own.
     </p>
+    <p id="identifiers">
+      Links to a problem keep working. If we merge or remove one, its address leads to what replaced
+      it or says why it is gone.
+    </p>
   </Section>
-  <Section title="Contact" prose>
+  <Section title="Contact and corrections" id="errors" prose>
     <p>
       <a href={reportUrl('/about')}>Report an error</a> on GitHub, or write to
-      <ContactEmail />. Please also tell us if any part of the site is hard for you to use. We build it
-      to meet the <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines 2.2</a>,
-      level AA.
+      <ContactEmail />. That also goes for a source that wants to be described differently or removed.
+      We aim to fix a wrong status within two days and anything else within fourteen.
+      <a href="/about/corrections">Past corrections</a> stay public.
+    </p>
+    <p>
+      Please also tell us if any part of the site is hard for you to use. We build it to meet the
+      <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines 2.2</a>, level AA.
     </p>
   </Section>
 </Page>

@@ -28,7 +28,7 @@ export interface ListedLine {
   when: string;
 }
 
-/** How to read the words of a source, and the section of "How it works" about them. */
+/** How to read the words of a source, and the part of the About page about them. */
 interface Reading {
   readonly text: string;
   readonly anchor: string;
