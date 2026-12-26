@@ -178,7 +178,12 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for works of art whose maker is in doubt or has changed, positions | Root |
 | `replication-reports` | The reports of the Institute for Replication, in this repository | Copied once | Findings, repeats as evidence and assertions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
-| `health-reviews` | The conclusions of 94 reviews of studies, in this repository | Copied once | Pages for what works in health, positions | Root |
+| `health-reviews` | The conclusions of 243 reviews of studies, in this repository | Copied once | Pages for what works in health, positions | Root |
+| `va-dod-guidelines` | 727 recommendations of 28 treatment guidelines of the US Departments of Veterans Affairs and Defense, in this repository | Copied once | Pages for whether a treatment helps, positions | Root |
+| `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
+| `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
+| `life-reviews` | The conclusions of 120 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
+| `esa-delistings` | The US Fish and Wildlife Service's list of species taken off the endangered list | Once a month | Pages for species that recovered or died out, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
 | `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
 | `epa-lead` | The verdicts of the EPA's assessment of lead (2024), in this repository | Copied once | Pages for what lead does, positions | Root |
