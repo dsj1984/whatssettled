@@ -1,0 +1,14 @@
+{
+  "year": "2019",
+  "doi": "10.4230/DagRep.9.5.110",
+  "title": "Topology, Computation and Data Analysis",
+  "authors": "Kerber and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Applied topology",
+  "subfield": "msc:55",
+  "questions": {
+    "1": "Is multidimensional persistence related to phenomenological “importance” measures in some way?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.6.189",
+  "title": "Challenges of Human Oversight: Achieving Human Control of AI-Based Systems",
+  "authors": "Langer and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "Human oversight of AI",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "0": "What is effective human oversight of AI systems?"
+  }
+}

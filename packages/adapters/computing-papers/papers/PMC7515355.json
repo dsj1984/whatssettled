@@ -1,0 +1,19 @@
+{
+  "year": "2019",
+  "doi": "10.3390/e21090826",
+  "title": "On Share Conversions for Private Information Retrieval",
+  "authors": "Paskin-Cherniavsky and Schmerler",
+  "published": "2019-08-23",
+  "license": "CC-BY-4.0",
+  "topic": "Fetching data in private",
+  "subfield": "msc:94",
+  "questions": {
+    "a": "Are there infinitely many triples of share conversions for private information retrieval?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "More concretely, even the question of whether an infinite set of such triples exists remains open.",
+      "word": "remains open"
+    }
+  }
+}

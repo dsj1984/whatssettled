@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.1038/s41526-022-00189-5",
+  "title": "Revisiting the NASA surface tension driven convection experiments",
+  "authors": "Sequeira and others",
+  "published": "2022-02-18",
+  "license": "CC-BY-4.0",
+  "topic": "Flows driven by surface tension",
+  "subfield": "msc:76",
+  "questions": {
+    "a": "How does interfacial curvature affect flows driven by surface tension?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "An open question in the surface tension driven convection experiments is how interfacial curvature affects the resulting fluid flow.",
+      "word": "open question"
+    }
+  }
+}

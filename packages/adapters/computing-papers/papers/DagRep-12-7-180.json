@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.7.180",
+  "title": "Algorithmic Aspects of Information Theory",
+  "authors": "Kolaitis and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Theory of information",
+  "subfield": "msc:94",
+  "questions": {
+    "2": "Is there a secret sharing scheme which can be realized by an abelian group but not by a field?"
+  }
+}

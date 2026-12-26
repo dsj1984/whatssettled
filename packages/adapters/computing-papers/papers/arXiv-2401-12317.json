@@ -1,0 +1,24 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2401.12317",
+  "title": "Software Engineering for Robotics: Future Research Directions; Report from the 2023 Workshop on Software Engineering for Robotics",
+  "authors": "Goues and others",
+  "published": "2024-01-22",
+  "license": "CC-BY-4.0",
+  "topic": "Software for robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How can models of what people do, believe and want be combined for use by those who program robots?",
+    "b": "Robots: what would a truly robust and flexible system for passing messages look like?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Although models of human behavior, motion, belief, desire, and intention are available, unifying and composing these models for use by robotics developers remains an unsolved problem.",
+      "word": "remains an unsolved problem"
+    },
+    "b": {
+      "quote": "Despite considerable progress, however, the design and implementation of a truly robust and flexible system for robotics messaging remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

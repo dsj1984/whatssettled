@@ -10,6 +10,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'biology-questions',
   'chemistry-questions',
   'community-guide',
+  'computing-papers',
   'designed-binders',
   'doe-key-questions',
   'engineering-answers',

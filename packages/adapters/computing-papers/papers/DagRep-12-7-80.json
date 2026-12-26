@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.7.80",
+  "title": "Machine Learning and Logical Reasoning: The New Frontier",
+  "authors": "Bardin and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Learning and logic",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Reasoning by computer: can hybrid methods that combine ML techniques with solvers scale more effectively than pure logic methods?",
+    "1": "Learning and logic: can the back propagation algorithm be modified to take constraint or domain-specific knowledge into account?",
+    "2": "Can [neural networks] be combined with logic solvers in a [feedback loop that learns from counterexamples] for the purposes of adversarial training?"
+  }
+}

@@ -72,6 +72,21 @@ it('has fluids and soft matter as parts of physics', () => {
     });
 });
 
+it('has parts for the branches of computing and AI that OpenAlex lacks or files elsewhere', () => {
+  for (const id of ['robotics', 'databases', 'software-engineering'])
+    expect(placeOfCode(`own:${id}`)).toMatchObject({
+      field: '17',
+      rows: [{ id: 'computer-science' }, { id: `computer-science/${id}` }],
+    });
+  for (const id of ['machine-learning', 'ai-language', 'computer-vision'])
+    expect(placeOfCode(`own:${id}`)?.rows).toMatchObject([
+      { id: 'artificial-intelligence' },
+      { id: `artificial-intelligence/${id}` },
+    ]);
+  expect(placeOfCode('1712')).toEqual(placeOfCode('own:software-engineering'));
+  expect(placeOfCode('1707')).toEqual(placeOfCode('own:computer-vision'));
+});
+
 it('files gene regulation and design under genetics, with its rules', () => {
   for (const id of ['gene-regulation', 'biological-design'])
     expect(placeOfCode(`own:${id}`)).toMatchObject({ field: '13', tier: 'empirical' });

@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2110.15458",
+  "title": "Open Problem: Tight Online Confidence Intervals for RKHS Elements",
+  "authors": "Vakili and others",
+  "published": "2021-10-28",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Confidence in learned functions",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Learning a function step by step: is it possible to reduce the confidence interval width in Theorem 2 [of the paper] by [a factor of about the square root of the information gain]?"
+  }
+}

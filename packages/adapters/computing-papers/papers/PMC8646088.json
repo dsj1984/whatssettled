@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.3389/frobt.2021.795863",
+  "title": "Editorial: On the Planning, Control, and Perception of Soft Robotic End-Effectors",
+  "authors": "Averta and others",
+  "published": "2021-11-22",
+  "license": "CC-BY-4.0",
+  "topic": "Soft robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "How can the built-in flexibility of a soft robot hand be used to improve how it handles the world around it?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Still, the question of how to use embedded compliance to enhance the interaction with the environment exploiting the multiple degrees of freedom of a soft manipulator is an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

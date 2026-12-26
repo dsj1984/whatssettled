@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2611.36738",
+  "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
+  "authors": "Zhang",
+  "published": "2026-11-27",
+  "license": "CC-BY-4.0",
+  "topic": "Reliable data agents",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "What should count as a complete transaction for an AI agent whose steps span several databases?",
+    "b": "Answering questions from data: which assumptions can an AI take from its plan, and which must it ask the user about?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The open problem is to define transaction semantics for an agent whose plan is stochastic and whose steps may span several systems.",
+      "word": "open problem"
+    },
+    "b": {
+      "quote": "The open problem is to decide which assumptions can be extracted from the plan, which must be elicited from the user, and when clarification is worth its cost.",
+      "word": "open problem"
+    }
+  }
+}

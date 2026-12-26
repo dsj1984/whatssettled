@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.10.143",
+  "title": "Developmental Machine Learning: From Human Learning to Machines and Back",
+  "authors": "Rehg and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Learning like a child",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "1": "What criteria are necessary for agent-based simulation models of development to advance machine learning and provide useful tests of developmental hypotheses?",
+    "4": "What are the connections between current computational research in self-supervised, weakly-supervised, and continual machine learning, and analogous developmental learning processes in humans and animals?",
+    "5": "What is the role of computational models of learning (e.g., object recognition, machine perception, and reinforcement learning) in advancing developmental science?"
+  }
+}

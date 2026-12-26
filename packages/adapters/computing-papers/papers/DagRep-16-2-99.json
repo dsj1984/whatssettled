@@ -1,0 +1,21 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.16.2.99",
+  "title": "Reduced and Mixed Precision Computing for Science and Engineering Applications",
+  "authors": "Carson and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Computing with fewer digits",
+  "subfield": "1708",
+  "questions": {
+    "1": "Computing with reduced precision: is the full binary64 exponent range actually necessary, or is preserving fraction precision sufficient in most scientific regimes?",
+    "9": "Computer arithmetic: could numerical execution use speculative commit/rollback ideas analogous to branch speculation, and what should the “speculation window” and numerical predicates be?",
+    "14": "Computer chips: as vendors omit expensive operations (e.g., division, sqrt), what are the consequences for scientific workloads and algorithms?",
+    "18": "For iterative methods (e.g., CG/GMRES), can we predict how reducing precision in specific operations affects the convergence trajectory and iteration count, rather than only the attainable accuracy?",
+    "24": "Numerical software: how far can code generation help prototype and evaluate mixed-precision alternatives when applications are not easily encapsulated in libraries?",
+    "25": "Can current architectures exploit fine-grained precision hierarchies, or will the benefits require new native low-precision and block-format support?",
+    "26": "Computing with mixed precision: how can precision selection across levels, components, and spatial regions be automated using error estimators or stability indicators without excessive overhead?",
+    "27": "Computing with mixed precision: how do stability and robustness guarantees change when precision varies across interacting components, and what are the principal failure modes?"
+  }
+}

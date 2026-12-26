@@ -1,0 +1,28 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.6.84",
+  "title": "Future of Human-Centered Privacy",
+  "authors": "Benenson and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Privacy and people",
+  "subfield": "own:security",
+  "questions": {
+    "2": "Research on privacy: how can we develop benchmarks to validate the quality, representativeness, and authenticity of synthetic data?",
+    "5": "What organizational or cultural factors influence how developers understand and engage with privacy requirements – or don’t?",
+    "7": "What are the common misunderstandings or contradictions developers hold about privacy and user expectations?",
+    "9": "What motivates developers to care for privacy in different contexts?",
+    "25": "How does AI affect (positively/negatively) human privacy decision-making and behavior?",
+    "26": "How does AI pose novel or exacerbate existing risks to people’s privacy?",
+    "28": "Online consent: what are researchers’ conceptualisations, and users’ mental models of providing, revoking and negotiating consent?",
+    "31": "Online privacy: does enhanced user-centred transparency exist, and if so, has it been effective at all?",
+    "33": "Online consent: under which circumstances can the necessity of active decision-making be lifted from a legal, ethical, and human point of view?",
+    "37": "Online privacy: could trust models be utilised to help remove individual consent responsibility?",
+    "43": "How does the threshold for being informed change depending on context when making privacy decisions?",
+    "53": "How do changing ways of interacting with digital technology change the way that people engage with consent and control?",
+    "54": "What would happen if only data that is needed for the basic functionality of the service (if data minimization was really enforced) was collected, both in terms of benefits and limitations?",
+    "64": "How do social norms shape/influence privacy behaviors in different contexts?",
+    "72": "What aspects of an organizational privacy culture are related to desired privacy behaviors?"
+  }
+}

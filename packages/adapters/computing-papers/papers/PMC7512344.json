@@ -1,0 +1,15 @@
+{
+  "year": "2018",
+  "doi": "10.3390/e20100782",
+  "title": "From Nash Equilibria to Chain Recurrent Sets: An Algorithmic Solution Concept for Game Theory",
+  "authors": "Papadimitriou and Piliouras",
+  "published": "2018-10-12",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Game theory",
+  "subfield": "msc:91",
+  "questions": {
+    "a": "Game theory: what is the complexity of determining, given a game and two strategy profiles, whether they belong to the same chain component?",
+    "b": "Game theory: what is the complexity of finding a point in a sink [chain component]?"
+  }
+}

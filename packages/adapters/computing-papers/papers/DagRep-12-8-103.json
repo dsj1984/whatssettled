@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.8.103",
+  "title": "Interactive Visualization for Fostering Trust in ML",
+  "authors": "Chau and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Pictures that explain AI",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "0": "Under which circumstances are interactive visualizations the decisive factor for enabling responsible AI?"
+  }
+}

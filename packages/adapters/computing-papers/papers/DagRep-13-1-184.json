@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.1.184",
+  "title": "Quality of Sustainable Experience (QoSE)",
+  "authors": "De Moor and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Networks and emissions",
+  "subfield": "1705",
+  "questions": {
+    "4": "Internet: how much reduction in CO2 emission can be achieved by moving towards a green network?",
+    "5": "What is the relative impact on the reduction of CO2 emissions of green user behavior as compared to green networking?",
+    "3": "How much reduction in CO2 emission can be achieved by a green user as compared to a high-quality user?"
+  }
+}

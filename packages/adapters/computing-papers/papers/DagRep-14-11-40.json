@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.11.40",
+  "title": "Rethinking the Role of Bayesianism in the Age of Modern AI",
+  "authors": "Fortuin and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "future research",
+  "topic": "Bayesian statistics and AI",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "0": "What are the main benefits of Bayes[ian statistics] that are hard to achieve otherwise?",
+    "4": "Bayesian foundation models: Do we need to be Bayesian in pre-training?"
+  }
+}

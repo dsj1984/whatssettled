@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.29885",
+  "title": "Open Problem: Separating Geometric and Algorithmic Compression via Cayley-Table Completion",
+  "authors": "Huh",
+  "published": "2026-05-28",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Why machines generalize",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Machine learning: what is the exact theoretical boundary between generalization via geometric compression and algorithmic compression?",
+    "b": "Completing the table of a group: can we formally establish an exact recovery guarantee showing that the global minimizer of the flatness-regularized empirical loss perfectly completes the group table with high probability given only O(n log n) uniformly sampled entries?"
+  }
+}

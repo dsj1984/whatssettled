@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2312.10419",
+  "title": "A Survey on Robotic Manipulation of Deformable Objects: Recent Advances, Open Challenges and New Frontiers",
+  "authors": "Gu and others",
+  "published": "2023-12-16",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Robots that handle soft things",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Robots that handle cloth and rope: how can the rich internalized knowledge of the LLMs be leveraged to provide robots with a finer-grained level of action without the need for laborious data collection or manual design for each individual primitive?",
+    "b": "Robots that learn: can rewards be designed using a natural language interface?"
+  }
+}

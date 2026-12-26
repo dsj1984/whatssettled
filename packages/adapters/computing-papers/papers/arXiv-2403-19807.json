@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2403.19807",
+  "title": "Protocols for Observational Studies: Methods and Open Problems",
+  "authors": "Small",
+  "published": "2024-03-28",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Planning observational studies",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Observational studies: how should subgroups be incorporated into the planned analysis for an observational study protocol?",
+    "b": "Observational studies: what is a good fraction for the planning sample based on the sample size?"
+  }
+}

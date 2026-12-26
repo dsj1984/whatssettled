@@ -1,0 +1,15 @@
+{
+  "year": "2025",
+  "doi": "10.1007/s10458-025-09720-w",
+  "title": "On the graph theory of majority illusions: theoretical results and computational experiments",
+  "authors": "Venema-Los and others",
+  "published": "2025-09-04",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Illusions in networks",
+  "subfield": "msc:91",
+  "questions": {
+    "a": "Majority illusions in social networks: how do they affect opinion diffusion dynamics in a population?",
+    "b": "Majority illusions in social networks: how do they relate to better known types of illusions, such as the above-mentioned ‘friendship paradox’?"
+  }
+}

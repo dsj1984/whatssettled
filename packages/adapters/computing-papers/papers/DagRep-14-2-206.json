@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.2.206",
+  "title": "Applied and Combinatorial Topology",
+  "authors": "Dłotko and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Applied topology",
+  "subfield": "msc:55",
+  "questions": {
+    "0": "Can we compute representatives of generators of persistent homology in less than cubic time?",
+    "1": "Can we compute representatives of bars of persistent homology in less than cubic time?",
+    "3": "Are magnitude functions of Euclidean metric spaces monotonic?"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2111.04563",
+  "title": "A Roadmap for Enabling a Future-Proof In-Network Computing Data Plane Ecosystem",
+  "authors": "Kim and others",
+  "published": "2021-11-08",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Computing inside the network",
+  "subfield": "1705",
+  "questions": {
+    "a": "Computing inside a network: what is the right architecture of external data plane devices for given workloads?",
+    "b": "Computing inside a network: what is the right interface between the switch ASIC and external data plane devices?",
+    "c": "Computing inside a network: what is a good programming model that allows for the implementation of a wide range of applications while hiding the complexity of integrated data planes?",
+    "d": "Computing inside a network: how to manage available data plane resources and route I/O requests to proper external data plane devices at runtime?"
+  }
+}

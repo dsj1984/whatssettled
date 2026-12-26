@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.9.21",
+  "title": "Precision in Geometric Algorithms",
+  "authors": "Abrahamsen and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Shapes and precision",
+  "subfield": "msc:52",
+  "questions": {
+    "1": "Are there universality phenomena in the polygonal realization spaces of knots?"
+  }
+}

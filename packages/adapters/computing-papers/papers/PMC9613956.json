@@ -1,0 +1,19 @@
+{
+  "year": "2022",
+  "doi": "10.3389/frobt.2022.958624",
+  "title": "Social robots in a translanguaging pedagogy: A review to identify opportunities for robot-assisted (language) learning",
+  "authors": "van den Berghe",
+  "published": "2022-10-14",
+  "license": "CC-BY-4.0",
+  "topic": "Robots that teach",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Social robots that teach languages: have several languages been used strategically to support students' learning?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "How exactly languages have been employed and whether this has been done strategically to support students’ learning, is still an open question.",
+      "word": "an open question"
+    }
+  }
+}

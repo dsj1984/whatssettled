@@ -1,0 +1,15 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.1.68",
+  "title": "Frontiers of Information Access Experimentation for Research and Education",
+  "authors": "Bauer and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Testing search engines",
+  "subfield": "own:databases",
+  "questions": {
+    "10": "Testing search engines: in which way [can] automatic approaches, and in particular LLMs, help assessors with the assessment task to yield the most reliable annotations while improving the efficiency of the annotation process?",
+    "9": "Search engines: what does it mean for users to behave differently in some domains, and how can we generalize knowledge about user behaviors across domains?"
+  }
+}

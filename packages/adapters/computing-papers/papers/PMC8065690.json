@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.3390/e23040399",
+  "title": "New Estimators of the Bayes Factor for Models with High-Dimensional Parameter and/or Latent Variable Spaces",
+  "authors": "Pajor",
+  "published": "2021-03-27",
+  "license": "CC-BY-4.0",
+  "topic": "Comparing models",
+  "subfield": "own:statistical-methods",
+  "questions": {
+    "a": "Estimating the Bayes factor: which choice of the subset minimizes the variance of the estimator?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "The choice of the subset which minimizes the variance of the estimator remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

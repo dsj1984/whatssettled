@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.3.75",
+  "title": "Trustworthiness and Responsibility in AI - Causality, Learning, and Verification",
+  "authors": "Belle and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Trust in AI",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "2": "Trust in AI: is trust achieved differently depending on the type of the user?",
+    "3": "Can trust in AI be achieved only using technology, or do we need societal changes?",
+    "4": "How do we unify tools from causal reasoning and verification for assessing the correctness of complex AI systems?"
+  }
+}

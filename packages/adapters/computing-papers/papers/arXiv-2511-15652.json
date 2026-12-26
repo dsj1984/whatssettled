@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2511.15652",
+  "title": "Continual Reinforcement Learning for Cyber-Physical Systems: Lessons Learned and Open Challenges",
+  "authors": "Nolle and others",
+  "published": "2025-11-19",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Learning without end",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "AI that keeps learning: how can robust abstractions of the environment be constructed for all future tasks that the agent should learn, including unforeseen tasks?",
+    "b": "Learning by trial and error: how can oversensitivity to hyperparameters be reduced in RL?",
+    "c": "AI that keeps learning: how can catastrophic forgetting be prevented in complex domains such as CRL for cyber-physical systems?"
+  }
+}

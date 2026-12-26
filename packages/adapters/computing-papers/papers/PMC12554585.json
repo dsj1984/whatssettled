@@ -1,0 +1,19 @@
+{
+  "year": "2025",
+  "doi": "10.3389/frobt.2025.1626471",
+  "title": "Exploring fear in human-robot interaction: a scoping review of older adults' experiences with social robots",
+  "authors": "Elsheikh and others",
+  "published": "2025-10-13",
+  "license": "CC-BY-4.0",
+  "topic": "How people feel about robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Older adults and robots: does first anxiety fade with familiarity?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "It remains unclear whether initial anxiety fades with familiarity, persists as avoidance, or develops into more complex emotional responses.",
+      "word": "remains unclear"
+    }
+  }
+}

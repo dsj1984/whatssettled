@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.12.6.28",
+  "title": "Human-Game AI Interaction",
+  "authors": "Ashlock and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "People and AI in games",
+  "subfield": "1709",
+  "questions": {
+    "2": "AI in games: how does content representation affect explainability?"
+  }
+}

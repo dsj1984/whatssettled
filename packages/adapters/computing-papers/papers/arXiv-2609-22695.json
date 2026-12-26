@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.22695",
+  "title": "A Survey on the Linear Representation Hypothesis",
+  "authors": "Lee and others",
+  "published": "2026-09-19",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "How language models hold ideas",
+  "subfield": "own:ai-inner-workings",
+  "questions": {
+    "a": "Language models: why do linear representations arise only for certain (M, l, f, D) tuples?"
+  }
+}

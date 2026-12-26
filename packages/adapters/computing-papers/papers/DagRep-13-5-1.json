@@ -1,0 +1,18 @@
+{
+  "year": "2023",
+  "doi": "10.4230/DagRep.13.5.1",
+  "title": "Empirical Evaluation of Secure Development Processes",
+  "authors": "Bodden and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Secure software",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "3": "How are Software Engineering and Security research similar and different in general?",
+    "4": "Secure software: how do industry practitioners use static analyzers?",
+    "6": "What are the long-term impacts of using generative artificial intelligence (AI) on secure coding practices?",
+    "7": "How should we engineer prompts to generate secure code?",
+    "8": "Secure code written by AI: what strategies should we use to improve the quality of LLMs without re-training?"
+  }
+}

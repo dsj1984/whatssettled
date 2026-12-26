@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.3390/e28090951",
+  "title": "Self-Referential Introspection in Large Language Models: The Critical Threshold for Recursive Self-Improvement",
+  "authors": "Zhang and others",
+  "published": "2026-08-24",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Models that look at themselves",
+  "subfield": "own:ai-inner-workings",
+  "questions": {
+    "0": "AI that improves itself: is the introspection threshold characterized by a sharp phase transition in self-improvement capacity as introspective fidelity increases, or is the transition continuous and gradual?"
+  }
+}

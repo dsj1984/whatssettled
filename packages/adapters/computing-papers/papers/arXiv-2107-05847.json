@@ -1,0 +1,19 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2107.05847",
+  "title": "Hyperparameter Optimization: Foundations, Algorithms, Best Practices and Open Challenges",
+  "authors": "Bischl and others",
+  "published": "2021-07-13",
+  "license": "CC-BY-4.0",
+  "topic": "Tuning the settings of learning",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Machine learning: how long should the search for good settings run?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "In practice, it is unclear how long tuners will and should be run.",
+      "word": "is unclear"
+    }
+  }
+}

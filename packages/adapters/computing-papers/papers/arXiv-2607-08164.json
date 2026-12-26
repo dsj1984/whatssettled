@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2607.08164",
+  "title": "Continual Test-Time Adaptation in Computer Vision: Methods, Benchmarks, and Future Directions",
+  "authors": "Maharana and others",
+  "published": "2026-07-09",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Vision that adapts",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "Computer vision: how can a model keep adapting cheaply as what it sees changes again and again?",
+    "b": "Computer vision: under what conditions do [methods that keep adapting] converge to good solutions versus collapse?",
+    "c": "Computer vision: how can we automatically and efficiently determine which layers to adapt for a given shift?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Extending these approaches to the continual setting, where efficiency must be maintained across sequential domain shifts, remains an open challenge.",
+      "word": "remains an open challenge"
+    }
+  }
+}

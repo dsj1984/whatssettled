@@ -1,0 +1,17 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2312.07491",
+  "title": "On Robot Acceptance and Trust: A Review and Unanswered Questions",
+  "authors": "Haring",
+  "published": "2023-12-12",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "Trust in robots",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Is it actually possible to build robot systems that consistently perform tasks accurately and safely?",
+    "b": "Robots that make mistakes: do we need to design for common errors rather than preventing them?",
+    "c": "Robots: how would we address unexpected errors when the robot has no ”awareness” in a human sense of the error?",
+    "d": "How can robots and AI provide understandable explanations or transparency for their actions or decisions?"
+  }
+}

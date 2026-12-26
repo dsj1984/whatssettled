@@ -1,0 +1,22 @@
+{
+  "year": "2025",
+  "doi": "10.4230/DagRep.14.7.81",
+  "title": "Art, Visual Illusions, and Data Visualization",
+  "authors": "Hurter and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "challenges",
+  "topic": "Art, illusions and charts",
+  "subfield": "1704",
+  "elsewhere": {
+    "5": "own:ai-in-society",
+    "8": "own:ai-in-society",
+    "9": "own:ai-in-society"
+  },
+  "questions": {
+    "5": "Can machines create art, and how does machine creativity affect human creativity?",
+    "8": "Can AI-generated art fulfill the definition of art if it doesn’t share human cultural experiences?",
+    "9": "Can AI be transgressive or develop a craft in the way human artists do?",
+    "2": "What is the purpose of visualization, and can AI-generated visualizations be trusted?"
+  }
+}

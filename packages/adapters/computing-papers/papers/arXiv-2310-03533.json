@@ -1,0 +1,24 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2310.03533",
+  "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+  "authors": "Fan and others",
+  "published": "2023-10-05",
+  "license": "CC-BY-4.0",
+  "topic": "Language models that write software",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "a": "Software tests written by AI: how can they build on the tests that a program already has?",
+    "b": "How large must a language model be to do well at writing software?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, given the array of existing test generation techniques, there remains an important (and comparatively less well-studied) open problem of augmentation and regeneration based on existing test suites [135], [136].",
+      "word": "open problem"
+    },
+    "b": {
+      "quote": "While it has been suggested that the model performance depends not only on model size but also on the volume of training data [230], the question of the right model size required to achieve the desired performance remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

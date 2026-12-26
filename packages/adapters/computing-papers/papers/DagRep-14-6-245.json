@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.4230/DagRep.14.6.245",
+  "title": "A Game of Shadows: Effective Mastery Learning in the Age of Ubiquitous AI",
+  "authors": "Falkner and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Learning to program with AI",
+  "subfield": "own:software-engineering",
+  "questions": {
+    "3": "Learning to program: should the skill of discussing code be taught as rigorously as the skills of reading and writing code?"
+  }
+}

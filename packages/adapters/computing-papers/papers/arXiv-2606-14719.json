@@ -1,0 +1,18 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2606.14719",
+  "title": "Grand Challenges for the Convergence of Computational and Citizen Science Research Workshop Report",
+  "authors": "Fortson and others",
+  "published": "2026-05-21",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Science with volunteers and AI",
+  "subfield": "1709",
+  "questions": {
+    "a": "Science with volunteers: how might we investigate the best combination of human and machine intelligence to identify scientifically meaningful anomalies in the vast, complex data sets that define 21st-century science?",
+    "b": "Science with volunteers: how might we maximize the rigor and reproducibility of integrated human-machine citizen-science projects?",
+    "c": "Science with volunteers: how can we reliably quantify the trust within these complex collaborations?",
+    "d": "Science with volunteers: how might we unlearn or forget learned knowledge from an AI model when data removals are requested?",
+    "e": "Science with volunteers: how might we enforce provenance and usage controls so that volunteer-contributed data and resulting models are not misappropriated?"
+  }
+}

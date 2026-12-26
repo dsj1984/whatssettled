@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.03178",
+  "title": "Open Problems in AI Risk Modeling: Insights from a Workshop on the Technical Foundations of AI Risk Modeling",
+  "authors": "Jackson and others",
+  "published": "2026-09-02",
+  "license": "CC-BY-4.0",
+  "topic": "Estimating the risks of AI",
+  "subfield": "own:ai-safety",
+  "questions": {
+    "a": "Risks of AI: how should different sources of information be selected and combined?",
+    "b": "Can skilled forecasters estimate how much an AI ability adds to a step in a cyberattack?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "However, principled ways of selecting and aggregating these sources of information remain an open problem.",
+      "word": "remain an open problem"
+    },
+    "b": {
+      "quote": "The question of whether superforecasters can usefully estimate, for example, the probability that a given LLM capability translates into meaningful uplift for a specific step in a cyberattack remains open.",
+      "word": "remains open"
+    }
+  }
+}

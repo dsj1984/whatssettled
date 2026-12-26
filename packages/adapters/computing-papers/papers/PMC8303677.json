@@ -1,0 +1,15 @@
+{
+  "year": "2021",
+  "doi": "10.3390/e23070841",
+  "title": "List Decoding of Arıkan's PAC Codes",
+  "authors": "Yao and others",
+  "published": "2021-06-30",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Error-correcting codes",
+  "subfield": "msc:94",
+  "questions": {
+    "0": "Arıkan’s PAC codes, which correct errors: what is the best choice of the rate profile?",
+    "1": "Arıkan’s PAC codes, which correct errors: what is the best choice of the precoder?"
+  }
+}

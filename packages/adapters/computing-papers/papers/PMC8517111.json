@@ -1,0 +1,14 @@
+{
+  "year": "2021",
+  "doi": "10.3389/frobt.2021.714023",
+  "title": "Hand-Object Interaction: From Human Demonstrations to Robot Manipulation",
+  "authors": "Carfì and others",
+  "published": "2021-10-01",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Robots that learn by watching",
+  "subfield": "own:robotics",
+  "questions": {
+    "0": "Teaching robots by demonstration: should the data acquisition be non-invasive, for natural interaction, or invasive, maximizing the data richness?"
+  }
+}

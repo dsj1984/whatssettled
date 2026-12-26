@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.4230/DagRep.11.6.82",
+  "title": "Parameterized Complexity in Graph Drawing",
+  "authors": "Ganian and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Drawings of graphs",
+  "subfield": "msc:68",
+  "questions": {
+    "1": "What is the complexity of deciding whether a given embedded st-planar graph admits a (planar) upward 2-page book embedding?",
+    "2": "What is the complexity of deciding whether a simple drawing of the complete graph contains a triangulation?",
+    "4": "Does [orthogonal compaction, which makes the drawing of a graph smaller,] admit an FPT algorithm parameterized by the height of the graph?"
+  }
+}

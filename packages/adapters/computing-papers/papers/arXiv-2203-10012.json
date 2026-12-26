@@ -1,0 +1,14 @@
+{
+  "year": "2022",
+  "doi": "10.48550/arXiv.2203.10012",
+  "title": "Report from the NSF Future Directions Workshop on Automatic Evaluation of Dialog: Research Directions and Challenges",
+  "authors": "Mehri and others",
+  "published": "2022-03-18",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Judging conversations",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "Judging how well machines talk: how can we design a unified automatic evaluation metric consisting of many dimensions which are relevant to humans?"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.3390/e26080637",
+  "title": "Understanding Higher-Order Interactions in Information Space",
+  "authors": "Edelsbrunner and others",
+  "published": "2024-07-27",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Geometry of information",
+  "subfield": "msc:94",
+  "questions": {
+    "2": "Are there Pinsker-type inequalities between the pairwise dissimilarities (as well as other Bregman divergences)?"
+  }
+}

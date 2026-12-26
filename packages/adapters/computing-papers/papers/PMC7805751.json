@@ -1,0 +1,14 @@
+{
+  "year": "2018",
+  "doi": "10.3389/frobt.2018.00047",
+  "title": "Information Exchange Design Patterns for Robot Swarm Foraging and Their Application in Robot Control Algorithms",
+  "authors": "Pitonakova and others",
+  "published": "2018-06-07",
+  "license": "CC-BY-4.0",
+  "word": "future work",
+  "topic": "Robot swarms that forage",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Robot swarms: can “interfaces” between swarm sub-algorithms ever be well-defined, given the emergent nature of the systems that they result in when combined together?"
+  }
+}

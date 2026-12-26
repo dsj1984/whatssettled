@@ -1,0 +1,19 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2304.00019",
+  "title": "Workflows Community Summit 2022: A Roadmap Revolution",
+  "authors": "da Silva and others",
+  "published": "2023-03-31",
+  "license": "CC-BY-4.0",
+  "topic": "Scientific computing",
+  "subfield": "own:systems",
+  "questions": {
+    "a": "How can the running of scientific programs be captured from small devices at the edge to supercomputers?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Although this approach has demonstrated success for traditional DAG- and cloud-based workflows, capturing workflow executions in the edge-to-HPC computing continuum is still an open question – mostly due to their intrinsic configurations, specialized architectures, and unique scientific instruments.",
+      "word": "an open question"
+    }
+  }
+}

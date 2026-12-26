@@ -1,0 +1,14 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.30389",
+  "title": "The Inclusion Depth of Pattern Languages: An Open Problem in Algorithmic Learning Theory",
+  "authors": "Luo",
+  "published": "2026-05-28",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Learning patterns in text",
+  "subfield": "msc:68",
+  "questions": {
+    "a": "Pattern languages: is there an algorithm to compute [the inclusion depth] for any pattern p and any alphabet Σ?"
+  }
+}

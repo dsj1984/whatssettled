@@ -1,0 +1,19 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2611.40894",
+  "title": "Object-Centric Learning for Part-Whole Hierarchies: Promises, Limitations, and Open Challenges",
+  "authors": "Mamaghan and others",
+  "published": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "topic": "Things and their parts",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "Computer vision: when does it help to describe a thing as a hierarchy of parts?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "In particular, it remains unclear when explicit hierarchy improves downstream representations and how closely its learned groupings correspond to annotated parts and their relationships.",
+      "word": "remains unclear"
+    }
+  }
+}

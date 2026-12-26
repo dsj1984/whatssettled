@@ -1,0 +1,29 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2605.13699",
+  "title": "Memristor Technologies for Dynamic Vision Sensors: A Critical Assessment and Research Roadmap",
+  "authors": "Sadoun and others",
+  "published": "2026-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "Chips that see and remember",
+  "subfield": "1708",
+  "questions": {
+    "a": "Chips that see: are memristors that compute with physical quantities worth the trouble of making them?",
+    "b": "Can networks of memristors match trained deep networks at complex tasks for cameras that record change?",
+    "c": "Can memristors made of silk last long enough and vary little enough to process what a camera sees?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Whether the analog compute advantages of memristors justify their device-level challenges is an open question that the field has not yet answered experimentally for DVS applications.",
+      "word": "an open question"
+    },
+    "b": {
+      "quote": "Whether memristive reservoirs can match trained deep networks on complex event-camera tasks (multi-class detection, optical flow) remains open.",
+      "word": "remains open"
+    },
+    "c": {
+      "quote": "Silk fibroin biocompatibility is a genuine differentiator for implantable applications, but endurance and scalability data are absent: whether silk memristors can achieve the 106 + cycles and sub-percent variability required for practical vision processing remains unknown.",
+      "word": "remains unknown"
+    }
+  }
+}

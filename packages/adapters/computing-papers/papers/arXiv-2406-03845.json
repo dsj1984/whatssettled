@@ -1,0 +1,14 @@
+{
+  "year": "2024",
+  "doi": "10.48550/arXiv.2406.03845",
+  "title": "Open Problem: Active Representation Learning",
+  "authors": "Milosevic and others",
+  "published": "2024-06-06",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Choosing what to learn from",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Machine learning: how can we integrate representation learning and sequential decision making?"
+  }
+}

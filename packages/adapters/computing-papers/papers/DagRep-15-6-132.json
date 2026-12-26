@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.4230/DagRep.15.6.132",
+  "title": "Policy Modeling and Reasoning in Sociotechnical Systems",
+  "authors": "De Vos and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Norms and values in systems with AI",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "2": "People and machines: what is the link between values and norms?",
+    "7": "People and machines: to what extent [can] public/private norm violations or compliance initiate change?",
+    "13": "How can change in norms and values propagate from local groups to the larger society/organisation, and possibly back?",
+    "19": "People and AI: can value-alignment be defined as the absence of value-conflict?"
+  }
+}

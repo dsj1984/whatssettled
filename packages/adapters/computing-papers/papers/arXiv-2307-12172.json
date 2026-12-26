@@ -1,0 +1,16 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2307.12172",
+  "title": "Challenges for Monocular 6D Object Pose Estimation in Robotics",
+  "authors": "Thalhammer and others",
+  "published": "2023-07-22",
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Where things are and how they lie",
+  "subfield": "own:computer-vision",
+  "questions": {
+    "a": "Computer vision: which variation of instances is required to effectively extrapolate to unknown instances of a category?",
+    "b": "Computer vision: how to handle objects that lie at the intersections of two similar categories?",
+    "c": "Robots that grasp things: how to incorporate the pose of truly unknown objects into vision pipelines, if no prior information is available?"
+  }
+}

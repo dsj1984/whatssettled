@@ -1,0 +1,18 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.12.4.72",
+  "title": "Technologies to Support Critical Thinking in an Age of Misinformation",
+  "authors": "Dingler and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Misinformation online",
+  "subfield": "own:ai-in-society",
+  "questions": {
+    "6": "False beliefs online: how can we systematically gather evidence of the impact [of] interventions?",
+    "7": "Misinformation online: which measures (algorithm policing, platform policies, education) are most impactful?",
+    "9": "Misinformation online: how can policing be done without silencing non-wanted voices?",
+    "11": "How can we teach people to have a healthy mix of trust and mistrust towards machines/machine output?",
+    "14": "How might we design for greater intellectual humility (e.g. through changes / additions to online discourse platforms)?"
+  }
+}

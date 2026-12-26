@@ -1,0 +1,15 @@
+{
+  "year": "2020",
+  "doi": "10.7717/peerj-cs.296",
+  "title": "Democratizing AI: non-expert design of prediction tasks",
+  "authors": "Bagrow",
+  "published": "2020-09-07",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "AI built by non-experts",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "0": "Which component or step of designing a prediction task is most challenging for non-experts?",
+    "1": "What aspects of ML, if any, are most important to teach to non-experts?"
+  }
+}

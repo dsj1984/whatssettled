@@ -1,0 +1,44 @@
+{
+  "year": "2025",
+  "doi": "10.48550/arXiv.2501.16496",
+  "title": "Open Problems in Mechanistic Interpretability",
+  "authors": "Sharkey and others",
+  "published": "2025-01-27",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "How models work inside",
+  "subfield": "own:ai-inner-workings",
+  "questions": {
+    "a": "What new laws of nature governing the mechanisms of minds might we discover from studying the internal workings of AI systems?",
+    "b": "If natural architectural components, such as individual neurons, attention heads, or layers, do not provide a natural way to decompose neural network representations, then what does?",
+    "c": "What should the Drosophila melanogaster of mechanistic interpretability be?",
+    "d": "How should we codify the process of mechanistic interpretability to yield the deepest possible insights?",
+    "e": "Is it true that neural networks store more ideas than they have neurons by letting them overlap?",
+    "f": "How can we trace, efficiently and accurately, which parts of a neural network caused its answer?",
+    "g": "Can the behavior of an AI system be formally verified from its inner workings?",
+    "h": "Do methods for looking inside AI models work on designs other than those they were made for?",
+    "i": "Do findings about the inside of one AI model hold for other families of models?"
+  },
+  "quotes": {
+    "e": {
+      "quote": "Without solid conceptual foundations, it remains unclear whether the superposition hypothesis, which underpins the SDL paradigm, is fundamentally valid or merely pragmatically useful (Henighan, 2024; Templeton et al., 2024).",
+      "word": "remains unclear"
+    },
+    "f": {
+      "quote": "Developing efficient and accurate attribution methods thus remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "g": {
+      "quote": "Formal verification of AI systems remains an unresolved issue at present.",
+      "word": "remains an unresolved"
+    },
+    "h": {
+      "quote": "Assessing how well interpretability methods apply to architectures beyond those for which they were developed, and whether we can develop techniques that generalize effectively across architectures remain open questions.",
+      "word": "remain open questions"
+    },
+    "i": {
+      "quote": "Beyond the transferability of interpretability methods, a related open question concerns the transferability of conclusions across model families.",
+      "word": "open question"
+    }
+  }
+}

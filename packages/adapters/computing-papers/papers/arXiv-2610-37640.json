@@ -1,0 +1,29 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2610.37640",
+  "title": "Partially Edited Audio: Generation, Defense, and Open Problems",
+  "authors": "Zhang and others",
+  "published": "2026-10-27",
+  "license": "CC-BY-4.0",
+  "topic": "Edited recordings of speech",
+  "subfield": "own:ai-language",
+  "questions": {
+    "a": "Can what is learned from detecting edited recordings improve the quality of editing?",
+    "b": "Sound recordings: how can small edits made by a machine be detected reliably?",
+    "c": "How can machines edit recordings with several voices and sounds, and how can such edits be found?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Whether such insights can be translated into reliable feedback for improving editing quality remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "b": {
+      "quote": "How to build a robust detector for partially edited audio therefore remains an open problem.",
+      "word": "remains an open problem"
+    },
+    "c": {
+      "quote": "How to extend both generation and defense methods to fully multi-speaker, multi-object settings is still an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

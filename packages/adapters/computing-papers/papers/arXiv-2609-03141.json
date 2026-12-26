@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.03141",
+  "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
+  "authors": "Patel and others",
+  "published": "2026-09-02",
+  "license": "CC-BY-4.0",
+  "word": "open question",
+  "topic": "Data agents",
+  "subfield": "own:databases",
+  "questions": {
+    "a": "AI agents that work with data: what data structure should represent semantic context?",
+    "b": "AI agents that work with data: how should semantic memory be partitioned across fast but expensive representations (e.g., KV cache or local text memory) versus slower but compact long-term storage?",
+    "c": "AI agents that work with data: which model of consistency should govern what they know about the meaning of the data?"
+  },
+  "quotes": {
+    "c": {
+      "quote": "Determining the appropriate semantic consistency model—and understanding its implications for accuracy, latency, scalability, and maintenance cost—remains an open research question.",
+      "word": "remains an open research question"
+    }
+  }
+}

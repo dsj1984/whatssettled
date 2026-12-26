@@ -1,0 +1,19 @@
+{
+  "year": "2015",
+  "doi": "10.1103/physrevx.5.011005",
+  "title": "Observability and Controllability of Nonlinear Networks: The Role of Symmetry",
+  "authors": "Whalen and others",
+  "published": "2015-01-23",
+  "license": "CC-BY-4.0",
+  "topic": "Controlling networks",
+  "subfield": "msc:93",
+  "questions": {
+    "a": "Do virtual networks with particular groupoid symmetries reveal whether a network can be observed and controlled?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Indeed, whether virtual networks with particular groupoid equivalent symmetries serve as detectors of observability and controllability remains unresolved at this time.",
+      "word": "remains unresolved"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "year": "2019",
+  "doi": "10.3389/frobt.2019.00130",
+  "title": "Complexity Measures: Open Questions and Novel Opportunities in the Automatic Design and Analysis of Robot Swarms",
+  "authors": "Roli and others",
+  "published": "2019-11-26",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Complexity of robot swarms",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Robot swarms: is it possible to measure environment complexity without referring to a specific robot platform?"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2608.19397",
+  "title": "String Rewriting Systems: Brief Introduction and Sample of Open Problems",
+  "authors": "Kfoury",
+  "published": "2026-08-19",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Rewriting strings",
+  "subfield": "msc:68",
+  "elsewhere": {
+    "c": "msc:20",
+    "d": "msc:20",
+    "f": "msc:20",
+    "k": "msc:20"
+  },
+  "questions": {
+    "a": "Rewriting strings: is there an algorithm which, when given an arbitrary one-rule string-rewriting system T = (Σ, {ℓ → r}) where ℓ, r ∈ Σ∗ , can decide whether the system is terminating?",
+    "b": "Rewriting strings: does there exist a one-rule [system] T = (Σ , {ℓ → r}) that is both nonterminating and non-looping?",
+    "c": "Does every one-relator monoid admit a finite complete [rewriting system]?",
+    "d": "Does every one-relator monoid have a decidable word problem?",
+    "e": "Rewriting strings: to what extent does Finite Derivation Type characterize monoids admitting finite complete string-rewriting systems?",
+    "f": "Is there any homotopy or homological finiteness condition, stronger than [Finite Derivation Type], which characterizes monoids admitting finite complete string-rewriting systems?",
+    "g": "Rewriting strings: is conjugacy (primary or Otto-Squier) decidable for monoids presenting a finite complete [rewriting system] that is strictly length-reducing?",
+    "h": "Rewriting strings: is the cyclic equality problem decidable for all monoids that can be presented by a finite, complete, and length-reducing (or monadic) string-rewriting system?",
+    "i": "Rewriting strings: is it decidable whether two elements are R-equivalent (or L-equivalent) in an arbitrary monoid presented by a finite, complete, and length-reducing string-rewriting system?",
+    "j": "Rewriting strings: given a single length-preserving rewrite rule (such as b a → a b), what is the maximum number of steps a rewrite sequence can take before looping or stopping?",
+    "k": "Is every group with a finite, confluent and length-reducing rewriting system a plain group?"
+  },
+  "quotes": {
+    "k": {
+      "quote": "However, the converse implication — sometimes called the Madlener and Otto conjecture [40]) — remains an elusive open problem.",
+      "word": "remains an elusive open problem"
+    }
+  }
+}

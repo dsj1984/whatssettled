@@ -1,0 +1,14 @@
+{
+  "year": "2023",
+  "doi": "10.48550/arXiv.2306.11928",
+  "title": "Open Problem: Learning with Variational Objectives on Measures",
+  "authors": "Cabannes and Domingo-Enrich",
+  "published": "2023-06-20",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Learning with measures",
+  "subfield": "own:machine-learning",
+  "questions": {
+    "a": "Machine learning: can we define abstract classes of objectives E and of their (random) approximations [E_n], such that [E_n(µ_n)] converges to E(µ∗ ) as n goes to infinity?"
+  }
+}

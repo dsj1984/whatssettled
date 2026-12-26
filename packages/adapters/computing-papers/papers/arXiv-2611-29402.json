@@ -1,0 +1,16 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2611.29402",
+  "title": "On fourteen problems in the theory of composites",
+  "authors": "Bogdan",
+  "published": "2026-11-22",
+  "license": "CC-BY-4.0",
+  "word": "open problems",
+  "topic": "Materials made of two or more others",
+  "subfield": "msc:74",
+  "questions": {
+    "a": "Composite materials: can one obtain bounds that correlate the possible compressive and shear deformations of composites when these deformations are not infinitesimal?",
+    "b": "Composite materials: what are the possible (κ∗ , µ∗ )-pairs for three-dimensional isotropic elastic polycrystals (composites built from a single crystal in various orientations)?",
+    "c": "Composite materials: can one obtain improved bounds on the elastic moduli pairs of isotropic composites of two isotropic elastic phases, and ultimately find the optimal ones?"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "year": "2024",
+  "doi": "10.3390/s24113312",
+  "title": "Passive Polarized Vision for Autonomous Vehicles: A Review",
+  "authors": "Serres and others",
+  "published": "2024-05-22",
+  "license": "CC-BY-4.0",
+  "topic": "Vehicles that steer by the sky",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Self-driving vehicles: how can polarization and brightness of light from the sun or the moon best be combined to find the way?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Yet, how all light patterns properties (polarization information and intensity information) of the sun or the moon could be combined to obtain the best level of performance remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

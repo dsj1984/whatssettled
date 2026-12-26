@@ -1,0 +1,24 @@
+{
+  "year": "2021",
+  "doi": "10.48550/arXiv.2110.01358",
+  "title": "Model Based Control of Soft Robots: A Survey of the State of the Art and Open Challenges",
+  "authors": "Della Santina and others",
+  "published": "2021-10-04",
+  "license": "CC-BY-4.0",
+  "word": "open problem",
+  "topic": "Controlling soft robots",
+  "subfield": "2207",
+  "questions": {
+    "a": "Soft robots: to which extent [can] the non-actuated dynamics be neglected?",
+    "b": "Soft robots: can generic unstable equilibria be stabilized?",
+    "c": "Soft robots: how to implement motions which are simultaneously compliant, fast, and precise?",
+    "d": "Soft robots: can a complete integration of embodied intelligence and control design be reached within the model based framework?",
+    "e": "Soft robots with fewer motors than ways to move: how can they be controlled in the space of their task and be proved stable?"
+  },
+  "quotes": {
+    "e": {
+      "quote": "How to design a provably stable task space dynamic controller in presence of underaction remains therefore an open problem.",
+      "word": "an open problem"
+    }
+  }
+}

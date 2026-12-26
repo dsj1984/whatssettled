@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.4230/DagRep.11.8.11",
+  "title": "Structure and Learning",
+  "authors": "Dong and others",
+  "published": null,
+  "license": "CC-BY-4.0",
+  "word": "open research questions",
+  "topic": "Jokes and machines",
+  "subfield": "own:ai-language",
+  "questions": {
+    "4": "AI and humor: would it be possible to retrieve low frequency but relevant information from enormous text corpora by rephrasing and extending the text of the joke or transferring it to a question/answering task?",
+    "8": "What is missing in [machine learning and AI] to understand jokes?"
+  }
+}

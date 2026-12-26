@@ -1,0 +1,17 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2609.05565",
+  "title": "Toward Sustainable Distributed LLM Inference: A Systems Synthesis and Research Agenda for an Energy-, Carbon-, and Cache-Aware llm-d Control Plane",
+  "authors": "Sisodia",
+  "published": "2026-09-03",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "The energy of AI",
+  "subfield": "own:systems",
+  "questions": {
+    "a": "Energy use of AI: can latency prediction be extended to energy prediction without expensive profiling?",
+    "b": "Energy use of AI: when is cache transfer greener than recomputation?",
+    "c": "Energy use of AI: does carbon-aware routing conflict with cache locality?",
+    "d": "Energy use of AI: how much sustainability gain comes from model routing versus infrastructure routing?"
+  }
+}

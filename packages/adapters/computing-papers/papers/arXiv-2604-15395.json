@@ -1,0 +1,24 @@
+{
+  "year": "2026",
+  "doi": "10.48550/arXiv.2604.15395",
+  "title": "Foundation Models in Robotics: A Comprehensive Review of Methods, Models, Datasets, Challenges and Future Research Directions",
+  "authors": "Psiris and others",
+  "published": "2026-04-16",
+  "license": "CC-BY-4.0",
+  "topic": "Robots and foundation models",
+  "subfield": "own:robotics",
+  "questions": {
+    "a": "Can the largest AI models run fast enough on the computer that a robot carries?",
+    "b": "How can the rare, dangerous situations that robots must be ready for be generated systematically?"
+  },
+  "quotes": {
+    "a": {
+      "quote": "Despite progress in model compression and efficient inference, the deployment of full-scale, best-performing FMs under hard latency and onboard-resource constraints remains, to a large extent, an open problem.",
+      "word": "an open problem"
+    },
+    "b": {
+      "quote": "Nevertheless, the systematic generation of safety-critical ‘long-tail’ scenarios (Park et al., 2025) and the curation of high-quality demonstrations from suboptimal teleoperation data (Hu et al., 2023) remain largely open, keeping data the most fundamental bottleneck of the field.",
+      "word": "remain largely open"
+    }
+  }
+}

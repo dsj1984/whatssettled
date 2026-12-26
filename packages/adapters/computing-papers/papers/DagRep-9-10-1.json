@@ -1,0 +1,14 @@
+{
+  "year": "2020",
+  "doi": "10.4230/DagRep.9.10.1",
+  "title": "Social Agents for Teamwork and Group Interactions",
+  "authors": "André and others",
+  "published": null,
+  "license": "CC-BY-3.0",
+  "word": "open questions",
+  "topic": "Robots in groups of people",
+  "subfield": "own:robotics",
+  "questions": {
+    "2": "Robots in groups of people: do social behaviours depend on the group identity?"
+  }
+}
