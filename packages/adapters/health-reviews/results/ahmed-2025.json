@@ -1,0 +1,17 @@
+{
+  "doi": "10.1097/ms9.0000000000004311",
+  "published": "2025-11-18",
+  "title": "Efficacy and safety of chlorhexidine vs. povidone-iodine for vaginal antisepsis in surgery: an updated systematic review and meta-analysis",
+  "authors": "Ahmed et al. (2025)",
+  "results": {
+    "chlorhexidine-vaginal": {
+      "title": "Does chlorhexidine prevent infection better than iodine in gynecologic surgery?",
+      "topic": "Surgery",
+      "subfield": "2746",
+      "result": "confirmed",
+      "word": "With high-quality evidence supporting its use",
+      "finding": "With high-quality evidence supporting its use, CHG is recommended for vaginal preparation.",
+      "certainty": "high"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/idh.70001",
+  "published": "2025-10-02",
+  "title": "The Risk of Preterm Birth in Women With Periodontitis: A Systematic Review and Meta-Analysis",
+  "authors": "Sokos et al. (2025)",
+  "results": {
+    "preterm-gums": {
+      "title": "Do pregnant women with gum disease more often give birth early?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "assessed_medium",
+      "word": "have a small risk of PTB",
+      "finding": "There is moderate certainty that pregnant women with periodontitis compared to pregnant women without periodontitis have a small risk of PTB.",
+      "certainty": "moderate"
+    }
+  }
+}

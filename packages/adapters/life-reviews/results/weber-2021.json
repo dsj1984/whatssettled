@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani11123403",
+  "published": "2021-11-29",
+  "title": "Effects of Selective Dry Cow Treatment on Intramammary Infection Risk after Calving, Cure Risk during the Dry Period, and Antibiotic Use at Drying-Off: A Systematic Review and Meta-Analysis of Current Literature (2000-2021)",
+  "authors": "Weber et al. (2021)",
+  "results": {
+    "selective-dry-cow": {
+      "title": "Can cows with healthy udders go without antibiotics when milking stops?",
+      "topic": "Antibiotics in farming",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "SDCT seems to be an adequate alternative to BDCT",
+      "finding": "This meta-analysis provides evidence that SDCT seems to be an adequate alternative to BDCT regarding udder health with a simultaneous reduction in antibiotic use."
+    }
+  }
+}

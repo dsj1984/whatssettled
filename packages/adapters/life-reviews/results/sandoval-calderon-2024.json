@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.11076",
+  "published": "2024-04-15",
+  "title": "The effect of livestock grazing on plant diversity and productivity of mountainous grasslands in South America - A meta-analysis",
+  "authors": "Sandoval-Calderon et al. (2024)",
+  "results": {
+    "andes-grazing": {
+      "title": "Does grazing keep the plant diversity of mountain grasslands in South America?",
+      "topic": "Grazing",
+      "subfield": "2309",
+      "result": "confirmed",
+      "word": "reduced species richness and Shannon diversity",
+      "finding": "In alignment with studies in temperate grasslands, our findings indicated that herbivore exclusion resulted in increased aboveground biomass but reduced species richness and Shannon diversity."
+    }
+  }
+}

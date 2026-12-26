@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/ece3.9894",
+  "published": "2023-03-31",
+  "title": "Negative effects of urbanization on plants: A global meta-analysis",
+  "authors": "Hou et al. (2023)",
+  "results": {
+    "cities-plants": {
+      "title": "Do cities harm native plants?",
+      "topic": "Plants in cities",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "negative effects on native species",
+      "finding": "Urbanization had positive effects on introduced species and negative effects on native species."
+    }
+  }
+}

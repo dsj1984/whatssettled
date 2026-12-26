@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2023.33838",
+  "published": "2023-09-05",
+  "title": "Rehabilitation Interventions for Physical Capacity and Quality of Life in Adults With Post-COVID-19 Condition: A Systematic Review and Meta-Analysis",
+  "authors": "Pouliopoulou et al. (2023)",
+  "results": {
+    "post-covid": {
+      "title": "Does rehabilitation help people with long COVID get fit again?",
+      "topic": "Long COVID",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "were associated with improvements in functional exercise capacity",
+      "finding": "Rehabilitation interventions were associated with improvements in functional exercise capacity (SMD, -0.56; 95% CrI, -0.87 to -0.22) with moderate certainty in 7 trials (389 participants).",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14534",
+  "published": "2024-10-01",
+  "title": "Neonicotinoids Impact All Aspects of Bird Life: A Meta-Analysis",
+  "authors": "Molenaar et al. (2024)",
+  "results": {
+    "neonicotinoid-birds": {
+      "title": "Do neonicotinoid insecticides harm birds?",
+      "topic": "Pollution and wildlife",
+      "subfield": "own:birds",
+      "result": "confirmed",
+      "word": "likely contribute to bird population declines globally",
+      "finding": "Thus, in addition to reduced food availability, the negative direct effects of exposure to neonicotinoids likely contribute to bird population declines globally."
+    }
+  }
+}

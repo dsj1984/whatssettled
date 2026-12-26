@@ -548,6 +548,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/fda-dilirank:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/fda-early-approvals:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -832,6 +838,18 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/life-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/livertox:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/llm-stats:
     dependencies:
@@ -1453,6 +1471,12 @@ importers:
       zod:
         specifier: 4.6.7
         version: 4.6.7
+
+  packages/adapters/va-dod-guidelines:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/vibemathed:
     dependencies:

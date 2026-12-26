@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijnurstu.2024.104730",
+  "published": "2024-02-22",
+  "title": "Exploring the impact of socially assistive robots on health and wellbeing across the lifespan: An umbrella review and meta-analysis",
+  "authors": "Nichol et al. (2024)",
+  "results": {
+    "robots-old": {
+      "title": "Do social robots make older people less lonely?",
+      "topic": "Loneliness",
+      "subfield": "2717",
+      "result": "candidate",
+      "word": "may help to improve loneliness",
+      "finding": "Socially assistive robots may help to improve loneliness, social interaction, and positive affect in older adults, decrease anxiety and distress in children, and improve mood, stress, and reduce pain across the lifespan."
+    }
+  }
+}

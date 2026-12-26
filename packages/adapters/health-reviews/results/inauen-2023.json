@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00784-023-04931-5",
+  "published": "2023-03-06",
+  "title": "Pain profile during orthodontic levelling and alignment with fixed appliances reported in randomized trials: a systematic review with meta-analyses",
+  "authors": "Inauen et al. (2023)",
+  "results": {
+    "extraction-pain": {
+      "title": "Do braces hurt more after teeth were pulled?",
+      "topic": "Braces",
+      "subfield": "3505",
+      "result": "assessed_medium",
+      "word": "increased pain among extraction cases",
+      "finding": "Subgroup analyses indicated increased pain among extraction cases and during treatment of the lower (rather than the upper) arch, while certainty around estimates was moderate to high.",
+      "certainty": "moderate"
+    }
+  }
+}

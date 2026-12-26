@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rspb.2022.1316",
+  "published": "2022-08-17",
+  "title": "The effects of ants on pest control: a meta-analysis",
+  "authors": "Anjos et al. (2022)",
+  "results": {
+    "ants-pests": {
+      "title": "Do ants keep pests off crops?",
+      "topic": "Pest control",
+      "subfield": "1109",
+      "result": "confirmed",
+      "word": "increase crop yield",
+      "finding": "Overall (considering all meta-analyses), from 52 studies on 17 different crops, we found that ants decrease the abundance of non-honeydew-producing pests, decrease plant damage and increase crop yield (services)."
+    }
+  }
+}

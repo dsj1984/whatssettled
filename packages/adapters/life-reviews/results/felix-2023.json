@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/1365-2435.14441",
+  "published": "2023-09-29",
+  "title": "Plant neighbourhood diversity effects on leaf traits: A meta-analysis",
+  "authors": "Felix et al. (2023)",
+  "results": {
+    "diverse-neighbors": {
+      "title": "Do plants grow softer leaves among many other species?",
+      "topic": "Plant diversity",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "Leaf toughness was the only trait that displayed a significant decrease with plant diversity",
+      "finding": "Leaf toughness was the only trait that displayed a significant decrease with plant diversity, whereas specific leaf area (SLA) and leaf nitrogen were both marginally increased in species mixtures.The magnitude and direction of leaf trait responses to neighbourhood diversity were independent of plant density and phylogenetic diversity, but changes in SLA correlated positively with plant species richness."
+    }
+  }
+}

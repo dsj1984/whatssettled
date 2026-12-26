@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.scitotenv.2022.160145",
+  "published": "2022-11-14",
+  "title": "Urbanization decreases species richness, and increases abundance in dry climates whereas decreases in wet climates: A global meta-analysis",
+  "authors": "Szabó et al. (2022)",
+  "results": {
+    "city-soil-animals": {
+      "title": "Do cities have fewer kinds of worms, springtails and snails?",
+      "topic": "Wildlife in cities",
+      "subfield": "1105",
+      "result": "confirmed",
+      "word": "decreased with advancing urbanization",
+      "finding": "The species richness of annelids (r = -0.301), springtails (r = -0.579), and snails (r = -0.233) decreased with advancing urbanization, most probably because these animals are sensitive to soil compaction and pollution, both of which are common consequences of urbanization."
+    }
+  }
+}

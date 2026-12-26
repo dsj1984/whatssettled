@@ -1,0 +1,16 @@
+{
+  "doi": "10.7554/elife.88205",
+  "published": "2023-10-27",
+  "title": "Meta-analysis reveals glucocorticoid levels reflect variation in metabolic rate, not 'stress'",
+  "authors": "Jimeno and Verhulst (2023)",
+  "results": {
+    "glucocorticoid": {
+      "title": "Do stress hormones of animals mostly follow their use of energy?",
+      "topic": "Animal bodies",
+      "subfield": "1103",
+      "result": "confirmed",
+      "word": "associated with an increase in GC levels in 20 out of 21 studies",
+      "finding": "We found that an increase in metabolic rate was associated with an increase in GC levels in 20 out of 21 studies (32 out of 35 effect sizes)."
+    }
+  }
+}

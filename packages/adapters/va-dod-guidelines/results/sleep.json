@@ -1,0 +1,169 @@
+{
+  "guideline": "Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea",
+  "published": "2025",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Provider-Summary_final_20250422.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do questionnaires find people who need an exam for insomnia or sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For screening of patients with sleep complaints, we suggest using validated screening instruments for both insomnia (e.g., Insomnia Severity Index or Athens Insomnia Scale) and obstructive sleep apnea (e.g., STOP) to identify patients who need further evaluation."
+    },
+    "2": {
+      "title": "Does a sleep test at home or in a laboratory reveal sleep apnea?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "For diagnosis of clinically suspected obstructive sleep apnea, we recommend diagnosis with polysomnography or home sleep apnea testing."
+    },
+    "3": {
+      "title": "Can a sleep test at home replace a night in the laboratory?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For diagnosis of obstructive sleep apnea in appropriate patients*, we suggest home sleep apnea testing as an alternative to in-laboratory polysomnography."
+    },
+    "4": {
+      "title": "Is a second sleep test worthwhile when the test at home shows nothing clear?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "For diagnosis of patients with a non-diagnostic home sleep apnea test, we recommend further sleep testing for obstructive sleep apnea with in-lab polysomnography or HSAT."
+    },
+    "5": {
+      "title": "Does cognitive behavioral therapy help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "For treatment of chronic insomnia disorder, we recommend treatment with CBT-I."
+    },
+    "6": {
+      "title": "Does brief behavioral therapy help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of chronic insomnia disorder, we suggest treatment with BBT-I."
+    },
+    "7": {
+      "title": "Is good sleep hygiene enough to treat chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of chronic insomnia disorder, we suggest against sleep hygiene education as a stand-alone treatment."
+    },
+    "8": {
+      "title": "Is cognitive behavioral therapy better than sleeping pills for chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of chronic insomnia disorder, we suggest CBT-I over pharmacotherapy as first-line treatment."
+    },
+    "9": {
+      "title": "Do newer sleeping pills help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of chronic insomnia disorder in patients who are offered a course of pharmacotherapy, we suggest the use of one of the following agents: Daridorexant; Doxepin; Eszopiclone; Lemborexant; Suvorexant Zaleplon; Zolpidem."
+    },
+    "10": {
+      "title": "Do benzodiazepines or trazodone help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of chronic insomnia disorder in patients who are offered a course of pharmacotherapy, we suggest against the use of: Antipsychotic drugs; Benzodiazepines; Diphenhydramine; Trazodone."
+    },
+    "11": {
+      "title": "Does ramelteon help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "For treatment of chronic insomnia disorder in patients who are offered a course of pharmacotherapy, there is insufficient evidence to recommend for or against the use of ramelteon."
+    },
+    "12": {
+      "title": "Does kava help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Strong against",
+      "text": "For treatment of chronic insomnia disorder, we recommend against the use of kava."
+    },
+    "13": {
+      "title": "Does cannabis help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of chronic insomnia disorder, we suggest against the use of cannabis and/or its derivatives."
+    },
+    "14": {
+      "title": "Do melatonin, valerian or chamomile help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of chronic insomnia disorder, we suggest against the use of: Chamomile; Melatonin; Passionflower; Saffron; Valerian."
+    },
+    "15": {
+      "title": "Does magnesium help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "For treatment of chronic insomnia disorder, there is insufficient evidence to recommend for or against the use of magnesium."
+    },
+    "16": {
+      "title": "Do exercise, yoga or meditation help with chronic insomnia?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "For treatment of chronic insomnia disorder, there is insufficient evidence to recommend for or against: Aerobic exercise; Mindfulness meditation; Qigong; Resistive exercise; Tai chi; Yoga."
+    },
+    "17": {
+      "title": "Do air pressure masks or mouth devices help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Strong for",
+      "text": "For treatment of obstructive sleep apnea, we recommend one or more of the following evidence-based therapies, depending on patient values and characteristics: Mandibular advancement devices; Positive airway pressure (PAP); Referral for surgical evaluation."
+    },
+    "18": {
+      "title": "Do mouth devices work as well as air pressure masks for mild sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of mild to moderate obstructive sleep apnea (Event Index <30 per hour), we suggest either mandibular advancement devices or positive airway pressure as first line therapy options."
+    },
+    "19": {
+      "title": "Are self-adjusting air pressure masks used more than fixed ones?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of newly diagnosed obstructive sleep apnea, we suggest initiating auto-titrating over fixed continuous positive airway pressure to facilitate usage."
+    },
+    "20": {
+      "title": "Does losing weight help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of obstructive sleep apnea in patients with overweight or obesity, we suggest evidence-based weight management in combination with other treatments for obstructive sleep apnea. (See VA/DOD CPG on Management of Overweight and Obesity)"
+    },
+    "21": {
+      "title": "Does sleeping in another position help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of positional obstructive sleep apnea, we suggest positional therapy."
+    },
+    "22": {
+      "title": "Does stimulating the tongue nerve help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of obstructive sleep apnea in appropriate patients (including with an apnea hypopnea index of 15 or greater per hour) who have not been successful with positive airway pressure therapy, we suggest referral for evaluation for hypoglossal nerve stimulation therapy. *Note FDA criteria for appropriate patients in the narrative."
+    },
+    "23": {
+      "title": "Does oxygen alone help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of obstructive sleep apnea in patients who cannot tolerate other recommended therapies, we suggest against oxygen therapy as a standalone treatment."
+    },
+    "24": {
+      "title": "Does atomoxetine help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak against",
+      "text": "For treatment of obstructive sleep apnea, we suggest against atomoxetine or a combination of atomoxetine and oxybutynin."
+    },
+    "25": {
+      "title": "Do breathing muscle or tongue exercises help with sleep apnea?",
+      "subfield": "2728",
+      "strength": "Neither for nor against",
+      "text": "For treatment of obstructive sleep apnea there is insufficient evidence to suggest for or against these interventions: Expiratory positive airway pressure (EPAP); Inspiratory muscle therapy; Intra-oral negative airway pressure; Myofunctional exercise; Neuromuscular electrical stimulation; Transcutaneous electrical nerve stimulation (TENS)"
+    },
+    "28": {
+      "title": "Does nasal surgery help people use a mask for sleep apnea?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of obstructive sleep apnea in patients with anatomical nasal obstruction as a barrier to positive airway pressure use, we suggest evaluation for nasal surgery."
+    },
+    "29": {
+      "title": "Do modafinil and similar drugs help with sleepiness that sleep apnea leaves?",
+      "subfield": "2728",
+      "strength": "Weak for",
+      "text": "For treatment of obstructive sleep apnea-related residual excessive daytime sleepiness in patients who are optimally treated with sufficient therapy use, we suggest adding: Armodafinil; Modafinil; Solriamfetol."
+    }
+  }
+}

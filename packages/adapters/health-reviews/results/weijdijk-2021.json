@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/idh.12512",
+  "published": "2021-08-24",
+  "title": "The risk of tooth loss in patients with diabetes: A systematic review and meta-analysis",
+  "authors": "Weijdijk et al. (2021)",
+  "results": {
+    "diabetes-tooth-loss": {
+      "title": "Do people with diabetes lose more teeth?",
+      "topic": "Diabetes and teeth",
+      "subfield": "3500",
+      "result": "assessed_medium",
+      "word": "significantly higher risk of tooth loss",
+      "finding": "A descriptive analysis demonstrated that six of these studies indicate a significantly higher risk of tooth loss in DM patients.",
+      "certainty": "moderate"
+    }
+  }
+}

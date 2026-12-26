@@ -150,6 +150,8 @@ describe('a word that rests on more than a list', () => {
     ['not_replicated', 'evidence', 'E15', 'Tested and not found, according to Registry A.'],
     ['confirmed', 'advice', 'E28', 'Recommended by Registry A.'],
     ['not_replicated', 'advice', 'E29', 'Advised against by Registry A.'],
+    ['candidate', 'advice', 'E42', 'Weakly recommended by Registry A.'],
+    ['disputed', 'advice', 'E43', 'Weakly advised against by Registry A.'],
     ['confirmed', 'regulator', 'E30', 'Approved by Registry A.'],
     ['refuted', 'regulator', 'E31', 'Rejected by Registry A.'],
     ['candidate', 'cure', 'E40', 'Most people get better, according to Registry A.'],

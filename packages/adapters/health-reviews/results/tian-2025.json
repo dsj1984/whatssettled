@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.ctim.2025.103309",
+  "published": "2025-11-19",
+  "title": "Comparative efficacy of different mind-body exercise modalities in low back pain: Systematic review and network meta‑analysis",
+  "authors": "Tian et al. (2025)",
+  "results": {
+    "pilates-back": {
+      "title": "Does Pilates ease low back pain?",
+      "topic": "Back pain",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "Pilates was associated with the greatest reduction in pain",
+      "finding": "Pilates was associated with the greatest reduction in pain compared with usual care (SMD -1.56; 95 % CI -2.10 to -1.02; moderate certainty evidence), followed by taiji and qigong.",
+      "certainty": "moderate"
+    }
+  }
+}

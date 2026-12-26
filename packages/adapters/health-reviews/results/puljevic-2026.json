@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/healthcare14020170",
+  "published": "2026-01-08",
+  "title": "Durability of Exercise vs. Revascularization in Intermittent Claudication: An Updated Meta-Analysis of Randomized Trials Focusing on Patient-Centered Outcomes",
+  "authors": "Puljevic et al. (2026)",
+  "results": {
+    "claudication": {
+      "title": "Is supervised exercise a lasting treatment for leg pain from blocked arteries?",
+      "topic": "Leg arteries",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "SET should remain the first-line therapy",
+      "finding": "Given moderate-certainty evidence (GRADE), SET should remain the first-line therapy for intermittent claudication because it provides durable improvements in patient-centered outcomes with minimal harm.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00784-023-04873-y",
+  "published": "2023-02-28",
+  "title": "Laser treatments as an adjunct to non-surgical periodontal therapy in subjects with periodontitis and type 2 diabetes mellitus: a systematic review and meta-analysis",
+  "authors": "Corbella et al. (2023)",
+  "results": {
+    "laser-gums": {
+      "title": "Does laser treatment of the gums improve blood sugar in diabetes?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "assessed_medium",
+      "word": "better HbA1c changes",
+      "finding": "Patients treated with PDT registered a higher decrease in HbA1c levels at 3 months, but no significant difference was noted at 6 months; LT also led to better HbA1c changes at 3 months with a moderate certainty of evidence.",
+      "certainty": "moderate"
+    }
+  }
+}

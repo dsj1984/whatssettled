@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fneur.2026.1889031",
+  "published": "2026-08-28",
+  "title": "Video game-based interventions for post-stroke dysphagia: a systematic review and meta-analysis",
+  "authors": "Wang et al. (2026)",
+  "results": {
+    "games-swallow": {
+      "title": "Do video games help people swallow after a stroke?",
+      "topic": "Swallowing",
+      "subfield": "3616",
+      "result": "assessed_medium",
+      "word": "the effect remained significant and consistent",
+      "finding": "Sensitivity analysis identified one outlying study; after its exclusion, heterogeneity was reduced to zero, and the effect remained significant and consistent (moderate certainty).",
+      "certainty": "moderate"
+    }
+  }
+}

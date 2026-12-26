@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani12141795",
+  "published": "2022-07-13",
+  "title": "Defining the Effect of Oxytocin Use in Farrowing Sows on Stillbirth Rate: A Systematic Review with a Meta-Analysis",
+  "authors": "Hill et al. (2022)",
+  "results": {
+    "oxytocin-sows": {
+      "title": "Does oxytocin during birth raise the number of stillborn piglets?",
+      "topic": "Pig health",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "increases the overall number of stillborn piglets",
+      "finding": "It was concluded that the use of oxytocin increases the overall number of stillborn piglets, but decreases the farrowing duration and time interval between piglets."
+    }
+  }
+}

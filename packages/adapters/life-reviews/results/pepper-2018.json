@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsos.180744",
+  "published": "2018-08-29",
+  "title": "Telomeres as integrative markers of exposure to stress and adversity: a systematic review and meta-analysis",
+  "authors": "Pepper et al. (2018)",
+  "results": {
+    "telomere-stress": {
+      "title": "Do hardships shorten the telomeres of animals?",
+      "topic": "Aging of animals",
+      "subfield": "1103",
+      "result": "candidate",
+      "word": "there was a weak association between telomere variables and exposures",
+      "finding": "Overall, there was a weak association between telomere variables and exposures (greater adversity, shorter telomeres: r = -0.15, 95% CI -0.18 to -0.11)."
+    }
+  }
+}

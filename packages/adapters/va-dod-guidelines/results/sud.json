@@ -1,0 +1,205 @@
+{
+  "guideline": "Management of Substance Use Disorders",
+  "published": "2021",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/sud/VADODSUDCPGProviderSummary.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does screening for unhealthy drinking in primary care help?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients in general medical and mental healthcare settings, we recommend screening for unhealthy alcohol use periodically using the three-item Alcohol Use Disorders Identification Test-Consumption (AUDIT-C) or Single Item Alcohol Screening Questionnaire (SASQ)."
+    },
+    "2": {
+      "title": "Does one short talk with a doctor reduce drinking?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients without documented alcohol use disorder who screen positive for unhealthy alcohol use, we suggest providing a single initial brief intervention regarding alcohol-related risks and advising to abstain or drink within established limits for daily and weekly consumption."
+    },
+    "3": {
+      "title": "Does screening for drug use in primary care lead to treatment?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against screening for drug use disorders in primary care to facilitate enrollment in treatment."
+    },
+    "4": {
+      "title": "Does a standard assessment find the right setting for addiction treatment?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with substance use disorders, there is insufficient evidence to recommend for or against using a standardized assessment that would determine initial intensity and setting of substance use disorder care."
+    },
+    "5": {
+      "title": "Do benzodiazepines help with severe alcohol withdrawal?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For the treatment of moderate-severe alcohol withdrawal, we recommend using benzodiazepines with adequate monitoring."
+    },
+    "6": {
+      "title": "Do carbamazepine or gabapentin help with mild alcohol withdrawal?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For managing mild-moderate alcohol withdrawal in patients for whom risks of benzodiazepines outweigh benefits (e.g., inadequate monitoring available, abuse liability, or allergy/adverse reactions), we suggest considering carbamazepine, gabapentin, or valproic acid as an alternative."
+    },
+    "7": {
+      "title": "Is withdrawal alone a good treatment for opioid addiction?",
+      "subfield": "2738",
+      "strength": "Strong against",
+      "text": "For patients with opioid use disorder, we recommend against withdrawal management, without planned ongoing pharmacotherapy treatment, due to high risk of relapse and overdose."
+    },
+    "9": {
+      "title": "Do clonidine or lofexidine help with opioid withdrawal?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with opioid use disorder for whom withdrawal management is indicated and for whom methadone and buprenorphine are contraindicated, unacceptable, or unavailable, we suggest offering clonidine or lofexidine as a second-line agent for opioid withdrawal management."
+    },
+    "10": {
+      "title": "Is slow tapering the way to stop benzodiazepines?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients in need of withdrawal management for benzodiazepines, we recommend gradually tapering benzodiazepines."
+    },
+    "11": {
+      "title": "Do added medicines help with benzodiazepine withdrawal?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend the use of adjunctive medications for the treatment of benzodiazepine withdrawal."
+    },
+    "12": {
+      "title": "Do naltrexone or topiramate help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with moderate-severe alcohol use disorder, we recommend offering one of the following medications: Naltrexone (oral or extended-release); Topiramate."
+    },
+    "13": {
+      "title": "Do acamprosate or disulfiram help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with moderate-severe alcohol use disorder, we suggest offering one of the following medications: Acamprosate; Disulfiram."
+    },
+    "14": {
+      "title": "Does gabapentin help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with moderate-severe alcohol use disorder for whom first-line pharmacotherapy is contraindicated or ineffective, we suggest offering gabapentin."
+    },
+    "15": {
+      "title": "Do behavioral therapies help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with alcohol use disorder, we suggest one or more of the following interventions, considering patient preference and availability: Behavioral couples therapy; Cognitive behavioral therapy; Community reinforcement approach; Motivational enhancement therapy; 12-step facilitation."
+    },
+    "16": {
+      "title": "Do methadone or buprenorphine help with opioid addiction?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with opioid use disorder, we recommend one of the following strategies: Buprenorphine/naloxone in any setting; or; Methadone or buprenorphine/naloxone provided through an accredited Opioid Treatment Program."
+    },
+    "17": {
+      "title": "Does long-acting naltrexone help with opioid addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with opioid use disorder, we suggest offering extended-release naltrexone (IM)."
+    },
+    "18": {
+      "title": "Is one form of buprenorphine better for opioid addiction than another?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend any one of the different FDA-approved formulations or routes of delivery of buprenorphine over another."
+    },
+    "19": {
+      "title": "Do naltrexone pills help with opioid addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against oral naltrexone for the treatment of opioid use disorder."
+    },
+    "20": {
+      "title": "Does counseling add to medicines for opioid addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients receiving medication treatment for opioid use disorder, there is insufficient evidence to recommend for or against any specific psychosocial interventions in addition to addiction-focused medical management."
+    },
+    "22": {
+      "title": "Does any medicine help with cannabis addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of pharmacotherapy in the treatment of cannabis use disorder."
+    },
+    "23": {
+      "title": "Do behavioral therapies help with cannabis addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with cannabis use disorder, we suggest one of the following interventions as initial treatment, considering patient preference and availability: Cognitive behavioral therapy; Motivational enhancement therapy; Combined cognitive behavioral therapy/motivational enhancement therapy."
+    },
+    "24": {
+      "title": "Is one short talk enough to treat cannabis addiction?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against the use of a brief intervention (i.e., 60 minutes or less) for the treatment of cannabis use disorder."
+    },
+    "25": {
+      "title": "Does any medicine help with cocaine or methamphetamine addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of any pharmacotherapy for the treatment of cocaine use disorder or amphetamine/methamphetamine use disorder."
+    },
+    "26": {
+      "title": "Do behavioral therapies help with cocaine addiction?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with cocaine use disorder, we recommend one or more of the following interventions as initial treatment, considering patient preference and availability: Cognitive behavioral therapy; Recovery-focused behavioral therapy (i.e., individual drug counseling and community reinforcement approach); Contingency management in combination with another behavioral intervention considering patient preference and availability."
+    },
+    "27": {
+      "title": "Do rewards for staying clean help with methamphetamine addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with amphetamine/methamphetamine use disorder, we suggest offering contingency management as initial treatment in combination with another behavioral intervention, considering patient preference and availability."
+    },
+    "28": {
+      "title": "Do self-help groups such as AA help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with alcohol use disorder in early recovery or following relapse, we recommend promoting active involvement in group mutual help programs using one of the following systematic approaches, considering patient preference and availability: Peer linkage; Network support; 12-step facilitation."
+    },
+    "29": {
+      "title": "Do self-help groups help with drug addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with drug use disorders in early recovery or following relapse, we suggest promoting active involvement in group mutual help programs using one of the following systematic approaches, considering patient preference and availability: Peer linkage; 12-step facilitation."
+    },
+    "30": {
+      "title": "Does mindfulness help with addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against mindfulness-based therapies for the treatment of substance use disorders."
+    },
+    "31": {
+      "title": "Do apps and text messages help with alcohol addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest using technology-based interventions (e.g., automated text/voice messaging, smartphone apps), in addition to usual care, for alcohol use disorder."
+    },
+    "32": {
+      "title": "Do apps and text messages help with drug addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against using technology-based interventions (e.g., automated text/voice messaging, smartphone apps), in addition to usual care, for substance use disorders other than alcohol use disorder."
+    },
+    "33": {
+      "title": "Does follow-up by phone help with addiction?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest the use of structured telephone-based care as an adjunct to usual care for substance use disorders."
+    },
+    "34": {
+      "title": "Does addiction treatment by video work?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of telemedicine-delivered treatment for substance use disorders."
+    },
+    "35": {
+      "title": "Do computer programs help treat addiction?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against the use of computer-delivered behavioral treatments, either alone or in combination with usual care, for substance use disorders."
+    }
+  }
+}

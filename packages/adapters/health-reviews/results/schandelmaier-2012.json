@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0049760",
+  "published": "2012-11-19",
+  "title": "Return to work coordination programmes for work disability: a meta-analysis of randomised controlled trials",
+  "authors": "Schandelmaier et al. (2012)",
+  "results": {
+    "return-coordinators": {
+      "title": "Do coordinators help people get back to work after illness?",
+      "topic": "Return to work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "suggests a benefit of RTW coordination",
+      "finding": "Moderate quality evidence suggests a benefit of RTW coordination on proportion at work at end of follow-up (risk ratio = 1.08, 95% CI = 1.03 to 1.13; absolute effect = 5 in 100 additional individuals returning to work, 95% CI = 2 to 8), overall function (mean difference [MD] on a 0 to 100 scale = 5.2, 95% CI = 2.4 to 8.0; minimal important difference [MID] = 10), physical function (MD = 5.3, 95% CI = 1.4 to 9.1; MID = 8.4), mental function (MD = 3.1, 95% CI = 0.7 to 5.6; MID = 7.3) and pain (MD = 6.1, 95% CI = 3.1 to 9.2; MID = 10).",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0256810",
+  "published": "2021-08-30",
+  "title": "Restrictive versus liberal transfusion thresholds in very low birth weight infants: A systematic review with meta-analysis",
+  "authors": "Wang et al. (2021)",
+  "results": {
+    "transfusion-preterm": {
+      "title": "Do small preterm babies do worse with fewer blood transfusions?",
+      "topic": "Newborns",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "does not increase the composite outcome of death or neurodevelopmental impairment",
+      "finding": "Restrictive transfusion does not increase the risk of all-cause mortality (RR, 0.99; 95% CI, 0.84 to 1.17; I2 = 0%; high-quality evidence), and does not increase the composite outcome of death or neurodevelopmental impairment (RR, 1.01, 95% CI, 0.93-1.09; I2 = 7%; high-quality evidence) or other serious adverse events.",
+      "certainty": "high"
+    }
+  }
+}

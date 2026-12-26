@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.janxdis.2024.102891",
+  "published": "2024-06-24",
+  "title": "Interventions to reduce adult state anxiety, dental trait anxiety, and dental phobia: A systematic review and meta-analyses of randomized controlled trials",
+  "authors": "Steenen et al. (2024)",
+  "results": {
+    "dental-fear": {
+      "title": "Does cognitive behavioral therapy ease fear of the dentist?",
+      "topic": "Fear of the dentist",
+      "subfield": "3500",
+      "result": "assessed_medium",
+      "word": "supports using Cognitive Behavioral Therapy",
+      "finding": "To reduce trait anxiety, moderate-certainty evidence supports using Cognitive Behavioral Therapy (CBT; SMD=-0.65, [-1.06, -0.24]).",
+      "certainty": "moderate"
+    }
+  }
+}

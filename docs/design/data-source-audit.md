@@ -570,6 +570,28 @@ The owner asked for education on the same day, once it had a field of its own.
 
 **Not usable:** the [Teaching and Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit) of the Education Endowment Foundation turns away programs.
 
+### Life and health, from the fourth review of 2026-12-26
+
+A fourth outside review found that lists of species make up most of ecology, and links between genes and diseases most of medicine. So nothing of that kind was added here. These sources were chosen because they weigh evidence and say where an answer stands.
+
+**Added, each copied once:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| 121 reviews under CC BY, found through Europe PMC | `life-reviews` | 126 questions on farm animals, pets, plants, insects, birds, seas and what helps nature recover | Reviews here seldom grade their certainty. A pooled result that is statistically clear counts as an answer, as in `environment-reviews` |
+| 149 more reviews under CC BY | `health-reviews` | 150 more questions on teeth, nursing, rehabilitation, sport, sleep, work and poisons | Most do not grade their certainty. Those give "some evidence" at most, and never a no |
+| [Guidelines of the Departments of Veterans Affairs and Defense](https://www.healthquality.va.gov/) (public domain) | `va-dod-guidelines` | 727 recommendations from 28 guidelines. "Strong" ones settle a question, "weak" ones do not, and "neither for nor against" means too little evidence | The tables are in PDF files. Recommendations whose text did not come out whole were left out, and one that the file rates in two ways |
+| [LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/) (free of copyright) | `livertox` | How likely a drug or herb is to harm the liver, for 1,070 of them | Copied are the ones that the FDA rates too and those with a known or likely harm. The rest would be hundreds of near-identical pages with one source |
+| [DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) of the FDA (public domain) | `fda-dilirank` | The same question for 958 drugs, on the pages of LiverTox | "Less concern" is about how bad the harm is, and not about whether it is real. Six drugs that one list calls harmless and the other a possible cause have no page, because no headline of ours would be fair to both |
+
+**Not used:**
+
+- **[DIISE](https://diise.islandconservation.org/)**, the database of animals removed from islands. No commercial use and no passing on.
+- **CPIC**, on genes and drugs. Its site reserves its content, and more links to genes would not help.
+- **CDC.** Its site refuses programs.
+- **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
+- **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.

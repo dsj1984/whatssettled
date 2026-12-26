@@ -110,6 +110,7 @@ export interface ListedQuestion {
     | 'partly_settled'
     | 'not_replicated'
     | 'refuted'
+    | 'disputed'
     | 'candidate'
     | 'assessed_high'
     | 'assessed_medium'

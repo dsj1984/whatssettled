@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fnagi.2025.1553868",
+  "published": "2025-05-16",
+  "title": "Effects of exercise interventions on cognitive function in patients with cognitive dysfunction: an umbrella review of meta-analyses",
+  "authors": "Sun et al. (2025)",
+  "results": {
+    "tai-chi-dementia": {
+      "title": "Does strength training or tai chi help people with dementia think?",
+      "topic": "Dementia",
+      "subfield": "2717",
+      "result": "assessed_medium",
+      "word": "have positive effects",
+      "finding": "For dementia, moderate-quality evidence shows resistance training (SMD 0.60) and Tai Chi (SMD 0.27) have positive effects.",
+      "certainty": "moderate"
+    }
+  }
+}

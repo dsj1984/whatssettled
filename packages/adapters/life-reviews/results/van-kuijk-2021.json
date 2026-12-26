@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani11102988",
+  "published": "2021-10-17",
+  "title": "Efficacy of a Synergistic Blend of Organic Acids and ß-1,4 Mannobiose on Cecal Salmonella Counts and Growth Performance in Salmonella Challenged Broiler Chickens: A Meta-Analysis",
+  "authors": "van Kuijk and Han (2021)",
+  "results": {
+    "salmonella-acids": {
+      "title": "Do organic acids in feed lower Salmonella in chickens?",
+      "topic": "Poultry health",
+      "subfield": "3402",
+      "result": "mixed",
+      "word": "the overall means were not different between treatments",
+      "finding": "During 15-34 DPI, the overall means were not different between treatments (0.069 log CFU/g; p = 0.519, n = 12 comparisons from eight studies)."
+    }
+  }
+}

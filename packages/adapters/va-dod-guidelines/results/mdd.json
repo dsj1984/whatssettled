@@ -1,0 +1,223 @@
+{
+  "guideline": "Management of Major Depressive Disorder",
+  "published": "2022",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/mdd/VADODMDDCPG_ProviderSummary_Final_508_updated.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Does screening everybody for depression help?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest that all patients not currently receiving treatment for depression be screened for depression."
+    },
+    "2": {
+      "title": "Do regular questionnaires help guide the treatment of depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD, we suggest using a quantitative measure of depression severity in the initial treatment planning and to monitor treatment progress at regular intervals to guide shared treatment decision making."
+    },
+    "3": {
+      "title": "Does care by a coordinated team in primary care help with depression?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with MDD who are being treated in the primary care setting, we recommend the use of collaborative/integrated care models."
+    },
+    "4": {
+      "title": "Does team care in specialty clinics help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with MDD, there is insufficient evidence to recommend for or against the use of a team-based model in specialty mental health care settings."
+    },
+    "5": {
+      "title": "Is treatment of depression by video as good as in person?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with MDD, there is insufficient evidence to conclude that interventions delivered by clinicians using telehealth are either superior or inferior to in-person treatment."
+    },
+    "6": {
+      "title": "Do psychotherapy and medicine each help with depression?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend that MDD be treated with either psychotherapy or pharmacotherapy as monotherapy, based on patient preference. Factors including treatment response, severity, and chronicity may lead to other treatment strategies such as augmentation, combination treatment, switching of treatments, or use of non-first line treatments."
+    },
+    "7": {
+      "title": "Do cognitive, interpersonal and similar psychotherapies help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "When choosing psychotherapy to treat MDD, we suggest offering one of the following interventions (not rank ordered): Acceptance and commitment therapy; Behavioral therapy/behavioral activation; Cognitive behavioral therapy; Interpersonal therapy; Mindfulness-based cognitive therapy; Problem-solving therapy; Short-term psychodynamic psychotherapy."
+    },
+    "8": {
+      "title": "Does group therapy help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients who select psychotherapy as a treatment option, we suggest offering individual or group format based on patient preference."
+    },
+    "9": {
+      "title": "Does mixing parts of different psychotherapies help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against combining components from different psychotherapy approaches."
+    },
+    "10": {
+      "title": "Does guided online therapy help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with mild to moderate MDD, we suggest offering clinician-guided computer/internet-based cognitive behavioral therapy either as an adjunct to pharmacotherapy or as a first-line treatment, based on patient preference."
+    },
+    "11": {
+      "title": "Do common antidepressants help as a first medicine for depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "When choosing an initial pharmacotherapy, or for patients who have previously responded well to pharmacotherapy, we suggest offering one of the following (not rank ordered): Bupropion; Mirtazapine; A serotonin-norepinephrine reuptake inhibitor; Trazodone, vilazodone, or vortioxetine; A selective serotonin reuptake inhibitor."
+    },
+    "12": {
+      "title": "Are ketamine or tricyclic antidepressants good first medicines for depression?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "When choosing an initial pharmacotherapy, we suggest against using: Esketamine; Ketamine; Monoamine oxidase inhibitors; Nefazodone; Tricyclic antidepressants."
+    },
+    "13": {
+      "title": "Do gene tests help pick an antidepressant?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against pharmacogenetic testing to help guide the selection of antidepressants."
+    },
+    "14": {
+      "title": "Does supportive talking therapy help with mild depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with mild to moderate MDD who decline pharmacotherapy and who decline or cannot access first-line evidence-based psychotherapies (either in-person or virtually), we suggest considering non-directive supportive therapy."
+    },
+    "15": {
+      "title": "Is medicine with psychotherapy better for severe or lasting depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "We suggest offering a combination of pharmacotherapy and evidence-based psychotherapy for the treatment of patients with MDD characterized as: Severe (e.g., PHQ-9 >20); Persistent major depressive disorder (duration greater than two years); Recurrent (with two or more episodes)"
+    },
+    "16": {
+      "title": "Does changing the medicine help when a first antidepressant fails?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD who have demonstrated partial or no response to an adequate trial of initial pharmacotherapy, we suggest (not rank ordered): Switching to another antidepressant (including TCAs, MAOIs, or those in Recommendation 12); Switching to psychotherapy; Augmenting with a psychotherapy; Augmenting with a second-generation antipsychotic."
+    },
+    "17": {
+      "title": "Does magnetic brain stimulation help when medicines for depression fail?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients who have demonstrated partial or no response to two or more adequate pharmacologic treatment trials, we suggest offering repetitive transcranial magnetic stimulation for treatment."
+    },
+    "18": {
+      "title": "Does theta-burst stimulation help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against theta-burst stimulation for the treatment of MDD."
+    },
+    "19": {
+      "title": "Does ketamine help when several medicines for depression fail?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD who have not responded to several adequate pharmacologic trials, we suggest ketamine or esketamine as an option for augmentation."
+    },
+    "20": {
+      "title": "Does electroconvulsive therapy help with severe depression?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "We recommend offering electroconvulsive therapy (ECT) with or without psychotherapy in patients with severe MDD and any of the following conditions: Catatonia; Psychotic depression; Severe suicidality; A history of a good response to ECT; Need for rapid, definitive treatment response on either medical or psychiatric grounds; The risks associated with other treatments are greater than the risks of ECT for this specific patient (i.e., co-occurring medical conditions make ECT the safest MDD treatment alternative); A history of a poor response or intolerable side effects to multiple antidepressants."
+    },
+    "21": {
+      "title": "Does staying on an antidepressant prevent relapse?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For patients with MDD who achieve remission with antidepressant medication, we recommend continuation of antidepressants at the therapeutic dose for at least six months to decrease risk of relapse."
+    },
+    "22": {
+      "title": "Does psychotherapy prevent the return of depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD at high risk for relapse or recurrence (e.g., two or more prior episodes, unstable remission status), we suggest offering a course of cognitive behavioral therapy, interpersonal therapy, or mindfulness-based cognitive therapy during the continuation phase of treatment (i.e., after remission is achieved) to reduce the risk of subsequent relapse/recurrence. The evidence does not support recommending one of these three evidence-based psychotherapies over another."
+    },
+    "23": {
+      "title": "Is psychotherapy the best first treatment for depression in pregnancy?",
+      "subfield": "2738",
+      "strength": "Strong for",
+      "text": "For individuals with mild to moderate MDD who are breastfeeding or pregnant, we recommend offering an evidence-based psychotherapy as a first-line treatment. In patients with a history of MDD prior to pregnancy who responded to antidepressant medications, and are currently stable on pharmacotherapy, weigh risk/benefit balance to both mother and fetus in treatment decisions."
+    },
+    "24": {
+      "title": "Is psychotherapy the best first treatment for depression in older adults?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For older adults (≥65 years) with mild to moderate MDD, we suggest offering a first-line psychotherapy. Patient preference and the additional safety risks of pharmacotherapy should be considered when making this decision."
+    },
+    "25": {
+      "title": "Does couples therapy help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with mild to moderate MDD and significant relationship distress, we suggest offering couples-focused therapy."
+    },
+    "26": {
+      "title": "Does light therapy help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with mild to moderate MDD with or without a seasonal pattern (formerly seasonal affective disorder), we suggest offering light therapy."
+    },
+    "27": {
+      "title": "Does exercise help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD, we suggest exercise (e.g., yoga, tai chi, qi gong, resistance, aerobics) as an adjunct."
+    },
+    "28": {
+      "title": "Do self-help books help with depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with MDD, we suggest CBT-based bibliotherapy as an adjunct to pharmacotherapy or psychotherapy, or as an alternative when patients are unwilling or unable to engage in other treatments."
+    },
+    "29": {
+      "title": "Does St. John’s wort help with mild depression?",
+      "subfield": "2738",
+      "strength": "Weak for",
+      "text": "For patients with mild MDD who are not pregnant or breastfeeding and who prefer herbal treatments to first-line psychotherapy or pharmacotherapy, we suggest standardized extract of St. John’s wort as monotherapy."
+    },
+    "30": {
+      "title": "Does acupuncture help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with MDD, there is insufficient evidence to recommend for or against acupuncture as an adjunct."
+    },
+    "31": {
+      "title": "Does biofeedback help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with MDD, there is insufficient evidence to recommend for or against the addition of biofeedback."
+    },
+    "32": {
+      "title": "Does meditation help with depression?",
+      "subfield": "2738",
+      "strength": "Neither for nor against",
+      "text": "For patients with MDD, there is insufficient evidence for or against the use of meditation as an adjunct."
+    },
+    "33": {
+      "title": "Does vagus nerve stimulation help with depression?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "For patients with MDD, we suggest against using vagus nerve stimulation outside of a research setting."
+    },
+    "34": {
+      "title": "Does deep brain stimulation help with depression?",
+      "subfield": "2738",
+      "strength": "Strong against",
+      "text": "For patients with MDD, we recommend against using deep brain stimulation outside of a research setting."
+    },
+    "35": {
+      "title": "Is it time to use psilocybin or MDMA for depression outside of research?",
+      "subfield": "2738",
+      "strength": "Strong against",
+      "text": "Given the limited information on the safety and efficacy of psilocybin, MDMA, cannabis, and other unapproved pharmacologic treatments, we recommend against using these agents for MDD outside of a research setting."
+    },
+    "36": {
+      "title": "Do omega-3 or vitamin D help with depression?",
+      "subfield": "2738",
+      "strength": "Weak against",
+      "text": "We suggest against using omega-3 fatty acids or vitamin D for treatment of MDD."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/jcsm.13739",
+  "published": "2025-02-01",
+  "title": "Gait Speed and All-Cause Mortality in Whole-Spectrum Chronic Kidney Disease: A Systematic Review and Meta-Analysis Included 6217 Participants",
+  "authors": "Zhang et al. (2025)",
+  "results": {
+    "gait-kidney": {
+      "title": "Do people with kidney disease who walk slowly die earlier?",
+      "topic": "Walking speed",
+      "subfield": "2742",
+      "result": "confirmed",
+      "word": "lower gait speed was associated with a higher risk of all-cause mortality",
+      "finding": "Pooled analysis of 12 studies (n = 4233) showed that lower gait speed was associated with a higher risk of all-cause mortality compared to higher gait speed (RR = 2.138; 95% CI: 1.794-2.548; p 2 = 16.0%; high-certainty evidence) in CKD patients.",
+      "certainty": "high"
+    }
+  }
+}

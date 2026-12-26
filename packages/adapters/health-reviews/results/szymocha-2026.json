@@ -1,0 +1,17 @@
+{
+  "doi": "10.1080/15502783.2026.2751378",
+  "published": "2026-11-19",
+  "title": "Effects of dietary nitrate supplementation in team sport athletes: a systematic review and meta-analysis",
+  "authors": "Szymocha et al. (2026)",
+  "results": {
+    "nitrate-teams": {
+      "title": "Does beetroot juice make team sport players better?",
+      "topic": "Sports nutrition",
+      "subfield": "2732",
+      "result": "assessed_medium",
+      "word": "small but consistent improvement",
+      "finding": "In team sport-specific tasks, NO3 - supplementation produced a small but consistent improvement with low heterogeneity and moderate certainty of evidence (g = 0.143; 95% CI 0.041-0.245; p = 0.011).",
+      "certainty": "moderate"
+    }
+  }
+}

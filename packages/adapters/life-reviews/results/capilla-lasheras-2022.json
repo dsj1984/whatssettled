@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14099",
+  "published": "2022-09-22",
+  "title": "A global meta-analysis reveals higher variation in breeding phenology in urban birds than in their non-urban neighbours",
+  "authors": "Capilla-Lasheras et al. (2022)",
+  "results": {
+    "city-birds-early": {
+      "title": "Do birds in cities breed earlier than birds outside them?",
+      "topic": "Wildlife in cities",
+      "subfield": "own:birds",
+      "result": "confirmed",
+      "word": "urban populations reproduce earlier and have smaller broods",
+      "finding": "First, we show that urban populations reproduce earlier and have smaller broods than non-urban conspecifics."
+    }
+  }
+}

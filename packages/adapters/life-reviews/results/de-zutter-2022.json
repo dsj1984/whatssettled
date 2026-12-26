@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpls.2022.858804",
+  "published": "2022-03-02",
+  "title": "Uncovering New Insights and Misconceptions on the Effectiveness of Phosphate Solubilizing Rhizobacteria in Plants: A Meta-Analysis",
+  "authors": "De Zutter et al. (2022)",
+  "results": {
+    "phosphate-bacteria": {
+      "title": "Do bacteria that dissolve phosphate make plants grow larger?",
+      "topic": "Soil bacteria",
+      "subfield": "1110",
+      "result": "mixed",
+      "word": "improved P-uptake does not always translate in improved plant height and biomass",
+      "finding": "Our review demonstrates that improved P-uptake does not always translate in improved plant height and biomass."
+    }
+  }
+}

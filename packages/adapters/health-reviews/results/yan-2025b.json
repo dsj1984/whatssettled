@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.ctim.2025.103237",
+  "published": "2025-08-23",
+  "title": "Effects of a mind-body exercise intervention on anxiety, depression and quality of life in elderly patients with chronic obstructive pulmonary disease: A systematic evaluation and META analysis",
+  "authors": "Yan et al. (2025)",
+  "results": {
+    "mind-body-anxiety": {
+      "title": "Do yoga, tai chi and similar exercise ease anxiety in illness?",
+      "topic": "Exercise",
+      "subfield": "2738",
+      "result": "confirmed",
+      "word": "high certainty",
+      "finding": "Mind-body exercise reduced anxiety (SMD = -0.59, 95 % CI: -0.84 to -0.34; high certainty) and depression (SMD = -0.34, 95 % CI: -0.54 to -0.14; high certainty).",
+      "certainty": "high"
+    }
+  }
+}

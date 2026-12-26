@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fneur.2026.1769434",
+  "published": "2026-05-28",
+  "title": "Effects of dual-task training on gross motor function, balance, and gait in children with cerebral palsy: a systematic review and meta-analysis",
+  "authors": "Peng and Sun (2026)",
+  "results": {
+    "dual-task-cp": {
+      "title": "Does training two tasks at once help children with cerebral palsy balance?",
+      "topic": "Cerebral palsy",
+      "subfield": "3612",
+      "result": "assessed_medium",
+      "word": "DTT may improve balance",
+      "finding": "DTT may improve balance, gross motor function, and functional mobility in children with CP.",
+      "certainty": "moderate"
+    }
+  }
+}

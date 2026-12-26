@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani10112091",
+  "published": "2020-11-11",
+  "title": "The Effect of Combined Training and Racing High-Speed Exercise History on Musculoskeletal Injuries in Thoroughbred Racehorses: A Systematic Review and Meta-Analysis of the Current Literature",
+  "authors": "Crawford et al. (2020)",
+  "results": {
+    "racehorse-speed": {
+      "title": "Does more high-speed exercise raise the risk of injury in racehorses?",
+      "topic": "Horse health",
+      "subfield": "3404",
+      "result": "confirmed",
+      "word": "with every additional furlong increasing the odds of MSI",
+      "finding": "The average HSE distance per day also affected the odds of MSI, with every additional furlong increasing the odds of MSI by 73% (OR = 1.73; 95% CI 1.29, 2.31; p < 0.001)."
+    }
+  }
+}

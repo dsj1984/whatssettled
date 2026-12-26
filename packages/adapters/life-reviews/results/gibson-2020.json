@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/evl3.206",
+  "published": "2020-11-14",
+  "title": "Does genetic diversity protect host populations from parasites? A meta-analysis across natural and agricultural systems",
+  "authors": "Gibson and Nguyen (2020)",
+  "results": {
+    "diversity-parasites": {
+      "title": "Does genetic diversity protect a population from parasites?",
+      "topic": "Parasites",
+      "subfield": "1105",
+      "result": "confirmed",
+      "word": "validate a protective effect of genetic diversity",
+      "finding": "Our results validate a protective effect of genetic diversity, while revealing significant variation in its strength across biological and empirical contexts."
+    }
+  }
+}

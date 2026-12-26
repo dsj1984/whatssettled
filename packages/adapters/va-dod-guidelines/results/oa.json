@@ -1,0 +1,199 @@
+{
+  "guideline": "Non-Surgical Management of Hip and Knee Osteoarthritis",
+  "published": "2026",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/OA/Osteoarthritis-CPG_2026-Provider-Summary_final_20260618.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do MRI scans help diagnose arthritis of the hip or knee?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For the diagnosis of osteoarthritis of the hip and knee, we suggest against magnetic resonance imaging, computed tomography, and ultrasound."
+    },
+    "2": {
+      "title": "Does losing weight help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Strong for",
+      "text": "In individuals with osteoarthritis of the knee and co-occurring obesity/overweight*, we recommend weight loss to improve osteoarthritis symptoms and outcomes."
+    },
+    "3": {
+      "title": "Does losing weight help with hip arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "In individuals with osteoarthritis of the hip and co-occurring obesity/overweight*, we suggest weight loss to improve osteoarthritis symptoms and outcomes."
+    },
+    "4": {
+      "title": "Do education and activity help people manage knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For the self-management of osteoarthritis of the knee, we suggest tailored patient education and physical activity."
+    },
+    "5": {
+      "title": "Does physical therapy help with arthritis of the hip or knee?",
+      "subfield": "3612",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the hip and knee, we suggest a structured physical therapy program."
+    },
+    "6": {
+      "title": "Is one kind of physical therapy better for arthritis than another?",
+      "subfield": "3612",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the hip and knee, there is insufficient evidence to recommend for or against a specific type or mode of delivery of a structured physical therapy program over another."
+    },
+    "7": {
+      "title": "Do braces help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "In select patients with osteoarthritis of the knee, we suggest bracing."
+    },
+    "8": {
+      "title": "Do insoles help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the knee, there is insufficient evidence to recommend for or against the use of orthopedic insoles."
+    },
+    "9": {
+      "title": "Does electric nerve stimulation help with knee arthritis?",
+      "subfield": "3612",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the knee, there is insufficient evidence to recommend for or against the use of transcutaneous electrical nerve stimulation."
+    },
+    "10": {
+      "title": "Does capsaicin cream help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the knee, we suggest topical capsaicin."
+    },
+    "11": {
+      "title": "Do anti-inflammatory creams help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the knee, we suggest topical non-steroidal anti-inflammatory drugs."
+    },
+    "12": {
+      "title": "Do anti-inflammatory pills or acetaminophen help with arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the hip and knee, we suggest oral non-steroidal anti-inflammatory drugs or acetaminophen."
+    },
+    "13": {
+      "title": "Does duloxetine help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the knee, we suggest duloxetine depending upon patient characteristics and preferences."
+    },
+    "14": {
+      "title": "Do opioids help with arthritis of the hip or knee?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For osteoarthritis of the hip and knee, we suggest against initiating opioids (including tramadol). For patients already on long-term opioid therapy, refer to the current VA/DOD CPG for the Use of Opioids in the Management of Chronic Pain."
+    },
+    "15": {
+      "title": "Do steroid injections help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For patients with persistent pain due to osteoarthritis of the knee inadequately relieved by other interventions, we suggest an intra-articular corticosteroid injection."
+    },
+    "16": {
+      "title": "Do steroid injections help with hip arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For patients with persistent pain due to osteoarthritis of the hip inadequately relieved by other interventions, we suggest an image-guided intra-articular corticosteroid injection."
+    },
+    "17": {
+      "title": "Do hyaluronic acid injections help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with persistent pain due to osteoarthritis of the knee inadequately relieved by other interventions, there is insufficient evidence to recommend for or against an intra-articular viscosupplementation injection."
+    },
+    "18": {
+      "title": "Do hyaluronic acid injections help with hip arthritis?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For osteoarthritis of the hip, we suggest against the use of an intra-articular viscosupplementation injection."
+    },
+    "19": {
+      "title": "Are steroid or hyaluronic acid injections better for knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the knee, there is insufficient evidence to recommend the selection of either corticosteroid or viscosupplementation injections over the other."
+    },
+    "20": {
+      "title": "Does platelet-rich plasma help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For patients with persistent pain due to knee osteoarthritis, there is insufficient evidence to recommend for or against platelet-rich plasma."
+    },
+    "21": {
+      "title": "Does platelet-rich plasma help with hip arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the hip, there is insufficient evidence to recommend for or against platelet-rich plasma injections."
+    },
+    "22": {
+      "title": "Do prolotherapy, fat tissue or other newer injections help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the knee, there is insufficient evidence to recommend for or against the following intra-articular injections (listed alphabetically): Amniotic tissue allograft suspension (e.g. BioDRestore™); Autologous conditioned serum; Dextrose prolotherapy; Micro fragmented adipose tissue; Plasma rich in growth factor; Polynucleotides; Stem cell injections (e.g., mesenchymal, adipose-derived, and bone marrow-derived)"
+    },
+    "23": {
+      "title": "Do collagen or protein injections help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For osteoarthritis of the knee, we suggest against the following intra-articular injections (listed alphabetically): Atelocollagen; Autologous Protein Solution (or APS, e.g. nSTRIDE®); Low molecular weight human serum albumin; Sprifermin."
+    },
+    "24": {
+      "title": "Does blocking small knee arteries help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For the treatment of osteoarthritis of the knee, we suggest against geniculate artery embolization."
+    },
+    "25": {
+      "title": "Do nerve blocks help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For the treatment of osteoarthritis of the knee, we suggest against geniculate nerve block."
+    },
+    "26": {
+      "title": "Does burning small nerves help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For the treatment of osteoarthritis of the knee, there is insufficient evidence to recommend for or against the use of radiofrequency ablation."
+    },
+    "27": {
+      "title": "Does shock wave therapy help with arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For the treatment of osteoarthritis of the hip and knee, there is insufficient evidence to recommend for or against extracorporeal shockwave therapy."
+    },
+    "28": {
+      "title": "Does radiation help with arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For the treatment of osteoarthritis of the hip and knee, there is insufficient evidence to recommend for or against radiation therapy."
+    },
+    "29": {
+      "title": "Does CBD oil help with arthritis?",
+      "subfield": "2732",
+      "strength": "Weak against",
+      "text": "For the treatment of osteoarthritis of the hip and knee, we suggest against the use of cannabidiol (CBD oil)."
+    },
+    "30": {
+      "title": "Do glucosamine, chondroitin or collagen supplements help with arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For osteoarthritis of the hip and knee, there is insufficient evidence to recommend for or against the use of the following dietary supplements or nutraceuticals: Avocado and soybean extract; Boswellia serrata; Chondroitin; Collagen; Curcumin (active component of turmeric); Ginger; Glucosamine; Glucosamine plus chondroitin; Methylsulfonylmethane (MSM); Omega-3 fatty acid; Pycnogenol (pine bark); Rosehip; Specialized pro-resolving lipid mediators (SPMs); Traditional Chinese medicine; Traditional Korean medicine Gyejigachulbutang (GCB); Vitamin D; Vitamin E; Willow bark extract."
+    },
+    "31": {
+      "title": "Does yoga or tai chi help with knee arthritis?",
+      "subfield": "2732",
+      "strength": "Weak for",
+      "text": "For osteoarthritis of the knee, we suggest yoga or tai chi."
+    },
+    "32": {
+      "title": "Do acupuncture, massage or mud baths help with arthritis?",
+      "subfield": "2732",
+      "strength": "Neither for nor against",
+      "text": "For the treatment of osteoarthritis of the hip and knee, there is insufficient evidence to recommend for or against: Acupressure; Acupuncture; Balneotherapy; Dry needling; Massage; Meditation; Mindfulness; Moxibustion; Mud therapy; Neurofeedback."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpsyg.2024.1270246",
+  "published": "2024-02-01",
+  "title": "Caffeine intake and anxiety: a meta-analysis",
+  "authors": "Liu et al. (2024)",
+  "results": {
+    "caffeine-anxiety": {
+      "title": "Does caffeine make people anxious?",
+      "topic": "Caffeine",
+      "subfield": "2738",
+      "result": "candidate",
+      "word": "caffeine intake increased the risk of anxiety",
+      "finding": "In terms of overall effect, the results of the meta-analysis showed that caffeine intake increased the risk of anxiety [SMD = 0.94, 95% Cl = (0.28, 1.60)]."
+    }
+  }
+}

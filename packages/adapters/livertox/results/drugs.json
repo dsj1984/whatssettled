@@ -1,0 +1,5355 @@
+{
+  "published": "2026-01-30",
+  "drugs": {
+    "abacavir": {
+      "title": "Can abacavir harm the liver?",
+      "name": "abacavir",
+      "category": "C"
+    },
+    "abatacept": {
+      "title": "Can abatacept harm the liver?",
+      "name": "abatacept",
+      "category": "C"
+    },
+    "abemaciclib": {
+      "title": "Can abemaciclib harm the liver?",
+      "name": "abemaciclib",
+      "category": "E*"
+    },
+    "abiraterone": {
+      "title": "Can abiraterone harm the liver?",
+      "name": "abiraterone",
+      "category": "C"
+    },
+    "acalabrutinib": {
+      "title": "Can acalabrutinib harm the liver?",
+      "name": "acalabrutinib",
+      "category": "D"
+    },
+    "acamprosate": {
+      "title": "Can acamprosate harm the liver?",
+      "name": "acamprosate",
+      "category": "E"
+    },
+    "acarbose": {
+      "title": "Can acarbose harm the liver?",
+      "name": "acarbose",
+      "category": "B"
+    },
+    "acebutolol": {
+      "title": "Can acebutolol harm the liver?",
+      "name": "acebutolol",
+      "category": "C"
+    },
+    "acetaminophen": {
+      "title": "Can acetaminophen harm the liver?",
+      "name": "acetaminophen",
+      "category": "A[HD]"
+    },
+    "acetazolamide": {
+      "title": "Can acetazolamide harm the liver?",
+      "name": "acetazolamide",
+      "category": "D"
+    },
+    "acetohexamide": {
+      "title": "Can acetohexamide harm the liver?",
+      "name": "acetohexamide",
+      "category": "B"
+    },
+    "acetylcysteine": {
+      "title": "Can acetylcysteine harm the liver?",
+      "name": "acetylcysteine",
+      "category": "E"
+    },
+    "acitretin": {
+      "title": "Can acitretin harm the liver?",
+      "name": "acitretin",
+      "category": "B"
+    },
+    "acyclovir": {
+      "title": "Can acyclovir harm the liver?",
+      "name": "acyclovir",
+      "category": "D"
+    },
+    "adalimumab": {
+      "title": "Can adalimumab harm the liver?",
+      "name": "adalimumab",
+      "category": "B"
+    },
+    "agalsidase-beta": {
+      "title": "Can agalsidase beta harm the liver?",
+      "name": "agalsidase beta",
+      "category": "E"
+    },
+    "albendazole": {
+      "title": "Can albendazole harm the liver?",
+      "name": "albendazole",
+      "category": "B"
+    },
+    "albuterol": {
+      "title": "Can albuterol harm the liver?",
+      "name": "albuterol",
+      "category": "E"
+    },
+    "aldesleukin": {
+      "title": "Can aldesleukin harm the liver?",
+      "name": "aldesleukin",
+      "category": "C[HD]"
+    },
+    "alectinib": {
+      "title": "Can alectinib harm the liver?",
+      "name": "alectinib",
+      "category": "D"
+    },
+    "alemtuzumab": {
+      "title": "Can alemtuzumab harm the liver?",
+      "name": "alemtuzumab",
+      "category": "C"
+    },
+    "alendronate": {
+      "title": "Can alendronate harm the liver?",
+      "name": "alendronate",
+      "category": "C"
+    },
+    "alfentanil": {
+      "title": "Can alfentanil harm the liver?",
+      "name": "alfentanil",
+      "category": "E"
+    },
+    "alfuzosin": {
+      "title": "Can alfuzosin harm the liver?",
+      "name": "alfuzosin",
+      "category": "C"
+    },
+    "alglucosidase-alfa": {
+      "title": "Can alglucosidase alfa harm the liver?",
+      "name": "alglucosidase alfa",
+      "category": "E"
+    },
+    "aliskiren": {
+      "title": "Can aliskiren harm the liver?",
+      "name": "aliskiren",
+      "category": "C"
+    },
+    "allopurinol": {
+      "title": "Can allopurinol harm the liver?",
+      "name": "allopurinol",
+      "category": "A"
+    },
+    "almotriptan": {
+      "title": "Can almotriptan harm the liver?",
+      "name": "almotriptan",
+      "category": "E"
+    },
+    "aloe-vera": {
+      "title": "Can aloe vera harm the liver?",
+      "name": "aloe vera",
+      "category": "B"
+    },
+    "alogliptin": {
+      "title": "Can alogliptin harm the liver?",
+      "name": "alogliptin",
+      "category": "E*"
+    },
+    "alosetron": {
+      "title": "Can alosetron harm the liver?",
+      "name": "alosetron",
+      "category": "D"
+    },
+    "alpelisib": {
+      "title": "Can alpelisib harm the liver?",
+      "name": "alpelisib",
+      "category": "E*"
+    },
+    "alprazolam": {
+      "title": "Can alprazolam harm the liver?",
+      "name": "alprazolam",
+      "category": "D"
+    },
+    "altretamine": {
+      "title": "Can altretamine harm the liver?",
+      "name": "altretamine",
+      "category": "E*"
+    },
+    "amantadine": {
+      "title": "Can amantadine harm the liver?",
+      "name": "amantadine",
+      "category": "E"
+    },
+    "ambrisentan": {
+      "title": "Can ambrisentan harm the liver?",
+      "name": "ambrisentan",
+      "category": "E"
+    },
+    "amikacin": {
+      "title": "Can amikacin harm the liver?",
+      "name": "amikacin",
+      "category": "E"
+    },
+    "amiloride": {
+      "title": "Can amiloride harm the liver?",
+      "name": "amiloride",
+      "category": "D"
+    },
+    "amiodarone": {
+      "title": "Can amiodarone harm the liver?",
+      "name": "amiodarone",
+      "category": "A"
+    },
+    "amisulpride": {
+      "title": "Can amisulpride harm the liver?",
+      "name": "amisulpride",
+      "category": "E"
+    },
+    "amitriptyline": {
+      "title": "Can amitriptyline harm the liver?",
+      "name": "amitriptyline",
+      "category": "B"
+    },
+    "amlodipine": {
+      "title": "Can amlodipine harm the liver?",
+      "name": "amlodipine",
+      "category": "C"
+    },
+    "amodiaquine": {
+      "title": "Can amodiaquine harm the liver?",
+      "name": "amodiaquine",
+      "category": "A"
+    },
+    "amoxapine": {
+      "title": "Can amoxapine harm the liver?",
+      "name": "amoxapine",
+      "category": "E"
+    },
+    "amoxicillin": {
+      "title": "Can amoxicillin harm the liver?",
+      "name": "amoxicillin",
+      "category": "B"
+    },
+    "amphetamines": {
+      "title": "Can amphetamines harm the liver?",
+      "name": "amphetamines",
+      "category": "A[HD]"
+    },
+    "ampicillin": {
+      "title": "Can ampicillin harm the liver?",
+      "name": "ampicillin",
+      "category": "C"
+    },
+    "amprenavir": {
+      "title": "Can amprenavir harm the liver?",
+      "name": "amprenavir",
+      "category": "D"
+    },
+    "anagrelide": {
+      "title": "Can anagrelide harm the liver?",
+      "name": "anagrelide",
+      "category": "E*"
+    },
+    "anakinra": {
+      "title": "Can anakinra harm the liver?",
+      "name": "anakinra",
+      "category": "C"
+    },
+    "anastrozole": {
+      "title": "Can anastrozole harm the liver?",
+      "name": "anastrozole",
+      "category": "C"
+    },
+    "androgenic-steroids": {
+      "title": "Can androgenic steroids harm the liver?",
+      "name": "androgenic steroids",
+      "category": "A"
+    },
+    "androstenedione": {
+      "title": "Can androstenedione harm the liver?",
+      "name": "androstenedione",
+      "category": "A"
+    },
+    "anidulafungin": {
+      "title": "Can anidulafungin harm the liver?",
+      "name": "anidulafungin",
+      "category": "D"
+    },
+    "antithymocyte-globulin": {
+      "title": "Can antithymocyte globulin harm the liver?",
+      "name": "antithymocyte globulin",
+      "category": "E*"
+    },
+    "apalutamide": {
+      "title": "Can apalutamide harm the liver?",
+      "name": "apalutamide",
+      "category": "E"
+    },
+    "apixaban": {
+      "title": "Can apixaban harm the liver?",
+      "name": "apixaban",
+      "category": "B"
+    },
+    "apomorphine": {
+      "title": "Can apomorphine harm the liver?",
+      "name": "apomorphine",
+      "category": "E"
+    },
+    "apremilast": {
+      "title": "Can apremilast harm the liver?",
+      "name": "apremilast",
+      "category": "E"
+    },
+    "aprepitant": {
+      "title": "Can aprepitant harm the liver?",
+      "name": "aprepitant",
+      "category": "E"
+    },
+    "aripiprazole": {
+      "title": "Can aripiprazole harm the liver?",
+      "name": "aripiprazole",
+      "category": "D"
+    },
+    "armodafinil": {
+      "title": "Can armodafinil harm the liver?",
+      "name": "armodafinil",
+      "category": "E"
+    },
+    "arsenic": {
+      "title": "Can arsenic harm the liver?",
+      "name": "arsenic",
+      "category": "A[HD]"
+    },
+    "artesunate": {
+      "title": "Can artesunate harm the liver?",
+      "name": "artesunate",
+      "category": "E"
+    },
+    "asciminib": {
+      "title": "Can asciminib harm the liver?",
+      "name": "asciminib",
+      "category": "E*"
+    },
+    "ashwagandha": {
+      "title": "Can ashwagandha harm the liver?",
+      "name": "ashwagandha",
+      "category": "B"
+    },
+    "asparaginase": {
+      "title": "Can asparaginase harm the liver?",
+      "name": "asparaginase",
+      "category": "A"
+    },
+    "aspirin": {
+      "title": "Can aspirin harm the liver?",
+      "name": "aspirin",
+      "category": "A[HD]"
+    },
+    "atazanavir": {
+      "title": "Can atazanavir harm the liver?",
+      "name": "atazanavir",
+      "category": "D"
+    },
+    "atenolol": {
+      "title": "Can atenolol harm the liver?",
+      "name": "atenolol",
+      "category": "D"
+    },
+    "atezolizumab": {
+      "title": "Can atezolizumab harm the liver?",
+      "name": "atezolizumab",
+      "category": "B"
+    },
+    "atogepant": {
+      "title": "Can atogepant harm the liver?",
+      "name": "atogepant",
+      "category": "X"
+    },
+    "atomoxetine": {
+      "title": "Can atomoxetine harm the liver?",
+      "name": "atomoxetine",
+      "category": "C"
+    },
+    "atorvastatin": {
+      "title": "Can atorvastatin harm the liver?",
+      "name": "atorvastatin",
+      "category": "A"
+    },
+    "atovaquone": {
+      "title": "Can atovaquone harm the liver?",
+      "name": "atovaquone",
+      "category": "D"
+    },
+    "atropine": {
+      "title": "Can atropine harm the liver?",
+      "name": "atropine",
+      "category": "E"
+    },
+    "auranofin": {
+      "title": "Can auranofin harm the liver?",
+      "name": "auranofin",
+      "category": "E"
+    },
+    "aurothiomalate": {
+      "title": "Can aurothiomalate harm the liver?",
+      "name": "aurothiomalate",
+      "category": "A"
+    },
+    "avacopan": {
+      "title": "Can avacopan harm the liver?",
+      "name": "avacopan",
+      "category": "C"
+    },
+    "avanafil": {
+      "title": "Can avanafil harm the liver?",
+      "name": "avanafil",
+      "category": "E*"
+    },
+    "avapritinib": {
+      "title": "Can avapritinib harm the liver?",
+      "name": "avapritinib",
+      "category": "E*"
+    },
+    "avatrombopag": {
+      "title": "Can avatrombopag harm the liver?",
+      "name": "avatrombopag",
+      "category": "E*"
+    },
+    "avelumab": {
+      "title": "Can avelumab harm the liver?",
+      "name": "avelumab",
+      "category": "B"
+    },
+    "axitinib": {
+      "title": "Can axitinib harm the liver?",
+      "name": "axitinib",
+      "category": "E*"
+    },
+    "azacitidine": {
+      "title": "Can azacitidine harm the liver?",
+      "name": "azacitidine",
+      "category": "E*"
+    },
+    "azathioprine": {
+      "title": "Can azathioprine harm the liver?",
+      "name": "azathioprine",
+      "category": "A"
+    },
+    "azithromycin": {
+      "title": "Can azithromycin harm the liver?",
+      "name": "azithromycin",
+      "category": "A"
+    },
+    "aztreonam": {
+      "title": "Can aztreonam harm the liver?",
+      "name": "aztreonam",
+      "category": "E*"
+    },
+    "ba-jiao-lian": {
+      "title": "Can Ba Jiao Lian harm the liver?",
+      "name": "Ba Jiao Lian",
+      "category": "B"
+    },
+    "baclofen": {
+      "title": "Can baclofen harm the liver?",
+      "name": "baclofen",
+      "category": "D"
+    },
+    "baloxavir": {
+      "title": "Can baloxavir harm the liver?",
+      "name": "baloxavir",
+      "category": "E"
+    },
+    "balsalazide": {
+      "title": "Can balsalazide harm the liver?",
+      "name": "balsalazide",
+      "category": "C"
+    },
+    "baricitinib": {
+      "title": "Can baricitinib harm the liver?",
+      "name": "baricitinib",
+      "category": "E*"
+    },
+    "basiliximab": {
+      "title": "Can basiliximab harm the liver?",
+      "name": "basiliximab",
+      "category": "E"
+    },
+    "bedaquiline": {
+      "title": "Can bedaquiline harm the liver?",
+      "name": "bedaquiline",
+      "category": "E*"
+    },
+    "belinostat": {
+      "title": "Can belinostat harm the liver?",
+      "name": "belinostat",
+      "category": "D"
+    },
+    "belumosudil": {
+      "title": "Can belumosudil mesylate harm the liver?",
+      "name": "belumosudil mesylate",
+      "category": "E"
+    },
+    "belzutifan": {
+      "title": "Can belzutifan harm the liver?",
+      "name": "belzutifan",
+      "category": "E"
+    },
+    "bempedoic-acid": {
+      "title": "Can bempedoic acid harm the liver?",
+      "name": "bempedoic acid",
+      "category": "E"
+    },
+    "benazepril": {
+      "title": "Can benazepril harm the liver?",
+      "name": "benazepril",
+      "category": "D"
+    },
+    "bendroflumethiazide": {
+      "title": "Can bendroflumethiazide harm the liver?",
+      "name": "bendroflumethiazide",
+      "category": "E*"
+    },
+    "benzarone": {
+      "title": "Can benzarone harm the liver?",
+      "name": "benzarone",
+      "category": "B"
+    },
+    "benzbromarone": {
+      "title": "Can benzbromarone harm the liver?",
+      "name": "benzbromarone",
+      "category": "B"
+    },
+    "benznidazole": {
+      "title": "Can benznidazole harm the liver?",
+      "name": "benznidazole",
+      "category": "D"
+    },
+    "benzphetamine": {
+      "title": "Can benzphetamine harm the liver?",
+      "name": "benzphetamine",
+      "category": "A[HD]"
+    },
+    "benztropine": {
+      "title": "Can benztropine harm the liver?",
+      "name": "benztropine",
+      "category": "E"
+    },
+    "berotralstat": {
+      "title": "Can berotralstat harm the liver?",
+      "name": "berotralstat",
+      "category": "E*"
+    },
+    "betaine": {
+      "title": "Can betaine harm the liver?",
+      "name": "betaine",
+      "category": "E"
+    },
+    "betamethasone": {
+      "title": "Can betamethasone harm the liver?",
+      "name": "betamethasone",
+      "category": "A[HD]"
+    },
+    "betaxolol": {
+      "title": "Can betaxolol harm the liver?",
+      "name": "betaxolol",
+      "category": "E"
+    },
+    "betrixaban": {
+      "title": "Can betrixaban harm the liver?",
+      "name": "betrixaban",
+      "category": "E*"
+    },
+    "bevacizumab": {
+      "title": "Can bevacizumab harm the liver?",
+      "name": "bevacizumab",
+      "category": "E"
+    },
+    "bexarotene": {
+      "title": "Can bexarotene harm the liver?",
+      "name": "bexarotene",
+      "category": "D"
+    },
+    "bicalutamide": {
+      "title": "Can bicalutamide harm the liver?",
+      "name": "bicalutamide",
+      "category": "B"
+    },
+    "binimetinib": {
+      "title": "Can binimetinib harm the liver?",
+      "name": "binimetinib",
+      "category": "E*"
+    },
+    "biperiden": {
+      "title": "Can biperiden harm the liver?",
+      "name": "biperiden",
+      "category": "E"
+    },
+    "bisacodyl": {
+      "title": "Can bisacodyl harm the liver?",
+      "name": "bisacodyl",
+      "category": "E"
+    },
+    "bisoprolol": {
+      "title": "Can bisoprolol harm the liver?",
+      "name": "bisoprolol",
+      "category": "E"
+    },
+    "black-cohosh": {
+      "title": "Can black cohosh harm the liver?",
+      "name": "black cohosh",
+      "category": "A"
+    },
+    "bleomycin": {
+      "title": "Can bleomycin harm the liver?",
+      "name": "bleomycin",
+      "category": "D"
+    },
+    "boceprevir": {
+      "title": "Can boceprevir harm the liver?",
+      "name": "boceprevir",
+      "category": "B"
+    },
+    "bortezomib": {
+      "title": "Can bortezomib harm the liver?",
+      "name": "bortezomib",
+      "category": "C"
+    },
+    "bosentan": {
+      "title": "Can bosentan harm the liver?",
+      "name": "bosentan",
+      "category": "C"
+    },
+    "bosutinib": {
+      "title": "Can bosutinib harm the liver?",
+      "name": "bosutinib",
+      "category": "D"
+    },
+    "bremelanotide": {
+      "title": "Can bremelanotide harm the liver?",
+      "name": "bremelanotide",
+      "category": "D"
+    },
+    "brentuximab-vedotin": {
+      "title": "Can brentuximab vedotin harm the liver?",
+      "name": "brentuximab vedotin",
+      "category": "B"
+    },
+    "brexanolone": {
+      "title": "Can brexanolone harm the liver?",
+      "name": "brexanolone",
+      "category": "E"
+    },
+    "brexpiprazole": {
+      "title": "Can brexpiprazole harm the liver?",
+      "name": "brexpiprazole",
+      "category": "E"
+    },
+    "brigatinib": {
+      "title": "Can brigatinib harm the liver?",
+      "name": "brigatinib",
+      "category": "E*"
+    },
+    "brivaracetam": {
+      "title": "Can brivaracetam harm the liver?",
+      "name": "brivaracetam",
+      "category": "E"
+    },
+    "bromocriptine": {
+      "title": "Can bromocriptine harm the liver?",
+      "name": "bromocriptine",
+      "category": "D"
+    },
+    "brompheniramine": {
+      "title": "Can brompheniramine harm the liver?",
+      "name": "brompheniramine",
+      "category": "E"
+    },
+    "budesonide": {
+      "title": "Can budesonide harm the liver?",
+      "name": "budesonide",
+      "category": "E"
+    },
+    "bumetanide": {
+      "title": "Can bumetanide harm the liver?",
+      "name": "bumetanide",
+      "category": "E"
+    },
+    "buprenorphine": {
+      "title": "Can buprenorphine harm the liver?",
+      "name": "buprenorphine",
+      "category": "B[HD]"
+    },
+    "bupropion": {
+      "title": "Can bupropion harm the liver?",
+      "name": "bupropion",
+      "category": "C"
+    },
+    "buspirone": {
+      "title": "Can buspirone harm the liver?",
+      "name": "buspirone",
+      "category": "E"
+    },
+    "busulfan": {
+      "title": "Can busulfan harm the liver?",
+      "name": "busulfan",
+      "category": "A"
+    },
+    "butabarbital": {
+      "title": "Can butabarbital harm the liver?",
+      "name": "butabarbital",
+      "category": "E"
+    },
+    "butorphanol": {
+      "title": "Can butorphanol harm the liver?",
+      "name": "butorphanol",
+      "category": "E"
+    },
+    "cabazitaxel": {
+      "title": "Can cabazitaxel harm the liver?",
+      "name": "cabazitaxel",
+      "category": "E*"
+    },
+    "cabotegravir": {
+      "title": "Can cabotegravir harm the liver?",
+      "name": "cabotegravir",
+      "category": "E*"
+    },
+    "cabozantinib": {
+      "title": "Can cabozantinib harm the liver?",
+      "name": "cabozantinib",
+      "category": "E*"
+    },
+    "caffeine": {
+      "title": "Can caffeine harm the liver?",
+      "name": "caffeine",
+      "category": "E"
+    },
+    "calaspargase-pegol": {
+      "title": "Can calaspargase pegol harm the liver?",
+      "name": "calaspargase pegol",
+      "category": "A"
+    },
+    "calcitriol": {
+      "title": "Can calcitriol harm the liver?",
+      "name": "calcitriol",
+      "category": "E"
+    },
+    "canagliflozin": {
+      "title": "Can canagliflozin harm the liver?",
+      "name": "canagliflozin",
+      "category": "E"
+    },
+    "canakinumab": {
+      "title": "Can canakinumab harm the liver?",
+      "name": "canakinumab",
+      "category": "E*"
+    },
+    "candesartan": {
+      "title": "Can candesartan harm the liver?",
+      "name": "candesartan",
+      "category": "C"
+    },
+    "cangrelor": {
+      "title": "Can cangrelor harm the liver?",
+      "name": "cangrelor",
+      "category": "E"
+    },
+    "cannabidiol": {
+      "title": "Can cannabidiol harm the liver?",
+      "name": "cannabidiol",
+      "category": "E*"
+    },
+    "capecitabine": {
+      "title": "Can capecitabine harm the liver?",
+      "name": "capecitabine",
+      "category": "E*"
+    },
+    "capmatinib": {
+      "title": "Can capmatinib harm the liver?",
+      "name": "capmatinib",
+      "category": "E*"
+    },
+    "capreomycin": {
+      "title": "Can capreomycin harm the liver?",
+      "name": "capreomycin",
+      "category": "E"
+    },
+    "captopril": {
+      "title": "Can captopril harm the liver?",
+      "name": "captopril",
+      "category": "B"
+    },
+    "carbamazepine": {
+      "title": "Can carbamazepine harm the liver?",
+      "name": "carbamazepine",
+      "category": "A"
+    },
+    "carbenicillin": {
+      "title": "Can carbenicillin harm the liver?",
+      "name": "carbenicillin",
+      "category": "D"
+    },
+    "carbidopa": {
+      "title": "Can carbidopa harm the liver?",
+      "name": "carbidopa",
+      "category": "E"
+    },
+    "carbinoxamine": {
+      "title": "Can carbinoxamine harm the liver?",
+      "name": "carbinoxamine",
+      "category": "E"
+    },
+    "carboplatin": {
+      "title": "Can carboplatin harm the liver?",
+      "name": "carboplatin",
+      "category": "D"
+    },
+    "carfilzomib": {
+      "title": "Can carfilzomib harm the liver?",
+      "name": "carfilzomib",
+      "category": "D"
+    },
+    "carglumic-acid": {
+      "title": "Can carglumic acid harm the liver?",
+      "name": "carglumic acid",
+      "category": "E"
+    },
+    "cariprazine": {
+      "title": "Can cariprazine harm the liver?",
+      "name": "cariprazine",
+      "category": "E*"
+    },
+    "carisoprodol": {
+      "title": "Can carisoprodol harm the liver?",
+      "name": "carisoprodol",
+      "category": "E"
+    },
+    "carvedilol": {
+      "title": "Can carvedilol harm the liver?",
+      "name": "carvedilol",
+      "category": "D"
+    },
+    "casimersen": {
+      "title": "Can casimersen harm the liver?",
+      "name": "casimersen",
+      "category": "E"
+    },
+    "caspofungin": {
+      "title": "Can caspofungin harm the liver?",
+      "name": "caspofungin",
+      "category": "D"
+    },
+    "cefaclor": {
+      "title": "Can cefaclor harm the liver?",
+      "name": "cefaclor",
+      "category": "C"
+    },
+    "cefadroxil": {
+      "title": "Can cefadroxil harm the liver?",
+      "name": "cefadroxil",
+      "category": "D"
+    },
+    "cefazolin": {
+      "title": "Can cefazolin harm the liver?",
+      "name": "cefazolin",
+      "category": "B"
+    },
+    "cefdinir": {
+      "title": "Can cefdinir harm the liver?",
+      "name": "cefdinir",
+      "category": "D"
+    },
+    "cefditoren": {
+      "title": "Can cefditoren harm the liver?",
+      "name": "cefditoren",
+      "category": "E*"
+    },
+    "cefepime": {
+      "title": "Can cefepime harm the liver?",
+      "name": "cefepime",
+      "category": "D"
+    },
+    "cefiderocol": {
+      "title": "Can cefiderocol harm the liver?",
+      "name": "cefiderocol",
+      "category": "E*"
+    },
+    "cefixime": {
+      "title": "Can cefixime harm the liver?",
+      "name": "cefixime",
+      "category": "C"
+    },
+    "cefoperazone": {
+      "title": "Can cefoperazone harm the liver?",
+      "name": "cefoperazone",
+      "category": "D"
+    },
+    "cefotaxime": {
+      "title": "Can cefotaxime harm the liver?",
+      "name": "cefotaxime",
+      "category": "D"
+    },
+    "cefoxitin": {
+      "title": "Can cefoxitin harm the liver?",
+      "name": "cefoxitin",
+      "category": "E*"
+    },
+    "cefpodoxime": {
+      "title": "Can cefpodoxime harm the liver?",
+      "name": "cefpodoxime",
+      "category": "D"
+    },
+    "cefprozil": {
+      "title": "Can cefprozil harm the liver?",
+      "name": "cefprozil",
+      "category": "D"
+    },
+    "ceftazidime": {
+      "title": "Can ceftazidime harm the liver?",
+      "name": "ceftazidime",
+      "category": "D"
+    },
+    "ceftibuten": {
+      "title": "Can ceftibuten harm the liver?",
+      "name": "ceftibuten",
+      "category": "D"
+    },
+    "ceftizoxime": {
+      "title": "Can ceftizoxime harm the liver?",
+      "name": "ceftizoxime",
+      "category": "E*"
+    },
+    "ceftriaxone": {
+      "title": "Can ceftriaxone harm the liver?",
+      "name": "ceftriaxone",
+      "category": "B"
+    },
+    "cefuroxime": {
+      "title": "Can cefuroxime harm the liver?",
+      "name": "cefuroxime",
+      "category": "C"
+    },
+    "celandine": {
+      "title": "Can celandine harm the liver?",
+      "name": "celandine",
+      "category": "B"
+    },
+    "celecoxib": {
+      "title": "Can celecoxib harm the liver?",
+      "name": "celecoxib",
+      "category": "B"
+    },
+    "cenobamate": {
+      "title": "Can cenobamate harm the liver?",
+      "name": "cenobamate",
+      "category": "D"
+    },
+    "cephalexin": {
+      "title": "Can cephalexin harm the liver?",
+      "name": "cephalexin",
+      "category": "B"
+    },
+    "cephradine": {
+      "title": "Can cephradine harm the liver?",
+      "name": "cephradine",
+      "category": "E*"
+    },
+    "ceritinib": {
+      "title": "Can ceritinib harm the liver?",
+      "name": "ceritinib",
+      "category": "D"
+    },
+    "cetirizine": {
+      "title": "Can cetirizine harm the liver?",
+      "name": "cetirizine",
+      "category": "C"
+    },
+    "cetuximab": {
+      "title": "Can cetuximab harm the liver?",
+      "name": "cetuximab",
+      "category": "E"
+    },
+    "cevimeline": {
+      "title": "Can cevimeline harm the liver?",
+      "name": "cevimeline",
+      "category": "E"
+    },
+    "chaparral": {
+      "title": "Can chaparral harm the liver?",
+      "name": "chaparral",
+      "category": "B"
+    },
+    "chenodiol": {
+      "title": "Can chenodiol harm the liver?",
+      "name": "chenodiol",
+      "category": "E*"
+    },
+    "chlorambucil": {
+      "title": "Can chlorambucil harm the liver?",
+      "name": "chlorambucil",
+      "category": "D"
+    },
+    "chloramphenicol": {
+      "title": "Can chloramphenicol harm the liver?",
+      "name": "chloramphenicol",
+      "category": "B"
+    },
+    "chlorcyclizine": {
+      "title": "Can chlorcyclizine harm the liver?",
+      "name": "chlorcyclizine",
+      "category": "E"
+    },
+    "chlordiazepoxide": {
+      "title": "Can chlordiazepoxide harm the liver?",
+      "name": "chlordiazepoxide",
+      "category": "C"
+    },
+    "chloroquine": {
+      "title": "Can chloroquine harm the liver?",
+      "name": "chloroquine",
+      "category": "D"
+    },
+    "chlorothiazide": {
+      "title": "Can chlorothiazide harm the liver?",
+      "name": "chlorothiazide",
+      "category": "D"
+    },
+    "chlorpheniramine": {
+      "title": "Can chlorpheniramine harm the liver?",
+      "name": "chlorpheniramine",
+      "category": "E"
+    },
+    "chlorpromazine": {
+      "title": "Can chlorpromazine harm the liver?",
+      "name": "chlorpromazine",
+      "category": "A"
+    },
+    "chlorpropamide": {
+      "title": "Can chlorpropamide harm the liver?",
+      "name": "chlorpropamide",
+      "category": "B"
+    },
+    "chlorthalidone": {
+      "title": "Can chlorthalidone harm the liver?",
+      "name": "chlorthalidone",
+      "category": "E*"
+    },
+    "chlorzoxazone": {
+      "title": "Can chlorzoxazone harm the liver?",
+      "name": "chlorzoxazone",
+      "category": "B"
+    },
+    "cholestyramine": {
+      "title": "Can cholestyramine harm the liver?",
+      "name": "cholestyramine",
+      "category": "E"
+    },
+    "cholic-acid": {
+      "title": "Can cholic acid harm the liver?",
+      "name": "cholic acid",
+      "category": "D[HD]"
+    },
+    "chromium": {
+      "title": "Can chromium harm the liver?",
+      "name": "chromium",
+      "category": "B[HD]"
+    },
+    "cidofovir": {
+      "title": "Can cidofovir harm the liver?",
+      "name": "cidofovir",
+      "category": "E"
+    },
+    "cilostazol": {
+      "title": "Can cilostazol harm the liver?",
+      "name": "cilostazol",
+      "category": "E"
+    },
+    "cimetidine": {
+      "title": "Can cimetidine harm the liver?",
+      "name": "cimetidine",
+      "category": "B"
+    },
+    "ciprofloxacin": {
+      "title": "Can ciprofloxacin harm the liver?",
+      "name": "ciprofloxacin",
+      "category": "A"
+    },
+    "cisplatin": {
+      "title": "Can cisplatin harm the liver?",
+      "name": "cisplatin",
+      "category": "C"
+    },
+    "citalopram": {
+      "title": "Can citalopram harm the liver?",
+      "name": "citalopram",
+      "category": "C"
+    },
+    "cladribine": {
+      "title": "Can cladribine harm the liver?",
+      "name": "cladribine",
+      "category": "E"
+    },
+    "clarithromycin": {
+      "title": "Can clarithromycin harm the liver?",
+      "name": "clarithromycin",
+      "category": "B"
+    },
+    "clavulanate": {
+      "title": "Can clavulanate harm the liver?",
+      "name": "clavulanate",
+      "category": "A"
+    },
+    "clemastine": {
+      "title": "Can clemastine harm the liver?",
+      "name": "clemastine",
+      "category": "E"
+    },
+    "clindamycin": {
+      "title": "Can clindamycin harm the liver?",
+      "name": "clindamycin",
+      "category": "B"
+    },
+    "clobazam": {
+      "title": "Can clobazam harm the liver?",
+      "name": "clobazam",
+      "category": "E"
+    },
+    "clofarabine": {
+      "title": "Can clofarabine harm the liver?",
+      "name": "clofarabine",
+      "category": "D"
+    },
+    "clofibrate": {
+      "title": "Can clofibrate harm the liver?",
+      "name": "clofibrate",
+      "category": "D"
+    },
+    "clomiphene": {
+      "title": "Can clomiphene harm the liver?",
+      "name": "clomiphene",
+      "category": "C"
+    },
+    "clomipramine": {
+      "title": "Can clomipramine harm the liver?",
+      "name": "clomipramine",
+      "category": "D"
+    },
+    "clonazepam": {
+      "title": "Can clonazepam harm the liver?",
+      "name": "clonazepam",
+      "category": "D"
+    },
+    "clonidine": {
+      "title": "Can clonidine harm the liver?",
+      "name": "clonidine",
+      "category": "E"
+    },
+    "clopidogrel": {
+      "title": "Can clopidogrel harm the liver?",
+      "name": "clopidogrel",
+      "category": "B"
+    },
+    "clotrimazole": {
+      "title": "Can clotrimazole harm the liver?",
+      "name": "clotrimazole",
+      "category": "E"
+    },
+    "cloxacillin": {
+      "title": "Can cloxacillin harm the liver?",
+      "name": "cloxacillin",
+      "category": "B"
+    },
+    "clozapine": {
+      "title": "Can clozapine harm the liver?",
+      "name": "clozapine",
+      "category": "A"
+    },
+    "cobicistat": {
+      "title": "Can cobicistat harm the liver?",
+      "name": "cobicistat",
+      "category": "E*"
+    },
+    "cocaine": {
+      "title": "Can cocaine harm the liver?",
+      "name": "cocaine",
+      "category": "A[HD]"
+    },
+    "codeine": {
+      "title": "Can codeine harm the liver?",
+      "name": "codeine",
+      "category": "E"
+    },
+    "colchicine": {
+      "title": "Can colchicine harm the liver?",
+      "name": "colchicine",
+      "category": "E"
+    },
+    "colesevelam": {
+      "title": "Can colesevelam harm the liver?",
+      "name": "colesevelam",
+      "category": "E"
+    },
+    "colestipol": {
+      "title": "Can colestipol harm the liver?",
+      "name": "colestipol",
+      "category": "E"
+    },
+    "copper": {
+      "title": "Can copper harm the liver?",
+      "name": "copper",
+      "category": "A[HD]"
+    },
+    "cortisone": {
+      "title": "Can cortisone harm the liver?",
+      "name": "cortisone",
+      "category": "E"
+    },
+    "crizotinib": {
+      "title": "Can crizotinib harm the liver?",
+      "name": "crizotinib",
+      "category": "C"
+    },
+    "crofelemer": {
+      "title": "Can crofelemer harm the liver?",
+      "name": "crofelemer",
+      "category": "E"
+    },
+    "cyanocobalamin": {
+      "title": "Can cyanocobalamin harm the liver?",
+      "name": "cyanocobalamin",
+      "category": "E"
+    },
+    "cyclobenzaprine": {
+      "title": "Can cyclobenzaprine harm the liver?",
+      "name": "cyclobenzaprine",
+      "category": "E*"
+    },
+    "cyclophosphamide": {
+      "title": "Can cyclophosphamide harm the liver?",
+      "name": "cyclophosphamide",
+      "category": "B"
+    },
+    "cycloserine": {
+      "title": "Can cycloserine harm the liver?",
+      "name": "cycloserine",
+      "category": "E*"
+    },
+    "cyclosporine": {
+      "title": "Can cyclosporine harm the liver?",
+      "name": "cyclosporine",
+      "category": "C"
+    },
+    "cyproheptadine": {
+      "title": "Can cyproheptadine harm the liver?",
+      "name": "cyproheptadine",
+      "category": "C"
+    },
+    "cyproterone": {
+      "title": "Can cyproterone harm the liver?",
+      "name": "cyproterone",
+      "category": "B"
+    },
+    "cysteamine": {
+      "title": "Can cysteamine harm the liver?",
+      "name": "cysteamine",
+      "category": "D[HD]"
+    },
+    "cytarabine": {
+      "title": "Can cytarabine harm the liver?",
+      "name": "cytarabine",
+      "category": "C"
+    },
+    "dabigatran": {
+      "title": "Can dabigatran harm the liver?",
+      "name": "dabigatran",
+      "category": "D"
+    },
+    "dabrafenib": {
+      "title": "Can dabrafenib harm the liver?",
+      "name": "dabrafenib",
+      "category": "E*"
+    },
+    "dacarbazine": {
+      "title": "Can dacarbazine harm the liver?",
+      "name": "dacarbazine",
+      "category": "B"
+    },
+    "dacomitinib": {
+      "title": "Can dacomitinib harm the liver?",
+      "name": "dacomitinib",
+      "category": "E*"
+    },
+    "dactinomycin": {
+      "title": "Can dactinomycin harm the liver?",
+      "name": "dactinomycin",
+      "category": "C"
+    },
+    "dalbavancin": {
+      "title": "Can dalbavancin harm the liver?",
+      "name": "dalbavancin",
+      "category": "E"
+    },
+    "dalfampridine": {
+      "title": "Can dalfampridine harm the liver?",
+      "name": "dalfampridine",
+      "category": "E*"
+    },
+    "dalteparin": {
+      "title": "Can dalteparin harm the liver?",
+      "name": "dalteparin",
+      "category": "E"
+    },
+    "danazol": {
+      "title": "Can danazol harm the liver?",
+      "name": "danazol",
+      "category": "A"
+    },
+    "dantrolene": {
+      "title": "Can dantrolene harm the liver?",
+      "name": "dantrolene",
+      "category": "A"
+    },
+    "dapsone": {
+      "title": "Can dapsone harm the liver?",
+      "name": "dapsone",
+      "category": "A"
+    },
+    "daptomycin": {
+      "title": "Can daptomycin harm the liver?",
+      "name": "daptomycin",
+      "category": "C"
+    },
+    "darifenacin": {
+      "title": "Can darifenacin harm the liver?",
+      "name": "darifenacin",
+      "category": "E"
+    },
+    "darolutamide": {
+      "title": "Can darolutamide harm the liver?",
+      "name": "darolutamide",
+      "category": "E"
+    },
+    "darunavir": {
+      "title": "Can darunavir harm the liver?",
+      "name": "darunavir",
+      "category": "C"
+    },
+    "dasabuvir": {
+      "title": "Can dasabuvir harm the liver?",
+      "name": "dasabuvir",
+      "category": "B"
+    },
+    "dasatinib": {
+      "title": "Can dasatinib harm the liver?",
+      "name": "dasatinib",
+      "category": "D"
+    },
+    "daunorubicin": {
+      "title": "Can daunorubicin harm the liver?",
+      "name": "daunorubicin",
+      "category": "E*"
+    },
+    "decitabine": {
+      "title": "Can decitabine harm the liver?",
+      "name": "decitabine",
+      "category": "E*"
+    },
+    "deferasirox": {
+      "title": "Can deferasirox harm the liver?",
+      "name": "deferasirox",
+      "category": "C"
+    },
+    "deferiprone": {
+      "title": "Can deferiprone harm the liver?",
+      "name": "deferiprone",
+      "category": "E*"
+    },
+    "deferoxamine": {
+      "title": "Can deferoxamine harm the liver?",
+      "name": "deferoxamine",
+      "category": "E"
+    },
+    "defibrotide": {
+      "title": "Can defibrotide harm the liver?",
+      "name": "defibrotide",
+      "category": "E"
+    },
+    "degarelix": {
+      "title": "Can degarelix harm the liver?",
+      "name": "degarelix",
+      "category": "E"
+    },
+    "delafloxacin": {
+      "title": "Can delafloxacin harm the liver?",
+      "name": "delafloxacin",
+      "category": "E*"
+    },
+    "delavirdine": {
+      "title": "Can delavirdine harm the liver?",
+      "name": "delavirdine",
+      "category": "E*"
+    },
+    "demeclocycline": {
+      "title": "Can demeclocycline harm the liver?",
+      "name": "demeclocycline",
+      "category": "E*"
+    },
+    "denileukin-diftitox": {
+      "title": "Can denileukin diftitox harm the liver?",
+      "name": "denileukin diftitox",
+      "category": "E*"
+    },
+    "desipramine": {
+      "title": "Can desipramine harm the liver?",
+      "name": "desipramine",
+      "category": "D"
+    },
+    "desloratadine": {
+      "title": "Can desloratadine harm the liver?",
+      "name": "desloratadine",
+      "category": "E*"
+    },
+    "desogestrel": {
+      "title": "Can desogestrel harm the liver?",
+      "name": "desogestrel",
+      "category": "A"
+    },
+    "desvenlafaxine": {
+      "title": "Can desvenlafaxine harm the liver?",
+      "name": "desvenlafaxine",
+      "category": "E*"
+    },
+    "deutetrabenazine": {
+      "title": "Can deutetrabenazine harm the liver?",
+      "name": "deutetrabenazine",
+      "category": "E"
+    },
+    "deutivacaftor": {
+      "title": "Can deutivacaftor harm the liver?",
+      "name": "deutivacaftor",
+      "category": "B"
+    },
+    "dexamethasone": {
+      "title": "Can dexamethasone harm the liver?",
+      "name": "dexamethasone",
+      "category": "A[HD]"
+    },
+    "dexbrompheniramine": {
+      "title": "Can dexbrompheniramine harm the liver?",
+      "name": "dexbrompheniramine",
+      "category": "E"
+    },
+    "dexchlorpheniramine": {
+      "title": "Can dexchlorpheniramine harm the liver?",
+      "name": "dexchlorpheniramine",
+      "category": "E"
+    },
+    "dexlansoprazole": {
+      "title": "Can dexlansoprazole harm the liver?",
+      "name": "dexlansoprazole",
+      "category": "C"
+    },
+    "dexmethylphenidate": {
+      "title": "Can dexmethylphenidate harm the liver?",
+      "name": "dexmethylphenidate",
+      "category": "C[HD]"
+    },
+    "dextroamphetamine": {
+      "title": "Can dextroamphetamine harm the liver?",
+      "name": "dextroamphetamine",
+      "category": "E*"
+    },
+    "diclofenac": {
+      "title": "Can diclofenac harm the liver?",
+      "name": "diclofenac",
+      "category": "A"
+    },
+    "dicloxacillin": {
+      "title": "Can dicloxacillin harm the liver?",
+      "name": "dicloxacillin",
+      "category": "B"
+    },
+    "dicyclomine": {
+      "title": "Can dicyclomine harm the liver?",
+      "name": "dicyclomine",
+      "category": "E"
+    },
+    "didanosine": {
+      "title": "Can didanosine harm the liver?",
+      "name": "didanosine",
+      "category": "A"
+    },
+    "dienestrol": {
+      "title": "Can dienestrol harm the liver?",
+      "name": "dienestrol",
+      "category": "A"
+    },
+    "dienogestrol": {
+      "title": "Can dienogestrol harm the liver?",
+      "name": "dienogestrol",
+      "category": "A"
+    },
+    "diethylpropion": {
+      "title": "Can diethylpropion harm the liver?",
+      "name": "diethylpropion",
+      "category": "E"
+    },
+    "difelikefalin": {
+      "title": "Can difelikefalin acetate harm the liver?",
+      "name": "difelikefalin acetate",
+      "category": "E"
+    },
+    "diflunisal": {
+      "title": "Can diflunisal harm the liver?",
+      "name": "diflunisal",
+      "category": "C"
+    },
+    "digoxin": {
+      "title": "Can digoxin harm the liver?",
+      "name": "digoxin",
+      "category": "E"
+    },
+    "dihydroergotamine": {
+      "title": "Can dihydroergotamine harm the liver?",
+      "name": "dihydroergotamine",
+      "category": "E"
+    },
+    "diltiazem": {
+      "title": "Can diltiazem harm the liver?",
+      "name": "diltiazem",
+      "category": "C"
+    },
+    "dimenhydrinate": {
+      "title": "Can dimenhydrinate harm the liver?",
+      "name": "dimenhydrinate",
+      "category": "E"
+    },
+    "dimercaprol": {
+      "title": "Can dimercaprol harm the liver?",
+      "name": "dimercaprol",
+      "category": "E"
+    },
+    "dimethyl": {
+      "title": "Can dimethyl fumarate harm the liver?",
+      "name": "dimethyl fumarate",
+      "category": "B"
+    },
+    "diphenhydramine": {
+      "title": "Can diphenhydramine harm the liver?",
+      "name": "diphenhydramine",
+      "category": "E"
+    },
+    "diphenoxylate": {
+      "title": "Can diphenoxylate harm the liver?",
+      "name": "diphenoxylate",
+      "category": "E"
+    },
+    "dipyridamole": {
+      "title": "Can dipyridamole harm the liver?",
+      "name": "dipyridamole",
+      "category": "E*"
+    },
+    "diroximel": {
+      "title": "Can diroximel fumarate harm the liver?",
+      "name": "diroximel fumarate",
+      "category": "E*"
+    },
+    "disopyramide": {
+      "title": "Can disopyramide harm the liver?",
+      "name": "disopyramide",
+      "category": "B"
+    },
+    "disulfiram": {
+      "title": "Can disulfiram harm the liver?",
+      "name": "disulfiram",
+      "category": "A"
+    },
+    "docetaxel": {
+      "title": "Can docetaxel harm the liver?",
+      "name": "docetaxel",
+      "category": "C"
+    },
+    "dofetilide": {
+      "title": "Can dofetilide harm the liver?",
+      "name": "dofetilide",
+      "category": "E"
+    },
+    "dolasetron": {
+      "title": "Can dolasetron harm the liver?",
+      "name": "dolasetron",
+      "category": "E"
+    },
+    "dolutegravir": {
+      "title": "Can dolutegravir harm the liver?",
+      "name": "dolutegravir",
+      "category": "D"
+    },
+    "donepezil": {
+      "title": "Can donepezil harm the liver?",
+      "name": "donepezil",
+      "category": "D"
+    },
+    "doravirine": {
+      "title": "Can doravirine harm the liver?",
+      "name": "doravirine",
+      "category": "E*"
+    },
+    "doripenem": {
+      "title": "Can doripenem harm the liver?",
+      "name": "doripenem",
+      "category": "E*"
+    },
+    "doxazosin": {
+      "title": "Can doxazosin harm the liver?",
+      "name": "doxazosin",
+      "category": "E*"
+    },
+    "doxepin": {
+      "title": "Can doxepin harm the liver?",
+      "name": "doxepin",
+      "category": "C"
+    },
+    "doxorubicin": {
+      "title": "Can doxorubicin harm the liver?",
+      "name": "doxorubicin",
+      "category": "B"
+    },
+    "doxycycline": {
+      "title": "Can doxycycline harm the liver?",
+      "name": "doxycycline",
+      "category": "B"
+    },
+    "doxylamine": {
+      "title": "Can doxylamine harm the liver?",
+      "name": "doxylamine",
+      "category": "E"
+    },
+    "dronabinol": {
+      "title": "Can dronabinol harm the liver?",
+      "name": "dronabinol",
+      "category": "E"
+    },
+    "dronedarone": {
+      "title": "Can dronedarone harm the liver?",
+      "name": "dronedarone",
+      "category": "C"
+    },
+    "drospirenone": {
+      "title": "Can drospirenone harm the liver?",
+      "name": "drospirenone",
+      "category": "A"
+    },
+    "droxidopa": {
+      "title": "Can droxidopa harm the liver?",
+      "name": "droxidopa",
+      "category": "E"
+    },
+    "duloxetine": {
+      "title": "Can duloxetine harm the liver?",
+      "name": "duloxetine",
+      "category": "B"
+    },
+    "durvalumab": {
+      "title": "Can durvalumab harm the liver?",
+      "name": "durvalumab",
+      "category": "B"
+    },
+    "dutasteride": {
+      "title": "Can dutasteride harm the liver?",
+      "name": "dutasteride",
+      "category": "E"
+    },
+    "duvelisib": {
+      "title": "Can duvelisib harm the liver?",
+      "name": "duvelisib",
+      "category": "E*"
+    },
+    "dydrogesterone": {
+      "title": "Can dydrogesterone harm the liver?",
+      "name": "dydrogesterone",
+      "category": "A"
+    },
+    "eculizumab": {
+      "title": "Can eculizumab harm the liver?",
+      "name": "eculizumab",
+      "category": "D"
+    },
+    "edaravone": {
+      "title": "Can edaravone harm the liver?",
+      "name": "edaravone",
+      "category": "E"
+    },
+    "edoxaban": {
+      "title": "Can edoxaban harm the liver?",
+      "name": "edoxaban",
+      "category": "D"
+    },
+    "efavirenz": {
+      "title": "Can efavirenz harm the liver?",
+      "name": "efavirenz",
+      "category": "A"
+    },
+    "elagolix": {
+      "title": "Can elagolix harm the liver?",
+      "name": "elagolix",
+      "category": "E"
+    },
+    "eletriptan": {
+      "title": "Can eletriptan harm the liver?",
+      "name": "eletriptan",
+      "category": "E"
+    },
+    "elexacaftor": {
+      "title": "Can elexacaftor harm the liver?",
+      "name": "elexacaftor",
+      "category": "B"
+    },
+    "eliglustat": {
+      "title": "Can eliglustat harm the liver?",
+      "name": "eliglustat",
+      "category": "E"
+    },
+    "eltrombopag": {
+      "title": "Can eltrombopag harm the liver?",
+      "name": "eltrombopag",
+      "category": "E*"
+    },
+    "eluxadoline": {
+      "title": "Can eluxadoline harm the liver?",
+      "name": "eluxadoline",
+      "category": "C"
+    },
+    "empagliflozin": {
+      "title": "Can empagliflozin harm the liver?",
+      "name": "empagliflozin",
+      "category": "E"
+    },
+    "emtricitabine": {
+      "title": "Can emtricitabine harm the liver?",
+      "name": "emtricitabine",
+      "category": "E"
+    },
+    "enalapril": {
+      "title": "Can enalapril harm the liver?",
+      "name": "enalapril",
+      "category": "B"
+    },
+    "enalaprilat": {
+      "title": "Can enalaprilat harm the liver?",
+      "name": "enalaprilat",
+      "category": "B"
+    },
+    "enasidenib": {
+      "title": "Can enasidenib harm the liver?",
+      "name": "enasidenib",
+      "category": "D"
+    },
+    "encorafenib": {
+      "title": "Can encorafenib harm the liver?",
+      "name": "encorafenib",
+      "category": "E*"
+    },
+    "enflurane": {
+      "title": "Can enflurane harm the liver?",
+      "name": "enflurane",
+      "category": "B"
+    },
+    "enfuvirtide": {
+      "title": "Can enfuvirtide harm the liver?",
+      "name": "enfuvirtide",
+      "category": "E"
+    },
+    "enobosarm": {
+      "title": "Can enobosarm harm the liver?",
+      "name": "enobosarm",
+      "category": "B"
+    },
+    "enoxaparin": {
+      "title": "Can enoxaparin harm the liver?",
+      "name": "enoxaparin",
+      "category": "D"
+    },
+    "entacapone": {
+      "title": "Can entacapone harm the liver?",
+      "name": "entacapone",
+      "category": "D"
+    },
+    "entecavir": {
+      "title": "Can entecavir harm the liver?",
+      "name": "entecavir",
+      "category": "E*"
+    },
+    "entrectinib": {
+      "title": "Can entrectinib harm the liver?",
+      "name": "entrectinib",
+      "category": "E*"
+    },
+    "enzalutamide": {
+      "title": "Can enzalutamide harm the liver?",
+      "name": "enzalutamide",
+      "category": "E"
+    },
+    "ephedra": {
+      "title": "Can ephedra harm the liver?",
+      "name": "ephedra",
+      "category": "B"
+    },
+    "epirubicin": {
+      "title": "Can epirubicin harm the liver?",
+      "name": "epirubicin",
+      "category": "E*"
+    },
+    "eplerenone": {
+      "title": "Can eplerenone harm the liver?",
+      "name": "eplerenone",
+      "category": "E*"
+    },
+    "epoetin-alfa": {
+      "title": "Can epoetin alfa harm the liver?",
+      "name": "epoetin alfa",
+      "category": "E"
+    },
+    "epoprostenol": {
+      "title": "Can epoprostenol harm the liver?",
+      "name": "epoprostenol",
+      "category": "E"
+    },
+    "eprosartan": {
+      "title": "Can eprosartan harm the liver?",
+      "name": "eprosartan",
+      "category": "E*"
+    },
+    "eribulin": {
+      "title": "Can eribulin harm the liver?",
+      "name": "eribulin",
+      "category": "E*"
+    },
+    "erlotinib": {
+      "title": "Can erlotinib harm the liver?",
+      "name": "erlotinib",
+      "category": "B"
+    },
+    "ertapenem": {
+      "title": "Can ertapenem harm the liver?",
+      "name": "ertapenem",
+      "category": "E*"
+    },
+    "ertugliflozin": {
+      "title": "Can ertugliflozin harm the liver?",
+      "name": "ertugliflozin",
+      "category": "E"
+    },
+    "erythromycin": {
+      "title": "Can erythromycin harm the liver?",
+      "name": "erythromycin",
+      "category": "A"
+    },
+    "escitalopram": {
+      "title": "Can escitalopram harm the liver?",
+      "name": "escitalopram",
+      "category": "C"
+    },
+    "eslicarbazepine": {
+      "title": "Can eslicarbazepine harm the liver?",
+      "name": "eslicarbazepine",
+      "category": "D"
+    },
+    "esmolol": {
+      "title": "Can esmolol harm the liver?",
+      "name": "esmolol",
+      "category": "E"
+    },
+    "esomeprazole": {
+      "title": "Can esomeprazole harm the liver?",
+      "name": "esomeprazole",
+      "category": "B"
+    },
+    "estazolam": {
+      "title": "Can estazolam harm the liver?",
+      "name": "estazolam",
+      "category": "E"
+    },
+    "estradiol": {
+      "title": "Can estradiol harm the liver?",
+      "name": "estradiol",
+      "category": "A"
+    },
+    "estramustine": {
+      "title": "Can estramustine harm the liver?",
+      "name": "estramustine",
+      "category": "E*"
+    },
+    "estriol": {
+      "title": "Can estriol harm the liver?",
+      "name": "estriol",
+      "category": "A"
+    },
+    "estrogens": {
+      "title": "Can estrogens harm the liver?",
+      "name": "estrogens",
+      "category": "A"
+    },
+    "estrone": {
+      "title": "Can estrone harm the liver?",
+      "name": "estrone",
+      "category": "A"
+    },
+    "estropipate": {
+      "title": "Can estropipate harm the liver?",
+      "name": "estropipate",
+      "category": "A"
+    },
+    "eszopiclone": {
+      "title": "Can eszopiclone harm the liver?",
+      "name": "eszopiclone",
+      "category": "E"
+    },
+    "etanercept": {
+      "title": "Can etanercept harm the liver?",
+      "name": "etanercept",
+      "category": "B"
+    },
+    "eteplirsen": {
+      "title": "Can eteplirsen harm the liver?",
+      "name": "eteplirsen",
+      "category": "E"
+    },
+    "ethacrynic-acid": {
+      "title": "Can ethacrynic acid harm the liver?",
+      "name": "ethacrynic acid",
+      "category": "E"
+    },
+    "ethambutol": {
+      "title": "Can ethambutol harm the liver?",
+      "name": "ethambutol",
+      "category": "C"
+    },
+    "ethinyl-estradiol": {
+      "title": "Can ethinyl estradiol harm the liver?",
+      "name": "ethinyl estradiol",
+      "category": "A"
+    },
+    "ethionamide": {
+      "title": "Can ethionamide harm the liver?",
+      "name": "ethionamide",
+      "category": "B"
+    },
+    "ethosuximide": {
+      "title": "Can ethosuximide harm the liver?",
+      "name": "ethosuximide",
+      "category": "E*"
+    },
+    "ethynodiol": {
+      "title": "Can ethynodiol harm the liver?",
+      "name": "ethynodiol",
+      "category": "A"
+    },
+    "etidronate": {
+      "title": "Can etidronate harm the liver?",
+      "name": "etidronate",
+      "category": "E*"
+    },
+    "etodolac": {
+      "title": "Can etodolac harm the liver?",
+      "name": "etodolac",
+      "category": "C"
+    },
+    "etonogestrel": {
+      "title": "Can etonogestrel harm the liver?",
+      "name": "etonogestrel",
+      "category": "A"
+    },
+    "etoposide": {
+      "title": "Can etoposide harm the liver?",
+      "name": "etoposide",
+      "category": "C"
+    },
+    "etravirine": {
+      "title": "Can etravirine harm the liver?",
+      "name": "etravirine",
+      "category": "D"
+    },
+    "etretinate": {
+      "title": "Can etretinate harm the liver?",
+      "name": "etretinate",
+      "category": "B"
+    },
+    "everolimus": {
+      "title": "Can everolimus harm the liver?",
+      "name": "everolimus",
+      "category": "E*"
+    },
+    "exemestane": {
+      "title": "Can exemestane harm the liver?",
+      "name": "exemestane",
+      "category": "C"
+    },
+    "ezetimibe": {
+      "title": "Can ezetimibe harm the liver?",
+      "name": "ezetimibe",
+      "category": "C"
+    },
+    "famciclovir": {
+      "title": "Can famciclovir harm the liver?",
+      "name": "famciclovir",
+      "category": "E"
+    },
+    "famotidine": {
+      "title": "Can famotidine harm the liver?",
+      "name": "famotidine",
+      "category": "C"
+    },
+    "febuxostat": {
+      "title": "Can febuxostat harm the liver?",
+      "name": "febuxostat",
+      "category": "C"
+    },
+    "fedratinib": {
+      "title": "Can fedratinib harm the liver?",
+      "name": "fedratinib",
+      "category": "D"
+    },
+    "felbamate": {
+      "title": "Can felbamate harm the liver?",
+      "name": "felbamate",
+      "category": "B"
+    },
+    "felodipine": {
+      "title": "Can felodipine harm the liver?",
+      "name": "felodipine",
+      "category": "E"
+    },
+    "fenofibrate": {
+      "title": "Can fenofibrate harm the liver?",
+      "name": "fenofibrate",
+      "category": "B"
+    },
+    "fenoprofen": {
+      "title": "Can fenoprofen harm the liver?",
+      "name": "fenoprofen",
+      "category": "D"
+    },
+    "ferrous": {
+      "title": "Can ferrous sulfate harm the liver?",
+      "name": "ferrous sulfate",
+      "category": "A[HD]"
+    },
+    "fesoterodine": {
+      "title": "Can fesoterodine harm the liver?",
+      "name": "fesoterodine",
+      "category": "E"
+    },
+    "fexinidazole": {
+      "title": "Can fexinidazole harm the liver?",
+      "name": "fexinidazole",
+      "category": "E*"
+    },
+    "fexofenadine": {
+      "title": "Can fexofenadine harm the liver?",
+      "name": "fexofenadine",
+      "category": "E"
+    },
+    "fidaxomicin": {
+      "title": "Can fidaxomicin harm the liver?",
+      "name": "fidaxomicin",
+      "category": "E"
+    },
+    "filgrastim": {
+      "title": "Can filgrastim harm the liver?",
+      "name": "filgrastim",
+      "category": "E"
+    },
+    "finasteride": {
+      "title": "Can finasteride harm the liver?",
+      "name": "finasteride",
+      "category": "E"
+    },
+    "finerenone": {
+      "title": "Can finerenone harm the liver?",
+      "name": "finerenone",
+      "category": "E"
+    },
+    "fingolimod": {
+      "title": "Can fingolimod harm the liver?",
+      "name": "fingolimod",
+      "category": "C"
+    },
+    "flavoxate": {
+      "title": "Can flavoxate harm the liver?",
+      "name": "flavoxate",
+      "category": "E"
+    },
+    "flecainide": {
+      "title": "Can flecainide harm the liver?",
+      "name": "flecainide",
+      "category": "C"
+    },
+    "flibanserin": {
+      "title": "Can flibanserin harm the liver?",
+      "name": "flibanserin",
+      "category": "E*"
+    },
+    "floxuridine": {
+      "title": "Can floxuridine harm the liver?",
+      "name": "floxuridine",
+      "category": "A"
+    },
+    "fluconazole": {
+      "title": "Can fluconazole harm the liver?",
+      "name": "fluconazole",
+      "category": "B"
+    },
+    "flucoxacillin": {
+      "title": "Can flucoxacillin harm the liver?",
+      "name": "flucoxacillin",
+      "category": "A"
+    },
+    "flucytosine": {
+      "title": "Can flucytosine harm the liver?",
+      "name": "flucytosine",
+      "category": "D"
+    },
+    "fludarabine": {
+      "title": "Can fludarabine harm the liver?",
+      "name": "fludarabine",
+      "category": "E*"
+    },
+    "fluorouracil": {
+      "title": "Can fluorouracil harm the liver?",
+      "name": "fluorouracil",
+      "category": "A"
+    },
+    "fluoxetine": {
+      "title": "Can fluoxetine harm the liver?",
+      "name": "fluoxetine",
+      "category": "C"
+    },
+    "fluoxymesterone": {
+      "title": "Can fluoxymesterone harm the liver?",
+      "name": "fluoxymesterone",
+      "category": "A"
+    },
+    "fluphenazine": {
+      "title": "Can fluphenazine harm the liver?",
+      "name": "fluphenazine",
+      "category": "C"
+    },
+    "flurazepam": {
+      "title": "Can flurazepam harm the liver?",
+      "name": "flurazepam",
+      "category": "D"
+    },
+    "flurbiprofen": {
+      "title": "Can flurbiprofen harm the liver?",
+      "name": "flurbiprofen",
+      "category": "C"
+    },
+    "flutamide": {
+      "title": "Can flutamide harm the liver?",
+      "name": "flutamide",
+      "category": "A"
+    },
+    "fluvastatin": {
+      "title": "Can fluvastatin harm the liver?",
+      "name": "fluvastatin",
+      "category": "B"
+    },
+    "fluvoxamine": {
+      "title": "Can fluvoxamine harm the liver?",
+      "name": "fluvoxamine",
+      "category": "D"
+    },
+    "folic-acid": {
+      "title": "Can folic acid harm the liver?",
+      "name": "folic acid",
+      "category": "E"
+    },
+    "fondaparinux": {
+      "title": "Can fondaparinux harm the liver?",
+      "name": "fondaparinux",
+      "category": "E"
+    },
+    "fosamprenavir": {
+      "title": "Can fosamprenavir harm the liver?",
+      "name": "fosamprenavir",
+      "category": "D"
+    },
+    "fosaprepitant": {
+      "title": "Can fosaprepitant harm the liver?",
+      "name": "fosaprepitant",
+      "category": "E"
+    },
+    "foscarnet": {
+      "title": "Can foscarnet harm the liver?",
+      "name": "foscarnet",
+      "category": "D"
+    },
+    "fosfomycin": {
+      "title": "Can fosfomycin harm the liver?",
+      "name": "fosfomycin",
+      "category": "D"
+    },
+    "fosinopril": {
+      "title": "Can fosinopril harm the liver?",
+      "name": "fosinopril",
+      "category": "D"
+    },
+    "fosphenytoin": {
+      "title": "Can fosphenytoin harm the liver?",
+      "name": "fosphenytoin",
+      "category": "A"
+    },
+    "fospropofol": {
+      "title": "Can fospropofol harm the liver?",
+      "name": "fospropofol",
+      "category": "D"
+    },
+    "fostamatinib": {
+      "title": "Can fostamatinib harm the liver?",
+      "name": "fostamatinib",
+      "category": "E*"
+    },
+    "fostemsavir": {
+      "title": "Can fostemsavir harm the liver?",
+      "name": "fostemsavir",
+      "category": "E*"
+    },
+    "frovatriptan": {
+      "title": "Can frovatriptan harm the liver?",
+      "name": "frovatriptan",
+      "category": "E"
+    },
+    "fulvestrant": {
+      "title": "Can fulvestrant harm the liver?",
+      "name": "fulvestrant",
+      "category": "E*"
+    },
+    "furosemide": {
+      "title": "Can furosemide harm the liver?",
+      "name": "furosemide",
+      "category": "E"
+    },
+    "gabapentin": {
+      "title": "Can gabapentin harm the liver?",
+      "name": "gabapentin",
+      "category": "C"
+    },
+    "gabapentin-enacarbil": {
+      "title": "Can gabapentin enacarbil harm the liver?",
+      "name": "gabapentin enacarbil",
+      "category": "E*"
+    },
+    "galantamine": {
+      "title": "Can galantamine harm the liver?",
+      "name": "galantamine",
+      "category": "E"
+    },
+    "galsulfase": {
+      "title": "Can galsulfase harm the liver?",
+      "name": "galsulfase",
+      "category": "E"
+    },
+    "ganciclovir": {
+      "title": "Can ganciclovir harm the liver?",
+      "name": "ganciclovir",
+      "category": "E"
+    },
+    "garcinia": {
+      "title": "Can garcinia harm the liver?",
+      "name": "garcinia",
+      "category": "B"
+    },
+    "gefitinib": {
+      "title": "Can gefitinib harm the liver?",
+      "name": "gefitinib",
+      "category": "B"
+    },
+    "gemcitabine": {
+      "title": "Can gemcitabine harm the liver?",
+      "name": "gemcitabine",
+      "category": "C"
+    },
+    "gemfibrozil": {
+      "title": "Can gemfibrozil harm the liver?",
+      "name": "gemfibrozil",
+      "category": "C"
+    },
+    "gemifloxacin": {
+      "title": "Can gemifloxacin harm the liver?",
+      "name": "gemifloxacin",
+      "category": "D"
+    },
+    "gemtuzumab-ozogamicin": {
+      "title": "Can gemtuzumab ozogamicin harm the liver?",
+      "name": "gemtuzumab ozogamicin",
+      "category": "A"
+    },
+    "germander": {
+      "title": "Can germander harm the liver?",
+      "name": "germander",
+      "category": "A"
+    },
+    "gilteritinib": {
+      "title": "Can gilteritinib harm the liver?",
+      "name": "gilteritinib",
+      "category": "E*"
+    },
+    "givosiran": {
+      "title": "Can givosiran harm the liver?",
+      "name": "givosiran",
+      "category": "E*"
+    },
+    "glasdegib": {
+      "title": "Can glasdegib harm the liver?",
+      "name": "glasdegib",
+      "category": "E*"
+    },
+    "glatiramer": {
+      "title": "Can glatiramer harm the liver?",
+      "name": "glatiramer",
+      "category": "B"
+    },
+    "glimepiride": {
+      "title": "Can glimepiride harm the liver?",
+      "name": "glimepiride",
+      "category": "C"
+    },
+    "glipizide": {
+      "title": "Can glipizide harm the liver?",
+      "name": "glipizide",
+      "category": "C"
+    },
+    "glyburide": {
+      "title": "Can glyburide harm the liver?",
+      "name": "glyburide",
+      "category": "B"
+    },
+    "glycopyrrolate": {
+      "title": "Can glycopyrrolate harm the liver?",
+      "name": "glycopyrrolate",
+      "category": "E"
+    },
+    "golimumab": {
+      "title": "Can golimumab harm the liver?",
+      "name": "golimumab",
+      "category": "E*"
+    },
+    "golodirsen": {
+      "title": "Can golodirsen harm the liver?",
+      "name": "golodirsen",
+      "category": "E"
+    },
+    "goserelin": {
+      "title": "Can goserelin harm the liver?",
+      "name": "goserelin",
+      "category": "D"
+    },
+    "granisetron": {
+      "title": "Can granisetron harm the liver?",
+      "name": "granisetron",
+      "category": "E"
+    },
+    "green-tea": {
+      "title": "Can green tea harm the liver?",
+      "name": "green tea",
+      "category": "A"
+    },
+    "griseofulvin": {
+      "title": "Can griseofulvin harm the liver?",
+      "name": "griseofulvin",
+      "category": "C"
+    },
+    "guanfacine": {
+      "title": "Can guanfacine harm the liver?",
+      "name": "guanfacine",
+      "category": "E"
+    },
+    "haloperidol": {
+      "title": "Can haloperidol harm the liver?",
+      "name": "haloperidol",
+      "category": "B"
+    },
+    "halothane": {
+      "title": "Can halothane harm the liver?",
+      "name": "halothane",
+      "category": "A"
+    },
+    "heparin": {
+      "title": "Can heparin harm the liver?",
+      "name": "heparin",
+      "category": "E"
+    },
+    "herbalife": {
+      "title": "Can Herbalife harm the liver?",
+      "name": "Herbalife",
+      "category": "A"
+    },
+    "histrelin": {
+      "title": "Can histrelin harm the liver?",
+      "name": "histrelin",
+      "category": "E*"
+    },
+    "hydralazine": {
+      "title": "Can hydralazine harm the liver?",
+      "name": "hydralazine",
+      "category": "A"
+    },
+    "hydrochlorothiazide": {
+      "title": "Can hydrochlorothiazide harm the liver?",
+      "name": "hydrochlorothiazide",
+      "category": "C"
+    },
+    "hydrocortisone": {
+      "title": "Can hydrocortisone harm the liver?",
+      "name": "hydrocortisone",
+      "category": "E"
+    },
+    "hydromorphone": {
+      "title": "Can hydromorphone harm the liver?",
+      "name": "hydromorphone",
+      "category": "E"
+    },
+    "hydroxychloroquine": {
+      "title": "Can hydroxychloroquine harm the liver?",
+      "name": "hydroxychloroquine",
+      "category": "C"
+    },
+    "hydroxycut": {
+      "title": "Can Hydroxycut harm the liver?",
+      "name": "Hydroxycut",
+      "category": "B"
+    },
+    "hydroxyprogesterone": {
+      "title": "Can hydroxyprogesterone harm the liver?",
+      "name": "hydroxyprogesterone",
+      "category": "A"
+    },
+    "hydroxyurea": {
+      "title": "Can hydroxyurea harm the liver?",
+      "name": "hydroxyurea",
+      "category": "C"
+    },
+    "hydroxyzine": {
+      "title": "Can hydroxyzine harm the liver?",
+      "name": "hydroxyzine",
+      "category": "E"
+    },
+    "ibandronate": {
+      "title": "Can ibandronate harm the liver?",
+      "name": "ibandronate",
+      "category": "D"
+    },
+    "ibrutinib": {
+      "title": "Can ibrutinib harm the liver?",
+      "name": "ibrutinib",
+      "category": "D"
+    },
+    "ibuprofen": {
+      "title": "Can ibuprofen harm the liver?",
+      "name": "ibuprofen",
+      "category": "A"
+    },
+    "icatibant": {
+      "title": "Can icatibant harm the liver?",
+      "name": "icatibant",
+      "category": "E"
+    },
+    "idarubicin": {
+      "title": "Can idarubicin harm the liver?",
+      "name": "idarubicin",
+      "category": "E*"
+    },
+    "idelalisib": {
+      "title": "Can idelalisib harm the liver?",
+      "name": "idelalisib",
+      "category": "D"
+    },
+    "idursulfase": {
+      "title": "Can idursulfase harm the liver?",
+      "name": "idursulfase",
+      "category": "E"
+    },
+    "ifosfamide": {
+      "title": "Can ifosfamide harm the liver?",
+      "name": "ifosfamide",
+      "category": "D"
+    },
+    "iloperidone": {
+      "title": "Can iloperidone harm the liver?",
+      "name": "iloperidone",
+      "category": "E"
+    },
+    "imatinib": {
+      "title": "Can imatinib harm the liver?",
+      "name": "imatinib",
+      "category": "A"
+    },
+    "imiglucerase": {
+      "title": "Can imiglucerase harm the liver?",
+      "name": "imiglucerase",
+      "category": "E"
+    },
+    "imipramine": {
+      "title": "Can imipramine harm the liver?",
+      "name": "imipramine",
+      "category": "B"
+    },
+    "inclisiran": {
+      "title": "Can inclisiran harm the liver?",
+      "name": "inclisiran",
+      "category": "E"
+    },
+    "indapamide": {
+      "title": "Can indapamide harm the liver?",
+      "name": "indapamide",
+      "category": "D"
+    },
+    "indinavir": {
+      "title": "Can indinavir harm the liver?",
+      "name": "indinavir",
+      "category": "C"
+    },
+    "indomethacin": {
+      "title": "Can indomethacin harm the liver?",
+      "name": "indomethacin",
+      "category": "C"
+    },
+    "infigratinib": {
+      "title": "Can infigratinib harm the liver?",
+      "name": "infigratinib",
+      "category": "E*"
+    },
+    "infliximab": {
+      "title": "Can infliximab harm the liver?",
+      "name": "infliximab",
+      "category": "A"
+    },
+    "inotuzumab-ozogamicin": {
+      "title": "Can inotuzumab ozogamicin harm the liver?",
+      "name": "inotuzumab ozogamicin",
+      "category": "A"
+    },
+    "insulin": {
+      "title": "Can insulin harm the liver?",
+      "name": "insulin",
+      "category": "A[HD]"
+    },
+    "interferon-alfa": {
+      "title": "Can interferon alfa harm the liver?",
+      "name": "interferon alfa",
+      "category": "A"
+    },
+    "interferon-beta": {
+      "title": "Can interferon beta harm the liver?",
+      "name": "interferon beta",
+      "category": "A"
+    },
+    "ipilimumab": {
+      "title": "Can ipilimumab harm the liver?",
+      "name": "ipilimumab",
+      "category": "A"
+    },
+    "irbesartan": {
+      "title": "Can irbesartan harm the liver?",
+      "name": "irbesartan",
+      "category": "C"
+    },
+    "irinotecan": {
+      "title": "Can irinotecan harm the liver?",
+      "name": "irinotecan",
+      "category": "B"
+    },
+    "iron": {
+      "title": "Can iron harm the liver?",
+      "name": "iron",
+      "category": "A[HD]"
+    },
+    "isavuconazonium": {
+      "title": "Can isavuconazonium harm the liver?",
+      "name": "isavuconazonium",
+      "category": "E*"
+    },
+    "isocarboxazid": {
+      "title": "Can isocarboxazid harm the liver?",
+      "name": "isocarboxazid",
+      "category": "E*"
+    },
+    "isoflurane": {
+      "title": "Can isoflurane harm the liver?",
+      "name": "isoflurane",
+      "category": "B"
+    },
+    "isoniazid": {
+      "title": "Can isoniazid harm the liver?",
+      "name": "isoniazid",
+      "category": "A"
+    },
+    "isosorbide-dinitrate": {
+      "title": "Can isosorbide dinitrate harm the liver?",
+      "name": "isosorbide dinitrate",
+      "category": "E"
+    },
+    "isosorbide-mononitrate": {
+      "title": "Can isosorbide mononitrate harm the liver?",
+      "name": "isosorbide mononitrate",
+      "category": "E"
+    },
+    "isotretinoin": {
+      "title": "Can isotretinoin harm the liver?",
+      "name": "isotretinoin",
+      "category": "D"
+    },
+    "isradipine": {
+      "title": "Can isradipine harm the liver?",
+      "name": "isradipine",
+      "category": "E"
+    },
+    "istradefylline": {
+      "title": "Can istradefylline harm the liver?",
+      "name": "istradefylline",
+      "category": "E"
+    },
+    "itraconazole": {
+      "title": "Can itraconazole harm the liver?",
+      "name": "itraconazole",
+      "category": "B"
+    },
+    "ivabradine": {
+      "title": "Can ivabradine harm the liver?",
+      "name": "ivabradine",
+      "category": "E"
+    },
+    "ivacaftor": {
+      "title": "Can ivacaftor harm the liver?",
+      "name": "ivacaftor",
+      "category": "B"
+    },
+    "ivermectin": {
+      "title": "Can ivermectin harm the liver?",
+      "name": "ivermectin",
+      "category": "D"
+    },
+    "ivosidenib": {
+      "title": "Can ivosidenib harm the liver?",
+      "name": "ivosidenib",
+      "category": "E*"
+    },
+    "ixabepilone": {
+      "title": "Can ixabepilone harm the liver?",
+      "name": "ixabepilone",
+      "category": "E*"
+    },
+    "ixazomib": {
+      "title": "Can ixazomib harm the liver?",
+      "name": "ixazomib",
+      "category": "E*"
+    },
+    "kava": {
+      "title": "Can kava harm the liver?",
+      "name": "kava",
+      "category": "A"
+    },
+    "ketamine": {
+      "title": "Can ketamine harm the liver?",
+      "name": "ketamine",
+      "category": "B"
+    },
+    "ketoconazole": {
+      "title": "Can ketoconazole harm the liver?",
+      "name": "ketoconazole",
+      "category": "A"
+    },
+    "ketoprofen": {
+      "title": "Can ketoprofen harm the liver?",
+      "name": "ketoprofen",
+      "category": "C"
+    },
+    "ketorolac": {
+      "title": "Can ketorolac harm the liver?",
+      "name": "ketorolac",
+      "category": "D"
+    },
+    "khat": {
+      "title": "Can khat harm the liver?",
+      "name": "khat",
+      "category": "B"
+    },
+    "kratom": {
+      "title": "Can kratom harm the liver?",
+      "name": "kratom",
+      "category": "B"
+    },
+    "l-glutamine": {
+      "title": "Can l-glutamine harm the liver?",
+      "name": "l-glutamine",
+      "category": "E"
+    },
+    "labetalol": {
+      "title": "Can labetalol harm the liver?",
+      "name": "labetalol",
+      "category": "C"
+    },
+    "lacosamide": {
+      "title": "Can lacosamide harm the liver?",
+      "name": "lacosamide",
+      "category": "D"
+    },
+    "lamivudine": {
+      "title": "Can lamivudine harm the liver?",
+      "name": "lamivudine",
+      "category": "E"
+    },
+    "lamotrigine": {
+      "title": "Can lamotrigine harm the liver?",
+      "name": "lamotrigine",
+      "category": "A"
+    },
+    "lanreotide": {
+      "title": "Can lanreotide harm the liver?",
+      "name": "lanreotide",
+      "category": "E*"
+    },
+    "lansoprazole": {
+      "title": "Can lansoprazole harm the liver?",
+      "name": "lansoprazole",
+      "category": "C"
+    },
+    "lapatinib": {
+      "title": "Can lapatinib harm the liver?",
+      "name": "lapatinib",
+      "category": "B"
+    },
+    "laronidase": {
+      "title": "Can laronidase harm the liver?",
+      "name": "laronidase",
+      "category": "E"
+    },
+    "larotrectinib": {
+      "title": "Can larotrectinib harm the liver?",
+      "name": "larotrectinib",
+      "category": "E*"
+    },
+    "lasmiditan": {
+      "title": "Can lasmiditan harm the liver?",
+      "name": "lasmiditan",
+      "category": "E"
+    },
+    "ledipasvir": {
+      "title": "Can ledipasvir harm the liver?",
+      "name": "ledipasvir",
+      "category": "A"
+    },
+    "lefamulin": {
+      "title": "Can lefamulin harm the liver?",
+      "name": "lefamulin",
+      "category": "E"
+    },
+    "leflunomide": {
+      "title": "Can leflunomide harm the liver?",
+      "name": "leflunomide",
+      "category": "B"
+    },
+    "lemborexant": {
+      "title": "Can lemborexant harm the liver?",
+      "name": "lemborexant",
+      "category": "E"
+    },
+    "lenalidomide": {
+      "title": "Can lenalidomide harm the liver?",
+      "name": "lenalidomide",
+      "category": "C"
+    },
+    "lenvatinib": {
+      "title": "Can lenvatinib harm the liver?",
+      "name": "lenvatinib",
+      "category": "D"
+    },
+    "letermovir": {
+      "title": "Can letermovir harm the liver?",
+      "name": "letermovir",
+      "category": "E"
+    },
+    "letrozole": {
+      "title": "Can letrozole harm the liver?",
+      "name": "letrozole",
+      "category": "D"
+    },
+    "leucovorin": {
+      "title": "Can leucovorin harm the liver?",
+      "name": "leucovorin",
+      "category": "E"
+    },
+    "leuprolide": {
+      "title": "Can leuprolide harm the liver?",
+      "name": "leuprolide",
+      "category": "E"
+    },
+    "levetiracetam": {
+      "title": "Can levetiracetam harm the liver?",
+      "name": "levetiracetam",
+      "category": "C"
+    },
+    "levofloxacin": {
+      "title": "Can levofloxacin harm the liver?",
+      "name": "levofloxacin",
+      "category": "A"
+    },
+    "levonorgestrel": {
+      "title": "Can levonorgestrel harm the liver?",
+      "name": "levonorgestrel",
+      "category": "E"
+    },
+    "levorphanol": {
+      "title": "Can levorphanol harm the liver?",
+      "name": "levorphanol",
+      "category": "E"
+    },
+    "levothyroxine": {
+      "title": "Can levothyroxine harm the liver?",
+      "name": "levothyroxine",
+      "category": "E"
+    },
+    "lidocaine": {
+      "title": "Can lidocaine harm the liver?",
+      "name": "lidocaine",
+      "category": "E"
+    },
+    "ligandrol": {
+      "title": "Can ligandrol harm the liver?",
+      "name": "ligandrol",
+      "category": "B"
+    },
+    "linaclotide": {
+      "title": "Can linaclotide harm the liver?",
+      "name": "linaclotide",
+      "category": "E"
+    },
+    "linagliptin": {
+      "title": "Can linagliptin harm the liver?",
+      "name": "linagliptin",
+      "category": "D"
+    },
+    "linezolid": {
+      "title": "Can linezolid harm the liver?",
+      "name": "linezolid",
+      "category": "A"
+    },
+    "liothyronine": {
+      "title": "Can liothyronine harm the liver?",
+      "name": "liothyronine",
+      "category": "E"
+    },
+    "liraglutide": {
+      "title": "Can liraglutide harm the liver?",
+      "name": "liraglutide",
+      "category": "E"
+    },
+    "lisdexamfetamine": {
+      "title": "Can lisdexamfetamine harm the liver?",
+      "name": "lisdexamfetamine",
+      "category": "A[HD]"
+    },
+    "lisinopril": {
+      "title": "Can lisinopril harm the liver?",
+      "name": "lisinopril",
+      "category": "B"
+    },
+    "lomitapide": {
+      "title": "Can lomitapide harm the liver?",
+      "name": "lomitapide",
+      "category": "C"
+    },
+    "lomustine": {
+      "title": "Can lomustine harm the liver?",
+      "name": "lomustine",
+      "category": "D"
+    },
+    "lonafarnib": {
+      "title": "Can lonafarnib harm the liver?",
+      "name": "lonafarnib",
+      "category": "E*"
+    },
+    "loperamide": {
+      "title": "Can loperamide harm the liver?",
+      "name": "loperamide",
+      "category": "E"
+    },
+    "loratadine": {
+      "title": "Can loratadine harm the liver?",
+      "name": "loratadine",
+      "category": "E*"
+    },
+    "lorazepam": {
+      "title": "Can lorazepam harm the liver?",
+      "name": "lorazepam",
+      "category": "D"
+    },
+    "lorlatinib": {
+      "title": "Can lorlatinib harm the liver?",
+      "name": "lorlatinib",
+      "category": "E*"
+    },
+    "losartan": {
+      "title": "Can losartan harm the liver?",
+      "name": "losartan",
+      "category": "C"
+    },
+    "lovastatin": {
+      "title": "Can lovastatin harm the liver?",
+      "name": "lovastatin",
+      "category": "B"
+    },
+    "loxapine": {
+      "title": "Can loxapine harm the liver?",
+      "name": "loxapine",
+      "category": "D"
+    },
+    "lubiprostone": {
+      "title": "Can lubiprostone harm the liver?",
+      "name": "lubiprostone",
+      "category": "E"
+    },
+    "lumasiran": {
+      "title": "Can lumasiran harm the liver?",
+      "name": "lumasiran",
+      "category": "E"
+    },
+    "lumateperone": {
+      "title": "Can lumateperone harm the liver?",
+      "name": "lumateperone",
+      "category": "E"
+    },
+    "lurasidone": {
+      "title": "Can lurasidone harm the liver?",
+      "name": "lurasidone",
+      "category": "E"
+    },
+    "lurbinectedin": {
+      "title": "Can lurbinectedin harm the liver?",
+      "name": "lurbinectedin",
+      "category": "D"
+    },
+    "lusutrombopag": {
+      "title": "Can lusutrombopag harm the liver?",
+      "name": "lusutrombopag",
+      "category": "E*"
+    },
+    "macitentan": {
+      "title": "Can macitentan harm the liver?",
+      "name": "macitentan",
+      "category": "E*"
+    },
+    "maralixibat": {
+      "title": "Can maralixibat harm the liver?",
+      "name": "maralixibat",
+      "category": "E*"
+    },
+    "maraviroc": {
+      "title": "Can maraviroc harm the liver?",
+      "name": "maraviroc",
+      "category": "D"
+    },
+    "maribavir": {
+      "title": "Can maribavir harm the liver?",
+      "name": "maribavir",
+      "category": "E"
+    },
+    "mebendazole": {
+      "title": "Can mebendazole harm the liver?",
+      "name": "mebendazole",
+      "category": "D"
+    },
+    "mechlorethamine": {
+      "title": "Can mechlorethamine harm the liver?",
+      "name": "mechlorethamine",
+      "category": "E"
+    },
+    "meclizine": {
+      "title": "Can meclizine harm the liver?",
+      "name": "meclizine",
+      "category": "E"
+    },
+    "medroxyprogesterone": {
+      "title": "Can medroxyprogesterone harm the liver?",
+      "name": "medroxyprogesterone",
+      "category": "A"
+    },
+    "mefenamic-acid": {
+      "title": "Can mefenamic acid harm the liver?",
+      "name": "mefenamic acid",
+      "category": "D"
+    },
+    "mefloquine": {
+      "title": "Can mefloquine harm the liver?",
+      "name": "mefloquine",
+      "category": "D"
+    },
+    "megestrol": {
+      "title": "Can megestrol harm the liver?",
+      "name": "megestrol",
+      "category": "A"
+    },
+    "meloxicam": {
+      "title": "Can meloxicam harm the liver?",
+      "name": "meloxicam",
+      "category": "B"
+    },
+    "melphalan": {
+      "title": "Can melphalan harm the liver?",
+      "name": "melphalan",
+      "category": "B[HD]"
+    },
+    "memantine": {
+      "title": "Can memantine harm the liver?",
+      "name": "memantine",
+      "category": "D"
+    },
+    "mepenzolate": {
+      "title": "Can mepenzolate harm the liver?",
+      "name": "mepenzolate",
+      "category": "E"
+    },
+    "meperidine": {
+      "title": "Can meperidine harm the liver?",
+      "name": "meperidine",
+      "category": "E"
+    },
+    "mepivacaine": {
+      "title": "Can mepivacaine harm the liver?",
+      "name": "mepivacaine",
+      "category": "E"
+    },
+    "meprobamate": {
+      "title": "Can meprobamate harm the liver?",
+      "name": "meprobamate",
+      "category": "E*"
+    },
+    "mercaptopurine": {
+      "title": "Can mercaptopurine harm the liver?",
+      "name": "mercaptopurine",
+      "category": "A"
+    },
+    "meropenem": {
+      "title": "Can meropenem harm the liver?",
+      "name": "meropenem",
+      "category": "D"
+    },
+    "mesalamine": {
+      "title": "Can mesalamine harm the liver?",
+      "name": "mesalamine",
+      "category": "C"
+    },
+    "mestranol": {
+      "title": "Can mestranol harm the liver?",
+      "name": "mestranol",
+      "category": "A"
+    },
+    "metamizole": {
+      "title": "Can metamizole harm the liver?",
+      "name": "metamizole",
+      "category": "A"
+    },
+    "metaproterenol": {
+      "title": "Can metaproterenol harm the liver?",
+      "name": "metaproterenol",
+      "category": "E"
+    },
+    "metaxalone": {
+      "title": "Can metaxalone harm the liver?",
+      "name": "metaxalone",
+      "category": "E"
+    },
+    "metformin": {
+      "title": "Can metformin harm the liver?",
+      "name": "metformin",
+      "category": "B"
+    },
+    "methadone": {
+      "title": "Can methadone harm the liver?",
+      "name": "methadone",
+      "category": "E"
+    },
+    "methamphetamine": {
+      "title": "Can methamphetamine harm the liver?",
+      "name": "methamphetamine",
+      "category": "A[HD]"
+    },
+    "methandienone": {
+      "title": "Can methandienone harm the liver?",
+      "name": "methandienone",
+      "category": "A"
+    },
+    "methazolamide": {
+      "title": "Can methazolamide harm the liver?",
+      "name": "methazolamide",
+      "category": "D"
+    },
+    "methenamine": {
+      "title": "Can methenamine harm the liver?",
+      "name": "methenamine",
+      "category": "E"
+    },
+    "methenolone": {
+      "title": "Can methenolone harm the liver?",
+      "name": "methenolone",
+      "category": "A"
+    },
+    "methimazole": {
+      "title": "Can methimazole harm the liver?",
+      "name": "methimazole",
+      "category": "A"
+    },
+    "methocarbamol": {
+      "title": "Can methocarbamol harm the liver?",
+      "name": "methocarbamol",
+      "category": "E"
+    },
+    "methotrexate": {
+      "title": "Can methotrexate harm the liver?",
+      "name": "methotrexate",
+      "category": "A"
+    },
+    "methoxsalen": {
+      "title": "Can methoxsalen harm the liver?",
+      "name": "methoxsalen",
+      "category": "C"
+    },
+    "methscopolamine": {
+      "title": "Can methscopolamine harm the liver?",
+      "name": "methscopolamine",
+      "category": "E"
+    },
+    "methsuximide": {
+      "title": "Can methsuximide harm the liver?",
+      "name": "methsuximide",
+      "category": "E*"
+    },
+    "methyclothiazide": {
+      "title": "Can methyclothiazide harm the liver?",
+      "name": "methyclothiazide",
+      "category": "E"
+    },
+    "methyldopa": {
+      "title": "Can methyldopa harm the liver?",
+      "name": "methyldopa",
+      "category": "A"
+    },
+    "methylphenidate": {
+      "title": "Can methylphenidate harm the liver?",
+      "name": "methylphenidate",
+      "category": "C[HD]"
+    },
+    "methylprednisolone": {
+      "title": "Can methylprednisolone harm the liver?",
+      "name": "methylprednisolone",
+      "category": "A[HD]"
+    },
+    "methyltestosterone": {
+      "title": "Can methyltestosterone harm the liver?",
+      "name": "methyltestosterone",
+      "category": "A"
+    },
+    "metoclopramide": {
+      "title": "Can metoclopramide harm the liver?",
+      "name": "metoclopramide",
+      "category": "C"
+    },
+    "metolazone": {
+      "title": "Can metolazone harm the liver?",
+      "name": "metolazone",
+      "category": "E"
+    },
+    "metronidazole": {
+      "title": "Can metronidazole harm the liver?",
+      "name": "metronidazole",
+      "category": "C"
+    },
+    "mexiletine": {
+      "title": "Can mexiletine harm the liver?",
+      "name": "mexiletine",
+      "category": "C"
+    },
+    "micafungin": {
+      "title": "Can micafungin harm the liver?",
+      "name": "micafungin",
+      "category": "D"
+    },
+    "midazolam": {
+      "title": "Can midazolam harm the liver?",
+      "name": "midazolam",
+      "category": "E"
+    },
+    "midostaurin": {
+      "title": "Can midostaurin harm the liver?",
+      "name": "midostaurin",
+      "category": "E*"
+    },
+    "mifepristone": {
+      "title": "Can mifepristone harm the liver?",
+      "name": "mifepristone",
+      "category": "D"
+    },
+    "migalastat": {
+      "title": "Can migalastat harm the liver?",
+      "name": "migalastat",
+      "category": "E"
+    },
+    "miglitol": {
+      "title": "Can miglitol harm the liver?",
+      "name": "miglitol",
+      "category": "E"
+    },
+    "miglustat": {
+      "title": "Can miglustat harm the liver?",
+      "name": "miglustat",
+      "category": "E"
+    },
+    "milnacipran": {
+      "title": "Can milnacipran harm the liver?",
+      "name": "milnacipran",
+      "category": "D"
+    },
+    "miltefosine": {
+      "title": "Can miltefosine harm the liver?",
+      "name": "miltefosine",
+      "category": "E"
+    },
+    "minocycline": {
+      "title": "Can minocycline harm the liver?",
+      "name": "minocycline",
+      "category": "A"
+    },
+    "minoxidil": {
+      "title": "Can minoxidil harm the liver?",
+      "name": "minoxidil",
+      "category": "E"
+    },
+    "mirabegron": {
+      "title": "Can mirabegron harm the liver?",
+      "name": "mirabegron",
+      "category": "E*"
+    },
+    "mirtazapine": {
+      "title": "Can mirtazapine harm the liver?",
+      "name": "mirtazapine",
+      "category": "C"
+    },
+    "misoprostol": {
+      "title": "Can misoprostol harm the liver?",
+      "name": "misoprostol",
+      "category": "E"
+    },
+    "mitomycin": {
+      "title": "Can mitomycin harm the liver?",
+      "name": "mitomycin",
+      "category": "B[HD]"
+    },
+    "mitotane": {
+      "title": "Can mitotane harm the liver?",
+      "name": "mitotane",
+      "category": "E*"
+    },
+    "mitoxantrone": {
+      "title": "Can mitoxantrone harm the liver?",
+      "name": "mitoxantrone",
+      "category": "D"
+    },
+    "mobocertinib": {
+      "title": "Can mobocertinib harm the liver?",
+      "name": "mobocertinib",
+      "category": "E"
+    },
+    "modafinil": {
+      "title": "Can modafinil harm the liver?",
+      "name": "modafinil",
+      "category": "E"
+    },
+    "moexipril": {
+      "title": "Can moexipril harm the liver?",
+      "name": "moexipril",
+      "category": "E*"
+    },
+    "monomethyl": {
+      "title": "Can monomethyl fumarate harm the liver?",
+      "name": "monomethyl fumarate",
+      "category": "E*"
+    },
+    "montelukast": {
+      "title": "Can montelukast harm the liver?",
+      "name": "montelukast",
+      "category": "B"
+    },
+    "morphine": {
+      "title": "Can morphine harm the liver?",
+      "name": "morphine",
+      "category": "E"
+    },
+    "moxifloxacin": {
+      "title": "Can moxifloxacin harm the liver?",
+      "name": "moxifloxacin",
+      "category": "B"
+    },
+    "mycophenolate": {
+      "title": "Can mycophenolate harm the liver?",
+      "name": "mycophenolate",
+      "category": "D"
+    },
+    "nabilone": {
+      "title": "Can nabilone harm the liver?",
+      "name": "nabilone",
+      "category": "E"
+    },
+    "nabumetone": {
+      "title": "Can nabumetone harm the liver?",
+      "name": "nabumetone",
+      "category": "E*"
+    },
+    "nadolol": {
+      "title": "Can nadolol harm the liver?",
+      "name": "nadolol",
+      "category": "E"
+    },
+    "nafcillin": {
+      "title": "Can nafcillin harm the liver?",
+      "name": "nafcillin",
+      "category": "C"
+    },
+    "naldemedine": {
+      "title": "Can naldemedine harm the liver?",
+      "name": "naldemedine",
+      "category": "E"
+    },
+    "nalmefene": {
+      "title": "Can nalmefene harm the liver?",
+      "name": "nalmefene",
+      "category": "E"
+    },
+    "naloxegol": {
+      "title": "Can naloxegol harm the liver?",
+      "name": "naloxegol",
+      "category": "E"
+    },
+    "naloxone": {
+      "title": "Can naloxone harm the liver?",
+      "name": "naloxone",
+      "category": "E"
+    },
+    "naltrexone": {
+      "title": "Can naltrexone harm the liver?",
+      "name": "naltrexone",
+      "category": "E*"
+    },
+    "nandrolone": {
+      "title": "Can nandrolone harm the liver?",
+      "name": "nandrolone",
+      "category": "A"
+    },
+    "naproxen": {
+      "title": "Can naproxen harm the liver?",
+      "name": "naproxen",
+      "category": "B"
+    },
+    "naratriptan": {
+      "title": "Can naratriptan harm the liver?",
+      "name": "naratriptan",
+      "category": "E"
+    },
+    "natalizumab": {
+      "title": "Can natalizumab harm the liver?",
+      "name": "natalizumab",
+      "category": "B"
+    },
+    "nateglinide": {
+      "title": "Can nateglinide harm the liver?",
+      "name": "nateglinide",
+      "category": "E*"
+    },
+    "nebivolol": {
+      "title": "Can nebivolol harm the liver?",
+      "name": "nebivolol",
+      "category": "E*"
+    },
+    "nefazodone": {
+      "title": "Can nefazodone harm the liver?",
+      "name": "nefazodone",
+      "category": "A"
+    },
+    "nelarabine": {
+      "title": "Can nelarabine harm the liver?",
+      "name": "nelarabine",
+      "category": "E*"
+    },
+    "nelfinavir": {
+      "title": "Can nelfinavir harm the liver?",
+      "name": "nelfinavir",
+      "category": "D"
+    },
+    "neomycin": {
+      "title": "Can neomycin harm the liver?",
+      "name": "neomycin",
+      "category": "E"
+    },
+    "neratinib": {
+      "title": "Can neratinib harm the liver?",
+      "name": "neratinib",
+      "category": "E*"
+    },
+    "nevirapine": {
+      "title": "Can nevirapine harm the liver?",
+      "name": "nevirapine",
+      "category": "A"
+    },
+    "niacin": {
+      "title": "Can niacin harm the liver?",
+      "name": "niacin",
+      "category": "A[HD]"
+    },
+    "nicardipine": {
+      "title": "Can nicardipine harm the liver?",
+      "name": "nicardipine",
+      "category": "E"
+    },
+    "nifedipine": {
+      "title": "Can nifedipine harm the liver?",
+      "name": "nifedipine",
+      "category": "B"
+    },
+    "nifurtimox": {
+      "title": "Can nifurtimox harm the liver?",
+      "name": "nifurtimox",
+      "category": "E"
+    },
+    "nilotinib": {
+      "title": "Can nilotinib harm the liver?",
+      "name": "nilotinib",
+      "category": "D"
+    },
+    "nilutamide": {
+      "title": "Can nilutamide harm the liver?",
+      "name": "nilutamide",
+      "category": "C"
+    },
+    "nimesulide": {
+      "title": "Can nimesulide harm the liver?",
+      "name": "nimesulide",
+      "category": "A"
+    },
+    "nimodipine": {
+      "title": "Can nimodipine harm the liver?",
+      "name": "nimodipine",
+      "category": "E"
+    },
+    "nintedanib": {
+      "title": "Can nintedanib harm the liver?",
+      "name": "nintedanib",
+      "category": "C"
+    },
+    "niraparib": {
+      "title": "Can niraparib harm the liver?",
+      "name": "niraparib",
+      "category": "E*"
+    },
+    "nisoldipine": {
+      "title": "Can nisoldipine harm the liver?",
+      "name": "nisoldipine",
+      "category": "E"
+    },
+    "nitazoxanide": {
+      "title": "Can nitazoxanide harm the liver?",
+      "name": "nitazoxanide",
+      "category": "E"
+    },
+    "nitisinone": {
+      "title": "Can nitisinone harm the liver?",
+      "name": "nitisinone",
+      "category": "E"
+    },
+    "nitrofurantoin": {
+      "title": "Can nitrofurantoin harm the liver?",
+      "name": "nitrofurantoin",
+      "category": "A"
+    },
+    "nitroglycerin": {
+      "title": "Can nitroglycerin harm the liver?",
+      "name": "nitroglycerin",
+      "category": "E"
+    },
+    "nivolumab": {
+      "title": "Can nivolumab harm the liver?",
+      "name": "nivolumab",
+      "category": "A"
+    },
+    "nizatidine": {
+      "title": "Can nizatidine harm the liver?",
+      "name": "nizatidine",
+      "category": "D"
+    },
+    "norelgestromin": {
+      "title": "Can norelgestromin harm the liver?",
+      "name": "norelgestromin",
+      "category": "A"
+    },
+    "norethisterone": {
+      "title": "Can norethisterone harm the liver?",
+      "name": "norethisterone",
+      "category": "A"
+    },
+    "norfloxacin": {
+      "title": "Can norfloxacin harm the liver?",
+      "name": "norfloxacin",
+      "category": "C"
+    },
+    "norgestimate": {
+      "title": "Can norgestimate harm the liver?",
+      "name": "norgestimate",
+      "category": "A"
+    },
+    "norgestrel": {
+      "title": "Can norgestrel harm the liver?",
+      "name": "norgestrel",
+      "category": "A"
+    },
+    "nortriptyline": {
+      "title": "Can nortriptyline harm the liver?",
+      "name": "nortriptyline",
+      "category": "C"
+    },
+    "nystatin": {
+      "title": "Can nystatin harm the liver?",
+      "name": "nystatin",
+      "category": "E"
+    },
+    "obeticholic-acid": {
+      "title": "Can obeticholic acid harm the liver?",
+      "name": "obeticholic acid",
+      "category": "B"
+    },
+    "ocrelizumab": {
+      "title": "Can ocrelizumab harm the liver?",
+      "name": "ocrelizumab",
+      "category": "B"
+    },
+    "octreotide": {
+      "title": "Can octreotide harm the liver?",
+      "name": "octreotide",
+      "category": "C"
+    },
+    "odevixibat": {
+      "title": "Can odevixibat harm the liver?",
+      "name": "odevixibat",
+      "category": "E*"
+    },
+    "ofatumumab": {
+      "title": "Can ofatumumab harm the liver?",
+      "name": "ofatumumab",
+      "category": "E*"
+    },
+    "ofloxacin": {
+      "title": "Can ofloxacin harm the liver?",
+      "name": "ofloxacin",
+      "category": "A"
+    },
+    "olanzapine": {
+      "title": "Can olanzapine harm the liver?",
+      "name": "olanzapine",
+      "category": "A"
+    },
+    "olaparib": {
+      "title": "Can olaparib harm the liver?",
+      "name": "olaparib",
+      "category": "E"
+    },
+    "oliceridine": {
+      "title": "Can oliceridine harm the liver?",
+      "name": "oliceridine",
+      "category": "E"
+    },
+    "olmesartan": {
+      "title": "Can olmesartan harm the liver?",
+      "name": "olmesartan",
+      "category": "D"
+    },
+    "olsalazine": {
+      "title": "Can olsalazine harm the liver?",
+      "name": "olsalazine",
+      "category": "C"
+    },
+    "omadacycline": {
+      "title": "Can omadacycline harm the liver?",
+      "name": "omadacycline",
+      "category": "E*"
+    },
+    "omalizumab": {
+      "title": "Can omalizumab harm the liver?",
+      "name": "omalizumab",
+      "category": "E"
+    },
+    "ombitasvir": {
+      "title": "Can ombitasvir harm the liver?",
+      "name": "ombitasvir",
+      "category": "B"
+    },
+    "omeprazole": {
+      "title": "Can omeprazole harm the liver?",
+      "name": "omeprazole",
+      "category": "B"
+    },
+    "ondansetron": {
+      "title": "Can ondansetron harm the liver?",
+      "name": "ondansetron",
+      "category": "D"
+    },
+    "opicapone": {
+      "title": "Can opicapone harm the liver?",
+      "name": "opicapone",
+      "category": "E"
+    },
+    "oprelvekin": {
+      "title": "Can oprelvekin harm the liver?",
+      "name": "oprelvekin",
+      "category": "E"
+    },
+    "oritavancin": {
+      "title": "Can oritavancin harm the liver?",
+      "name": "oritavancin",
+      "category": "E"
+    },
+    "orlistat": {
+      "title": "Can orlistat harm the liver?",
+      "name": "orlistat",
+      "category": "C"
+    },
+    "orphenadrine": {
+      "title": "Can orphenadrine harm the liver?",
+      "name": "orphenadrine",
+      "category": "E"
+    },
+    "oseltamivir": {
+      "title": "Can oseltamivir harm the liver?",
+      "name": "oseltamivir",
+      "category": "D"
+    },
+    "osilodrostat": {
+      "title": "Can osilodrostat harm the liver?",
+      "name": "osilodrostat",
+      "category": "E"
+    },
+    "osimertinib": {
+      "title": "Can osimertinib harm the liver?",
+      "name": "osimertinib",
+      "category": "E*"
+    },
+    "ospemifene": {
+      "title": "Can ospemifene harm the liver?",
+      "name": "ospemifene",
+      "category": "E"
+    },
+    "oxacillin": {
+      "title": "Can oxacillin harm the liver?",
+      "name": "oxacillin",
+      "category": "B"
+    },
+    "oxaliplatin": {
+      "title": "Can oxaliplatin harm the liver?",
+      "name": "oxaliplatin",
+      "category": "A"
+    },
+    "oxandrolone": {
+      "title": "Can oxandrolone harm the liver?",
+      "name": "oxandrolone",
+      "category": "A"
+    },
+    "oxaprozin": {
+      "title": "Can oxaprozin harm the liver?",
+      "name": "oxaprozin",
+      "category": "C"
+    },
+    "oxazepam": {
+      "title": "Can oxazepam harm the liver?",
+      "name": "oxazepam",
+      "category": "E"
+    },
+    "oxcarbazepine": {
+      "title": "Can oxcarbazepine harm the liver?",
+      "name": "oxcarbazepine",
+      "category": "C"
+    },
+    "oxybutynin": {
+      "title": "Can oxybutynin harm the liver?",
+      "name": "oxybutynin",
+      "category": "E"
+    },
+    "oxycodone": {
+      "title": "Can oxycodone harm the liver?",
+      "name": "oxycodone",
+      "category": "E"
+    },
+    "oxyelite-pro": {
+      "title": "Can OxyElite Pro harm the liver?",
+      "name": "OxyElite Pro",
+      "category": "A"
+    },
+    "oxymetholone": {
+      "title": "Can oxymetholone harm the liver?",
+      "name": "oxymetholone",
+      "category": "A"
+    },
+    "oxymorphone": {
+      "title": "Can oxymorphone harm the liver?",
+      "name": "oxymorphone",
+      "category": "E"
+    },
+    "oxytetracycline": {
+      "title": "Can oxytetracycline harm the liver?",
+      "name": "oxytetracycline",
+      "category": "E*"
+    },
+    "ozanimod": {
+      "title": "Can ozanimod harm the liver?",
+      "name": "ozanimod",
+      "category": "E*"
+    },
+    "paclitaxel": {
+      "title": "Can paclitaxel harm the liver?",
+      "name": "paclitaxel",
+      "category": "D"
+    },
+    "palbociclib": {
+      "title": "Can palbociclib harm the liver?",
+      "name": "palbociclib",
+      "category": "C"
+    },
+    "paliperidone": {
+      "title": "Can paliperidone harm the liver?",
+      "name": "paliperidone",
+      "category": "E"
+    },
+    "palonosetron": {
+      "title": "Can palonosetron harm the liver?",
+      "name": "palonosetron",
+      "category": "E"
+    },
+    "pamidronate": {
+      "title": "Can pamidronate harm the liver?",
+      "name": "pamidronate",
+      "category": "E*"
+    },
+    "panitumumab": {
+      "title": "Can panitumumab harm the liver?",
+      "name": "panitumumab",
+      "category": "E"
+    },
+    "panobinostat": {
+      "title": "Can panobinostat harm the liver?",
+      "name": "panobinostat",
+      "category": "E"
+    },
+    "pantoprazole": {
+      "title": "Can pantoprazole harm the liver?",
+      "name": "pantoprazole",
+      "category": "C"
+    },
+    "paritaprevir": {
+      "title": "Can paritaprevir harm the liver?",
+      "name": "paritaprevir",
+      "category": "B"
+    },
+    "paroxetine": {
+      "title": "Can paroxetine harm the liver?",
+      "name": "paroxetine",
+      "category": "B"
+    },
+    "patisiran": {
+      "title": "Can patisiran harm the liver?",
+      "name": "patisiran",
+      "category": "E"
+    },
+    "pazopanib": {
+      "title": "Can pazopanib harm the liver?",
+      "name": "pazopanib",
+      "category": "C"
+    },
+    "pegaspargase": {
+      "title": "Can pegaspargase harm the liver?",
+      "name": "pegaspargase",
+      "category": "A"
+    },
+    "pegcetacoplan": {
+      "title": "Can pegcetacoplan harm the liver?",
+      "name": "pegcetacoplan",
+      "category": "E"
+    },
+    "pegfilgrastim": {
+      "title": "Can pegfilgrastim harm the liver?",
+      "name": "pegfilgrastim",
+      "category": "E"
+    },
+    "pembrolizumab": {
+      "title": "Can pembrolizumab harm the liver?",
+      "name": "pembrolizumab",
+      "category": "A"
+    },
+    "pemetrexed": {
+      "title": "Can pemetrexed harm the liver?",
+      "name": "pemetrexed",
+      "category": "E*"
+    },
+    "pemigatinib": {
+      "title": "Can pemigatinib harm the liver?",
+      "name": "pemigatinib",
+      "category": "E*"
+    },
+    "penbutolol": {
+      "title": "Can penbutolol harm the liver?",
+      "name": "penbutolol",
+      "category": "E"
+    },
+    "penicillamine": {
+      "title": "Can penicillamine harm the liver?",
+      "name": "penicillamine",
+      "category": "A"
+    },
+    "pennyroyal": {
+      "title": "Can pennyroyal harm the liver?",
+      "name": "pennyroyal",
+      "category": "B"
+    },
+    "pentamidine": {
+      "title": "Can pentamidine harm the liver?",
+      "name": "pentamidine",
+      "category": "D"
+    },
+    "pentazocine": {
+      "title": "Can pentazocine harm the liver?",
+      "name": "pentazocine",
+      "category": "E"
+    },
+    "pentobarbital": {
+      "title": "Can pentobarbital harm the liver?",
+      "name": "pentobarbital",
+      "category": "E"
+    },
+    "pentostatin": {
+      "title": "Can pentostatin harm the liver?",
+      "name": "pentostatin",
+      "category": "D"
+    },
+    "pentoxifylline": {
+      "title": "Can pentoxifylline harm the liver?",
+      "name": "pentoxifylline",
+      "category": "D"
+    },
+    "peramivir": {
+      "title": "Can peramivir harm the liver?",
+      "name": "peramivir",
+      "category": "E"
+    },
+    "perampanel": {
+      "title": "Can perampanel harm the liver?",
+      "name": "perampanel",
+      "category": "E"
+    },
+    "pergolide": {
+      "title": "Can pergolide harm the liver?",
+      "name": "pergolide",
+      "category": "E*"
+    },
+    "perphenazine": {
+      "title": "Can perphenazine harm the liver?",
+      "name": "perphenazine",
+      "category": "D"
+    },
+    "pexidartinib": {
+      "title": "Can pexidartinib harm the liver?",
+      "name": "pexidartinib",
+      "category": "B"
+    },
+    "phenelzine": {
+      "title": "Can phenelzine harm the liver?",
+      "name": "phenelzine",
+      "category": "C"
+    },
+    "phenobarbital": {
+      "title": "Can phenobarbital harm the liver?",
+      "name": "phenobarbital",
+      "category": "B"
+    },
+    "phenytoin": {
+      "title": "Can phenytoin harm the liver?",
+      "name": "phenytoin",
+      "category": "A"
+    },
+    "phytonadione": {
+      "title": "Can phytonadione harm the liver?",
+      "name": "phytonadione",
+      "category": "E"
+    },
+    "pilocarpine": {
+      "title": "Can pilocarpine harm the liver?",
+      "name": "pilocarpine",
+      "category": "E"
+    },
+    "pimavanserin": {
+      "title": "Can pimavanserin harm the liver?",
+      "name": "pimavanserin",
+      "category": "E"
+    },
+    "pimozide": {
+      "title": "Can pimozide harm the liver?",
+      "name": "pimozide",
+      "category": "E"
+    },
+    "pindolol": {
+      "title": "Can pindolol harm the liver?",
+      "name": "pindolol",
+      "category": "E"
+    },
+    "pioglitazone": {
+      "title": "Can pioglitazone harm the liver?",
+      "name": "pioglitazone",
+      "category": "C"
+    },
+    "piperacillin": {
+      "title": "Can piperacillin harm the liver?",
+      "name": "piperacillin",
+      "category": "B"
+    },
+    "piperacillin-tazobactam": {
+      "title": "Can piperacillin with tazobactam harm the liver?",
+      "name": "piperacillin with tazobactam",
+      "category": "B"
+    },
+    "pirfenidone": {
+      "title": "Can pirfenidone harm the liver?",
+      "name": "pirfenidone",
+      "category": "D"
+    },
+    "piroxicam": {
+      "title": "Can piroxicam harm the liver?",
+      "name": "piroxicam",
+      "category": "B"
+    },
+    "pitavastatin": {
+      "title": "Can pitavastatin harm the liver?",
+      "name": "pitavastatin",
+      "category": "D"
+    },
+    "pitolisant": {
+      "title": "Can pitolisant harm the liver?",
+      "name": "pitolisant",
+      "category": "E"
+    },
+    "plecanatide": {
+      "title": "Can plecanatide harm the liver?",
+      "name": "plecanatide",
+      "category": "E"
+    },
+    "plerixafor": {
+      "title": "Can plerixafor harm the liver?",
+      "name": "plerixafor",
+      "category": "E"
+    },
+    "plicamycin": {
+      "title": "Can plicamycin harm the liver?",
+      "name": "plicamycin",
+      "category": "A[HD]"
+    },
+    "polygonum-multiflorum": {
+      "title": "Can polygonum multiflorum harm the liver?",
+      "name": "polygonum multiflorum",
+      "category": "A"
+    },
+    "polythiazide": {
+      "title": "Can polythiazide harm the liver?",
+      "name": "polythiazide",
+      "category": "D"
+    },
+    "pomalidomide": {
+      "title": "Can pomalidomide harm the liver?",
+      "name": "pomalidomide",
+      "category": "D"
+    },
+    "ponatinib": {
+      "title": "Can ponatinib harm the liver?",
+      "name": "ponatinib",
+      "category": "E*"
+    },
+    "ponesimod": {
+      "title": "Can ponesimod harm the liver?",
+      "name": "ponesimod",
+      "category": "E*"
+    },
+    "posaconazole": {
+      "title": "Can posaconazole harm the liver?",
+      "name": "posaconazole",
+      "category": "E*"
+    },
+    "pralatrexate": {
+      "title": "Can pralatrexate harm the liver?",
+      "name": "pralatrexate",
+      "category": "E*"
+    },
+    "pralsetinib": {
+      "title": "Can pralsetinib harm the liver?",
+      "name": "pralsetinib",
+      "category": "E*"
+    },
+    "pramlintide": {
+      "title": "Can pramlintide harm the liver?",
+      "name": "pramlintide",
+      "category": "E"
+    },
+    "prasugrel": {
+      "title": "Can prasugrel harm the liver?",
+      "name": "prasugrel",
+      "category": "D"
+    },
+    "pravastatin": {
+      "title": "Can pravastatin harm the liver?",
+      "name": "pravastatin",
+      "category": "B"
+    },
+    "praziquantel": {
+      "title": "Can praziquantel harm the liver?",
+      "name": "praziquantel",
+      "category": "D"
+    },
+    "prazosin": {
+      "title": "Can prazosin harm the liver?",
+      "name": "prazosin",
+      "category": "E*"
+    },
+    "prednisolone": {
+      "title": "Can prednisolone harm the liver?",
+      "name": "prednisolone",
+      "category": "E"
+    },
+    "prednisone": {
+      "title": "Can prednisone harm the liver?",
+      "name": "prednisone",
+      "category": "E"
+    },
+    "pregabalin": {
+      "title": "Can pregabalin harm the liver?",
+      "name": "pregabalin",
+      "category": "C"
+    },
+    "pretomanid": {
+      "title": "Can pretomanid harm the liver?",
+      "name": "pretomanid",
+      "category": "D"
+    },
+    "primaquine": {
+      "title": "Can primaquine harm the liver?",
+      "name": "primaquine",
+      "category": "E"
+    },
+    "primidone": {
+      "title": "Can primidone harm the liver?",
+      "name": "primidone",
+      "category": "E*"
+    },
+    "probenecid": {
+      "title": "Can probenecid harm the liver?",
+      "name": "probenecid",
+      "category": "D"
+    },
+    "procainamide": {
+      "title": "Can procainamide harm the liver?",
+      "name": "procainamide",
+      "category": "C"
+    },
+    "procarbazine": {
+      "title": "Can procarbazine harm the liver?",
+      "name": "procarbazine",
+      "category": "D"
+    },
+    "prochlorperazine": {
+      "title": "Can prochlorperazine harm the liver?",
+      "name": "prochlorperazine",
+      "category": "B"
+    },
+    "progesterone": {
+      "title": "Can progesterone harm the liver?",
+      "name": "progesterone",
+      "category": "A"
+    },
+    "progestins": {
+      "title": "Can progestins harm the liver?",
+      "name": "progestins",
+      "category": "A"
+    },
+    "promethazine": {
+      "title": "Can promethazine harm the liver?",
+      "name": "promethazine",
+      "category": "E"
+    },
+    "propafenone": {
+      "title": "Can propafenone harm the liver?",
+      "name": "propafenone",
+      "category": "B"
+    },
+    "propantheline": {
+      "title": "Can propantheline harm the liver?",
+      "name": "propantheline",
+      "category": "E*"
+    },
+    "propofol": {
+      "title": "Can propofol harm the liver?",
+      "name": "propofol",
+      "category": "A[HD]"
+    },
+    "propranolol": {
+      "title": "Can propranolol harm the liver?",
+      "name": "propranolol",
+      "category": "E"
+    },
+    "propylthiouracil": {
+      "title": "Can propylthiouracil harm the liver?",
+      "name": "propylthiouracil",
+      "category": "A"
+    },
+    "protriptyline": {
+      "title": "Can protriptyline harm the liver?",
+      "name": "protriptyline",
+      "category": "E*"
+    },
+    "prucalopride": {
+      "title": "Can prucalopride harm the liver?",
+      "name": "prucalopride",
+      "category": "E"
+    },
+    "pyrantel": {
+      "title": "Can pyrantel harm the liver?",
+      "name": "pyrantel",
+      "category": "E"
+    },
+    "pyrazinamide": {
+      "title": "Can pyrazinamide harm the liver?",
+      "name": "pyrazinamide",
+      "category": "A"
+    },
+    "pyridoxine": {
+      "title": "Can pyridoxine harm the liver?",
+      "name": "pyridoxine",
+      "category": "E"
+    },
+    "pyrimethamine": {
+      "title": "Can pyrimethamine harm the liver?",
+      "name": "pyrimethamine",
+      "category": "C"
+    },
+    "quazepam": {
+      "title": "Can quazepam harm the liver?",
+      "name": "quazepam",
+      "category": "E"
+    },
+    "quetiapine": {
+      "title": "Can quetiapine harm the liver?",
+      "name": "quetiapine",
+      "category": "B"
+    },
+    "quinapril": {
+      "title": "Can quinapril harm the liver?",
+      "name": "quinapril",
+      "category": "E*"
+    },
+    "quinidine": {
+      "title": "Can quinidine harm the liver?",
+      "name": "quinidine",
+      "category": "A"
+    },
+    "quinine": {
+      "title": "Can quinine harm the liver?",
+      "name": "quinine",
+      "category": "B"
+    },
+    "rabeprazole": {
+      "title": "Can rabeprazole harm the liver?",
+      "name": "rabeprazole",
+      "category": "D"
+    },
+    "raloxifene": {
+      "title": "Can raloxifene harm the liver?",
+      "name": "raloxifene",
+      "category": "C"
+    },
+    "raltegravir": {
+      "title": "Can raltegravir harm the liver?",
+      "name": "raltegravir",
+      "category": "E*"
+    },
+    "ramelteon": {
+      "title": "Can ramelteon harm the liver?",
+      "name": "ramelteon",
+      "category": "E*"
+    },
+    "ramipril": {
+      "title": "Can ramipril harm the liver?",
+      "name": "ramipril",
+      "category": "C"
+    },
+    "ranitidine": {
+      "title": "Can ranitidine harm the liver?",
+      "name": "ranitidine",
+      "category": "B"
+    },
+    "rasagiline": {
+      "title": "Can rasagiline harm the liver?",
+      "name": "rasagiline",
+      "category": "E"
+    },
+    "regorafenib": {
+      "title": "Can regorafenib harm the liver?",
+      "name": "regorafenib",
+      "category": "B"
+    },
+    "relugolix": {
+      "title": "Can relugolix harm the liver?",
+      "name": "relugolix",
+      "category": "E"
+    },
+    "remdesivir": {
+      "title": "Can remdesivir harm the liver?",
+      "name": "remdesivir",
+      "category": "D"
+    },
+    "remifentanil": {
+      "title": "Can remifentanil harm the liver?",
+      "name": "remifentanil",
+      "category": "E"
+    },
+    "remimazolam": {
+      "title": "Can remimazolam harm the liver?",
+      "name": "remimazolam",
+      "category": "E"
+    },
+    "repaglinide": {
+      "title": "Can repaglinide harm the liver?",
+      "name": "repaglinide",
+      "category": "D"
+    },
+    "reserpine": {
+      "title": "Can reserpine harm the liver?",
+      "name": "reserpine",
+      "category": "E"
+    },
+    "ribavirin": {
+      "title": "Can ribavirin harm the liver?",
+      "name": "ribavirin",
+      "category": "E*"
+    },
+    "rifabutin": {
+      "title": "Can rifabutin harm the liver?",
+      "name": "rifabutin",
+      "category": "D"
+    },
+    "rifampin": {
+      "title": "Can rifampin harm the liver?",
+      "name": "rifampin",
+      "category": "A"
+    },
+    "rifamycin": {
+      "title": "Can rifamycin harm the liver?",
+      "name": "rifamycin",
+      "category": "E"
+    },
+    "rifapentine": {
+      "title": "Can rifapentine harm the liver?",
+      "name": "rifapentine",
+      "category": "E*"
+    },
+    "rifaximin": {
+      "title": "Can rifaximin harm the liver?",
+      "name": "rifaximin",
+      "category": "E"
+    },
+    "rilonacept": {
+      "title": "Can rilonacept harm the liver?",
+      "name": "rilonacept",
+      "category": "E"
+    },
+    "rilpivirine": {
+      "title": "Can rilpivirine harm the liver?",
+      "name": "rilpivirine",
+      "category": "D"
+    },
+    "riluzole": {
+      "title": "Can riluzole harm the liver?",
+      "name": "riluzole",
+      "category": "C"
+    },
+    "rimantadine": {
+      "title": "Can rimantadine harm the liver?",
+      "name": "rimantadine",
+      "category": "E"
+    },
+    "rimegepant": {
+      "title": "Can rimegepant harm the liver?",
+      "name": "rimegepant",
+      "category": "E"
+    },
+    "riociguat": {
+      "title": "Can riociguat harm the liver?",
+      "name": "riociguat",
+      "category": "E"
+    },
+    "ripretinib": {
+      "title": "Can ripretinib harm the liver?",
+      "name": "ripretinib",
+      "category": "E"
+    },
+    "risdiplam": {
+      "title": "Can risdiplam harm the liver?",
+      "name": "risdiplam",
+      "category": "E"
+    },
+    "risedronate": {
+      "title": "Can risedronate harm the liver?",
+      "name": "risedronate",
+      "category": "D"
+    },
+    "risperidone": {
+      "title": "Can risperidone harm the liver?",
+      "name": "risperidone",
+      "category": "B"
+    },
+    "ritonavir": {
+      "title": "Can ritonavir harm the liver?",
+      "name": "ritonavir",
+      "category": "C"
+    },
+    "rituximab": {
+      "title": "Can rituximab harm the liver?",
+      "name": "rituximab",
+      "category": "A"
+    },
+    "rivaroxaban": {
+      "title": "Can rivaroxaban harm the liver?",
+      "name": "rivaroxaban",
+      "category": "A"
+    },
+    "rivastigmine": {
+      "title": "Can rivastigmine harm the liver?",
+      "name": "rivastigmine",
+      "category": "D"
+    },
+    "rizatriptan": {
+      "title": "Can rizatriptan harm the liver?",
+      "name": "rizatriptan",
+      "category": "E*"
+    },
+    "roflumilast": {
+      "title": "Can roflumilast harm the liver?",
+      "name": "roflumilast",
+      "category": "E"
+    },
+    "rolapitant": {
+      "title": "Can rolapitant harm the liver?",
+      "name": "rolapitant",
+      "category": "E"
+    },
+    "romiplostim": {
+      "title": "Can romiplostim harm the liver?",
+      "name": "romiplostim",
+      "category": "E"
+    },
+    "ropinirole": {
+      "title": "Can ropinirole harm the liver?",
+      "name": "ropinirole",
+      "category": "D"
+    },
+    "rosiglitazone": {
+      "title": "Can rosiglitazone harm the liver?",
+      "name": "rosiglitazone",
+      "category": "C"
+    },
+    "rosuvastatin": {
+      "title": "Can rosuvastatin harm the liver?",
+      "name": "rosuvastatin",
+      "category": "A"
+    },
+    "rucaparib": {
+      "title": "Can rucaparib harm the liver?",
+      "name": "rucaparib",
+      "category": "E*"
+    },
+    "rufinamide": {
+      "title": "Can rufinamide harm the liver?",
+      "name": "rufinamide",
+      "category": "E*"
+    },
+    "ruxolitinib": {
+      "title": "Can ruxolitinib harm the liver?",
+      "name": "ruxolitinib",
+      "category": "C"
+    },
+    "safinamide": {
+      "title": "Can safinamide harm the liver?",
+      "name": "safinamide",
+      "category": "E"
+    },
+    "salsalate": {
+      "title": "Can salsalate harm the liver?",
+      "name": "salsalate",
+      "category": "A[HD]"
+    },
+    "saquinavir": {
+      "title": "Can saquinavir harm the liver?",
+      "name": "saquinavir",
+      "category": "D"
+    },
+    "sarecycline": {
+      "title": "Can sarecycline harm the liver?",
+      "name": "sarecycline",
+      "category": "E*"
+    },
+    "sargramostim": {
+      "title": "Can sargramostim harm the liver?",
+      "name": "sargramostim",
+      "category": "E"
+    },
+    "sarms": {
+      "title": "Can SARMs harm the liver?",
+      "name": "SARMs",
+      "category": "B"
+    },
+    "saxagliptin": {
+      "title": "Can saxagliptin harm the liver?",
+      "name": "saxagliptin",
+      "category": "E*"
+    },
+    "scopolamine": {
+      "title": "Can scopolamine harm the liver?",
+      "name": "scopolamine",
+      "category": "E"
+    },
+    "secnidazole": {
+      "title": "Can secnidazole harm the liver?",
+      "name": "secnidazole",
+      "category": "E"
+    },
+    "secobarbital": {
+      "title": "Can secobarbital harm the liver?",
+      "name": "secobarbital",
+      "category": "E"
+    },
+    "selegiline": {
+      "title": "Can selegiline harm the liver?",
+      "name": "selegiline",
+      "category": "E*"
+    },
+    "selexipag": {
+      "title": "Can selexipag harm the liver?",
+      "name": "selexipag",
+      "category": "E"
+    },
+    "selinexor": {
+      "title": "Can selinexor harm the liver?",
+      "name": "selinexor",
+      "category": "E*"
+    },
+    "selpercatinib": {
+      "title": "Can selpercatinib harm the liver?",
+      "name": "selpercatinib",
+      "category": "E*"
+    },
+    "selumetinib": {
+      "title": "Can selumetinib harm the liver?",
+      "name": "selumetinib",
+      "category": "E*"
+    },
+    "semaglutide": {
+      "title": "Can semaglutide harm the liver?",
+      "name": "semaglutide",
+      "category": "D"
+    },
+    "sertraline": {
+      "title": "Can sertraline harm the liver?",
+      "name": "sertraline",
+      "category": "B"
+    },
+    "setmelanotide": {
+      "title": "Can setmelanotide harm the liver?",
+      "name": "setmelanotide",
+      "category": "E"
+    },
+    "sevoflurane": {
+      "title": "Can sevoflurane harm the liver?",
+      "name": "sevoflurane",
+      "category": "B"
+    },
+    "sho-saiko-to": {
+      "title": "Can Sho Saiko To harm the liver?",
+      "name": "Sho Saiko To",
+      "category": "B"
+    },
+    "shou-wu-pian": {
+      "title": "Can Shou Wu Pian harm the liver?",
+      "name": "Shou Wu Pian",
+      "category": "A"
+    },
+    "sibutramine": {
+      "title": "Can sibutramine harm the liver?",
+      "name": "sibutramine",
+      "category": "D"
+    },
+    "sildenafil": {
+      "title": "Can sildenafil harm the liver?",
+      "name": "sildenafil",
+      "category": "C"
+    },
+    "silodosin": {
+      "title": "Can silodosin harm the liver?",
+      "name": "silodosin",
+      "category": "E*"
+    },
+    "simeprevir": {
+      "title": "Can simeprevir harm the liver?",
+      "name": "simeprevir",
+      "category": "B"
+    },
+    "simvastatin": {
+      "title": "Can simvastatin harm the liver?",
+      "name": "simvastatin",
+      "category": "A"
+    },
+    "siponimod": {
+      "title": "Can siponimod harm the liver?",
+      "name": "siponimod",
+      "category": "E*"
+    },
+    "sirolimus": {
+      "title": "Can sirolimus harm the liver?",
+      "name": "sirolimus",
+      "category": "C"
+    },
+    "sitagliptin": {
+      "title": "Can sitagliptin harm the liver?",
+      "name": "sitagliptin",
+      "category": "D"
+    },
+    "skullcap": {
+      "title": "Can skullcap harm the liver?",
+      "name": "skullcap",
+      "category": "B"
+    },
+    "sofosbuvir": {
+      "title": "Can sofosbuvir harm the liver?",
+      "name": "sofosbuvir",
+      "category": "A"
+    },
+    "solifenacin": {
+      "title": "Can solifenacin harm the liver?",
+      "name": "solifenacin",
+      "category": "D"
+    },
+    "solriamfetol": {
+      "title": "Can solriamfetol harm the liver?",
+      "name": "solriamfetol",
+      "category": "E"
+    },
+    "sonidegib": {
+      "title": "Can sonidegib harm the liver?",
+      "name": "sonidegib",
+      "category": "E*"
+    },
+    "sorafenib": {
+      "title": "Can sorafenib harm the liver?",
+      "name": "sorafenib",
+      "category": "B"
+    },
+    "sotalol": {
+      "title": "Can sotalol harm the liver?",
+      "name": "sotalol",
+      "category": "E"
+    },
+    "sotorasib": {
+      "title": "Can sotorasib harm the liver?",
+      "name": "sotorasib",
+      "category": "D"
+    },
+    "spironolactone": {
+      "title": "Can spironolactone harm the liver?",
+      "name": "spironolactone",
+      "category": "D"
+    },
+    "stanozolol": {
+      "title": "Can stanozolol harm the liver?",
+      "name": "stanozolol",
+      "category": "A"
+    },
+    "stavudine": {
+      "title": "Can stavudine harm the liver?",
+      "name": "stavudine",
+      "category": "A"
+    },
+    "stiripentol": {
+      "title": "Can stiripentol harm the liver?",
+      "name": "stiripentol",
+      "category": "E"
+    },
+    "streptomycin": {
+      "title": "Can streptomycin harm the liver?",
+      "name": "streptomycin",
+      "category": "E*"
+    },
+    "streptozocin": {
+      "title": "Can streptozocin harm the liver?",
+      "name": "streptozocin",
+      "category": "D"
+    },
+    "succimer": {
+      "title": "Can succimer harm the liver?",
+      "name": "succimer",
+      "category": "E"
+    },
+    "sufentanil": {
+      "title": "Can sufentanil harm the liver?",
+      "name": "sufentanil",
+      "category": "E"
+    },
+    "sulfadiazine": {
+      "title": "Can sulfadiazine harm the liver?",
+      "name": "sulfadiazine",
+      "category": "A"
+    },
+    "sulfamerazine": {
+      "title": "Can sulfamerazine harm the liver?",
+      "name": "sulfamerazine",
+      "category": "A"
+    },
+    "sulfamethazine": {
+      "title": "Can sulfamethazine harm the liver?",
+      "name": "sulfamethazine",
+      "category": "A"
+    },
+    "sulfamethizole": {
+      "title": "Can sulfamethizole harm the liver?",
+      "name": "sulfamethizole",
+      "category": "A"
+    },
+    "sulfamethoxazole": {
+      "title": "Can sulfamethoxazole harm the liver?",
+      "name": "sulfamethoxazole",
+      "category": "A"
+    },
+    "sulfasalazine": {
+      "title": "Can sulfasalazine harm the liver?",
+      "name": "sulfasalazine",
+      "category": "A"
+    },
+    "sulfinpyrazone": {
+      "title": "Can sulfinpyrazone harm the liver?",
+      "name": "sulfinpyrazone",
+      "category": "A"
+    },
+    "sulfisoxazole": {
+      "title": "Can sulfisoxazole harm the liver?",
+      "name": "sulfisoxazole",
+      "category": "A"
+    },
+    "sulindac": {
+      "title": "Can sulindac harm the liver?",
+      "name": "sulindac",
+      "category": "A"
+    },
+    "sumatriptan": {
+      "title": "Can sumatriptan harm the liver?",
+      "name": "sumatriptan",
+      "category": "E"
+    },
+    "sunitinib": {
+      "title": "Can sunitinib harm the liver?",
+      "name": "sunitinib",
+      "category": "B"
+    },
+    "suvorexant": {
+      "title": "Can suvorexant harm the liver?",
+      "name": "suvorexant",
+      "category": "E"
+    },
+    "tacrine": {
+      "title": "Can tacrine harm the liver?",
+      "name": "tacrine",
+      "category": "A"
+    },
+    "tacrolimus": {
+      "title": "Can tacrolimus harm the liver?",
+      "name": "tacrolimus",
+      "category": "C"
+    },
+    "tadalafil": {
+      "title": "Can tadalafil harm the liver?",
+      "name": "tadalafil",
+      "category": "D"
+    },
+    "tafamidis": {
+      "title": "Can tafamidis harm the liver?",
+      "name": "tafamidis",
+      "category": "E"
+    },
+    "tafenoquine": {
+      "title": "Can tafenoquine harm the liver?",
+      "name": "tafenoquine",
+      "category": "E"
+    },
+    "talazoparib": {
+      "title": "Can talazoparib harm the liver?",
+      "name": "talazoparib",
+      "category": "E*"
+    },
+    "tamoxifen": {
+      "title": "Can tamoxifen harm the liver?",
+      "name": "tamoxifen",
+      "category": "B"
+    },
+    "tamsulosin": {
+      "title": "Can tamsulosin harm the liver?",
+      "name": "tamsulosin",
+      "category": "D"
+    },
+    "tara-flour": {
+      "title": "Can tara flour harm the liver?",
+      "name": "tara flour",
+      "category": "B"
+    },
+    "tasimelteon": {
+      "title": "Can tasimelteon harm the liver?",
+      "name": "tasimelteon",
+      "category": "E"
+    },
+    "tazemetostat": {
+      "title": "Can tazemetostat harm the liver?",
+      "name": "tazemetostat",
+      "category": "E*"
+    },
+    "tecovirimat": {
+      "title": "Can tecovirimat harm the liver?",
+      "name": "tecovirimat",
+      "category": "E"
+    },
+    "tedizolid": {
+      "title": "Can tedizolid harm the liver?",
+      "name": "tedizolid",
+      "category": "E*"
+    },
+    "tegaserod": {
+      "title": "Can tegaserod harm the liver?",
+      "name": "tegaserod",
+      "category": "E"
+    },
+    "telaprevir": {
+      "title": "Can telaprevir harm the liver?",
+      "name": "telaprevir",
+      "category": "B"
+    },
+    "telbivudine": {
+      "title": "Can telbivudine harm the liver?",
+      "name": "telbivudine",
+      "category": "E"
+    },
+    "telithromycin": {
+      "title": "Can telithromycin harm the liver?",
+      "name": "telithromycin",
+      "category": "A"
+    },
+    "telmisartan": {
+      "title": "Can telmisartan harm the liver?",
+      "name": "telmisartan",
+      "category": "E*"
+    },
+    "temazepam": {
+      "title": "Can temazepam harm the liver?",
+      "name": "temazepam",
+      "category": "E"
+    },
+    "temozolomide": {
+      "title": "Can temozolomide harm the liver?",
+      "name": "temozolomide",
+      "category": "B"
+    },
+    "temsirolimus": {
+      "title": "Can temsirolimus harm the liver?",
+      "name": "temsirolimus",
+      "category": "E*"
+    },
+    "tenapanor": {
+      "title": "Can tenapanor harm the liver?",
+      "name": "tenapanor",
+      "category": "E"
+    },
+    "teniposide": {
+      "title": "Can teniposide harm the liver?",
+      "name": "teniposide",
+      "category": "E*"
+    },
+    "tenofovir": {
+      "title": "Can tenofovir harm the liver?",
+      "name": "tenofovir",
+      "category": "C"
+    },
+    "terazosin": {
+      "title": "Can terazosin harm the liver?",
+      "name": "terazosin",
+      "category": "E"
+    },
+    "terbinafine": {
+      "title": "Can terbinafine harm the liver?",
+      "name": "terbinafine",
+      "category": "B"
+    },
+    "terbutaline": {
+      "title": "Can terbutaline harm the liver?",
+      "name": "terbutaline",
+      "category": "C[HD]"
+    },
+    "teriflunomide": {
+      "title": "Can teriflunomide harm the liver?",
+      "name": "teriflunomide",
+      "category": "C"
+    },
+    "teriparatide": {
+      "title": "Can teriparatide harm the liver?",
+      "name": "teriparatide",
+      "category": "E"
+    },
+    "testosterone": {
+      "title": "Can testosterone harm the liver?",
+      "name": "testosterone",
+      "category": "E"
+    },
+    "tetrabenazine": {
+      "title": "Can tetrabenazine harm the liver?",
+      "name": "tetrabenazine",
+      "category": "E"
+    },
+    "tetracycline": {
+      "title": "Can tetracycline harm the liver?",
+      "name": "tetracycline",
+      "category": "A[HD]"
+    },
+    "tezacaftor": {
+      "title": "Can tezacaftor harm the liver?",
+      "name": "tezacaftor",
+      "category": "B"
+    },
+    "thalidomide": {
+      "title": "Can thalidomide harm the liver?",
+      "name": "thalidomide",
+      "category": "B"
+    },
+    "thiabendazole": {
+      "title": "Can thiabendazole harm the liver?",
+      "name": "thiabendazole",
+      "category": "B"
+    },
+    "thiamine": {
+      "title": "Can thiamine harm the liver?",
+      "name": "thiamine",
+      "category": "E"
+    },
+    "thioguanine": {
+      "title": "Can thioguanine harm the liver?",
+      "name": "thioguanine",
+      "category": "A"
+    },
+    "thioridazine": {
+      "title": "Can thioridazine harm the liver?",
+      "name": "thioridazine",
+      "category": "B"
+    },
+    "thiotepa": {
+      "title": "Can thiotepa harm the liver?",
+      "name": "thiotepa",
+      "category": "D"
+    },
+    "tiagabine": {
+      "title": "Can tiagabine harm the liver?",
+      "name": "tiagabine",
+      "category": "E"
+    },
+    "ticlopidine": {
+      "title": "Can ticlopidine harm the liver?",
+      "name": "ticlopidine",
+      "category": "A"
+    },
+    "tigecycline": {
+      "title": "Can tigecycline harm the liver?",
+      "name": "tigecycline",
+      "category": "B"
+    },
+    "timolol": {
+      "title": "Can timolol harm the liver?",
+      "name": "timolol",
+      "category": "E"
+    },
+    "tinidazole": {
+      "title": "Can tinidazole harm the liver?",
+      "name": "tinidazole",
+      "category": "E*"
+    },
+    "tinospora": {
+      "title": "Can tinospora harm the liver?",
+      "name": "tinospora",
+      "category": "A"
+    },
+    "tinzaparin": {
+      "title": "Can tinzaparin harm the liver?",
+      "name": "tinzaparin",
+      "category": "E"
+    },
+    "tipranavir": {
+      "title": "Can tipranavir harm the liver?",
+      "name": "tipranavir",
+      "category": "E*"
+    },
+    "tivozanib": {
+      "title": "Can tivozanib harm the liver?",
+      "name": "tivozanib",
+      "category": "E*"
+    },
+    "tizanidine": {
+      "title": "Can tizanidine harm the liver?",
+      "name": "tizanidine",
+      "category": "C"
+    },
+    "tofacitinib": {
+      "title": "Can tofacitinib harm the liver?",
+      "name": "tofacitinib",
+      "category": "E*"
+    },
+    "tolazamide": {
+      "title": "Can tolazamide harm the liver?",
+      "name": "tolazamide",
+      "category": "B"
+    },
+    "tolbutamide": {
+      "title": "Can tolbutamide harm the liver?",
+      "name": "tolbutamide",
+      "category": "E*"
+    },
+    "tolcapone": {
+      "title": "Can tolcapone harm the liver?",
+      "name": "tolcapone",
+      "category": "C"
+    },
+    "tolmetin": {
+      "title": "Can tolmetin harm the liver?",
+      "name": "tolmetin",
+      "category": "D"
+    },
+    "tolterodine": {
+      "title": "Can tolterodine harm the liver?",
+      "name": "tolterodine",
+      "category": "D"
+    },
+    "tolvaptan": {
+      "title": "Can tolvaptan harm the liver?",
+      "name": "tolvaptan",
+      "category": "C"
+    },
+    "topiramate": {
+      "title": "Can topiramate harm the liver?",
+      "name": "topiramate",
+      "category": "C"
+    },
+    "topotecan": {
+      "title": "Can topotecan harm the liver?",
+      "name": "topotecan",
+      "category": "E*"
+    },
+    "toremifene": {
+      "title": "Can toremifene harm the liver?",
+      "name": "toremifene",
+      "category": "D"
+    },
+    "torsemide": {
+      "title": "Can torsemide harm the liver?",
+      "name": "torsemide",
+      "category": "E"
+    },
+    "trabectedin": {
+      "title": "Can trabectedin harm the liver?",
+      "name": "trabectedin",
+      "category": "C[HD]"
+    },
+    "tramadol": {
+      "title": "Can tramadol harm the liver?",
+      "name": "tramadol",
+      "category": "E*"
+    },
+    "trandolapril": {
+      "title": "Can trandolapril harm the liver?",
+      "name": "trandolapril",
+      "category": "E*"
+    },
+    "tranylcypromine": {
+      "title": "Can tranylcypromine harm the liver?",
+      "name": "tranylcypromine",
+      "category": "D"
+    },
+    "trastuzumab": {
+      "title": "Can trastuzumab harm the liver?",
+      "name": "trastuzumab",
+      "category": "C"
+    },
+    "trastuzumab-emtansine": {
+      "title": "Can trastuzumab emtansine harm the liver?",
+      "name": "trastuzumab emtansine",
+      "category": "B"
+    },
+    "trazodone": {
+      "title": "Can trazodone harm the liver?",
+      "name": "trazodone",
+      "category": "B"
+    },
+    "tretinoin": {
+      "title": "Can tretinoin harm the liver?",
+      "name": "tretinoin",
+      "category": "E"
+    },
+    "triamterene": {
+      "title": "Can triamterene harm the liver?",
+      "name": "triamterene",
+      "category": "D"
+    },
+    "triazolam": {
+      "title": "Can triazolam harm the liver?",
+      "name": "triazolam",
+      "category": "E*"
+    },
+    "triclabendazole": {
+      "title": "Can triclabendazole harm the liver?",
+      "name": "triclabendazole",
+      "category": "E"
+    },
+    "trientine": {
+      "title": "Can trientine harm the liver?",
+      "name": "trientine",
+      "category": "E"
+    },
+    "trifluoperazine": {
+      "title": "Can trifluoperazine harm the liver?",
+      "name": "trifluoperazine",
+      "category": "D"
+    },
+    "triheptanoin": {
+      "title": "Can triheptanoin harm the liver?",
+      "name": "triheptanoin",
+      "category": "E"
+    },
+    "trihexyphenidyl": {
+      "title": "Can trihexyphenidyl harm the liver?",
+      "name": "trihexyphenidyl",
+      "category": "E*"
+    },
+    "trimethobenzamide": {
+      "title": "Can trimethobenzamide harm the liver?",
+      "name": "trimethobenzamide",
+      "category": "D"
+    },
+    "trimethoprim": {
+      "title": "Can trimethoprim harm the liver?",
+      "name": "trimethoprim",
+      "category": "C"
+    },
+    "trimipramine": {
+      "title": "Can trimipramine harm the liver?",
+      "name": "trimipramine",
+      "category": "D"
+    },
+    "triprolidine": {
+      "title": "Can triprolidine harm the liver?",
+      "name": "triprolidine",
+      "category": "E"
+    },
+    "triptorelin": {
+      "title": "Can triptorelin harm the liver?",
+      "name": "triptorelin",
+      "category": "E"
+    },
+    "trisalicylate": {
+      "title": "Can trisalicylate harm the liver?",
+      "name": "trisalicylate",
+      "category": "A[HD]"
+    },
+    "troglitazone": {
+      "title": "Can troglitazone harm the liver?",
+      "name": "troglitazone",
+      "category": "A"
+    },
+    "trospium": {
+      "title": "Can trospium harm the liver?",
+      "name": "trospium",
+      "category": "E"
+    },
+    "tucatinib": {
+      "title": "Can tucatinib harm the liver?",
+      "name": "tucatinib",
+      "category": "E*"
+    },
+    "turmeric": {
+      "title": "Can turmeric harm the liver?",
+      "name": "turmeric",
+      "category": "A"
+    },
+    "ubrogepant": {
+      "title": "Can ubrogepant harm the liver?",
+      "name": "ubrogepant",
+      "category": "E"
+    },
+    "ulipristal": {
+      "title": "Can ulipristal harm the liver?",
+      "name": "ulipristal",
+      "category": "E"
+    },
+    "umbralisib": {
+      "title": "Can umbralisib harm the liver?",
+      "name": "umbralisib",
+      "category": "E*"
+    },
+    "upadacitinib": {
+      "title": "Can upadacitinib harm the liver?",
+      "name": "upadacitinib",
+      "category": "D"
+    },
+    "ursodiol": {
+      "title": "Can ursodiol harm the liver?",
+      "name": "ursodiol",
+      "category": "D"
+    },
+    "usnic-acid": {
+      "title": "Can usnic acid harm the liver?",
+      "name": "usnic acid",
+      "category": "B"
+    },
+    "ustekinumab": {
+      "title": "Can ustekinumab harm the liver?",
+      "name": "ustekinumab",
+      "category": "E*"
+    },
+    "valbenazine": {
+      "title": "Can valbenazine harm the liver?",
+      "name": "valbenazine",
+      "category": "E"
+    },
+    "valganciclovir": {
+      "title": "Can valganciclovir harm the liver?",
+      "name": "valganciclovir",
+      "category": "E"
+    },
+    "valproate": {
+      "title": "Can valproate harm the liver?",
+      "name": "valproate",
+      "category": "A"
+    },
+    "valsartan": {
+      "title": "Can valsartan harm the liver?",
+      "name": "valsartan",
+      "category": "D"
+    },
+    "vancomycin": {
+      "title": "Can vancomycin harm the liver?",
+      "name": "vancomycin",
+      "category": "A"
+    },
+    "vandetanib": {
+      "title": "Can vandetanib harm the liver?",
+      "name": "vandetanib",
+      "category": "E*"
+    },
+    "vanzacaftor": {
+      "title": "Can vanzacaftor harm the liver?",
+      "name": "vanzacaftor",
+      "category": "B"
+    },
+    "vardenafil": {
+      "title": "Can vardenafil harm the liver?",
+      "name": "vardenafil",
+      "category": "E*"
+    },
+    "varenicline": {
+      "title": "Can varenicline harm the liver?",
+      "name": "varenicline",
+      "category": "C"
+    },
+    "velpatasvir": {
+      "title": "Can velpatasvir harm the liver?",
+      "name": "velpatasvir",
+      "category": "A"
+    },
+    "vemurafenib": {
+      "title": "Can vemurafenib harm the liver?",
+      "name": "vemurafenib",
+      "category": "E*"
+    },
+    "venetoclax": {
+      "title": "Can venetoclax harm the liver?",
+      "name": "venetoclax",
+      "category": "E"
+    },
+    "venlafaxine": {
+      "title": "Can venlafaxine harm the liver?",
+      "name": "venlafaxine",
+      "category": "B"
+    },
+    "verapamil": {
+      "title": "Can verapamil harm the liver?",
+      "name": "verapamil",
+      "category": "B"
+    },
+    "vericiguat": {
+      "title": "Can vericiguat harm the liver?",
+      "name": "vericiguat",
+      "category": "E"
+    },
+    "vibegron": {
+      "title": "Can vibegron harm the liver?",
+      "name": "vibegron",
+      "category": "E"
+    },
+    "vigabatrin": {
+      "title": "Can vigabatrin harm the liver?",
+      "name": "vigabatrin",
+      "category": "D"
+    },
+    "vilazodone": {
+      "title": "Can vilazodone harm the liver?",
+      "name": "vilazodone",
+      "category": "E*"
+    },
+    "viltolarsen": {
+      "title": "Can viltolarsen harm the liver?",
+      "name": "viltolarsen",
+      "category": "E"
+    },
+    "vinblastine": {
+      "title": "Can vinblastine harm the liver?",
+      "name": "vinblastine",
+      "category": "E*"
+    },
+    "vincristine": {
+      "title": "Can vincristine harm the liver?",
+      "name": "vincristine",
+      "category": "C"
+    },
+    "vinorelbine": {
+      "title": "Can vinorelbine harm the liver?",
+      "name": "vinorelbine",
+      "category": "E*"
+    },
+    "vismodegib": {
+      "title": "Can vismodegib harm the liver?",
+      "name": "vismodegib",
+      "category": "B"
+    },
+    "vitamin-a": {
+      "title": "Can vitamin A harm the liver?",
+      "name": "vitamin A",
+      "category": "A[HD]"
+    },
+    "vitamin-c": {
+      "title": "Can vitamin C harm the liver?",
+      "name": "vitamin C",
+      "category": "E"
+    },
+    "vitamin-e": {
+      "title": "Can vitamin E harm the liver?",
+      "name": "vitamin E",
+      "category": "E"
+    },
+    "vorapaxar": {
+      "title": "Can vorapaxar harm the liver?",
+      "name": "vorapaxar",
+      "category": "E"
+    },
+    "voriconazole": {
+      "title": "Can voriconazole harm the liver?",
+      "name": "voriconazole",
+      "category": "B"
+    },
+    "vorinostat": {
+      "title": "Can vorinostat harm the liver?",
+      "name": "vorinostat",
+      "category": "E"
+    },
+    "vortioxetine": {
+      "title": "Can vortioxetine harm the liver?",
+      "name": "vortioxetine",
+      "category": "E*"
+    },
+    "vosilasarm": {
+      "title": "Can vosilasarm harm the liver?",
+      "name": "vosilasarm",
+      "category": "B"
+    },
+    "vosoritide": {
+      "title": "Can vosoritide harm the liver?",
+      "name": "vosoritide",
+      "category": "E"
+    },
+    "voxelotor": {
+      "title": "Can voxelotor harm the liver?",
+      "name": "voxelotor",
+      "category": "E*"
+    },
+    "voxilaprevir": {
+      "title": "Can voxilaprevir harm the liver?",
+      "name": "voxilaprevir",
+      "category": "A"
+    },
+    "warfarin": {
+      "title": "Can warfarin harm the liver?",
+      "name": "warfarin",
+      "category": "C"
+    },
+    "zafirlukast": {
+      "title": "Can zafirlukast harm the liver?",
+      "name": "zafirlukast",
+      "category": "C"
+    },
+    "zaleplon": {
+      "title": "Can zaleplon harm the liver?",
+      "name": "zaleplon",
+      "category": "E"
+    },
+    "zanubrutinib": {
+      "title": "Can zanubrutinib harm the liver?",
+      "name": "zanubrutinib",
+      "category": "E*"
+    },
+    "zidovudine": {
+      "title": "Can zidovudine harm the liver?",
+      "name": "zidovudine",
+      "category": "B"
+    },
+    "zileuton": {
+      "title": "Can zileuton harm the liver?",
+      "name": "zileuton",
+      "category": "D"
+    },
+    "ziprasidone": {
+      "title": "Can ziprasidone harm the liver?",
+      "name": "ziprasidone",
+      "category": "D"
+    },
+    "zoledronic-acid": {
+      "title": "Can zoledronic acid harm the liver?",
+      "name": "zoledronic acid",
+      "category": "C"
+    },
+    "zolmitriptan": {
+      "title": "Can zolmitriptan harm the liver?",
+      "name": "zolmitriptan",
+      "category": "D"
+    },
+    "zolpidem": {
+      "title": "Can zolpidem harm the liver?",
+      "name": "zolpidem",
+      "category": "E"
+    },
+    "zonisamide": {
+      "title": "Can zonisamide harm the liver?",
+      "name": "zonisamide",
+      "category": "D"
+    }
+  }
+}

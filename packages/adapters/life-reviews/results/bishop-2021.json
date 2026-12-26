@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/1365-2664.13830",
+  "published": "2021-05-01",
+  "title": "Quantifying crop pollinator dependence and its heterogeneity using multi‐level meta‐analysis",
+  "authors": "Bishop and Nakagawa (2021)",
+  "results": {
+    "bean-pollination": {
+      "title": "Do field beans yield less without pollination?",
+      "topic": "Pollination",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "percentage yield reduction without pollination",
+      "finding": "Our overall estimate of pollination benefit to faba bean yield, expressed as the percentage yield reduction without pollination, is 32.9% (confidence interval: 21%–43%)."
+    }
+  }
+}

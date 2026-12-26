@@ -1,0 +1,17 @@
+{
+  "doi": "10.1101/2020.09.24.20201293",
+  "published": "2020-09-25",
+  "title": "Personal protective equipment for reducing the risk of COVID-19 infection among healthcare workers involved in emergency trauma surgery during the pandemic: an umbrella review",
+  "authors": "Griswold et al. (2020)",
+  "results": {
+    "masks-workers": {
+      "title": "Do masks and respirators protect health workers from coronaviruses?",
+      "topic": "Protection at work",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "There is high certainty that the use of N95 respirators",
+      "finding": "SUMMARY OF FINDINGS There is high certainty that the use of N95 respirators and surgical masks are associated with a reduced risk of coronaviruses respiratory illness when compared with no mask use.",
+      "certainty": "high"
+    }
+  }
+}

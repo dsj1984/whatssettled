@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/csp2.14",
+  "published": "2019-03-20",
+  "title": "Meta-analysis of management effects on biodiversity in plantation and secondary forests of Japan",
+  "authors": "Spake et al. (2019)",
+  "results": {
+    "thinning-japan": {
+      "title": "Does thinning of tree plantations in Japan bring more species?",
+      "topic": "Forest management",
+      "subfield": "1107",
+      "result": "confirmed",
+      "word": "substantially increases the richness and abundance of several taxa",
+      "finding": "Plantation thinning substantially increases the richness and abundance of several taxa."
+    },
+    "secondary-japan": {
+      "title": "Does light use of old farm woodlands in Japan help wildlife?",
+      "topic": "Forest management",
+      "subfield": "1107",
+      "result": "stated_open",
+      "word": "insufficient evidence base",
+      "finding": "We find an insufficient evidence base is available to allow for a meaningful synthesis of low-intensity management effects in historically managed secondary forests, with studies varying widely in scale and reported outcomes."
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "guideline": "Management of Type 2 Diabetes Mellitus",
+  "published": "2023",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/diabetes/VADOD-Diabetes-CPG-Provider-Summary_final_508.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do walking and healthy eating help with prediabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with prediabetes, we suggest aerobic exercise (such as walking 8–9 miles a week) and healthy eating (with a goal weight loss >3%) to achieve a reduction in body fat mass, weight loss, and improvement in fasting blood glucose."
+    },
+    "2": {
+      "title": "Does metformin prevent diabetes in people at high risk?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with prediabetes who have participated in healthy lifestyle modification and remain at high risk for progression to type 2 diabetes mellitus, we suggest evaluating patient characteristics (e.g., age, life expectancy, co-occurring conditions, BMI, other risk factors) and offering metformin or other select medications to reduce the risk of progression from prediabetes to type 2 diabetes mellitus."
+    },
+    "3": {
+      "title": "Does care by phone or video help people with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with type 2 diabetes mellitus, we suggest offering health care delivered through telehealth interventions to improve outcomes."
+    },
+    "4": {
+      "title": "Does screening for distress help people with diabetes?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against routine screening or using a specific tool to screen for or diagnose diabetes distress."
+    },
+    "5": {
+      "title": "Do simple tests reveal liver scarring in people with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with type 2 diabetes mellitus and co-occurring non-alcoholic fatty liver disease, we suggest clinicians should assess for fibrosis using a non-invasive tool (e.g., Fibrosis-4)."
+    },
+    "6": {
+      "title": "Does screening for falls and memory problems help people with diabetes?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "In adults with type 2 diabetes mellitus, there is insufficient evidence to recommend for or against routine screening for fall risk and cognitive impairment to improve outcomes."
+    },
+    "7": {
+      "title": "Does training in self-care help people with diabetes?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "In adults with type 2 diabetes mellitus, we recommend diabetes self-management education and support."
+    },
+    "8": {
+      "title": "Do strong swings in blood sugar predict harm in diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "For adults with type 2 diabetes mellitus, we suggest using high glycemic variability over time (e.g., fluctuation in HbA1c or fasting blood glucose) as a prognostic indicator for risk of hypoglycemia, morbidity, and mortality."
+    },
+    "9": {
+      "title": "Is a personal blood sugar target best in diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest setting an individualized HbA1c target range based on the clinician’s appraisal of the risk benefit ratio, patient characteristics, presence or absence of type 2 diabetes mellitus complications, comorbidities, and life expectancy."
+    },
+    "11": {
+      "title": "Do continuous glucose monitors help people who use insulin?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In insulin-treated adults with type 2 diabetes mellitus who are not achieving glycemic goals, we suggest real-time continuous glucose monitoring to decrease hypoglycemia and improve HbA1c."
+    },
+    "12": {
+      "title": "Does a Mediterranean diet help with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "For adults with type 2 diabetes mellitus, we suggest a Mediterranean style diet to improve glycemic control, body weight, and hypertension."
+    },
+    "14": {
+      "title": "Does a vegetarian diet help with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "For adults with type 2 diabetes mellitus, we suggest a vegetarian dietary pattern for glycemic control and weight loss."
+    },
+    "15": {
+      "title": "Does intermittent fasting help with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak against",
+      "text": "For adults with type 2 diabetes mellitus, we suggest against intermittent fasting."
+    },
+    "16": {
+      "title": "Does exercise help with diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with type 2 diabetes mellitus, we suggest regular physical activity to improve glycemic control, including but not limited to aerobic exercise, resistance training, or tai chi."
+    },
+    "17": {
+      "title": "Does mindfulness ease stress from diabetes?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "In adults with stress related to type 2 diabetes mellitus, we suggest offering a mindfulness-based stress reduction program for short-term improvement."
+    },
+    "18": {
+      "title": "Do acupuncture, yoga or massage help with distress from diabetes?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "For adults with type 2 diabetes and diabetes distress, there is insufficient evidence to recommend for or against the use of acupuncture, biofeedback, hypnosis, guided imagery, massage therapy, yoga, or tai-chi to improve outcomes."
+    },
+    "19": {
+      "title": "Do GLP-1 drugs or SGLT2 inhibitors protect the heart in diabetes?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "For adults with type 2 diabetes mellitus with atherosclerotic cardiovascular disease, we recommend glucagon-like peptide-1 receptor agonists or sodium-glucose cotransporter-2 inhibitors with proven cardiovascular benefits to decrease the risk of major adverse cardiovascular events."
+    },
+    "21": {
+      "title": "Do SGLT2 inhibitors help people with diabetes and heart failure?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "For adults with type 2 diabetes mellitus and heart failure, we recommend a sodium-glucose cotransporter-2 inhibitor to prevent hospital admissions for heart failure."
+    },
+    "22": {
+      "title": "Do SGLT2 inhibitors protect the kidneys in diabetes?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "For adults with type 2 diabetes mellitus and chronic kidney disease, we recommend sodium-glucose cotransporter-2 inhibitors with proven renal protection to improve renal outcomes."
+    },
+    "23": {
+      "title": "Do GLP-1 drugs protect the kidneys in diabetes?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "For adults with type 2 diabetes mellitus and chronic kidney disease who are not good candidates for a sodium-glucose cotransporter-2 inhibitor, we recommend a glucagon-like peptide-1 receptor agonist with proven renal protection to improve macroalbuminuria."
+    },
+    "26": {
+      "title": "What is the safest treatment of diabetes for frail people?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "In adults with type 2 diabetes mellitus who have co-occurring cognitive impairment or risk of falls, there is insufficient evidence to recommend for or against specific treatment strategies for glucose lowering to reduce the risk of harms."
+    }
+  }
+}

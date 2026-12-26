@@ -1,0 +1,73 @@
+{
+  "guideline": "Management of Adult Overweight and Obesity",
+  "published": "2025",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/obesity/OBE-CPG_2025-Provider-Summary_v17_20251201.pdf",
+  "recommendations": {
+    "2": {
+      "title": "Do programs of diet, exercise and coaching help with obesity?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "We recommend offering an in-person group or individual comprehensive lifestyle intervention that always includes behavioral, dietary, and physical activity components for patients with overweight or obesity."
+    },
+    "3": {
+      "title": "Do follow-up programs help people keep weight off?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest offering a comprehensive lifestyle intervention for weight maintenance to patients who have completed a comprehensive lifestyle intervention for weight loss."
+    },
+    "5": {
+      "title": "Is one format of a weight loss program better than another?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against a specific number of sessions, or a specific technology (except for telephone, see Recommendation 4), as the primary mode of delivery of a comprehensive lifestyle intervention."
+    },
+    "7": {
+      "title": "Is one diet better for losing weight than another?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "For weight loss and weight maintenance, there is insufficient evidence to recommend either for or against a particular dietary approach and/or strategy over another."
+    },
+    "8": {
+      "title": "Does any kind of physical activity help control weight?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest physical activity of any type for weight management and other health outcomes, and as the physical activity component of a comprehensive lifestyle intervention."
+    },
+    "10": {
+      "title": "Does therapy help people who feel shame about their weight?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest offering cognitive behavioral interventions to individuals experiencing internalized weight bias and stigma."
+    },
+    "17": {
+      "title": "Do semaglutide or tirzepatide help people lose weight and keep it off?",
+      "subfield": "2712",
+      "strength": "Strong for",
+      "text": "We recommend semaglutide or tirzepatide for both weight loss and to maintain weight loss, in conjunction with a comprehensive lifestyle intervention, in patients with a body mass index ≥27 kg/m2 who also have an obesity-associated condition; and those who have a body mass index ≥30 kg/m2."
+    },
+    "18": {
+      "title": "Do phentermine/topiramate or liraglutide help people lose weight?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest phentermine/topiramate extended release(ER) or liraglutide for both weight loss and to maintain weight loss, in conjunction with a comprehensive lifestyle intervention, in patients with a body mass index ≥27 kg/m2 who also have an obesity-associated condition; and, those who have a body mass index ≥30 kg/m2."
+    },
+    "19": {
+      "title": "Does naltrexone/bupropion help people lose weight?",
+      "subfield": "2712",
+      "strength": "Weak for",
+      "text": "We suggest naltrexone/bupropion extended release (ER) for weight loss, in conjunction with a comprehensive lifestyle intervention, in patients with a body mass index ≥27 kg/m2 who also have an obesity-associated condition; and those who have a body mass index ≥30 kg/m2."
+    },
+    "21": {
+      "title": "Do orlistat or metformin help people lose weight?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against orlistat, metformin, sodium glucose co-transporter type 2 inhibitors, or pramlintide for weight loss."
+    },
+    "22": {
+      "title": "Does phentermine alone help people keep weight off?",
+      "subfield": "2712",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend either for or against phentermine monotherapy, benzphetamine, diethylpropion, or phendimetrazine for weight maintenance."
+    }
+  }
+}

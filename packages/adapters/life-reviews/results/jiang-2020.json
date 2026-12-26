@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12898-020-00322-6",
+  "published": "2020-09-29",
+  "title": "Meta-analysis reveals severe pollen limitation for the flowering plants growing in East Himalaya-Hengduan Mountains region",
+  "authors": "Jiang and Xie (2020)",
+  "results": {
+    "himalaya-pollen": {
+      "title": "Do flowers of the eastern Himalaya lack pollen?",
+      "topic": "Pollination",
+      "subfield": "1110",
+      "result": "confirmed",
+      "word": "undergo severe pollen limitation",
+      "finding": "We found that the flowering plants in this area undergo severe pollen limitation [overall Hedges' d = 2.004, with a 95% confidence interval (1.3264, 2.6743)] that is much higher than that of the flowering plants growing in many other regions around the world."
+    }
+  }
+}

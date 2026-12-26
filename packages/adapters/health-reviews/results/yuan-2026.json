@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2026.1857001",
+  "published": "2026-07-01",
+  "title": "Effects of music therapy on delirium, clinical outcomes, and psychological and sleep outcomes in adult ICU patients: a systematic review and meta-analysis",
+  "authors": "Yuan et al. (2026)",
+  "results": {
+    "music-delirium": {
+      "title": "Does music therapy prevent delirium in intensive care?",
+      "topic": "Delirium",
+      "subfield": "2911",
+      "result": "confirmed",
+      "word": "high-quality evidence for delirium incidence",
+      "finding": "GRADE grading indicated high-quality evidence for delirium incidence and ICU length of stay.",
+      "certainty": "high"
+    }
+  }
+}

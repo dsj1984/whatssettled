@@ -1,0 +1,17 @@
+{
+  "doi": "10.1136/bmjmed-2025-002400",
+  "published": "2026-04-10",
+  "title": "Primary care and community interventions for multimorbidity involving depression or anxiety: systematic review with meta-analysis",
+  "authors": "Sweeney et al. (2026)",
+  "results": {
+    "organized-depression": {
+      "title": "Does organized care ease depression in people with several illnesses?",
+      "topic": "Organization of care",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "High quality evidence was found for organisational interventions",
+      "finding": "High quality evidence was found for organisational interventions (n=10, including collaborative care, stepped care, and post-discharge interventions) which resulted in small improvements in symptoms of depression (standardised mean difference -0.25, 95% confidence interval (CI) -0.43 to -0.06) and quality of life (0.21, 0.01 to 0.41), but had no effect on symptoms of anxiety at the end of the intervention.",
+      "certainty": "high"
+    }
+  }
+}

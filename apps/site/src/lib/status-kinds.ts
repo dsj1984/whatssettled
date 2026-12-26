@@ -131,6 +131,18 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     rules: ['E29'],
     finding: true,
   },
+  'weakly-recommended': {
+    mark: 'none',
+    note: 'A panel suggests it, and calls its own advice weak because the evidence is',
+    rules: ['E42'],
+    finding: true,
+  },
+  'weakly-advised-against': {
+    mark: 'none',
+    note: 'A panel suggests not to do it, and calls its own advice weak because the evidence is',
+    rules: ['E43'],
+    finding: true,
+  },
   approved: {
     mark: 'listed',
     note: 'An office allows it under its own rules. That is a decision, and not a study',

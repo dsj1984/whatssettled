@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/gcb.16770",
+  "published": "2023-05-30",
+  "title": "Temperature change effects on marine fish range shifts: A meta-analysis of ecological and methodological predictors",
+  "authors": "Dahms and Killen (2023)",
+  "results": {
+    "fish-poleward": {
+      "title": "Do fish move toward the poles faster where the sea warms faster?",
+      "topic": "Warm oceans",
+      "subfield": "own:marine-life",
+      "result": "confirmed",
+      "word": "poleward responses increased with rate of temperature change",
+      "finding": "While poleward responses increased with rate of temperature change and latitude, niche was a key factor in predicting both depth (18% of variation) and latitudinal responses (13%), with methodological predictors explaining between 10% and 28% of the observed variance in marine fish responses to temperature change."
+    }
+  }
+}

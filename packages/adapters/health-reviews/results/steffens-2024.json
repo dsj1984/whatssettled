@@ -1,0 +1,17 @@
+{
+  "doi": "10.1245/s10434-024-15593-2",
+  "published": "2024-06-24",
+  "title": "Effectiveness of Prehabilitation Modalities on Postoperative Outcomes Following Colorectal Cancer Surgery: A Systematic Review of Randomised Controlled Trials",
+  "authors": "Steffens et al. (2024)",
+  "results": {
+    "nutrition-bowel": {
+      "title": "Does extra nutrition before bowel cancer surgery prevent infections?",
+      "topic": "Exercise before surgery",
+      "subfield": "2916",
+      "result": "assessed_medium",
+      "word": "preoperative nutrition significantly reduced postoperative infectious complications",
+      "finding": "There was moderate-quality evidence that preoperative nutrition significantly reduced postoperative infectious complications (relative risk 0.65, 95% confidence interval [CI] 0.45-0.94) and low-quality evidence on reducing the length of hospital stay (mean difference 0.87, 95% CI 0.17-1.58) compared with control.",
+      "certainty": "moderate"
+    }
+  }
+}

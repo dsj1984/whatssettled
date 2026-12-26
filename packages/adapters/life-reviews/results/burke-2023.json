@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.14266",
+  "published": "2023-06-06",
+  "title": "The impact of rising temperatures on the prevalence of coral diseases and its predictability: A global meta-analysis",
+  "authors": "Burke et al. (2023)",
+  "results": {
+    "coral-disease": {
+      "title": "Do warmer seas spread coral diseases?",
+      "topic": "Coral reefs",
+      "subfield": "own:marine-life",
+      "result": "confirmed",
+      "word": "associated with global increases in the mean and variability in coral disease prevalence",
+      "finding": "We found that both rising average summer SST and WSSTA were associated with global increases in the mean and variability in coral disease prevalence."
+    }
+  }
+}

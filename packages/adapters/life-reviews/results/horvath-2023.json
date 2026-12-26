@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsos.230303",
+  "published": "2023-09-06",
+  "title": "Phylogenetic meta-analysis reveals system-specific behavioural type-behavioural predictability correlations",
+  "authors": "Horváth et al. (2023)",
+  "results": {
+    "bold-predictable": {
+      "title": "Are bold animals less predictable than shy ones?",
+      "topic": "Animal behavior",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "did not differ from zero",
+      "finding": "The general correlation between behavioural type and predictability did not differ from zero."
+    }
+  }
+}

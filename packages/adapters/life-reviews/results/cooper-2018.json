@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/evl3.79",
+  "published": "2018-08-16",
+  "title": "Ageing with a silver-spoon: A meta-analysis of the effect of developmental environment on senescence",
+  "authors": "Cooper and Kruuk (2018)",
+  "results": {
+    "silver-spoon": {
+      "title": "Does a good start in life slow the aging of wild animals?",
+      "topic": "Aging of animals",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "no evidence that developmental environment affected rates of survival senescence",
+      "finding": "We found no evidence that developmental environment affected rates of survival senescence (βmean = -1.2 × 10-4 ± 0.022SE)."
+    }
+  }
+}

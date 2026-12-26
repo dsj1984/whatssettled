@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-020-59035-x",
+  "published": "2020-02-06",
+  "title": "Shift work and risk of skin cancer: A systematic review and meta-analysis",
+  "authors": "Yousef et al. (2020)",
+  "results": {
+    "shift-melanoma": {
+      "title": "Do shift workers get melanoma more often?",
+      "topic": "Shift work",
+      "subfield": "2739",
+      "result": "candidate",
+      "word": "associated with increased risk of melanoma",
+      "finding": "Overall, ever shift work, was associated with increased risk of melanoma (RR = 1.10, 95% CI = 1.05-1.16) and a significant decrease in the risk of BCC (RR = 0.90, 95% CI = 0.88-0.93)."
+    }
+  }
+}

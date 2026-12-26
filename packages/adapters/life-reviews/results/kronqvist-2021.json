@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ani11113163",
+  "published": "2021-11-05",
+  "title": "Effects of Replacing Grass with Foliage on Growth Rate and Feed Intake in Goats-A Systematic Review and Meta-Analysis",
+  "authors": "Kronqvist et al. (2021)",
+  "results": {
+    "foliage-goats": {
+      "title": "Do goats gain more weight on leaves of shrubs and trees than on grass?",
+      "topic": "Goat feed",
+      "subfield": "3402",
+      "result": "confirmed",
+      "word": "inclusion of foliage increased feed intake",
+      "finding": "The results showed that inclusion of foliage increased feed intake (Hedges' d = 1.350, SE = 0.388) and average daily weight gain (Hedges' d = 1.417, SE = 0.444) compared with a grass-based control."
+    }
+  }
+}

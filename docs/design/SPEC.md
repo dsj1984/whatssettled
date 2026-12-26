@@ -1448,6 +1448,7 @@ These rules come first when a source with a list of its own takes a position:
 | E26 | `confirmed` by reviews of the evidence only | Supported by the evidence, according to {source}. |
 | E28 | `confirmed` by panels that give advice only | Recommended by {source}. |
 | E29 | `not_replicated` by such panels only | Advised against by {source}. |
+| E43 | `disputed` by such panels only | Weakly advised against by {source}. |
 | E30 | `confirmed` by regulators only | Approved by {source}. |
 | E31 | `refuted` by regulators only | Rejected by {source}. |
 | E34 | `solved_unspecified` for a disease | Wiped out, according to {source}. |
@@ -1464,6 +1465,7 @@ These rules come first when a source with a list of its own takes a position:
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
+| E42 | `candidate` by panels that give advice only, and nothing above | Weakly recommended by {source}. |
 | E27 | `candidate` by reviews of the evidence only, and nothing above | Some evidence supports it, according to {source}. That is not enough to be sure. |
 | E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
 | E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |

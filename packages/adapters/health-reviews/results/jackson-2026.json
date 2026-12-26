@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/89214",
+  "published": "2026-07-02",
+  "title": "The Effectiveness of Parent-Targeted Digital Health Interventions on Breastfeeding Practices: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Jackson et al. (2026)",
+  "results": {
+    "breastfeeding-apps": {
+      "title": "Do apps and online help lead parents to breastfeed longer?",
+      "topic": "Breastfeeding",
+      "subfield": "2911",
+      "result": "assessed_medium",
+      "word": "DHIs may improve breastfeeding duration",
+      "finding": "Pooled results indicated with moderate certainty that DHIs may improve breastfeeding duration (standardized mean difference 0.48, 95% CI 0.29-0.67; I2=0%; 7 trials, 716 participants).",
+      "certainty": "moderate"
+    }
+  }
+}

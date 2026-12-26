@@ -1,0 +1,17 @@
+{
+  "doi": "10.1136/bmjmed-2025-001343",
+  "published": "2025-09-09",
+  "title": "Effectiveness of different de-implementation strategies in primary care: systematic review and meta-analysis",
+  "authors": "Raudasoja et al. (2025)",
+  "results": {
+    "audit-low-value": {
+      "title": "Does feedback to doctors reduce care that does not help?",
+      "topic": "Organization of care",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "provider education combined with audit and feedback reduced the use of targeted low value care",
+      "finding": "The certainty of the evidence was moderate that provider education combined with audit and feedback reduced the use of targeted low value care (odds ratio 0.73, 95% confidence interval (95% CI) 0.63 to 0.84).",
+      "certainty": "moderate"
+    }
+  }
+}

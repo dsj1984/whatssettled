@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/ele.70036",
+  "published": "2025-01-01",
+  "title": "Pollination Across the Diel Cycle: A Global Meta-Analysis",
+  "authors": "Kendall and Nicholson (2025)",
+  "results": {
+    "night-pollination": {
+      "title": "Do flowers set more seed after pollination by day than by night?",
+      "topic": "Pollination",
+      "subfield": "1110",
+      "result": "not_replicated",
+      "word": "overall lack of difference in pollination between day and night",
+      "finding": "Our synthesis revealed an overall lack of difference in pollination between day and night; many plant species (90% of studied spp.) exhibit similar pollination success across the diel cycle."
+    }
+  }
+}

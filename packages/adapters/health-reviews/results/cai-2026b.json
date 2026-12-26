@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/metabo16100784",
+  "published": "2026-10-16",
+  "title": "Caffeine Intake and Performance Outcomes in Taekwondo Athletes: A Systematic Review and Meta-Analysis",
+  "authors": "Cai et al. (2026)",
+  "results": {
+    "caffeine-taekwondo": {
+      "title": "Does caffeine make taekwondo athletes more explosive?",
+      "topic": "Sports nutrition",
+      "subfield": "2732",
+      "result": "assessed_medium",
+      "word": "favorable pooled effects for explosive performance",
+      "finding": "Caffeine supplementation was associated with favorable pooled effects for explosive performance (Hedges' g = 0.40; 95% CI 0.07-0.72; moderate-certainty evidence), reaction agility (g = 1.43; 95% CI 0.79-2.08; low-certainty evidence), technical accuracy (g = 1.05; 95% CI 0.32-1.77; low-certainty evidence), FSKT-10s performance (g = 3.31; 95% CI 1.42-5.19; very-low-certainty evidence), and FSKT-mult performance (g = 4.29; 95% CI 1.88-6.70; very-low-certainty evidence).",
+      "certainty": "moderate"
+    }
+  }
+}

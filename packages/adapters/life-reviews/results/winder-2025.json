@@ -1,0 +1,16 @@
+{
+  "doi": "10.7554/elife.87018",
+  "published": "2025-03-31",
+  "title": "No evidence for a trade-off between reproduction and survival in a meta-analysis across birds",
+  "authors": "Winder et al. (2025)",
+  "results": {
+    "birds-brood-cost": {
+      "title": "Do birds that raise more young pay for it with a shorter life?",
+      "topic": "Life of birds",
+      "subfield": "own:birds",
+      "result": "not_replicated",
+      "word": "reproduction presented negligible costs",
+      "finding": "Fitness projections using the overall effect size revealed that reproduction presented negligible costs, except when reproductive effort was forced beyond the maximum level observed within species, to that seen between species."
+    }
+  }
+}

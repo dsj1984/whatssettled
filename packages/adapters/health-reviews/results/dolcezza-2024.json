@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/jcm14010010",
+  "published": "2024-12-24",
+  "title": "Relationship Between Rheumatoid Arthritis and Periodontal Disease-Systematic Review and Meta-Analysis",
+  "authors": "Dolcezza et al. (2024)",
+  "results": {
+    "gums-arthritis": {
+      "title": "Does gum treatment ease rheumatoid arthritis?",
+      "topic": "Gum disease",
+      "subfield": "3506",
+      "result": "candidate",
+      "word": "treatment showed a mean reduction of -0.39 DAS points",
+      "finding": "For DAS28, treatment showed a mean reduction of -0.39 DAS points, with a 95% CI between -0.46 and -0.31 (z-test = -10.3)"
+    }
+  }
+}

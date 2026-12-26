@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ijerph22060942",
+  "published": "2025-06-16",
+  "title": "Occupational Health Effects of Chlorine Spraying in Healthcare Workers: A Systematic Review and Meta-Analysis of Alternative Disinfectants and Application Methods",
+  "authors": "Fontana et al. (2025)",
+  "results": {
+    "chlorine-spray": {
+      "title": "Do disinfectant sprays harm the lungs of health workers?",
+      "topic": "Hazards at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "likely increases respiratory risk in HCWs",
+      "finding": "Exposure to chlorine-based products, glutaraldehyde, spraying, and GDTs likely increases respiratory risk in HCWs, as supported by moderate-certainty evidence.",
+      "certainty": "moderate"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rspb.2020.1754",
+  "published": "2020-10-07",
+  "title": "Stress in the city: meta-analysis indicates no overall evidence for stress in urban vertebrates",
+  "authors": "Iglesias-Carrasco et al. (2020)",
+  "results": {
+    "city-stress": {
+      "title": "Are animals in cities more stressed than those in the wild?",
+      "topic": "Wildlife in cities",
+      "subfield": "1103",
+      "result": "not_replicated",
+      "word": "We found no effect of urbanization on glucocorticoid levels",
+      "finding": "We found no effect of urbanization on glucocorticoid levels, and none of sex, season, life stage, taxon, size of the city nor methodology accounted for variation in the observed effect sizes."
+    }
+  }
+}

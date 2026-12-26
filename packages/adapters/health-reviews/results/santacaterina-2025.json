@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/77161",
+  "published": "2025-12-09",
+  "title": "Telerehabilitation in Postoperative Breast Cancer Care: Systematic Review and Meta-Analysis",
+  "authors": "Santacaterina et al. (2025)",
+  "results": {
+    "breast-tele": {
+      "title": "Does rehabilitation by video improve life after breast cancer surgery?",
+      "topic": "Rehabilitation at home",
+      "subfield": "2742",
+      "result": "assessed_medium",
+      "word": "Telerehabilitation significantly improved QoL",
+      "finding": "Telerehabilitation significantly improved QoL (standardized mean difference [SMD] 0.59; 95% CI 0.24-0.95; moderate certainty) and grip strength (mean difference [MD] 2.93; 95% CI 0.82-5.04 kg; low certainty), and significantly reduced pain (SMD -0.50; 95% CI -0.79 to -0.22; low certainty).",
+      "certainty": "moderate"
+    }
+  }
+}

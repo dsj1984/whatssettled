@@ -1,0 +1,5753 @@
+{
+  "published": "2026-04-02",
+  "drugs": {
+    "abacavir": {
+      "title": "Can abacavir harm the liver?",
+      "name": "Abacavir sulfate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "abatacept": {
+      "title": "Can abatacept harm the liver?",
+      "name": "Abatacept",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "abemaciclib": {
+      "title": "Can abemaciclib harm the liver?",
+      "name": "Abemaciclib",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "abiraterone": {
+      "title": "Can abiraterone harm the liver?",
+      "name": "Abiraterone acetate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "acalabrutinib": {
+      "title": "Can acalabrutinib harm the liver?",
+      "name": "Acalabrutinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "acamprosate": {
+      "title": "Can acamprosate harm the liver?",
+      "name": "Acamprosate calcium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "acarbose": {
+      "title": "Can acarbose harm the liver?",
+      "name": "Acarbose",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "acebutolol": {
+      "title": "Can acebutolol harm the liver?",
+      "name": "Acebutolol hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "acetaminophen": {
+      "title": "Can acetaminophen harm the liver?",
+      "name": "Acetaminophen",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "acetazolamide": {
+      "title": "Can acetazolamide harm the liver?",
+      "name": "Acetazolamide",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "acetylcysteine": {
+      "title": "Can acetylcysteine harm the liver?",
+      "name": "Acetylcysteine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "acitretin": {
+      "title": "Can acitretin harm the liver?",
+      "name": "Acitretin",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "acyclovir": {
+      "title": "Can acyclovir harm the liver?",
+      "name": "Acyclovir",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "adalimumab": {
+      "title": "Can adalimumab harm the liver?",
+      "name": "Adalimumab",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "agalsidase-beta": {
+      "title": "Can agalsidase beta harm the liver?",
+      "name": "Agalsidase beta",
+      "concern": "No",
+      "label": "No match"
+    },
+    "albendazole": {
+      "title": "Can albendazole harm the liver?",
+      "name": "Albendazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "albuterol": {
+      "title": "Can albuterol harm the liver?",
+      "name": "Albuterol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "aldesleukin": {
+      "title": "Can aldesleukin harm the liver?",
+      "name": "Aldesleukin",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "alectinib": {
+      "title": "Can alectinib harm the liver?",
+      "name": "Alectinib hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "alemtuzumab": {
+      "title": "Can alemtuzumab harm the liver?",
+      "name": "Alemtuzumab",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "alendronate": {
+      "title": "Can alendronate harm the liver?",
+      "name": "Alendronate sodium",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "alfentanil": {
+      "title": "Can alfentanil harm the liver?",
+      "name": "Alfentanil hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "alfuzosin": {
+      "title": "Can alfuzosin harm the liver?",
+      "name": "Alfuzosin hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "alglucosidase-alfa": {
+      "title": "Can alglucosidase alfa harm the liver?",
+      "name": "Alglucosidase alfa",
+      "concern": "No",
+      "label": "No match"
+    },
+    "aliskiren": {
+      "title": "Can aliskiren harm the liver?",
+      "name": "Aliskiren hemifumarate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "allopurinol": {
+      "title": "Can allopurinol harm the liver?",
+      "name": "Allopurinol",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "almotriptan": {
+      "title": "Can almotriptan harm the liver?",
+      "name": "Almotriptan malate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "alogliptin": {
+      "title": "Can alogliptin harm the liver?",
+      "name": "Alogliptin benzoate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "alosetron": {
+      "title": "Can alosetron harm the liver?",
+      "name": "Alosetron hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "alpelisib": {
+      "title": "Can alpelisib harm the liver?",
+      "name": "Alpelisib",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "alprazolam": {
+      "title": "Can alprazolam harm the liver?",
+      "name": "Alprazolam",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "altretamine": {
+      "title": "Can altretamine harm the liver?",
+      "name": "Altretamine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "amantadine": {
+      "title": "Can amantadine harm the liver?",
+      "name": "Amantadine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ambrisentan": {
+      "title": "Can ambrisentan harm the liver?",
+      "name": "Ambrisentan",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "amikacin": {
+      "title": "Can amikacin harm the liver?",
+      "name": "Amikacin sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "amiloride": {
+      "title": "Can amiloride harm the liver?",
+      "name": "Amiloride hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "amiodarone": {
+      "title": "Can amiodarone harm the liver?",
+      "name": "Amiodarone hydrochloride",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "amisulpride": {
+      "title": "Can amisulpride harm the liver?",
+      "name": "Amisulpride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "amitriptyline": {
+      "title": "Can amitriptyline harm the liver?",
+      "name": "Amitriptyline hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "amlodipine": {
+      "title": "Can amlodipine harm the liver?",
+      "name": "Amlodipine besylate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "amoxapine": {
+      "title": "Can amoxapine harm the liver?",
+      "name": "Amoxapine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "amoxicillin": {
+      "title": "Can amoxicillin harm the liver?",
+      "name": "Amoxicillin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ampicillin": {
+      "title": "Can ampicillin harm the liver?",
+      "name": "Ampicillin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "amprenavir": {
+      "title": "Can amprenavir harm the liver?",
+      "name": "Amprenavir",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "anagrelide": {
+      "title": "Can anagrelide harm the liver?",
+      "name": "Anagrelide hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "anakinra": {
+      "title": "Can anakinra harm the liver?",
+      "name": "Anakinra",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "anastrozole": {
+      "title": "Can anastrozole harm the liver?",
+      "name": "Anastrozole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "anidulafungin": {
+      "title": "Can anidulafungin harm the liver?",
+      "name": "Anidulafungin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "antithymocyte-globulin": {
+      "title": "Can antithymocyte globulin harm the liver?",
+      "name": "Antithymocyte globulin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "apalutamide": {
+      "title": "Can apalutamide harm the liver?",
+      "name": "Apalutamide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "apixaban": {
+      "title": "Can apixaban harm the liver?",
+      "name": "Apixaban",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "apomorphine": {
+      "title": "Can apomorphine harm the liver?",
+      "name": "Apomorphine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "apremilast": {
+      "title": "Can apremilast harm the liver?",
+      "name": "Apremilast",
+      "concern": "No",
+      "label": "No match"
+    },
+    "aprepitant": {
+      "title": "Can aprepitant harm the liver?",
+      "name": "Aprepitant",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "aripiprazole": {
+      "title": "Can aripiprazole harm the liver?",
+      "name": "Aripiprazole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "armodafinil": {
+      "title": "Can armodafinil harm the liver?",
+      "name": "Armodafinil",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "artesunate": {
+      "title": "Can artesunate harm the liver?",
+      "name": "Artesunate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "asciminib": {
+      "title": "Can asciminib harm the liver?",
+      "name": "Asciminib hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "asparaginase": {
+      "title": "Can asparaginase harm the liver?",
+      "name": "Asparaginase",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "aspirin": {
+      "title": "Can aspirin harm the liver?",
+      "name": "Aspirin",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "atazanavir": {
+      "title": "Can atazanavir harm the liver?",
+      "name": "Atazanavir sulfate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "atenolol": {
+      "title": "Can atenolol harm the liver?",
+      "name": "Atenolol",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "atogepant": {
+      "title": "Can atogepant harm the liver?",
+      "name": "Atogepant",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "atomoxetine": {
+      "title": "Can atomoxetine harm the liver?",
+      "name": "Atomoxetine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "atorvastatin": {
+      "title": "Can atorvastatin harm the liver?",
+      "name": "Atorvastatin calcium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "atovaquone": {
+      "title": "Can atovaquone harm the liver?",
+      "name": "Atovaquone",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "atropine": {
+      "title": "Can atropine harm the liver?",
+      "name": "Atropine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "auranofin": {
+      "title": "Can auranofin harm the liver?",
+      "name": "Auranofin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "avacopan": {
+      "title": "Can avacopan harm the liver?",
+      "name": "Avacopan",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "avanafil": {
+      "title": "Can avanafil harm the liver?",
+      "name": "Avanafil",
+      "concern": "No",
+      "label": "No match"
+    },
+    "avapritinib": {
+      "title": "Can avapritinib harm the liver?",
+      "name": "Avapritinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "avatrombopag": {
+      "title": "Can avatrombopag harm the liver?",
+      "name": "Avatrombopag maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "axitinib": {
+      "title": "Can axitinib harm the liver?",
+      "name": "Axitinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "azacitidine": {
+      "title": "Can azacitidine harm the liver?",
+      "name": "Azacitidine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "azathioprine": {
+      "title": "Can azathioprine harm the liver?",
+      "name": "Azathioprine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "azithromycin": {
+      "title": "Can azithromycin harm the liver?",
+      "name": "Azithromycin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "aztreonam": {
+      "title": "Can aztreonam harm the liver?",
+      "name": "Aztreonam",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "baclofen": {
+      "title": "Can baclofen harm the liver?",
+      "name": "Baclofen",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "baloxavir": {
+      "title": "Can baloxavir harm the liver?",
+      "name": "Baloxavir marboxil",
+      "concern": "No",
+      "label": "No match"
+    },
+    "balsalazide": {
+      "title": "Can balsalazide harm the liver?",
+      "name": "Balsalazide disodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "baricitinib": {
+      "title": "Can baricitinib harm the liver?",
+      "name": "Baricitinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "basiliximab": {
+      "title": "Can basiliximab harm the liver?",
+      "name": "Basiliximab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bedaquiline": {
+      "title": "Can bedaquiline harm the liver?",
+      "name": "Bedaquiline fumarate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "belinostat": {
+      "title": "Can belinostat harm the liver?",
+      "name": "Belinostat",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "belumosudil": {
+      "title": "Can belumosudil mesylate harm the liver?",
+      "name": "Belumosudil mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "belzutifan": {
+      "title": "Can belzutifan harm the liver?",
+      "name": "Belzutifan",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "bempedoic-acid": {
+      "title": "Can bempedoic acid harm the liver?",
+      "name": "Bempedoic acid",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "benazepril": {
+      "title": "Can benazepril harm the liver?",
+      "name": "Benazepril hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "bendroflumethiazide": {
+      "title": "Can bendroflumethiazide harm the liver?",
+      "name": "Bendroflumethiazide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "benzarone": {
+      "title": "Can benzarone harm the liver?",
+      "name": "Benzarone",
+      "concern": "Most",
+      "label": "Withdrawn"
+    },
+    "benzbromarone": {
+      "title": "Can benzbromarone harm the liver?",
+      "name": "Benzbromarone",
+      "concern": "Most",
+      "label": "Withdrawn"
+    },
+    "benznidazole": {
+      "title": "Can benznidazole harm the liver?",
+      "name": "Benznidazole",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "benzphetamine": {
+      "title": "Can benzphetamine harm the liver?",
+      "name": "Benzphetamine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "benztropine": {
+      "title": "Can benztropine harm the liver?",
+      "name": "Benztropine mesylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "berotralstat": {
+      "title": "Can berotralstat harm the liver?",
+      "name": "Berotralstat hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "betaine": {
+      "title": "Can betaine harm the liver?",
+      "name": "Betaine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "betaxolol": {
+      "title": "Can betaxolol harm the liver?",
+      "name": "Betaxolol hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "betrixaban": {
+      "title": "Can betrixaban harm the liver?",
+      "name": "Betrixaban",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bevacizumab": {
+      "title": "Can bevacizumab harm the liver?",
+      "name": "Bevacizumab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bexarotene": {
+      "title": "Can bexarotene harm the liver?",
+      "name": "Bexarotene",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "bicalutamide": {
+      "title": "Can bicalutamide harm the liver?",
+      "name": "Bicalutamide",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "binimetinib": {
+      "title": "Can binimetinib harm the liver?",
+      "name": "Binimetinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "biperiden": {
+      "title": "Can biperiden harm the liver?",
+      "name": "Biperiden hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bisacodyl": {
+      "title": "Can bisacodyl harm the liver?",
+      "name": "Bisacodyl",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bisoprolol": {
+      "title": "Can bisoprolol harm the liver?",
+      "name": "Bisoprolol fumarate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "bleomycin": {
+      "title": "Can bleomycin harm the liver?",
+      "name": "Bleomycin sulfate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "bortezomib": {
+      "title": "Can bortezomib harm the liver?",
+      "name": "Bortezomib",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "bosentan": {
+      "title": "Can bosentan harm the liver?",
+      "name": "Bosentan",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "bosutinib": {
+      "title": "Can bosutinib harm the liver?",
+      "name": "Bosutinib monohydrate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "bremelanotide": {
+      "title": "Can bremelanotide harm the liver?",
+      "name": "Bremelanotide acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "brexanolone": {
+      "title": "Can brexanolone harm the liver?",
+      "name": "Brexanolone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "brexpiprazole": {
+      "title": "Can brexpiprazole harm the liver?",
+      "name": "Brexpiprazole",
+      "concern": "No",
+      "label": "No match"
+    },
+    "brigatinib": {
+      "title": "Can brigatinib harm the liver?",
+      "name": "Brigatinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "brivaracetam": {
+      "title": "Can brivaracetam harm the liver?",
+      "name": "Brivaracetam",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bromocriptine": {
+      "title": "Can bromocriptine harm the liver?",
+      "name": "Bromocriptine mesylate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "brompheniramine": {
+      "title": "Can brompheniramine harm the liver?",
+      "name": "Brompheniramine maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "budesonide": {
+      "title": "Can budesonide harm the liver?",
+      "name": "Budesonide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "bumetanide": {
+      "title": "Can bumetanide harm the liver?",
+      "name": "Bumetanide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "bupropion": {
+      "title": "Can bupropion harm the liver?",
+      "name": "Bupropion hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "buspirone": {
+      "title": "Can buspirone harm the liver?",
+      "name": "Buspirone hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "busulfan": {
+      "title": "Can busulfan harm the liver?",
+      "name": "Busulfan",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "butabarbital": {
+      "title": "Can butabarbital harm the liver?",
+      "name": "Butabarbital sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "butorphanol": {
+      "title": "Can butorphanol harm the liver?",
+      "name": "Butorphanol tartrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "cabazitaxel": {
+      "title": "Can cabazitaxel harm the liver?",
+      "name": "Cabazitaxel",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cabotegravir": {
+      "title": "Can cabotegravir harm the liver?",
+      "name": "Cabotegravir sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "cabozantinib": {
+      "title": "Can cabozantinib harm the liver?",
+      "name": "Cabozantinib s-malate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "caffeine": {
+      "title": "Can caffeine harm the liver?",
+      "name": "Caffeine citrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "calcitriol": {
+      "title": "Can calcitriol harm the liver?",
+      "name": "Calcitriol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "canagliflozin": {
+      "title": "Can canagliflozin harm the liver?",
+      "name": "Canagliflozin",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "canakinumab": {
+      "title": "Can canakinumab harm the liver?",
+      "name": "Canakinumab",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "candesartan": {
+      "title": "Can candesartan harm the liver?",
+      "name": "Candesartan cilexetil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cangrelor": {
+      "title": "Can cangrelor harm the liver?",
+      "name": "Cangrelor",
+      "concern": "No",
+      "label": "No match"
+    },
+    "cannabidiol": {
+      "title": "Can cannabidiol harm the liver?",
+      "name": "Cannabidiol",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "capecitabine": {
+      "title": "Can capecitabine harm the liver?",
+      "name": "Capecitabine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "capmatinib": {
+      "title": "Can capmatinib harm the liver?",
+      "name": "Capmatinib hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "capreomycin": {
+      "title": "Can capreomycin harm the liver?",
+      "name": "Capreomycin sulfate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "captopril": {
+      "title": "Can captopril harm the liver?",
+      "name": "Captopril",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "carbamazepine": {
+      "title": "Can carbamazepine harm the liver?",
+      "name": "Carbamazepine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "carbenicillin": {
+      "title": "Can carbenicillin harm the liver?",
+      "name": "Carbenicillin disodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "carbidopa": {
+      "title": "Can carbidopa harm the liver?",
+      "name": "Carbidopa",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "carbinoxamine": {
+      "title": "Can carbinoxamine harm the liver?",
+      "name": "Carbinoxamine maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "carboplatin": {
+      "title": "Can carboplatin harm the liver?",
+      "name": "Carboplatin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "carfilzomib": {
+      "title": "Can carfilzomib harm the liver?",
+      "name": "Carfilzomib",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "carglumic-acid": {
+      "title": "Can carglumic acid harm the liver?",
+      "name": "Carglumic acid",
+      "concern": "No",
+      "label": "No match"
+    },
+    "cariprazine": {
+      "title": "Can cariprazine harm the liver?",
+      "name": "Cariprazine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "carisoprodol": {
+      "title": "Can carisoprodol harm the liver?",
+      "name": "Carisoprodol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "carvedilol": {
+      "title": "Can carvedilol harm the liver?",
+      "name": "Carvedilol",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "casimersen": {
+      "title": "Can casimersen harm the liver?",
+      "name": "Casimersen",
+      "concern": "No",
+      "label": "No match"
+    },
+    "caspofungin": {
+      "title": "Can caspofungin harm the liver?",
+      "name": "Caspofungin acetate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "cefaclor": {
+      "title": "Can cefaclor harm the liver?",
+      "name": "Cefaclor",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefadroxil": {
+      "title": "Can cefadroxil harm the liver?",
+      "name": "Cefadroxil hemihydrate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefazolin": {
+      "title": "Can cefazolin harm the liver?",
+      "name": "Cefazolin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefdinir": {
+      "title": "Can cefdinir harm the liver?",
+      "name": "Cefdinir",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefditoren": {
+      "title": "Can cefditoren harm the liver?",
+      "name": "Cefditoren pivoxil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefepime": {
+      "title": "Can cefepime harm the liver?",
+      "name": "Cefepime hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefiderocol": {
+      "title": "Can cefiderocol harm the liver?",
+      "name": "Cefiderocol sulfate tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cefixime": {
+      "title": "Can cefixime harm the liver?",
+      "name": "Cefixime",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefoperazone": {
+      "title": "Can cefoperazone harm the liver?",
+      "name": "Cefoperazone sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefotaxime": {
+      "title": "Can cefotaxime harm the liver?",
+      "name": "Cefotaxime sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefoxitin": {
+      "title": "Can cefoxitin harm the liver?",
+      "name": "Cefoxitin sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "cefpodoxime": {
+      "title": "Can cefpodoxime harm the liver?",
+      "name": "Cefpodoxime proxetil",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cefprozil": {
+      "title": "Can cefprozil harm the liver?",
+      "name": "Cefprozil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ceftazidime": {
+      "title": "Can ceftazidime harm the liver?",
+      "name": "Ceftazidime",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ceftibuten": {
+      "title": "Can ceftibuten harm the liver?",
+      "name": "Ceftibuten dihydrate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ceftizoxime": {
+      "title": "Can ceftizoxime harm the liver?",
+      "name": "Ceftizoxime sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ceftriaxone": {
+      "title": "Can ceftriaxone harm the liver?",
+      "name": "Ceftriaxone sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cefuroxime": {
+      "title": "Can cefuroxime harm the liver?",
+      "name": "Cefuroxime sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "celecoxib": {
+      "title": "Can celecoxib harm the liver?",
+      "name": "Celecoxib",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "cenobamate": {
+      "title": "Can cenobamate harm the liver?",
+      "name": "Cenobamate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cephalexin": {
+      "title": "Can cephalexin harm the liver?",
+      "name": "Cephalexin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cephradine": {
+      "title": "Can cephradine harm the liver?",
+      "name": "Cephradine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ceritinib": {
+      "title": "Can ceritinib harm the liver?",
+      "name": "Ceritinib",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "cetirizine": {
+      "title": "Can cetirizine harm the liver?",
+      "name": "Cetirizine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cetuximab": {
+      "title": "Can cetuximab harm the liver?",
+      "name": "Cetuximab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "cevimeline": {
+      "title": "Can cevimeline harm the liver?",
+      "name": "Cevimeline hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "chenodiol": {
+      "title": "Can chenodiol harm the liver?",
+      "name": "Chenodiol",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "chlorambucil": {
+      "title": "Can chlorambucil harm the liver?",
+      "name": "Chlorambucil",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "chloramphenicol": {
+      "title": "Can chloramphenicol harm the liver?",
+      "name": "Chloramphenicol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "chlorcyclizine": {
+      "title": "Can chlorcyclizine harm the liver?",
+      "name": "Chlorcyclizine hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "chlordiazepoxide": {
+      "title": "Can chlordiazepoxide harm the liver?",
+      "name": "Chlordiazepoxide hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "chloroquine": {
+      "title": "Can chloroquine harm the liver?",
+      "name": "Chloroquine phosphate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "chlorothiazide": {
+      "title": "Can chlorothiazide harm the liver?",
+      "name": "Chlorothiazide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "chlorpheniramine": {
+      "title": "Can chlorpheniramine harm the liver?",
+      "name": "Chlorpheniramine maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "chlorpromazine": {
+      "title": "Can chlorpromazine harm the liver?",
+      "name": "Chlorpromazine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "chlorpropamide": {
+      "title": "Can chlorpropamide harm the liver?",
+      "name": "Chlorpropamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "chlorthalidone": {
+      "title": "Can chlorthalidone harm the liver?",
+      "name": "Chlorthalidone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "chlorzoxazone": {
+      "title": "Can chlorzoxazone harm the liver?",
+      "name": "Chlorzoxazone",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "cholestyramine": {
+      "title": "Can cholestyramine harm the liver?",
+      "name": "Cholestyramine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cholic-acid": {
+      "title": "Can cholic acid harm the liver?",
+      "name": "Cholic acid",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "cidofovir": {
+      "title": "Can cidofovir harm the liver?",
+      "name": "Cidofovir",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cilostazol": {
+      "title": "Can cilostazol harm the liver?",
+      "name": "Cilostazol",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cimetidine": {
+      "title": "Can cimetidine harm the liver?",
+      "name": "Cimetidine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ciprofloxacin": {
+      "title": "Can ciprofloxacin harm the liver?",
+      "name": "Ciprofloxacin hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "cisplatin": {
+      "title": "Can cisplatin harm the liver?",
+      "name": "Cisplatin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "citalopram": {
+      "title": "Can citalopram harm the liver?",
+      "name": "Citalopram hydrobromide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cladribine": {
+      "title": "Can cladribine harm the liver?",
+      "name": "Cladribine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "clarithromycin": {
+      "title": "Can clarithromycin harm the liver?",
+      "name": "Clarithromycin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "clemastine": {
+      "title": "Can clemastine harm the liver?",
+      "name": "Clemastine fumarate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "clindamycin": {
+      "title": "Can clindamycin harm the liver?",
+      "name": "Clindamycin hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "clobazam": {
+      "title": "Can clobazam harm the liver?",
+      "name": "Clobazam",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "clofarabine": {
+      "title": "Can clofarabine harm the liver?",
+      "name": "Clofarabine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "clofibrate": {
+      "title": "Can clofibrate harm the liver?",
+      "name": "Clofibrate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "clomiphene": {
+      "title": "Can clomiphene harm the liver?",
+      "name": "Clomiphene citrate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "clomipramine": {
+      "title": "Can clomipramine harm the liver?",
+      "name": "Clomipramine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "clonazepam": {
+      "title": "Can clonazepam harm the liver?",
+      "name": "Clonazepam",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "clonidine": {
+      "title": "Can clonidine harm the liver?",
+      "name": "Clonidine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "clopidogrel": {
+      "title": "Can clopidogrel harm the liver?",
+      "name": "Clopidogrel bisulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "clotrimazole": {
+      "title": "Can clotrimazole harm the liver?",
+      "name": "Clotrimazole",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "cloxacillin": {
+      "title": "Can cloxacillin harm the liver?",
+      "name": "Cloxacillin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "clozapine": {
+      "title": "Can clozapine harm the liver?",
+      "name": "Clozapine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "cobicistat": {
+      "title": "Can cobicistat harm the liver?",
+      "name": "Cobicistat",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "codeine": {
+      "title": "Can codeine harm the liver?",
+      "name": "Codeine sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "colchicine": {
+      "title": "Can colchicine harm the liver?",
+      "name": "Colchicine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "colesevelam": {
+      "title": "Can colesevelam harm the liver?",
+      "name": "Colesevelam hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "colestipol": {
+      "title": "Can colestipol harm the liver?",
+      "name": "Colestipol hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cortisone": {
+      "title": "Can cortisone harm the liver?",
+      "name": "Cortisone acetate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "crizotinib": {
+      "title": "Can crizotinib harm the liver?",
+      "name": "Crizotinib",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "crofelemer": {
+      "title": "Can crofelemer harm the liver?",
+      "name": "Crofelemer",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cyanocobalamin": {
+      "title": "Can cyanocobalamin harm the liver?",
+      "name": "Cyanocobalamin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "cyclobenzaprine": {
+      "title": "Can cyclobenzaprine harm the liver?",
+      "name": "Cyclobenzaprine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cyclophosphamide": {
+      "title": "Can cyclophosphamide harm the liver?",
+      "name": "Cyclophosphamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cycloserine": {
+      "title": "Can cycloserine harm the liver?",
+      "name": "Cycloserine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "cyclosporine": {
+      "title": "Can cyclosporine harm the liver?",
+      "name": "Cyclosporine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "cyproheptadine": {
+      "title": "Can cyproheptadine harm the liver?",
+      "name": "Cyproheptadine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "cysteamine": {
+      "title": "Can cysteamine harm the liver?",
+      "name": "Cysteamine bitartrate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "cytarabine": {
+      "title": "Can cytarabine harm the liver?",
+      "name": "Cytarabine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "dabigatran": {
+      "title": "Can dabigatran harm the liver?",
+      "name": "Dabigatran etexilate mesylate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "dabrafenib": {
+      "title": "Can dabrafenib harm the liver?",
+      "name": "Dabrafenib mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "dacarbazine": {
+      "title": "Can dacarbazine harm the liver?",
+      "name": "Dacarbazine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "dacomitinib": {
+      "title": "Can dacomitinib harm the liver?",
+      "name": "Dacomitinib",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "dactinomycin": {
+      "title": "Can dactinomycin harm the liver?",
+      "name": "Dactinomycin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "dalbavancin": {
+      "title": "Can dalbavancin harm the liver?",
+      "name": "Dalbavancin hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "dalfampridine": {
+      "title": "Can dalfampridine harm the liver?",
+      "name": "Dalfampridine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dalteparin": {
+      "title": "Can dalteparin harm the liver?",
+      "name": "Dalteparin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "danazol": {
+      "title": "Can danazol harm the liver?",
+      "name": "Danazol",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "dantrolene": {
+      "title": "Can dantrolene harm the liver?",
+      "name": "Dantrolene sodium",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "dapsone": {
+      "title": "Can dapsone harm the liver?",
+      "name": "Dapsone",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "daptomycin": {
+      "title": "Can daptomycin harm the liver?",
+      "name": "Daptomycin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "darifenacin": {
+      "title": "Can darifenacin harm the liver?",
+      "name": "Darifenacin hydrobromide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "darolutamide": {
+      "title": "Can darolutamide harm the liver?",
+      "name": "Darolutamide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "darunavir": {
+      "title": "Can darunavir harm the liver?",
+      "name": "Darunavir",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "dasatinib": {
+      "title": "Can dasatinib harm the liver?",
+      "name": "Dasatinib",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "daunorubicin": {
+      "title": "Can daunorubicin harm the liver?",
+      "name": "Daunorubicin hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "decitabine": {
+      "title": "Can decitabine harm the liver?",
+      "name": "Decitabine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "deferasirox": {
+      "title": "Can deferasirox harm the liver?",
+      "name": "Deferasirox",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "deferiprone": {
+      "title": "Can deferiprone harm the liver?",
+      "name": "Deferiprone",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "deferoxamine": {
+      "title": "Can deferoxamine harm the liver?",
+      "name": "Deferoxamine mesylate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "defibrotide": {
+      "title": "Can defibrotide harm the liver?",
+      "name": "Defibrotide sodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "degarelix": {
+      "title": "Can degarelix harm the liver?",
+      "name": "Degarelix acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "delafloxacin": {
+      "title": "Can delafloxacin harm the liver?",
+      "name": "Delafloxacin meglumine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "delavirdine": {
+      "title": "Can delavirdine harm the liver?",
+      "name": "Delavirdine mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "demeclocycline": {
+      "title": "Can demeclocycline harm the liver?",
+      "name": "Demeclocycline hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "denileukin-diftitox": {
+      "title": "Can denileukin diftitox harm the liver?",
+      "name": "Denileukin diftitox",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "desipramine": {
+      "title": "Can desipramine harm the liver?",
+      "name": "Desipramine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "desloratadine": {
+      "title": "Can desloratadine harm the liver?",
+      "name": "Desloratadine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "desvenlafaxine": {
+      "title": "Can desvenlafaxine harm the liver?",
+      "name": "Desvenlafaxine succinate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "deutetrabenazine": {
+      "title": "Can deutetrabenazine harm the liver?",
+      "name": "Deutetrabenazine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dexamethasone": {
+      "title": "Can dexamethasone harm the liver?",
+      "name": "Dexamethasone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "dexbrompheniramine": {
+      "title": "Can dexbrompheniramine harm the liver?",
+      "name": "Dexbrompheniramine maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dexchlorpheniramine": {
+      "title": "Can dexchlorpheniramine harm the liver?",
+      "name": "Dexchlorpheniramine maleate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dexlansoprazole": {
+      "title": "Can dexlansoprazole harm the liver?",
+      "name": "Dexlansoprazole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "dexmethylphenidate": {
+      "title": "Can dexmethylphenidate harm the liver?",
+      "name": "Dexmethylphenidate hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "dextroamphetamine": {
+      "title": "Can dextroamphetamine harm the liver?",
+      "name": "Dextroamphetamine sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "diclofenac": {
+      "title": "Can diclofenac harm the liver?",
+      "name": "Diclofenac sodium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "dicloxacillin": {
+      "title": "Can dicloxacillin harm the liver?",
+      "name": "Dicloxacillin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "dicyclomine": {
+      "title": "Can dicyclomine harm the liver?",
+      "name": "Dicyclomine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "didanosine": {
+      "title": "Can didanosine harm the liver?",
+      "name": "Didanosine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "diethylpropion": {
+      "title": "Can diethylpropion harm the liver?",
+      "name": "Diethylpropion hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "difelikefalin": {
+      "title": "Can difelikefalin acetate harm the liver?",
+      "name": "Difelikefalin acetate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "diflunisal": {
+      "title": "Can diflunisal harm the liver?",
+      "name": "Diflunisal",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "digoxin": {
+      "title": "Can digoxin harm the liver?",
+      "name": "Digoxin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dihydroergotamine": {
+      "title": "Can dihydroergotamine harm the liver?",
+      "name": "Dihydroergotamine mesylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "diltiazem": {
+      "title": "Can diltiazem harm the liver?",
+      "name": "Diltiazem hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "dimenhydrinate": {
+      "title": "Can dimenhydrinate harm the liver?",
+      "name": "Dimenhydrinate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dimercaprol": {
+      "title": "Can dimercaprol harm the liver?",
+      "name": "Dimercaprol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dimethyl": {
+      "title": "Can dimethyl fumarate harm the liver?",
+      "name": "Dimethyl fumarate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "diphenhydramine": {
+      "title": "Can diphenhydramine harm the liver?",
+      "name": "Diphenhydramine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "diphenoxylate": {
+      "title": "Can diphenoxylate harm the liver?",
+      "name": "Diphenoxylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dipyridamole": {
+      "title": "Can dipyridamole harm the liver?",
+      "name": "Dipyridamole",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "diroximel": {
+      "title": "Can diroximel fumarate harm the liver?",
+      "name": "Diroximel fumarate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "disopyramide": {
+      "title": "Can disopyramide harm the liver?",
+      "name": "Disopyramide phosphate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "disulfiram": {
+      "title": "Can disulfiram harm the liver?",
+      "name": "Disulfiram",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "docetaxel": {
+      "title": "Can docetaxel harm the liver?",
+      "name": "Docetaxel",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "dofetilide": {
+      "title": "Can dofetilide harm the liver?",
+      "name": "Dofetilide",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "dolasetron": {
+      "title": "Can dolasetron harm the liver?",
+      "name": "Dolasetron mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "dolutegravir": {
+      "title": "Can dolutegravir harm the liver?",
+      "name": "Dolutegravir sodium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "donepezil": {
+      "title": "Can donepezil harm the liver?",
+      "name": "Donepezil hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "doravirine": {
+      "title": "Can doravirine harm the liver?",
+      "name": "Doravirine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "doripenem": {
+      "title": "Can doripenem harm the liver?",
+      "name": "Doripenem",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "doxazosin": {
+      "title": "Can doxazosin harm the liver?",
+      "name": "Doxazosin mesylate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "doxepin": {
+      "title": "Can doxepin harm the liver?",
+      "name": "Doxepin hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "doxorubicin": {
+      "title": "Can doxorubicin harm the liver?",
+      "name": "Doxorubicin hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "doxycycline": {
+      "title": "Can doxycycline harm the liver?",
+      "name": "Doxycycline",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "doxylamine": {
+      "title": "Can doxylamine harm the liver?",
+      "name": "Doxylamine succinate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "dronabinol": {
+      "title": "Can dronabinol harm the liver?",
+      "name": "Dronabinol",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "dronedarone": {
+      "title": "Can dronedarone harm the liver?",
+      "name": "Dronedarone hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "droxidopa": {
+      "title": "Can droxidopa harm the liver?",
+      "name": "Droxidopa",
+      "concern": "No",
+      "label": "No match"
+    },
+    "duloxetine": {
+      "title": "Can duloxetine harm the liver?",
+      "name": "Duloxetine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "dutasteride": {
+      "title": "Can dutasteride harm the liver?",
+      "name": "Dutasteride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "duvelisib": {
+      "title": "Can duvelisib harm the liver?",
+      "name": "Duvelisib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "eculizumab": {
+      "title": "Can eculizumab harm the liver?",
+      "name": "Eculizumab",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "edaravone": {
+      "title": "Can edaravone harm the liver?",
+      "name": "Edaravone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "edoxaban": {
+      "title": "Can edoxaban harm the liver?",
+      "name": "Edoxaban tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "efavirenz": {
+      "title": "Can efavirenz harm the liver?",
+      "name": "Efavirenz",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "elagolix": {
+      "title": "Can elagolix harm the liver?",
+      "name": "Elagolix sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "eletriptan": {
+      "title": "Can eletriptan harm the liver?",
+      "name": "Eletriptan hydrobromide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "eliglustat": {
+      "title": "Can eliglustat harm the liver?",
+      "name": "Eliglustat tartrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "eltrombopag": {
+      "title": "Can eltrombopag harm the liver?",
+      "name": "Eltrombopag olamine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "eluxadoline": {
+      "title": "Can eluxadoline harm the liver?",
+      "name": "Eluxadoline",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "empagliflozin": {
+      "title": "Can empagliflozin harm the liver?",
+      "name": "Empagliflozin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "emtricitabine": {
+      "title": "Can emtricitabine harm the liver?",
+      "name": "Emtricitabine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "enalapril": {
+      "title": "Can enalapril harm the liver?",
+      "name": "Enalapril maleate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "enalaprilat": {
+      "title": "Can enalaprilat harm the liver?",
+      "name": "Enalaprilat",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "enasidenib": {
+      "title": "Can enasidenib harm the liver?",
+      "name": "Enasidenib mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "encorafenib": {
+      "title": "Can encorafenib harm the liver?",
+      "name": "Encorafenib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "enfuvirtide": {
+      "title": "Can enfuvirtide harm the liver?",
+      "name": "Enfuvirtide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "enoxaparin": {
+      "title": "Can enoxaparin harm the liver?",
+      "name": "Enoxaparin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "entacapone": {
+      "title": "Can entacapone harm the liver?",
+      "name": "Entacapone",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "entecavir": {
+      "title": "Can entecavir harm the liver?",
+      "name": "Entecavir",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "entrectinib": {
+      "title": "Can entrectinib harm the liver?",
+      "name": "Entrectinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "enzalutamide": {
+      "title": "Can enzalutamide harm the liver?",
+      "name": "Enzalutamide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "epirubicin": {
+      "title": "Can epirubicin harm the liver?",
+      "name": "Epirubicin hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "eplerenone": {
+      "title": "Can eplerenone harm the liver?",
+      "name": "Eplerenone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "epoetin-alfa": {
+      "title": "Can epoetin alfa harm the liver?",
+      "name": "Epoetin alfa",
+      "concern": "No",
+      "label": "No match"
+    },
+    "epoprostenol": {
+      "title": "Can epoprostenol harm the liver?",
+      "name": "Epoprostenol sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "eprosartan": {
+      "title": "Can eprosartan harm the liver?",
+      "name": "Eprosartan mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "eribulin": {
+      "title": "Can eribulin harm the liver?",
+      "name": "Eribulin mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "erlotinib": {
+      "title": "Can erlotinib harm the liver?",
+      "name": "Erlotinib hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ertapenem": {
+      "title": "Can ertapenem harm the liver?",
+      "name": "Ertapenem sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ertugliflozin": {
+      "title": "Can ertugliflozin harm the liver?",
+      "name": "Ertugliflozin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "erythromycin": {
+      "title": "Can erythromycin harm the liver?",
+      "name": "Erythromycin estolate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "escitalopram": {
+      "title": "Can escitalopram harm the liver?",
+      "name": "Escitalopram oxalate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "eslicarbazepine": {
+      "title": "Can eslicarbazepine harm the liver?",
+      "name": "Eslicarbazepine acetate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "esmolol": {
+      "title": "Can esmolol harm the liver?",
+      "name": "Esmolol hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "esomeprazole": {
+      "title": "Can esomeprazole harm the liver?",
+      "name": "Esomeprazole sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "estazolam": {
+      "title": "Can estazolam harm the liver?",
+      "name": "Estazolam",
+      "concern": "No",
+      "label": "No match"
+    },
+    "estradiol": {
+      "title": "Can estradiol harm the liver?",
+      "name": "Estradiol valerate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "estramustine": {
+      "title": "Can estramustine harm the liver?",
+      "name": "Estramustine phosphate sodium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "estrone": {
+      "title": "Can estrone harm the liver?",
+      "name": "Estrone",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "estropipate": {
+      "title": "Can estropipate harm the liver?",
+      "name": "Estropipate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "eszopiclone": {
+      "title": "Can eszopiclone harm the liver?",
+      "name": "Eszopiclone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "etanercept": {
+      "title": "Can etanercept harm the liver?",
+      "name": "Etanercept",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "eteplirsen": {
+      "title": "Can eteplirsen harm the liver?",
+      "name": "Eteplirsen",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ethacrynic-acid": {
+      "title": "Can ethacrynic acid harm the liver?",
+      "name": "Ethacrynic acid",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ethambutol": {
+      "title": "Can ethambutol harm the liver?",
+      "name": "Ethambutol hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ethionamide": {
+      "title": "Can ethionamide harm the liver?",
+      "name": "Ethionamide",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "ethosuximide": {
+      "title": "Can ethosuximide harm the liver?",
+      "name": "Ethosuximide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "etidronate": {
+      "title": "Can etidronate harm the liver?",
+      "name": "Etidronate disodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "etodolac": {
+      "title": "Can etodolac harm the liver?",
+      "name": "Etodolac",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "etonogestrel": {
+      "title": "Can etonogestrel harm the liver?",
+      "name": "Etonogestrel",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "etoposide": {
+      "title": "Can etoposide harm the liver?",
+      "name": "Etoposide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "etravirine": {
+      "title": "Can etravirine harm the liver?",
+      "name": "Etravirine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "everolimus": {
+      "title": "Can everolimus harm the liver?",
+      "name": "Everolimus",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "exemestane": {
+      "title": "Can exemestane harm the liver?",
+      "name": "Exemestane",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ezetimibe": {
+      "title": "Can ezetimibe harm the liver?",
+      "name": "Ezetimibe",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "famciclovir": {
+      "title": "Can famciclovir harm the liver?",
+      "name": "Famciclovir",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "famotidine": {
+      "title": "Can famotidine harm the liver?",
+      "name": "Famotidine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "febuxostat": {
+      "title": "Can febuxostat harm the liver?",
+      "name": "Febuxostat",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "fedratinib": {
+      "title": "Can fedratinib harm the liver?",
+      "name": "Fedratinib hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "felbamate": {
+      "title": "Can felbamate harm the liver?",
+      "name": "Felbamate",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "felodipine": {
+      "title": "Can felodipine harm the liver?",
+      "name": "Felodipine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "fenofibrate": {
+      "title": "Can fenofibrate harm the liver?",
+      "name": "Fenofibrate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "fenoprofen": {
+      "title": "Can fenoprofen harm the liver?",
+      "name": "Fenoprofen calcium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "fesoterodine": {
+      "title": "Can fesoterodine harm the liver?",
+      "name": "Fesoterodine fumarate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fexinidazole": {
+      "title": "Can fexinidazole harm the liver?",
+      "name": "Fexinidazole",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "fexofenadine": {
+      "title": "Can fexofenadine harm the liver?",
+      "name": "Fexofenadine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fidaxomicin": {
+      "title": "Can fidaxomicin harm the liver?",
+      "name": "Fidaxomicin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "filgrastim": {
+      "title": "Can filgrastim harm the liver?",
+      "name": "Filgrastim",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "finasteride": {
+      "title": "Can finasteride harm the liver?",
+      "name": "Finasteride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "finerenone": {
+      "title": "Can finerenone harm the liver?",
+      "name": "Finerenone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fingolimod": {
+      "title": "Can fingolimod harm the liver?",
+      "name": "Fingolimod hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "flavoxate": {
+      "title": "Can flavoxate harm the liver?",
+      "name": "Flavoxate hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "flecainide": {
+      "title": "Can flecainide harm the liver?",
+      "name": "Flecainide acetate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "flibanserin": {
+      "title": "Can flibanserin harm the liver?",
+      "name": "Flibanserin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fluconazole": {
+      "title": "Can fluconazole harm the liver?",
+      "name": "Fluconazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "flucytosine": {
+      "title": "Can flucytosine harm the liver?",
+      "name": "Flucytosine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "fludarabine": {
+      "title": "Can fludarabine harm the liver?",
+      "name": "Fludarabine phosphate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fluorouracil": {
+      "title": "Can fluorouracil harm the liver?",
+      "name": "Fluorouracil",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "fluoxetine": {
+      "title": "Can fluoxetine harm the liver?",
+      "name": "Fluoxetine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "fluoxymesterone": {
+      "title": "Can fluoxymesterone harm the liver?",
+      "name": "Fluoxymesterone",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "fluphenazine": {
+      "title": "Can fluphenazine harm the liver?",
+      "name": "Fluphenazine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "flurazepam": {
+      "title": "Can flurazepam harm the liver?",
+      "name": "Flurazepam hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "flurbiprofen": {
+      "title": "Can flurbiprofen harm the liver?",
+      "name": "Flurbiprofen sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "flutamide": {
+      "title": "Can flutamide harm the liver?",
+      "name": "Flutamide",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "fluvastatin": {
+      "title": "Can fluvastatin harm the liver?",
+      "name": "Fluvastatin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "fluvoxamine": {
+      "title": "Can fluvoxamine harm the liver?",
+      "name": "Fluvoxamine maleate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "folic-acid": {
+      "title": "Can folic acid harm the liver?",
+      "name": "Folic acid",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fondaparinux": {
+      "title": "Can fondaparinux harm the liver?",
+      "name": "Fondaparinux sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "fosamprenavir": {
+      "title": "Can fosamprenavir harm the liver?",
+      "name": "Fosamprenavir calcium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "fosaprepitant": {
+      "title": "Can fosaprepitant harm the liver?",
+      "name": "Fosaprepitant dimeglumine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "foscarnet": {
+      "title": "Can foscarnet harm the liver?",
+      "name": "Foscarnet sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "fosfomycin": {
+      "title": "Can fosfomycin harm the liver?",
+      "name": "Fosfomycin tromethamine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "fosinopril": {
+      "title": "Can fosinopril harm the liver?",
+      "name": "Fosinopril sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "fosphenytoin": {
+      "title": "Can fosphenytoin harm the liver?",
+      "name": "Fosphenytoin sodium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "fospropofol": {
+      "title": "Can fospropofol harm the liver?",
+      "name": "Fospropofol disodium",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "fostamatinib": {
+      "title": "Can fostamatinib harm the liver?",
+      "name": "Fostamatinib disodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "fostemsavir": {
+      "title": "Can fostemsavir harm the liver?",
+      "name": "Fostemsavir tromethamine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "frovatriptan": {
+      "title": "Can frovatriptan harm the liver?",
+      "name": "Frovatriptan succinate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "fulvestrant": {
+      "title": "Can fulvestrant harm the liver?",
+      "name": "Fulvestrant",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "furosemide": {
+      "title": "Can furosemide harm the liver?",
+      "name": "Furosemide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "gabapentin": {
+      "title": "Can gabapentin harm the liver?",
+      "name": "Gabapentin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "gabapentin-enacarbil": {
+      "title": "Can gabapentin enacarbil harm the liver?",
+      "name": "Gabapentin enacarbil",
+      "concern": "No",
+      "label": "No match"
+    },
+    "galantamine": {
+      "title": "Can galantamine harm the liver?",
+      "name": "Galantamine hydrobromide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "galsulfase": {
+      "title": "Can galsulfase harm the liver?",
+      "name": "Galsulfase",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ganciclovir": {
+      "title": "Can ganciclovir harm the liver?",
+      "name": "Ganciclovir sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "gefitinib": {
+      "title": "Can gefitinib harm the liver?",
+      "name": "Gefitinib",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "gemcitabine": {
+      "title": "Can gemcitabine harm the liver?",
+      "name": "Gemcitabine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "gemfibrozil": {
+      "title": "Can gemfibrozil harm the liver?",
+      "name": "Gemfibrozil",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "gemifloxacin": {
+      "title": "Can gemifloxacin harm the liver?",
+      "name": "Gemifloxacin mesylate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "gemtuzumab-ozogamicin": {
+      "title": "Can gemtuzumab ozogamicin harm the liver?",
+      "name": "Gemtuzumab ozogamicin",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "gilteritinib": {
+      "title": "Can gilteritinib harm the liver?",
+      "name": "Gilteritinib fumarate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "givosiran": {
+      "title": "Can givosiran harm the liver?",
+      "name": "Givosiran sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "glasdegib": {
+      "title": "Can glasdegib harm the liver?",
+      "name": "Glasdegib maleate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "glatiramer": {
+      "title": "Can glatiramer harm the liver?",
+      "name": "Glatiramer acetate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "glimepiride": {
+      "title": "Can glimepiride harm the liver?",
+      "name": "Glimepiride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "glipizide": {
+      "title": "Can glipizide harm the liver?",
+      "name": "Glipizide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "glyburide": {
+      "title": "Can glyburide harm the liver?",
+      "name": "Glyburide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "glycopyrrolate": {
+      "title": "Can glycopyrrolate harm the liver?",
+      "name": "Glycopyrrolate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "golimumab": {
+      "title": "Can golimumab harm the liver?",
+      "name": "Golimumab",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "golodirsen": {
+      "title": "Can golodirsen harm the liver?",
+      "name": "Golodirsen",
+      "concern": "No",
+      "label": "No match"
+    },
+    "goserelin": {
+      "title": "Can goserelin harm the liver?",
+      "name": "Goserelin acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "granisetron": {
+      "title": "Can granisetron harm the liver?",
+      "name": "Granisetron hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "griseofulvin": {
+      "title": "Can griseofulvin harm the liver?",
+      "name": "Griseofulvin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "guanfacine": {
+      "title": "Can guanfacine harm the liver?",
+      "name": "Guanfacine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "haloperidol": {
+      "title": "Can haloperidol harm the liver?",
+      "name": "Haloperidol lactate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "heparin": {
+      "title": "Can heparin harm the liver?",
+      "name": "Heparin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "histrelin": {
+      "title": "Can histrelin harm the liver?",
+      "name": "Histrelin acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "hydralazine": {
+      "title": "Can hydralazine harm the liver?",
+      "name": "Hydralazine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "hydrochlorothiazide": {
+      "title": "Can hydrochlorothiazide harm the liver?",
+      "name": "Hydrochlorothiazide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "hydrocortisone": {
+      "title": "Can hydrocortisone harm the liver?",
+      "name": "Hydrocortisone acetate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "hydromorphone": {
+      "title": "Can hydromorphone harm the liver?",
+      "name": "Hydromorphone hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "hydroxychloroquine": {
+      "title": "Can hydroxychloroquine harm the liver?",
+      "name": "Hydroxychloroquine sulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "hydroxyurea": {
+      "title": "Can hydroxyurea harm the liver?",
+      "name": "Hydroxyurea",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "hydroxyzine": {
+      "title": "Can hydroxyzine harm the liver?",
+      "name": "Hydroxyzine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ibandronate": {
+      "title": "Can ibandronate harm the liver?",
+      "name": "Ibandronate sodium",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "ibrutinib": {
+      "title": "Can ibrutinib harm the liver?",
+      "name": "Ibrutinib",
+      "concern": "Most",
+      "label": "Adverse reactions"
+    },
+    "ibuprofen": {
+      "title": "Can ibuprofen harm the liver?",
+      "name": "Ibuprofen",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "icatibant": {
+      "title": "Can icatibant harm the liver?",
+      "name": "Icatibant acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "idarubicin": {
+      "title": "Can idarubicin harm the liver?",
+      "name": "Idarubicin hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "idelalisib": {
+      "title": "Can idelalisib harm the liver?",
+      "name": "Idelalisib",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "idursulfase": {
+      "title": "Can idursulfase harm the liver?",
+      "name": "Idursulfase",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ifosfamide": {
+      "title": "Can ifosfamide harm the liver?",
+      "name": "Ifosfamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "iloperidone": {
+      "title": "Can iloperidone harm the liver?",
+      "name": "Iloperidone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "imatinib": {
+      "title": "Can imatinib harm the liver?",
+      "name": "Imatinib mesylate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "imiglucerase": {
+      "title": "Can imiglucerase harm the liver?",
+      "name": "Imiglucerase",
+      "concern": "No",
+      "label": "No match"
+    },
+    "imipramine": {
+      "title": "Can imipramine harm the liver?",
+      "name": "Imipramine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "inclisiran": {
+      "title": "Can inclisiran harm the liver?",
+      "name": "Inclisiran sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "indapamide": {
+      "title": "Can indapamide harm the liver?",
+      "name": "Indapamide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "indinavir": {
+      "title": "Can indinavir harm the liver?",
+      "name": "Indinavir sulfate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "indomethacin": {
+      "title": "Can indomethacin harm the liver?",
+      "name": "Indomethacin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "infigratinib": {
+      "title": "Can infigratinib harm the liver?",
+      "name": "Infigratinib phosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "infliximab": {
+      "title": "Can infliximab harm the liver?",
+      "name": "Infliximab",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "irbesartan": {
+      "title": "Can irbesartan harm the liver?",
+      "name": "Irbesartan",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "irinotecan": {
+      "title": "Can irinotecan harm the liver?",
+      "name": "Irinotecan hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "isavuconazonium": {
+      "title": "Can isavuconazonium harm the liver?",
+      "name": "Isavuconazonium sulfate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "isocarboxazid": {
+      "title": "Can isocarboxazid harm the liver?",
+      "name": "Isocarboxazid",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "isoniazid": {
+      "title": "Can isoniazid harm the liver?",
+      "name": "Isoniazid",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "isosorbide-dinitrate": {
+      "title": "Can isosorbide dinitrate harm the liver?",
+      "name": "Isosorbide dinitrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "isosorbide-mononitrate": {
+      "title": "Can isosorbide mononitrate harm the liver?",
+      "name": "Isosorbide mononitrate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "isotretinoin": {
+      "title": "Can isotretinoin harm the liver?",
+      "name": "Isotretinoin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "isradipine": {
+      "title": "Can isradipine harm the liver?",
+      "name": "Isradipine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "istradefylline": {
+      "title": "Can istradefylline harm the liver?",
+      "name": "Istradefylline",
+      "concern": "No",
+      "label": "No match"
+    },
+    "itraconazole": {
+      "title": "Can itraconazole harm the liver?",
+      "name": "Itraconazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ivabradine": {
+      "title": "Can ivabradine harm the liver?",
+      "name": "Ivabradine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ivacaftor": {
+      "title": "Can ivacaftor harm the liver?",
+      "name": "Ivacaftor",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "ivermectin": {
+      "title": "Can ivermectin harm the liver?",
+      "name": "Ivermectin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ivosidenib": {
+      "title": "Can ivosidenib harm the liver?",
+      "name": "Ivosidenib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ixabepilone": {
+      "title": "Can ixabepilone harm the liver?",
+      "name": "Ixabepilone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ixazomib": {
+      "title": "Can ixazomib harm the liver?",
+      "name": "Ixazomib citrate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ketamine": {
+      "title": "Can ketamine harm the liver?",
+      "name": "Ketamine hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "ketoconazole": {
+      "title": "Can ketoconazole harm the liver?",
+      "name": "Ketoconazole",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "ketoprofen": {
+      "title": "Can ketoprofen harm the liver?",
+      "name": "Ketoprofen",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "ketorolac": {
+      "title": "Can ketorolac harm the liver?",
+      "name": "Ketorolac tromethamine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "l-glutamine": {
+      "title": "Can l-glutamine harm the liver?",
+      "name": "L-glutamine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "labetalol": {
+      "title": "Can labetalol harm the liver?",
+      "name": "Labetalol hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "lacosamide": {
+      "title": "Can lacosamide harm the liver?",
+      "name": "Lacosamide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "lamivudine": {
+      "title": "Can lamivudine harm the liver?",
+      "name": "Lamivudine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "lamotrigine": {
+      "title": "Can lamotrigine harm the liver?",
+      "name": "Lamotrigine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "lanreotide": {
+      "title": "Can lanreotide harm the liver?",
+      "name": "Lanreotide acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "lansoprazole": {
+      "title": "Can lansoprazole harm the liver?",
+      "name": "Lansoprazole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "lapatinib": {
+      "title": "Can lapatinib harm the liver?",
+      "name": "Lapatinib ditosylate",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "laronidase": {
+      "title": "Can laronidase harm the liver?",
+      "name": "Laronidase",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "larotrectinib": {
+      "title": "Can larotrectinib harm the liver?",
+      "name": "Larotrectinib sulfate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "lasmiditan": {
+      "title": "Can lasmiditan harm the liver?",
+      "name": "Lasmiditan succinate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lefamulin": {
+      "title": "Can lefamulin harm the liver?",
+      "name": "Lefamulin acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "leflunomide": {
+      "title": "Can leflunomide harm the liver?",
+      "name": "Leflunomide",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "lemborexant": {
+      "title": "Can lemborexant harm the liver?",
+      "name": "Lemborexant",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lenalidomide": {
+      "title": "Can lenalidomide harm the liver?",
+      "name": "Lenalidomide",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "lenvatinib": {
+      "title": "Can lenvatinib harm the liver?",
+      "name": "Lenvatinib mesylate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "letermovir": {
+      "title": "Can letermovir harm the liver?",
+      "name": "Letermovir",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "letrozole": {
+      "title": "Can letrozole harm the liver?",
+      "name": "Letrozole",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "leucovorin": {
+      "title": "Can leucovorin harm the liver?",
+      "name": "Leucovorin calcium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "leuprolide": {
+      "title": "Can leuprolide harm the liver?",
+      "name": "Leuprolide acetate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "levetiracetam": {
+      "title": "Can levetiracetam harm the liver?",
+      "name": "Levetiracetam",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "levofloxacin": {
+      "title": "Can levofloxacin harm the liver?",
+      "name": "Levofloxacin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "levonorgestrel": {
+      "title": "Can levonorgestrel harm the liver?",
+      "name": "Levonorgestrel",
+      "concern": "No",
+      "label": "No match"
+    },
+    "levorphanol": {
+      "title": "Can levorphanol harm the liver?",
+      "name": "Levorphanol tartrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "levothyroxine": {
+      "title": "Can levothyroxine harm the liver?",
+      "name": "Levothyroxine sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "lidocaine": {
+      "title": "Can lidocaine harm the liver?",
+      "name": "Lidocaine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "linaclotide": {
+      "title": "Can linaclotide harm the liver?",
+      "name": "Linaclotide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "linagliptin": {
+      "title": "Can linagliptin harm the liver?",
+      "name": "Linagliptin",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "linezolid": {
+      "title": "Can linezolid harm the liver?",
+      "name": "Linezolid",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "liothyronine": {
+      "title": "Can liothyronine harm the liver?",
+      "name": "Liothyronine sodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "liraglutide": {
+      "title": "Can liraglutide harm the liver?",
+      "name": "Liraglutide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "lisdexamfetamine": {
+      "title": "Can lisdexamfetamine harm the liver?",
+      "name": "Lisdexamfetamine dimesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "lisinopril": {
+      "title": "Can lisinopril harm the liver?",
+      "name": "Lisinopril",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "lomitapide": {
+      "title": "Can lomitapide harm the liver?",
+      "name": "Lomitapide mesylate",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "lomustine": {
+      "title": "Can lomustine harm the liver?",
+      "name": "Lomustine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "lonafarnib": {
+      "title": "Can lonafarnib harm the liver?",
+      "name": "Lonafarnib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "loperamide": {
+      "title": "Can loperamide harm the liver?",
+      "name": "Loperamide hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "loratadine": {
+      "title": "Can loratadine harm the liver?",
+      "name": "Loratadine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lorazepam": {
+      "title": "Can lorazepam harm the liver?",
+      "name": "Lorazepam",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "lorlatinib": {
+      "title": "Can lorlatinib harm the liver?",
+      "name": "Lorlatinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "losartan": {
+      "title": "Can losartan harm the liver?",
+      "name": "Losartan potassium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "lovastatin": {
+      "title": "Can lovastatin harm the liver?",
+      "name": "Lovastatin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "loxapine": {
+      "title": "Can loxapine harm the liver?",
+      "name": "Loxapine succinate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "lubiprostone": {
+      "title": "Can lubiprostone harm the liver?",
+      "name": "Lubiprostone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lumasiran": {
+      "title": "Can lumasiran harm the liver?",
+      "name": "Lumasiran sodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lumateperone": {
+      "title": "Can lumateperone harm the liver?",
+      "name": "Lumateperone tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "lurasidone": {
+      "title": "Can lurasidone harm the liver?",
+      "name": "Lurasidone hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "lurbinectedin": {
+      "title": "Can lurbinectedin harm the liver?",
+      "name": "Lurbinectedin",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "lusutrombopag": {
+      "title": "Can lusutrombopag harm the liver?",
+      "name": "Lusutrombopag",
+      "concern": "No",
+      "label": "No match"
+    },
+    "macitentan": {
+      "title": "Can macitentan harm the liver?",
+      "name": "Macitentan",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "maralixibat": {
+      "title": "Can maralixibat harm the liver?",
+      "name": "Maralixibat chloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "maraviroc": {
+      "title": "Can maraviroc harm the liver?",
+      "name": "Maraviroc",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "maribavir": {
+      "title": "Can maribavir harm the liver?",
+      "name": "Maribavir",
+      "concern": "No",
+      "label": "No match"
+    },
+    "mebendazole": {
+      "title": "Can mebendazole harm the liver?",
+      "name": "Mebendazole",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "mechlorethamine": {
+      "title": "Can mechlorethamine harm the liver?",
+      "name": "Mechlorethamine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "meclizine": {
+      "title": "Can meclizine harm the liver?",
+      "name": "Meclizine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "medroxyprogesterone": {
+      "title": "Can medroxyprogesterone harm the liver?",
+      "name": "Medroxyprogesterone acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "mefenamic-acid": {
+      "title": "Can mefenamic acid harm the liver?",
+      "name": "Mefenamic acid",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "mefloquine": {
+      "title": "Can mefloquine harm the liver?",
+      "name": "Mefloquine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "megestrol": {
+      "title": "Can megestrol harm the liver?",
+      "name": "Megestrol acetate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "meloxicam": {
+      "title": "Can meloxicam harm the liver?",
+      "name": "Meloxicam",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "melphalan": {
+      "title": "Can melphalan harm the liver?",
+      "name": "Melphalan",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "memantine": {
+      "title": "Can memantine harm the liver?",
+      "name": "Memantine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "mepenzolate": {
+      "title": "Can mepenzolate harm the liver?",
+      "name": "Mepenzolate bromide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "meperidine": {
+      "title": "Can meperidine harm the liver?",
+      "name": "Meperidine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "mepivacaine": {
+      "title": "Can mepivacaine harm the liver?",
+      "name": "Mepivacaine hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "meprobamate": {
+      "title": "Can meprobamate harm the liver?",
+      "name": "Meprobamate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "mercaptopurine": {
+      "title": "Can mercaptopurine harm the liver?",
+      "name": "Mercaptopurine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "meropenem": {
+      "title": "Can meropenem harm the liver?",
+      "name": "Meropenem",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "mesalamine": {
+      "title": "Can mesalamine harm the liver?",
+      "name": "Mesalamine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "metaproterenol": {
+      "title": "Can metaproterenol harm the liver?",
+      "name": "Metaproterenol sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "metaxalone": {
+      "title": "Can metaxalone harm the liver?",
+      "name": "Metaxalone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "metformin": {
+      "title": "Can metformin harm the liver?",
+      "name": "Metformin hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "methadone": {
+      "title": "Can methadone harm the liver?",
+      "name": "Methadone hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "methamphetamine": {
+      "title": "Can methamphetamine harm the liver?",
+      "name": "Methamphetamine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "methazolamide": {
+      "title": "Can methazolamide harm the liver?",
+      "name": "Methazolamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "methenamine": {
+      "title": "Can methenamine harm the liver?",
+      "name": "Methenamine hippurate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "methimazole": {
+      "title": "Can methimazole harm the liver?",
+      "name": "Methimazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "methocarbamol": {
+      "title": "Can methocarbamol harm the liver?",
+      "name": "Methocarbamol",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "methotrexate": {
+      "title": "Can methotrexate harm the liver?",
+      "name": "Methotrexate sodium",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "methoxsalen": {
+      "title": "Can methoxsalen harm the liver?",
+      "name": "Methoxsalen",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "methscopolamine": {
+      "title": "Can methscopolamine harm the liver?",
+      "name": "Methscopolamine bromide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "methsuximide": {
+      "title": "Can methsuximide harm the liver?",
+      "name": "Methsuximide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "methyclothiazide": {
+      "title": "Can methyclothiazide harm the liver?",
+      "name": "Methyclothiazide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "methyldopa": {
+      "title": "Can methyldopa harm the liver?",
+      "name": "Methyldopa",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "methylphenidate": {
+      "title": "Can methylphenidate harm the liver?",
+      "name": "Methylphenidate hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "methylprednisolone": {
+      "title": "Can methylprednisolone harm the liver?",
+      "name": "Methylprednisolone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "methyltestosterone": {
+      "title": "Can methyltestosterone harm the liver?",
+      "name": "Methyltestosterone",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "metoclopramide": {
+      "title": "Can metoclopramide harm the liver?",
+      "name": "Metoclopramide hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "metolazone": {
+      "title": "Can metolazone harm the liver?",
+      "name": "Metolazone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "metronidazole": {
+      "title": "Can metronidazole harm the liver?",
+      "name": "Metronidazole",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "mexiletine": {
+      "title": "Can mexiletine harm the liver?",
+      "name": "Mexiletine hydrochloride",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "micafungin": {
+      "title": "Can micafungin harm the liver?",
+      "name": "Micafungin sodium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "midazolam": {
+      "title": "Can midazolam harm the liver?",
+      "name": "Midazolam hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "midostaurin": {
+      "title": "Can midostaurin harm the liver?",
+      "name": "Midostaurin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "mifepristone": {
+      "title": "Can mifepristone harm the liver?",
+      "name": "Mifepristone",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "migalastat": {
+      "title": "Can migalastat harm the liver?",
+      "name": "Migalastat hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "miglitol": {
+      "title": "Can miglitol harm the liver?",
+      "name": "Miglitol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "miglustat": {
+      "title": "Can miglustat harm the liver?",
+      "name": "Miglustat",
+      "concern": "No",
+      "label": "No match"
+    },
+    "milnacipran": {
+      "title": "Can milnacipran harm the liver?",
+      "name": "Milnacipran hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "miltefosine": {
+      "title": "Can miltefosine harm the liver?",
+      "name": "Miltefosine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "minocycline": {
+      "title": "Can minocycline harm the liver?",
+      "name": "Minocycline hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "minoxidil": {
+      "title": "Can minoxidil harm the liver?",
+      "name": "Minoxidil",
+      "concern": "No",
+      "label": "No match"
+    },
+    "mirabegron": {
+      "title": "Can mirabegron harm the liver?",
+      "name": "Mirabegron",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "mirtazapine": {
+      "title": "Can mirtazapine harm the liver?",
+      "name": "Mirtazapine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "misoprostol": {
+      "title": "Can misoprostol harm the liver?",
+      "name": "Misoprostol",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "mitomycin": {
+      "title": "Can mitomycin harm the liver?",
+      "name": "Mitomycin",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "mitotane": {
+      "title": "Can mitotane harm the liver?",
+      "name": "Mitotane",
+      "concern": "No",
+      "label": "No match"
+    },
+    "mitoxantrone": {
+      "title": "Can mitoxantrone harm the liver?",
+      "name": "Mitoxantrone hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "mobocertinib": {
+      "title": "Can mobocertinib harm the liver?",
+      "name": "Mobocertinib succinate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "modafinil": {
+      "title": "Can modafinil harm the liver?",
+      "name": "Modafinil",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "moexipril": {
+      "title": "Can moexipril harm the liver?",
+      "name": "Moexipril hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "monomethyl": {
+      "title": "Can monomethyl fumarate harm the liver?",
+      "name": "Monomethyl fumarate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "montelukast": {
+      "title": "Can montelukast harm the liver?",
+      "name": "Montelukast sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "morphine": {
+      "title": "Can morphine harm the liver?",
+      "name": "Morphine sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "moxifloxacin": {
+      "title": "Can moxifloxacin harm the liver?",
+      "name": "Moxifloxacin hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "mycophenolate": {
+      "title": "Can mycophenolate harm the liver?",
+      "name": "Mycophenolate mofetil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "nabilone": {
+      "title": "Can nabilone harm the liver?",
+      "name": "Nabilone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "nabumetone": {
+      "title": "Can nabumetone harm the liver?",
+      "name": "Nabumetone",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "nadolol": {
+      "title": "Can nadolol harm the liver?",
+      "name": "Nadolol",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nafcillin": {
+      "title": "Can nafcillin harm the liver?",
+      "name": "Nafcillin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "naldemedine": {
+      "title": "Can naldemedine harm the liver?",
+      "name": "Naldemedine tosylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "nalmefene": {
+      "title": "Can nalmefene harm the liver?",
+      "name": "Nalmefene hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "naloxegol": {
+      "title": "Can naloxegol harm the liver?",
+      "name": "Naloxegol oxalate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "naloxone": {
+      "title": "Can naloxone harm the liver?",
+      "name": "Naloxone hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "naltrexone": {
+      "title": "Can naltrexone harm the liver?",
+      "name": "Naltrexone hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "naproxen": {
+      "title": "Can naproxen harm the liver?",
+      "name": "Naproxen",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "naratriptan": {
+      "title": "Can naratriptan harm the liver?",
+      "name": "Naratriptan hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "natalizumab": {
+      "title": "Can natalizumab harm the liver?",
+      "name": "Natalizumab",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nateglinide": {
+      "title": "Can nateglinide harm the liver?",
+      "name": "Nateglinide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nebivolol": {
+      "title": "Can nebivolol harm the liver?",
+      "name": "Nebivolol hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nefazodone": {
+      "title": "Can nefazodone harm the liver?",
+      "name": "Nefazodone hydrochloride",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "nelarabine": {
+      "title": "Can nelarabine harm the liver?",
+      "name": "Nelarabine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "nelfinavir": {
+      "title": "Can nelfinavir harm the liver?",
+      "name": "Nelfinavir mesylate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "neomycin": {
+      "title": "Can neomycin harm the liver?",
+      "name": "Neomycin sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "neratinib": {
+      "title": "Can neratinib harm the liver?",
+      "name": "Neratinib maleate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "nevirapine": {
+      "title": "Can nevirapine harm the liver?",
+      "name": "Nevirapine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "niacin": {
+      "title": "Can niacin harm the liver?",
+      "name": "Niacin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nicardipine": {
+      "title": "Can nicardipine harm the liver?",
+      "name": "Nicardipine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nifedipine": {
+      "title": "Can nifedipine harm the liver?",
+      "name": "Nifedipine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "nifurtimox": {
+      "title": "Can nifurtimox harm the liver?",
+      "name": "Nifurtimox",
+      "concern": "No",
+      "label": "No match"
+    },
+    "nilotinib": {
+      "title": "Can nilotinib harm the liver?",
+      "name": "Nilotinib hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nilutamide": {
+      "title": "Can nilutamide harm the liver?",
+      "name": "Nilutamide",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nimesulide": {
+      "title": "Can nimesulide harm the liver?",
+      "name": "Nimesulide",
+      "concern": "Most",
+      "label": "Withdrawn"
+    },
+    "nimodipine": {
+      "title": "Can nimodipine harm the liver?",
+      "name": "Nimodipine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nintedanib": {
+      "title": "Can nintedanib harm the liver?",
+      "name": "Nintedanib esylate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "niraparib": {
+      "title": "Can niraparib harm the liver?",
+      "name": "Niraparib tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nisoldipine": {
+      "title": "Can nisoldipine harm the liver?",
+      "name": "Nisoldipine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nitazoxanide": {
+      "title": "Can nitazoxanide harm the liver?",
+      "name": "Nitazoxanide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "nitisinone": {
+      "title": "Can nitisinone harm the liver?",
+      "name": "Nitisinone",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "nitrofurantoin": {
+      "title": "Can nitrofurantoin harm the liver?",
+      "name": "Nitrofurantoin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nitroglycerin": {
+      "title": "Can nitroglycerin harm the liver?",
+      "name": "Nitroglycerin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "nizatidine": {
+      "title": "Can nizatidine harm the liver?",
+      "name": "Nizatidine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "norfloxacin": {
+      "title": "Can norfloxacin harm the liver?",
+      "name": "Norfloxacin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "nortriptyline": {
+      "title": "Can nortriptyline harm the liver?",
+      "name": "Nortriptyline hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "nystatin": {
+      "title": "Can nystatin harm the liver?",
+      "name": "Nystatin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "obeticholic-acid": {
+      "title": "Can obeticholic acid harm the liver?",
+      "name": "Obeticholic acid",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "octreotide": {
+      "title": "Can octreotide harm the liver?",
+      "name": "Octreotide acetate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "odevixibat": {
+      "title": "Can odevixibat harm the liver?",
+      "name": "Odevixibat",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ofatumumab": {
+      "title": "Can ofatumumab harm the liver?",
+      "name": "Ofatumumab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ofloxacin": {
+      "title": "Can ofloxacin harm the liver?",
+      "name": "Ofloxacin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "olanzapine": {
+      "title": "Can olanzapine harm the liver?",
+      "name": "Olanzapine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "olaparib": {
+      "title": "Can olaparib harm the liver?",
+      "name": "Olaparib",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "oliceridine": {
+      "title": "Can oliceridine harm the liver?",
+      "name": "Oliceridine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "olmesartan": {
+      "title": "Can olmesartan harm the liver?",
+      "name": "Olmesartan medoxomil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "olsalazine": {
+      "title": "Can olsalazine harm the liver?",
+      "name": "Olsalazine sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "omadacycline": {
+      "title": "Can omadacycline harm the liver?",
+      "name": "Omadacycline tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "omalizumab": {
+      "title": "Can omalizumab harm the liver?",
+      "name": "Omalizumab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "omeprazole": {
+      "title": "Can omeprazole harm the liver?",
+      "name": "Omeprazole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ondansetron": {
+      "title": "Can ondansetron harm the liver?",
+      "name": "Ondansetron hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "opicapone": {
+      "title": "Can opicapone harm the liver?",
+      "name": "Opicapone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "oprelvekin": {
+      "title": "Can oprelvekin harm the liver?",
+      "name": "Oprelvekin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "oritavancin": {
+      "title": "Can oritavancin harm the liver?",
+      "name": "Oritavancin diphosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "orlistat": {
+      "title": "Can orlistat harm the liver?",
+      "name": "Orlistat",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "orphenadrine": {
+      "title": "Can orphenadrine harm the liver?",
+      "name": "Orphenadrine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "oseltamivir": {
+      "title": "Can oseltamivir harm the liver?",
+      "name": "Oseltamivir phosphate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "osilodrostat": {
+      "title": "Can osilodrostat harm the liver?",
+      "name": "Osilodrostat phosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "osimertinib": {
+      "title": "Can osimertinib harm the liver?",
+      "name": "Osimertinib mesylate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ospemifene": {
+      "title": "Can ospemifene harm the liver?",
+      "name": "Ospemifene",
+      "concern": "No",
+      "label": "No match"
+    },
+    "oxacillin": {
+      "title": "Can oxacillin harm the liver?",
+      "name": "Oxacillin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "oxaliplatin": {
+      "title": "Can oxaliplatin harm the liver?",
+      "name": "Oxaliplatin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "oxandrolone": {
+      "title": "Can oxandrolone harm the liver?",
+      "name": "Oxandrolone",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "oxaprozin": {
+      "title": "Can oxaprozin harm the liver?",
+      "name": "Oxaprozin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "oxazepam": {
+      "title": "Can oxazepam harm the liver?",
+      "name": "Oxazepam",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "oxcarbazepine": {
+      "title": "Can oxcarbazepine harm the liver?",
+      "name": "Oxcarbazepine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "oxybutynin": {
+      "title": "Can oxybutynin harm the liver?",
+      "name": "Oxybutynin chloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "oxycodone": {
+      "title": "Can oxycodone harm the liver?",
+      "name": "Oxycodone hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "oxymetholone": {
+      "title": "Can oxymetholone harm the liver?",
+      "name": "Oxymetholone",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "oxymorphone": {
+      "title": "Can oxymorphone harm the liver?",
+      "name": "Oxymorphone hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "oxytetracycline": {
+      "title": "Can oxytetracycline harm the liver?",
+      "name": "Oxytetracycline",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ozanimod": {
+      "title": "Can ozanimod harm the liver?",
+      "name": "Ozanimod hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "paclitaxel": {
+      "title": "Can paclitaxel harm the liver?",
+      "name": "Paclitaxel",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "palbociclib": {
+      "title": "Can palbociclib harm the liver?",
+      "name": "Palbociclib",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "paliperidone": {
+      "title": "Can paliperidone harm the liver?",
+      "name": "Paliperidone",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "palonosetron": {
+      "title": "Can palonosetron harm the liver?",
+      "name": "Palonosetron hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "pamidronate": {
+      "title": "Can pamidronate harm the liver?",
+      "name": "Pamidronate disodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "panitumumab": {
+      "title": "Can panitumumab harm the liver?",
+      "name": "Panitumumab",
+      "concern": "No",
+      "label": "No match"
+    },
+    "panobinostat": {
+      "title": "Can panobinostat harm the liver?",
+      "name": "Panobinostat lactate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pantoprazole": {
+      "title": "Can pantoprazole harm the liver?",
+      "name": "Pantoprazole sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "paroxetine": {
+      "title": "Can paroxetine harm the liver?",
+      "name": "Paroxetine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "patisiran": {
+      "title": "Can patisiran harm the liver?",
+      "name": "Patisiran sodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pazopanib": {
+      "title": "Can pazopanib harm the liver?",
+      "name": "Pazopanib hydrochloride",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "pegaspargase": {
+      "title": "Can pegaspargase harm the liver?",
+      "name": "Pegaspargase",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "pegcetacoplan": {
+      "title": "Can pegcetacoplan harm the liver?",
+      "name": "Pegcetacoplan",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pegfilgrastim": {
+      "title": "Can pegfilgrastim harm the liver?",
+      "name": "Pegfilgrastim",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pemetrexed": {
+      "title": "Can pemetrexed harm the liver?",
+      "name": "Pemetrexed disodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "pemigatinib": {
+      "title": "Can pemigatinib harm the liver?",
+      "name": "Pemigatinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "penbutolol": {
+      "title": "Can penbutolol harm the liver?",
+      "name": "Penbutolol sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "penicillamine": {
+      "title": "Can penicillamine harm the liver?",
+      "name": "Penicillamine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "pentamidine": {
+      "title": "Can pentamidine harm the liver?",
+      "name": "Pentamidine isethionate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "pentazocine": {
+      "title": "Can pentazocine harm the liver?",
+      "name": "Pentazocine lactate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pentobarbital": {
+      "title": "Can pentobarbital harm the liver?",
+      "name": "Pentobarbital sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pentostatin": {
+      "title": "Can pentostatin harm the liver?",
+      "name": "Pentostatin",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "pentoxifylline": {
+      "title": "Can pentoxifylline harm the liver?",
+      "name": "Pentoxifylline",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "peramivir": {
+      "title": "Can peramivir harm the liver?",
+      "name": "Peramivir",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "perampanel": {
+      "title": "Can perampanel harm the liver?",
+      "name": "Perampanel",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pergolide": {
+      "title": "Can pergolide harm the liver?",
+      "name": "Pergolide mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "perphenazine": {
+      "title": "Can perphenazine harm the liver?",
+      "name": "Perphenazine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "pexidartinib": {
+      "title": "Can pexidartinib harm the liver?",
+      "name": "Pexidartinib hydrochloride",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "phenelzine": {
+      "title": "Can phenelzine harm the liver?",
+      "name": "Phenelzine sulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "phenobarbital": {
+      "title": "Can phenobarbital harm the liver?",
+      "name": "Phenobarbital sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "phenytoin": {
+      "title": "Can phenytoin harm the liver?",
+      "name": "Phenytoin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "phytonadione": {
+      "title": "Can phytonadione harm the liver?",
+      "name": "Phytonadione",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pilocarpine": {
+      "title": "Can pilocarpine harm the liver?",
+      "name": "Pilocarpine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "pimavanserin": {
+      "title": "Can pimavanserin harm the liver?",
+      "name": "Pimavanserin tartrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pimozide": {
+      "title": "Can pimozide harm the liver?",
+      "name": "Pimozide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pindolol": {
+      "title": "Can pindolol harm the liver?",
+      "name": "Pindolol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pioglitazone": {
+      "title": "Can pioglitazone harm the liver?",
+      "name": "Pioglitazone hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "piperacillin": {
+      "title": "Can piperacillin harm the liver?",
+      "name": "Piperacillin sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pirfenidone": {
+      "title": "Can pirfenidone harm the liver?",
+      "name": "Pirfenidone",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "piroxicam": {
+      "title": "Can piroxicam harm the liver?",
+      "name": "Piroxicam",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "pitavastatin": {
+      "title": "Can pitavastatin harm the liver?",
+      "name": "Pitavastatin calcium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pitolisant": {
+      "title": "Can pitolisant harm the liver?",
+      "name": "Pitolisant hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "plecanatide": {
+      "title": "Can plecanatide harm the liver?",
+      "name": "Plecanatide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "plerixafor": {
+      "title": "Can plerixafor harm the liver?",
+      "name": "Plerixafor",
+      "concern": "No",
+      "label": "No match"
+    },
+    "polythiazide": {
+      "title": "Can polythiazide harm the liver?",
+      "name": "Polythiazide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "pomalidomide": {
+      "title": "Can pomalidomide harm the liver?",
+      "name": "Pomalidomide",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ponatinib": {
+      "title": "Can ponatinib harm the liver?",
+      "name": "Ponatinib hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ponesimod": {
+      "title": "Can ponesimod harm the liver?",
+      "name": "Ponesimod",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "posaconazole": {
+      "title": "Can posaconazole harm the liver?",
+      "name": "Posaconazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "pralatrexate": {
+      "title": "Can pralatrexate harm the liver?",
+      "name": "Pralatrexate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pralsetinib": {
+      "title": "Can pralsetinib harm the liver?",
+      "name": "Pralsetinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "pramlintide": {
+      "title": "Can pramlintide harm the liver?",
+      "name": "Pramlintide acetate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "prasugrel": {
+      "title": "Can prasugrel harm the liver?",
+      "name": "Prasugrel hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "pravastatin": {
+      "title": "Can pravastatin harm the liver?",
+      "name": "Pravastatin sodium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "praziquantel": {
+      "title": "Can praziquantel harm the liver?",
+      "name": "Praziquantel",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "prazosin": {
+      "title": "Can prazosin harm the liver?",
+      "name": "Prazosin hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "prednisolone": {
+      "title": "Can prednisolone harm the liver?",
+      "name": "Prednisolone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "prednisone": {
+      "title": "Can prednisone harm the liver?",
+      "name": "Prednisone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "pregabalin": {
+      "title": "Can pregabalin harm the liver?",
+      "name": "Pregabalin",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "pretomanid": {
+      "title": "Can pretomanid harm the liver?",
+      "name": "Pretomanid",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "primaquine": {
+      "title": "Can primaquine harm the liver?",
+      "name": "Primaquine phosphate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "primidone": {
+      "title": "Can primidone harm the liver?",
+      "name": "Primidone",
+      "concern": "No",
+      "label": "No match"
+    },
+    "probenecid": {
+      "title": "Can probenecid harm the liver?",
+      "name": "Probenecid",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "procainamide": {
+      "title": "Can procainamide harm the liver?",
+      "name": "Procainamide hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "procarbazine": {
+      "title": "Can procarbazine harm the liver?",
+      "name": "Procarbazine hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "prochlorperazine": {
+      "title": "Can prochlorperazine harm the liver?",
+      "name": "Prochlorperazine maleate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "progesterone": {
+      "title": "Can progesterone harm the liver?",
+      "name": "Progesterone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "promethazine": {
+      "title": "Can promethazine harm the liver?",
+      "name": "Promethazine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "propafenone": {
+      "title": "Can propafenone harm the liver?",
+      "name": "Propafenone hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "propantheline": {
+      "title": "Can propantheline harm the liver?",
+      "name": "Propantheline bromide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "propofol": {
+      "title": "Can propofol harm the liver?",
+      "name": "Propofol",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "propranolol": {
+      "title": "Can propranolol harm the liver?",
+      "name": "Propranolol hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "propylthiouracil": {
+      "title": "Can propylthiouracil harm the liver?",
+      "name": "Propylthiouracil",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "protriptyline": {
+      "title": "Can protriptyline harm the liver?",
+      "name": "Protriptyline hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "prucalopride": {
+      "title": "Can prucalopride harm the liver?",
+      "name": "Prucalopride succinate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pyrantel": {
+      "title": "Can pyrantel harm the liver?",
+      "name": "Pyrantel pamoate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pyrazinamide": {
+      "title": "Can pyrazinamide harm the liver?",
+      "name": "Pyrazinamide",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "pyridoxine": {
+      "title": "Can pyridoxine harm the liver?",
+      "name": "Pyridoxine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "pyrimethamine": {
+      "title": "Can pyrimethamine harm the liver?",
+      "name": "Pyrimethamine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "quazepam": {
+      "title": "Can quazepam harm the liver?",
+      "name": "Quazepam",
+      "concern": "No",
+      "label": "No match"
+    },
+    "quetiapine": {
+      "title": "Can quetiapine harm the liver?",
+      "name": "Quetiapine fumarate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "quinapril": {
+      "title": "Can quinapril harm the liver?",
+      "name": "Quinapril hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "quinidine": {
+      "title": "Can quinidine harm the liver?",
+      "name": "Quinidine gluconate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "quinine": {
+      "title": "Can quinine harm the liver?",
+      "name": "Quinine sulfate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "rabeprazole": {
+      "title": "Can rabeprazole harm the liver?",
+      "name": "Rabeprazole sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "raloxifene": {
+      "title": "Can raloxifene harm the liver?",
+      "name": "Raloxifene hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "raltegravir": {
+      "title": "Can raltegravir harm the liver?",
+      "name": "Raltegravir potassium",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ramelteon": {
+      "title": "Can ramelteon harm the liver?",
+      "name": "Ramelteon",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ramipril": {
+      "title": "Can ramipril harm the liver?",
+      "name": "Ramipril",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ranitidine": {
+      "title": "Can ranitidine harm the liver?",
+      "name": "Ranitidine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rasagiline": {
+      "title": "Can rasagiline harm the liver?",
+      "name": "Rasagiline mesylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "regorafenib": {
+      "title": "Can regorafenib harm the liver?",
+      "name": "Regorafenib",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "relugolix": {
+      "title": "Can relugolix harm the liver?",
+      "name": "Relugolix",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "remdesivir": {
+      "title": "Can remdesivir harm the liver?",
+      "name": "Remdesivir",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "remifentanil": {
+      "title": "Can remifentanil harm the liver?",
+      "name": "Remifentanil hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "remimazolam": {
+      "title": "Can remimazolam harm the liver?",
+      "name": "Remimazolam besylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "repaglinide": {
+      "title": "Can repaglinide harm the liver?",
+      "name": "Repaglinide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "reserpine": {
+      "title": "Can reserpine harm the liver?",
+      "name": "Reserpine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ribavirin": {
+      "title": "Can ribavirin harm the liver?",
+      "name": "Ribavirin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rifabutin": {
+      "title": "Can rifabutin harm the liver?",
+      "name": "Rifabutin",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rifampin": {
+      "title": "Can rifampin harm the liver?",
+      "name": "Rifampin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "rifamycin": {
+      "title": "Can rifamycin harm the liver?",
+      "name": "Rifamycin sodium",
+      "concern": "No",
+      "label": "No match"
+    },
+    "rifapentine": {
+      "title": "Can rifapentine harm the liver?",
+      "name": "Rifapentine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "rifaximin": {
+      "title": "Can rifaximin harm the liver?",
+      "name": "Rifaximin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "rilonacept": {
+      "title": "Can rilonacept harm the liver?",
+      "name": "Rilonacept",
+      "concern": "No",
+      "label": "No match"
+    },
+    "rilpivirine": {
+      "title": "Can rilpivirine harm the liver?",
+      "name": "Rilpivirine hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "riluzole": {
+      "title": "Can riluzole harm the liver?",
+      "name": "Riluzole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "rimantadine": {
+      "title": "Can rimantadine harm the liver?",
+      "name": "Rimantadine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "rimegepant": {
+      "title": "Can rimegepant harm the liver?",
+      "name": "Rimegepant sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "riociguat": {
+      "title": "Can riociguat harm the liver?",
+      "name": "Riociguat",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ripretinib": {
+      "title": "Can ripretinib harm the liver?",
+      "name": "Ripretinib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "risdiplam": {
+      "title": "Can risdiplam harm the liver?",
+      "name": "Risdiplam",
+      "concern": "No",
+      "label": "No match"
+    },
+    "risedronate": {
+      "title": "Can risedronate harm the liver?",
+      "name": "Risedronate sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "risperidone": {
+      "title": "Can risperidone harm the liver?",
+      "name": "Risperidone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "ritonavir": {
+      "title": "Can ritonavir harm the liver?",
+      "name": "Ritonavir",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "rivaroxaban": {
+      "title": "Can rivaroxaban harm the liver?",
+      "name": "Rivaroxaban",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rivastigmine": {
+      "title": "Can rivastigmine harm the liver?",
+      "name": "Rivastigmine tartrate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rizatriptan": {
+      "title": "Can rizatriptan harm the liver?",
+      "name": "Rizatriptan benzoate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "roflumilast": {
+      "title": "Can roflumilast harm the liver?",
+      "name": "Roflumilast",
+      "concern": "No",
+      "label": "No match"
+    },
+    "rolapitant": {
+      "title": "Can rolapitant harm the liver?",
+      "name": "Rolapitant hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "romiplostim": {
+      "title": "Can romiplostim harm the liver?",
+      "name": "Romiplostim",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ropinirole": {
+      "title": "Can ropinirole harm the liver?",
+      "name": "Ropinirole hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "rosiglitazone": {
+      "title": "Can rosiglitazone harm the liver?",
+      "name": "Rosiglitazone maleate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "rosuvastatin": {
+      "title": "Can rosuvastatin harm the liver?",
+      "name": "Rosuvastatin calcium",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "rucaparib": {
+      "title": "Can rucaparib harm the liver?",
+      "name": "Rucaparib camsylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "rufinamide": {
+      "title": "Can rufinamide harm the liver?",
+      "name": "Rufinamide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ruxolitinib": {
+      "title": "Can ruxolitinib harm the liver?",
+      "name": "Ruxolitinib phosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "safinamide": {
+      "title": "Can safinamide harm the liver?",
+      "name": "Safinamide mesylate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "salsalate": {
+      "title": "Can salsalate harm the liver?",
+      "name": "Salsalate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "saquinavir": {
+      "title": "Can saquinavir harm the liver?",
+      "name": "Saquinavir mesylate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "sarecycline": {
+      "title": "Can sarecycline harm the liver?",
+      "name": "Sarecycline hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "sargramostim": {
+      "title": "Can sargramostim harm the liver?",
+      "name": "Sargramostim",
+      "concern": "No",
+      "label": "No match"
+    },
+    "saxagliptin": {
+      "title": "Can saxagliptin harm the liver?",
+      "name": "Saxagliptin hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "scopolamine": {
+      "title": "Can scopolamine harm the liver?",
+      "name": "Scopolamine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "secnidazole": {
+      "title": "Can secnidazole harm the liver?",
+      "name": "Secnidazole",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "secobarbital": {
+      "title": "Can secobarbital harm the liver?",
+      "name": "Secobarbital sodium",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "selegiline": {
+      "title": "Can selegiline harm the liver?",
+      "name": "Selegiline hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "selexipag": {
+      "title": "Can selexipag harm the liver?",
+      "name": "Selexipag",
+      "concern": "No",
+      "label": "No match"
+    },
+    "selinexor": {
+      "title": "Can selinexor harm the liver?",
+      "name": "Selinexor",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "selpercatinib": {
+      "title": "Can selpercatinib harm the liver?",
+      "name": "Selpercatinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "selumetinib": {
+      "title": "Can selumetinib harm the liver?",
+      "name": "Selumetinib sulfate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "semaglutide": {
+      "title": "Can semaglutide harm the liver?",
+      "name": "Semaglutide",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "sertraline": {
+      "title": "Can sertraline harm the liver?",
+      "name": "Sertraline hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "setmelanotide": {
+      "title": "Can setmelanotide harm the liver?",
+      "name": "Setmelanotide acetate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "sibutramine": {
+      "title": "Can sibutramine harm the liver?",
+      "name": "Sibutramine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "sildenafil": {
+      "title": "Can sildenafil harm the liver?",
+      "name": "Sildenafil citrate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "silodosin": {
+      "title": "Can silodosin harm the liver?",
+      "name": "Silodosin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "simvastatin": {
+      "title": "Can simvastatin harm the liver?",
+      "name": "Simvastatin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "siponimod": {
+      "title": "Can siponimod harm the liver?",
+      "name": "Siponimod",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "sirolimus": {
+      "title": "Can sirolimus harm the liver?",
+      "name": "Sirolimus",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "sitagliptin": {
+      "title": "Can sitagliptin harm the liver?",
+      "name": "Sitagliptin phosphate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "sofosbuvir": {
+      "title": "Can sofosbuvir harm the liver?",
+      "name": "Sofosbuvir",
+      "concern": "No",
+      "label": "No match"
+    },
+    "solifenacin": {
+      "title": "Can solifenacin harm the liver?",
+      "name": "Solifenacin succinate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "solriamfetol": {
+      "title": "Can solriamfetol harm the liver?",
+      "name": "Solriamfetol hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "sonidegib": {
+      "title": "Can sonidegib harm the liver?",
+      "name": "Sonidegib phosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "sorafenib": {
+      "title": "Can sorafenib harm the liver?",
+      "name": "Sorafenib tosylate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "sotalol": {
+      "title": "Can sotalol harm the liver?",
+      "name": "Sotalol hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "sotorasib": {
+      "title": "Can sotorasib harm the liver?",
+      "name": "Sotorasib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "spironolactone": {
+      "title": "Can spironolactone harm the liver?",
+      "name": "Spironolactone",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "stavudine": {
+      "title": "Can stavudine harm the liver?",
+      "name": "Stavudine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "stiripentol": {
+      "title": "Can stiripentol harm the liver?",
+      "name": "Stiripentol",
+      "concern": "No",
+      "label": "No match"
+    },
+    "streptomycin": {
+      "title": "Can streptomycin harm the liver?",
+      "name": "Streptomycin sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "streptozocin": {
+      "title": "Can streptozocin harm the liver?",
+      "name": "Streptozocin",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "succimer": {
+      "title": "Can succimer harm the liver?",
+      "name": "Succimer",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "sufentanil": {
+      "title": "Can sufentanil harm the liver?",
+      "name": "Sufentanil citrate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "sulfadiazine": {
+      "title": "Can sulfadiazine harm the liver?",
+      "name": "Sulfadiazine",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "sulfamethizole": {
+      "title": "Can sulfamethizole harm the liver?",
+      "name": "Sulfamethizole",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "sulfasalazine": {
+      "title": "Can sulfasalazine harm the liver?",
+      "name": "Sulfasalazine",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "sulindac": {
+      "title": "Can sulindac harm the liver?",
+      "name": "Sulindac",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "sumatriptan": {
+      "title": "Can sumatriptan harm the liver?",
+      "name": "Sumatriptan succinate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "sunitinib": {
+      "title": "Can sunitinib harm the liver?",
+      "name": "Sunitinib malate",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "suvorexant": {
+      "title": "Can suvorexant harm the liver?",
+      "name": "Suvorexant",
+      "concern": "No",
+      "label": "No match"
+    },
+    "tacrolimus": {
+      "title": "Can tacrolimus harm the liver?",
+      "name": "Tacrolimus",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tadalafil": {
+      "title": "Can tadalafil harm the liver?",
+      "name": "Tadalafil",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tafamidis": {
+      "title": "Can tafamidis harm the liver?",
+      "name": "Tafamidis meglumine",
+      "concern": "No",
+      "label": "No match"
+    },
+    "tafenoquine": {
+      "title": "Can tafenoquine harm the liver?",
+      "name": "Tafenoquine succinate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "talazoparib": {
+      "title": "Can talazoparib harm the liver?",
+      "name": "Talazoparib tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tamoxifen": {
+      "title": "Can tamoxifen harm the liver?",
+      "name": "Tamoxifen citrate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "tamsulosin": {
+      "title": "Can tamsulosin harm the liver?",
+      "name": "Tamsulosin hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "tasimelteon": {
+      "title": "Can tasimelteon harm the liver?",
+      "name": "Tasimelteon",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tazemetostat": {
+      "title": "Can tazemetostat harm the liver?",
+      "name": "Tazemetostat hydrobromide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tecovirimat": {
+      "title": "Can tecovirimat harm the liver?",
+      "name": "Tecovirimat",
+      "concern": "No",
+      "label": "No match"
+    },
+    "tedizolid": {
+      "title": "Can tedizolid harm the liver?",
+      "name": "Tedizolid phosphate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tegaserod": {
+      "title": "Can tegaserod harm the liver?",
+      "name": "Tegaserod maleate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "telbivudine": {
+      "title": "Can telbivudine harm the liver?",
+      "name": "Telbivudine",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "telithromycin": {
+      "title": "Can telithromycin harm the liver?",
+      "name": "Telithromycin",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "telmisartan": {
+      "title": "Can telmisartan harm the liver?",
+      "name": "Telmisartan",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "temazepam": {
+      "title": "Can temazepam harm the liver?",
+      "name": "Temazepam",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "temozolomide": {
+      "title": "Can temozolomide harm the liver?",
+      "name": "Temozolomide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "temsirolimus": {
+      "title": "Can temsirolimus harm the liver?",
+      "name": "Temsirolimus",
+      "concern": "No",
+      "label": "No match"
+    },
+    "tenapanor": {
+      "title": "Can tenapanor harm the liver?",
+      "name": "Tenapanor hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "teniposide": {
+      "title": "Can teniposide harm the liver?",
+      "name": "Teniposide",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "tenofovir": {
+      "title": "Can tenofovir harm the liver?",
+      "name": "Tenofovir disoproxil fumarate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "terazosin": {
+      "title": "Can terazosin harm the liver?",
+      "name": "Terazosin hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "terbinafine": {
+      "title": "Can terbinafine harm the liver?",
+      "name": "Terbinafine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "terbutaline": {
+      "title": "Can terbutaline harm the liver?",
+      "name": "Terbutaline sulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "teriflunomide": {
+      "title": "Can teriflunomide harm the liver?",
+      "name": "Teriflunomide",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "teriparatide": {
+      "title": "Can teriparatide harm the liver?",
+      "name": "Teriparatide acetate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "testosterone": {
+      "title": "Can testosterone harm the liver?",
+      "name": "Testosterone enanthate",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "tetrabenazine": {
+      "title": "Can tetrabenazine harm the liver?",
+      "name": "Tetrabenazine",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "thalidomide": {
+      "title": "Can thalidomide harm the liver?",
+      "name": "Thalidomide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "thiabendazole": {
+      "title": "Can thiabendazole harm the liver?",
+      "name": "Thiabendazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "thiamine": {
+      "title": "Can thiamine harm the liver?",
+      "name": "Thiamine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "thioguanine": {
+      "title": "Can thioguanine harm the liver?",
+      "name": "Thioguanine",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "thioridazine": {
+      "title": "Can thioridazine harm the liver?",
+      "name": "Thioridazine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "thiotepa": {
+      "title": "Can thiotepa harm the liver?",
+      "name": "Thiotepa",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "tiagabine": {
+      "title": "Can tiagabine harm the liver?",
+      "name": "Tiagabine hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "ticlopidine": {
+      "title": "Can ticlopidine harm the liver?",
+      "name": "Ticlopidine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "tigecycline": {
+      "title": "Can tigecycline harm the liver?",
+      "name": "Tigecycline",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "timolol": {
+      "title": "Can timolol harm the liver?",
+      "name": "Timolol maleate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tinidazole": {
+      "title": "Can tinidazole harm the liver?",
+      "name": "Tinidazole",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tinzaparin": {
+      "title": "Can tinzaparin harm the liver?",
+      "name": "Tinzaparin sodium",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tipranavir": {
+      "title": "Can tipranavir harm the liver?",
+      "name": "Tipranavir",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "tivozanib": {
+      "title": "Can tivozanib harm the liver?",
+      "name": "Tivozanib hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tizanidine": {
+      "title": "Can tizanidine harm the liver?",
+      "name": "Tizanidine hydrochloride",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "tofacitinib": {
+      "title": "Can tofacitinib harm the liver?",
+      "name": "Tofacitinib citrate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "tolazamide": {
+      "title": "Can tolazamide harm the liver?",
+      "name": "Tolazamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tolbutamide": {
+      "title": "Can tolbutamide harm the liver?",
+      "name": "Tolbutamide",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "tolcapone": {
+      "title": "Can tolcapone harm the liver?",
+      "name": "Tolcapone",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "tolmetin": {
+      "title": "Can tolmetin harm the liver?",
+      "name": "Tolmetin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tolterodine": {
+      "title": "Can tolterodine harm the liver?",
+      "name": "Tolterodine tartrate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "tolvaptan": {
+      "title": "Can tolvaptan harm the liver?",
+      "name": "Tolvaptan",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "topiramate": {
+      "title": "Can topiramate harm the liver?",
+      "name": "Topiramate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "topotecan": {
+      "title": "Can topotecan harm the liver?",
+      "name": "Topotecan hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "toremifene": {
+      "title": "Can toremifene harm the liver?",
+      "name": "Toremifene citrate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "torsemide": {
+      "title": "Can torsemide harm the liver?",
+      "name": "Torsemide",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "trabectedin": {
+      "title": "Can trabectedin harm the liver?",
+      "name": "Trabectedin",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "tramadol": {
+      "title": "Can tramadol harm the liver?",
+      "name": "Tramadol hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "trandolapril": {
+      "title": "Can trandolapril harm the liver?",
+      "name": "Trandolapril",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tranylcypromine": {
+      "title": "Can tranylcypromine harm the liver?",
+      "name": "Tranylcypromine sulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "trastuzumab": {
+      "title": "Can trastuzumab harm the liver?",
+      "name": "Trastuzumab",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "trazodone": {
+      "title": "Can trazodone harm the liver?",
+      "name": "Trazodone hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "tretinoin": {
+      "title": "Can tretinoin harm the liver?",
+      "name": "Tretinoin",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "triamterene": {
+      "title": "Can triamterene harm the liver?",
+      "name": "Triamterene",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "triazolam": {
+      "title": "Can triazolam harm the liver?",
+      "name": "Triazolam",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "triclabendazole": {
+      "title": "Can triclabendazole harm the liver?",
+      "name": "Triclabendazole",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "trientine": {
+      "title": "Can trientine harm the liver?",
+      "name": "Trientine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "trifluoperazine": {
+      "title": "Can trifluoperazine harm the liver?",
+      "name": "Trifluoperazine hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "triheptanoin": {
+      "title": "Can triheptanoin harm the liver?",
+      "name": "Triheptanoin",
+      "concern": "No",
+      "label": "No match"
+    },
+    "trihexyphenidyl": {
+      "title": "Can trihexyphenidyl harm the liver?",
+      "name": "Trihexyphenidyl hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "trimethobenzamide": {
+      "title": "Can trimethobenzamide harm the liver?",
+      "name": "Trimethobenzamide hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "trimethoprim": {
+      "title": "Can trimethoprim harm the liver?",
+      "name": "Trimethoprim",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "trimipramine": {
+      "title": "Can trimipramine harm the liver?",
+      "name": "Trimipramine maleate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "triprolidine": {
+      "title": "Can triprolidine harm the liver?",
+      "name": "Triprolidine hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "triptorelin": {
+      "title": "Can triptorelin harm the liver?",
+      "name": "Triptorelin pamoate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "troglitazone": {
+      "title": "Can troglitazone harm the liver?",
+      "name": "Troglitazone",
+      "concern": "Most",
+      "label": "Withdrawn"
+    },
+    "trospium": {
+      "title": "Can trospium harm the liver?",
+      "name": "Trospium chloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "tucatinib": {
+      "title": "Can tucatinib harm the liver?",
+      "name": "Tucatinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ubrogepant": {
+      "title": "Can ubrogepant harm the liver?",
+      "name": "Ubrogepant",
+      "concern": "No",
+      "label": "No match"
+    },
+    "ulipristal": {
+      "title": "Can ulipristal harm the liver?",
+      "name": "Ulipristal acetate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "umbralisib": {
+      "title": "Can umbralisib harm the liver?",
+      "name": "Umbralisib tosylate",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "upadacitinib": {
+      "title": "Can upadacitinib harm the liver?",
+      "name": "Upadacitinib",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ursodiol": {
+      "title": "Can ursodiol harm the liver?",
+      "name": "Ursodiol",
+      "concern": "Ambiguous",
+      "label": "Warnings & precautions"
+    },
+    "ustekinumab": {
+      "title": "Can ustekinumab harm the liver?",
+      "name": "Ustekinumab",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "valbenazine": {
+      "title": "Can valbenazine harm the liver?",
+      "name": "Valbenazine tosylate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "valganciclovir": {
+      "title": "Can valganciclovir harm the liver?",
+      "name": "Valganciclovir hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "valsartan": {
+      "title": "Can valsartan harm the liver?",
+      "name": "Valsartan",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "vancomycin": {
+      "title": "Can vancomycin harm the liver?",
+      "name": "Vancomycin hydrochloride",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "vandetanib": {
+      "title": "Can vandetanib harm the liver?",
+      "name": "Vandetanib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "vardenafil": {
+      "title": "Can vardenafil harm the liver?",
+      "name": "Vardenafil hydrochloride",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "varenicline": {
+      "title": "Can varenicline harm the liver?",
+      "name": "Varenicline tartrate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "vemurafenib": {
+      "title": "Can vemurafenib harm the liver?",
+      "name": "Vemurafenib",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "venetoclax": {
+      "title": "Can venetoclax harm the liver?",
+      "name": "Venetoclax",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "venlafaxine": {
+      "title": "Can venlafaxine harm the liver?",
+      "name": "Venlafaxine hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "verapamil": {
+      "title": "Can verapamil harm the liver?",
+      "name": "Verapamil hydrochloride",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "vericiguat": {
+      "title": "Can vericiguat harm the liver?",
+      "name": "Vericiguat",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vibegron": {
+      "title": "Can vibegron harm the liver?",
+      "name": "Vibegron",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vigabatrin": {
+      "title": "Can vigabatrin harm the liver?",
+      "name": "Vigabatrin",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "vilazodone": {
+      "title": "Can vilazodone harm the liver?",
+      "name": "Vilazodone hydrochloride",
+      "concern": "No",
+      "label": "No match"
+    },
+    "viltolarsen": {
+      "title": "Can viltolarsen harm the liver?",
+      "name": "Viltolarsen",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vinblastine": {
+      "title": "Can vinblastine harm the liver?",
+      "name": "Vinblastine sulfate",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "vincristine": {
+      "title": "Can vincristine harm the liver?",
+      "name": "Vincristine sulfate",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "vinorelbine": {
+      "title": "Can vinorelbine harm the liver?",
+      "name": "Vinorelbine tartrate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "vismodegib": {
+      "title": "Can vismodegib harm the liver?",
+      "name": "Vismodegib",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "vitamin-a": {
+      "title": "Can vitamin A harm the liver?",
+      "name": "Vitamin A palmitate",
+      "concern": "Less",
+      "label": "Warnings & precautions"
+    },
+    "vitamin-c": {
+      "title": "Can vitamin C harm the liver?",
+      "name": "Vitamin C",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vitamin-e": {
+      "title": "Can vitamin E harm the liver?",
+      "name": "Vitamin E",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vorapaxar": {
+      "title": "Can vorapaxar harm the liver?",
+      "name": "Vorapaxar sulfate",
+      "concern": "No",
+      "label": "No match"
+    },
+    "voriconazole": {
+      "title": "Can voriconazole harm the liver?",
+      "name": "Voriconazole",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "vorinostat": {
+      "title": "Can vorinostat harm the liver?",
+      "name": "Vorinostat",
+      "concern": "No",
+      "label": "No match"
+    },
+    "vortioxetine": {
+      "title": "Can vortioxetine harm the liver?",
+      "name": "Vortioxetine hydrobromide",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "vosoritide": {
+      "title": "Can vosoritide harm the liver?",
+      "name": "Vosoritide",
+      "concern": "No",
+      "label": "No match"
+    },
+    "voxelotor": {
+      "title": "Can voxelotor harm the liver?",
+      "name": "Voxelotor",
+      "concern": "No",
+      "label": "No match"
+    },
+    "warfarin": {
+      "title": "Can warfarin harm the liver?",
+      "name": "Warfarin sodium",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "zafirlukast": {
+      "title": "Can zafirlukast harm the liver?",
+      "name": "Zafirlukast",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "zaleplon": {
+      "title": "Can zaleplon harm the liver?",
+      "name": "Zaleplon",
+      "concern": "No",
+      "label": "No match"
+    },
+    "zanubrutinib": {
+      "title": "Can zanubrutinib harm the liver?",
+      "name": "Zanubrutinib",
+      "concern": "Most",
+      "label": "Adverse reactions"
+    },
+    "zidovudine": {
+      "title": "Can zidovudine harm the liver?",
+      "name": "Zidovudine",
+      "concern": "Most",
+      "label": "Box warning"
+    },
+    "zileuton": {
+      "title": "Can zileuton harm the liver?",
+      "name": "Zileuton",
+      "concern": "Most",
+      "label": "Warnings & precautions"
+    },
+    "ziprasidone": {
+      "title": "Can ziprasidone harm the liver?",
+      "name": "Ziprasidone hydrochloride",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    },
+    "zoledronic-acid": {
+      "title": "Can zoledronic acid harm the liver?",
+      "name": "Zoledronic acid",
+      "concern": "Less",
+      "label": "No match"
+    },
+    "zolmitriptan": {
+      "title": "Can zolmitriptan harm the liver?",
+      "name": "Zolmitriptan",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "zolpidem": {
+      "title": "Can zolpidem harm the liver?",
+      "name": "Zolpidem tartrate",
+      "concern": "Ambiguous",
+      "label": "Adverse reactions"
+    },
+    "zonisamide": {
+      "title": "Can zonisamide harm the liver?",
+      "name": "Zonisamide",
+      "concern": "Less",
+      "label": "Adverse reactions"
+    }
+  }
+}

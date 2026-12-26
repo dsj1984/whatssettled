@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.jnha.2025.100718",
+  "published": "2025-11-09",
+  "title": "Comparative Effectiveness of Exercise and Protein-Based Interventions on Muscle Strength, Mass, and Function in Sarcopenia: A Systematic Review and Network Meta-Analysis",
+  "authors": "Yan et al. (2025)",
+  "results": {
+    "sarcopenia-training": {
+      "title": "Does strength and balance training with extra nutrition help people with muscle loss?",
+      "topic": "Muscle loss in old age",
+      "subfield": "2717",
+      "result": "confirmed",
+      "word": "High-certainty evidence supports",
+      "finding": "High-certainty evidence supports RBT + Nu as the most effective intervention for improving muscle strength, muscle mass, and physical function in individuals with sarcopenia.",
+      "certainty": "high"
+    }
+  }
+}

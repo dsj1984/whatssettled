@@ -1,0 +1,17 @@
+{
+  "doi": "10.1371/journal.pone.0133024",
+  "published": "2015-07-20",
+  "title": "Association between Occupational Exposure to Wood Dust and Cancer: A Systematic Review and Meta-Analysis",
+  "authors": "Alonso-Sardón et al. (2015)",
+  "results": {
+    "wood-dust": {
+      "title": "Does wood dust at work cause cancer?",
+      "topic": "Hazards at work",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "supports a causal association between cancer and occupational exposure to wood dust",
+      "finding": "Low-to-moderate quality evidence supports a causal association between cancer and occupational exposure to wood dust, and this association was stronger for nasal adenocarcinoma than for lung cancer.",
+      "certainty": "moderate"
+    }
+  }
+}

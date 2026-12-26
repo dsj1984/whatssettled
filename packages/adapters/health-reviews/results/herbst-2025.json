@@ -1,0 +1,16 @@
+{
+  "doi": "10.1111/iej.14256",
+  "published": "2025-05-20",
+  "title": "Effectiveness of calcium hydroxide compared to hydraulic calcium silicate cements for direct pulp capping in managing deep caries in vital permanent teeth: A systematic review and meta-analysis",
+  "authors": "Herbst et al. (2025)",
+  "results": {
+    "pulp-cement": {
+      "title": "Does newer cement save an exposed tooth nerve better than calcium hydroxide?",
+      "topic": "Fillings",
+      "subfield": "3500",
+      "result": "candidate",
+      "word": "HCSC showed a significantly higher probability of success",
+      "finding": "HCSC showed a significantly higher probability of success compared to CaOH (Odds Ratio (OR): 2.68, 95% confidence interval [1.7, 4.22], I2 = 0%)."
+    }
+  }
+}

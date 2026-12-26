@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/metabo14110635",
+  "published": "2024-11-18",
+  "title": "Associations Between Cardiorespiratory Fitness and Metabolic Syndrome in Adolescents: A Systematic Review and Meta-Analysis",
+  "authors": "Prado et al. (2024)",
+  "results": {
+    "fitness-teens": {
+      "title": "Do unfit teenagers more often have metabolic syndrome?",
+      "topic": "Fitness",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "There was a high certainty of evidence that adolescents with low CRF",
+      "finding": "There was a high certainty of evidence that adolescents with low CRF have significantly greater odds of developing MetS (OR = 3.63 [CI 95%, 2.54 to 5.20]).",
+      "certainty": "high"
+    }
+  }
+}

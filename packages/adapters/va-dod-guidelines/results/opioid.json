@@ -1,0 +1,79 @@
+{
+  "guideline": "Use of Opioids in the Management of Chronic Pain",
+  "published": "2022",
+  "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/Pain/cot/VADODOpioidsCPGProviderSummary.pdf",
+  "recommendations": {
+    "1": {
+      "title": "Do opioids help with chronic pain?",
+      "subfield": "2703",
+      "strength": "Strong against",
+      "text": "We recommend against the initiation of opioid therapy for the management of chronic non-cancer pain (for non-opioid treatments for chronic pain, see the VA/DoD CPGs for Low Back Pain, Headache, and Hip and Knee Osteoarthritis).c."
+    },
+    "3": {
+      "title": "Is long-term opioid treatment safe for people with a substance use disorder?",
+      "subfield": "2703",
+      "strength": "Strong against",
+      "text": "We recommend against long-term opioid therapy, particularly for patients with chronic pain who have a substance use disorder.d."
+    },
+    "5": {
+      "title": "Is buprenorphine safer than other opioids for chronic pain?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "For patients receiving daily opioids for the treatment of chronic pain, we suggest the use of buprenorphine instead of full agonist opioids due to lower risk of overdose and misuse."
+    },
+    "6": {
+      "title": "Is it safe to combine benzodiazepines and opioids?",
+      "subfield": "2703",
+      "strength": "Strong against",
+      "text": "We recommend against the concurrent use of benzodiazepines and opioids for chronic pain."
+    },
+    "11": {
+      "title": "Are long-acting opioids right for acute pain?",
+      "subfield": "2703",
+      "strength": "Strong against",
+      "text": "We recommend against prescribing long-acting opioids: For acute pain; As an as-needed medication; When initiating long-term opioid therapy."
+    },
+    "12": {
+      "title": "Does joint planning with the patient help in tapering opioids?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "We suggest a collaborative, patient-centered approach to opioid tapering."
+    },
+    "13": {
+      "title": "Is there a best way to taper opioids?",
+      "subfield": "2703",
+      "strength": "Neither for nor against",
+      "text": "There is insufficient evidence to recommend for or against any specific tapering strategies."
+    },
+    "14": {
+      "title": "Does checking for suicide risk make long-term opioid treatment safer?",
+      "subfield": "2703",
+      "strength": "Strong for",
+      "text": "We recommend assessing risk of suicide and self-directed violence when initiating, continuing, changing, or discontinuing long-term opioid therapy.e."
+    },
+    "16": {
+      "title": "Does screening for fear of pain show who is at risk from opioids?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "For patients with acute pain when opioids are being considered, we suggest screening for pain catastrophizing and co-occurring behavioral health conditions to identify those at higher risk for negative outcomes."
+    },
+    "18": {
+      "title": "Do urine tests make long-term opioid treatment safer?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "We suggest urine drug testing for patients on long-term opioids."
+    },
+    "19": {
+      "title": "Does care by several specialists help people at high risk from opioids?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "We suggest interdisciplinary care that addresses pain and/or behavioral health problems, including substance use disorders, for patients presenting with high risk and/or aberrant behavior."
+    },
+    "20": {
+      "title": "Does education before surgery shorten the use of opioids afterward?",
+      "subfield": "2703",
+      "strength": "Weak for",
+      "text": "We suggest providing patients with pre-operative opioid and pain management education to decrease the risk of prolonged opioid use for post-surgical pain."
+    }
+  }
+}
