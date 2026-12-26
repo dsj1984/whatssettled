@@ -32,7 +32,7 @@ A deployment takes 20,000 files on Cloudflare's free plan and 100,000 on the pai
 ## Consequences
 
 - Measured with 300,832 invented problems: about 18,500 files, so the free plan still holds them. The build takes about 20 minutes and 11 GB of memory, of the 16 GB that a GitHub runner has. `build-site.yml` lets Node use 13 GB. Upload and deploy were not measured at that size.
-- Pages on demand count as Worker requests, of which the free plan has 100,000 a day. If they run out, these pages and the API fail, and the first 1,000 problems and all lists keep working.
+- Pages on demand count as Worker requests, of which the free plan has 100,000 a day. If they run out, these pages and the API fail, and the first 1,000 problems and all lists keep working. Since 2026-12-26 `/browse` itself also goes through the Worker, because files ignore a query and its query holds filters. It takes lists that the build has drawn from packs, because filtering 178,000 problems took 50 milliseconds or more in a test, against a limit of 10.
 - A page on demand must not need anything that only the build has. The build renders about 1,000 of them, and every one with a formula, the way the Worker does, and fails when one does not work.
 - The smoke test asks for one after each deploy. `/data/build.json` names it.
 - The number of static pages and pictures is a setting: `PAGES_AS_FILES` and `PICTURES` in `apps/site/src/problem-pages/build.ts`.

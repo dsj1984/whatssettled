@@ -1942,7 +1942,7 @@ Fields add records, not much traffic, so the columns above still apply. As an *e
 
 #### Where the cliffs are
 
-1. **100,000 Worker requests a day** on the free plan. The API and the problem pages rendered on demand use them. One badly behaved agent can reach it. Past the limit both fail, while the first 1,000 problems and all lists keep working. The paid plan is $5 a month.
+1. **100,000 Worker requests a day** on the free plan. The API and the problem pages rendered on demand use them. One badly behaved agent can reach it. So does `/browse`, because its query holds filters. Past the limit all three fail, while the first 1,000 problems and the lists of one filter keep working. The paid plan is $5 a month.
 2. **10 milliseconds of processor time for a request** on the free plan. A page on demand takes about 4, mostly to unpack its pack. `PACK_CHARACTERS` in `apps/site/src/packs/build.ts` sets the size of a pack.
 3. **20,000 files in one deployment** on the free plan. No longer near: 300,000 problems need about 18,500, and the build stops at 19,000. The paid plan allows 100,000.
 4. **500 MB per free D1 database, and 10 GB on paid.** Matters only after the growth move.
@@ -2118,7 +2118,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 #### Browse ([mockup](mockups/browse.html))
 
-- Filters for status, field, disagreement, prize and explanation, above a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. Scripts combine filters, sort and reach the rest.
+- Filters for status, field, disagreement, prize and explanation, above a list of 50 to a page. Each single filter is a static page that works without JavaScript, up to 50 pages long. The parts of a ring and the groups of `/evidence` have a query, and the Worker fills in their lists (`src/filled-lists`), so they work without JavaScript too. Scripts combine filters, sort and reach the rest.
 - A field shows how many problems it holds. A status does not, because that would be a solved total.
 - No solved totals and no league tables of labs or registries. The rings below are the exception.
 

@@ -27,6 +27,8 @@ import { type FieldCount, type Row, resultsFor } from './view.ts';
 export interface ExploreResult {
   total: number;
   rows: Row[];
+  /** The places of all of them, on every page. */
+  places: ArrayLike<number>;
   page: number;
   pages: number;
   /** How many match in each field, with every other filter on. */
@@ -309,6 +311,7 @@ export class Catalog {
     return {
       total: shown.length,
       rows: await this.rows(rows.slice(start, start + PAGE_SIZE)),
+      places: rows,
       folds: folds
         .map((fold) => ({ ...fold, after: fold.after - start }))
         .filter(({ after }) => after >= 0 && after < PAGE_SIZE),

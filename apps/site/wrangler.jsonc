@@ -28,7 +28,9 @@
     "directory": "./dist/client",
     "binding": "ASSETS",
     // Files are served without running the Worker, which is free and unmetered.
-    // The Worker gets only requests that match no file.
+    // The Worker gets only requests that match no file, and this one address, because
+    // files ignore the query, and its query holds the filters.
+    "run_worker_first": ["/browse"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   }
