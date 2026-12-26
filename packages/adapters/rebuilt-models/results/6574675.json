@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574675",
+  "published": "2022-05-23",
+  "title": "[Re] Projection-based Algorithm for Updating the TruncatedSVD of Evolving Matrices",
+  "authors": "Chen et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can a huge table’s summary be updated without computing it all again?",
+      "topic": "Computing",
+      "result": "confirmed",
+      "word": "strongly match with the original results",
+      "finding": "We successfuly reproduced the task-agnostic experiments of the original paper, finding our results to strongly match with the original results."
+    }
+  }
+}

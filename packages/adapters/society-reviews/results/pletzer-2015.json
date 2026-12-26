@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0130005",
+  "published": "2015-06-18",
+  "title": "Does Gender Matter? Female Representation on Corporate Boards and Firm Financial Performance - A Meta-Analysis",
+  "authors": "Pletzer et al. (2015)",
+  "results": {
+    "boards": {
+      "title": "Do companies earn more with more women on the board?",
+      "topic": "Women on boards",
+      "subfield": "3318",
+      "result": "not_replicated",
+      "word": "small and non-significant",
+      "finding": "According to the random-effects model, the overall mean weighted correlation between percentage of females on corporate boards and firm performance was small and non-significant (r = .01, 95% confidence interval: -.04, .07)"
+    }
+  }
+}

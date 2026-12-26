@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/ncomms12710",
+  "title": "Capacity estimates for optical transmission based on the nonlinear Fourier transform",
+  "authors": "Derevyanko and others",
+  "year": "2016",
+  "published": "2016-09-09",
+  "license": "CC-BY-4.0",
+  "topic": "Optical fibers",
+  "subfield": "2208",
+  "questions": {
+    "1": "How much data can an optical fiber carry at most?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, despite the immense practical importance of fibre-optic communications providing for >99% of global data traffic, the channel capacity of optical links remains unknown due to the complexity introduced by fibre nonlinearity.",
+      "word": "remains unknown"
+    }
+  }
+}

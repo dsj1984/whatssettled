@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.jenvp.2025.102784",
+  "published": "2025-11-01",
+  "title": "Long-term effects of social norm interventions on pro-environmental behaviours: A systematic review and meta-analysis",
+  "authors": "Lemmel et al. (2025)",
+  "results": {
+    "neighbors": {
+      "title": "Do people keep saving energy after learning that their neighbors do?",
+      "topic": "Green behavior",
+      "subfield": "2308",
+      "result": "candidate",
+      "word": "small but significant effect",
+      "finding": "The random-effects meta-analysis yielded a small but significant effect ( g =-0.07; 95%CI = -0.11 to -0.03, p =.0022; I 2 =76%) compared to passive control conditions (M follow-up 22.05 months; SD=19.04)"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.ijforecast.2024.07.003",
+  "published": "2024-10-08",
+  "title": "Humans vs. large language models: Judgmental forecasting in an era of advanced AI",
+  "authors": "Abolghasemi et al. (2024)",
+  "results": {
+    "llm-retail": {
+      "title": "Do language models forecast shop sales better than people?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "not_replicated",
+      "word": "do not consistently outperform humans",
+      "finding": "The findings indicate that LLMs do not consistently outperform humans in forecasting accuracy and that advanced statistical forecasting models do not uniformly enhance the performance of either human forecasters or LLMs.",
+      "participants": 123
+    }
+  }
+}

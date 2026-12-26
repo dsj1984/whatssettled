@@ -1,0 +1,16 @@
+{
+  "doi": "10.1037/bul0000485",
+  "published": "2025-08-01",
+  "title": "The global decline in sexism: A multilevel meta-analytic review of trends in countries’ hostile sexism, benevolent sexism, and gender inequality over time.",
+  "authors": "Hammond et al. (2025)",
+  "results": {
+    "decline": {
+      "title": "Is sexism declining around the world?",
+      "topic": "Sexism",
+      "subfield": "3318",
+      "result": "confirmed",
+      "word": "trajectories of small declines",
+      "finding": "Multilevel meta-analytic models indicated that endorsement of sexism generally followed trajectories of small declines over years, provided robust evidence that sexism is \"ambivalent\" because hostile sexism was consistently associated with greater benevolent sexism, and suggested that people's greater endorsement of hostile sexism in a country predicted greater gender inequality in that country, although this association was attenuated in later samples"
+    }
+  }
+}

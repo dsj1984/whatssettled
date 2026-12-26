@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-018-29807-7",
+  "published": "2018-07-30",
+  "title": "Effects of human-driven water stress on river ecosystems: a meta-analysis",
+  "authors": "Sabater et al. (2018)",
+  "results": {
+    "life": {
+      "title": "Does taking water from rivers harm the small animals living in them?",
+      "topic": "Life in rivers",
+      "subfield": "own:rivers",
+      "result": "confirmed",
+      "word": "reduced invertebrate richness, abundance and density",
+      "finding": "Despite the different nature of the flow regime changes, our meta-analysis showed significant effects of human-driven water stress, such as significant increases in algal biomass and metabolism and reduced invertebrate richness, abundance and density and organic matter decomposition."
+    },
+    "dams": {
+      "title": "Do dams change river life more than pumping water out does?",
+      "topic": "Life in rivers",
+      "subfield": "own:rivers",
+      "result": "confirmed",
+      "word": "flow regulation by dams produced the strongest effects",
+      "finding": "Among the different causes of water stress, flow regulation by dams produced the strongest effects, followed by water abstraction and channelization."
+    }
+  }
+}

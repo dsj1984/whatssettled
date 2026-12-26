@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574643",
+  "published": "2022-05-23",
+  "title": "[Re] AdaBelief Optimizer: Adapting Stepsizes by the Belief in Observed Gradients",
+  "authors": "Buvanesh and Panwar (2022)",
+  "results": {
+    "result": {
+      "title": "Does the training method AdaBelief do as well as reported?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "largely support the claims",
+      "finding": "All of the results largely support the claims made in the paper."
+    }
+  }
+}

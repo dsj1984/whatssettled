@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.aap.2021.106234",
+  "published": "2021-06-10",
+  "title": "Safety improvements by intelligent connected vehicle technologies: A meta-analysis considering market penetration rates",
+  "authors": "Xiao et al. (2021)",
+  "results": {
+    "connected-cars": {
+      "title": "Would cars that talk to each other cause fewer near misses?",
+      "topic": "Cars",
+      "subfield": "own:road-safety",
+      "result": "candidate",
+      "word": "the number of conflicts is exponentially reduced",
+      "finding": "The results from the meta-analysis indicate that the number of conflicts is exponentially reduced as the MPR goes up."
+    }
+  }
+}

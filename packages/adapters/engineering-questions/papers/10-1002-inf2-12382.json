@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/inf2.12382",
+  "title": "Proton storage chemistry in aqueous zinc‐organic batteries: A review",
+  "authors": "Deng and others",
+  "year": "2022",
+  "published": "2022-12-13",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "Do zinc batteries with organic electrodes store protons, zinc or both?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although the proton (H+) storage chemistry in aqueous Zn‐organic batteries has triggered an overwhelming literature surge in recent years, this topic remains controversial.",
+      "word": "remains controversial"
+    }
+  }
+}

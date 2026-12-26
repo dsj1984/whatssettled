@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ijforecast.2022.03.010",
+  "published": "2022-06-07",
+  "title": "Fathoming empirical forecasting competitions’ winners",
+  "authors": "Alroomi et al. (2022)",
+  "results": {
+    "simple": {
+      "title": "Are complex forecasting methods ever more accurate than simple ones?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "complex methods can be more accurate than simple ones",
+      "finding": "The M5 forecasting competition has provided strong empirical evidence that machine learning methods can outperform statistical methods: in essence, complex methods can be more accurate than simple ones."
+    }
+  }
+}

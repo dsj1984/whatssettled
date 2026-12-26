@@ -1,0 +1,16 @@
+{
+  "doi": "10.5249/jivr.v13i1.1592",
+  "published": "2021-01-01",
+  "title": "Is driver education contributing towards road safety? a systematic review of systematic reviews",
+  "authors": "Akbari et al. (2021)",
+  "results": {
+    "driver-education": {
+      "title": "Does driver education prevent crashes?",
+      "topic": "Training drivers",
+      "subfield": "own:road-safety",
+      "result": "not_replicated",
+      "word": "no evidence that driver education is an effective approach",
+      "finding": "There was no evidence that driver education is an effective approach to reducing crashes or injuries."
+    }
+  }
+}

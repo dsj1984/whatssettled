@@ -1,0 +1,28 @@
+{
+  "report": "Climate Science Special Report, 2017: Large-scale circulation",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001315",
+  "statements": {
+    "tropics": {
+      "title": "Have the tropics grown wider since 1979?",
+      "topic": "Wind patterns",
+      "subfield": "own:atmosphere",
+      "grade": "Medium to high confidence",
+      "finding": "The tropics have expanded poleward by about 70 to 200 miles in each hemisphere over the period 1979–2009, with an accompanying shift of the subtropical dry zones, midlatitude jets, and storm tracks."
+    },
+    "tropics-people": {
+      "title": "Are people the reason why the tropics have grown wider?",
+      "topic": "Wind patterns",
+      "subfield": "own:atmosphere",
+      "grade": "Medium confidence",
+      "finding": "Human activities have played a role in this change, although confidence is presently low regarding the magnitude of the human contribution relative to natural variability."
+    },
+    "year-swings": {
+      "title": "Does El Niño change US weather from year to year?",
+      "topic": "Wind patterns",
+      "subfield": "own:atmosphere",
+      "grade": "High confidence",
+      "finding": "Recurring patterns of variability in large-scale atmospheric circulation (such as the North Atlantic Oscillation and Northern Annular Mode) and the atmosphere–ocean system (such as El Niño–Southern Oscillation) cause year-to-year variations in U.S. temperatures and precipitation."
+    }
+  }
+}

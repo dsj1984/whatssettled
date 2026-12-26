@@ -1,0 +1,123 @@
+[
+  {
+    "id": "sel4-arm-code",
+    "title": "Does the C code of the seL4 kernel do what it should on Arm processors with 32 bits?",
+    "shown": "The core of the operating system does exactly what its specification says, for every input.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-arm-integrity",
+    "title": "Can no program change the data of another without permission under seL4 on Arm processors with 32 bits?",
+    "shown": "A program can change or block only what its permissions cover.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-arm-secrecy",
+    "title": "Does seL4 keep the secrets of one program from another on Arm processors with 32 bits?",
+    "shown": "What one part of the system does can not be seen by a part that has no permission.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-arm-hyp-code",
+    "title": "Does the C code of the seL4 kernel do what it should on 32-bit Arm processors that host other systems?",
+    "shown": "The core of the operating system does exactly what its specification says, for every input.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-aarch64-code",
+    "title": "Does the C code of the seL4 kernel do what it should on Arm processors with 64 bits?",
+    "shown": "The core of the operating system does exactly what its specification says, for every input.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-aarch64-integrity",
+    "title": "Can no program change the data of another without permission under seL4 on Arm processors with 64 bits?",
+    "shown": "A program can change or block only what its permissions cover.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-aarch64-secrecy",
+    "title": "Does seL4 keep the secrets of one program from another on Arm processors with 64 bits?",
+    "shown": "What one part of the system does can not be seen by a part that has no permission.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-riscv64-code",
+    "title": "Does the C code of the seL4 kernel do what it should on RISC-V processors?",
+    "shown": "The core of the operating system does exactly what its specification says, for every input.",
+    "status": "proved",
+    "word": "verified",
+    "note": "Without the fast path, a shortcut for messages between programs"
+  },
+  {
+    "id": "sel4-riscv64-integrity",
+    "title": "Can no program change the data of another without permission under seL4 on RISC-V processors?",
+    "shown": "A program can change or block only what its permissions cover.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-riscv64-secrecy",
+    "title": "Does seL4 keep the secrets of one program from another on RISC-V processors?",
+    "shown": "What one part of the system does can not be seen by a part that has no permission.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-x64-code",
+    "title": "Does the C code of the seL4 kernel do what it should on Intel and AMD processors?",
+    "shown": "The core of the operating system does exactly what its specification says, for every input.",
+    "status": "proved",
+    "word": "verified",
+    "note": "Without the fast path, a shortcut for messages between programs"
+  },
+  {
+    "id": "sel4-arm-binary",
+    "title": "Does the machine code of the seL4 kernel match its C code on Arm processors with 32 bits?",
+    "shown": "The compiler has changed nothing that matters, for each C function that is proved.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-arm-start",
+    "title": "Does seL4 hand out memory and permissions at the start as planned?",
+    "shown": "A model of the program that sets up the system follows its written plan. Shown for Arm processors with 32 bits.",
+    "status": "proved",
+    "word": "verified"
+  },
+  {
+    "id": "sel4-arm-mcs",
+    "title": "Does the seL4 version with time limits for programs do what it should on Arm processors with 32 bits?",
+    "shown": "In this version a program can use only its share of the processor’s time.",
+    "status": "open",
+    "word": "in progress"
+  },
+  {
+    "id": "sel4-aarch64-mcs",
+    "title": "Does the seL4 version with time limits for programs do what it should on Arm processors with 64 bits?",
+    "shown": "In this version a program can use only its share of the processor’s time.",
+    "status": "open",
+    "word": "in progress"
+  },
+  {
+    "id": "sel4-devices",
+    "title": "Does seL4 stop devices from reaching memory that is not theirs?",
+    "shown": "A network card or a disk can write to memory by itself. A special unit of the processor can stop it, and no proof covers that unit yet.",
+    "status": "open",
+    "word": "Unverified"
+  },
+  {
+    "id": "sel4-boot",
+    "title": "Does the seL4 kernel start up correctly?",
+    "shown": "The proofs begin when the kernel is running. They do not cover the code that runs when the computer is switched on.",
+    "status": "open",
+    "word": "Unverified"
+  }
+]

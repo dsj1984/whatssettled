@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s10035-020-1009-0",
+  "title": "Simple particle shapes for DEM simulations of railway ballast: influence of shape descriptors on packing behaviour",
+  "authors": "Suhr and Six",
+  "year": "2020",
+  "published": "2020-03-23",
+  "license": "CC-BY-4.0",
+  "topic": "Railways",
+  "subfield": "2210",
+  "questions": {
+    "1": "How simple can the stones be in a computer model of railway ballast?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For a specific material, e.g. railway ballast, it remains an open question how to model the particle shape, such that DEM simulations are computationally efficient and simulation results are in good accordance with measurements.",
+      "word": "open question"
+    }
+  }
+}

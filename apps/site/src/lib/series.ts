@@ -74,11 +74,16 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   knotinfo: 'knots',
   'exact-numbers': 'exact-numbers',
   'chemical-accidents': 'accidents',
+  'accident-investigations': 'investigations',
+  'power-failures': 'investigations',
   'solid-reactions': 'solid-reactions',
   grambank: 'grammar-questions',
   'mathlib-topics': 'proof-topics',
   'marine-families': 'marine-families',
   orphanet: 'rare-diseases',
+  psplib: 'projects',
+  qaplib: 'layouts',
+  'scheduling-theory': 'schedule-rules',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */

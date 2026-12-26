@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1748-9326/ab9e1f",
+  "published": "2020-09-01",
+  "title": "An increase in global trends of tropical cyclone translation speed since 1982 and its physical causes",
+  "authors": "Kim et al. (2020)",
+  "results": {
+    "speed": {
+      "title": "Have hurricanes and typhoons been moving faster on average since 1982?",
+      "topic": "Hurricanes",
+      "subfield": "own:extreme-weather",
+      "result": "candidate",
+      "word": "global-mean TCTS increased by 0.31 km h −1 per decade",
+      "finding": "Analysis reveals that the global-mean TCTS increased by 0.31 km h −1 per decade over the last 36 years, but the steering flow controlling the local TCTS decreased by −0.24 km h −1 per decade in the major tropical cyclone (TC) passage regions."
+    }
+  }
+}

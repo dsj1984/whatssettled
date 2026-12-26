@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.chbr.2022.100227",
+  "published": "2022-12-01",
+  "title": "The impact of electronic monitoring on employees' job satisfaction, stress, performance, and counterproductive work behavior: A meta-analysis",
+  "authors": "Siegel et al. (2022)",
+  "results": {
+    "performance": {
+      "title": "Is electronic monitoring linked to how well people do their job?",
+      "topic": "Working life",
+      "subfield": "1407",
+      "result": "not_replicated",
+      "word": "no relationship between electronic monitoring and performance",
+      "finding": "However, the current meta-analysis found no relationship between electronic monitoring and performance, r = −0.01, but a small positive relationship with CWB, r = 0.09"
+    },
+    "stress": {
+      "title": "Does electronic monitoring make workers more stressed?",
+      "topic": "Working life",
+      "subfield": "1407",
+      "result": "confirmed",
+      "word": "increases stress",
+      "finding": "Results indicate that electronic monitoring slightly decreases job satisfaction, r = −0.10, and slightly increases stress, r = .11, supporting the notion that electronic monitoring negatively affects employees’ well-being and work attitudes"
+    }
+  }
+}

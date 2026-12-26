@@ -1,0 +1,35 @@
+{
+  "report": "Climate Science Special Report, 2017: Sea level rise",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001313",
+  "statements": {
+    "sea-century": {
+      "title": "Did the sea rise faster in the last century than in any other for 2,800 years?",
+      "topic": "Sea level",
+      "subfield": "1910",
+      "grade": "Medium confidence",
+      "finding": "Human-caused climate change has made a substantial contribution to GMSL rise since 1900, contributing to a rate of rise that is greater than during any preceding century in at least 2,800 years."
+    },
+    "sea-people": {
+      "title": "Have people caused much of the sea level rise since 1900?",
+      "topic": "Sea level",
+      "subfield": "1910",
+      "grade": "High confidence",
+      "finding": "Human-caused climate change has made a substantial contribution to GMSL rise since 1900, contributing to a rate of rise that is greater than during any preceding century in at least 2,800 years."
+    },
+    "tidal-floods": {
+      "title": "Do high tides flood US coastal cities more often than in the 1960s?",
+      "topic": "Floods",
+      "subfield": "own:floods",
+      "grade": "Very high confidence",
+      "finding": "As sea levels have risen, the number of tidal floods each year that cause minor impacts (also called “nuisance floods”) have increased 5- to 10-fold since the 1960s in several U.S. coastal cities."
+    },
+    "surge": {
+      "title": "Will a higher sea make floods from coastal storms worse?",
+      "topic": "Floods",
+      "subfield": "own:floods",
+      "grade": "Very high confidence",
+      "finding": "Assuming storm characteristics do not change, sea level rise will increase the frequency and extent of extreme flooding associated with coastal storms, such as hurricanes and nor’easters."
+    }
+  }
+}

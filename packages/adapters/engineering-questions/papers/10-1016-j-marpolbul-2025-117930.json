@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.marpolbul.2025.117930",
+  "title": "Evaluating the environmental impact of leaking WW2 shipwrecks: A closer look at the VRAKA and AmuCad decision support tools",
+  "authors": "Tørnes and Novik",
+  "year": "2025",
+  "published": "2025-04-08",
+  "license": "CC-BY-4.0",
+  "topic": "Shipwrecks",
+  "subfield": "2212",
+  "questions": {
+    "1": "How fast do wrecks with old munitions collapse in the deep sea?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The collapse rate, influenced by factors such as corrosion, natural forces, and human activities, is poorly understood, especially for deep-sea wrecks.",
+      "word": "poorly understood"
+    }
+  }
+}

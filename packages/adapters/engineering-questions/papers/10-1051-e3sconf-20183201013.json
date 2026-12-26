@@ -1,0 +1,19 @@
+{
+  "doi": "10.1051/e3sconf/20183201013",
+  "title": "Impinging jets – a short review on strategies for heat transfer enhancement",
+  "authors": "Năstase and Bode",
+  "year": "2018",
+  "published": "2018-02-21",
+  "license": "CC-BY-4.0",
+  "topic": "Heat transfer",
+  "subfield": "2210",
+  "questions": {
+    "1": "How do jets of fluid that hit a wall carry heat away?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "All these phenomena are highly unsteady and even if nowadays a substantial number of studies in the literature are dedicated, the impinging jets are still not fully understood due to the highly unsteady nature and more over due to great difficulty of performing detailed numerical and experimental investigations.",
+      "word": "not fully understood"
+    }
+  }
+}

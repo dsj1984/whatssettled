@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574641",
+  "published": "2022-05-23",
+  "title": "[Re] Reproducibility Study - SCOUTER: Slot Attention-based Classifier for Explainable Image Recognition",
+  "authors": "Burger et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Does the image program SCOUTER explain its choices as well as reported?",
+      "topic": "Artificial intelligence",
+      "result": "not_replicated",
+      "word": "could thus not find conclusive support",
+      "finding": "We were only able to reproduce 22.2% of the explanation evaluation metrics and could thus not find conclusive support for claim 1."
+    }
+  }
+}

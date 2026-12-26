@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/s26144353",
+  "published": "2026-07-09",
+  "title": "Meta-Analysis of Data from Radiometric Partial Discharge Localization Systems",
+  "authors": "Silva et al. (2026)",
+  "results": {
+    "partial-discharge": {
+      "title": "Can radio sensors reliably locate small electrical discharges in high-voltage equipment?",
+      "topic": "High-voltage equipment",
+      "subfield": "2208",
+      "result": "mixed",
+      "word": "errors with a high standard deviation",
+      "finding": "The obtained results show that the data exhibited errors with a high standard deviation, indicating that many studies are conducted under significantly different conditions."
+    }
+  }
+}

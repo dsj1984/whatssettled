@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fpsyg.2015.00900",
+  "published": "2015-07-08",
+  "title": "The influence of stereotype threat on immigrants: review and meta-analysis",
+  "authors": "Appel et al. (2015)",
+  "results": {
+    "stereotypes": {
+      "title": "Do immigrants do worse in a test when reminded of stereotypes about them?",
+      "topic": "Immigrants",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "overall mean effect size of 0.63",
+      "finding": "A meta-analysis of 19 experiments suggests an overall mean effect size of 0.63 (random effects model) in support of stereotype threat theory"
+    }
+  }
+}

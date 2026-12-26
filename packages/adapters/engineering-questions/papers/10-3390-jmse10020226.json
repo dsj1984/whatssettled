@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/jmse10020226",
+  "title": "Review of the Influence of Oceanographic and Geometric Parameters on Oscillating Water Columns",
+  "authors": "Portillo Juan and others",
+  "year": "2022",
+  "published": "2022-02-08",
+  "license": "CC-BY-4.0",
+  "topic": "Wave energy",
+  "subfield": "2212",
+  "questions": {
+    "1": "How can wave power machines reach high efficiency?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, wave energy converter (WEC) technology is still immature and how to reach high levels of efficiency is still unknown.",
+      "word": "still unknown"
+    }
+  }
+}

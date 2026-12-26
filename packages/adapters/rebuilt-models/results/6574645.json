@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574645",
+  "published": "2022-05-23",
+  "title": "[Re] GANSpace: Discovering Interpretable GAN Controls",
+  "authors": "Dasu and T.K. (2022)",
+  "results": {
+    "result": {
+      "title": "Can simple steps in an image generator change one feature, such as age, at a time?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "verify the claims made by the authors",
+      "finding": "We were able to reproduce the results and verify the claims made by the authors for the StyleGAN and StyleGAN2 models by recreating the modified images, given the seed and other configuration parameters."
+    }
+  }
+}

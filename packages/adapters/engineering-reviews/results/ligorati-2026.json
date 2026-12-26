@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.cej.2026.174528",
+  "published": "2026-02-24",
+  "title": "Degradation of lithium-ion batteries: A meta-analysis",
+  "authors": "Ligorati et al. (2026)",
+  "results": {
+    "battery-ageing": {
+      "title": "What makes lithium-ion batteries lose capacity fastest?",
+      "topic": "Car batteries",
+      "subfield": "2203",
+      "result": "confirmed",
+      "word": "cut-off charge voltage and temperature emerging as the dominant influencing factors",
+      "finding": "Across studies, we found a median DegRate of 0.04%/cycle, with cut-off charge voltage and temperature emerging as the dominant influencing factors."
+    }
+  }
+}

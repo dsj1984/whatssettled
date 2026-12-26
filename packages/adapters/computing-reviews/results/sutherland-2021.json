@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/risa.13822",
+  "published": "2021-09-14",
+  "title": "How People Understand Risk Matrices, and How Matrix Design Can Improve their Use: Findings from Randomized Controlled Studies",
+  "authors": "Sutherland et al. (2021)",
+  "results": {
+    "matrix": {
+      "title": "Do colored risk tables explain risks better than words?",
+      "topic": "Decisions",
+      "subfield": "1803",
+      "result": "mixed",
+      "word": "not always superior to text",
+      "finding": "In this pair of online experiments (total n = 2699), we show that risk matrices are not always superior to text for the presentation of risk information, and that a nonlinear/geometric labeling scheme helps matrix comprehension (when the likelihood/impact scales are nonlinear).",
+      "participants": 2699
+    }
+  }
+}

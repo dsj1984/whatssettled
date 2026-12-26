@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/hcr/hqab022",
+  "published": "2021-12-11",
+  "title": "The Effects of Political Incivility on Political Trust and Political Participation: A Meta-Analysis of Experimental Research",
+  "authors": "Van’t Riet and Van Stekelenburg (2021)",
+  "results": {
+    "rude": {
+      "title": "Does rude politics lower trust in politics?",
+      "topic": "Political talk",
+      "subfield": "3320",
+      "result": "candidate",
+      "word": "political incivility on political trust was significant",
+      "finding": "The results of a systematic review and meta-analysis, including a total of 24 manuscripts containing 35 studies, revealed that the estimated effect of political incivility on political trust was significant, Hedges’ g = −0.19 [95% CI: −0.30, −0.09]"
+    },
+    "turnout": {
+      "title": "Does rude politics keep people from taking part?",
+      "topic": "Political talk",
+      "subfield": "3320",
+      "result": "not_replicated",
+      "word": "almost non-existent",
+      "finding": "The estimated effect of political incivility on political participation was almost non-existent, g = −0.02 [−0.11, 0.08], although it was significantly stronger (more negative) for studies conducted in Europe rather than in the United States"
+    }
+  }
+}

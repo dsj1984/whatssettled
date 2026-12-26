@@ -1,0 +1,16 @@
+{
+  "doi": "10.1177/09567976221083219",
+  "published": "2022-10-14",
+  "title": "Scientific-Consensus Communication About Contested Science: A Preregistered Meta-Analysis",
+  "authors": "van Stekelenburg et al. (2022)",
+  "results": {
+    "consensus": {
+      "title": "Does it help to tell people that scientists agree?",
+      "topic": "Explaining science",
+      "subfield": "3315",
+      "result": "confirmed",
+      "word": "an effective way to change factual beliefs",
+      "finding": "Although these effects are small, communicating scientific consensus appears to be an effective way to change factual beliefs about contested science topics"
+    }
+  }
+}

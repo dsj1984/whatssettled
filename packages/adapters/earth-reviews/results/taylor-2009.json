@@ -1,0 +1,16 @@
+{
+  "doi": "10.4202/app.2009.0007",
+  "published": "2009-06-01",
+  "title": "Head and Neck Posture in Sauropod Dinosaurs Inferred from Extant Animals",
+  "authors": "Taylor et al. (2009)",
+  "results": {
+    "necks": {
+      "title": "Did long-necked dinosaurs normally hold their necks level?",
+      "topic": "Dinosaurs",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "do not habitually maintain their necks in ONP",
+      "finding": "However, a substantial literature on extant amniotes (mammals, turtles, squamates, crocodilians and birds) shows that living animals do not habitually maintain their necks in ONP."
+    }
+  }
+}

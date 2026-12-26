@@ -1,13 +1,13 @@
 {
   "doi": "10.1111/brv.12914",
   "published": "2022-10-28",
-  "title": "Extreme weather events threaten biodiversity and functions of river ecosystems: evidence from a meta-analysis",
+  "title": "Extreme weather events threaten biodiversity and functions of river ecosystems: evidence from a meta‐analysis",
   "authors": "Sabater et al. (2022)",
   "results": {
-    "extreme-rivers": {
-      "title": "Do floods, droughts and heat waves lower the number of species in rivers?",
-      "topic": "Rivers",
-      "subfield": "2309",
+    "events": {
+      "title": "Do floods, droughts and heatwaves cut the number of species in rivers?",
+      "topic": "Life in rivers",
+      "subfield": "own:rivers",
       "result": "confirmed",
       "word": "substantially reduce species richness",
       "finding": "Using a comprehensive database of 71 published studies, we show that event - but not trend - effects associated with extreme changes in water flow and temperature substantially reduce species richness."

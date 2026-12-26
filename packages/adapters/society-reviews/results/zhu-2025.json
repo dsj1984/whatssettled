@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/app15020527",
+  "published": "2025-01-08",
+  "title": "The Effectiveness of Unimodal and Multimodal Warnings on Drivers’ Response Time: A Meta-Analysis",
+  "authors": "Zhu et al. (2025)",
+  "results": {
+    "sound": {
+      "title": "Do sounds make drivers react faster to a danger?",
+      "topic": "Warnings",
+      "subfield": "3307",
+      "result": "confirmed",
+      "word": "both auditory warnings",
+      "finding": "both auditory warnings (pooled Hedges’ g = 0.98, 95% CI: 0.34 to 1.61, p < 0.01) and tactile warnings (pooled Hedges’ g = 0.77, 95% CI: 0.22 to 1.32, p < 0.01) were found to reduce the response time significantly compared to no warning, but visual warnings did not produce significant benefit"
+    },
+    "sight": {
+      "title": "Do warning lights and symbols make drivers react faster to a danger?",
+      "topic": "Warnings",
+      "subfield": "3307",
+      "result": "not_replicated",
+      "word": "visual warnings did not produce significant benefit",
+      "finding": "both auditory warnings (pooled Hedges’ g = 0.98, 95% CI: 0.34 to 1.61, p < 0.01) and tactile warnings (pooled Hedges’ g = 0.77, 95% CI: 0.22 to 1.32, p < 0.01) were found to reduce the response time significantly compared to no warning, but visual warnings did not produce significant benefit"
+    }
+  }
+}

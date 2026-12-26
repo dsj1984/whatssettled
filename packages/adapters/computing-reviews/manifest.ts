@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'computing-reviews',
-  name: 'Reviews of studies on AI, robots and statistics',
+  name: 'Studies of AI, software, forecasts and decisions',
   homeUrl: 'https://europepmc.org/',
   role: 'reference',
   kind: 'file',
@@ -24,7 +24,7 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-25',
   },
-  attribution: 'The authors of 22 reviews, each named on its page',
+  attribution: 'The authors of 92 papers, each named on its page',
   stores: [
     'title',
     'authors',

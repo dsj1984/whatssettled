@@ -1,0 +1,305 @@
+{
+  "by": {
+    "id": "usgs",
+    "name": "US Geological Survey"
+  },
+  "list": "Frequently asked questions",
+  "url": "https://www.usgs.gov/faqs",
+  "topic": "Earthquakes",
+  "decided": null,
+  "subfield": "own:earthquakes",
+  "answers": {
+    "animals": {
+      "title": "Can animals predict earthquakes?",
+      "verdict": "not_found",
+      "word": "still eludes us",
+      "url": "https://www.usgs.gov/faqs/can-animals-predict-earthquakes"
+    },
+    "prediction": {
+      "title": "Can scientists predict a major earthquake?",
+      "verdict": "not_found",
+      "word": "Neither the USGS nor any other scientists have ever predicted a major earthquake",
+      "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+    },
+    "sensing-people": {
+      "title": "Can some people feel that an earthquake is about to happen?",
+      "verdict": "not_found",
+      "word": "There is no scientific explanation for the symptoms",
+      "url": "https://www.usgs.gov/faqs/can-some-people-sense-earthquake-about-happen-earthquake-sensitives"
+    },
+    "magnitude-10": {
+      "title": "Can an earthquake of magnitude 10 happen?",
+      "verdict": "not_found",
+      "word": "earthquakes of magnitude 10 or larger cannot happen",
+      "url": "https://www.usgs.gov/faqs/can-megaquakes-really-happen-a-magnitude-10-or-larger"
+    },
+    "distant": {
+      "title": "Can a large earthquake set off others far away?",
+      "verdict": "found",
+      "word": "can trigger other earthquakes in more distant locations",
+      "url": "https://www.usgs.gov/faqs/can-a-large-earthquake-trigger-earthquakes-distant-locations-or-other-faults"
+    },
+    "ground-opens": {
+      "title": "Can a fault open up and swallow things during an earthquake?",
+      "verdict": "not_found",
+      "word": "faults do not open up during an earthquake",
+      "url": "https://www.usgs.gov/faqs/can-ground-open-during-earthquake"
+    },
+    "solar-flares": {
+      "title": "Do solar flares cause earthquakes?",
+      "verdict": "not_found",
+      "word": "it has never been demonstrated that there is a causal relationship",
+      "url": "https://www.usgs.gov/faqs/do-solar-flares-or-magnetic-storms-space-weather-cause-earthquakes"
+    },
+    "weather": {
+      "title": "Is there such a thing as earthquake weather?",
+      "verdict": "not_found",
+      "word": "There is no such thing as",
+      "url": "https://www.usgs.gov/faqs/there-earthquake-weather"
+    },
+    "tides": {
+      "title": "Do the Moon's tides set off some earthquakes?",
+      "verdict": "likely",
+      "word": "have found a correlation between earth tides",
+      "url": "https://www.usgs.gov/faqs/can-position-moon-or-planets-affect-seismicity-are-there-more-earthquakes-morningin-eveningat"
+    },
+    "time-of-day": {
+      "title": "Do more earthquakes happen in the morning than in the evening?",
+      "verdict": "not_found",
+      "word": "equally as likely to occur in the morning or the evening",
+      "url": "https://www.usgs.gov/faqs/can-position-moon-or-planets-affect-seismicity-are-there-more-earthquakes-morningin-eveningat"
+    },
+    "people": {
+      "title": "Can people cause earthquakes?",
+      "verdict": "found",
+      "word": "Earthquakes induced by human activity have been documented at many locations",
+      "url": "https://www.usgs.gov/faqs/can-we-cause-earthquakes-there-any-way-prevent-earthquakes"
+    },
+    "bombs": {
+      "title": "Can a nuclear explosion cause an earthquake?",
+      "verdict": "found",
+      "word": "A nuclear explosion can cause an earthquake",
+      "url": "https://www.usgs.gov/faqs/can-nuclear-explosions-cause-earthquakes"
+    },
+    "fracking": {
+      "title": "Is fracking the main cause of earthquakes made by people?",
+      "verdict": "not_found",
+      "word": "not directly caused by hydraulic fracturing",
+      "url": "https://www.usgs.gov/faqs/does-fracking-cause-earthquakes"
+    },
+    "oklahoma": {
+      "title": "Was fracking the main cause of Oklahoma's surge of earthquakes?",
+      "verdict": "not_found",
+      "word": "few of these earthquakes were induced by fracking",
+      "url": "https://www.usgs.gov/faqs/oklahoma-has-had-a-surge-earthquakes-2009-are-they-due-fracking"
+    },
+    "increasing": {
+      "title": "Are earthquakes becoming more frequent?",
+      "verdict": "not_found",
+      "word": "not because there are more earthquakes",
+      "url": "https://www.usgs.gov/faqs/why-are-we-having-so-many-or-so-few-earthquakes-has-naturally-occurring-earthquake-activity"
+    },
+    "california": {
+      "title": "Will California fall into the ocean?",
+      "verdict": "not_found",
+      "word": "California is not going to fall into the ocean",
+      "url": "https://www.usgs.gov/faqs/will-california-eventually-fall-ocean"
+    },
+    "antarctica": {
+      "title": "Do earthquakes happen in Antarctica?",
+      "verdict": "found",
+      "word": "Earthquakes do occur in Antarctica",
+      "url": "https://www.usgs.gov/faqs/do-earthquakes-occur-antarctica"
+    },
+    "lights": {
+      "title": "Do lights in the sky really appear with earthquakes?",
+      "verdict": "open",
+      "word": "Geophysicists differ",
+      "url": "https://www.usgs.gov/faqs/what-are-earthquake-lights"
+    },
+    "triangle-of-life": {
+      "title": "Is the \"triangle of life\" the safest place in an earthquake?",
+      "verdict": "not_found",
+      "word": "is a misguided idea",
+      "url": "https://www.usgs.gov/faqs/what-triangle-life-and-it-legitimate",
+      "topic": "Preparing for disasters",
+      "subfield": "own:disaster-prevention"
+    },
+    "landslides": {
+      "title": "Can people cause landslides?",
+      "verdict": "found",
+      "word": "human activities can be a contributing factor",
+      "url": "https://www.usgs.gov/faqs/do-human-activities-cause-landslides",
+      "topic": "Landslides",
+      "subfield": "own:landslides"
+    },
+    "quake-eruption": {
+      "title": "Can an earthquake set off a volcanic eruption?",
+      "verdict": "likely",
+      "word": "Sometimes, yes",
+      "url": "https://www.usgs.gov/faqs/can-earthquakes-trigger-volcanic-eruptions",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "eruption-eruption": {
+      "title": "Can one volcano set off another one far away?",
+      "verdict": "not_found",
+      "word": "There is no definitive evidence",
+      "url": "https://www.usgs.gov/faqs/can-eruption-one-volcano-trigger-eruption-another-volcano",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "yellowstone-overdue": {
+      "title": "Is Yellowstone overdue for an eruption?",
+      "verdict": "not_found",
+      "word": "not overdue",
+      "url": "https://www.usgs.gov/faqs/yellowstone-overdue-eruption-when-will-yellowstone-erupt",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "yellowstone-drill": {
+      "title": "Could drilling keep Yellowstone from erupting?",
+      "verdict": "not_found",
+      "word": "drilling is unlikely to have much effect",
+      "url": "https://www.usgs.gov/faqs/can-we-drill-yellowstone-stop-it-erupting",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "yellowstone-climate": {
+      "title": "How long would a huge Yellowstone eruption change the climate?",
+      "verdict": "open",
+      "word": "do not have the ability to predict specific consequences or durations",
+      "url": "https://www.usgs.gov/faqs/could-a-large-yellowstone-eruption-significantly-change-climate",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "volcano-weather": {
+      "title": "Do volcanoes change the weather?",
+      "verdict": "found",
+      "word": "volcanoes can affect weather and the Earth's climate",
+      "url": "https://www.usgs.gov/faqs/do-volcanoes-affect-weather",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "acid-lakes": {
+      "title": "Can a volcano's lake become acid enough to burn skin?",
+      "verdict": "found",
+      "word": "capable of causing burns to human skin",
+      "url": "https://www.usgs.gov/faqs/can-lakes-near-volcanoes-become-acidic-enough-be-dangerous-people-and-animals",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "portland": {
+      "title": "Are the volcanoes under Portland, Oregon still alive?",
+      "verdict": "not_found",
+      "word": "all existing Boring Volcanic centers are extinct",
+      "url": "https://www.usgs.gov/faqs/does-portland-oregon-have-a-volcano-within-its-metropolitan-area",
+      "topic": "Volcanoes",
+      "subfield": "own:volcanoes"
+    },
+    "tsunami-us": {
+      "title": "Can a large tsunami strike the United States?",
+      "verdict": "found",
+      "word": "will undoubtedly occur again",
+      "url": "https://www.usgs.gov/faqs/could-a-large-tsunami-happen-united-states",
+      "topic": "Tsunamis",
+      "subfield": "own:tsunamis"
+    },
+    "reversal-now": {
+      "title": "Is the Earth's magnetic field about to flip?",
+      "verdict": "not_found",
+      "word": "Almost certainly not",
+      "url": "https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+      "topic": "The Earth's magnetic field",
+      "subfield": "1908"
+    },
+    "reversal": {
+      "title": "Has the Earth's magnetic field flipped in the past?",
+      "verdict": "found",
+      "word": "the magnetic field occasionally flips over",
+      "url": "https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity",
+      "topic": "The Earth's magnetic field",
+      "subfield": "1908"
+    },
+    "magnetic-health": {
+      "title": "Does the Earth's magnetic field affect our health?",
+      "verdict": "not_found",
+      "word": "does not directly affect human health",
+      "url": "https://www.usgs.gov/faqs/does-earths-magnetic-field-affect-human-health",
+      "topic": "The Earth's magnetic field",
+      "subfield": "1908"
+    },
+    "ice-worms": {
+      "title": "Do ice worms exist?",
+      "verdict": "found",
+      "word": "ice worms do, in fact, exist",
+      "url": "https://www.usgs.gov/faqs/do-ice-worms-exist",
+      "topic": "Glaciers",
+      "subfield": "1904"
+    },
+    "ice-rock": {
+      "title": "Is the ice of a glacier a kind of rock?",
+      "verdict": "found",
+      "word": "is a type of rock",
+      "url": "https://www.usgs.gov/faqs/glacier-ice-a-type-rock",
+      "topic": "Glaciers",
+      "subfield": "1904"
+    },
+    "interglacial": {
+      "title": "How long will the present warm period between ice ages last?",
+      "verdict": "open",
+      "word": "No one knows for sure",
+      "url": "https://www.usgs.gov/faqs/how-long-can-we-expect-present-interglacial-period-last",
+      "topic": "Ice ages",
+      "subfield": "own:climate-change"
+    },
+    "groundwater-clean": {
+      "title": "Does the ground filter out everything harmful from well water?",
+      "verdict": "not_found",
+      "word": "many different elements that are not filtered out by the ground",
+      "url": "https://www.usgs.gov/faqs/if-ground-filters-water-groundwater-always-clean",
+      "topic": "Groundwater",
+      "subfield": "own:groundwater"
+    },
+    "flood-chance": {
+      "title": "Can a 100-year flood happen two years in a row?",
+      "verdict": "found",
+      "word": "each year begins with the same 1-percent chance",
+      "url": "https://www.usgs.gov/faqs/we-had-a-100-year-flood-two-years-a-row-how-can-be",
+      "topic": "Floods",
+      "subfield": "own:floods"
+    },
+    "rain-flood": {
+      "title": "Does a 1,000-year rainfall always bring a 1,000-year flood?",
+      "verdict": "not_found",
+      "word": "if the ground is dry, it will soak up more of the rain",
+      "url": "https://www.usgs.gov/faqs/how-can-a-1000-year-rainfall-not-result-a-1000-year-flood",
+      "topic": "Floods",
+      "subfield": "own:floods"
+    },
+    "flood-estimates": {
+      "title": "Do changes in climate and land use alter how large a 100-year flood is?",
+      "verdict": "likely",
+      "word": "play a significant role",
+      "url": "https://www.usgs.gov/faqs/does-increase-100-year-flood-estimate-originate-climate-or-land-use-change",
+      "topic": "Floods",
+      "subfield": "own:floods"
+    },
+    "pesticides": {
+      "title": "Do pesticides reach streams in the American Midwest?",
+      "verdict": "found",
+      "word": "found to contain, on average, 52 pesticides",
+      "url": "https://www.usgs.gov/faqs/does-use-pesticides-affect-our-nations-water-quality",
+      "topic": "Rivers",
+      "subfield": "own:rivers"
+    },
+    "drought-water": {
+      "title": "Is bringing water from far away a practical cure for drought?",
+      "verdict": "not_found",
+      "word": "is often too expensive",
+      "url": "https://www.usgs.gov/faqs/can-a-drought-be-relieved-bringing-water-other-regions-country-have-excess-water",
+      "topic": "Droughts",
+      "subfield": "own:droughts"
+    }
+  }
+}

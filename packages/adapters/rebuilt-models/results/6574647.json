@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574647",
+  "published": "2022-05-23",
+  "title": "[Re] Replication study of \"Privacy-preserving Collaborative Learning\"",
+  "authors": "Drabent et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can altered pictures protect private photos when computers learn together?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "can defend against gradient reconstruction attacks",
+      "finding": "Overall we find the original results to be reproducible; transformation policies found using Gao et al.’s method can defend against gradient reconstruction attacks, and these transformations have negligible impact on training efficiency and model accuracy."
+    }
+  }
+}

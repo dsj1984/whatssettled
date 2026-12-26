@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rsos.231462",
+  "published": "2024-02-28",
+  "title": "Bellwethers of change: population modelling of North Pacific humpback whales from 2002 through 2021 reveals shift from recovery to climate response",
+  "authors": "Cheeseman et al. (2024)",
+  "results": {
+    "whales": {
+      "title": "Are humpback whales of the North Pacific still growing in number?",
+      "topic": "Whales",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "An apparent 20% decline from 2012 to 2021",
+      "finding": "An apparent 20% decline from 2012 to 2021, 33 488 (± 4455) to 26 662 (± 4192), suggests the population abruptly reached carrying capacity due to loss of prey resources."
+    }
+  }
+}

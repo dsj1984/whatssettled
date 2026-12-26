@@ -1,0 +1,24 @@
+{
+  "doi": "10.1002/ecs2.4733",
+  "published": "2023-12-13",
+  "title": "A meta‐analysis examining how fish biodiversity varies with marine protected area size and age",
+  "authors": "Hollitzer et al. (2023)",
+  "results": {
+    "species": {
+      "title": "Do protected seas hold more kinds of fish?",
+      "topic": "Protected seas",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "species richness is on average 18% (95% CIs: 10%–29%) higher in protected areas",
+      "finding": "We show that species richness is on average 18% (95% CIs: 10%–29%) higher in protected areas than in areas open to fishing; on average, Shannon entropy is 13% (95% CIs: −2% to 31%) higher within protected areas relative to outside."
+    },
+    "age": {
+      "title": "Do older protected seas gain more kinds of fish than new ones?",
+      "topic": "Protected seas",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "protected areas of all ages contribute similarly on average",
+      "finding": "We find no relationship between the degree and duration of protection with the ratio of species richness inside versus outside of protected areas; both fully and partially protected areas contribute to the accumulation of species inside of protected areas, and protected areas of all ages contribute similarly on average to biodiversity conservation."
+    }
+  }
+}

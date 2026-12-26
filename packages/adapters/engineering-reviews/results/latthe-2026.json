@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/15440478.2026.2747534",
+  "published": "2026-11-09",
+  "title": "Mechanical Performance of Concrete Reinforced with Textile Waste Fibers: A Systematic Review and Meta-Analysis",
+  "authors": "Latthe et al. (2026)",
+  "results": {
+    "textile-fibers": {
+      "title": "Does adding fibers from textile waste make concrete stronger?",
+      "topic": "Concrete",
+      "subfield": "2205",
+      "result": "confirmed",
+      "word": "statistically significant improvements of 19.0%",
+      "finding": "The pooled estimates indicate statistically significant improvements of 19.0% (95% CI: 9.8–28.8%) in compressive strength, 33.2% (18.0–50.2%) in split tensile strength and 34.8% (11.7–62.6%) in flexural strength relative to unreinforced controls, consistent with a crack-bridging reinforcement mechanism."
+    }
+  }
+}

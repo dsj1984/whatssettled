@@ -1,0 +1,317 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Ships",
+  "decided": null,
+  "subfield": "2212",
+  "answers": {
+    "columbia-ferry-fire": {
+      "title": "What caused the fire on the ferry Columbia in Alaska in 2000?",
+      "verdict": "likely",
+      "word": "most likely due to a faulty connection or a conductive object",
+      "quote": "[The NTSB] determines that the probable cause of the fire on the Columbia was the absence of an effective maintenance and inspection program for the electrical switchboards, resulting in a switchboard fire by arcing, most likely due to a faulty connection or a conductive object.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0102.pdf",
+      "decided": "2001"
+    },
+    "ecstasy-fire": {
+      "title": "What caused the fire on the cruise ship Ecstasy off Miami in 1998?",
+      "verdict": "settled",
+      "word": "unauthorized welding by crewmembers in the main laundry",
+      "quote": "[The NTSB] determines that the probable cause of fire aboard the Ecstasy was the unauthorized welding by crewmembers in the main laundry that ignited a large accumulation of lint in the ventilation system and the failure of Carnival Cruise Lines to maintain the laundry exhaust ducts in a fire-safe condition.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0101.pdf",
+      "decided": "2001"
+    },
+    "miss-majestic": {
+      "title": "What sank the amphibious tour boat Miss Majestic in Arkansas in 1999?",
+      "verdict": "settled",
+      "word": "failure of Land and Lakes Tours, Inc., to adequately repair and maintain the DUKW",
+      "quote": "[The NTSB] determines that the probable cause of the uncontrolled flooding and sinking of the Miss Majestic was the failure of Land and Lakes Tours, Inc., to adequately repair and maintain the DUKW. Contributing to the sinking was a flaw in the design of DUKWs as converted for passenger service, that is, the lack of adequate reserve buoyancy1 that would have allowed the vehicle to remain afloat in a flooded condition.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0201.pdf",
+      "decided": "2002"
+    },
+    "seastreak-fire": {
+      "title": "What caused the fire on the ferry Seastreak New York in 2001?",
+      "verdict": "settled",
+      "word": "improper installation of the Centinel System’s lube oil hose",
+      "quote": "[The NTSB] determines that the probable cause of the fire on board the Seastreak New York was the improper installation of the Centinel System’s lube oil hose, which allowed the hose to come in contact with the hot exhaust manifold.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0204.pdf",
+      "decided": "2002"
+    },
+    "panther-sinking": {
+      "title": "What sank the tour boat Panther in the Everglades in 2002?",
+      "verdict": "settled",
+      "word": "flooding through a hull breach",
+      "quote": "[The NTSB] determines that the probable cause of the Panther’s sinking was flooding through a hull breach, which resulted from an earlier grounding and which Everglades National Park Boat Tours neglected to address, instead choosing to operate the vessel with a known failure of watertight integrity and inappropriately relying on the bilge pumps to keep the vessel afloat, thus continually putting its passengers at risk.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0401.pdf",
+      "decided": "2004"
+    },
+    "lady-d": {
+      "title": "Why did the water taxi Lady D capsize in Baltimore in 2004?",
+      "verdict": "settled",
+      "word": "lack of intact stability",
+      "quote": "[The NTSB] determines that the probable cause of the capsizing of the pontoon-style small passenger vessel Lady D was its lack of intact stability, which was insufficient to withstand the strong winds and waves that the boat encountered.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0601.pdf",
+      "decided": "2006"
+    },
+    "express-shuttle": {
+      "title": "What caused the fire on the boat Express Shuttle II in Florida in 2004?",
+      "verdict": "settled",
+      "word": "a fractured, improperly installed fuel injection line",
+      "quote": "[The NTSB] determines that the probable cause of the fire on board the Express Shuttle II was a fractured, improperly installed fuel injection line on the inboard side of the starboard engine that allowed diesel fuel to spray onto the engine and ignite.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0602.pdf",
+      "decided": "2006"
+    },
+    "ethan-allen": {
+      "title": "Why did the tour boat Ethan Allen capsize on Lake George in 2005?",
+      "verdict": "settled",
+      "word": "insufficient stability to resist the combined forces",
+      "quote": "[The NTSB] determines that the probable cause of the capsizing of the Ethan Allen was the vessel’s insufficient stability to resist the combined forces of a passing wave or waves, a sharp turn, and the resulting involuntary shift of passengers to the port side of the vessel.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0603.pdf",
+      "decided": "2006"
+    },
+    "queen-of-the-west": {
+      "title": "What caused the engine room fire on the Queen of the West in 2008?",
+      "verdict": "settled",
+      "word": "failure of a pressurized component on the port main propulsion hydraulic system",
+      "quote": "[The NTSB] determines that the probable cause of the fire on board the Queen of the West was the failure of a pressurized component on the port main propulsion hydraulic system, resulting in hydraulic oil spraying onto the port engine’s exhaust piping and igniting.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0904.pdf",
+      "decided": "2009"
+    },
+    "el-faro": {
+      "title": "Why did the cargo ship El Faro sink in 2015?",
+      "verdict": "settled",
+      "word": "insufficient action to avoid Hurricane Joaquin",
+      "quote": "[The NTSB] determines that the probable cause of the sinking of El Faro and the subsequent loss of life was the captain’s insufficient action to avoid Hurricane Joaquin, his failure to use the most current weather information, and his late decision to muster the crew.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR1701.pdf",
+      "decided": "2017"
+    },
+    "conception-fire": {
+      "title": "What started the fire on the dive boat Conception off California in 2019?",
+      "verdict": "open",
+      "word": "a fire of unknown cause",
+      "quote": "[The NTSB] determines that the probable cause of the accident on board the small passenger vessel Conception was the failure of Truth Aquatics, Inc., to provide effective oversight of its vessel and crewmember operations, including requirements to ensure that a roving patrol was maintained, which allowed a fire of unknown cause to grow, undetected, in the vicinity of the aft salon on the main deck.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR2003.pdf",
+      "decided": "2020"
+    },
+    "scandies-rose": {
+      "title": "Why did the fishing vessel Scandies Rose capsize off Alaska in 2019?",
+      "verdict": "settled",
+      "word": "inaccurate stability instructions for the vessel",
+      "quote": "[The NTSB] determines that the probable cause of the capsizing and sinking of the commercial fishing vessel Scandies Rose was the inaccurate stability instructions for the vessel, which resulted in a low margin of stability to resist capsizing, combined with the heavy asymmetric ice accumulation on the vessel due to localized wind and sea conditions that were more extreme than forecasted during the accident voyage.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR2102.pdf",
+      "decided": "2021"
+    },
+    "golden-ray": {
+      "title": "Why did the car carrier Golden Ray capsize off Georgia in 2019?",
+      "verdict": "settled",
+      "word": "error entering ballast quantities into the stability calculation program",
+      "quote": "[The NTSB] determines that the probable cause of the capsizing of the Golden Ray was the chief officer’s error entering ballast quantities into the stability calculation program, which led to his incorrect determination of the vessel’s stability and resulted in the Golden Ray having an insufficient righting arm to counteract the forces developed during a turn while transiting outbound from the Port of Brunswick through St.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR2103.pdf",
+      "decided": "2021"
+    },
+    "hoegh-xiamen": {
+      "title": "What caused the fire on the car carrier Höegh Xiamen in Jacksonville in 2020?",
+      "verdict": "settled",
+      "word": "vehicle battery securement procedures were not being followed",
+      "quote": "[The NTSB] determines that the probable cause of the fire aboard the vehicle carrier Höegh Xiamen was Grimaldi’s and SSA Atlantic’s ineffective oversight of longshoremen, which did not identify that Grimaldi’s vehicle battery securement procedures were not being followed, resulting in an electrical fault from an improperly disconnected battery in a used vehicle on cargo deck 8.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR2104.pdf",
+      "decided": "2021"
+    },
+    "sm-3-barge": {
+      "title": "Why did the barge SM-3 break from its mooring in 2020?",
+      "verdict": "settled",
+      "word": "a fatigue crack in one of the mooring buoy’s padeye welds",
+      "quote": "[The NTSB] determines that the probable cause of the grounding of the fishing tender barge SM-3 was a fatigue crack in one of the mooring buoy’s padeye welds, which resulted in the padeye separating from the buoy’s spherical steel plating, causing the barge to break free from its buoy and anchors and drift ashore during a storm.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2203.pdf",
+      "decided": "2022"
+    },
+    "miss-dorothy-fire": {
+      "title": "What caused the engine room fire on the towing vessel Miss Dorothy in 2021?",
+      "verdict": "settled",
+      "word": "ignition of spraying diesel fuel",
+      "quote": "[The NTSB] determines that the probable cause of the engine room fire aboard the towing vessel Miss Dorothy was the ignition of spraying diesel fuel from a main engine’s fuel system onto an uninsulated section of the engine’s exhaust system.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2205.pdf",
+      "decided": "2022"
+    },
+    "wenatchee-engine": {
+      "title": "Why did an engine of the ferry Wenatchee fail in 2021?",
+      "verdict": "settled",
+      "word": "insufficient tightening (torqueing) of a lower basket bolt",
+      "quote": "[The NTSB] determines that the probable cause of the mechanical failure of the no. 3 main engine aboard the passenger vessel Wenatchee was a connecting rod assembly that came loose and separated from the crankshaft due to insufficient tightening (torqueing) of a lower basket bolt during the recent engine overhaul.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2206.pdf",
+      "decided": "2022"
+    },
+    "emmy-rose": {
+      "title": "Why did the fishing vessel Emmy Rose sink off Massachusetts in 2020?",
+      "verdict": "settled",
+      "word": "sudden loss of stability (capsizing) caused by water collecting on the aft deck",
+      "quote": "[The NTSB] determines that the probable cause of the sinking of the fishing vessel Emmy Rose was a sudden loss of stability (capsizing) caused by water collecting on the aft deck and subsequent flooding through deck hatches, which were not watertight or weathertight because they had covers that did not have securing mechanisms, contrary to the vessel’s stability instructions and commercial fishing vessel regulations.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2221.pdf",
+      "decided": "2022"
+    },
+    "commodore-ferry": {
+      "title": "Why did the fast ferry Commodore run aground in New York in 2021?",
+      "verdict": "settled",
+      "word": "a flaw in the system manufacturer’s software",
+      "quote": "[The NTSB] determines that the probable cause of the grounding of the passenger ferry Commodore was the loss of the primary control system for the catamaran’s port water jets and propulsion engines due to a flaw in the system manufacturer’s software causing a memory card failure.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2225.pdf",
+      "decided": "2022"
+    },
+    "valaris-ds-16": {
+      "title": "Why did a drillship break away from a shipyard dock in Mississippi and hit another ship in 2022?",
+      "verdict": "settled",
+      "word": "failure of one of the shipyard’s mooring bollards",
+      "quote": "[The NTSB] determines that the probable cause of the breakaway of the VALARIS DS-16 from the ST Engineering Halter Marine and Offshore Shipyard dock and the subsequent collision with the cargo vessel Akti was the failure of one of the shipyard’s mooring bollards—which had been modified to increase its height to accommodate more lines—used to secure the VALARIS DS-16’s bow mooring lines to a pier, during a cold front with strong winds.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2305.pdf",
+      "decided": "2023"
+    },
+    "scrap-barge-fire": {
+      "title": "What set fire to the scrap metal on the barge CMT Y Not 6 in 2022?",
+      "verdict": "open",
+      "word": "ignition of a combustible material by an undetermined source",
+      "quote": "[The NTSB] determines that the probable cause of the fire aboard the deck barge CMT Y Not 6 was the ignition of a combustible material by an undetermined source, such as sparking from shifting metallic cargo, self-heating of metallic or nonmetallic cargo, improperly prepared vehicles and appliances, or damaged lithium-ion batteries.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2307.pdf",
+      "decided": "2023"
+    },
+    "ocean-guardian": {
+      "title": "Why did an engine of the supply vessel Ocean Guardian fail in 2022?",
+      "verdict": "settled",
+      "word": "an incorrectly sized bearing",
+      "quote": "[The NTSB] determines that the probable cause of the mechanical failure of the no. 3 main engine and resulting fire aboard the offshore supply vessel Ocean Guardian was the replacement of a crankshaft main bearing with an incorrectly sized bearing during an engine overhaul due to the engine service technicians not identifying the removed bearing’s part number, which resulted in the loss of lube oil pressure in adjacent connecting rod bearings.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2308.pdf",
+      "decided": "2023"
+    },
+    "kokosing-crane": {
+      "title": "What set fire to a crane on the barge Kokosing V in 2022?",
+      "verdict": "open",
+      "word": "an undetermined electrical ignition source",
+      "quote": "[The NTSB] determines that the probable cause of the crane fire on board the spud barge Kokosing V was an undetermined electrical ignition source in the crane’s battery compartment.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2320.pdf",
+      "decided": "2023"
+    },
+    "carib-trader": {
+      "title": "Where did the water come in that sank the cargo vessel Carib Trader II in 2022?",
+      "verdict": "open",
+      "word": "from an undetermined location below the waterline",
+      "quote": "[The NTSB] determines that the probable cause of the flooding and subsequent sinking of the Carib Trader II while under dead ship tow was the uncontrolled flooding of the engine room from an undetermined location below the waterline.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2402.pdf",
+      "decided": "2024"
+    },
+    "hotspur-flooding": {
+      "title": "What flooded and sank the fishing vessel Hotspur in 2022?",
+      "verdict": "open",
+      "word": "flooding from an unknown source",
+      "quote": "[The NTSB] determines that the probable cause of the capsizing and sinking of fishing vessel Hotspur was flooding from an unknown source into the lazarette or the port void space, causing the vessel to lose stability, capsize, and sink.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2403.pdf",
+      "decided": "2024"
+    },
+    "marlins-ii": {
+      "title": "What caused the fire on the fishing vessel Marlins II in 2023?",
+      "verdict": "settled",
+      "word": "failure of an extension cord",
+      "quote": "[The NTSB] determines that the probable cause of the fire on board the fishing vessel Marlins II was the failure of an extension cord used to energize galley appliances when on shore power.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2405.pdf",
+      "decided": "2024"
+    },
+    "joanne-marie": {
+      "title": "Why did the towing vessel Joanne Marie partly sink in 2023?",
+      "verdict": "settled",
+      "word": "an obstructed spring-loaded check valve",
+      "quote": "[The NTSB] determines that the probable cause of the flooding and partial sinking of the Joanne Marie was the ingress of water into the engine room through a through-hull pipe located near the waterline due to an obstructed spring-loaded check valve on a cofferdam bilge pump discharge.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2407.pdf",
+      "decided": "2024"
+    },
+    "kodiak-enterprise": {
+      "title": "What set fire to the fishing vessel Kodiak Enterprise in 2023?",
+      "verdict": "open",
+      "word": "an unknown electrical source within the dry stores room",
+      "quote": "[The NTSB] determines that the probable cause of the fire aboard the Kodiak Enterprise was an unknown electrical source within the dry stores room.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2410.pdf",
+      "decided": "2024"
+    },
+    "three-girls": {
+      "title": "What caused the engine room fire on the fishing vessel Three Girls in 2024?",
+      "verdict": "likely",
+      "word": "likely the failure of a component on the hydraulic system",
+      "quote": "[The NTSB] determines that the probable cause of the fire aboard the fishing vessel Three Girls was likely the failure of a component on the hydraulic system (located in the engine room) for on-deck fishing equipment, resulting in pressurized hydraulic oil spraying onto a running engine’s exhaust system and igniting.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2504.pdf",
+      "decided": "2025"
+    },
+    "stride-fire": {
+      "title": "What caused the engine room fire on the cargo vessel Stride in 2024?",
+      "verdict": "settled",
+      "word": "an incorrect valve type",
+      "quote": "[The NTSB] determines that the probable cause of the fire on board the cargo vessel Stride was diesel oil cascading onto operating machinery in the engine room during bunkering due to an incorrect valve type installed into a diesel oil tank fill line, which prevented diesel oil from filling the tank and directed it up the common vent line, where it flowed from a cut out section of the vent pipe down into the engine room.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2505.pdf",
+      "decided": "2025"
+    },
+    "president-eisenhower": {
+      "title": "Why did the ship President Eisenhower lose containers at sea in 2024?",
+      "verdict": "settled",
+      "word": "input of incorrect cargo weight for 39 containers",
+      "quote": "[The NTSB] determines that the probable cause of the container loss aboard the containership President Eisenhower was the input of incorrect cargo weight for 39 containers when the cargo loading plan was developed by shoreside planners, resulting in the containers being loaded in overweight and reverse-stratified stacks, causing cargo-securing equipment to fail while the vessel was drifting.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2506.pdf",
+      "decided": "2025"
+    },
+    "cape-douglas": {
+      "title": "What failed and sank the vessel Cape Douglas in 2024?",
+      "verdict": "open",
+      "word": "an undetermined failure in the vessel’s deck washdown system",
+      "quote": "[The NTSB] determines that the probable cause of the sinking of the industrial vessel Cape Douglas was flooding of a below-deck passageway or the pump room from an undetermined failure in the vessel’s deck washdown system.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2522.pdf",
+      "decided": "2025"
+    },
+    "ray-stoker": {
+      "title": "Why did the ferry Ray Stoker, Jr. lose control and hit a dock in 2024?",
+      "verdict": "likely",
+      "word": "likely a wheelhouse window shade chain clip",
+      "quote": "[The NTSB] determines that the probable cause of the contact of the ferry Ray Stoker, Jr. with a floating dock was likely a wheelhouse window shade chain clip activating the station freeze function on a propulsion control touch panel, resulting in a temporary loss of propulsion control.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2534.pdf",
+      "decided": "2025"
+    },
+    "titan-submersible": {
+      "title": "Why did the submersible Titan implode near the Titanic in 2023?",
+      "verdict": "settled",
+      "word": "inadequate engineering process",
+      "quote": "[The NTSB] determines that the probable cause of the hull failure and implosion of the submersible Titan was OceanGate’s inadequate engineering process, which failed to establish the actual strength and durability of the Titan pressure vessel and resulted in the company operating a carbon fiber composite vessel that sustained delamination damage that was subsequently exacerbated by additional damage of unknown origin, resulting in a damaged internal structure that subsequently led to a local buckling failure of the pressure vessel.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2536.pdf",
+      "decided": "2025"
+    },
+    "cuyahoga-fire": {
+      "title": "What set fire to the cargo hold of the bulk carrier Cuyahoga in 2024?",
+      "verdict": "open",
+      "word": "possibly from a smoldering fire from an undetermined source",
+      "quote": "[The NTSB] determines that the probable cause of the fire on the bulk carrier Cuyahoga was the ignition of the epoxy coating on the forward bulkhead within cargo hold no. 2, possibly from a smoldering fire from an undetermined source associated with earlier hot work in the hold.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2538.pdf",
+      "decided": "2025"
+    },
+    "stuyvesant-fire": {
+      "title": "What caused the engine room fire on the dredger Stuyvesant in 2024?",
+      "verdict": "settled",
+      "word": "not reinstalling a plug after routine maintenance",
+      "quote": "[The NTSB] determines that the probable cause of the engine room fire on the dredging vessel Stuyvesant was lube oil spraying from an auxiliary diesel engine (generator) and igniting off a nearby running diesel engine, due to engine crewmembers not reinstalling a plug after routine maintenance in accordance with the engine manufacturer’s instructions and not thoroughly inspecting the port auxiliary engine before initially starting it.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2539.pdf",
+      "decided": "2025"
+    },
+    "dali-blackout": {
+      "title": "Why did the container ship Dali lose power and hit Baltimore’s Key Bridge in 2024?",
+      "verdict": "settled",
+      "word": "a loose signal wire connection",
+      "quote": "[The NTSB] determines that the probable cause of the contact of the containership Dali with the Francis Scott Key Bridge was a loss of electrical power (blackout), due to a loose signal wire connection to a terminal block stemming from the improper installation of wire-label banding, resulting in the vessel’s loss of propulsion and steering close to the bridge.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2540.pdf",
+      "decided": "2025"
+    },
+    "thor-fire": {
+      "title": "What set fire to the engine room of the towing vessel Thor in 2025?",
+      "verdict": "open",
+      "word": "an undetermined ignition source",
+      "quote": "[The NTSB] determines that the probable cause of the fire aboard the towing vessel Thor was an undetermined ignition source in the upper level of the vessel’s engine room.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MIR2601.pdf",
+      "decided": "2026"
+    }
+  }
+}

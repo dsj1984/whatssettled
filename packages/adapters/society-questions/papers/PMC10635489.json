@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pone.0288790",
+  "title": "Fairness views and cooperation under varying levels of economic inequality",
+  "authors": "Hariskos et al.",
+  "year": "2023",
+  "published": "2023-11-09",
+  "license": "CC-BY-4.0",
+  "topic": "Generosity",
+  "subfield": "own:behavioral-economics",
+  "questions": {
+    "1": "Do people share more fairly when they decide in a hurry?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Overall, it remains an open question how cognitive-processing manipulations that encourage intuitive decision-making, such as time pressure manipulations, would affect peoples’ fairness perceptions and behavior in public goods games with heterogenous endowments.",
+      "word": "it remains an open question"
+    }
+  }
+}

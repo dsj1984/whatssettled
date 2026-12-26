@@ -1,0 +1,16 @@
+{
+  "doi": "10.23979/fypr.109057",
+  "published": "2022-06-27",
+  "title": "Assessing the Accuracy of National Population Projections: A Case Study of Norway",
+  "authors": "Thomas et al. (2022)",
+  "results": {
+    "norway": {
+      "title": "Did Norway’s population forecasts foresee its growth after 2004?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "not_replicated",
+      "word": "underestimated long-term population growth",
+      "finding": "The projections produced between 1996–2005 underestimated long-term population growth due primarily to the unforeseen increase in immigration following EU expansion in 2004."
+    }
+  }
+}

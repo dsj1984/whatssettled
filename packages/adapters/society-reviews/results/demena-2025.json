@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/econometrics13020016",
+  "published": "2025-04-09",
+  "title": "A Meta-Analysis of Determinants of Success and Failure of Economic Sanctions",
+  "authors": "Demena and van Bergeijk (2025)",
+  "results": {
+    "sanctions": {
+      "title": "Do economic sanctions work better between countries that traded a lot and got on well?",
+      "topic": "Sanctions",
+      "subfield": "own:conflict",
+      "result": "confirmed",
+      "word": "more likely to succeed when there is strong pre-sanction trade",
+      "finding": "Our results reveal highly significant effects, indicating that sanctions are more likely to succeed when there is strong pre-sanction trade, when sanctions are implemented swiftly, and when they involve countries with better pre-sanction relationships"
+    }
+  }
+}

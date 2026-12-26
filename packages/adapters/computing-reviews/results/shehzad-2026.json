@@ -1,0 +1,17 @@
+{
+  "doi": "10.1145/3774935.3812708",
+  "published": "2026-06-07",
+  "title": "Reproducibility of LLM-based Recommender Systems Research: Worrying Observations from an Initial Analysis",
+  "authors": "Shehzad and Jannach (2026)",
+  "results": {
+    "llm": {
+      "title": "Can others repeat research on recommendation systems that use language models?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "none provides all the details",
+      "finding": "Our findings reveal several concerns: while online repositories are shared in nearly two thirds of the papers, none provides all the details that are required to fully reproduce the reported results.",
+      "studies": 64
+    }
+  }
+}

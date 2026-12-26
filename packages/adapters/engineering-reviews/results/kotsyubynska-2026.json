@@ -1,0 +1,16 @@
+{
+  "doi": "10.33492/jrs-d-26-1-2721386",
+  "published": "2026-02-25",
+  "title": "Machine Learning and Deep Learning for Predicting Traffic Crash Injury Severity: A Systematic Review and Meta-Analysis (2014-2025)",
+  "authors": "Kotsyubynska et al. (2026)",
+  "results": {
+    "deep-crashes": {
+      "title": "Does deep learning predict how bad a crash will be better than older methods?",
+      "topic": "Predicting crashes",
+      "subfield": "own:road-safety",
+      "result": "confirmed",
+      "word": "Deep learning significantly outperformed conventional ML",
+      "finding": "Deep learning significantly outperformed conventional ML (pooled difference 7.7 percentage points, 95% CI: 4.9-10.5, p<0.001)."
+    }
+  }
+}

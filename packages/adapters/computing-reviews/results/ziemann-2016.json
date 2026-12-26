@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13059-016-1044-7",
+  "published": "2016-08-23",
+  "title": "Gene name errors are widespread in the scientific literature",
+  "authors": "Ziemann et al. (2016)",
+  "results": {
+    "genes": {
+      "title": "Do spreadsheets put errors into published lists of genes?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "confirmed",
+      "word": "erroneous gene name conversions",
+      "finding": "A programmatic scan of leading genomics journals reveals that approximately one-fifth of papers with supplementary Excel gene lists contain erroneous gene name conversions."
+    }
+  }
+}

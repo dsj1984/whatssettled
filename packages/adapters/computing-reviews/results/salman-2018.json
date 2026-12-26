@@ -1,0 +1,26 @@
+{
+  "doi": "10.1007/s10664-018-9668-8",
+  "published": "2018-12-18",
+  "title": "A controlled experiment on time pressure and confirmation bias in functional software testing",
+  "authors": "Salman et al. (2018)",
+  "results": {
+    "confirmation": {
+      "title": "Do software testers mostly try to confirm that a program works?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "confirmed",
+      "word": "significantly more confirmatory test cases",
+      "finding": "We observed, overall, participants designed significantly more confirmatory test cases as compared to disconfirmatory ones, which is in line with previous research.",
+      "participants": 42
+    },
+    "pressure": {
+      "title": "Does time pressure make software testers look less for failures?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "did not observe time pressure as an antecedent",
+      "finding": "However, we did not observe time pressure as an antecedent to an increased rate of confirmatory testing behaviour.",
+      "participants": 42
+    }
+  }
+}

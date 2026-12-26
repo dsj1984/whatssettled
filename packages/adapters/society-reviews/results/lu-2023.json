@@ -1,0 +1,16 @@
+{
+  "doi": "10.2196/49255",
+  "published": "2023-08-29",
+  "title": "Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis",
+  "authors": "Lu et al. (2023)",
+  "results": {
+    "warning": {
+      "title": "Can people be warned in advance against misinformation?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "confirmed",
+      "word": "effectively reduces misinformation credibility",
+      "finding": "Based on 42 independent studies with 42,530 subjects, we found that psychological inoculation effectively reduces misinformation credibility assessment (d=-0.36, 95% CI -0.50 to -0.23; P<.001) and improves real information credibility assessment (d=0.20, 95% CI 0.06-0.33; P=.005) and real information sharing intention (d=0.09, 95% CI 0.03-0.16; P=.003)"
+    }
+  }
+}

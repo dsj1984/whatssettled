@@ -1,0 +1,16 @@
+{
+  "doi": "10.1525/collabra.82194",
+  "published": "2023-08-11",
+  "title": "Ageism in Hiring: A Systematic Review and Meta-analysis of Age Discrimination",
+  "authors": "Batinovic et al. (2023)",
+  "results": {
+    "age": {
+      "title": "Do older applicants get fewer replies from employers?",
+      "topic": "Hiring",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "average effect of age discrimination against all age groups",
+      "finding": "We conducted six random-effects meta-analyses, one for each age category and type of study design and found an average effect of age discrimination against all age groups in both study designs, with varying effect sizes (ranging from OR = 0.38, CI [0.25, 0.59] to OR = 0.89, CI [0.81, 0.97])"
+    }
+  }
+}

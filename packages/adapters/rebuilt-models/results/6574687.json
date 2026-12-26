@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574687",
+  "published": "2022-05-23",
+  "title": "[Re] Value Alignment Verification",
+  "authors": "Panigrahi and Patnaik (2022)",
+  "results": {
+    "result": {
+      "title": "Can a few questions show whether a robot shares a person’s aims?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "can successfully address the value alignment verification problem",
+      "finding": "The techniques proposed by authors in [the paper] can successfully address the value alignment verification problem in different settings."
+    }
+  }
+}

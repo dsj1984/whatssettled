@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.4461767",
+  "published": "2021-01-25",
+  "title": "[Re] Neural Network Model of Memory Retrieval",
+  "authors": "Torre-Ortiz and Nioche (2021)",
+  "results": {
+    "result": {
+      "title": "Can others rebuild a model of how people recall words?",
+      "topic": "Models of the brain",
+      "result": "confirmed",
+      "word": "provide a successful replication",
+      "finding": "During our replication efforts, we discover several errors in parameters and collaborate with the original work authors to provide a successful replication and correct the original article."
+    }
+  }
+}

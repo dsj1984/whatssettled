@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/lra.2022.3158382",
+  "title": "Manipulation of Granular Materials by Learning Particle Interactions",
+  "authors": "Tuomainen and others",
+  "year": "2022",
+  "published": "2022-03-10",
+  "license": "CC-BY-4.0",
+  "topic": "Robot hands",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can robots handle loose materials such as sand and rice?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Manipulation of granular materials such as sand or rice remains an unsolved problem due to challenges such as the difficulty of defining their configuration or modeling the materials and their particles interactions.",
+      "word": "unsolved problem"
+    }
+  }
+}

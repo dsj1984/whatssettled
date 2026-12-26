@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12889-015-2088-4",
+  "published": "2015-09-04",
+  "title": "A systematic review: effectiveness of mass media campaigns for reducing alcohol-impaired driving and alcohol-related crashes",
+  "authors": "Yadav & Kobayashi (2015)",
+  "results": {
+    "drink-campaigns": {
+      "title": "Do mass media campaigns against drunk driving prevent injuries and deaths?",
+      "topic": "Drunk driving",
+      "subfield": "own:road-safety",
+      "result": "not_replicated",
+      "word": "no evidence of media campaigns reducing the risk",
+      "finding": "Summary effects calculated from seven studies showed no evidence of media campaigns reducing the risk of alcohol-related injuries or fatalities (RR 1.00, 95% CI = 0.94 to 1.06)."
+    }
+  }
+}

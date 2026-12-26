@@ -1,0 +1,16 @@
+{
+  "doi": "10.1177/08902070251383955",
+  "published": "2025-10-18",
+  "title": "Big Five personality traits and voting: A systematic review, meta-analysis, and mega-analysis",
+  "authors": "Stahlmann et al. (2025)",
+  "results": {
+    "calm": {
+      "title": "Are calm people more likely to vote?",
+      "topic": "Elections",
+      "subfield": "3320",
+      "result": "confirmed",
+      "word": "Low neuroticism was the only trait",
+      "finding": "Low neuroticism was the only trait that predicted voting behavior"
+    }
+  }
+}

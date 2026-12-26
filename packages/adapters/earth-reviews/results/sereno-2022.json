@@ -1,0 +1,16 @@
+{
+  "doi": "10.7554/elife.80092",
+  "published": "2022-11-30",
+  "title": "Spinosaurus is not an aquatic dinosaur",
+  "authors": "Sereno et al. (2022)",
+  "results": {
+    "swimming": {
+      "title": "Could Spinosaurus dive after its prey?",
+      "topic": "Dinosaurs",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "too buoyant to dive",
+      "finding": "That model shows that on land S. aegyptiacus was bipedal and in deep water was an unstable, slow-surface swimmer (<1 m/s) too buoyant to dive."
+    }
+  }
+}

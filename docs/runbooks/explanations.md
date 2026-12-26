@@ -92,12 +92,23 @@ before you add it.
 ## Problems a computer could settle
 
 The list "Good for AI" takes in open problems of mathematics that a model found to
-have an answer a program can check. The work has $25, once, as `checkable`, on
+have an answer a program can check. The work has $15, once, as `checkable`, on
 the key of its own. It runs only when somebody starts the workflow "Good for AI"
 in the data repository, so new problems are not sorted by themselves.
 
 - **How many are left, and what it cost:** `pnpm explain checkable plan` and
   `pnpm explain checkable status`, with `--data ../whatssettled-data`.
 - **A problem does not belong on the list:** set the `state` of its row in
-  `records/computer_checks.ndjson` to `withdrawn`. It stays off while its
+  `records/computer_checks/all.ndjson` to `withdrawn`. It stays off while its
   statement stays the same.
+
+## Published answers to open questions
+
+Most open questions outside mathematics were copied once from a published list. A
+trial looks for later papers that answer them. It searches OpenAlex, a model reads the
+abstracts, and a second reading has to agree. It has $10, once, as `answers`, on the key
+of its own, and runs only when somebody starts the workflow "Look for answers" in the
+data repository. Medicine is left out.
+
+No page shows what it finds. `pnpm explain answers report --data ../whatssettled-data`
+lists it, with the sentence of each abstract that it rests on.

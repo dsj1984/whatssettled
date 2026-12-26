@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmars.2020.00004",
+  "published": "2020-02-05",
+  "title": "Systematic Review Shows That Work Done by Storm Waves Can Be Misinterpreted as Tsunami-Related Because Commonly Used Hydrodynamic Equations Are Flawed",
+  "authors": "Cox et al. (2020)",
+  "results": {
+    "boulders": {
+      "title": "Can boulders on a coast show how high the wave was that moved them?",
+      "topic": "Traces of old tsunamis",
+      "subfield": "own:tsunamis",
+      "result": "not_replicated",
+      "word": "does not permit reliable computation of wave height from boulder measurements",
+      "finding": "Current hydrodynamic understanding does not permit reliable computation of wave height from boulder measurements."
+    }
+  }
+}

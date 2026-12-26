@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/economies12090223",
+  "published": "2024-08-23",
+  "title": "Effects of the Minimum Wage (MW) on Income Inequality: Systematic Review and Analysis of the Spanish Case",
+  "authors": "de Paz-Báñez et al. (2024)",
+  "results": {
+    "poverty": {
+      "title": "Does a higher minimum wage reduce inequality and poverty?",
+      "topic": "Minimum wage",
+      "subfield": "own:poverty",
+      "result": "confirmed",
+      "word": "clear inverse relationship between the minimum wage",
+      "finding": "The available evidence indicates a clear inverse relationship between the minimum wage and inequalities and poverty"
+    }
+  }
+}

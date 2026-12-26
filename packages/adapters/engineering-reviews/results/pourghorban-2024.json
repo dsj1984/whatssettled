@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.buildenv.2024.111533",
+  "published": "2024-04-16",
+  "title": "Delving beneath the surface: A systematic review of human experience of indoor thermal environments through electroencephalogram (EEG)",
+  "authors": "Pourghorban et al. (2024)",
+  "results": {
+    "brain-waves": {
+      "title": "Can brain waves show whether a room feels too warm or too cold?",
+      "topic": "Heating and cooling",
+      "subfield": "2215",
+      "result": "stated_open",
+      "word": "yield inconclusive outcomes",
+      "finding": "Statistical studies, encompassing various frequency bands and indices, yield inconclusive outcomes due to diverse findings."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/tcds.2023.3320251",
+  "title": "Closed-Form Control With Spike Coding Networks",
+  "authors": "Slijkhuis and others",
+  "year": "2023",
+  "published": "2023-09-28",
+  "license": "CC-BY-4.0",
+  "topic": "Control theory",
+  "subfield": "2207",
+  "questions": {
+    "1": "Can networks of brain-like spikes control machines efficiently and reliably?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Efficient and robust control using spiking neural networks (SNNs) is still an open problem.",
+      "word": "open problem"
+    }
+  }
+}

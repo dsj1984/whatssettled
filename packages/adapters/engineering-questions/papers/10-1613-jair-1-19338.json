@@ -1,0 +1,19 @@
+{
+  "doi": "10.1613/jair.1.19338",
+  "title": "Revisiting Conflict-Based Search with Continuous-Time",
+  "authors": "Li and others",
+  "year": "2026",
+  "published": "2026-12-11",
+  "license": "CC-BY-4.0",
+  "topic": "Robot paths",
+  "subfield": "2207",
+  "questions": {
+    "1": "Can the best paths for many robots always be found when they may wait any length of time?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It remains an open question whether MAPFR, which allows arbitrary wait durations, is optimally solvable.",
+      "word": "open question"
+    }
+  }
+}

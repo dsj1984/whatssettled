@@ -1,0 +1,193 @@
+{
+  "by": {
+    "id": "noaa-ocean",
+    "name": "NOAA's National Ocean Service"
+  },
+  "list": "Ocean facts",
+  "url": "https://oceanservice.noaa.gov/facts/",
+  "topic": "The ocean",
+  "decided": null,
+  "subfield": "1910",
+  "answers": {
+    "bloop": {
+      "title": "Did a sea creature make the mysterious sound called the Bloop?",
+      "verdict": "not_found",
+      "word": "now known to have originated from an icequake",
+      "url": "https://oceanservice.noaa.gov/facts/bloop.html"
+    },
+    "bermuda": {
+      "title": "Do more ships and planes vanish in the Bermuda Triangle than elsewhere?",
+      "verdict": "not_found",
+      "word": "There is no evidence that mysterious disappearances occur with any greater frequency",
+      "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
+    },
+    "atlantis": {
+      "title": "Are the grid lines on ocean maps the streets of Atlantis?",
+      "verdict": "not_found",
+      "word": "are created by ships taking higher-resolution sonar readings",
+      "url": "https://oceanservice.noaa.gov/facts/atlantis.html"
+    },
+    "mermaids": {
+      "title": "Have mermaids ever been found?",
+      "verdict": "not_found",
+      "word": "No evidence of aquatic humanoids has ever been found",
+      "url": "https://oceanservice.noaa.gov/facts/mermaids.html"
+    },
+    "rogue-waves": {
+      "title": "Are giant rogue waves real?",
+      "verdict": "found",
+      "word": "have only been accepted as real by scientists over the past few decades",
+      "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+    },
+    "garbage-patch": {
+      "title": "Is the Great Pacific Garbage Patch one large patch in one place?",
+      "verdict": "not_found",
+      "word": "not just in one area",
+      "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html"
+    },
+    "garbage-size": {
+      "title": "How large are the ocean's garbage patches?",
+      "verdict": "open",
+      "word": "are difficult to accurately predict",
+      "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html"
+    },
+    "sea-level": {
+      "title": "Is the sea rising faster and faster?",
+      "verdict": "found",
+      "word": "sea level is rising at an increasing rate",
+      "url": "https://oceanservice.noaa.gov/facts/sealevel.html"
+    },
+    "sea-level-same": {
+      "title": "Is the sea at the same level everywhere?",
+      "verdict": "not_found",
+      "word": "The sea level varies around the globe",
+      "url": "https://oceanservice.noaa.gov/facts/globalsl.html"
+    },
+    "species": {
+      "title": "How many species live in the ocean?",
+      "verdict": "open",
+      "word": "is unknown",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-species.html"
+    },
+    "sharks-age": {
+      "title": "Can a Greenland shark live for more than 250 years?",
+      "verdict": "likely",
+      "word": "lives at least 250 years",
+      "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+    },
+    "algae": {
+      "title": "Can we stop a harmful bloom of algae once it has begun?",
+      "verdict": "not_found",
+      "word": "No, but there are ways to lessen the effects",
+      "url": "https://oceanservice.noaa.gov/facts/hab-solutions.html"
+    },
+    "moon": {
+      "title": "Is the tide highest when the Moon is right overhead?",
+      "verdict": "not_found",
+      "word": "High tides do not coincide with the location of the moon",
+      "url": "https://oceanservice.noaa.gov/facts/moon-tide.html"
+    },
+    "other-worlds": {
+      "title": "Are there oceans under the ice of other worlds?",
+      "verdict": "likely",
+      "word": "Evidence points to oceans on other planets and moons",
+      "url": "https://oceanservice.noaa.gov/facts/et-oceans.html"
+    },
+    "oxygen": {
+      "title": "Does the ocean make about half of the Earth's oxygen?",
+      "verdict": "found",
+      "word": "About half of Earth’s oxygen comes from the ocean",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+    },
+    "waterfall": {
+      "title": "Is the world's largest waterfall under the sea?",
+      "verdict": "found",
+      "word": "is in the ocean beneath the Denmark Strait",
+      "url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+    },
+    "seawater": {
+      "title": "Is it safe for people to drink seawater?",
+      "verdict": "not_found",
+      "word": "can be deadly to humans",
+      "url": "https://oceanservice.noaa.gov/facts/drinksw.html"
+    },
+    "sharks-hunt": {
+      "title": "Do sharks hunt people?",
+      "verdict": "not_found",
+      "word": "people are not part of their natural diet",
+      "url": "https://oceanservice.noaa.gov/facts/sharkseat.html"
+    },
+    "fish-sleep": {
+      "title": "Do fish sleep the way we do?",
+      "verdict": "open",
+      "word": "is an area of active research",
+      "url": "https://oceanservice.noaa.gov/facts/fish-sleep.html"
+    },
+    "volcanoes": {
+      "title": "Are most of the Earth's volcanoes under the sea?",
+      "verdict": "found",
+      "word": "The greatest number of the Earth's volcanoes occur on the ocean floor",
+      "url": "https://oceanservice.noaa.gov/facts/volcanoes.html"
+    },
+    "corals-age": {
+      "title": "Are corals the longest-living animals?",
+      "verdict": "found",
+      "word": "making them the longest living animals on Earth",
+      "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html"
+    },
+    "bleaching": {
+      "title": "Can corals survive bleaching?",
+      "verdict": "found",
+      "word": "Corals can survive a bleaching event",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    },
+    "gold": {
+      "title": "Is there gold in seawater?",
+      "verdict": "found",
+      "word": "there is gold in the ocean",
+      "url": "https://oceanservice.noaa.gov/facts/gold.html"
+    },
+    "waves-move": {
+      "title": "Does the water itself travel along with a wave?",
+      "verdict": "not_found",
+      "word": "water does not actually travel in waves",
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    },
+    "round": {
+      "title": "Is the Earth a perfect ball?",
+      "verdict": "not_found",
+      "word": "an irregularly shaped ellipsoid",
+      "url": "https://oceanservice.noaa.gov/facts/earth-round.html",
+      "topic": "The shape of the Earth",
+      "subfield": "3305"
+    },
+    "everest": {
+      "title": "Is the top of Mount Everest the point farthest from the center of the Earth?",
+      "verdict": "not_found",
+      "word": "The top of Mount Chimborazo is farther from the Earth's center than Mount Everest",
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "topic": "The shape of the Earth",
+      "subfield": "3305"
+    },
+    "mountains": {
+      "title": "Is the longest mountain range on Earth under the sea?",
+      "verdict": "found",
+      "word": "The mid-ocean ridge is the longest mountain range on Earth",
+      "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html",
+      "topic": "The shape of the Earth",
+      "subfield": "3305"
+    },
+    "glass-reefs": {
+      "title": "Did reefs of glass sponges die out 40 million years ago?",
+      "verdict": "not_found",
+      "word": "were thought to have gone extinct",
+      "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html"
+    },
+    "freeze": {
+      "title": "Can seawater freeze?",
+      "verdict": "found",
+      "word": "Ocean water freezes just like freshwater",
+      "url": "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+    }
+  }
+}

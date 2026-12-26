@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/icra57147.2024.10610996",
+  "title": "Autonomous 3D Exploration in Large-Scale Environments with Dynamic Obstacles",
+  "authors": "Wiman and others",
+  "year": "2024",
+  "published": "2024-05-13",
+  "license": "CC-BY-4.0",
+  "topic": "Robot navigation",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can robots explore places that keep changing?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Exploration in dynamic and uncertain real-world environments is an open problem in robotics and it constitutes a foundational capability of autonomous systems operating in most of the real-world.",
+      "word": "open problem"
+    }
+  }
+}

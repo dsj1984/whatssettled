@@ -1,0 +1,626 @@
+[
+  {
+    "id": "aho-corasick",
+    "name": "the Aho–Corasick search for many words at once",
+    "shown": "It reports every place where one of the words occurs, and no other.",
+    "topic": "Searching and sorting",
+    "item": "Aho_Corasick",
+    "on": "2026-05-04"
+  },
+  {
+    "id": "nominal-unification",
+    "name": "a method that makes formulas with bound names equal",
+    "shown": "It finds what to put in for the unknowns, and stops with \"no\" when nothing fits.",
+    "topic": "Checkers and languages",
+    "item": "Nominal_Unification",
+    "on": "2026-04-23"
+  },
+  {
+    "id": "set-reconciliation",
+    "name": "a way to match two sets of data over a slow line",
+    "shown": "Two computers end with the same set, though the messages are hardly longer than the difference.",
+    "topic": "Many computers at once",
+    "item": "Set_Reconciliation",
+    "on": "2025-12-03"
+  },
+  {
+    "id": "burrowswheeler",
+    "name": "the Burrows–Wheeler transform",
+    "shown": "The reordered text can always be turned back into the original. Programs such as bzip2 compress text this way.",
+    "topic": "Searching and sorting",
+    "item": "BurrowsWheeler",
+    "on": "2025-01-17"
+  },
+  {
+    "id": "suffixarray",
+    "name": "the SA-IS method of sorting all endings of a text",
+    "shown": "Its result is exactly the sorted list of all endings, which search engines and DNA tools use.",
+    "topic": "Searching and sorting",
+    "item": "SuffixArray",
+    "on": "2024-09-25"
+  },
+  {
+    "id": "karatsuba-sqrt",
+    "name": "the whole-number square root of the GMP library",
+    "shown": "The method gives the exact whole part of the root and the rest.",
+    "topic": "Numbers and matrices",
+    "item": "Karatsuba_Sqrt",
+    "on": "2024-09-18"
+  },
+  {
+    "id": "parallel-shear-sort",
+    "name": "shear sort for many processors",
+    "shown": "It sorts any list, in a number of steps that grows like the logarithm of its length.",
+    "topic": "Searching and sorting",
+    "item": "Parallel_Shear_Sort",
+    "on": "2024-09-17"
+  },
+  {
+    "id": "alpha-beta-pruning",
+    "name": "the shortcut that chess programs use",
+    "shown": "Alpha–beta pruning skips many moves and still finds the same value as the full search.",
+    "topic": "Planning and guessing",
+    "item": "Alpha_Beta_Pruning",
+    "on": "2024-06-13"
+  },
+  {
+    "id": "coppersmith-method",
+    "name": "Coppersmith’s method of finding small roots",
+    "shown": "It finds the small solutions of an equation in remainders. Attacks on RSA encryption use it.",
+    "topic": "Numbers and matrices",
+    "item": "Coppersmith_Method",
+    "on": "2024-06-10"
+  },
+  {
+    "id": "ll1-parser",
+    "name": "a generator of LL(1) parsers",
+    "shown": "The parsers it makes accept exactly the texts of their grammar and always stop. JSON serves as the example.",
+    "topic": "Checkers and languages",
+    "item": "LL1_Parser",
+    "on": "2024-05-02"
+  },
+  {
+    "id": "mfotl-checker",
+    "name": "a checker for explanations about streams of events",
+    "shown": "It accepts an explanation only if it really shows that a rule was kept or broken.",
+    "topic": "Checkers and languages",
+    "item": "MFOTL_Checker",
+    "on": "2024-04-16"
+  },
+  {
+    "id": "qbf-solver-verification",
+    "name": "a solver for logic with “for all” and “there is”",
+    "shown": "Two simple solvers always give the right answer.",
+    "topic": "Checkers and languages",
+    "item": "QBF_Solver_Verification",
+    "on": "2024-03-06"
+  },
+  {
+    "id": "karatsuba",
+    "name": "Karatsuba’s fast multiplication",
+    "shown": "It gives the right product, and its running time is proved as well.",
+    "topic": "Numbers and matrices",
+    "item": "Karatsuba",
+    "on": "2024-02-19"
+  },
+  {
+    "id": "knuthmorrispratt",
+    "name": "the Knuth–Morris–Pratt text search",
+    "shown": "It finds a pattern without comparing any letter of the text twice in vain.",
+    "topic": "Searching and sorting",
+    "item": "KnuthMorrisPratt",
+    "on": "2023-11-27"
+  },
+  {
+    "id": "earley-parser",
+    "name": "Earley’s method of reading any grammar",
+    "shown": "The program recognizes exactly the sentences that a context-free grammar allows.",
+    "topic": "Checkers and languages",
+    "item": "Earley_Parser",
+    "on": "2023-07-16"
+  },
+  {
+    "id": "fsm-tests",
+    "name": "a set of methods that write tests for simple machines",
+    "shown": "The tests are complete: under the stated limits, every faulty machine fails at least one.",
+    "topic": "Checkers and languages",
+    "item": "FSM_Tests",
+    "on": "2022-08-09"
+  },
+  {
+    "id": "gale-shapley",
+    "name": "the Gale–Shapley matching method",
+    "shown": "It always ends with stable pairs, where no two would rather have each other.",
+    "topic": "Planning and guessing",
+    "item": "Gale_Shapley",
+    "on": "2021-12-29"
+  },
+  {
+    "id": "mdp-algorithms",
+    "name": "a set of methods for planning under chance",
+    "shown": "They find best plans for Markov decision processes, or plans within a stated distance of the best.",
+    "topic": "Planning and guessing",
+    "item": "MDP-Algorithms",
+    "on": "2021-12-16"
+  },
+  {
+    "id": "regression-test-selection",
+    "name": "the choice of which tests to run again",
+    "shown": "Two methods are safe: a test that they skip would have given the same result.",
+    "topic": "Checkers and languages",
+    "item": "Regression_Test_Selection",
+    "on": "2021-04-30"
+  },
+  {
+    "id": "pac-checker",
+    "name": "the proof checker Pastèque",
+    "shown": "It accepts only correct proofs about polynomials, which are used to check computer chips.",
+    "topic": "Checkers and languages",
+    "item": "PAC_Checker",
+    "on": "2020-08-31"
+  },
+  {
+    "id": "sliding-window-algorithm",
+    "name": "a method for running totals over a moving window",
+    "shown": "It combines the values in each window correctly.",
+    "topic": "Searching and sorting",
+    "item": "Sliding_Window_Algorithm",
+    "on": "2020-04-10"
+  },
+  {
+    "id": "mfodl-monitor-optimized",
+    "name": "a monitor that watches a stream of events",
+    "shown": "It decides correctly at each moment whether a written policy is kept.",
+    "topic": "Checkers and languages",
+    "item": "MFODL_Monitor_Optimized",
+    "on": "2020-04-09"
+  },
+  {
+    "id": "generalized-counting-sort",
+    "name": "a general form of counting sort",
+    "shown": "It sorts correctly and keeps equal items in order, also when the keys spread widely.",
+    "topic": "Searching and sorting",
+    "item": "Generalized_Counting_Sort",
+    "on": "2019-12-04"
+  },
+  {
+    "id": "generic-join",
+    "name": "a method of joining many tables at once",
+    "shown": "It gives the same result as joining the tables of a database one by one.",
+    "topic": "Searching and sorting",
+    "item": "Generic_Join",
+    "on": "2019-09-16"
+  },
+  {
+    "id": "optimal-bst",
+    "name": "the building of best search trees",
+    "shown": "Given how often each entry is looked up, the tree it builds needs the fewest steps on average.",
+    "topic": "Searching and sorting",
+    "item": "Optimal_BST",
+    "on": "2018-05-27"
+  },
+  {
+    "id": "hidden-markov-models",
+    "name": "the Viterbi method",
+    "shown": "It finds the most likely hidden steps behind what was observed. Speech recognition used it for decades.",
+    "topic": "Planning and guessing",
+    "item": "Hidden_Markov_Models",
+    "on": "2018-05-25"
+  },
+  {
+    "id": "median-of-medians-selection",
+    "name": "a method that finds the middle of an unsorted list",
+    "shown": "It finds the k-th smallest entry without sorting. The size bounds behind its linear running time are proved too.",
+    "topic": "Searching and sorting",
+    "item": "Median_Of_Medians_Selection",
+    "on": "2017-12-21"
+  },
+  {
+    "id": "robdd",
+    "name": "a program for decision diagrams",
+    "shown": "Its operations on yes-or-no formulas give the right diagrams.",
+    "topic": "Checkers and languages",
+    "item": "ROBDD",
+    "on": "2016-04-27"
+  },
+  {
+    "id": "cyk",
+    "name": "the CYK method of checking sentences",
+    "shown": "It decides whether a grammar in Chomsky’s normal form allows a sentence.",
+    "topic": "Checkers and languages",
+    "item": "CYK",
+    "on": "2016-04-27"
+  },
+  {
+    "id": "tortoisehare",
+    "name": "the tortoise and hare method",
+    "shown": "Floyd’s and Brent’s methods find where a sequence starts to repeat and how long the loop is.",
+    "topic": "Searching and sorting",
+    "item": "TortoiseHare",
+    "on": "2015-11-18"
+  },
+  {
+    "id": "imperative-insertion-sort",
+    "name": "insertion sort",
+    "shown": "It sorts every list and always stops.",
+    "topic": "Searching and sorting",
+    "item": "Imperative_Insertion_Sort",
+    "on": "2014-09-25"
+  },
+  {
+    "id": "selection-heap-sort",
+    "name": "heapsort",
+    "shown": "Selection sort and heapsort both sort every list.",
+    "topic": "Searching and sorting",
+    "item": "Selection_Heap_Sort",
+    "on": "2014-02-11"
+  },
+  {
+    "id": "efficient-mergesort",
+    "name": "the merge sort of the Haskell language",
+    "shown": "The sorting method of the GHC library is correct and keeps equal items in order.",
+    "topic": "Searching and sorting",
+    "item": "Efficient-Mergesort",
+    "on": "2011-11-09"
+  },
+  {
+    "id": "satsolververification",
+    "name": "the core of modern logic solvers",
+    "shown": "Several descriptions of SAT solvers give right answers and always stop.",
+    "topic": "Checkers and languages",
+    "item": "SATSolverVerification",
+    "on": "2008-07-23"
+  },
+  {
+    "id": "submodular-greedy",
+    "name": "the greedy choice for coverage problems",
+    "shown": "Taking the best next item each time reaches at least about 63% of the best possible value.",
+    "topic": "Planning and guessing",
+    "item": "Submodular_Greedy",
+    "on": "2026-05-26"
+  },
+  {
+    "id": "approximate-model-counting",
+    "name": "a method that estimates how many solutions a formula has",
+    "shown": "With a probability that the user sets, ApproxMC stays within the chosen error.",
+    "topic": "Checkers and languages",
+    "item": "Approximate_Model_Counting",
+    "on": "2024-03-15"
+  },
+  {
+    "id": "distributed-distinct-elements",
+    "name": "a count of different items that hardly needs memory",
+    "shown": "The estimate stays within the chosen error with the chosen probability, also when many computers share the work.",
+    "topic": "Searching and sorting",
+    "item": "Distributed_Distinct_Elements",
+    "on": "2023-04-03"
+  },
+  {
+    "id": "frequency-moments",
+    "name": "a set of estimates for long streams of data",
+    "shown": "With little memory, they stay within the chosen error with the chosen probability.",
+    "topic": "Searching and sorting",
+    "item": "Frequency_Moments",
+    "on": "2022-04-08"
+  },
+  {
+    "id": "approximation-algorithms",
+    "name": "a set of quick methods for hard planning problems",
+    "shown": "Six methods, such as those for bin packing and load balancing, stay within a proved distance of the best answer.",
+    "topic": "Planning and guessing",
+    "item": "Approximation_Algorithms",
+    "on": "2020-01-16"
+  },
+  {
+    "id": "rg-clh-mcs-locks",
+    "name": "the CLH and MCS locks",
+    "shown": "These queues let one program at a time into shared memory, in the order they came.",
+    "topic": "Many computers at once",
+    "item": "RG_CLH_MCS_Locks",
+    "on": "2026-12-11"
+  },
+  {
+    "id": "concurrentgc",
+    "name": "a memory cleaner that works while programs run",
+    "shown": "A model of Schism never frees memory that is still in use, on common x86 processors.",
+    "topic": "Many computers at once",
+    "item": "ConcurrentGC",
+    "on": "2015-04-13"
+  },
+  {
+    "id": "sumcheck-protocol",
+    "name": "the sumcheck protocol",
+    "shown": "An honest prover always convinces the checker, and a false claim is accepted only with a small probability.",
+    "topic": "Many computers at once",
+    "item": "Sumcheck_Protocol",
+    "on": "2024-02-02"
+  },
+  {
+    "id": "progress-tracking",
+    "name": "the way Timely Dataflow tracks its progress",
+    "shown": "No computer in the group ever believes that work is done while some is left.",
+    "topic": "Many computers at once",
+    "item": "Progress_Tracking",
+    "on": "2021-04-13"
+  },
+  {
+    "id": "chandy-lamport",
+    "name": "the Chandy–Lamport snapshot",
+    "shown": "It always finishes, and it records a state that a running network of computers could have had.",
+    "topic": "Many computers at once",
+    "item": "Chandy_Lamport",
+    "on": "2020-07-21"
+  },
+  {
+    "id": "woot-strong-eventual-consistency",
+    "name": "the WOOT method for writing a text together",
+    "shown": "Everybody who has received the same changes sees the same text.",
+    "topic": "Many computers at once",
+    "item": "WOOT_Strong_Eventual_Consistency",
+    "on": "2020-03-25"
+  },
+  {
+    "id": "imap-crdt",
+    "name": "a mailbox that is kept on several servers",
+    "shown": "Servers that have seen the same commands hold the same mail.",
+    "topic": "Many computers at once",
+    "item": "IMAP-CRDT",
+    "on": "2017-11-09"
+  },
+  {
+    "id": "crdt",
+    "name": "a set of data types that merge by themselves",
+    "shown": "Copies of a shared list, set or counter agree once they have received the same changes.",
+    "topic": "Many computers at once",
+    "item": "CRDT",
+    "on": "2017-07-07"
+  },
+  {
+    "id": "consensus-refined",
+    "name": "a family of voting methods for computers",
+    "shown": "Computers that follow them never decide on different values, although some may fail.",
+    "topic": "Many computers at once",
+    "item": "Consensus_Refined",
+    "on": "2015-03-18"
+  },
+  {
+    "id": "genclock",
+    "name": "a protocol that keeps clocks together",
+    "shown": "Under its assumptions the clocks stay close, although some of them give false times.",
+    "topic": "Many computers at once",
+    "item": "GenClock",
+    "on": "2005-06-24"
+  },
+  {
+    "id": "diskpaxos",
+    "name": "the Disk Paxos protocol",
+    "shown": "Computers that share disks never decide on different values, although some of them fail.",
+    "topic": "Many computers at once",
+    "item": "DiskPaxos",
+    "on": "2005-06-22"
+  },
+  {
+    "id": "andrew-monotone-chain",
+    "name": "Andrew’s method for the hull of a set of points",
+    "shown": "It finds the smallest convex shape around points in the plane.",
+    "topic": "Networks and routes",
+    "item": "Andrew_Monotone_Chain",
+    "on": "2026-05-11"
+  },
+  {
+    "id": "closest-pair-points",
+    "name": "a fast search for the two closest points",
+    "shown": "It finds the closest pair, in a time that grows only a little faster than the number of points.",
+    "topic": "Networks and routes",
+    "item": "Closest_Pair_Points",
+    "on": "2020-01-13"
+  },
+  {
+    "id": "bmssp-correctness",
+    "name": "the 2025 method for shortest paths by Duan and others",
+    "shown": "The core of the method finds the exact shortest distances.",
+    "topic": "Networks and routes",
+    "item": "BMSSP_Correctness",
+    "on": "2026-06-12"
+  },
+  {
+    "id": "relational-minimum-spanning-trees",
+    "name": "the three classic methods for the cheapest network",
+    "shown": "Prim’s, Kruskal’s and Borůvka’s methods each find a cheapest way to connect all points.",
+    "topic": "Networks and routes",
+    "item": "Relational_Minimum_Spanning_Trees",
+    "on": "2020-12-08"
+  },
+  {
+    "id": "prim-dijkstra-simple",
+    "name": "a short program for Prim’s method",
+    "shown": "It finds a cheapest network that connects all points, and it runs fast.",
+    "topic": "Networks and routes",
+    "item": "Prim_Dijkstra_Simple",
+    "on": "2019-06-25"
+  },
+  {
+    "id": "kruskal",
+    "name": "a program for Kruskal’s method",
+    "shown": "It finds a cheapest network that connects all points, starting from a general theorem.",
+    "topic": "Networks and routes",
+    "item": "Kruskal",
+    "on": "2019-02-14"
+  },
+  {
+    "id": "prpu-maxflow",
+    "name": "the push–relabel method for the largest flow",
+    "shown": "It finds how much a network can carry, within a proved number of steps.",
+    "topic": "Networks and routes",
+    "item": "Prpu_Maxflow",
+    "on": "2017-06-01"
+  },
+  {
+    "id": "floyd-warshall",
+    "name": "the Floyd–Warshall method",
+    "shown": "It finds the length of the shortest path between every two points of a network.",
+    "topic": "Networks and routes",
+    "item": "Floyd_Warshall",
+    "on": "2017-05-08"
+  },
+  {
+    "id": "edmondskarp-maxflow",
+    "name": "the Edmonds–Karp method for the largest flow",
+    "shown": "It finds how much a network can carry from one point to another.",
+    "topic": "Networks and routes",
+    "item": "EdmondsKarp_Maxflow",
+    "on": "2016-08-12"
+  },
+  {
+    "id": "gabow-scc",
+    "name": "Gabow’s method for the parts of a network",
+    "shown": "It finds all groups of points that can reach each other.",
+    "topic": "Networks and routes",
+    "item": "Gabow_SCC",
+    "on": "2014-05-28"
+  },
+  {
+    "id": "dijkstra-shortest-path",
+    "name": "Dijkstra’s method for shortest paths",
+    "shown": "It finds the shortest way from one point to all others. Route planners build on it.",
+    "topic": "Networks and routes",
+    "item": "Dijkstra_Shortest_Path",
+    "on": "2012-01-30"
+  },
+  {
+    "id": "graphmarkingibp",
+    "name": "the Deutsch–Schorr–Waite marking method",
+    "shown": "It marks everything that can be reached in memory, with only one extra bit for each item.",
+    "topic": "Networks and routes",
+    "item": "GraphMarkingIBP",
+    "on": "2010-05-28"
+  },
+  {
+    "id": "depth-first-search",
+    "name": "depth-first search",
+    "shown": "It visits every point that can be reached from the start.",
+    "topic": "Networks and routes",
+    "item": "Depth-First-Search",
+    "on": "2004-06-24"
+  },
+  {
+    "id": "babai-nearest-plane",
+    "name": "Babai’s method for a near point of a lattice",
+    "shown": "The point that it finds is within a proved factor of the closest one.",
+    "topic": "Numbers and matrices",
+    "item": "Babai_Nearest_Plane",
+    "on": "2024-09-26"
+  },
+  {
+    "id": "schoenhage-strassen",
+    "name": "the Schönhage–Strassen multiplication",
+    "shown": "It multiplies huge numbers correctly, and its fast running time is proved as well.",
+    "topic": "Numbers and matrices",
+    "item": "Schoenhage_Strassen",
+    "on": "2024-05-10"
+  },
+  {
+    "id": "quantifier-elimination-hybrid",
+    "name": "a method that decides questions about real numbers",
+    "shown": "It turns any statement of real arithmetic into an equal one without “for all” or “there is”.",
+    "topic": "Numbers and matrices",
+    "item": "Quantifier_Elimination_Hybrid",
+    "on": "2022-12-15"
+  },
+  {
+    "id": "number-theoretic-transform",
+    "name": "the number-theoretic transform",
+    "shown": "The transform and its inverse undo each other, also in the fast version. Encryption uses it.",
+    "topic": "Numbers and matrices",
+    "item": "Number_Theoretic_Transform",
+    "on": "2022-08-18"
+  },
+  {
+    "id": "virtual-substitution",
+    "name": "virtual substitution for equations of degree two",
+    "shown": "It removes “for all” and “there is” from such statements about real numbers without changing whether they are true.",
+    "topic": "Numbers and matrices",
+    "item": "Virtual_Substitution",
+    "on": "2021-10-02"
+  },
+  {
+    "id": "safe-distance",
+    "name": "a checker for the safe distance between cars",
+    "shown": "It decides whether a car keeps the distance that the Vienna Convention on Road Traffic demands, in a precise form of that rule.",
+    "topic": "Checkers and languages",
+    "item": "Safe_Distance",
+    "on": "2020-06-01"
+  },
+  {
+    "id": "smith-normal-form",
+    "name": "a method for the Smith normal form",
+    "shown": "It brings a matrix into this standard form.",
+    "topic": "Numbers and matrices",
+    "item": "Smith_Normal_Form",
+    "on": "2020-05-23"
+  },
+  {
+    "id": "lll-basis-reduction",
+    "name": "the LLL method",
+    "shown": "It finds short, nearly right-angled vectors of a lattice. It is used to break weak encryption.",
+    "topic": "Numbers and matrices",
+    "item": "LLL_Basis_Reduction",
+    "on": "2018-02-02"
+  },
+  {
+    "id": "groebner-bases",
+    "name": "Buchberger’s method",
+    "shown": "It computes a Gröbner basis, which answers questions about systems of polynomial equations.",
+    "topic": "Numbers and matrices",
+    "item": "Groebner_Bases",
+    "on": "2016-05-02"
+  },
+  {
+    "id": "hermite",
+    "name": "a method for the Hermite normal form",
+    "shown": "It brings a matrix over whole numbers into this standard form.",
+    "topic": "Numbers and matrices",
+    "item": "Hermite",
+    "on": "2015-07-07"
+  },
+  {
+    "id": "qr-decomposition",
+    "name": "the QR decomposition of a matrix",
+    "shown": "It splits a matrix into two simpler ones, which also gives the best fit of a line to data.",
+    "topic": "Numbers and matrices",
+    "item": "QR_Decomposition",
+    "on": "2015-02-12"
+  },
+  {
+    "id": "gauss-jordan",
+    "name": "the Gauss–Jordan method",
+    "shown": "It solves systems of linear equations by changing one row at a time.",
+    "topic": "Numbers and matrices",
+    "item": "Gauss_Jordan",
+    "on": "2014-09-03"
+  },
+  {
+    "id": "cava-ltl-modelchecker",
+    "name": "the model checker CAVA",
+    "shown": "When it says that a system keeps a rule about its runs, the system does.",
+    "topic": "Checkers and languages",
+    "item": "CAVA_LTL_Modelchecker",
+    "on": "2014-05-28"
+  },
+  {
+    "id": "munta-model-checker",
+    "name": "the model checker Munta",
+    "shown": "Its answers about systems with clocks, such as controllers, are right.",
+    "topic": "Checkers and languages",
+    "item": "Munta_Model_Checker",
+    "on": "2025-05-22"
+  },
+  {
+    "id": "munta-certificate-checker",
+    "name": "the certificate checker Muntac",
+    "shown": "It accepts a result of another checker of systems with clocks only if that result holds.",
+    "topic": "Checkers and languages",
+    "item": "Munta_Certificate_Checker",
+    "on": "2025-10-12"
+  }
+]

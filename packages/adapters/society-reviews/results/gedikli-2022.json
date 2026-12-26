@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/1359432x.2022.2106855",
+  "published": "2022-08-04",
+  "title": "The relationship between unemployment and wellbeing: an updated meta-analysis of longitudinal evidence",
+  "authors": "Gedikli et al. (2022)",
+  "results": {
+    "jobless": {
+      "title": "Does losing a job make people unhappy?",
+      "topic": "Unemployment",
+      "subfield": "own:jobs",
+      "result": "confirmed",
+      "word": "unemployment reduces wellbeing",
+      "finding": "While unemployment reduces wellbeing, poor wellbeing also leads to unemployment, indicating that individuals can become trapped in a cycle of unemployment and poor wellbeing"
+    }
+  }
+}

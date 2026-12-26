@@ -1,0 +1,16 @@
+{
+  "doi": "10.7717/peerj.7658",
+  "published": "2019-11-06",
+  "title": "Neck mobility in the Jurassic plesiosaur Cryptoclidus eurymerus: finite element analysis as a new approach to understanding the cervical skeleton in fossil vertebrates",
+  "authors": "Wintrich et al. (2019)",
+  "results": {
+    "stiff": {
+      "title": "Could long-necked sea reptiles bend their necks like snakes?",
+      "topic": "Marine reptiles",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "maximum angle of lateral deflection in the motion segment was 2°",
+      "finding": "Based on the model with a maximum intervertebral spacing of 3 mm, we find that in Cryptoclidus, the maximum angle of lateral deflection in the motion segment was 2°."
+    }
+  }
+}

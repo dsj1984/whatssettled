@@ -1,0 +1,24 @@
+{
+  "doi": "10.3390/jmse8121015",
+  "published": "2020-12-11",
+  "title": "Long-Term and Seasonal Trends in Global Wave Height Extremes Derived from ERA-5 Reanalysis Data",
+  "authors": "Takbash and Young (2020)",
+  "results": {
+    "south": {
+      "title": "Are the highest waves of the southern oceans getting higher?",
+      "topic": "Waves",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "statistically significant increase in the value of Hs100 over large regions of the Southern Hemisphere",
+      "finding": "The analysis shows that there has been a statistically significant increase in the value of Hs100 over large regions of the Southern Hemisphere."
+    },
+    "north": {
+      "title": "Are the highest waves of the northern oceans getting lower?",
+      "topic": "Waves",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "the related trends are generally not statistically significant",
+      "finding": "There have also been smaller decreases in Hs100 in the Northern Hemisphere, although the related trends are generally not statistically significant."
+    }
+  }
+}

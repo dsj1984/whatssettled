@@ -1,0 +1,28 @@
+{
+  "report": "Climate Science Special Report, 2017: Precipitation change in the United States",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001312",
+  "statements": {
+    "heavy-rain-us": {
+      "title": "Is heavy rain more frequent in the United States than in 1901?",
+      "topic": "Rain",
+      "subfield": "own:extreme-weather",
+      "grade": "High confidence",
+      "finding": "Heavy precipitation events in most parts of the United States have increased in both intensity and frequency since 1901."
+    },
+    "yearly-rain": {
+      "title": "Does more rain and snow fall on the United States each year than in 1901?",
+      "topic": "Rain",
+      "subfield": "own:atmosphere",
+      "grade": "Medium confidence",
+      "finding": "A national average increase of 4% in annual precipitation since 1901 is mostly a result of large increases in the fall season."
+    },
+    "storm-clusters": {
+      "title": "Are large clusters of thunderstorms more common in the central United States than in 1979?",
+      "topic": "Thunderstorms",
+      "subfield": "own:extreme-weather",
+      "grade": "Medium confidence",
+      "finding": "In particular, mesoscale convective systems (organized clusters of thunderstorms)—the main mechanism for warm season precipitation in the central part of the United States—have increased in occurrence and precipitation amounts since 1979."
+    }
+  }
+}

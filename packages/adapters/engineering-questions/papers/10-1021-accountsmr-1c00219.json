@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/accountsmr.1c00219",
+  "title": "Hydration Lubrication in Biomedical Applications: From Cartilage to Hydrogels",
+  "authors": "Lin and Klein",
+  "year": "2022",
+  "published": "2022-02-09",
+  "license": "CC-BY-4.0",
+  "topic": "Friction",
+  "subfield": "2210",
+  "questions": {
+    "1": "Why do healthy joints slide with almost no friction?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The precise mechanism of low friction between such sliding cartilage tissues, which is closely related to osteoarthritis (OA), the most widespread joint disease, affecting hundreds of millions worldwide, has been studied for nearly a century, but is still not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

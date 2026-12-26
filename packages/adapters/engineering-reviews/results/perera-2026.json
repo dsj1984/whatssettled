@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.enbuild.2026.118174",
+  "published": "2026-08-29",
+  "title": "An integrated performance assessment of modular residential buildings: Systematic review and meta-analysis",
+  "authors": "Perera et al. (2026)",
+  "results": {
+    "modular-timber": {
+      "title": "Do modular homes of timber cause fewer emissions to build than those of steel?",
+      "topic": "Factory-made buildings",
+      "subfield": "2215",
+      "result": "confirmed",
+      "word": "timber-based systems having lower emissions than steel- or container systems",
+      "finding": "The meta-analysis shows that reported upfront GHG emissions for MRBs range from 73 to 900 kgCO₂e/m 2 , with timber-based systems having lower emissions than steel- or container systems."
+    },
+    "modular-energy": {
+      "title": "Do modular homes use less energy than conventional ones?",
+      "topic": "Factory-made buildings",
+      "subfield": "2215",
+      "result": "stated_open",
+      "word": "insufficient evidence to distinguish energy-efficiency and IEQ performance from that of conventional housing",
+      "finding": "The review identifies three gaps: limited data on in-use, operational, and end-of-life GHG emissions; insufficient evidence to distinguish energy-efficiency and IEQ performance from that of conventional housing; and limited integrated performance assessments despite their necessity."
+    }
+  }
+}

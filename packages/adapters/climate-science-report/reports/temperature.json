@@ -1,0 +1,21 @@
+{
+  "report": "Climate Science Special Report, 2017: Temperature changes in the United States",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001314",
+  "statements": {
+    "satellites": {
+      "title": "Do satellites and ground stations agree that the United States is warming?",
+      "topic": "Warming",
+      "subfield": "own:climate-change",
+      "grade": "High confidence",
+      "finding": "Surface and satellite data are consistent in their depiction of rapid warming since 1979."
+    },
+    "cold-waves": {
+      "title": "Are cold waves rarer in the United States than a century ago?",
+      "topic": "Heat and cold",
+      "subfield": "own:extreme-weather",
+      "grade": "Very high confidence",
+      "finding": "The frequency of cold waves has decreased since the early 1900s, and the frequency of heat waves has increased since the mid-1960s."
+    }
+  }
+}

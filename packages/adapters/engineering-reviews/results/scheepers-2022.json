@@ -1,0 +1,16 @@
+{
+  "doi": "10.1001/jamanetworkopen.2022.19372",
+  "published": "2022-06-29",
+  "title": "Diagnostic Performance of Electronic Noses in Cancer Diagnoses Using Exhaled Breath: A Systematic Review and Meta-analysis",
+  "authors": "Scheepers et al. (2022)",
+  "results": {
+    "electronic-nose": {
+      "title": "Can an electronic nose smell cancer in the breath?",
+      "topic": "Electronic noses",
+      "subfield": "2204",
+      "result": "confirmed",
+      "word": "a sensitivity of 90%",
+      "finding": "Pooled analysis resulted in a mean (SE) area under the receiver operating characteristic curve of 94% (95% CI, 92%-96%), a sensitivity of 90% (95% CI, 88%-92%), and a specificity of 87% (95% CI, 81%-92%)."
+    }
+  }
+}

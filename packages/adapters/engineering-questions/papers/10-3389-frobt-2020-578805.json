@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/frobt.2020.578805",
+  "title": "A Brief Survey of Telerobotic Time Delay Mitigation",
+  "authors": "Farajiparvar and others",
+  "year": "2020",
+  "published": "2020-12-15",
+  "license": "CC-BY-4.0",
+  "topic": "Remote control",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can a robot be steered smoothly from afar despite the signal delay?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "As time delay is still an unsolved problem, we suggest some possible future research directions from information-theory-based modeling, which may lead to promising new approaches to advancing the field.",
+      "word": "unsolved problem"
+    }
+  }
+}

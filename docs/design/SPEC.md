@@ -160,11 +160,13 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `anonymous-masters` | Wikipedia's list of anonymous masters, one page | Once a week | Pages for artists whose names are not known, positions | Root |
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
 | `humanities-questions` | The open questions of 115 papers, in this repository | Copied once | Pages for open questions of philosophy, religion, literature, music, art, accounting, development and geography, positions | Root |
+| `society-questions` | The open questions of 55 papers, in this repository | Copied once | Pages for open questions on cooperation, politics, families, migration, media and cities, positions | Root |
 | `chemistry-questions` | Open questions from 229 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
+| `society-reviews` | The conclusions of 305 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
@@ -215,25 +217,39 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `us-faults` | The named faults of the US Geological Survey's database, in this repository | Copied once | Pages for faults that moved in the past 1.6 million years, or may have, positions | Root |
 | `tsunamis` | NOAA's Global Historical Tsunami Database, in this repository | Copied once | Pages for tsunamis, real, doubtful or mistaken, positions | Root |
 | `impact-craters` | Wikipedia's lists of confirmed and possible impact structures, two pages | Once a week | Pages for craters that may have been made by an impact, positions | Root |
-| `engineering-questions` | The open questions of 180 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, buildings, roads and devices for the body, positions | Root |
+| `engineering-questions` | The open questions of 258 papers on energy and engineering, in this repository | Copied once | Pages for open questions of power grids, batteries, solar and wind power, machines, robots, electronics, signals, buildings, roads and devices for the body, positions | Root |
 | `engineering-answers` | Building tests, nuclear safety issues, prizes and greener chemistry of four US agencies, in this repository | Copied once | Pages for engineering questions that were settled or tested, positions | Root |
 | `weather-attribution` | 128 studies of World Weather Attribution, in this repository | Copied once | Pages for heatwaves, floods, droughts, fires and storms that climate change made worse, or did not, positions | Root |
 | `road-safety` | Two US reviews of what prevents crashes, in this repository | Copied once | Pages for traffic laws, programs and road designs, positions | Root |
 | `forensic-methods` | Four US reviews of the methods of crime laboratories, in this repository | Copied once | Pages for methods that work, do not, or are not tested enough, positions | Root |
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
 | `physical-reviews` | The conclusions of 98 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
+| `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
+| `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
+| `engineering-reviews` | The conclusions of 99 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
 | `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |
 | `climate-answers` | 58 answers of Skeptical Science, in this repository | Copied once | Pages for old claims about the climate, positions | Root |
+| `earth-answers` | 101 answers of the US Geological Survey, NOAA and the World Meteorological Organization, in this repository | Copied once | Pages for common beliefs about earthquakes, volcanoes, the ocean and storms, and for weather records, positions | Root |
+| `earth-reviews` | The conclusions of 129 papers, in this repository | Copied once | Pages for water, oceans, weather, natural hazards, maps and fossils, positions | Root |
+| `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |
 | `computing-papers` | The open questions of 252 papers and workshop reports on computing, AI, robotics, statistics and applied mathematics, in this repository | Copied once | Pages for open questions of those subjects, positions | Root |
-| `computing-reviews` | The findings of 22 papers on AI, robots, forecasting and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
+| `computing-reviews` | The findings of 92 papers on AI, robots, software, search, forecasting, decisions and statistics, in this repository | Copied once | Pages for questions with an answer, positions | Root |
 | `miplib` | The table of the MIPLIB collection, one page | Once a week | Pages for planning problems, solved or not, positions | Root |
 | `minlplib` | Two files of MINLPLib | Once a week | Pages for planning problems with curved formulas, positions | Root |
 | `scheduling-benchmarks` | Two files of a repository on GitHub | Once a week | Pages for workshop schedules, positions | Root |
 | `salesman-tours` | Four pages of the University of Waterloo | Once a week | Pages for shortest round trips, positions | Root |
 | `knotinfo` | One table of KnotInfo, in this repository | Copied once | Pages for the unknotting numbers of knots, positions | Root |
+| `psplib` | Four files of PSPLIB | Once a week | Pages for sets of ten project schedules, positions | Root |
+| `qaplib` | The table of QAPLIB, in this repository | Copied once | Pages for cheapest layouts, positions | Root |
+| `steinlib` | The tables of SteinLib, in this repository | Copied once | Pages for sets of cheapest networks, positions | Root |
+| `scheduling-theory` | The tables of Osnabrück University, in this repository | Copied once | Pages for which schedules a computer can always plan quickly, positions | Root |
+| `rust-verification` | One page of the Verify Rust Standard Library effort | Once a week | Pages for parts of Rust's library, proved safe or not, positions | Root |
+| `verified-programs` | 78 entries of the Archive of Formal Proofs and one page of seL4, in this repository | Copied once | Pages for programs proved correct, positions | Root |
+| `long-bets` | 48 pages of Long Bets | Once a month | Pages for bets on the future, won or not yet decided, positions | Root |
+| `rebuilt-models` | The conclusions of 58 papers in ReScience C, in this repository | Copied once | Pages for computer models that others built again, positions | Root |
 | `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
 | `mathlib`, `metamath`, `isabelle-afp` | The named theorems of three proof libraries, in this repository | Copied once | Pages for well-known theorems that no other source has, positions | Root |
 | `vibemathed` | One file of VibeMathed | Once a week | Pages for questions of mathematics that people and AI models settled, positions. The count of claims on `/ai` | Root |
@@ -1540,7 +1556,7 @@ As built for computer science on 2026-12-24, and live from that day under the ow
 - **A score needs both halves.** A reported score without an outside run gets no page, and neither does a run without a report. So the site never says that nobody checked a model only because a name did not match.
 - **"The same" has a margin.** The best outside run may lie below the reported score by twice its own standard error. A lower score counts as "not the same" only if the model was not told to think briefly, and if it did better than guessing. Otherwise there is no page. The page shows both numbers and the margin.
 - **One test so far,** GPQA Diamond. It has one fixed set of questions and one way to count. Scores on programming tests depend on the tools around the model, so they do not compare.
-- **The field has parts of its own,** "Security and privacy", "Computer systems", "Theory of computing" and "Games". OpenAlex has no such subjects, and ReproDB sorts its conferences this way. Since 2026-12-25 it also has "Robotics", which OpenAlex files under control engineering and artificial intelligence, "Databases and search", and "Software engineering", its subfield 1712.
+- **The field has parts of its own,** "Security and privacy", "Computer systems", "Theory of computing" and "Games". OpenAlex has no such subjects, and ReproDB sorts its conferences this way. Since 2026-12-25 it also has "Robotics", which OpenAlex files under control engineering and artificial intelligence, "Databases and search", and "Software engineering", its subfield 1712. Since 2026-12-26 "Software verification" holds programs that are proved correct, in the `formal` tier. "Studies of software work", "Studies of search and data" and "Computing in science" hold what studies found, in the `empirical` tier, because the tier of the field has no words for that.
 - **Artificial intelligence is a field of its own** since 2026-12-25, because readers look for it by that name. OpenAlex has it as a part of computer science, so its subfield 1702 is mapped to our field in `packages/core/src/fields.ts`.
 - **Linguistics is a field of its own** since 2026-12-25. OpenAlex has it twice, as 1203 under the humanities and 3310 under the social sciences, and both are mapped to our field. Its parts are "Language families", "Grammar" and "Writing systems". The last is in the `interpretive` tier, because scholars argue for a reading of a script, and the others are `empirical`.
 - **Social sciences has a part of our own,** "Research on research", since 2026-12-25: how research is reviewed, checked, repeated and combined, and how far AI can do it. OpenAlex spreads the subject over several subfields.

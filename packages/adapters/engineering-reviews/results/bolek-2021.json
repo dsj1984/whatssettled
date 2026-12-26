@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-021-94721-4",
+  "published": "2021-07-27",
+  "title": "The effectiveness of the use of augmented reality in anatomy education: a systematic review and meta-analysis",
+  "authors": "Bölek et al. (2021)",
+  "results": {
+    "ar-anatomy": {
+      "title": "Do students learn anatomy better with augmented reality?",
+      "topic": "Teaching tools",
+      "subfield": "2204",
+      "result": "stated_open",
+      "word": "insufficient evidence is present to conclude AR significantly impacts learning outcome",
+      "finding": "This meta-analysis showed that insufficient evidence is present to conclude AR significantly impacts learning outcome and that outcomes are significantly impacted by students' spatial abilities."
+    }
+  }
+}

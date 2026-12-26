@@ -1,0 +1,165 @@
+{
+  "by": {
+    "id": "noaa-storms",
+    "name": "NOAA's National Severe Storms Laboratory"
+  },
+  "list": "Severe Weather 101",
+  "url": "https://www.nssl.noaa.gov/education/svrwx101/",
+  "topic": "Tornadoes",
+  "decided": null,
+  "subfield": "own:extreme-weather",
+  "answers": {
+    "explode": {
+      "title": "Does low pressure in a tornado make houses explode?",
+      "verdict": "not_found",
+      "word": "this is no longer believed to be true",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "predict": {
+      "title": "Can tornadoes be predicted?",
+      "verdict": "mixed",
+      "word": "only to a limited extent",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "states": {
+      "title": "Has every US state had a tornado?",
+      "verdict": "found",
+      "word": "although some states have many more tornadoes than others",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "rivers": {
+      "title": "Do rivers and mountains protect a place from tornadoes?",
+      "verdict": "not_found",
+      "word": "Every major river east of the Rockies has been crossed by a significant tornado",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "mobile-homes": {
+      "title": "Do tornadoes seek out mobile homes?",
+      "verdict": "not_found",
+      "word": "they actually do not",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "wide": {
+      "title": "Is a wide tornado always a strong one?",
+      "verdict": "not_found",
+      "word": "does not say anything conclusive about its strength",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "eye": {
+      "title": "Does a tornado have a calm eye like a hurricane?",
+      "verdict": "not_found",
+      "word": "There is no “eye” to a tornado",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "hills": {
+      "title": "Do hills and trees make a tornado stronger or weaker?",
+      "verdict": "open",
+      "word": "there is no clear answer",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "highest": {
+      "title": "How fast is the fastest wind inside a tornado?",
+      "verdict": "open",
+      "word": "not really sure what the highest wind speed might be",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "magnetism": {
+      "title": "Do electric or magnetic forces make tornadoes?",
+      "verdict": "not_found",
+      "word": "formed and sustained by a purely thermodynamic process",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "forming": {
+      "title": "How exactly does a tornado form?",
+      "verdict": "open",
+      "word": "the process by which tornadoes form is not completely understood",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "tv": {
+      "title": "Can a television set detect a tornado?",
+      "verdict": "not_found",
+      "word": "not all tornadic storms produce",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/"
+    },
+    "hundred-year": {
+      "title": "Does a 100-year flood come once every 100 years?",
+      "verdict": "not_found",
+      "word": "a one percent chance a 100-year flood will happen in any given year",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/floods/faq/",
+      "topic": "Floods",
+      "subfield": "own:floods"
+    },
+    "trucks": {
+      "title": "Is a large car safe in shallow flood water?",
+      "verdict": "not_found",
+      "word": "can sweep most any vehicle off a roadway",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/floods/faq/",
+      "topic": "Floods",
+      "subfield": "own:floods"
+    },
+    "thunder": {
+      "title": "Can there be thunder without lightning?",
+      "verdict": "not_found",
+      "word": "it is not possible to have thunder without lightning",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "topic": "Lightning",
+      "subfield": "own:atmosphere"
+    },
+    "volcano-lightning": {
+      "title": "Can there be lightning without a thunderstorm?",
+      "verdict": "found",
+      "word": "you can have lightning without a thunderstorm",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "topic": "Lightning",
+      "subfield": "own:atmosphere"
+    },
+    "tallest": {
+      "title": "Does lightning always strike the tallest object?",
+      "verdict": "not_found",
+      "word": "Never say always",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "topic": "Lightning",
+      "subfield": "own:atmosphere"
+    },
+    "twice": {
+      "title": "Can lightning strike the same place twice?",
+      "verdict": "found",
+      "word": "Lightning does hit the same spot (or almost the same spot) more than once",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "topic": "Lightning",
+      "subfield": "own:atmosphere"
+    },
+    "green-sky": {
+      "title": "Why does the sky turn green before some hailstorms?",
+      "verdict": "open",
+      "word": "Scientists don't agree",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/faq/",
+      "topic": "Hail",
+      "subfield": "own:extreme-weather"
+    },
+    "river-storms": {
+      "title": "Do rivers break up thunderstorms?",
+      "verdict": "not_found",
+      "word": "there is no proof that storms split or dissipate after they cross rivers",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/faq/",
+      "topic": "Thunderstorms",
+      "subfield": "own:atmosphere"
+    },
+    "storm-hail": {
+      "title": "Do most thunderstorms contain hail?",
+      "verdict": "found",
+      "word": "Most thunderstorms have hail",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/faq/",
+      "topic": "Thunderstorms",
+      "subfield": "own:atmosphere"
+    },
+    "snow-cold": {
+      "title": "Can it be too cold to snow?",
+      "verdict": "mixed",
+      "word": "It rarely snows when the temperature drops below zero degrees Fahrenheit",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/winter/faq/",
+      "topic": "Snow",
+      "subfield": "own:atmosphere"
+    }
+  }
+}

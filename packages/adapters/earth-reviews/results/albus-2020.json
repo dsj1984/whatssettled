@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0227540",
+  "published": "2020-01-29",
+  "title": "Accuracy of long-term volunteer water monitoring data: A multiscale analysis from a statewide citizen science program",
+  "authors": "Albus et al. (2020)",
+  "results": {
+    "water": {
+      "title": "Can trained volunteers measure water quality as well as professionals?",
+      "topic": "Volunteer measurements",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "can show agreement of ~80% for all analyzed parameters",
+      "finding": "Results from the statewide TST dataset include 82 separate station/year ANOVAs and demonstrate that large-scale, existing volunteer and professional data with unpaired samples can show agreement of ~80% for all analyzed parameters (DO = 77%, pH = 79%, conductivity = 85%)."
+    }
+  }
+}

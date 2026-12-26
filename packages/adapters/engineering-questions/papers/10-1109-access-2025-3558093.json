@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/access.2025.3558093",
+  "title": "Perceptive Locomotion Through Whole-Body MPC and Optimal Region Selection",
+  "authors": "Corbères and others",
+  "year": "2025",
+  "published": "2025-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Walking robots",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can legged robots plan every step in real time in difficult factories?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Real-time synthesis of legged locomotion maneuvers in challenging industrial settings is still an open problem, requiring simultaneous determination of footsteps locations several steps ahead while generating whole-body motions close to the robot’s limits.",
+      "word": "open problem"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0216566",
+  "published": "2019-05-08",
+  "title": "Do our risk preferences change when we make decisions for others? A meta-analysis of self-other differences in decisions involving risk",
+  "authors": "Batteux et al. (2019)",
+  "results": {
+    "others": {
+      "title": "Do people take more risks with other people's money than with their own?",
+      "topic": "Risk",
+      "subfield": "own:behavioral-economics",
+      "result": "not_replicated",
+      "word": "no overall self-other difference",
+      "finding": "There was no overall self-other difference, but there were moderating effects of domain and frame"
+    }
+  }
+}

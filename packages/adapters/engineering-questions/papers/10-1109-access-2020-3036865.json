@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/access.2020.3036865",
+  "title": "A Survey of Research on Lipreading Technology",
+  "authors": "Hao and others",
+  "year": "2020",
+  "published": "2020-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Speech",
+  "subfield": "1711",
+  "questions": {
+    "1": "How can computers understand speech in a noisy place?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although automatic speech recognition (ASR) technology is mature, there are still some unsolved problems, such as how to accurately identify what the speaker is saying in a noisy environment.",
+      "word": "unsolved problems"
+    }
+  }
+}

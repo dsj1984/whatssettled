@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/buildings16020378",
+  "published": "2026-01-16",
+  "title": "A Systematic Review on the Organizational Learning Potential of Building Information Modelling: Theoretical Foundations and Future Directions",
+  "authors": "Ahankoob et al. (2026)",
+  "results": {
+    "bim-learning": {
+      "title": "Do digital building models help construction companies learn from past projects?",
+      "topic": "Digital building models",
+      "subfield": "2215",
+      "result": "stated_open",
+      "word": "limited evidence on its effects on organizational learning capabilities",
+      "finding": "Despite this progress, existing research has predominantly focused on the technical aspects of BIM, with limited evidence on its effects on organizational learning capabilities."
+    }
+  }
+}

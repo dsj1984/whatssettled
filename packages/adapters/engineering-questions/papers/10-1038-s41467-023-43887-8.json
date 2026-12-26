@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-023-43887-8",
+  "title": "Structural plasticity for neuromorphic networks with electropolymerized dendritic PEDOT connections",
+  "authors": "Janzakova and others",
+  "year": "2023",
+  "published": "2023-12-08",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "How should a brain-like chip find the right wiring for a task?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Neural networks are powerful tools for solving complex problems, but finding the right network topology for a given task remains an open question.",
+      "word": "open question"
+    }
+  }
+}

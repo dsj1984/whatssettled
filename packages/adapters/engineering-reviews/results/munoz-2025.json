@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.enbuild.2025.116330",
+  "published": "2025-08-20",
+  "title": "Material and waste reduction through industrialised building: A systematic and meta-analysis review",
+  "authors": "Muñoz et al. (2025)",
+  "results": {
+    "factory-waste": {
+      "title": "Do factory-made buildings cause less construction waste?",
+      "topic": "Factory-made buildings",
+      "subfield": "2215",
+      "result": "confirmed",
+      "word": "a substantial waste reduction potential (median 36.5%)",
+      "finding": "The results show that, on average, IB methods have a negligible impact on material use (median 0.0%) and a substantial waste reduction potential (median 36.5%)."
+    },
+    "factory-material": {
+      "title": "Do factory-made buildings need less material?",
+      "topic": "Factory-made buildings",
+      "subfield": "2215",
+      "result": "not_replicated",
+      "word": "show negligible impact on material use on average",
+      "finding": "Industrialised building show negligible impact on material use on average."
+    }
+  }
+}

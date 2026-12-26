@@ -1,0 +1,65 @@
+interface Question {
+  readonly title: string;
+  /** The question is the other way round: it is a yes when the challenger wins. */
+  readonly isReversed?: true;
+}
+
+/** The bets we have a page for, by their number. Bets on sport, shares and elections are left out. */
+export const QUESTIONS: Readonly<Record<string, Question>> = {
+  1: { title: 'Will a computer pass the Turing test before the end of 2029?', isReversed: true },
+  2: { title: 'Did blogs rank above the New York Times for the top news of 2007?' },
+  3: { title: 'Did a video service have 5 million subscribers and 10,000 titles by 2010?' },
+  4: { title: 'Will passengers fly in planes without pilots by 2030?' },
+  5: { title: 'Did newspapers call Russia the world leader in software by 2012?' },
+  7: { title: 'Will the universe stop expanding?' },
+  9: { title: 'Did germs, by attack or by accident, strike a million people before 2021?' },
+  11: { title: 'Will anybody who was alive in 2000 still be alive in 2150?' },
+  12: {
+    title: 'Did string theory or another theory of everything win a Nobel Prize by 2020?',
+    isReversed: true,
+  },
+  20: { title: 'Did the United States stop being the top harmer of the environment by 2022?' },
+  30: { title: 'Will the first life found beyond Earth live away from planets and moons?' },
+  80: { title: 'Will signs of alien minds be found in the solar system before anywhere else?' },
+  117: { title: 'Did electricity in the United States get more expensive from 2003 to 2005?' },
+  118: { title: 'Will fewer people live on Earth in 2060 than in 2017?' },
+  120: { title: 'Did most experts on apes accept by 2025 that a creature like Bigfoot exists?' },
+  126: { title: 'Did food, water, health, schools and energy all get better in ten years?' },
+  156: { title: 'Did the United States vote by 2025 on giving power to a world government?' },
+  197: { title: 'Did Americans drive fewer miles in 2010 than in 2005?' },
+  360: { title: 'Will an artificial mind run a company by 2108?' },
+  362: { title: 'Did a simple index fund beat a set of hedge funds from 2008 to 2017?' },
+  363: { title: 'Did France, Italy and Germany give up the euro by 2018?' },
+  367: { title: 'Did a woman play in one of the big American sports leagues by 2020?' },
+  382: { title: 'Did the Large Hadron Collider destroy the Earth by 2018?' },
+  395: { title: 'Did a mission to another star take off by December 2025?' },
+  676: { title: 'Will the share of young Americans at college fall by half by 2040?' },
+  687: { title: 'Did most Americans still have work in June 2025, despite automation?' },
+  712: { title: 'Could people hire driverless cars in Las Vegas by May 2024?' },
+  726: { title: 'Will the United States use more crude oil in 2035 than in 2015?' },
+  749: { title: 'Will unemployment in the United States stay below 8% in 2035?' },
+  750: { title: 'Will a brain scan show by 2028 whether a person is conscious?' },
+  751: { title: 'Did each hour of work in the United States produce 2% more in 2025?' },
+  753: { title: 'Will almost all commercial wind tunnels in the United States close by 2026?' },
+  763: {
+    title: 'Did more people watch a 2022 World Cup match in virtual reality than in the stadium?',
+  },
+  764: { title: 'Did the Equal Rights Amendment pass by the end of 2023?' },
+  765: { title: 'Did most American homes keep equal access to all websites until 2020?' },
+  780: { title: 'Will the United Kingdom ban slaughterhouses by 2050?' },
+  833: { title: 'Will half of the electricity in Australia’s main grid be renewable by 2030?' },
+  841: { title: 'Will nuclear power’s share of the world’s electricity shrink in the 2020s?' },
+  848: { title: 'Did the world’s fossil fuel emissions peak in 2019?' },
+  852: { title: 'Will at least ten people live on Mars by 2035?' },
+  853: { title: 'Did the price of a bitcoin fall below $1,000 by the end of 2025?' },
+  868: { title: 'Will American work become much more productive in the 2020s?' },
+  883: { title: 'Will a year be 2 °C warmer than the late 1800s before 2038?' },
+  887: { title: 'Will Tesla have a million cars that drive themselves by 2037?' },
+  899: { title: 'Will a computer call balls and strikes in most big baseball games by 2030?' },
+  930: { title: 'Will people protest by 2035 against switching off a machine that seems to feel?' },
+  933: { title: 'Will older monuments than Göbekli Tepe be found by 2043?' },
+  964: {
+    title: 'Will major institutions confirm by 2030 that aliens have visited Earth?',
+    isReversed: true,
+  },
+};

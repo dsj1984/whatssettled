@@ -1,0 +1,53 @@
+{
+  "by": {
+    "id": "us-ntsb",
+    "name": "US National Transportation Safety Board"
+  },
+  "list": "Investigation reports",
+  "url": "https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx",
+  "topic": "Road design",
+  "decided": null,
+  "subfield": "own:road-safety",
+  "answers": {
+    "burbank-crossing": {
+      "title": "Why did a train hit a truck at a crossing with working signals in Burbank, California, in 2003?",
+      "verdict": "settled",
+      "word": "design of the traffic signals’ railroad hold interval",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the design of the traffic signals’ railroad hold interval, which displayed a flashing red arrow for the eastbound North San Fernando Boulevard left turn lane, improperly implying that, after stopping, the truckdriver was permitted to make a left turn onto North Buena Vista Street.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0304.pdf",
+      "decided": "2003"
+    },
+    "omaha-work-zone": {
+      "title": "Why did a school bus fall from a bridge in a work zone in Omaha in 2001?",
+      "verdict": "settled",
+      "word": "hazardous condition in the work zone created by the irregular geometry of the roadway",
+      "quote": "[The NTSB] determines that the probable cause of this accident was the failure of the Nebraska Department of Roads to recognize and correct the hazardous condition in the work zone created by the irregular geometry of the roadway, the narrow lane widths, and the speed limit.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0401.pdf",
+      "decided": "2004"
+    },
+    "san-jose-gore": {
+      "title": "Why did a bus hit a crash barrier in San Jose, California, in 2016?",
+      "verdict": "settled",
+      "word": "failure of the California Department of Transportation to properly delineate the crash attenuator and the gore area",
+      "quote": "[The NTSB] determines that the probable cause of the San Jose, California, crash was the failure of the California Department of Transportation to properly delineate the crash attenuator and the gore area, which would have provided improved traffic guidance.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1701.pdf",
+      "decided": "2017"
+    },
+    "biloxi-crossing": {
+      "title": "Why did a freight train hit a bus stuck at a crossing in Biloxi, Mississippi, in 2017?",
+      "verdict": "settled",
+      "word": "a high vertical profile crossing",
+      "quote": "[The NTSB] determines that the probable cause of the Biloxi, Mississippi, crash was the failure of CSX Transportation and the City of Biloxi to coordinate and take action to improve the safety of the Main Street grade crossing, a high vertical profile crossing on which motor vehicles were known to ground frequently; their inaction led to the grounding of the motorcoach that was subsequently struck by the CSX Transportation freight train.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1801.pdf",
+      "decided": "2018"
+    },
+    "fort-worth-ice": {
+      "title": "What caused the pileup of more than 100 vehicles in Fort Worth, Texas, in 2021?",
+      "verdict": "settled",
+      "word": "ice accumulation on the surface of the elevated roadway",
+      "quote": "[The NTSB] determines that the probable cause of the multivehicle crash in Fort Worth, Texas, was ice accumulation on the surface of the elevated roadway, which made drivers lose control of their vehicles, which then slid into road barriers and other vehicles.",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HIR2301.pdf",
+      "decided": "2023"
+    }
+  }
+}

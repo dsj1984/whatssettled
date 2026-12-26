@@ -149,6 +149,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'family-programs': ({ text }) => [text('subject')],
   // By the year of the accident, which ends its ID, and then by the decade.
   accidents: ({ id }) => [firstMatch(id, /(\d{4})$/), firstMatch(id, /(\d{3})\d$/)],
+  // What failed, such as "Railroads", by the decade of the report.
+  investigations: ({ text }) => [`${text('topic')}, ${text('decided').slice(0, 3)}`, text('topic')],
   paintings: ({ text }) => [`${text('museum')}, ${text('culture')}`, text('museum')],
   // The two libraries name the family, or else who sent it in and the kind of mathematics.
   plans({ text }) {
@@ -187,6 +189,17 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   // The kind of disease, the narrowest first. Without one, by how it runs in families.
   'rare-diseases': ({ text }) => [...text('kinds').split('\n'), text('inheritance')],
   'marine-families': ({ text }) => [text('order'), text('class'), text('phylum')],
+  // "j60-9": the settings go round in fours, from scarce workers to plenty. In "j120" in fives.
+  projects({ id }) {
+    const [jobs = '', settings] = id.split('-');
+    return [`${jobs}, supply ${Number(settings) % (jobs === 'j120' ? 5 : 4)}`, jobs];
+  },
+  layouts: ({ text }) => [text('family')],
+  // The machines, such as "P" for equal ones, and what the schedule should keep low.
+  'schedule-rules': ({ text }) => [
+    `${text('machines').charAt(0)}, ${text('goal')}`,
+    `goal ${text('goal')}`,
+  ],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s40537-024-00924-7",
+  "title": "Evaluation is key: a survey on evaluation measures for synthetic time series",
+  "authors": "Stenger and others",
+  "year": "2024",
+  "published": "2024-05-07",
+  "license": "CC-BY-4.0",
+  "topic": "Time series",
+  "subfield": "1711",
+  "questions": {
+    "1": "How can we tell whether artificial time series are good enough?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, regarding the defining features of high-quality synthetic time series and how to quantify quality, no consensus has yet been reached among researchers.",
+      "word": "no consensus"
+    }
+  }
+}

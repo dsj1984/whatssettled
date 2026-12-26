@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574661",
+  "published": "2022-05-23",
+  "title": "[Re] Domain Generalization using Causal Matching",
+  "authors": "Jiles and Chakraborty (2022)",
+  "results": {
+    "result": {
+      "title": "Does learning causes help a program with images of a new kind, as reported?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "closely match the reported results",
+      "finding": "Most of our results closely match the reported results in the original paper for the RotatedMNIST, Fashion-MNIST, PACS, and Chest-Xray datasets."
+    }
+  }
+}

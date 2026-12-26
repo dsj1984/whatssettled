@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41612-018-0048-2",
+  "published": "2018-10-17",
+  "title": "Spatial trends in United States tornado frequency",
+  "authors": "Gensini and Brooks (2018)",
+  "results": {
+    "number": {
+      "title": "Are there more tornadoes in the United States each year than in 1979?",
+      "topic": "Tornadoes",
+      "subfield": "own:extreme-weather",
+      "result": "not_replicated",
+      "word": "have remained relatively constant",
+      "finding": "We show that national annual frequencies of tornado reports have remained relatively constant, but significant spatially-varying temporal trends in tornado frequency have occurred since 1979."
+    }
+  }
+}

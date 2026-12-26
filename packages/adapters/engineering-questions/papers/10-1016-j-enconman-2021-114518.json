@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.enconman.2021.114518",
+  "title": "Applicability of thermal energy storage in future low-temperature district heating systems – Case study using multi-scenario analysis",
+  "authors": "Zhang and others",
+  "year": "2021",
+  "published": "2021-07-17",
+  "license": "CC-BY-4.0",
+  "topic": "Energy storage",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "Is heat storage practical in low-temperature district heating?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the importance of TES has been demonstrated in previous studies, giving drastic changes compared to the current systems, the practical applicability of TES in the LTDH systems remains unknown.",
+      "word": "remains unknown"
+    }
+  }
+}

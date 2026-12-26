@@ -578,7 +578,7 @@ A fourth outside review found that lists of species make up most of ecology, and
 
 | Source | Adapter | What it gives | Trap |
 | --- | --- | --- | --- |
-| 121 reviews under CC BY, found through Europe PMC | `life-reviews` | 126 questions on farm animals, pets, plants, insects, birds, seas and what helps nature recover | Reviews here seldom grade their certainty. A pooled result that is statistically clear counts as an answer, as in `environment-reviews` |
+| 120 reviews under CC BY, found through Europe PMC | `life-reviews` | 125 questions on farm animals, pets, plants, insects, birds, seas and what helps nature recover | Reviews here seldom grade their certainty. A pooled result that is statistically clear counts as an answer, as in `environment-reviews` |
 | 149 more reviews under CC BY | `health-reviews` | 150 more questions on teeth, nursing, rehabilitation, sport, sleep, work and poisons | Most do not grade their certainty. Those give "some evidence" at most, and never a no |
 | [Guidelines of the Departments of Veterans Affairs and Defense](https://www.healthquality.va.gov/) (public domain) | `va-dod-guidelines` | 727 recommendations from 28 guidelines. "Strong" ones settle a question, "weak" ones do not, and "neither for nor against" means too little evidence | The tables are in PDF files. Recommendations whose text did not come out whole were left out, and one that the file rates in two ways |
 | [LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/) (free of copyright) | `livertox` | How likely a drug or herb is to harm the liver, for 1,070 of them | Copied are the ones that the FDA rates too and those with a known or likely harm. The rest would be hundreds of near-identical pages with one source |
@@ -669,6 +669,39 @@ A third outside review asked for sources that record answers in medicine, health
 - **All marine families, adapter `marine-families`, added on 2026-12-26.** The [terms of the register](https://www.marinespecies.org/about.php) do not let anyone pass on all of it without written agreement. So each of the 7,296 families has a page with a count of its species and only the names in doubt.
 - **How to read GBIF:** its search hangs when a page starts beyond about 10,000 results, so ask group by group. The register's own archive is marked as restricted to GBIF.
 - **ClinGen's gene validity file:** not used. `robots.txt` of its site closes it to programs. GenCC already gives us the same verdicts: of 2,406 definitive or refuted links, 9 were missing on 2026-12-26, and most of those were new that month.
+
+### Planning, software and forecasts, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review asked for decision science, software verification, data and search, computing in science, and forecasting. Sources that record answers came first.
+
+| Source | Terms | What it gives |
+| --- | --- | --- |
+| [PSPLIB](https://www.om-db.wi.tum.de/psplib/) | No license stated. Facts only | 2,040 projects in 204 sets of ten. A set is settled when the best plan of all ten is known |
+| [QAPLIB](https://coral.ise.lehigh.edu/data-sets/qaplib/) | No license stated. Facts only | 134 layouts, 102 of them with a proof that nothing is cheaper |
+| [SteinLib](http://steinlib.zib.de/) | No license stated. Facts only | 1,194 networks in 43 sets |
+| [Complexity results for scheduling](http://www2.informatik.uni-osnabrueck.de/knust/class/) | No license stated. Facts only | 373 kinds of schedules: 110 with a fast method, 133 without, 130 open |
+| [Verify Rust Standard Library](https://model-checking.github.io/verify-rust-std/) | Apache 2.0 or MIT | 31 parts of the library, about ten of them proved |
+| [Archive of Formal Proofs](https://www.isa-afp.org/) | BSD or LGPL, by entry | 78 well-known methods and programs with a checked proof |
+| [seL4](https://docs.sel4.systems/projects/sel4/verified-configurations.html) | Facts only | What is proved of an operating system kernel, and what is not yet |
+| [Long Bets](https://longbets.org/bets/) | No terms stated. Facts only: who bet, the years and who won. The questions are ours | 48 bets, read once a month, so an answer comes by itself |
+| [ReScience C](https://rescience.github.io/) | CC BY 4.0 | 58 papers that built or ran a computer model again |
+| 70 papers under CC BY, found through [OpenAlex](https://openalex.org) | CC BY | 74 findings, added to `computing-reviews` |
+
+**Traps:**
+
+- **The three old tables do not change.** QAPLIB, SteinLib and the scheduling tables are copied, and an open entry says "Listed as open by", because newer papers may have solved it.
+- **An open bet is not a forecast of ours.** Bets on sport, shares and elections are left out.
+- **"Proved correct" covers the method and the stated property,** and not each program that uses the method.
+- **The scheduling tables are served without encryption,** so the record links the page of the department, and the table is a second link.
+
+**Looked at and not used:**
+
+- **RobinX** (sports timetables) answers with an error for its robots.txt, which we read as a no.
+- **CVRPLIB** (delivery routes) is for research use only.
+- **SV-COMP and the hardware checking contest** test the tools. The answers are known in advance.
+- **QPLIB** overlaps with MINLPLib. **SNDlib** shows its results only through a program in the page.
+- **Metaculus and Manifold** do not allow their questions to be copied into another collection without permission.
+- **The other papers of ReScience C,** about 150, are not read yet. They can be added to `rebuilt-models` in the same form.
 
 ### Mathematics and computing, from the third review of 2026-12-26
 
@@ -986,6 +1019,27 @@ Checked 2026-12-26, after an outside review of the site asked for these subjects
 - **NIST's review of firearm examination.** Not yet published.
 - **Solar cell efficiency tables, version 68.** CC BY-NC. Version 69 is CC BY and can replace 66 once its text is in an open archive.
 
+### Water, oceans, weather, natural hazards, maps and fossils
+
+Checked 2026-12-26, after a fourth outside review found these subjects thin. Fossils had 42 open questions and no answers. All sources were copied once.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [US Geological Survey FAQs](https://www.usgs.gov/faqs) | `earth-answers` | Work of the US government | 41 questions on earthquakes, volcanoes, landslides, floods and the magnetic field | The words that decide each one are on the page. "Sometimes" is a candidate, "geophysicists differ" and "no one knows" are open |
+| [Ocean Facts](https://oceanservice.noaa.gov/facts/), National Ocean Service | `earth-answers` | Work of the US government | 29 questions on the ocean and the shape of the Earth | The same |
+| [Severe Weather 101](https://www.nssl.noaa.gov/education/svrwx101/), National Severe Storms Laboratory | `earth-answers` | Work of the US government | 22 questions on tornadoes, lightning, hail and snow | The same |
+| [Weather and climate extremes](https://wmo.int/), World Meteorological Organization | `earth-answers` | Text may be reproduced with an acknowledgement | 9 weather records that its experts checked | A record that the experts accepted is settled. One that they rejected is not found |
+| 129 papers | `earth-reviews` | CC BY, checked in OpenAlex and, where it says so, in Crossref | 141 findings on water, oceans, weather, hazards, maps, measurement and fossils | Each finding is a sentence of the abstract. A review or a long record can support or reject a claim. A single study that supports one side of a debate is mostly a candidate |
+| Climate Science Special Report, 2017, eight chapters on [NASA's report server](https://ntrs.nasa.gov/citations/20180001310) | `climate-science-report` | Work of the US government | 28 findings with a rating | High and very high confidence are high. "Medium to high" is medium. Findings that `nca5` has are left out |
+
+**Looked at and not used:**
+
+- **The rest of the US Geological Survey's FAQs.** The site stopped answering after about 55 pages, so only those are used.
+- **Storm Prediction Center.** Its robots.txt closes the site.
+- **Hurricane questions of NOAA's Atlantic laboratory.** It refuses automated readers.
+- **The table of weather extremes of the World Meteorological Organization.** It loads by script. Its press releases say what the experts decided.
+- **Lists of dinosaurs and of state weather records.** Large sets of near-identical entries, which would hide the other subjects.
+
 ### Settled questions for fields that had almost none
 
 Checked 2026-12-26. Materials, chemical engineering, the environment, climate and farming showed 0 to 7% settled, because their sources were lists of open questions. These sources record answers. All were copied once, so nothing needs upkeep.
@@ -1003,11 +1057,35 @@ Checked 2026-12-26. Materials, chemical engineering, the environment, climate an
 **Looked at and not used:**
 
 - **Causes of accidents that the Chemical Safety Board does not state plainly**, such as Delaware City in 2005.
-- **[NTSB accident reports](https://www.ntsb.gov).** Usable, and a possible next source for engineering.
 - **Lists of tested superconductors** by Hosono and others. The tables are pictures.
 - **The JRC library of farming studies.** Closed until January 2027.
 - **[Conservation Evidence](https://www.conservationevidence.com).** Non-commercial license.
 - **Data sets of quasicrystals and high-entropy alloys.** They list what was made, without a question that was open before.
+
+### Engineering, by branch
+
+Checked 2026-12-26. Electrical, mechanical, biomedical and control engineering had 5 to 30 problems each, nearly all open, and transport had few settled ones. These sources record answers. All were copied once, so nothing needs upkeep.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [Investigation reports](https://www.ntsb.gov/investigations/AccidentReports/Pages/Reports.aspx), US National Transportation Safety Board | `accident-investigations` | Work of the US government | The causes of 131 crashes, fires, collapses and leaks since 1991 | One page for each accident. Mostly those where a machine, a structure or a design failed |
+| [Wikipedia](https://en.wikipedia.org/wiki/List_of_major_power_outages) | `power-failures` | CC BY-SA. Our question, a few of its words and a link | The causes of 35 large blackouts | A cause that the article only believes or attributes to a minister is a candidate. Articles that give no cause are left out |
+| 99 papers: reviews, and tests in which many laboratories measured the same thing | `engineering-reviews` | CC BY, checked in OpenAlex | 119 findings on the power grid, factories, machines, vehicles, buildings, offices, transport, road safety, devices for the body, and waste | Each finding is a sentence of the abstract |
+
+**"Probable cause" is no sign of doubt in these reports.** It is what the law calls every finding of the board. Where the board itself says "likely", the cause is a candidate, and where it says "undetermined", the question is open.
+
+**Traps:**
+
+- **A report quotes the causes of other accidents too.** Each quote was checked against the accident that the report is about.
+- **Many reviews of AI and "Industry 4.0" only repeat what their papers promise.** Findings such as "can significantly improve" were left out, and so were gains of "up to" some percent.
+
+**Looked at and not used:**
+
+- **[PGLib-OPF](https://github.com/power-grid-lib/pglib-opf), 66 test cases of the cheapest way to run a power grid.** CC BY. Its table shows how far one method is from a proof, and other papers have closed that gap for many cases, so "open" would often be wrong.
+- **[ITS knowledge site](https://www.itskrs.its.dot.gov) of the US Department of Transportation, and the reports of the US pipeline and energy regulators.** They turn robots away.
+- **The search service behind the reports of the safety board.** Only the public report files were read.
+
+**Open questions for the thin branches.** On 2026-12-26, 78 questions from 78 more papers went into `engineering-questions`, which now holds 284: robots and control 17, machines and metals 15, electronics, networks and power 15, batteries and heat storage 8, signals 6, wave power, wrecks and tidal lagoons 4, architecture 4, and a few on vehicles, travel, solar cells, chips and devices for the body. The sentences come from the abstracts of 5,522 papers that OpenAlex marks CC BY. Each license was then checked at Crossref or at the copy that carries it. Left out: papers that only say they discuss open problems, papers that go on to answer the question, and four whose license was in doubt. Architecture stays thin, because its papers rarely call anything open.
 
 ### Computing, AI, robotics and applied mathematics
 
@@ -1210,6 +1288,39 @@ Checked 2026-12-25. Few works in these fields list their open questions, and man
 - **Settled questions of philosophy.** Searched 2026-12-26. No list records them, and only a handful of papers under CC BY speak of a consensus. Molyneux's problem was tested, and the result is still disputed. The PhilPapers Survey counts opinions and is non-commercial.
 - **Religious texts that some scholars defend or only suspect,** such as the letters of Leo III and Umar II, the Monita Secreta and who wrote the letter to the Hebrews.
 - **Etruscan warriors, the Ludovisi Throne and other forgeries** that have a page already, or that some scholars defend.
+
+### Policy and society, from the fourth review of 2026-12-26
+
+Checked 2026-12-26. The review found crime and policing to be 81% of law and politics, and little on development, housing, cities, migration, media and work. A review of studies says what is known and what is not, so it gives answers as well as open questions.
+
+| Source | Adapter | Terms | What it gives | Trap |
+| --- | --- | --- | --- | --- |
+| 305 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 336 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
+| 55 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 55 open questions | Many papers call a question open and then answer it. Those were left out |
+
+**How `society-reviews` was made.** Claude read the summaries of about 500 reviews and chose the questions a stranger might ask. The question is in our words, and the page shows the sentence that answers it.
+
+- **Confirmed:** a clear average effect or link over many studies, with no serious doubt stated.
+- **Likely:** few studies, weak evidence, or a small effect that the review itself calls tentative.
+- **Mixed:** the answer depends on something, or the studies disagree.
+- **Not found:** the review looked for an effect and found none, or found the opposite.
+- **Open:** the review says that the evidence does not allow an answer.
+
+A link between two things is asked as a link where the wording allows it, because most of these studies do not test causes. Medical results are left out. Never rename a file or a result, because both are part of the key of a page.
+
+**How `society-questions` was made.** A search for phrases such as "remains an open question" gave about 860 papers in journals on society. Claude read those sentences and chose. All questions are in our words, with the sentence of the paper beside them.
+
+**Looked at and not used:**
+
+- **[What Works for Health](https://www.countyhealthrankings.org/strategies-and-solutions/what-works-for-health)** of County Health Rankings. It turns away automated readers, and its content is not for commercial use.
+- **The expert polls of the [Kent Clark Center](https://kentclarkcenter.org).** No reproduction without consent.
+- **The case list of the [International Court of Justice](https://www.icj-cij.org).** Not for commercial use.
+- **The [guidebook of the Early Intervention Foundation](https://guidebook.eif.org.uk).** Text mining is forbidden.
+- **The High-Risk List of the [US Government Accountability Office](https://www.gao.gov/high-risk-list).** It turns away automated readers.
+- **Wikipedia's list of territorial disputes.** Marked there as doubtful, and it names no answers.
+- **AidGrade.** Behind a check for robots.
+
+**Still thin:** open questions on housing and international relations. Few papers on them name any.
 
 ## Key solved problems of any age
 

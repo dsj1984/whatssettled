@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.ancene.2023.100403",
+  "published": "2023-09-07",
+  "title": "Megafauna extinctions in the late-Quaternary are linked to human range expansion, not climate change",
+  "authors": "Lemoine et al. (2023)",
+  "results": {
+    "climate": {
+      "title": "Does climate alone explain the loss of the large ice age animals?",
+      "topic": "Ice age animals",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "models including human factors outperformed 100% of purely climatic models",
+      "finding": "Models with anthropic predictors were compared to models that considered late-Quaternary (120-0 kya) climate change and it was found that models including human factors outperformed 100% of purely climatic models."
+    }
+  }
+}

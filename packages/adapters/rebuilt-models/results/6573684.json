@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6573684",
+  "published": "2022-05-23",
+  "title": "[Re] A general model of hippocampal and dorsal striatal learning and decision making",
+  "authors": "Misiek and Khamassi (2022)",
+  "results": {
+    "result": {
+      "title": "Can others get the results of a model of rats finding their way, from its own code?",
+      "topic": "Models of the brain",
+      "result": "not_replicated",
+      "word": "not able to reproduce their results without modifications",
+      "finding": "Nevertheless, we were not able to reproduce their results without modifications to the original code and model parameters."
+    }
+  }
+}

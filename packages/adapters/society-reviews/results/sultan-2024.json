@@ -1,0 +1,24 @@
+{
+  "doi": "10.1073/pnas.2409329121",
+  "published": "2024-11-12",
+  "title": "Susceptibility to online misinformation: A systematic meta-analysis of demographic and psychological factors",
+  "authors": "Sultan et al. (2024)",
+  "results": {
+    "age": {
+      "title": "Are older people better at telling true news from false?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "confirmed",
+      "word": "older age, higher analytical thinking",
+      "finding": "We find that older age, higher analytical thinking skills, and identifying as a Democrat are associated with higher discrimination ability"
+    },
+    "accuracy": {
+      "title": "Can people tell true headlines from false ones better than by chance?",
+      "topic": "Misinformation",
+      "subfield": "own:misinformation",
+      "result": "confirmed",
+      "word": "well above-chance accurate",
+      "finding": "Across all studies, participants were well above-chance accurate for both true (68.51%) and false (67.24%) news headlines"
+    }
+  }
+}

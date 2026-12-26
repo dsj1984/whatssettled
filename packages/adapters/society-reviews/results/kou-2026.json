@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3772318.3791151",
+  "published": "2026-04-13",
+  "title": "To Cooperate or Not to Cooperate: A Systematic Review and Meta-Analysis of Human Driving Behavior in Interactions with Autonomous Vehicles",
+  "authors": "Kou et al. (2026)",
+  "results": {
+    "self-driving": {
+      "title": "Are people less considerate drivers toward self-driving cars than toward other people?",
+      "topic": "Automated cars",
+      "subfield": "3307",
+      "result": "candidate",
+      "word": "drive less cooperatively when interacting with AVs",
+      "finding": "Results revealed that people drive less cooperatively when interacting with AVs than with HVs (Hedges’ g = − 0.19, 95% CI [ − 0.31, − 0.07])"
+    }
+  }
+}

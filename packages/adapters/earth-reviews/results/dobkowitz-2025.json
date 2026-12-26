@@ -1,0 +1,16 @@
+{
+  "doi": "10.1080/1573062x.2025.2472325",
+  "published": "2025-04-07",
+  "title": "Water retention by green infrastructure to mitigate urban flooding: a meta-analysis",
+  "authors": "Dobkowitz et al. (2025)",
+  "results": {
+    "green": {
+      "title": "Do green roofs and rain gardens hold back less water when the rain is heavier?",
+      "topic": "City floods",
+      "subfield": "own:floods",
+      "result": "confirmed",
+      "word": "Runoff retention decreases with increasing rainfall total",
+      "finding": "Runoff retention decreases with increasing rainfall total."
+    }
+  }
+}

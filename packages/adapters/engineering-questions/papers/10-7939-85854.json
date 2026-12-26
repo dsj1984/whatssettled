@@ -1,0 +1,19 @@
+{
+  "doi": "10.7939/85854",
+  "title": "Enhancing Assistive Robotics with Simplified Shared Control via Imitation Learning",
+  "authors": "Zilka",
+  "year": "2026",
+  "published": "2026-11-17",
+  "license": "CC-BY-4.0",
+  "topic": "Robot arms",
+  "subfield": "2207",
+  "questions": {
+    "1": "How should a person and an assistive robot arm share control?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Additionally, finding efficient combinations of human input with autonomous policies remains an unsolved problem.",
+      "word": "unsolved problem"
+    }
+  }
+}

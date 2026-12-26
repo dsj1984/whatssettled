@@ -1,0 +1,19 @@
+{
+  "doi": "10.1149/1945-7111/abe984",
+  "title": "Perspective—Structure and Stability of the Solid Electrolyte Interphase on Silicon Anodes of Lithium-ion Batteries",
+  "authors": "Kim and others",
+  "year": "2021",
+  "published": "2021-03-01",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "How does the protective layer on silicon battery electrodes form and change?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the detailed mechanism of the generation of the evolution of the SEI on the silicon anodes is not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1137/24m1650259",
+  "title": "Stabilization of Linear Port-Hamiltonian Descriptor Systems via Output Feedback",
+  "authors": "Chu and Mehrmann",
+  "year": "2025",
+  "published": "2025-05-06",
+  "license": "CC-BY-4.0",
+  "topic": "Control theory",
+  "subfield": "2207",
+  "questions": {
+    "1": "Which linear systems with constraints can be stabilized by feedback from their output?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For general descriptor systems, the characterization when there exist output feedbacks that lead to an asymptotically stable closed-loop system is a very hard and partially an open problem.",
+      "word": "open problem"
+    }
+  }
+}

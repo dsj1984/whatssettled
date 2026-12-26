@@ -1,0 +1,16 @@
+{
+  "doi": "10.17180/zssg-c544",
+  "published": "2023-01-01",
+  "title": "A quantitative meta-analysis of hygienization during anaerobic digestion",
+  "authors": "Álvarez-Fraga et al. (2023)",
+  "results": {
+    "digester-spores": {
+      "title": "Does making biogas from waste kill bacterial spores below 50 °C?",
+      "topic": "Biogas",
+      "subfield": "2105",
+      "result": "not_replicated",
+      "word": "the reduction in spore-formers was not significantly increased until temperatures over 50ºC",
+      "finding": "While Gram negative bacteria, and to a lesser extent Gram positive bacteria, were considerably affected by temperature (higher values lead to higher reductions), the reduction in spore-formers was not significantly increased until temperatures over 50ºC were reached."
+    }
+  }
+}

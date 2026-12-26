@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0150238",
+  "published": "2016-02-29",
+  "title": "Testing the Hypothesis of Biofilm as a Source for Soft Tissue and Cell-Like Structures Preserved in Dinosaur Bone",
+  "authors": "Schweitzer et al. (2016)",
+  "results": {
+    "tissue": {
+      "title": "Is the soft tissue found in dinosaur bones only a film of bacteria?",
+      "topic": "Dinosaurs",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "do not support the hypothesis that biofilm-forming microorganisms are the source",
+      "finding": "The data do not support the hypothesis that biofilm-forming microorganisms are the source of these structures."
+    }
+  }
+}

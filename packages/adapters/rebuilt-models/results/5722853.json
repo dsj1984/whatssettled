@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.5722853",
+  "published": "2021-11-22",
+  "title": "[Re] The Evolution of Virulence in Pathogens with Vertical and Horizontal Transmission",
+  "authors": "Dhane et al. (2021)",
+  "results": {
+    "result": {
+      "title": "Do germs that pass from parent to child become milder, in a rebuilt model?",
+      "topic": "Nature",
+      "result": "confirmed",
+      "word": "select for lower evolutionary stable levels",
+      "finding": "The population dynamics between one host and 100 pathogen strains added individually every 1,000 timesteps in the presence of both mechanisms support that increased vertical transmission rates select for lower evolutionary stable levels of virulence."
+    }
+  }
+}

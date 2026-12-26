@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.18400484",
+  "published": "2026-01-28",
+  "title": "[Re] Curve-Fitting with Piecewise Parametric Cubics",
+  "authors": "Perazzo et al. (2026)",
+  "results": {
+    "result": {
+      "title": "Does a method of 1983 for drawing smooth curves still give the same results?",
+      "topic": "Computing",
+      "result": "confirmed",
+      "word": "successfully reproduced their results",
+      "finding": "Although we have successfully reproduced their results, several implementation details were absent from the original paper."
+    }
+  }
+}

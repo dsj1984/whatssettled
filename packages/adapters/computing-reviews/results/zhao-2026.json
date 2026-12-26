@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3832093",
+  "published": "2026-10-01",
+  "title": "Do Coverage and Mutation Scores of LLM-Generated Test Suites Correlate with Their Effectiveness? (Replicability Study)",
+  "authors": "Zhao et al. (2026)",
+  "results": {
+    "coverage": {
+      "title": "Do coverage scores show how well AI-written tests find real bugs?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "mixed",
+      "word": "highly context-dependent",
+      "finding": "We show that the usefulness of coverage and mutation is highly context-dependent: in regression-style settings where the code provided to the LLM can be reasonably assumed bug-free, these metrics can provide meaningful signals when comparing across models; in another common scenario where the code-under-test may already be buggy and the goal is to expose the bug within the code-under-test, they no longer serve as reliable indicators."
+    }
+  }
+}

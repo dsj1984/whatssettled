@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41598-023-46641-8",
+  "published": "2023-11-06",
+  "title": "The benefits of haptic feedback in robot assisted surgery and their moderators: a meta-analysis",
+  "authors": "Bergholz et al. (2023)",
+  "results": {
+    "haptic-force": {
+      "title": "Do surgeons press less hard when a surgical robot lets them feel what it touches?",
+      "topic": "Surgical robots",
+      "subfield": "2210",
+      "result": "confirmed",
+      "word": "effective in reducing average forces",
+      "finding": "Overall results showed haptic feedback was effective in reducing average forces (Hedges' g = 0.83) and peak forces (Hedges' g = 0.69) applied during surgery, as well as reducing the completion time (Hedges' g = 0.83)."
+    },
+    "haptic-accuracy": {
+      "title": "Do surgeons work more accurately when a surgical robot lets them feel what it touches?",
+      "topic": "Surgical robots",
+      "subfield": "2210",
+      "result": "confirmed",
+      "word": "lead to higher accuracy",
+      "finding": "Haptic feedback has also been found to lead to higher accuracy (Hedges' g = 1.50) and success rates (Hedges' g = 0.80) during surgical tasks."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-019-08997-2",
+  "published": "2019-03-06",
+  "title": "Ecological niche modelling does not support climatically-driven dinosaur diversity decline before the Cretaceous/Paleogene mass extinction",
+  "authors": "Chiarenza et al. (2019)",
+  "results": {
+    "decline": {
+      "title": "Did a changing climate thin out North America's dinosaurs before the asteroid hit?",
+      "topic": "Dinosaurs",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "not due to a climatically-driven decrease in habitability",
+      "finding": "We suggest that Maastrichtian North American dinosaur diversity is therefore likely to be underestimated, with the apparent decline a product of sampling bias, and not due to a climatically-driven decrease in habitability as previously hypothesised."
+    }
+  }
+}

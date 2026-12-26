@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574713",
+  "published": "2022-05-23",
+  "title": "[Re] Privacy-preserving collaborative learning with automatic transformation search",
+  "authors": "Warmerdam et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Do altered pictures still protect private photos when the attacker knows the trick?",
+      "topic": "Artificial intelligence",
+      "result": "not_replicated",
+      "word": "does not generalize to an attacker",
+      "finding": "However, the reproduced results show that the claimed protection does not generalize to an attacker that has knowledge over the augmentations used."
+    }
+  }
+}
