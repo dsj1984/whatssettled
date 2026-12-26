@@ -201,6 +201,11 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     name: 'Approved early, trials not finished',
     short: 'Trials not finished',
   },
+  {
+    slug: 'partly-settled',
+    name: 'Settled in part',
+    short: 'Settled in part',
+  },
 ];
 
 /** Statuses that answer a reader in the same way. */
@@ -231,7 +236,7 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'no-difference',
     ],
   },
-  { slug: 'open', name: 'Open', groups: ['open'] },
+  { slug: 'open', name: 'Open', groups: ['open', 'partly-settled'] },
   {
     slug: 'waiting',
     name: 'Waiting for a check',

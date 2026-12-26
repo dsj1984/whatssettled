@@ -1,4 +1,11 @@
-import { factsOf, type Problem, type StatementFact, type Tier } from '@whatssettled/core';
+import {
+  factsOf,
+  type Problem,
+  type StatementFact,
+  type StatementTopic,
+  type Tier,
+  topicOf,
+} from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { currentPositions, positionWord, speakerName } from './disagreements.ts';
 import { type Finding, noticeOf } from './finding.ts';
@@ -77,6 +84,15 @@ const OPEN_READING: Reading = {
   isQuote: true,
 };
 
+/** For a page about a whole topic. */
+const TOPIC_READING: Reading = {
+  text: 'This page is about a whole topic, because each entry on its own is too small for a page. The topic is settled when the source has no doubt about any entry in it.',
+  anchor: 'topics',
+  link: 'How we count topics',
+  words: 'In numbers',
+  isQuote: false,
+};
+
 /** A page that rests on what lists say, and neither on a proof nor on repeat studies. */
 export interface Listed {
   /** The status group, by its slug. */
@@ -93,6 +109,8 @@ export interface Listed {
   isQuestion: boolean;
   lines: ListedLine[];
   facts: StatementFact[];
+  /** The entries of a page about a whole topic. */
+  topic: StatementTopic | null;
   papers: { title: string; by: string | null; url: string; notice: Finding['notice'] }[];
   reading: Reading;
 }
@@ -122,6 +140,7 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   being_retired: 'problem',
   approved: 'listed',
   approved_with_limits: 'listed',
+  partly_settled: 'none',
   argued: 'listed',
   stated_open: 'none',
 };
@@ -163,10 +182,12 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const { url, our_words: isOurs } = wording?.context_json ?? {};
   const isQuestion = tier === 'formal';
   const status = statusOfRule(headline_rule).slug;
+  const topic = wording ? topicOf(wording.context_json) : null;
   const text = wording && wording.body !== problem.title ? wording.body : null;
   return {
-    reading:
-      status === 'settled' && !isQuestion
+    reading: topic
+      ? TOPIC_READING
+      : status === 'settled' && !isQuestion
         ? SETTLED_READING
         : status === 'open' && !isQuestion
           ? OPEN_READING
@@ -197,6 +218,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
         : `Seen on ${formatDate(position.observed_at)}`,
     })),
     facts: wording ? factsOf(wording.context_json) : [],
+    topic,
     papers: (index.claimLinksByStatement.get(statement.id) ?? []).map(({ claim_id }) => {
       const claim = must(index.claims, claim_id);
       return {

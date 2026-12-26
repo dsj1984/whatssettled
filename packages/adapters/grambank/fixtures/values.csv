@@ -1,0 +1,289 @@
+ID,Language_ID,Parameter_ID,Value,Code_ID,Comment,Source,Source_comment,Coders
+GB020-abad1241,abad1241,GB020,?,,,s_OaPaul_Gabadi[17],Oa & Paul 2013:17,JLA
+GB021-abad1241,abad1241,GB021,?,,,s_OaPaul_Gabadi[17],Oa & Paul 2013:17,JLA
+GB022-abad1241,abad1241,GB022,?,,,s_OaPaul_Gabadi[17],Oa & Paul 2013:17,JLA
+GB023-abad1241,abad1241,GB023,?,,,s_OaPaul_Gabadi[17],Oa & Paul 2013:17,JLA
+GB024-abad1241,abad1241,GB024,2,GB024-2,,s_OaPaul_Gabadi[15],Oa & Paul 2013:15,JLA
+GB028-abad1241,abad1241,GB028,1,GB028-1,,s_OaPaul_Gabadi[8],Oa & Paul 2013:8,JLA
+GB030-abad1241,abad1241,GB030,0,GB030-0,,s_OaPaul_Gabadi[8],Oa & Paul 2013:8,JLA
+GB036-abad1241,abad1241,GB036,0,GB036-0,,s_OaPaul_Gabadi[18],Oa & Paul 2013:18,JLA
+GB037-abad1241,abad1241,GB037,0,GB037-0,,s_OaPaul_Gabadi[18],Oa & Paul 2013:18,JLA
+GB044-abad1241,abad1241,GB044,1,GB044-1,,s_OaPaul_Gabadi[12],Oa & Paul 2013:12,JLA
+GB057-abad1241,abad1241,GB057,0,GB057-0,,s_OaPaul_Gabadi[1-39],Oa & Paul 2013:1-39,JLA
+GB059-abad1241,abad1241,GB059,1,GB059-1,,s_OaPaul_Gabadi[19],Oa & Paul 2013:19,JLA
+GB065-abad1241,abad1241,GB065,1,GB065-1,,"s_OaPaul_Gabadi[20, 36]","Oa & Paul 2013:20, 36",JLA
+GB074-abad1241,abad1241,GB074,0,GB074-0,,s_OaPaul_Gabadi[20],Oa & Paul 2013:20,JLA
+GB075-abad1241,abad1241,GB075,1,GB075-1,,s_OaPaul_Gabadi[20],Oa & Paul 2013:20,JLA
+GB083-abad1241,abad1241,GB083,0,GB083-0,,s_OaPaul_Gabadi[25],Oa & Paul 2013:25,JLA
+GB107-abad1241,abad1241,GB107,0,GB107-0,,s_OaPaul_Gabadi[35],Oa & Paul 2013:35,JLA
+GB130-abad1241,abad1241,GB130,1,GB130-1,,s_OaPaul_Gabadi[30],Oa & Paul 2013:30,JLA
+GB131-abad1241,abad1241,GB131,0,GB131-0,,s_OaPaul_Gabadi[29],Oa & Paul 2013:29,JLA
+GB133-abad1241,abad1241,GB133,1,GB133-1,,s_OaPaul_Gabadi[29],Oa & Paul 2013:29,JLA
+GB147-abad1241,abad1241,GB147,?,,,s_OaPaul_Gabadi[21-29],Oa & Paul 2013:21-29,JLA
+GB333-abad1241,abad1241,GB333,1,GB333-1,,s_OaPaul_Gabadi[15],Oa & Paul 2013:15,JLA
+GB335-abad1241,abad1241,GB335,0,GB335-0,,s_OaPaul_Gabadi[15],Oa & Paul 2013:15,JLA
+GB415-abad1241,abad1241,GB415,0,GB415-0,,s_OaPaul_Gabadi[1-39],Oa & Paul 2013:1-39,JLA
+GB020-abun1252,abun1252,GB020,1,GB020-1,,g_Berry_Abun[4-213],Berry_description (1995:4-213),JLA
+GB021-abun1252,abun1252,GB021,1,GB021-1,,t_BerryBerry_Abun[41],Berry (2000:41),JLA
+GB022-abun1252,abun1252,GB022,0,GB022-0,,t_BerryBerry_Abun[41],Berry (2000:41),JLA
+GB023-abun1252,abun1252,GB023,1,GB023-1,,t_BerryBerry_Abun[41],Berry (2000:41),JLA
+GB024-abun1252,abun1252,GB024,2,GB024-2,,g_Berry_Abun[98];g_Berry_Abun_Complex[98],Berry (1995:98),JLA
+GB028-abun1252,abun1252,GB028,0,GB028-0,,g_Berry_Abun[65];g_Berry_Abun_Complex[65],Berry (1995:65),JLA
+GB030-abun1252,abun1252,GB030,0,GB030-0,,g_Berry_Abun[12];g_Berry_Abun_Complex[12],Berry (1995:12),JLA
+GB036-abun1252,abun1252,GB036,0,GB036-0,,g_Berry_Abun[42];g_Berry_Abun_Complex[42],Berry (1995:42),JLA
+GB037-abun1252,abun1252,GB037,0,GB037-0,,g_Berry_Abun[42];g_Berry_Abun_Complex[42],Berry (1995:42),JLA
+GB044-abun1252,abun1252,GB044,1,GB044-1,,g_Berry_Abun[21];g_Berry_Abun_Complex[21],Berry (1995:21),JLA
+GB057-abun1252,abun1252,GB057,1,GB057-1,,g_Berry_Abun[92-93];g_Berry_Abun_Complex[92-93],Berry (1995:92-93),JLA
+GB059-abun1252,abun1252,GB059,1,GB059-1,,g_Berry_Abun[93];g_Berry_Abun_Complex[93],Berry (1995:93),JLA
+GB065-abun1252,abun1252,GB065,1,GB065-1,,g_Berry_Abun[93];g_Berry_Abun_Complex[93],Berry (1995:93),JLA
+GB074-abun1252,abun1252,GB074,1,GB074-1,,g_BerryBerry_Abun[83],Berry (1999:83),JLA
+GB075-abun1252,abun1252,GB075,1,GB075-1,,g_Berry_Abun[201];g_Berry_Abun_Complex[201],Berry (1995:201),JLA
+GB083-abun1252,abun1252,GB083,0,GB083-0,,g_Berry_Abun[26];g_Berry_Abun_Complex[26],Berry (1995:26),JLA
+GB107-abun1252,abun1252,GB107,0,GB107-0,,g_Berry_Abun[132-145];g_Berry_Abun_Complex[132-145],Berry (1995:132-145),JLA
+GB130-abun1252,abun1252,GB130,1,GB130-1,,g_Berry_Abun[4-213],Berry_description (1995:4-213),JLA
+GB131-abun1252,abun1252,GB131,0,GB131-0,,g_Berry_Abun[4-213],Berry_description (1995:4-213),JLA
+GB133-abun1252,abun1252,GB133,0,GB133-0,,g_Berry_Abun[4-213],Berry_description (1995:4-213),JLA
+GB147-abun1252,abun1252,GB147,0,GB147-0,,g_Berry_Abun[88];g_Berry_Abun_Complex[88],Berry (1995:88),JLA
+GB333-abun1252,abun1252,GB333,1,GB333-1,,g_BerryBerry_Abun[4],Berry (1999:4),JLA
+GB335-abun1252,abun1252,GB335,0,GB335-0,,g_Berry_Abun[4-213],Berry_description (1995:4-213),JLA
+GB415-abun1252,abun1252,GB415,0,GB415-0,,g_Berry_Abun[45];g_Berry_Abun_Complex[45],Berry (1995:45),JLA
+GB020-basq1248,basq1248,GB020,1,GB020-1,,g_HualdeUrbana_Basque[119],Hualde (2003:119),JG;JLA;RHA
+GB021-basq1248,basq1248,GB021,1,GB021-1,,g_HualdeUrbana_Basque[122],Hualde (2003:122),JG;JLA;RHA
+GB022-basq1248,basq1248,GB022,0,GB022-0,,"g_HualdeUrbana_Basque[119, 122]","Hualde (2003:119, 122)",JG;JLA;RHA
+GB023-basq1248,basq1248,GB023,1,GB023-1,,"g_HualdeUrbana_Basque[119, 122]","Hualde (2003:119, 122)",JG;JLA;RHA
+GB024-basq1248,basq1248,GB024,1,GB024-1,,"g_HualdeUrbana_Basque[113, 118]","Hualde (2003:113, 118)",JG;JLA;RHA
+GB028-basq1248,basq1248,GB028,0,GB028-0,,g_HualdeUrbana_Basque[150-160],Hualde (2003:150-160),JG;JLA;RHA
+GB030-basq1248,basq1248,GB030,0,GB030-0,,g_HualdeUrbana_Basque[150-160],Hualde (2003:150-160),JG;JLA;RHA
+GB036-basq1248,basq1248,GB036,0,GB036-0,,"g_HualdeUrbana_Basque[123, 178]","Hualde (2003:123, 178)",JG;JLA;RHA
+GB037-basq1248,basq1248,GB037,0,GB037-0,,"g_HualdeUrbana_Basque[123, 178]","Hualde (2003:123, 178)",JG;JLA;RHA
+GB044-basq1248,basq1248,GB044,0,GB044-0,,g_HualdeUrbana_Basque[114],Hualde (2003:114),JG;JLA;RHA
+GB057-basq1248,basq1248,GB057,0,GB057-0,,g_HualdeUrbana_Basque[113],Hualde (2003:113),JG;JLA;RHA
+GB059-basq1248,basq1248,GB059,1,GB059-1,,g_HualdeUrbana_Basque[415],Hualde (2003:415),JG;JLA;RHA
+GB065-basq1248,basq1248,GB065,1,GB065-1,,g_HualdeUrbana_Basque[416-417],Hualde (2003:416-417),JG;JLA;RHA
+GB074-basq1248,basq1248,GB074,0,GB074-0,,g_HualdeUrbana_Basque,Hualde (2003: i-943),JG;JLA;RHA
+GB075-basq1248,basq1248,GB075,1,GB075-1,,g_HualdeUrbana_Basque[171],Hualde (2003:171),JG;JLA;RHA
+GB083-basq1248,basq1248,GB083,0,GB083-0,,g_HualdeUrbana_Basque[363],Hualde (2003:363),JG;JLA;RHA
+GB107-basq1248,basq1248,GB107,0,GB107-0,,g_HualdeUrbana_Basque[518],Hualde (2003:518),JG;JLA;RHA
+GB130-basq1248,basq1248,GB130,1,GB130-1,,g_HualdeUrbana_Basque[449],Hualde (2003:449),JG;JLA;RHA
+GB131-basq1248,basq1248,GB131,0,GB131-0,,"g_HualdeUrbana_Basque[448, 454]","Hualde (2003:448, 454)",JG;JLA;RHA
+GB133-basq1248,basq1248,GB133,1,GB133-1,,"g_HualdeUrbana_Basque[448, 454]","Hualde (2003:448, 454)",JG;JLA;RHA
+GB147-basq1248,basq1248,GB147,0,GB147-0,,g_HualdeUrbana_Basque,Hualde (2003: i-943),JG;JLA;RHA
+GB333-basq1248,basq1248,GB333,1,GB333-1,,g_HualdeUrbana_Basque[126],Hualde (2003:126),JG;JLA;RHA
+GB335-basq1248,basq1248,GB335,1,GB335-1,,g_HualdeUrbana_Basque[126],Hualde (2003:126),JG;JLA;RHA
+GB415-basq1248,basq1248,GB415,0,GB415-0,,g_HualdeUrbana_Basque[150-160],Hualde (2003:150-160),JG;JLA;RHA
+GB020-finn1318,finn1318,GB020,0,GB020-0,,,"Mervi de Heer, p.c.",RK
+GB021-finn1318,finn1318,GB021,0,GB021-0,,,"Mervi de Heer, p.c.",RK
+GB022-finn1318,finn1318,GB022,0,GB022-0,,,"Mervi de Heer, p.c.",RK
+GB023-finn1318,finn1318,GB023,0,GB023-0,,,"Mervi de Heer, p.c.",RK
+GB024-finn1318,finn1318,GB024,1,GB024-1,,,"Mervi de Heer, p.c.",RK
+GB028-finn1318,finn1318,GB028,0,GB028-0,,,"Mervi de Heer, p.c.",RK
+GB030-finn1318,finn1318,GB030,0,GB030-0,,,"Mervi de Heer, p.c.",RK
+GB036-finn1318,finn1318,GB036,0,GB036-0,,,"Mervi de Heer, p.c.",RK
+GB037-finn1318,finn1318,GB037,0,GB037-0,,,"Mervi de Heer, p.c.",RK
+GB044-finn1318,finn1318,GB044,1,GB044-1,,,"Mervi de Heer, p.c.",RK
+GB057-finn1318,finn1318,GB057,0,GB057-0,,,"Mervi de Heer, p.c.",RK
+GB059-finn1318,finn1318,GB059,0,GB059-0,,,"Mervi de Heer, p.c.",RK
+GB065-finn1318,finn1318,GB065,1,GB065-1,,,"Mervi de Heer, p.c.",RK
+GB074-finn1318,finn1318,GB074,1,GB074-1,,,"Mervi de Heer, p.c.",RK
+GB075-finn1318,finn1318,GB075,1,GB075-1,,,"Mervi de Heer, p.c.",RK
+GB083-finn1318,finn1318,GB083,1,GB083-1,,,"Mervi de Heer, p.c.",RK
+GB107-finn1318,finn1318,GB107,0,GB107-0,,,"Mervi de Heer, p.c.",RK
+GB130-finn1318,finn1318,GB130,1,GB130-1,,,"Mervi de Heer, p.c.",RK
+GB131-finn1318,finn1318,GB131,0,GB131-0,,,"Mervi de Heer, p.c.",RK
+GB133-finn1318,finn1318,GB133,0,GB133-0,,,"Mervi de Heer, p.c.",RK
+GB147-finn1318,finn1318,GB147,1,GB147-1,,,"Mervi de Heer, p.c.",RK
+GB333-finn1318,finn1318,GB333,1,GB333-1,,,"Mervi de Heer, p.c.",RK
+GB335-finn1318,finn1318,GB335,0,GB335-0,,,"Mervi de Heer, p.c.",RK
+GB415-finn1318,finn1318,GB415,1,GB415-1,,,"Mervi de Heer, p.c.",RK
+GB020-hind1269,hind1269,GB020,0,GB020-0,,g_Koul_Hindi,Koul 2009: in passim,MM
+GB021-hind1269,hind1269,GB021,0,GB021-0,,g_Koul_Hindi,Koul 2009: in passim,MM
+GB022-hind1269,hind1269,GB022,0,GB022-0,,g_Koul_Hindi,Koul 2009: in passim,MM
+GB023-hind1269,hind1269,GB023,0,GB023-0,,g_Koul_Hindi,Koul 2009: in passim,MM
+GB024-hind1269,hind1269,GB024,1,GB024-1,,g_Koul_Hindi[83],Koul 2009: 83,MM
+GB028-hind1269,hind1269,GB028,0,GB028-0,,g_Koul_Hindi[75-76],Koul 2009: 75-76,MM
+GB030-hind1269,hind1269,GB030,0,GB030-0,,g_Koul_Hindi[75-76],Koul 2009: 75-76,MM
+GB036-hind1269,hind1269,GB036,0,GB036-0,,g_Koul_Hindi[77],Koul 2009: 77,MM
+GB037-hind1269,hind1269,GB037,0,GB037-0,,g_Koul_Hindi[77],Koul 2009: 77,MM
+GB044-hind1269,hind1269,GB044,1,GB044-1,,g_Koul_Hindi[35],Koul 2009: 35,MM
+GB057-hind1269,hind1269,GB057,0,GB057-0,,g_Gatzlaff_Hindi;g_Koul_Hindi;g_McGregor_Hindi,Gatzlaff-Hälsig 1978: in passim; Koul 2009: in passim; McGregor 1995: in passim,MM
+GB059-hind1269,hind1269,GB059,1,GB059-1,,g_Kachru_Hindi[104],Kachru 2006: 104,MM
+GB065-hind1269,hind1269,GB065,1,GB065-1,,g_Koul_Hindi[55],Koul 2009: 55,MM
+GB074-hind1269,hind1269,GB074,0,GB074-0,,g_Gatzlaff_Hindi[127],Gatzlaff-Hälsig 1978: 127,MM
+GB075-hind1269,hind1269,GB075,1,GB075-1,,g_Koul_Hindi[37],Koul 2009: 37,MM
+GB083-hind1269,hind1269,GB083,1,GB083-1,,g_Koul_Hindi[94-95],Koul 2009: 94-95,MM
+GB107-hind1269,hind1269,GB107,0,GB107-0,,g_Koul_Hindi[216],Koul 2009: 216ff.,MM
+GB130-hind1269,hind1269,GB130,1,GB130-1,,g_Gatzlaff_Hindi[165],Gatzlaff-Hälsig 1978: 165,MM
+GB131-hind1269,hind1269,GB131,0,GB131-0,,g_Gatzlaff_Hindi[166],Gatzlaff-Hälsig 1978: 166,MM
+GB133-hind1269,hind1269,GB133,1,GB133-1,,g_Gatzlaff_Hindi[166],Gatzlaff-Hälsig 1978: 166,MM
+GB147-hind1269,hind1269,GB147,0,GB147-0,,g_Gatzlaff_Hindi;g_Koul_Hindi;g_McGregor_Hindi,Gatzlaff-Hälsig 1978: in passim; Koul 2009: in passim; McGregor 1995: in passim,MM
+GB333-hind1269,hind1269,GB333,0,GB333-0,,g_Gatzlaff_Hindi[64];g_Koul_Hindi[89];g_McGregor_Hindi[67],Gatzlaff-Hälsig 1978: 64ff; Koul 2009: 89ff.; McGregor 1995: 67ff.,MM
+GB335-hind1269,hind1269,GB335,0,GB335-0,,g_Gatzlaff_Hindi[64];g_Koul_Hindi[89];g_McGregor_Hindi[67],Gatzlaff-Hälsig 1978: 64ff; Koul 2009: 89ff.; McGregor 1995: 67ff.,MM
+GB415-hind1269,hind1269,GB415,1,GB415-1,,g_Koul_Hindi[75-76],Koul 2009: 75-76,MM
+GB020-mand1415,mand1415,GB020,0,GB020-0,,50906[283];g_Wiedenhof_Mandarin[127-128],Huang and Li and Li (2009:283); Wiedenhof (2015:127-128),JG;MY
+GB021-mand1415,mand1415,GB021,0,GB021-0,,50906[283];g_Wiedenhof_Mandarin[127-128],Huang and Li and Li (2009:283); Wiedenhof (2015:127-128),JG;MY
+GB022-mand1415,mand1415,GB022,0,GB022-0,,50906[283];g_Wiedenhof_Mandarin[127-128],Huang and Li and Li (2009:283); Wiedenhof (2015:127-128),JG;MY
+GB023-mand1415,mand1415,GB023,0,GB023-0,,50906[283];g_Wiedenhof_Mandarin[127-128],Huang and Li and Li (2009:283); Wiedenhof (2015:127-128),JG;MY
+GB024-mand1415,mand1415,GB024,1,GB024-1,,g_HuangShi_Chinese[200-201];g_Wiedenhof_Mandarin[253-255],Huang & Shi (2016:200-201); Wiedenhof (2015:253-255),JG;MY
+GB028-mand1415,mand1415,GB028,1,GB028-1,,g_HuangShi_Chinese[228-230];g_Wiedenhof_Mandarin[101-102],Huang & Shi (2016:228-230); Wiedenhof (2015:101-102),JG;MY
+GB030-mand1415,mand1415,GB030,0,GB030-0,,g_HuangShi_Chinese[228-230];g_Wiedenhof_Mandarin[107],Huang & Shi (2016:228-230); Wiedenhof (2015:107),JG;MY
+GB036-mand1415,mand1415,GB036,0,GB036-0,,g_HuangShi_Chinese[207-208];g_Wiedenhof_Mandarin[106-118],Huang & Shi (2016:207-208); Wiedenhof (2015:106-118),JG;MY
+GB037-mand1415,mand1415,GB037,0,GB037-0,,g_HuangShi_Chinese[207-208];g_Wiedenhof_Mandarin[106-118],Huang & Shi (2016:207-208); Wiedenhof (2015:106-118),JG;MY
+GB044-mand1415,mand1415,GB044,0,GB044-0,,50906[306-317],Huang and Li and Li (2009:306-317),JG;MY
+GB057-mand1415,mand1415,GB057,1,GB057-1,,g_Wiedenhof_Mandarin[274-278],Wiedenhof (2015:274-278),JG;MY
+GB059-mand1415,mand1415,GB059,0,GB059-0,,"g_HuangShi_Chinese[237-238, 232];g_Wiedenhof_Mandarin[74-86]","Wiedenhof (2015:74-86), Huang & Shi (2016:237-238, 232)",JG;MY
+GB065-mand1415,mand1415,GB065,1,GB065-1,,g_Wiedenhof_Mandarin[74-75],Wiedenhof (2015:74-75),JG;MY
+GB074-mand1415,mand1415,GB074,1,GB074-1,,"g_HuangShi_Chinese[44-45, 354-358]","Huang & Shi (2016:44-45, 354-358)",JG;MY
+GB075-mand1415,mand1415,GB075,0,GB075-0,,"g_HuangShi_Chinese[44-45, 354-358]","Huang & Shi (2016:44-45, 354-358)",JG;MY
+GB083-mand1415,mand1415,GB083,0,GB083-0,,g_HuangShi_Chinese[81],Huang & Shi (2016:81),JG;MY
+GB107-mand1415,mand1415,GB107,0,GB107-0,,g_Wiedenhof_Mandarin[201-202],Wiedenhof (2015:201-202),JG;MY
+GB130-mand1415,mand1415,GB130,1,GB130-1,,50906[58-60];g_HuangShi_Chinese[199],Huang & Shi (2016:199); Huang and Li and Li (2009:58-60),JG;MY
+GB131-mand1415,mand1415,GB131,0,GB131-0,,50906[58-60];g_HuangShi_Chinese[199],Huang & Shi (2016:199); Huang and Li and Li (2009:58-60);,JG;MY
+GB133-mand1415,mand1415,GB133,0,GB133-0,,50906[58-60];g_HuangShi_Chinese[199],Huang & Shi (2016:199); Huang and Li and Li (2009:58-60);,JG;MY
+GB147-mand1415,mand1415,GB147,0,GB147-0,,g_HuangShi_Chinese[467-469],Huang & Shi (2016:467-469),JG;MY
+GB333-mand1415,mand1415,GB333,1,GB333-1,,"g_Wiedenhof_Mandarin[251-252, 260-261]","Wiedenhof (2015:251-252, 260-261)",JG;MY
+GB335-mand1415,mand1415,GB335,0,GB335-0,,g_Wiedenhof_Mandarin[250-266],Wiedenhof (2015:250-266),JG;MY
+GB415-mand1415,mand1415,GB415,1,GB415-1,,g_Wiedenhof_Mandarin[107],Wiedenhof (2015:107),JG;MY
+GB020-nucl1301,nucl1301,GB020,0,GB020-0,,"g_Kornfilt_Turskish[106, 273]","Kornfilt (1997:106, 273)",NH
+GB021-nucl1301,nucl1301,GB021,0,GB021-0,,"g_Kornfilt_Turskish[106, 275]","Kornfilt (1997:106, 275)",NH
+GB022-nucl1301,nucl1301,GB022,1,GB022-1,,"g_Kornfilt_Turskish[106, 273]","Kornfilt (1997:106, 273)",NH
+GB023-nucl1301,nucl1301,GB023,0,GB023-0,,g_Kornfilt_Turskish[106],Kornfilt (1997:106),NH
+GB024-nucl1301,nucl1301,GB024,1,GB024-1,,"g_Kornfilt_Turskish[106, 429]","Kornfilt (1997:106, 429)",NH
+GB028-nucl1301,nucl1301,GB028,0,GB028-0,,g_Kornfilt_Turskish[186],Kornfilt (1997:186),NH
+GB030-nucl1301,nucl1301,GB030,0,GB030-0,,"g_Kornfilt_Turskish[281, 291]","Kornfilt (1997:281, 291)",NH
+GB036-nucl1301,nucl1301,GB036,0,GB036-0,,g_Kornfilt_Turskish[106],Kornfilt (1997:106),NH
+GB037-nucl1301,nucl1301,GB037,0,GB037-0,,g_Kornfilt_Turskish[106],Kornfilt (1997:106),NH
+GB044-nucl1301,nucl1301,GB044,1,GB044-1,,g_Kornfilt_Turskish[265-266],Kornfilt (1997:265-266),NH
+GB057-nucl1301,nucl1301,GB057,0,GB057-0,,g_Kornfilt_Turskish[430],Kornfilt (1997:430),NH
+GB059-nucl1301,nucl1301,GB059,0,GB059-0,,g_Kornfilt_Turskish[185-186],Kornfilt (1997:185-186),NH
+GB065-nucl1301,nucl1301,GB065,1,GB065-1,,g_Kornfilt_Turskish[185],Kornfilt (1997:185),NH
+GB074-nucl1301,nucl1301,GB074,0,GB074-0,,g_Kornfilt_Turskish[210],Kornfilt (1997:210),NH
+GB075-nucl1301,nucl1301,GB075,1,GB075-1,,g_Kornfilt_Turskish[210],Kornfilt (1997:210),NH
+GB083-nucl1301,nucl1301,GB083,1,GB083-1,,g_Kornfilt_Turskish[338],Kornfilt (1997:338),NH
+GB107-nucl1301,nucl1301,GB107,1,GB107-1,,g_Kornfilt_Turskish[123],Kornfilt (1997:123),NH
+GB130-nucl1301,nucl1301,GB130,1,GB130-1,,"g_Kornfilt_Turskish[46, 82]","Kornfilt (1997:46, 82)",NH
+GB131-nucl1301,nucl1301,GB131,0,GB131-0,,g_Kornfilt_Turskish[91],Kornfilt (1997:91),NH
+GB133-nucl1301,nucl1301,GB133,1,GB133-1,,g_Kornfilt_Turskish[91],Kornfilt (1997:91),NH
+GB147-nucl1301,nucl1301,GB147,1,GB147-1,,g_Kornfilt_Turskish[323],Kornfilt (1997:323),NH
+GB333-nucl1301,nucl1301,GB333,1,GB333-1,,g_Kornfilt_Turskish[428],Kornfilt (1997:428),NH
+GB335-nucl1301,nucl1301,GB335,0,GB335-0,,g_Kornfilt_Turskish[428],Kornfilt (1997:428),NH
+GB415-nucl1301,nucl1301,GB415,0,GB415-0,,g_Kornfilt_Turskish[281],Kornfilt (1997:281),NH
+GB020-nucl1643,nucl1643,GB020,0,GB020-0,,g_Hinds_Japanese[234],Hinds (1986:234),NH
+GB021-nucl1643,nucl1643,GB021,0,GB021-0,,g_Hinds_Japanese[236],Hinds (1986:236),NH
+GB022-nucl1643,nucl1643,GB022,0,GB022-0,,g_Hinds_Japanese[234-236],Hinds (1986:234-236),NH
+GB023-nucl1643,nucl1643,GB023,0,GB023-0,,g_Hinds_Japanese[234-236],Hinds (1986:234-236),NH
+GB024-nucl1643,nucl1643,GB024,1,GB024-1,,g_Hinds_Japanese[228],Hinds (1986:228),NH
+GB028-nucl1643,nucl1643,GB028,0,GB028-0,,g_Hinds_Japanese[250],Robbeets (2017:611); Hinds (1986:250),NH
+GB030-nucl1643,nucl1643,GB030,1,GB030-1,,"g_Hinds_Japanese[239, 257]","Hinds (1986:239, 257)",NH
+GB036-nucl1643,nucl1643,GB036,0,GB036-0,,g_Hinds_Japanese[232-233],Hinds (1986:232-233),NH
+GB037-nucl1643,nucl1643,GB037,0,GB037-0,,g_Hinds_Japanese[232-233],Hinds (1986:232-233),NH
+GB044-nucl1643,nucl1643,GB044,0,GB044-0,,g_Hinds_Japanese[222-223];g_Kaiser_Japanese[9-13],Kaiser (2013:9-13); Hinds (1986:222-223),NH
+GB057-nucl1643,nucl1643,GB057,1,GB057-1,,g_Hinds_Japanese[229-231],Hinds (1986:229-231),NH
+GB059-nucl1643,nucl1643,GB059,0,GB059-0,,"g_Hinds_Japanese[138-139, 203]","Hinds (1986:138-139, 203)",NH
+GB065-nucl1643,nucl1643,GB065,1,GB065-1,,"g_Hinds_Japanese[138-139, 203]","Hinds (1986:138-139, 203)",NH
+GB074-nucl1643,nucl1643,GB074,0,GB074-0,,"g_Hinds_Japanese[187, 210-216, 351-354]","Hinds (1986:187, 210-216, 351-354)",NH
+GB075-nucl1643,nucl1643,GB075,1,GB075-1,,"g_Hinds_Japanese[187, 210-216, 351-354]","Hinds (1986:187, 210-216, 351-354)",NH
+GB083-nucl1643,nucl1643,GB083,1,GB083-1,,g_Kaiser_Japanese[188],Kaiser (2013:188);,NH
+GB107-nucl1643,nucl1643,GB107,1,GB107-1,,g_Hinds_Japanese[97-99],Hinds (1986:97-99),NH
+GB130-nucl1643,nucl1643,GB130,1,GB130-1,,g_Hinds_Japanese[192],Hinds (1986:192),NH
+GB131-nucl1643,nucl1643,GB131,0,GB131-0,,g_Hinds_Japanese[192-193],Hinds (1986:192-193),NH
+GB133-nucl1643,nucl1643,GB133,1,GB133-1,,g_Hinds_Japanese[192-193],Hinds (1986:192-193); Ishizuka (2012:3),NH
+GB147-nucl1643,nucl1643,GB147,1,GB147-1,,g_Hinds_Japanese[273-280],Hinds (1986:273-280),NH
+GB333-nucl1643,nucl1643,GB333,1,GB333-1,,g_Hinds_Japanese[354],Hinds (1986:354),NH
+GB335-nucl1643,nucl1643,GB335,0,GB335-0,,g_Hinds_Japanese[354],Hinds (1986:354),NH
+GB415-nucl1643,nucl1643,GB415,1,GB415-1,,"g_Hinds_Japanese[239, 257]","Hinds (1986:239, 257)",NH
+GB020-stan1290,stan1290,GB020,1,GB020-1,,g_Batchelor_French[101],Batchelor (2011:101),BHR
+GB021-stan1290,stan1290,GB021,1,GB021-1,,g_Batchelor_French[110],Batchelor (2011:110),BHR
+GB022-stan1290,stan1290,GB022,1,GB022-1,,"g_Batchelor_French[101, 110]","Batchelor (2011:101, 110)",BHR
+GB023-stan1290,stan1290,GB023,0,GB023-0,,"g_Batchelor_French[101, 110]","Batchelor (2011:101, 110)",BHR
+GB024-stan1290,stan1290,GB024,1,GB024-1,,g_Batchelor_French[644],Batchelor (2011:644),BHR
+GB028-stan1290,stan1290,GB028,0,GB028-0,,g_Batchelor_French[435],Batchelor (2011:435),BHR
+GB030-stan1290,stan1290,GB030,1,GB030-1,,g_Batchelor_French[435],Batchelor (2011:435),BHR
+GB036-stan1290,stan1290,GB036,0,GB036-0,,g_Batchelor_French[609],Batchelor (2011:609),BHR
+GB037-stan1290,stan1290,GB037,0,GB037-0,,g_Batchelor_French[609],Batchelor (2011:609),BHR
+GB044-stan1290,stan1290,GB044,1,GB044-1,,g_Batchelor_French[156],Batchelor (2011:156),BHR
+GB057-stan1290,stan1290,GB057,0,GB057-0,,g_Batchelor_French[644],Batchelor (2011:644),BHR
+GB059-stan1290,stan1290,GB059,0,GB059-0,,g_Rowlett_French[56],Rowlett (2007:56),BHR
+GB065-stan1290,stan1290,GB065,2,GB065-2,,g_Rowlett_French[56],Rowlett (2007:56),BHR
+GB074-stan1290,stan1290,GB074,1,GB074-1,,g_Batchelor_French[557],Batchelor (2011:557),BHR
+GB075-stan1290,stan1290,GB075,0,GB075-0,,g_Batchelor_French[557],Batchelor (2011:557),BHR
+GB083-stan1290,stan1290,GB083,1,GB083-1,,g_Batchelor_French[177],Batchelor (2011:177),BHR
+GB107-stan1290,stan1290,GB107,1,GB107-1,,g_Batchelor_French[635];g_Rowlett_French[138],Rowlett (2007:138); Batchelor (2011:635),BHR
+GB130-stan1290,stan1290,GB130,1,GB130-1,,g_Rowlett_French[4],Rowlett (2007:4),BHR
+GB131-stan1290,stan1290,GB131,0,GB131-0,,g_Rowlett_French[4],Rowlett (2007:4),BHR
+GB133-stan1290,stan1290,GB133,0,GB133-0,,g_Rowlett_French[4],Rowlett (2007:4),BHR
+GB147-stan1290,stan1290,GB147,1,GB147-1,,g_Batchelor_French[325],Batchelor (2011:325),BHR
+GB333-stan1290,stan1290,GB333,1,GB333-1,,g_Batchelor_French[644],Batchelor (2011:644),BHR
+GB335-stan1290,stan1290,GB335,1,GB335-1,,g_Batchelor_French[644],Batchelor (2011:644),BHR
+GB415-stan1290,stan1290,GB415,1,GB415-1,,g_Batchelor_French[435],Batchelor (2011:435),BHR
+GB020-stan1293,stan1293,GB020,1,GB020-1,,g_HuddlestonPullum_English[368],Huddleston & Pullum (2002:368),IC;JG;JLA
+GB021-stan1293,stan1293,GB021,1,GB021-1,,g_HuddlestonPullum_English[371],Huddleston & Pullum (2002:371),IC;JG;JLA
+GB022-stan1293,stan1293,GB022,1,GB022-1,,g_HuddlestonPullum_English[368],Huddleston & Pullum (2002:368),IC;JG;JLA
+GB023-stan1293,stan1293,GB023,0,GB023-0,,g_HuddlestonPullum_English[368-371],Huddleston & Pullum (2002:368-371),IC;JG;JLA
+GB024-stan1293,stan1293,GB024,1,GB024-1,,"g_HuddlestonPullum_English[363, 385-387]","Huddleston & Pullum (2002:363, 385-387)",IC;JG;JLA
+GB028-stan1293,stan1293,GB028,0,GB028-0,,"g_HuddlestonPullum_English[426, 1467]","Huddleston & Pullum (2002:426, 1467)",IC;JG;JLA
+GB030-stan1293,stan1293,GB030,1,GB030-1,,g_HuddlestonPullum_English[426],Huddleston & Pullum (2002:426),IC;JG;JLA
+GB036-stan1293,stan1293,GB036,0,GB036-0,,"g_HuddlestonPullum_English[373, 1504-1506]","Huddleston & Pullum (2002:373, 1504-1506)",IC;JG;JLA
+GB037-stan1293,stan1293,GB037,0,GB037-0,,"g_HuddlestonPullum_English[373, 1504-1506]","Huddleston & Pullum (2002:373, 1504-1506)",IC;JG;JLA
+GB044-stan1293,stan1293,GB044,1,GB044-1,,"g_HuddlestonPullum_English[340, 1585]","Huddleston & Pullum (2002:340, 1585)",IC;JG;JLA
+GB057-stan1293,stan1293,GB057,0,GB057-0,,g_HuddlestonPullum_English[385-387],Huddleston & Pullum (2002:385-387),IC;JG;JLA
+GB059-stan1293,stan1293,GB059,0,GB059-0,,g_HuddlestonPullum_English[470-478],Huddleston & Pullum (2002:470-478),IC;JG;JLA
+GB065-stan1293,stan1293,GB065,1,GB065-1,,"g_HuddlestonPullum_English[442, 470-478]","Huddleston & Pullum (2002:442, 470-478)",IC;JG;JLA
+GB074-stan1293,stan1293,GB074,1,GB074-1,,"g_HuddlestonPullum_English[598, 602-603]","Huddleston & Pullum (2002:598, 602-603)",IC;JG;JLA
+GB075-stan1293,stan1293,GB075,0,GB075-0,,"g_HuddlestonPullum_English[602,603]","Huddleston & Pullum (2002:602,603)",IC;JG;JLA
+GB083-stan1293,stan1293,GB083,1,GB083-1,,"g_HuddlestonPullum_English[28, 31, 137-139, 1596]","Huddleston & Pullum (2002:28, 31, 137-139, 1596)",IC;JG;JLA
+GB107-stan1293,stan1293,GB107,1,GB107-1,,g_HuddlestonPullum_English[799-801],Huddleston & Pullum (2002:799-801),IC;JG;JLA
+GB130-stan1293,stan1293,GB130,1,GB130-1,,"g_HuddlestonPullum_English[53, 216]","Huddleston & Pullum (2002:53, 216)",IC;JG;JLA
+GB131-stan1293,stan1293,GB131,0,GB131-0,,"g_HuddlestonPullum_English[53, 216]","Huddleston & Pullum (2002:53, 216)",IC;JG;JLA
+GB133-stan1293,stan1293,GB133,0,GB133-0,,"g_HuddlestonPullum_English[53, 216]","Huddleston & Pullum (2002:53, 216)",IC;JG;JLA
+GB147-stan1293,stan1293,GB147,0,GB147-0,,"g_HuddlestonPullum_English[67-68, 77, 103-105]","Huddleston & Pullum (2002:67-68, 77, 103-105)",IC;JG;JLA
+GB333-stan1293,stan1293,GB333,1,GB333-1,,g_HuddlestonPullum_English[1716],Huddleston & Pullum (2002:1716),IC;JG;JLA
+GB335-stan1293,stan1293,GB335,0,GB335-0,,g_HuddlestonPullum_English[1715-1716],Huddleston & Pullum (2002:1715-1716),IC;JG;JLA
+GB415-stan1293,stan1293,GB415,0,GB415-0,,"g_HuddlestonPullum_English[426, 1465]","Huddleston & Pullum (2002:426, 1465)",IC;JG;JLA
+GB020-swah1253,swah1253,GB020,0,GB020-0,,g_Ashton_Swhaili_1977[15],Ashton (1947: 15),AH
+GB021-swah1253,swah1253,GB021,0,GB021-0,,g_Ashton_Swhaili_1977[15],Ashton (1947: 15),AH
+GB022-swah1253,swah1253,GB022,0,GB022-0,,g_Ashton_Swhaili_1977[15],Ashton (1947: 15),AH
+GB023-swah1253,swah1253,GB023,0,GB023-0,,g_Ashton_Swhaili_1977[15],Ashton (1947: 15),AH
+GB024-swah1253,swah1253,GB024,2,GB024-2,,g_Ashton_Swhaili_1977[50-51],Ashton (1947: 50-51),AH
+GB028-swah1253,swah1253,GB028,0,GB028-0,,g_Ashton_Swhaili_1977[42],Ashton (1947: 42),AH
+GB030-swah1253,swah1253,GB030,0,GB030-0,,g_Ashton_Swhaili_1977[42],Ashton (1947: 42),AH
+GB036-swah1253,swah1253,GB036,0,GB036-0,,g_Ashton_Swhaili_1977[327],Ashton (1947: 327),AH
+GB037-swah1253,swah1253,GB037,?,,,g_Ashton_Swhaili_1977[1-394],Ashton (1947: 1-394),AH
+GB044-swah1253,swah1253,GB044,1,GB044-1,,g_Ashton_Swhaili_1977[12],Ashton (1947: 12),AH
+GB057-swah1253,swah1253,GB057,0,GB057-0,,g_Ashton_Swhaili_1977[1-394],Ashton (1947: 1-394),AH
+GB059-swah1253,swah1253,GB059,0,GB059-0,,"g_Ashton_Swhaili_1977[55, 89-90]","Ashton (1947: 55, 89-90)",AH
+GB065-swah1253,swah1253,GB065,2,GB065-2,,g_Ashton_Swhaili_1977[55-56],Ashton (1947: 55-56),AH
+GB074-swah1253,swah1253,GB074,1,GB074-1,,g_Ashton_Swhaili_1977[195-197],Ashton (1947: 195-197),AH
+GB075-swah1253,swah1253,GB075,0,GB075-0,,g_Ashton_Swhaili_1977[195-197],Ashton (1947: 195-197),AH
+GB083-swah1253,swah1253,GB083,1,GB083-1,,g_Ashton_Swhaili_1977[35-41],Ashton (1947: 35-41),AH
+GB107-swah1253,swah1253,GB107,1,GB107-1,,g_Ashton_Swhaili_1977[70-81],Ashton (1947: 70-81),AH
+GB130-swah1253,swah1253,GB130,1,GB130-1,,g_Ashton_Swhaili_1977[17],Ashton (1947: 17),AH
+GB131-swah1253,swah1253,GB131,0,GB131-0,,g_Ashton_Swhaili_1977[1-394],Ashton (1947: 1-394),AH
+GB133-swah1253,swah1253,GB133,0,GB133-0,,g_Ashton_Swhaili_1977[1-394],Ashton (1947: 1-394),AH
+GB147-swah1253,swah1253,GB147,1,GB147-1,,g_Ashton_Swhaili_1977[222],Ashton (1947: 222),AH
+GB333-swah1253,swah1253,GB333,1,GB333-1,,g_Ashton_Swhaili_1977[50],Ashton (1947: 50),AH
+GB335-swah1253,swah1253,GB335,0,GB335-0,,g_Ashton_Swhaili_1977[50],Ashton (1947: 50),AH
+GB415-swah1253,swah1253,GB415,0,GB415-0,,g_Ashton_Swhaili_1977[1-394],Ashton (1947: 1-394),AH
+GB020-tami1289,tami1289,GB020,0,GB020-0,,g_Lehmann_Tamil[1-378],Lehmann 1993:1-378,TWE
+GB021-tami1289,tami1289,GB021,0,GB021-0,,g_Lehmann_Tamil[112],Lehmann 1993:112,TWE
+GB022-tami1289,tami1289,GB022,0,GB022-0,,g_Lehmann_Tamil[1-378],Lehmann 1993:1-378,TWE
+GB023-tami1289,tami1289,GB023,0,GB023-0,,g_Lehmann_Tamil[1-378],Lehmann 1993:1-378,TWE
+GB024-tami1289,tami1289,GB024,1,GB024-1,,g_Lehmann_Tamil[111-113],Lehmann 1993:111-113,TWE
+GB028-tami1289,tami1289,GB028,1,GB028-1,,"g_Lehmann_Tamil[60, 97-100]","Lehmann 1993:60, 97-100",TWE
+GB030-tami1289,tami1289,GB030,1,GB030-1,,"g_Lehmann_Tamil[98, 100-101]","Lehmann 1993:98, 100-101",TWE
+GB036-tami1289,tami1289,GB036,0,GB036-0,,g_Lehmann_Tamil[104-105],Lehmann 1993:104-105,TWE
+GB037-tami1289,tami1289,GB037,0,GB037-0,,g_Lehmann_Tamil[104-105],Lehmann 1993:104-105,TWE
+GB044-tami1289,tami1289,GB044,1,GB044-1,,g_Lehmann_Tamil[19],Lehmann 1993:19,TWE
+GB057-tami1289,tami1289,GB057,0,GB057-0,,g_Lehmann_Tamil[1-378],Lehmann 1993:1-378,TWE
+GB059-tami1289,tami1289,GB059,0,GB059-0,,g_Lehmann_Tamil[42-46],Lehmann 1993:42-46,TWE
+GB065-tami1289,tami1289,GB065,1,GB065-1,,g_Lehmann_Tamil[42-46],Lehmann 1993:42-46,TWE
+GB074-tami1289,tami1289,GB074,0,GB074-0,,g_Lehmann_Tamil[1-378],Lehmann 1993:1-378,TWE
+GB075-tami1289,tami1289,GB075,1,GB075-1,,g_Lehmann_Tamil[117-131],Lehmann 1993:117-131,TWE
+GB083-tami1289,tami1289,GB083,1,GB083-1,,"g_Lehmann_Tamil[48, 58-60]","Lehmann 1993:48, 58-60",TWE
+GB107-tami1289,tami1289,GB107,1,GB107-1,,g_Lehmann_Tamil[228-229],Lehmann 1993:228-229,TWE
+GB130-tami1289,tami1289,GB130,1,GB130-1,,g_Lehmann_Tamil[180],Lehmann 1993:180,TWE
+GB131-tami1289,tami1289,GB131,0,GB131-0,,g_Lehmann_Tamil[176-180],Lehmann 1993:176-180,TWE
+GB133-tami1289,tami1289,GB133,1,GB133-1,,g_Lehmann_Tamil[176-180],Lehmann 1993:176-180,TWE
+GB147-tami1289,tami1289,GB147,0,GB147-0,,"g_Lehmann_Tamil[193-194, 218-219]","Lehmann 1993:193-194, 218-219",TWE
+GB333-tami1289,tami1289,GB333,1,GB333-1,,g_Schiffman_Tamil[132-133],Schiffman 1999:132-133,TWE
+GB335-tami1289,tami1289,GB335,0,GB335-0,,g_Schiffman_Tamil[132-133],Schiffman 1999:132-133,TWE
+GB415-tami1289,tami1289,GB415,1,GB415-1,,"g_Lehmann_Tamil[98, 101]","Lehmann 1993:98, 101",TWE

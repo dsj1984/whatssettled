@@ -1,4 +1,4 @@
-import type { Tier } from '@whatssettled/core';
+import { type StatementTopicInput, statementTopic, type Tier } from '@whatssettled/core';
 import type { FactsInput } from './facts.ts';
 import { decodeEntities, htmlToText } from './html.ts';
 
@@ -92,6 +92,8 @@ export interface ListedQuestion {
   readonly label: string;
   /** The question in our own words, or null when the title says enough. */
   readonly question: string | null;
+  /** What the source writes about it, copied. It takes the place of a question. */
+  readonly quote?: { readonly text: string; readonly license: string } | undefined;
   readonly subfield: string;
   readonly tier: Tier;
   readonly value:
@@ -105,6 +107,7 @@ export interface ListedQuestion {
     | 'awarded'
     | 'confirmed'
     | 'mixed'
+    | 'partly_settled'
     | 'not_replicated'
     | 'refuted'
     | 'candidate'
@@ -128,6 +131,8 @@ export interface ListedQuestion {
     readonly value: string;
     readonly url?: string;
   }[];
+  /** The entries, for a page about a whole topic. */
+  readonly topic?: StatementTopicInput;
 }
 
 /** One question that a list calls settled or open, on a page of its own. */
@@ -155,14 +160,15 @@ export function listedFacts(question: ListedQuestion): FactsInput {
         label,
         kind: 'natural',
         language: 'en',
-        body: question.question,
+        body: question.quote?.text ?? question.question,
         identity_text: key,
         lean_name: null,
         context_json: {
           ...(question.question ? { our_words: true } : {}),
           ...(facts.length > 0 ? { facts } : {}),
+          ...(question.topic ? { topic: statementTopic.parse(question.topic) } : {}),
         },
-        license_spdx: null,
+        license_spdx: question.quote?.license ?? null,
       },
     ],
     positions: [

@@ -4,6 +4,7 @@ import { statementToHtml } from '../lib/text.ts';
 import Answer from './Answer.astro';
 import Mark from './Mark.astro';
 import Section from './Section.astro';
+import TopicLists from './TopicLists.astro';
 
 interface Props {
   listed: Listed;
@@ -11,12 +12,12 @@ interface Props {
   id: string | undefined;
 }
 const { listed, id } = Astro.props;
-const { says, lines, facts, papers, reading, isQuestion } = listed;
+const { says, lines, facts, papers, reading, isQuestion, topic } = listed;
 ---
 <Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
 {
-  says && isQuestion && (
-    <Section title="The question" prose>
+  says && (topic ? says.text !== null : isQuestion) && (
+    <Section title={topic ? 'About this topic' : 'The question'} prose>
       {says.text ? (
         <>
           <Fragment set:html={statementToHtml(says.text)} />
@@ -39,6 +40,7 @@ const { says, lines, facts, papers, reading, isQuestion } = listed;
     </Section>
   )
 }
+{topic && topic.lists.length > 0 && <TopicLists topic={topic} />}
 <Section title="What each source says" note="Every source on record, with a link to it." id="evidence">
   <table class="stack" role="table">
     <caption class="vh">Every source on record, with a link to it</caption>

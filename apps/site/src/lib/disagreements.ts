@@ -100,6 +100,7 @@ export const POSITION_WORDS: Record<string, string> = {
   confirmed: 'confirmed',
   refuted: 'refuted',
   retracted: 'retracted',
+  partly_settled: 'settled in part',
   discarded: 'discarded',
   awarded: 'awarded',
   not_replicated: 'not found',

@@ -221,13 +221,19 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     rules: ['E19'],
     finding: true,
   },
+  'partly-settled': {
+    mark: 'none',
+    note: 'A page about a whole topic. A part of what the source lists there is still in doubt',
+    rules: ['E33'],
+    finding: true,
+  },
 };
 
 /** What each family means, by its slug. Browsers get it with the catalog. */
 export const FAMILY_NOTES: Readonly<Record<string, string>> = {
   settled: 'A source we name lists it as settled, or the field has accepted it',
   'held-up': 'Others checked it, or repeated it and got the same result, or specialists agree',
-  open: 'We know of no live claim of a full answer',
+  open: 'We know of no live claim of a full answer, or a part is still in doubt',
   waiting: 'Someone reported it, and we know of no outside check yet',
   disputed: 'Later checks or sources give different answers',
   'did-not-hold-up': 'Others did not find it again, or it was refuted, broken or taken back',

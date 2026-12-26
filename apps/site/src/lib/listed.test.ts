@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildListed } from './listed.ts';
-import { buildRow } from './lists.ts';
+import { buildRow, catalogEntries } from './lists.ts';
 import { buildProblemPage } from './problem-page.ts';
 import { states } from './testing.ts';
 
@@ -38,6 +38,18 @@ describe('a page that rests on lists', () => {
       by: null,
       disagreement: 'Sources disagree',
     });
+  });
+
+  it('lists what belongs to a topic, and finds it by the names in it', () => {
+    const problem = problemOf('P1400');
+    expect(buildListed(states, problem)).toMatchObject({
+      status: 'partly-settled',
+      headline: 'Settled in part, according to Example list one.',
+      topic: { title: 'Names in doubt', lists: [{ entries: [{ at: '1' }, {}] }, {}] },
+      reading: { anchor: 'topics' },
+    });
+    const entry = catalogEntries(states, []).find(({ row }) => row.id === problem.id);
+    expect(entry?.names).toEqual(expect.arrayContaining(['Exemplum primum', 'Exemplum tertium']));
   });
 
   it('gives the wording of a question, or says that we may not copy it', () => {

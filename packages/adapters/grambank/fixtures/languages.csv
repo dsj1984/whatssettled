@@ -1,0 +1,13 @@
+ID,Name,Macroarea,Latitude,Longitude,Glottocode,ISO639P3code,provenance,Family_name,Family_level_ID,Language_level_ID,level,lineage
+abad1241,Abadi,Papunesia,-9.03389,146.992,abad1241,,JLA_abad1241.tsv,Austronesian,aust1307,abad1241,language,aust1307/mala1545/cent2237/east2712/ocea1241/west2818/papu1253/peri1258/cent2070/west2850
+abun1252,Abun,Papunesia,-0.57073,132.416,abun1252,,JLA_abun1252.tsv,,,abun1252,language,
+basq1248,Basque,Eurasia,43.2787,-1.31622,basq1248,,JLA-JG-RHA_basq1248.tsv,,,basq1248,language,
+finn1318,Finnish,Eurasia,64.7628,25.5577,finn1318,,RK_finn1318.tsv,Uralic,ural1272,finn1318,language,ural1272/finn1317/coas1319/neva1234/nort3282/nucl1717
+hind1269,Hindi,Eurasia,25.0,77.0,hind1269,,MM_hind1269.tsv,Indo-European,indo1319,hind1269,language,indo1319/clas1257/indo1320/indo1321/indo1322/subc1234/west2812/hind1270
+mand1415,Mandarin Chinese,Eurasia,40.0209,116.228,mand1415,,MY-JG_mand1415.tsv,Sino-Tibetan,sino1245,mand1415,language,sino1245/sini1245/clas1255/midd1354/nort3155/mand1471
+nucl1301,Turkish,Eurasia,39.8667,32.8667,nucl1301,,NH_nucl1301.tsv,Turkic,turk1311,nucl1301,language,turk1311/comm1245/oghu1243/nucl1769/west2406
+nucl1643,Japanese,Eurasia,35.0,135.0,nucl1643,,NH_nucl1643.tsv,Japonic,japo1237,nucl1643,language,japo1237/japa1256/japa1258
+stan1290,French,Eurasia,48.0,2.0,stan1290,,BHR_stan1290.tsv,Indo-European,indo1319,stan1290,language,indo1319/clas1257/ital1284/lati1262/lati1263/impe1234/roma1334/ital1285/west2813/shif1234/nort3208/gall1280/oila1234/cent2283/macr1273/glob1239
+stan1293,English,Eurasia,53.0,-1.0,stan1293,,JG-JLA-IC_stan1293.tsv,Indo-European,indo1319,stan1293,language,indo1319/clas1257/germ1287/nort3152/west2793/nort3175/angl1264/angl1265/late1254/merc1242/macr1271
+swah1253,Swahili,Africa,-8.25605,37.624,swah1253,,AH_swah1253.tsv,Atlantic-Congo,atla1278,swah1253,language,atla1278/volt1241/benu1247/bant1294/sout3152/narr1281/east2731/nort3203/nort3209/coas1317/saba1282/swah1254/momb1256
+tami1289,Tamil,Eurasia,10.520219,78.825989,tami1289,,TWE_tami1289.tsv,Dravidian,drav1251,tami1289,language,drav1251/sout3133/sout3138/tami1291/tami1292/tami1293/tami1294/tami1297/tami1298/tami1299/tami1300

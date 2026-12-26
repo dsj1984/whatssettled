@@ -178,6 +178,13 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     `${text('kind')}, ${step(text('size'), [5, 10, 20], 'in size')}`,
     text('kind'),
   ],
+  'grammar-questions': ({ text }) => [text('subject')],
+  // The folders of the library, from the inside out.
+  'proof-topics': ({ text }) => {
+    const folders = text('folder').split('/');
+    return folders.map((_, i) => folders.slice(0, folders.length - i).join('/'));
+  },
+  'marine-families': ({ text }) => [text('order'), text('class'), text('phylum')],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */

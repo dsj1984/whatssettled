@@ -419,6 +419,7 @@ export function buildStates(): Dataset {
   addResults(b);
   addSettled(b);
   addVerdicts(b);
+  addTopic(b);
   addWaits(b);
   addShares(b);
   return b.build();
@@ -652,6 +653,46 @@ function addListed(b: DatasetBuilder): void {
     if (left && right) {
       b.disagreement('position_conflict', `S${number}`, left, right, '2026-12-23');
     }
+  });
+}
+
+/** A page about a whole family of animals, with the names in doubt listed on it. */
+function addTopic(b: DatasetBuilder): void {
+  b.problem({
+    id: 'P1400',
+    title: 'Example: which species of an example family are settled?',
+    fields: ['physics'],
+    statements: [
+      {
+        id: 'S1400',
+        label: 'The species',
+        finding: null,
+        facts: [{ name: 'Accepted species', value: '40' }],
+        topic: {
+          title: 'Names in doubt',
+          note: 'The accepted species are not listed here.',
+          base: `${EXAMPLE}/species/`,
+          findable: true,
+          lists: [
+            {
+              name: 'Nobody can tell what it is: 2 names',
+              entries: [
+                { name: 'Exemplum primum', at: '1' },
+                { name: 'Exemplum secundum', text: 'Described from one tooth.', at: '2' },
+              ],
+            },
+            { name: 'Under study: 1 name', entries: [{ name: 'Exemplum tertium' }] },
+          ],
+        },
+      },
+    ],
+  });
+  b.position({
+    statement: 'S1400',
+    source: 'list-one',
+    value: 'partly_settled',
+    word: '40 species accepted, 3 names in doubt',
+    url: `${EXAMPLE}/list-one/1400`,
   });
 }
 

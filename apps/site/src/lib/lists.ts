@@ -4,6 +4,7 @@ import {
   type Problem,
   problemPath,
   type Statement,
+  topicOf,
 } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
 import { isFoldable } from '../explore/series.ts';
@@ -492,7 +493,24 @@ function searchTerms(index: SiteIndex, problem: Problem, shared: ReadonlySet<str
     .filter((a) => a.kind === 'lean_name')
     .map((a) => leanEnding(a.alias))
     .filter((ending) => !shared.has(ending));
-  return [...new Set([problem.id, problem.title, ...aliases.map((a) => a.alias), ...endings])];
+  return [
+    ...new Set([
+      problem.id,
+      problem.title,
+      ...aliases.map((a) => a.alias),
+      ...endings,
+      ...namesInTopic(index, problem),
+    ]),
+  ];
+}
+
+/** What a topic lists, when a reader who knows the exact name of an entry should find it. */
+function namesInTopic(index: SiteIndex, problem: Problem): string[] {
+  const [statement] = index.statementsByProblem.get(problem.id) ?? [];
+  const wording = index.versionsByStatement.get(statement?.id ?? '')?.at(-1);
+  const topic = wording ? topicOf(wording.context_json) : null;
+  if (!topic?.findable) return [];
+  return topic.lists.flatMap(({ entries }) => entries.map(({ name }) => name));
 }
 
 function sharedEndings(index: SiteIndex): Set<string> {

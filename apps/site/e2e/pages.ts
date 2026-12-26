@@ -15,6 +15,7 @@ export const PAGES = {
   retracted: '/p/P940-example-a-finding-taken-back-by-its-publisher',
   result: '/p/P962-example-a-result-that-came-out-lower',
   medical: '/p/P949-example-a-finding-about-health',
+  topic: '/p/P1400-example-which-species-of-an-example-family-are-settled',
   listed: '/p/P1200-example-a-planet-that-two-lists-see-differently',
   scheme: '/p/P1102-example-a-scheme-with-a-weakness',
   period: '/p/P1108-example-a-period-dated-in-two-ways',
