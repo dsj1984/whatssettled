@@ -1,0 +1,315 @@
+{
+  "results": [
+    {
+      "title": "Deutsche Post AG / Airborne Inc",
+      "link": "/cma-cases/deutsche-post-ag-airborne-inc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["distribution-and-service-industries"],
+      "closed_date": "2003-07-15",
+      "description": "OFT closed case: Anticipated acquisition by Deutsche Post AG of Airborne Inc."
+    },
+    {
+      "title": "IVAX International GmbH / 3M Company",
+      "link": "/cma-cases/ivax-international-gmbh-3m-company",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance-with-undertakings-in-lieu",
+      "market_sector": ["healthcare-and-medical-equipment"],
+      "closed_date": "2004-01-09",
+      "description": "OFT closed case: Completed acquisition by Ivax International GmbH of 3M Company's distribution business for certain asthma products"
+    },
+    {
+      "title": "March UK Ltd / GUS plc merger inquiry (CC)",
+      "link": "/cma-cases/march-uk-ltd-gus-plc-merger-inquiry-cc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-2-clearance",
+      "market_sector": ["distribution-and-service-industries"],
+      "opened_date": "2003-09-25",
+      "closed_date": "2003-12-23",
+      "description": "Closed Competition Commission (CC) merger inquiry."
+    },
+    {
+      "title": "Dräger Medical AG / Air-Shieldsfrom Hillenbrand Industries Inc merger inquiry (CC)",
+      "link": "/cma-cases/dr-ger-medical-ag-air-shieldsfrom-hillenbrand-industries-inc-merger-inquiry-cc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-2-clearance-with-remedies",
+      "market_sector": ["healthcare-and-medical-equipment"],
+      "opened_date": "2003-12-18",
+      "closed_date": "2004-05-19",
+      "description": "Closed Competition Commission (CC) merger inquiry."
+    },
+    {
+      "title": "Stena AB / The Peninsular and Oriental Steam Navigation Company merger inquiry (CC)",
+      "link": "/cma-cases/stena-ab-the-peninsular-and-oriental-steam-navigation-company-merger-inquiry-cc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-2-prohibition",
+      "market_sector": ["transport"],
+      "opened_date": "2003-08-22",
+      "closed_date": "2004-02-05",
+      "description": "Closed Competition Commission (CC) merger inquiry."
+    },
+    {
+      "title": "Sibelco Minerals & Chemicals Ltd / Tarmac Central Ltd",
+      "link": "/cma-cases/sibelco-minerals-chemicals-ltd-tarmac-central-ltd",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-referral",
+      "market_sector": ["chemicals"],
+      "closed_date": "2003-09-22",
+      "description": "OFT closed case: Anticipated acquisition by Sibelco Minerals & Chemicals Limited of the minerals and materials business of Tarmac Central Limited"
+    },
+    {
+      "title": "General Electric Company / Crompton Corporation",
+      "link": "/cma-cases/general-electric-company-crompton-corporation",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-found-not-to-qualify",
+      "market_sector": ["chemicals"],
+      "closed_date": "2003-07-28",
+      "description": "OFT closed case: Anticipated acquisition by General Electric Company of the OSI Specialities Business of Crompton Corporation."
+    },
+    {
+      "title": "FIFA World Cup 2010 tickets: sales by unauthorised traders",
+      "link": "/cma-cases/fifa-world-cup-2010-tickets-sales-by-unauthorised-traders",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["closed"],
+      "outcome_type": "consumer-enforcement-undertakings",
+      "market_sector": ["distribution-and-service-industries"],
+      "opened_date": "2009-12-01",
+      "closed_date": "2010-07-01",
+      "description": "Office of Fair Trading (OFT) closed consumer enforcement case."
+    },
+    {
+      "title": "Foxtons: hidden fees in lettings agreements with consumer landlords",
+      "link": "/cma-cases/foxtons-hidden-fees-in-lettings-agreements-with-consumer-landlords",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["closed"],
+      "outcome_type": "consumer-enforcement-court-order",
+      "market_sector": ["distribution-and-service-industries"],
+      "opened_date": "2008-02-01",
+      "closed_date": "2010-02-01",
+      "description": "Office of Fair Trading (OFT) closed consumer enforcement case."
+    },
+    {
+      "title": "Online trader offering bogus investment opportunities",
+      "link": "/cma-cases/online-trader-offering-bogus-investment-opportunities",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["closed"],
+      "outcome_type": "consumer-enforcement-changes-to-business-practices-agreed",
+      "market_sector": ["retail-and-wholesale"],
+      "opened_date": "2009-11-01",
+      "closed_date": "2010-09-01",
+      "description": "Office of Fair Trading (OFT) closed consumer enforcement case."
+    },
+    {
+      "title": "Mobility aids sector: unfair practices",
+      "link": "/cma-cases/mobility-aids-sector-unfair-practices",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["closed"],
+      "outcome_type": "consumer-enforcement-no-action",
+      "market_sector": ["healthcare-and-medical-equipment"],
+      "opened_date": "2011-04-01",
+      "closed_date": "2012-02-01",
+      "description": "Office of Fair Trading (OFT) closed consumer enforcement case."
+    },
+    {
+      "title": " eBay Inc / Motors.co.uk Limited merger inquiry",
+      "link": "/cma-cases/ebay-inc-motors-co-uk-limited-merger-inquiry",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["motor-industry"],
+      "opened_date": "2018-12-11",
+      "closed_date": "2019-03-08",
+      "description": "The CMA investigated and cleared the proposed acquisition by eBay Inc of Motors.co.uk Limited."
+    },
+    {
+      "title": "Barratt / Redrow merger inquiry",
+      "link": "/cma-cases/barratt-slash-redrow-merger-inquiry",
+      "case_type": ["mergers"],
+      "case_state": ["open"],
+      "market_sector": ["building-and-construction"],
+      "opened_date": "2024-03-15",
+      "description": "The CMA is investigating the completed acquisition by Barratt Developments plc of Redrow plc."
+    },
+    {
+      "title": "Spreadex / Sporting Index merger inquiry",
+      "link": "/cma-cases/spreadex-slash-sporting-index-merger-inquiry",
+      "case_type": ["mergers"],
+      "case_state": ["open"],
+      "market_sector": ["recreation-and-leisure"],
+      "opened_date": "2023-12-28",
+      "description": "The Competition and Markets Authority (CMA) is investigating the completed acquisition by Spreadex Limited of the B2C business of Sporting Index Limited."
+    },
+    {
+      "title": "Secondary ticketing websites",
+      "link": "/cma-cases/secondary-ticketing-websites",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["open"],
+      "market_sector": ["recreation-and-leisure"],
+      "opened_date": "2012-07-26",
+      "description": "The CMA is investigating suspected breaches of consumer protection law in the online secondary tickets market."
+    },
+    {
+      "title": "Leasehold",
+      "link": "/cma-cases/leasehold",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["open"],
+      "outcome_type": "consumer-enforcement-undertakings",
+      "market_sector": ["building-and-construction", "distribution-and-service-industries"],
+      "opened_date": "2019-06-11",
+      "description": "The CMA is investigating potential breaches of consumer protection law in the leasehold housing market. "
+    },
+    {
+      "title": "Automobile Association Developments Limited: consumer protection enforcement case",
+      "link": "/cma-cases/automobile-association-developments-limited-consumer-protection-enforcement-case",
+      "case_type": ["consumer-enforcement"],
+      "case_state": ["closed"],
+      "market_sector": ["education-and-training"],
+      "opened_date": "2025-11-17",
+      "closed_date": "2026-04-15",
+      "description": "The Competition and Markets Authority (CMA) investigated suspected infringements of consumer law in relation to the presentation of mandatory booking fees by Automobile Association Developments Limited in the UK and gave a Final Infringement Notice reflecting the settlement of the case."
+    },
+    {
+      "title": "DSG Retail / Compaq Computer / Packard Bell NEC: complaint about exclusive agreements",
+      "link": "/cma-cases/dsg-retail-compaq-computer-packard-bell-nec-complaint-about-exclusive-agreements",
+      "case_type": ["ca98-and-civil-cartels"],
+      "case_state": ["closed"],
+      "outcome_type": "ca98-no-grounds-for-action-non-infringement",
+      "market_sector": ["retail-and-wholesale"],
+      "opened_date": "1999-08-27",
+      "closed_date": "2001-04-18",
+      "description": "Office of Fair Trading (OFT) closed Competition Act 1998 case."
+    },
+    {
+      "title": "National Express Group plc / Greater Western Passenger Rail Franchise",
+      "link": "/cma-cases/national-express-group-plc-greater-western-passenger-rail-franchise",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-referral",
+      "market_sector": "transport",
+      "closed_date": "2005-09-29",
+      "description": "OFT closed case: Anticipated acquisition by National Express Group plc of the Greater Western franchise"
+    },
+    {
+      "title": "Compagnie Générale de Geophysique (CGG) / Veritas DGC Inc",
+      "link": "/cma-cases/compagnie-g-n-rale-de-geophysique-cgg-veritas-dgc-inc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["agriculture-environment-and-natural-resources"],
+      "closed_date": "2007-02-06",
+      "description": "OFT closed case: Completed acquisition by Compagnie Générale de Geophysique (CGG) of Veritas DGC Inc"
+    },
+    {
+      "title": "Atlas Copco Italia S.P.A / ABAC Aria Compressa S.P.A",
+      "link": "/cma-cases/atlas-copco-italia-s-p-a-abac-aria-compressa-s-p-a",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["engineering"],
+      "closed_date": "2007-02-07",
+      "description": "OFT closed case: Anticipated acquisition by Atlas Copco Italia S.P.A of ABAC Aria Compressa S.P.A."
+    },
+    {
+      "title": "SvitzerWijsmuller A/S / Adsteam Marine Ltd merger inquiry (CC)",
+      "link": "/cma-cases/svitzerwijsmuller-a-s-adsteam-marine-ltd-merger-inquiry-cc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-2-clearance-with-remedies",
+      "market_sector": ["distribution-and-service-industries", "transport"],
+      "opened_date": "2006-08-31",
+      "closed_date": "2007-02-09",
+      "description": "Closed Competition Commission (CC) merger inquiry."
+    },
+    {
+      "title": "Europcar UK Ltd / Vanguard Car Rental Emea Holdings Ltd",
+      "link": "/cma-cases/europcar-uk-ltd-vanguard-car-rental-emea-holdings-ltd",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["transport"],
+      "closed_date": "2007-02-12",
+      "description": "OFT closed case: Anticipated acquisition by Europcar UK Limited of Vanguard Car Rental Emea Holdings Ltd."
+    },
+    {
+      "title": "MacDonald, Dettwiler and Associates Ltd / Quest Associates (OFT)",
+      "link": "/cma-cases/macdonald-dettwiler-and-associates-ltd-quest-associates-oft",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-referral",
+      "market_sector": ["distribution-and-service-industries"],
+      "closed_date": "2007-02-14",
+      "description": "OFT closed case: Anticipated acquisition by MacDonald, Dettwiler and Associates Ltd of Quest End Computer Services Ltd, Quest Systems Development Ltd and Cywood Management Ltd."
+    },
+    {
+      "title": "Micronclean / Fenland Laundries / Guardline Technology",
+      "link": "/cma-cases/micronclean-fenland-laundries-guardline-technology",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": ["electronics-industry"],
+      "opened_date": "2014-04-01",
+      "closed_date": "2014-07-03",
+      "description": "Completed acquisition by Micronclean Limited (a company jointly controlled by Micronclean (Newbury) Limited and Fenland Laundries Limited) of Guardline Technology Limited - issued 31 March 2014."
+    },
+    {
+      "title": "Graphic Packaging International / Benson Box Holdings",
+      "link": "/cma-cases/graphic-packaging-international-benson-box-holdings",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": "paper-printing-and-packaging",
+      "opened_date": "2014-03-11",
+      "closed_date": "2014-07-03",
+      "description": "The CMA investigated the anticipated acquisition by Graphic Packaging International Limited of Benson Box Holdings Limited."
+    },
+    {
+      "title": "Oasis Dental Care (Central) Limited / Apex Holding Limited ",
+      "link": "/cma-cases/completed-acquisition-by-oasis-dental-care-central-limited-of-apex-holding-limited",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-found-not-to-qualify",
+      "market_sector": "healthcare-and-medical-equipment",
+      "opened_date": "2014-05-19",
+      "closed_date": "2014-07-14",
+      "description": "The CMA investigated the completed acquisition by Oasis Dental Care (Central) Limited of Apex Holding Limited. "
+    },
+    {
+      "title": "FN Herstal S.A. / Manroy PLC",
+      "link": "/cma-cases/fn-herstal-sa-manroy-plc",
+      "case_type": ["mergers"],
+      "case_state": ["closed"],
+      "outcome_type": "mergers-phase-1-clearance",
+      "market_sector": "defence",
+      "opened_date": "2014-05-06",
+      "closed_date": "2014-07-17",
+      "description": "The CMA investigated the anticipated acquisition by FN Herstal S.A. of Manroy plc."
+    },
+    {
+      "title": "KONE / TK Elevator merger inquiry",
+      "link": "/cma-cases/kone-slash-tk-elevator-merger-inquiry",
+      "case_type": ["mergers"],
+      "case_state": ["open"],
+      "market_sector": ["engineering"],
+      "opened_date": "2026-09-22",
+      "description": "The Competition and Markets Authority (CMA) is seeking views on the anticipated acquisition by KONE Corporation of TK Elevator Topco GmbH."
+    },
+    {
+      "title": "Sky / ITV merger inquiry",
+      "link": "/cma-cases/sky-slash-itv-merger-inquiry",
+      "case_type": ["mergers"],
+      "case_state": ["open"],
+      "market_sector": ["communications"],
+      "opened_date": "2026-07-23",
+      "description": "The Competition and Markets Authority (CMA) is investigating the anticipated acquisition of ITV M&E Holdings Limited (ITV) by Sky UK Limited."
+    }
+  ],
+  "total": 30,
+  "start": 0
+}

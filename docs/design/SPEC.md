@@ -262,6 +262,9 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `rust-verification` | One page of the Verify Rust Standard Library effort | Once a week | Pages for parts of Rust's library, proved safe or not, positions | Root |
 | `verified-programs` | 78 entries of the Archive of Formal Proofs and one page of seL4, in this repository | Copied once | Pages for programs proved correct, positions | Root |
 | `long-bets` | 48 pages of Long Bets | Once a month | Pages for bets on the future, won or not yet decided, positions | Root |
+| `armed-conflicts` | 568 wars since 1946 from the Uppsala Conflict Data Program, in this repository | Copied once | Pages for how a war ended, or that it has not, positions | Root |
+| `world-bank-projects` | About 560 ratings by the World Bank's Independent Evaluation Group, in this repository | Copied once | Pages for whether a project on tourism, housing, floods, energy and other subjects reached its goals, positions | Root |
+| `uk-competition-cases` | Three pages of the search of GOV.UK | Once a week | Pages for whether a merger would harm competition, and how consumer cases ended, positions | Root |
 | `rebuilt-models` | The conclusions of 58 papers in ReScience C, in this repository | Copied once | Pages for computer models that others built again, positions | Root |
 | `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
 | `mathlib`, `metamath`, `isabelle-afp` | The named theorems of three proof libraries, in this repository | Copied once | Pages for well-known theorems that no other source has, positions | Root |
