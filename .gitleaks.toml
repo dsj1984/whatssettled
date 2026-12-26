@@ -22,3 +22,9 @@ condition = "AND"
 regexTarget = "match"
 regexes = ['''model_key"\s*:\s*"[a-z0-9.-]+"''']
 paths = ['''^packages/pipeline/src/resolve/fixtures/golden-computing/records/''']
+
+# "datasetKey" is what GBIF calls the public number of a dataset, as in its web address.
+[[allowlists]]
+description = "The World Register of Marine Species in GBIF"
+regexTarget = "secret"
+regexes = ['''^2d59e5db-57ad-41ff-97d6-11f5fb264527$''']
