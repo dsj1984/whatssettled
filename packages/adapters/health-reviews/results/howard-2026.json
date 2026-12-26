@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/alz.71323",
+  "published": "2026-07-01",
+  "title": "The effect of psychosocial and healthcare interventions on reducing hospitalization in people with dementia: an umbrella review",
+  "authors": "Howard et al. (2026)",
+  "results": {
+    "dementia-exercise": {
+      "title": "Do case management or exercise programs keep people with dementia out of hospital?",
+      "topic": "Dementia",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "high-certainty evidence",
+      "finding": "There was high-certainty evidence that case management and exercise programs had no effect on reducing hospitalization, low-certainty evidence that advance care planning reduced hospital admissions, and moderate-certainty evidence that clinical pharmacists in multidisciplinary teams (MDTs) reduced medication-related hospital re-admissions.",
+      "certainty": "high"
+    }
+  }
+}

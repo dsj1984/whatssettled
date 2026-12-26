@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2019.00104",
+  "published": "2019-05-24",
+  "title": "Anti-TNF Drugs for Chronic Uveitis in Adults-A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Leal et al. (2019)",
+  "results": {
+    "uveitis": {
+      "title": "Does adalimumab protect the sight of people with noninfectious uveitis?",
+      "topic": "Eyes",
+      "subfield": "2731",
+      "result": "confirmed",
+      "word": "high quality evidence",
+      "finding": "There is high quality evidence that adalimumab decreases the risk of worsening VA in active and inactive NIU and very low quality evidence that the risk of etanercept worsening VA in inactive NIU is not different from placebo.",
+      "certainty": "high"
+    }
+  }
+}

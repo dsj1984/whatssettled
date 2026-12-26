@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fonc.2018.00115",
+  "published": "2018-04-20",
+  "title": "Prophylactic Cranial Irradiation in Patients With Non-Small-Cell Lung Cancer: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Al Feghali et al. (2018)",
+  "results": {
+    "brain-irradiation": {
+      "title": "Does preventive radiation of the brain delay the return of non-small-cell lung cancer?",
+      "topic": "Cancer",
+      "subfield": "2730",
+      "result": "confirmed",
+      "word": "high quality evidence",
+      "finding": "There was significant improvement in DFS with PCI (HR = 0.67; 95% CI: 0.46-0.98; high quality evidence).",
+      "certainty": "high"
+    }
+  }
+}

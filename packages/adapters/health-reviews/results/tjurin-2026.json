@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s00431-026-07119-7",
+  "published": "2026-05-29",
+  "title": "Interventions to improve neonatal and infant intubation success: a meta-analysis",
+  "authors": "Tjurin et al. (2026)",
+  "results": {
+    "video-laryngoscopy": {
+      "title": "Does a video laryngoscope help doctors place a newborn's breathing tube at the first try?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Video laryngoscopy improved first-attempt success compared with direct laryngoscopy (RR 1.13; 95% CI 1.06-1.20; high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

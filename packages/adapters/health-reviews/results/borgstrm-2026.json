@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fcdhc.2026.1922860",
+  "published": "2026-09-03",
+  "title": "Moisturizer formulations for diabetic foot xerosis: a systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Borgström et al. (2026)",
+  "results": {
+    "urea-creams": {
+      "title": "Do creams with urea relieve dry skin on the feet of people with diabetes better than ordinary creams?",
+      "topic": "Skin",
+      "subfield": "2708",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Creams containing urea were more effective than standard base creams after four weeks (SMD -0.36, 95% CI -0.55 to - 0.17), with high-certainty evidence.",
+      "certainty": "high"
+    }
+  }
+}

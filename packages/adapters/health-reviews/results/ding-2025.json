@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fmed.2025.1677955",
+  "published": "2025-11-07",
+  "title": "Safety and adverse events associated with dexmedetomidine for sedation in adult ICU patients: a systematic review and meta-analysis",
+  "authors": "Ding et al. (2025)",
+  "results": {
+    "bradycardia": {
+      "title": "Does the sedative dexmedetomidine slow the heart too much in intensive care patients?",
+      "topic": "Intensive care",
+      "subfield": "2706",
+      "result": "confirmed",
+      "word": "high certainty evidence",
+      "finding": "Meta-analysis demonstrated a significantly increased risk of bradycardia with dexmedetomidine versus controls (9 studies, n = 1,590; pooled OR = 2.38, 95% CI [1.77, 3.21], p 2 = 0%; high certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}

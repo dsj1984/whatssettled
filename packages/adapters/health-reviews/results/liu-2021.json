@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2021.19151",
+  "published": "2021-08-02",
+  "title": "Comparison of Antiviral Agents for Seasonal Influenza Outcomes in Healthy Adults and Children: A Systematic Review and Network Meta-analysis",
+  "authors": "Liu et al. (2021)",
+  "results": {
+    "zanamivir": {
+      "title": "Does zanamivir shorten the symptoms of influenza?",
+      "topic": "Influenza",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Of all treatments comparing with placebo in efficacy outcomes, high-quality evidence indicated that zanamivir was associated with the shortest TTAS (hazard ratio, 0.67; 95% CI, 0.58-0.77), while baloxavir was associated with the lowest risk of influenza-related complications (risk ratio [RR], 0.51; 95% CI, 0.32-0.80) based on moderate-quality evidence.",
+      "certainty": "high"
+    }
+  }
+}

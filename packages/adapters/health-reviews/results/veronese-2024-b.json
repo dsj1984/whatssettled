@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.arr.2024.102313",
+  "published": "2024-04-26",
+  "title": "Interventions to prevent and treat delirium: An umbrella review of randomized controlled trials",
+  "authors": "Veronese et al. (2024)",
+  "results": {
+    "melatonin": {
+      "title": "Does melatonin prevent delirium in older adults?",
+      "topic": "Delirium",
+      "subfield": "2717",
+      "result": "not_replicated",
+      "word": "High certainty evidence",
+      "finding": "High certainty evidence did not support melatonergic agents in older adults for delirium prevention.",
+      "certainty": "high"
+    }
+  }
+}

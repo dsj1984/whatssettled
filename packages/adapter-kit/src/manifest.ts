@@ -106,6 +106,8 @@ const common = z.strictObject({
   state: z.enum(['shadow', 'live', 'degraded', 'retired', 'hidden']),
   cadence: z.enum(CADENCES),
   minIntervalMs: z.int().min(0),
+  /** For a server that takes longer than usual to write its answer. */
+  timeoutMs: z.int().positive().max(600_000).optional(),
   staleAfterHours: z.int().positive(),
   /** The source this one copies from, or null. */
   upstream: z.string().nullable(),

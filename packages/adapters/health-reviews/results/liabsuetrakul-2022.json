@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s13643-022-01978-5",
+  "published": "2022-07-01",
+  "title": "Medications for preventing hypertensive disorders in high-risk pregnant women: a systematic review and network meta-analysis",
+  "authors": "Liabsuetrakul et al. (2022)",
+  "results": {
+    "calcium": {
+      "title": "Does calcium prevent high blood pressure in first pregnancies?",
+      "topic": "Pregnancy",
+      "subfield": "2729",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "Calcium probably prevented PE (RR 0.63, 95% CI 0.46 to 0.86; 11 studies; moderate-quality evidence) and GHT (RR 0.89, 95% CI 0.84 to 0.95; 8 studies; high-quality evidence) in nulliparous/primigravida women.",
+      "certainty": "high"
+    }
+  }
+}

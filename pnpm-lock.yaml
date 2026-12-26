@@ -110,6 +110,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/activity-guidelines:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/alab:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -188,6 +194,18 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/bird-lists:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/busy-beaver:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -235,6 +253,18 @@ importers:
       yaml:
         specifier: 2.9.1
         version: 2.9.1
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/clingen-variants:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -356,6 +386,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/dietary-guidelines:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/discarded-theories:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -380,6 +416,18 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/ema-decisions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/engineering-answers:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -393,6 +441,21 @@ importers:
         version: link:../../adapter-kit
 
   packages/adapters/environment-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
+  packages/adapters/epa-iris:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/epa-lead:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -415,6 +478,15 @@ importers:
       yaml:
         specifier: 2.9.1
         version: 2.9.1
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/eu-health-claims:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -554,6 +626,12 @@ importers:
         specifier: workspace:*
         version: link:../../adapter-kit
 
+  packages/adapters/health-reviews:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/high-entropy-borides:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -659,6 +737,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/ipbes:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/ipcc-embers:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -729,6 +813,15 @@ importers:
         version: 4.6.7
 
   packages/adapters/mammal-diversity:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/marine-species:
     dependencies:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
@@ -868,6 +961,15 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
+
+  packages/adapters/ntp-carcinogens:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
 
   packages/adapters/open-quantum:
     dependencies:

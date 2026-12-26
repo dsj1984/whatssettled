@@ -42,6 +42,12 @@ export const SERIES = [
   { slug: 'paintings', name: 'paintings with a doubtful painter' },
   { slug: 'minerals', name: 'minerals' },
   { slug: 'solar-cells', name: 'solar cell records' },
+  { slug: 'carcinogens', name: 'chemicals that may cause cancer' },
+  { slug: 'health-claims', name: 'health claims about food' },
+  { slug: 'eu-drugs', name: 'European drug decisions' },
+  { slug: 'variants', name: 'changes in genes' },
+  { slug: 'birds', name: 'bird species' },
+  { slug: 'marine-species', name: 'marine species' },
   { slug: 'plans', name: 'planning problems' },
   { slug: 'schedules', name: 'workshop schedules' },
   { slug: 'tours', name: 'shortest round trips' },
@@ -51,7 +57,7 @@ export const SERIES = [
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 
 /** The title of each of these says what it is about, so a search shows them all. */
-const TELLING: ReadonlySet<SeriesSlug> = new Set(['approvals', 'reruns']);
+const TELLING: ReadonlySet<SeriesSlug> = new Set(['approvals', 'eu-drugs', 'reruns']);
 /** By the place of its kind plus one. */
 export const isFoldable = (kind: number) => {
   const slug = SERIES[kind - 1]?.slug;

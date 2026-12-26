@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/14651858.cd013308.pub2",
+  "published": "2023-06-19",
+  "title": "Different doses, durations and modes of delivery of nicotine replacement therapy for smoking cessation",
+  "authors": "Theodoulou et al. (2023)",
+  "results": {
+    "combination": {
+      "title": "Does a nicotine patch combined with a fast-acting form help more people quit smoking than one form alone?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There is high-certainty evidence that combination NRT (fast-acting form plus patch) results in higher long-term quit rates than single form.",
+      "certainty": "high"
+    },
+    "patch-or-fast": {
+      "title": "Does a fast-acting form of nicotine replacement help more people quit smoking than a patch?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "not_replicated",
+      "word": "High-certainty evidence",
+      "finding": "High-certainty evidence from eight studies suggests that using either a form of fast-acting NRT or a nicotine patch results in similar long-term quit rates.",
+      "certainty": "high"
+    }
+  }
+}

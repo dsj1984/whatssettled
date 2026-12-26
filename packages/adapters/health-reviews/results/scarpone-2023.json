@@ -1,0 +1,26 @@
+{
+  "doi": "10.1001/jamapediatrics.2023.0142",
+  "published": "2023-05-01",
+  "title": "Timing of Allergenic Food Introduction and Risk of Immunoglobulin E-Mediated Food Allergy: A Systematic Review and Meta-analysis",
+  "authors": "Scarpone et al. (2023)",
+  "results": {
+    "egg": {
+      "title": "Does giving babies egg from 3 to 6 months of age prevent egg allergy?",
+      "topic": "Food allergy",
+      "subfield": "2723",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "There was high-certainty evidence from 9 trials (4811 participants) that introduction of egg from 3 to 6 months of age was associated with reduced risk of egg allergy.",
+      "certainty": "high"
+    },
+    "peanut": {
+      "title": "Does giving babies peanut from 3 to 10 months of age prevent peanut allergy?",
+      "topic": "Food allergy",
+      "subfield": "2723",
+      "result": "confirmed",
+      "word": "High-certainty evidence",
+      "finding": "High-certainty evidence from 4 trials (3796 participants) that introduction of peanut from 3 to 10 months of age was associated with reduced risk of peanut allergy.",
+      "certainty": "high"
+    }
+  }
+}

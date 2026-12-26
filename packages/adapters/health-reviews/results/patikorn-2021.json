@@ -1,0 +1,17 @@
+{
+  "doi": "10.1001/jamanetworkopen.2021.39558",
+  "published": "2021-12-01",
+  "title": "Intermittent Fasting and Obesity-Related Health Outcomes: An Umbrella Review of Meta-analyses of Randomized Clinical Trials",
+  "authors": "Patikorn et al. (2021)",
+  "results": {
+    "alternate-day-fasting": {
+      "title": "Does alternate-day fasting reduce body mass index over one to two months?",
+      "topic": "Diet",
+      "subfield": "2916",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "One significant association (1%) supported by high-quality evidence was modified alternate-day fasting for 1 to 2 months, which was associated with moderate reduction in body mass index in healthy adults and adults with overweight, obesity, or nonalcoholic fatty liver disease compared with regular diet.",
+      "certainty": "high"
+    }
+  }
+}

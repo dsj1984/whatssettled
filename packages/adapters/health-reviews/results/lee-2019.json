@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fphar.2019.01221",
+  "published": "2019-10-25",
+  "title": "Comparative Efficacy and Safety of Neuroprotective Therapies for Neonates With Hypoxic Ischemic Encephalopathy: A Network Meta-Analysis",
+  "authors": "Lee et al. (2019)",
+  "results": {
+    "cooling": {
+      "title": "Does cooling the body reduce deaths among newborns who lacked oxygen at birth?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "Whole body cooling [Odds ratio: 0.62 (95% credible interval: 0.46-0.83); 8 trials, high certainty of evidence] was the most effective treatment in reducing the risk of mortality, followed by selective head cooling (0.73; 0.48-1.11; 2 trials, moderate certainty of evidence) and use of magnesium sulfate (0.79; 0.20-3.06; 2 trials, low certainty of evidence).",
+      "certainty": "high"
+    }
+  }
+}

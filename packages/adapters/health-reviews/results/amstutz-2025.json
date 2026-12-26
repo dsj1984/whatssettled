@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/s2213-2600(25)00055-4",
+  "published": "2025-05-13",
+  "title": "Effects of Janus kinase inhibitors in adults admitted to hospital due to COVID-19: a systematic review and individual participant data meta-analysis of randomised clinical trials",
+  "authors": "Amstutz et al. (2025)",
+  "results": {
+    "deaths": {
+      "title": "Do JAK inhibitors reduce deaths among adults in hospital with COVID-19?",
+      "topic": "COVID-19",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Overall, 755 (11·7%) of 6465 participants in the JAK inhibitor group died by day 28 compared with 805 (13·2%) of 6108 participants in the no JAK inhibitor group (adjusted odds ratio [aOR] 0·67 [95% CI 0·55-0·82]; high-certainty evidence; 39 fewer per 1000 [95% CI 55 fewer to 21 fewer]).",
+      "certainty": "high"
+    }
+  }
+}

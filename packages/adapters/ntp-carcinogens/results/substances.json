@@ -1,0 +1,1285 @@
+{
+  "published": "2021-12-21",
+  "substances": {
+    "aflatoxins": {
+      "title": "Can aflatoxins cause cancer in people?",
+      "name": "Aflatoxins",
+      "listing": "Known to be a human carcinogen"
+    },
+    "alcoholic-beverage-consumption": {
+      "title": "Can drinking alcohol cause cancer in people?",
+      "name": "Alcoholic Beverage Consumption",
+      "listing": "Known to be a human carcinogen"
+    },
+    "4-aminobiphenyl": {
+      "title": "Can 4-aminobiphenyl cause cancer in people?",
+      "name": "4-Aminobiphenyl",
+      "listing": "Known to be a human carcinogen"
+    },
+    "analgesic-mixtures-containing-phenacetin": {
+      "title": "Can painkillers with phenacetin cause cancer in people?",
+      "name": "Analgesic Mixtures Containing Phenacetin",
+      "listing": "Known to be a human carcinogen"
+    },
+    "aristolochic-acids": {
+      "title": "Can aristolochic acids cause cancer in people?",
+      "name": "Aristolochic Acids",
+      "listing": "Known to be a human carcinogen"
+    },
+    "7440-38-2": {
+      "title": "Can inorganic arsenic cause cancer in people?",
+      "name": "Arsenic and Inorganic Arsenic Compounds",
+      "listing": "Known to be a human carcinogen"
+    },
+    "1332-21-4": {
+      "title": "Can asbestos cause cancer in people?",
+      "name": "Asbestos",
+      "listing": "Known to be a human carcinogen"
+    },
+    "azathioprine": {
+      "title": "Can azathioprine cause cancer in people?",
+      "name": "Azathioprine",
+      "listing": "Known to be a human carcinogen"
+    },
+    "71-43-2": {
+      "title": "Can benzene cause cancer in people?",
+      "name": "Benzene",
+      "listing": "Known to be a human carcinogen"
+    },
+    "92-87-5": {
+      "title": "Can benzidine cause cancer in people?",
+      "name": "Benzidine",
+      "listing": "Known to be a human carcinogen"
+    },
+    "7440-41-7": {
+      "title": "Can beryllium cause cancer in people?",
+      "name": "Beryllium and Beryllium Compounds",
+      "listing": "Known to be a human carcinogen"
+    },
+    "542-88-1": {
+      "title": "Can bis(chloromethyl)ether cause cancer in people?",
+      "name": "Bis(chloromethyl) Ether and Technical-Grade Chloromethyl Methyl Ether",
+      "listing": "Known to be a human carcinogen"
+    },
+    "106-99-0": {
+      "title": "Can 1,3-butadiene cause cancer in people?",
+      "name": "1,3-Butadiene",
+      "listing": "Known to be a human carcinogen"
+    },
+    "1-4-butanediol-dimethanesulfonate": {
+      "title": "Can 1,4-butanediol dimethanesulfonate cause cancer in people?",
+      "name": "1,4-Butanediol Dimethanesulfonate",
+      "listing": "Known to be a human carcinogen"
+    },
+    "7440-43-9": {
+      "title": "Can cadmium cause cancer in people?",
+      "name": "Cadmium and Cadmium Compounds",
+      "listing": "Known to be a human carcinogen"
+    },
+    "chlorambucil": {
+      "title": "Can chlorambucil cause cancer in people?",
+      "name": "Chlorambucil",
+      "listing": "Known to be a human carcinogen"
+    },
+    "1-2-chloroethyl-3-4-methylcyclohexyl-1-nitrosourea": {
+      "title": "Can 1-(2-chloroethyl)-3-(4-methylcyclohexyl)-1-nitrosourea cause cancer in people?",
+      "name": "1-(2-Chloroethyl)-3-(4-methylcyclohexyl)-1-nitrosourea",
+      "listing": "Known to be a human carcinogen"
+    },
+    "18540-29-9": {
+      "title": "Can hexavalent chromium cause cancer in people?",
+      "name": "Chromium Hexavalent Compounds",
+      "listing": "Known to be a human carcinogen"
+    },
+    "coal-tars-and-coal-tar-pitches": {
+      "title": "Can coal tar cause cancer in people?",
+      "name": "Coal Tars and Coal-Tar Pitches",
+      "listing": "Known to be a human carcinogen"
+    },
+    "coke-oven-emissions": {
+      "title": "Can fumes from coke ovens cause cancer in people?",
+      "name": "Coke-Oven Emissions",
+      "listing": "Known to be a human carcinogen"
+    },
+    "cyclophosphamide": {
+      "title": "Can cyclophosphamide cause cancer in people?",
+      "name": "Cyclophosphamide",
+      "listing": "Known to be a human carcinogen"
+    },
+    "cyclosporin-a": {
+      "title": "Can cyclosporin A cause cancer in people?",
+      "name": "Cyclosporin A",
+      "listing": "Known to be a human carcinogen"
+    },
+    "diethylstilbestrol": {
+      "title": "Can diethylstilbestrol cause cancer in people?",
+      "name": "Diethylstilbestrol",
+      "listing": "Known to be a human carcinogen"
+    },
+    "dyes-metabolized-to-benzidine-benzidine-dye-class": {
+      "title": "Can dyes that break down to benzidine cause cancer in people?",
+      "name": "Dyes Metabolized to Benzidine (Benzidine Dye Class)",
+      "listing": "Known to be a human carcinogen"
+    },
+    "epstein-barr-virus": {
+      "title": "Can the Epstein-Barr virus cause cancer in people?",
+      "name": "Epstein-Barr Virus",
+      "listing": "Known to be a human carcinogen"
+    },
+    "erionite": {
+      "title": "Can erionite cause cancer in people?",
+      "name": "Erionite",
+      "listing": "Known to be a human carcinogen"
+    },
+    "estrogens-steroidal": {
+      "title": "Can steroidal estrogens cause cancer in people?",
+      "name": "Estrogens, Steroidal",
+      "listing": "Known to be a human carcinogen"
+    },
+    "75-21-8": {
+      "title": "Can ethylene oxide cause cancer in people?",
+      "name": "Ethylene Oxide",
+      "listing": "Known to be a human carcinogen"
+    },
+    "50-00-0": {
+      "title": "Can formaldehyde cause cancer in people?",
+      "name": "Formaldehyde",
+      "listing": "Known to be a human carcinogen"
+    },
+    "helicobacter-pylori-chronic-infection": {
+      "title": "Can a lasting infection with Helicobacter pylori cause cancer in people?",
+      "name": "Helicobacter pylori (Chronic Infection)",
+      "listing": "Known to be a human carcinogen"
+    },
+    "hepatitis-b-virus": {
+      "title": "Can the hepatitis B virus cause cancer in people?",
+      "name": "Hepatitis B Virus",
+      "listing": "Known to be a human carcinogen"
+    },
+    "hepatitis-c-virus": {
+      "title": "Can the hepatitis C virus cause cancer in people?",
+      "name": "Hepatitis C Virus",
+      "listing": "Known to be a human carcinogen"
+    },
+    "human-immunodeficiency-virus-type-1": {
+      "title": "Can HIV-1 cause cancer in people?",
+      "name": "Human Immunodeficiency Virus Type 1",
+      "listing": "Known to be a human carcinogen"
+    },
+    "human-papillomaviruses-some-genital-mucosal-types": {
+      "title": "Can some human papillomaviruses cause cancer in people?",
+      "name": "Human Papillomaviruses: Some Genital-Mucosal Types",
+      "listing": "Known to be a human carcinogen"
+    },
+    "human-t-cell-lymphotrophic-virus-type-1": {
+      "title": "Can the virus HTLV-1 cause cancer in people?",
+      "name": "Human T-Cell Lymphotrophic Virus Type 1",
+      "listing": "Known to be a human carcinogen"
+    },
+    "kaposi-sarcoma-associated-herpesvirus": {
+      "title": "Can the Kaposi sarcoma herpesvirus cause cancer in people?",
+      "name": "Kaposi Sarcoma–Associated Herpesvirus",
+      "listing": "Known to be a human carcinogen"
+    },
+    "melphalan": {
+      "title": "Can melphalan cause cancer in people?",
+      "name": "Melphalan",
+      "listing": "Known to be a human carcinogen"
+    },
+    "merkel-cell-polyomavirus": {
+      "title": "Can the Merkel cell polyomavirus cause cancer in people?",
+      "name": "Merkel Cell Polyomavirus",
+      "listing": "Known to be a human carcinogen"
+    },
+    "methoxsalen-with-ultraviolet-a-therapy": {
+      "title": "Can methoxsalen with ultraviolet light cause cancer in people?",
+      "name": "Methoxsalen with Ultraviolet A Therapy",
+      "listing": "Known to be a human carcinogen"
+    },
+    "mineral-oils-untreated-and-mildly-treated": {
+      "title": "Can untreated mineral oils cause cancer in people?",
+      "name": "Mineral Oils: Untreated and Mildly Treated",
+      "listing": "Known to be a human carcinogen"
+    },
+    "mustard-gas": {
+      "title": "Can mustard gas cause cancer in people?",
+      "name": "Mustard Gas",
+      "listing": "Known to be a human carcinogen"
+    },
+    "2-naphthylamine": {
+      "title": "Can 2-naphthylamine cause cancer in people?",
+      "name": "2-Naphthylamine",
+      "listing": "Known to be a human carcinogen"
+    },
+    "neutrons": {
+      "title": "Can neutron radiation cause cancer in people?",
+      "name": "Neutrons",
+      "listing": "Known to be a human carcinogen"
+    },
+    "nickel-compounds": {
+      "title": "Can nickel compounds cause cancer in people?",
+      "name": "Nickel Compounds",
+      "listing": "Known to be a human carcinogen"
+    },
+    "radon": {
+      "title": "Can radon cause cancer in people?",
+      "name": "Radon",
+      "listing": "Known to be a human carcinogen"
+    },
+    "silica-crystalline-respirable-size": {
+      "title": "Can fine crystalline silica dust cause cancer in people?",
+      "name": "Silica, Crystalline (Respirable Size)",
+      "listing": "Known to be a human carcinogen"
+    },
+    "solar-radiation": {
+      "title": "Can sunlight cause cancer in people?",
+      "name": "Solar Radiation",
+      "listing": "Known to be a human carcinogen"
+    },
+    "soots": {
+      "title": "Can soot cause cancer in people?",
+      "name": "Soots",
+      "listing": "Known to be a human carcinogen"
+    },
+    "strong-inorganic-acid-mists-containing-sulfuric-acid": {
+      "title": "Can mists of strong acids with sulfuric acid cause cancer in people?",
+      "name": "Strong Inorganic Acid Mists Containing Sulfuric Acid",
+      "listing": "Known to be a human carcinogen"
+    },
+    "sunlamps-or-sunbeds-exposure-to": {
+      "title": "Can sunlamps and sunbeds cause cancer in people?",
+      "name": "Sunlamps or Sunbeds, Exposure to",
+      "listing": "Known to be a human carcinogen"
+    },
+    "tamoxifen": {
+      "title": "Can tamoxifen cause cancer in people?",
+      "name": "Tamoxifen",
+      "listing": "Known to be a human carcinogen"
+    },
+    "1746-01-6": {
+      "title": "Can 2,3,7,8-tetrachlorodibenzo-p-dioxin cause cancer in people?",
+      "name": "2,3,7,8-Tetrachlorodibenzo-p-dioxin",
+      "listing": "Known to be a human carcinogen"
+    },
+    "thiotepa": {
+      "title": "Can thiotepa cause cancer in people?",
+      "name": "Thiotepa",
+      "listing": "Known to be a human carcinogen"
+    },
+    "thorium-dioxide": {
+      "title": "Can thorium dioxide cause cancer in people?",
+      "name": "Thorium Dioxide",
+      "listing": "Known to be a human carcinogen"
+    },
+    "tobacco-smoke-environmental": {
+      "title": "Can secondhand tobacco smoke cause cancer in people?",
+      "name": "Tobacco Smoke, Environmental",
+      "listing": "Known to be a human carcinogen"
+    },
+    "tobacco-smoking": {
+      "title": "Can smoking tobacco cause cancer in people?",
+      "name": "Tobacco Smoking",
+      "listing": "Known to be a human carcinogen"
+    },
+    "tobacco-smokeless": {
+      "title": "Can smokeless tobacco cause cancer in people?",
+      "name": "Tobacco, Smokeless",
+      "listing": "Known to be a human carcinogen"
+    },
+    "o-toluidine": {
+      "title": "Can o-toluidine cause cancer in people?",
+      "name": "o-Toluidine",
+      "listing": "Known to be a human carcinogen"
+    },
+    "79-01-6": {
+      "title": "Can trichloroethylene cause cancer in people?",
+      "name": "Trichloroethylene",
+      "listing": "Known to be a human carcinogen"
+    },
+    "ultraviolet-radiation-broad-spectrum": {
+      "title": "Can broad-spectrum ultraviolet light cause cancer in people?",
+      "name": "Ultraviolet Radiation, Broad-Spectrum",
+      "listing": "Known to be a human carcinogen"
+    },
+    "75-01-4": {
+      "title": "Can vinyl chloride cause cancer in people?",
+      "name": "Vinyl Chloride",
+      "listing": "Known to be a human carcinogen"
+    },
+    "wood-dust": {
+      "title": "Can wood dust cause cancer in people?",
+      "name": "Wood Dust",
+      "listing": "Known to be a human carcinogen"
+    },
+    "x-radiation-and-gamma-radiation": {
+      "title": "Can X-rays and gamma rays cause cancer in people?",
+      "name": "X-Radiation and Gamma Radiation",
+      "listing": "Known to be a human carcinogen"
+    },
+    "75-07-0": {
+      "title": "Can acetaldehyde cause cancer in people?",
+      "name": "Acetaldehyde",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-acetylaminofluorene": {
+      "title": "Can 2-acetylaminofluorene cause cancer in people?",
+      "name": "2-Acetylaminofluorene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "79-06-1": {
+      "title": "Can acrylamide cause cancer in people?",
+      "name": "Acrylamide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "107-13-1": {
+      "title": "Can acrylonitrile cause cancer in people?",
+      "name": "Acrylonitrile",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "adriamycin": {
+      "title": "Can adriamycin cause cancer in people?",
+      "name": "Adriamycin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-aminoanthraquinone": {
+      "title": "Can 2-aminoanthraquinone cause cancer in people?",
+      "name": "2-Aminoanthraquinone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "o-aminoazotoluene": {
+      "title": "Can o-aminoazotoluene cause cancer in people?",
+      "name": "o-Aminoazotoluene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-amino-2-4-dibromoanthraquinone": {
+      "title": "Can 1-amino-2,4-dibromoanthraquinone cause cancer in people?",
+      "name": "1-Amino-2,4-dibromoanthraquinone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-amino-3-4-dimethylimidazo-4-5-f-quinoline": {
+      "title": "Can 2-amino-3,4-dimethylimidazo[4,5-f]quinoline cause cancer in people?",
+      "name": "2-Amino-3,4-dimethylimidazo[4,5-f]quinoline",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-amino-3-8-dimethylimidazo-4-5-f-quinoxaline": {
+      "title": "Can 2-amino-3,8-dimethylimidazo[4,5-f]quinoxaline cause cancer in people?",
+      "name": "2-Amino-3,8-dimethylimidazo[4,5-f]quinoxaline",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-amino-2-methylanthraquinone": {
+      "title": "Can 1-amino-2-methylanthraquinone cause cancer in people?",
+      "name": "1-Amino-2-methylanthraquinone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-amino-3-methylimidazo-4-5-f-quinoline": {
+      "title": "Can 2-amino-3-methylimidazo[4,5-f]quinoline cause cancer in people?",
+      "name": "2-Amino-3-methylimidazo[4,5-f]quinoline",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-amino-1-methyl-6-phenylimidazo-4-5-b-pyridine": {
+      "title": "Can 2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine cause cancer in people?",
+      "name": "2-Amino-1-methyl-6-phenylimidazo[4,5-b]pyridine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "amitrole": {
+      "title": "Can amitrole cause cancer in people?",
+      "name": "Amitrole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "o-anisidine-and-its-hydrochloride": {
+      "title": "Can o-anisidine cause cancer in people?",
+      "name": "o-Anisidine and Its Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1309-64-4": {
+      "title": "Can antimony trioxide cause cancer in people?",
+      "name": "Antimony Trioxide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "azacitidine": {
+      "title": "Can azacitidine cause cancer in people?",
+      "name": "Azacitidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "basic-red-9-monohydrochloride": {
+      "title": "Can the dye Basic Red 9 cause cancer in people?",
+      "name": "Basic Red 9 Monohydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "56-55-3": {
+      "title": "Can benz[a]anthracene cause cancer in people?",
+      "name": "Benz[a]anthracene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "205-99-2": {
+      "title": "Can benzo[b]fluoranthene cause cancer in people?",
+      "name": "Benzo[b]fluoranthene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "benzo-j-fluoranthene": {
+      "title": "Can benzo[j]fluoranthene cause cancer in people?",
+      "name": "Benzo[j]fluoranthene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "207-08-9": {
+      "title": "Can benzo[k]fluoranthene cause cancer in people?",
+      "name": "Benzo[k]fluoranthene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "50-32-8": {
+      "title": "Can benzo[a]pyrene cause cancer in people?",
+      "name": "Benzo[a]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "98-07-7": {
+      "title": "Can benzotrichloride cause cancer in people?",
+      "name": "Benzotrichloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-2-bis-bromomethyl-1-3-propanediol-technical-grade": {
+      "title": "Can 2,2-bis(bromomethyl)-1,3-propanediol cause cancer in people?",
+      "name": "2,2-Bis(bromomethyl)-1,3-propanediol (Technical Grade)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "bis-chloroethyl-nitrosourea": {
+      "title": "Can bis(chloroethyl) nitrosourea cause cancer in people?",
+      "name": "Bis(chloroethyl) Nitrosourea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "bromochloroacetic-acid": {
+      "title": "Can bromochloroacetic acid cause cancer in people?",
+      "name": "Bromochloroacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "bromodichloroacetic-acid": {
+      "title": "Can bromodichloroacetic acid cause cancer in people?",
+      "name": "Bromodichloroacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "75-27-4": {
+      "title": "Can bromodichloromethane cause cancer in people?",
+      "name": "Bromodichloromethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-bromopropane": {
+      "title": "Can 1-bromopropane cause cancer in people?",
+      "name": "1-Bromopropane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "butylated-hydroxyanisole": {
+      "title": "Can butylated hydroxyanisole cause cancer in people?",
+      "name": "Butylated Hydroxyanisole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2425-06-1": {
+      "title": "Can captafol cause cancer in people?",
+      "name": "Captafol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "56-23-5": {
+      "title": "Can carbon tetrachloride cause cancer in people?",
+      "name": "Carbon Tetrachloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ceramic-fibers": {
+      "title": "Can fine ceramic fibers cause cancer in people?",
+      "name": "Ceramic Fibers (Respirable Size)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "chloramphenicol": {
+      "title": "Can chloramphenicol cause cancer in people?",
+      "name": "Chloramphenicol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "chlorendic-acid": {
+      "title": "Can chlorendic acid cause cancer in people?",
+      "name": "Chlorendic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "chlorinated-paraffins-c12-60-chlorine": {
+      "title": "Can some chlorinated paraffins cause cancer in people?",
+      "name": "Chlorinated Paraffins (C12, 60% Chlorine)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "chlorodibromoacetic-acid": {
+      "title": "Can chlorodibromoacetic acid cause cancer in people?",
+      "name": "Chlorodibromoacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-2-chloroethyl-3-cyclohexyl-1-nitrosourea": {
+      "title": "Can 1-(2-chloroethyl)-3-cyclohexyl-1-nitrosourea cause cancer in people?",
+      "name": "1-(2-Chloroethyl)-3-cyclohexyl-1-nitrosourea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "67-66-3": {
+      "title": "Can chloroform cause cancer in people?",
+      "name": "Chloroform",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "3-chloro-2-methylpropene": {
+      "title": "Can 3-chloro-2-methylpropene cause cancer in people?",
+      "name": "3-Chloro-2-methylpropene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-chloro-o-phenylenediamine": {
+      "title": "Can 4-chloro-o-phenylenediamine cause cancer in people?",
+      "name": "4-Chloro-o-phenylenediamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "126-99-8": {
+      "title": "Can chloroprene cause cancer in people?",
+      "name": "Chloroprene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "p-chloro-o-toluidine-and-its-hydrochloride": {
+      "title": "Can p-chloro-o-toluidine cause cancer in people?",
+      "name": "p-Chloro-o-toluidine and Its Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "chlorozotocin": {
+      "title": "Can chlorozotocin cause cancer in people?",
+      "name": "Chlorozotocin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "cisplatin": {
+      "title": "Can cisplatin cause cancer in people?",
+      "name": "Cisplatin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "cobalt-and-cobalt-compounds-that-release-cobalt-ions-in-vivo": {
+      "title": "Can cobalt cause cancer in people?",
+      "name": "Cobalt and Cobalt Compounds That Release Cobalt Ions In Vivo",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "cobalt-tungsten-carbide-powders-and-hard-metals": {
+      "title": "Can powders of cobalt and tungsten carbide cause cancer in people?",
+      "name": "Cobalt–Tungsten Carbide: Powders and Hard Metals",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "p-cresidine": {
+      "title": "Can p-cresidine cause cancer in people?",
+      "name": "p-Cresidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "98-82-8": {
+      "title": "Can cumene cause cancer in people?",
+      "name": "Cumene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "cupferron": {
+      "title": "Can cupferron cause cancer in people?",
+      "name": "Cupferron",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dacarbazine": {
+      "title": "Can dacarbazine cause cancer in people?",
+      "name": "Dacarbazine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "danthron": {
+      "title": "Can danthron cause cancer in people?",
+      "name": "Danthron",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-4-diaminoanisole-sulfate": {
+      "title": "Can 2,4-diaminoanisole sulfate cause cancer in people?",
+      "name": "2,4-Diaminoanisole Sulfate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "95-80-7": {
+      "title": "Can 2,4-diaminotoluene cause cancer in people?",
+      "name": "2,4-Diaminotoluene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "diazoaminobenzene": {
+      "title": "Can diazoaminobenzene cause cancer in people?",
+      "name": "Diazoaminobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenz-a-h-acridine": {
+      "title": "Can dibenz[a,h]acridine cause cancer in people?",
+      "name": "Dibenz[a,h]acridine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenz-a-j-acridine": {
+      "title": "Can dibenz[a,j]acridine cause cancer in people?",
+      "name": "Dibenz[a,j]acridine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "53-70-3": {
+      "title": "Can dibenz[a,h]anthracene cause cancer in people?",
+      "name": "Dibenz[a,h]anthracene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "7h-dibenzo-c-g-carbazole": {
+      "title": "Can 7H-dibenzo[c,g]carbazole cause cancer in people?",
+      "name": "7H-Dibenzo[c,g]carbazole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenzo-a-e-pyrene": {
+      "title": "Can dibenzo[a,e]pyrene cause cancer in people?",
+      "name": "Dibenzo[a,e]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenzo-a-h-pyrene": {
+      "title": "Can dibenzo[a,h]pyrene cause cancer in people?",
+      "name": "Dibenzo[a,h]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenzo-a-i-pyrene": {
+      "title": "Can dibenzo[a,i]pyrene cause cancer in people?",
+      "name": "Dibenzo[a,i]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibenzo-a-l-pyrene": {
+      "title": "Can dibenzo[a,l]pyrene cause cancer in people?",
+      "name": "Dibenzo[a,l]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dibromoacetic-acid": {
+      "title": "Can dibromoacetic acid cause cancer in people?",
+      "name": "Dibromoacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "96-12-8": {
+      "title": "Can 1,2-dibromo-3-chloropropane cause cancer in people?",
+      "name": "1,2-Dibromo-3-chloropropane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "106-93-4": {
+      "title": "Can 1,2-dibromoethane cause cancer in people?",
+      "name": "1,2-Dibromoethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2-3-dibromo-1-propanol": {
+      "title": "Can 2,3-dibromo-1-propanol cause cancer in people?",
+      "name": "2,3-Dibromo-1-propanol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "79-43-6": {
+      "title": "Can dichloroacetic acid cause cancer in people?",
+      "name": "Dichloroacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "106-46-7": {
+      "title": "Can 1,4-dichlorobenzene cause cancer in people?",
+      "name": "1,4-Dichlorobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "91-94-1": {
+      "title": "Can 3,3'-dichlorobenzidine cause cancer in people?",
+      "name": "3,3′-Dichlorobenzidine and Its Dihydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "50-29-3": {
+      "title": "Can DDT cause cancer in people?",
+      "name": "Dichlorodiphenyltrichloroethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "107-06-2": {
+      "title": "Can 1,2-dichloroethane cause cancer in people?",
+      "name": "1,2-Dichloroethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "75-09-2": {
+      "title": "Can dichloromethane cause cancer in people?",
+      "name": "Dichloromethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "542-75-6": {
+      "title": "Can 1,3-dichloropropene cause cancer in people?",
+      "name": "1,3-Dichloropropene (Technical Grade)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "diepoxybutane": {
+      "title": "Can diepoxybutane cause cancer in people?",
+      "name": "Diepoxybutane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "diesel-exhaust-particulates": {
+      "title": "Can soot from diesel engines cause cancer in people?",
+      "name": "Diesel Exhaust Particulates",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "117-81-7": {
+      "title": "Can di(2-ethylhexyl) phthalate cause cancer in people?",
+      "name": "Di(2-ethylhexyl) Phthalate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "64-67-5": {
+      "title": "Can diethyl sulfate cause cancer in people?",
+      "name": "Diethyl Sulfate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "diglycidyl-resorcinol-ether": {
+      "title": "Can diglycidyl resorcinol ether cause cancer in people?",
+      "name": "Diglycidyl Resorcinol Ether",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "3-3-dimethoxybenzidine": {
+      "title": "Can 3,3′-dimethoxybenzidine cause cancer in people?",
+      "name": "3,3′-Dimethoxybenzidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-dimethylaminoazobenzene": {
+      "title": "Can 4-dimethylaminoazobenzene cause cancer in people?",
+      "name": "4-Dimethylaminoazobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "119-93-7": {
+      "title": "Can 3,3′-dimethylbenzidine cause cancer in people?",
+      "name": "3,3′-Dimethylbenzidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dimethylcarbamoyl-chloride": {
+      "title": "Can dimethylcarbamoyl chloride cause cancer in people?",
+      "name": "Dimethylcarbamoyl Chloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-1-dimethylhydrazine": {
+      "title": "Can 1,1-dimethylhydrazine cause cancer in people?",
+      "name": "1,1-Dimethylhydrazine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "77-78-1": {
+      "title": "Can dimethyl sulfate cause cancer in people?",
+      "name": "Dimethyl Sulfate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dimethylvinyl-chloride": {
+      "title": "Can dimethylvinyl chloride cause cancer in people?",
+      "name": "Dimethylvinyl Chloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-6-dinitropyrene": {
+      "title": "Can 1,6-dinitropyrene cause cancer in people?",
+      "name": "1,6-Dinitropyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-8-dinitropyrene": {
+      "title": "Can 1,8-dinitropyrene cause cancer in people?",
+      "name": "1,8-Dinitropyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "123-91-1": {
+      "title": "Can 1,4-dioxane cause cancer in people?",
+      "name": "1,4-Dioxane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "disperse-blue-1": {
+      "title": "Can the dye Disperse Blue 1 cause cancer in people?",
+      "name": "Disperse Blue 1",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dyes-metabolized-to-3-3-dimethoxybenzidine-3-3-dimethoxybenzidine-dye-class": {
+      "title": "Can dyes that break down to 3,3′-dimethoxybenzidine cause cancer in people?",
+      "name": "Dyes Metabolized to 3,3′-Dimethoxybenzidine (3,3′-Dimethoxybenzidine Dye Class)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "dyes-metabolized-to-3-3-dimethylbenzidine-3-3-dimethylbenzidine-dye-class": {
+      "title": "Can dyes that break down to 3,3′-dimethylbenzidine cause cancer in people?",
+      "name": "Dyes Metabolized to 3,3′-Dimethylbenzidine (3,3′-Dimethylbenzidine Dye Class)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "106-89-8": {
+      "title": "Can epichlorohydrin cause cancer in people?",
+      "name": "Epichlorohydrin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "96-45-7": {
+      "title": "Can ethylene thiourea cause cancer in people?",
+      "name": "Ethylene Thiourea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ethyl-methanesulfonate": {
+      "title": "Can ethyl methanesulfonate cause cancer in people?",
+      "name": "Ethyl Methanesulfonate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "110-00-9": {
+      "title": "Can furan cause cancer in people?",
+      "name": "Furan",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "glass-wool-fibers-inhalable-certain": {
+      "title": "Can some fibers of glass wool cause cancer in people?",
+      "name": "Glass Wool Fibers (Inhalable), Certain",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "glycidol": {
+      "title": "Can glycidol cause cancer in people?",
+      "name": "Glycidol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "118-74-1": {
+      "title": "Can hexachlorobenzene cause cancer in people?",
+      "name": "Hexachlorobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "67-72-1": {
+      "title": "Can hexachloroethane cause cancer in people?",
+      "name": "Hexachloroethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "hexamethylphosphoramide": {
+      "title": "Can hexamethylphosphoramide cause cancer in people?",
+      "name": "Hexamethylphosphoramide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "302-01-2": {
+      "title": "Can hydrazine cause cancer in people?",
+      "name": "Hydrazine and Hydrazine Sulfate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "122-66-7": {
+      "title": "Can 1,2-diphenylhydrazine cause cancer in people?",
+      "name": "Hydrazobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "193-39-5": {
+      "title": "Can indeno[1,2,3-cd]pyrene cause cancer in people?",
+      "name": "Indeno[1,2,3-cd]pyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "iron-dextran-complex": {
+      "title": "Can iron dextran complex cause cancer in people?",
+      "name": "Iron Dextran Complex",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "isoprene": {
+      "title": "Can isoprene cause cancer in people?",
+      "name": "Isoprene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "143-50-0": {
+      "title": "Can chlordecone cause cancer in people?",
+      "name": "Kepone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "7439-92-1": {
+      "title": "Can lead cause cancer in people?",
+      "name": "Lead and Lead Compounds",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "lindane-hexachlorocyclohexane-technical-grade-and-other-hexachlorocyclohexane-isomers": {
+      "title": "Can lindane cause cancer in people?",
+      "name": "Lindane, Hexachlorocyclohexane (Technical Grade), and Other Hexachlorocyclohexane Isomers",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "75-55-8": {
+      "title": "Can 2-methylaziridine cause cancer in people?",
+      "name": "2-Methylaziridine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "5-methylchrysene": {
+      "title": "Can 5-methylchrysene cause cancer in people?",
+      "name": "5-Methylchrysene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-4-methylenebis-2-chloroaniline": {
+      "title": "Can 4,4′-methylenebis(2-chloroaniline) cause cancer in people?",
+      "name": "4,4′-Methylenebis(2-chloroaniline)",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "101-61-1": {
+      "title": "Can 4,4'-methylene bis(N,N'-dimethyl)aniline cause cancer in people?",
+      "name": "4,4′-Methylenebis(N,N-dimethyl)benzenamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-4-methylenedianiline-and-its-dihydrochloride": {
+      "title": "Can 4,4′-methylenedianiline cause cancer in people?",
+      "name": "4,4′-Methylenedianiline and Its Dihydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "methyleugenol": {
+      "title": "Can methyleugenol cause cancer in people?",
+      "name": "Methyleugenol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "methyl-methanesulfonate": {
+      "title": "Can methyl methanesulfonate cause cancer in people?",
+      "name": "Methyl Methanesulfonate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-methyl-n-nitro-n-nitrosoguanidine": {
+      "title": "Can N-methyl-N′-nitro-N-nitrosoguanidine cause cancer in people?",
+      "name": "N-Methyl-N′-Nitro-N-Nitrosoguanidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "metronidazole": {
+      "title": "Can metronidazole cause cancer in people?",
+      "name": "Metronidazole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "michlers-ketone": {
+      "title": "Can Michler’s ketone cause cancer in people?",
+      "name": "Michler’s Ketone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "2385-85-5": {
+      "title": "Can mirex cause cancer in people?",
+      "name": "Mirex",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "91-20-3": {
+      "title": "Can naphthalene cause cancer in people?",
+      "name": "Naphthalene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "nickel-metallic": {
+      "title": "Can metallic nickel cause cancer in people?",
+      "name": "Nickel, Metallic",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "nitrilotriacetic-acid": {
+      "title": "Can nitrilotriacetic acid cause cancer in people?",
+      "name": "Nitrilotriacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "o-nitroanisole": {
+      "title": "Can o-nitroanisole cause cancer in people?",
+      "name": "o-Nitroanisole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "98-95-3": {
+      "title": "Can nitrobenzene cause cancer in people?",
+      "name": "Nitrobenzene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "6-nitrochrysene": {
+      "title": "Can 6-nitrochrysene cause cancer in people?",
+      "name": "6-Nitrochrysene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "nitrofen": {
+      "title": "Can nitrofen cause cancer in people?",
+      "name": "Nitrofen",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "nitrogen-mustard-hydrochloride": {
+      "title": "Can nitrogen mustard hydrochloride cause cancer in people?",
+      "name": "Nitrogen Mustard Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "nitromethane": {
+      "title": "Can nitromethane cause cancer in people?",
+      "name": "Nitromethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "79-46-9": {
+      "title": "Can 2-nitropropane cause cancer in people?",
+      "name": "2-Nitropropane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-nitropyrene": {
+      "title": "Can 1-nitropyrene cause cancer in people?",
+      "name": "1-Nitropyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-nitropyrene": {
+      "title": "Can 4-nitropyrene cause cancer in people?",
+      "name": "4-Nitropyrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "924-16-3": {
+      "title": "Can N-nitroso-di-n-butylamine cause cancer in people?",
+      "name": "N-Nitrosodi-n-butylamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1116-54-7": {
+      "title": "Can N-nitrosodiethanolamine cause cancer in people?",
+      "name": "N-Nitrosodiethanolamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "55-18-5": {
+      "title": "Can N-nitrosodiethylamine cause cancer in people?",
+      "name": "N-Nitrosodiethylamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "62-75-9": {
+      "title": "Can N-nitrosodimethylamine cause cancer in people?",
+      "name": "N-Nitrosodimethylamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "621-64-7": {
+      "title": "Can N-nitrosodi-N-propylamine cause cancer in people?",
+      "name": "N-Nitrosodi-n-propylamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitroso-n-ethylurea": {
+      "title": "Can N-nitroso-N-ethylurea cause cancer in people?",
+      "name": "N-Nitroso-N-ethylurea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-n-nitrosomethylamino-1-3-pyridyl-1-butanone": {
+      "title": "Can 4-(N-nitrosomethylamino)-1-(3-pyridyl)-1-butanone cause cancer in people?",
+      "name": "4-(N-Nitrosomethylamino)-1-(3-pyridyl)-1-butanone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitroso-n-methylurea": {
+      "title": "Can N-nitroso-N-methylurea cause cancer in people?",
+      "name": "N-Nitroso-N-methylurea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitrosomethylvinylamine": {
+      "title": "Can N-nitrosomethylvinylamine cause cancer in people?",
+      "name": "N-Nitrosomethylvinylamine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitrosomorpholine": {
+      "title": "Can N-nitrosomorpholine cause cancer in people?",
+      "name": "N-Nitrosomorpholine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitrosonornicotine": {
+      "title": "Can N-nitrosonornicotine cause cancer in people?",
+      "name": "N-Nitrosonornicotine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitrosopiperidine": {
+      "title": "Can N-nitrosopiperidine cause cancer in people?",
+      "name": "N-Nitrosopiperidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "930-55-2": {
+      "title": "Can N-nitrosopyrrolidine cause cancer in people?",
+      "name": "N-Nitrosopyrrolidine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "n-nitrososarcosine": {
+      "title": "Can N-nitrososarcosine cause cancer in people?",
+      "name": "N-Nitrososarcosine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "o-nitrotoluene": {
+      "title": "Can o-nitrotoluene cause cancer in people?",
+      "name": "o-Nitrotoluene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "norethisterone": {
+      "title": "Can norethisterone cause cancer in people?",
+      "name": "Norethisterone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ochratoxin-a": {
+      "title": "Can ochratoxin A cause cancer in people?",
+      "name": "Ochratoxin A",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-4-oxydianiline": {
+      "title": "Can 4,4′-oxydianiline cause cancer in people?",
+      "name": "4,4′-Oxydianiline",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "oxymetholone": {
+      "title": "Can oxymetholone cause cancer in people?",
+      "name": "Oxymetholone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "87-86-5": {
+      "title": "Can pentachlorophenol cause cancer in people?",
+      "name": "Pentachlorophenol and By-products of Its Synthesis",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "phenacetin": {
+      "title": "Can phenacetin cause cancer in people?",
+      "name": "Phenacetin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "phenazopyridine-hydrochloride": {
+      "title": "Can phenazopyridine hydrochloride cause cancer in people?",
+      "name": "Phenazopyridine Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "phenolphthalein": {
+      "title": "Can phenolphthalein cause cancer in people?",
+      "name": "Phenolphthalein",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "phenoxybenzamine-hydrochloride": {
+      "title": "Can phenoxybenzamine hydrochloride cause cancer in people?",
+      "name": "Phenoxybenzamine Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "phenytoin-and-phenytoin-sodium": {
+      "title": "Can phenytoin cause cancer in people?",
+      "name": "Phenytoin and Phenytoin Sodium",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "polybrominated-biphenyls": {
+      "title": "Can polybrominated biphenyls cause cancer in people?",
+      "name": "Polybrominated Biphenyls",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1336-36-3": {
+      "title": "Can polychlorinated biphenyls cause cancer in people?",
+      "name": "Polychlorinated Biphenyls",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "procarbazine-and-its-hydrochloride": {
+      "title": "Can procarbazine cause cancer in people?",
+      "name": "Procarbazine and Its Hydrochloride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "progesterone": {
+      "title": "Can progesterone cause cancer in people?",
+      "name": "Progesterone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "1-3-propane-sultone": {
+      "title": "Can 1,3-propane sultone cause cancer in people?",
+      "name": "1,3-Propane Sultone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "57-57-8": {
+      "title": "Can β-propiolactone cause cancer in people?",
+      "name": "β-Propiolactone",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "75-56-9": {
+      "title": "Can propylene oxide cause cancer in people?",
+      "name": "Propylene Oxide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "propylthiouracil": {
+      "title": "Can propylthiouracil cause cancer in people?",
+      "name": "Propylthiouracil",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "reserpine": {
+      "title": "Can reserpine cause cancer in people?",
+      "name": "Reserpine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "riddelliine": {
+      "title": "Can riddelliine cause cancer in people?",
+      "name": "Riddelliine",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "safrole": {
+      "title": "Can safrole cause cancer in people?",
+      "name": "Safrole",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "7446-34-6": {
+      "title": "Can selenium sulfide cause cancer in people?",
+      "name": "Selenium Sulfide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "streptozotocin": {
+      "title": "Can streptozotocin cause cancer in people?",
+      "name": "Streptozotocin",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "100-42-5": {
+      "title": "Can styrene cause cancer in people?",
+      "name": "Styrene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "styrene-7-8-oxide": {
+      "title": "Can styrene oxide cause cancer in people?",
+      "name": "Styrene-7,8-oxide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "sulfallate": {
+      "title": "Can sulfallate cause cancer in people?",
+      "name": "Sulfallate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "127-18-4": {
+      "title": "Can tetrachloroethylene cause cancer in people?",
+      "name": "Tetrachloroethylene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "tetrafluoroethylene": {
+      "title": "Can tetrafluoroethylene cause cancer in people?",
+      "name": "Tetrafluoroethylene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "tetranitromethane": {
+      "title": "Can tetranitromethane cause cancer in people?",
+      "name": "Tetranitromethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "thioacetamide": {
+      "title": "Can thioacetamide cause cancer in people?",
+      "name": "Thioacetamide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-4-thiodianiline": {
+      "title": "Can 4,4′-thiodianiline cause cancer in people?",
+      "name": "4,4′-Thiodianiline",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "thiourea": {
+      "title": "Can thiourea cause cancer in people?",
+      "name": "Thiourea",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "toluene-diisocyanates": {
+      "title": "Can toluene diisocyanates cause cancer in people?",
+      "name": "Toluene Diisocyanates",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "8001-35-2": {
+      "title": "Can toxaphene cause cancer in people?",
+      "name": "Toxaphene",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "tribromoacetic-acid": {
+      "title": "Can tribromoacetic acid cause cancer in people?",
+      "name": "Tribromoacetic Acid",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "88-06-2": {
+      "title": "Can 2,4,6-trichlorophenol cause cancer in people?",
+      "name": "2,4,6-Trichlorophenol",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "96-18-4": {
+      "title": "Can 1,2,3-trichloropropane cause cancer in people?",
+      "name": "1,2,3-Trichloropropane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "tris-2-3-dibromopropyl-phosphate": {
+      "title": "Can tris(2,3-dibromopropyl) phosphate cause cancer in people?",
+      "name": "Tris(2,3-dibromopropyl) Phosphate",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ultraviolet-radiation-a": {
+      "title": "Can ultraviolet A light cause cancer in people?",
+      "name": "Ultraviolet Radiation A",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ultraviolet-radiation-b": {
+      "title": "Can ultraviolet B light cause cancer in people?",
+      "name": "Ultraviolet Radiation B",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "ultraviolet-radiation-c": {
+      "title": "Can ultraviolet C light cause cancer in people?",
+      "name": "Ultraviolet Radiation C",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "51-79-6": {
+      "title": "Can urethane cause cancer in people?",
+      "name": "Urethane",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "593-60-2": {
+      "title": "Can vinyl bromide cause cancer in people?",
+      "name": "Vinyl Bromide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "4-vinyl-1-cyclohexene-diepoxide": {
+      "title": "Can 4-vinyl-1-cyclohexene diepoxide cause cancer in people?",
+      "name": "4-Vinyl-1-cyclohexene Diepoxide",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    },
+    "vinyl-fluoride": {
+      "title": "Can vinyl fluoride cause cancer in people?",
+      "name": "Vinyl Fluoride",
+      "listing": "Reasonably anticipated to be a human carcinogen"
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "report": "Integrated Science Assessment for Lead",
+  "published": "2024-01-31",
+  "url": "https://www.epa.gov/isa/integrated-science-assessment-isa-lead",
+  "statements": {
+    "cognition-children": {
+      "title": "Does lead harm children's thinking and learning?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "attention-children": {
+      "title": "Does lead cause attention problems and hyperactivity in children?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "conduct-children": {
+      "title": "Does lead cause conduct disorders and aggression in children?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "anxiety-children": {
+      "title": "Does lead cause anxiety and depression in children?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "motor-children": {
+      "title": "Does lead harm children's motor skills?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "senses-children": {
+      "title": "Does lead harm children's hearing and vision?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "social-children": {
+      "title": "Does lead harm children's social skills?",
+      "topic": "Health of children",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "cognition-adults": {
+      "title": "Does lead harm thinking in adults?",
+      "topic": "Health of adults",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "mood-adults": {
+      "title": "Does lead cause mental health problems in adults?",
+      "topic": "Health of adults",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "senses-adults": {
+      "title": "Does lead harm adults' hearing and vision?",
+      "topic": "Health of adults",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "neurodegenerative": {
+      "title": "Does lead cause neurodegenerative disease?",
+      "topic": "Health of adults",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "heart": {
+      "title": "Does lead cause heart disease and deaths from it?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "kidneys": {
+      "title": "Does lead damage the kidneys?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "infections": {
+      "title": "Does lead weaken the immune system?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "allergy": {
+      "title": "Does lead cause allergies?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "autoimmunity": {
+      "title": "Does lead cause autoimmune disease?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "blood": {
+      "title": "Does lead harm red blood cells?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "pregnancy": {
+      "title": "Does lead harm pregnancy and birth?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "development": {
+      "title": "Does lead harm development?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "female-reproduction": {
+      "title": "Does lead harm female reproductive function?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "male-reproduction": {
+      "title": "Does lead harm male reproductive function?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "liver": {
+      "title": "Does lead damage the liver?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Suggestive"
+    },
+    "metabolism": {
+      "title": "Does lead cause metabolic disease?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "gut": {
+      "title": "Does lead harm the digestive system?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "hormones": {
+      "title": "Does lead harm the hormone system?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "bones": {
+      "title": "Does lead harm bones, teeth and muscles?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Likely to be causal"
+    },
+    "eyes": {
+      "title": "Does lead damage the eyes?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "lungs": {
+      "title": "Does lead harm breathing?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Inadequate"
+    },
+    "deaths": {
+      "title": "Does lead raise the overall risk of death?",
+      "topic": "Health",
+      "subfield": "2307",
+      "grade": "Causal"
+    },
+    "ecosystems-land": {
+      "title": "Does lead pollution change communities of plants and animals on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "ecosystems-freshwater": {
+      "title": "Does lead pollution change communities of life in fresh water?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "ecosystems-saltwater": {
+      "title": "Does lead pollution change communities of life in the sea?",
+      "topic": "Nature in the sea",
+      "subfield": "2304",
+      "grade": "Suggestive"
+    },
+    "plants-land-growth": {
+      "title": "Does lead slow the growth of plants on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "plants-freshwater-growth": {
+      "title": "Does lead slow the growth of water plants?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "plants-land-survival": {
+      "title": "Does lead kill plants on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Inadequate"
+    },
+    "invertebrates-land-survival": {
+      "title": "Does lead kill invertebrates on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "invertebrates-freshwater-survival": {
+      "title": "Does lead kill freshwater invertebrates?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "invertebrates-freshwater-growth": {
+      "title": "Does lead slow the growth of freshwater invertebrates?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "invertebrates-land-reproduction": {
+      "title": "Does lead harm the reproduction of invertebrates on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "invertebrates-saltwater-reproduction": {
+      "title": "Does lead harm the reproduction of invertebrates in the sea?",
+      "topic": "Nature in the sea",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "vertebrates-land-reproduction": {
+      "title": "Does lead harm the reproduction of wild birds, mammals and other vertebrates on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "vertebrates-freshwater-reproduction": {
+      "title": "Does lead harm the reproduction of freshwater fish and other vertebrates?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "vertebrates-land-survival": {
+      "title": "Does lead kill wild vertebrates on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "vertebrates-freshwater-survival": {
+      "title": "Does lead kill freshwater fish and other vertebrates?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Causal"
+    },
+    "vertebrates-saltwater-survival": {
+      "title": "Does lead kill fish and other vertebrates in the sea?",
+      "topic": "Nature in the sea",
+      "subfield": "2304",
+      "grade": "Suggestive"
+    },
+    "vertebrates-land-behavior": {
+      "title": "Does lead change the behavior of wild vertebrates on land?",
+      "topic": "Nature on land",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    },
+    "vertebrates-freshwater-behavior": {
+      "title": "Does lead change the behavior of freshwater fish and other vertebrates?",
+      "topic": "Nature in fresh water",
+      "subfield": "2304",
+      "grade": "Likely causal"
+    }
+  }
+}

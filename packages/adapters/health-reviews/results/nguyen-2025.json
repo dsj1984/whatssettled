@@ -1,0 +1,17 @@
+{
+  "doi": "10.1093/cvr/cvaf092",
+  "published": "2025-08-01",
+  "title": "Systematic review and meta-analysis of respiratory viral triggers for acute myocardial infarction and stroke",
+  "authors": "Nguyen et al. (2025)",
+  "results": {
+    "stroke": {
+      "title": "Does influenza raise the risk of a stroke in the weeks after it?",
+      "topic": "Infections and the heart",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "We found high-certainty evidence that influenza triggers stroke-influenza was associated with a 4.7-fold increased risk of stroke within the first 28 days following infection.",
+      "certainty": "high"
+    }
+  }
+}

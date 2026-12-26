@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd013588.pub2",
+  "published": "2023-04-11",
+  "title": "Interventions for patent ductus arteriosus (PDA) in preterm infants: an overview of Cochrane Systematic Reviews",
+  "authors": "Mitra et al. (2023)",
+  "results": {
+    "pda": {
+      "title": "Does indomethacin close an open ductus arteriosus in preterm infants with symptoms?",
+      "topic": "Newborn care",
+      "subfield": "2735",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "All available prostaglandin inhibitor drugs appear to be effective in symptomatic PDA closure compared to no treatment (high-certainty evidence for indomethacin; moderate-certainty evidence for ibuprofen; low-certainty evidence for early administration of acetaminophen).",
+      "certainty": "high"
+    }
+  }
+}

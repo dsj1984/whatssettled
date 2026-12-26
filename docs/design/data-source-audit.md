@@ -603,6 +603,40 @@ The page on [The Polish Rider](https://whatssettled.com/p/P65290-did-rembrandt-p
 - **Replication Wiki** of the University of Göttingen. `robots.txt` closes the whole site.
 - **World Atlas of Language Structures.** It could not be reached.
 
+### Health and life sciences, from the third review of 2026-12-26
+
+A third outside review asked for sources that record answers in medicine, health and biology, and not only questions. They were checked like those above, all on 2026-12-26.
+
+**Added:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| 94 reviews under CC BY, about 30 of them from Cochrane, found through Europe PMC | `health-reviews` | About 100 questions on treatments, prevention and care. High certainty gives a yes or a no, moderate certainty a rating, and very low certainty stays open. Low certainty gets no page | The Cochrane Library itself turns away AI readers. Its reviews under CC BY are open at Europe PMC |
+| [2018 Physical Activity Guidelines Advisory Committee](https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines) (public domain) | `activity-guidelines` | 78 conclusions with the grade of the panel | A grade also stands for "no link". So the sentence of the panel is the statement that is rated, and not our question |
+| [2025 Dietary Guidelines Advisory Committee](https://www.dietaryguidelines.gov/2025-advisory-committee-report) (public domain) | `dietary-guidelines` | 53 conclusions, the same way. It stands in for the USDA's own site of reviews, which refuses programs | "Grade not assignable" is open |
+| [IPBES global assessment](https://zenodo.org/records/3553579) (CC BY 4.0) | `ipbes` | 31 statements on nature. "Well established" is high confidence, "established but incomplete" is medium | Newer assessments have other licenses |
+| [EPA assessment of lead](https://www.epa.gov/isa/integrated-science-assessment-isa-lead) (public domain) | `epa-lead` | 47 verdicts on what lead does to people and nature | Its question on cancer is left to the pages below |
+| [EPA IRIS](https://www.epa.gov/iris) (public domain) | `epa-iris` | 268 chemicals, by the newest cancer rating of each. "Not enough data" is open, "not likely" is refuted | Four editions of the rules, each with its own words. The search pages forbid programs, and the export on epa.gov does not |
+| [Report on Carcinogens](https://ntp.niehs.nih.gov/whatwestudy/assessments/cancer/roc) (public domain) | `ntp-carcinogens` | 256 substances, known or expected to cause cancer. They share pages with the EPA's | The list is a PDF |
+| [EU Register of Health Claims](https://ec.europa.eu/food/food-feed-portal/screen/health-claims/eu-register) (CC BY 4.0) | `eu-health-claims` | About 1,100 questions such as whether calcium helps maintain bones. An allowed claim is approved. A refused one is rejected, only where the evidence was the reason | Claims refused for other reasons, such as ones about losing weight fast, say nothing about truth. Conditions of use hold doses and are dropped |
+| [European Medicines Agency](https://www.ema.europa.eu/en/medicines) (reuse with credit) | `ema-decisions` | Conditional approvals, what became of them, and refusals | The list only drops the mark once an approval is a standard one, so we remember who had it. Approvals in "exceptional circumstances" are another thing and stay out |
+| [ClinGen Evidence Repository](https://erepo.clinicalgenome.org/evrepo/) (CC0) | `clingen-variants` | About 14,200 changes in genes, judged by panels. It stands in for ClinVar, whose site forbids programs | The server needs over three minutes for the file, so a source can now ask for more time (`timeoutMs`) |
+| [IOC World Bird List](https://www.worldbirdnames.org/) 15.2, comparison with AviList, Clements and BirdLife (CC BY 3.0) | `bird-lists` | 11,556 birds. The four lists do not agree on 737 | The sites of AviList and Clements refuse programs, and this file holds what they say |
+| [World Register of Marine Species](https://www.marinespecies.org/) (CC BY) | `marine-species` | About 2,300 sharks, rays, ghost sharks, squids and octopuses. Names under inquiry are open, doubtful ones disputed | It does not want the whole list passed on, so only these groups are copied. Mere synonyms get no page |
+
+**Not usable:**
+
+- **IARC Monographs.** All rights reserved, for noncommercial use only.
+- **AHRQ Effective Health Care**, **USDA's evidence reviews**, **James Lind Alliance** and **NIHR.** They refuse programs. The alliance's top tens that appeared in papers under CC BY are in `priority-lists`.
+- **Conservation Evidence.** For noncommercial use only, and it turns away AI readers.
+- **NICE** and **Epistemonikos.** See the second review above.
+- **ClinVar** and **ClinicalTrials.gov.** The first is closed to programs. A registered trial says that somebody looks, and not what is settled.
+- **PEDro.** It rates the methods of trials and has no verdict on a treatment.
+- **IUCN Red List.** It turns away AI readers.
+- **California's Proposition 65 list**, **ECHA** and Australia's **TGA.** They refuse programs.
+- **American Ornithological Society.** States no terms. Its choices show in the lists above.
+- **Reproducibility Project: Cancer Biology.** Its data sits on OSF, which refuses programs. Its results reach us through FLoRA.
+
 ### Mathematics and computing, from the third review of 2026-12-26
 
 The part of the same review on mathematics and computing was checked the same day. Lists that record answers came first, because more open questions alone would lower the share that is settled.

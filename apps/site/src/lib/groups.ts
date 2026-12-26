@@ -118,6 +118,13 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     before(text('code'), '.'),
   ],
   'solar-cells': ({ text }) => [text('topic')],
+  // The effect, such as "maintenance of normal bones", then the food.
+  'health-claims': ({ text }) => [text('effect').toLowerCase(), text('food').toLowerCase()],
+  'eu-drugs': ({ text }) => [text('year')],
+  // What the change does to the protein of one gene, then the gene.
+  variants: ({ text }) => [`${text('gene')}, ${text('kind')}`, text('gene')],
+  birds: ({ text }) => [text('family'), text('order')],
+  'marine-species': ({ text }) => [text('family'), text('order')],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
   'crime-programs': ({ text }) => [text('subject')],
   'job-programs': ({ text }) => [`${text('subject')}, ${text('outcome')}`, text('subject')],

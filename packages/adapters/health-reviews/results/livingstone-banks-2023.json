@@ -1,0 +1,44 @@
+{
+  "doi": "10.1002/14651858.cd006103.pub8",
+  "published": "2023-05-05",
+  "title": "Nicotine receptor partial agonists for smoking cessation",
+  "authors": "Livingstone-Banks et al. (2023)",
+  "results": {
+    "varenicline": {
+      "title": "Does varenicline help people quit smoking?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "We found high-certainty evidence that varenicline helps more people to quit than placebo.",
+      "certainty": "high"
+    },
+    "varenicline-bupropion": {
+      "title": "Does varenicline help more people quit smoking than bupropion?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "We found high-certainty evidence that varenicline helps more people to quit than bupropion.",
+      "certainty": "high"
+    },
+    "varenicline-nicotine": {
+      "title": "Does varenicline help more people quit smoking than a single form of nicotine replacement?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "We found high-certainty evidence that varenicline helps more people to quit than a single form of nicotine replacement therapy (NRT).",
+      "certainty": "high"
+    },
+    "cytisine": {
+      "title": "Does cytisine help people quit smoking?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "moderate-certainty evidence",
+      "finding": "We found moderate-certainty evidence (limited by heterogeneity) that cytisine helps more people to quit smoking than placebo.",
+      "certainty": "moderate"
+    }
+  }
+}

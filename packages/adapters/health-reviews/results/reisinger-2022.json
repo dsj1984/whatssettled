@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/acps.13505",
+  "published": "2022-10-11",
+  "title": "Delirium-associated medication in people at risk: A systematic update review, meta-analyses, and GRADE-profiles",
+  "authors": "Reisinger et al. (2022)",
+  "results": {
+    "haloperidol": {
+      "title": "Does haloperidol raise the risk of delirium?",
+      "topic": "Delirium",
+      "subfield": "2738",
+      "result": "not_replicated",
+      "word": "high-quality evidence",
+      "finding": "Meta-analyses and GRADE level of evidence ratings show no increased delirium risk for Haloperidol (OR: 0.96, 95% CI 0.72-1.28; high-quality evidence), Olanzapine (OR: 0.25, 95% CI 0.15-0.40), Ketamine (OR: 0.72, 95% CI 0.35-1.46) or corticosteroids (OR: 0.69, 95% CI 0.32-1.50; moderate quality evidence, respectively).",
+      "certainty": "high"
+    }
+  }
+}

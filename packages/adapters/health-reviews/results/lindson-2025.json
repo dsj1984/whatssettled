@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/14651858.cd010216.pub10",
+  "published": "2025-11-10",
+  "title": "Electronic cigarettes for smoking cessation",
+  "authors": "Lindson et al. (2025)",
+  "results": {
+    "nicotine-replacement": {
+      "title": "Do e-cigarettes with nicotine help more people quit smoking than nicotine replacement therapy?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "Nicotine EC result in increased quit rates compared to nicotine replacement therapy (NRT) (high-certainty evidence).",
+      "certainty": "high"
+    },
+    "without-nicotine": {
+      "title": "Do e-cigarettes with nicotine help more people quit smoking than e-cigarettes without it?",
+      "topic": "Quitting smoking",
+      "subfield": "2739",
+      "result": "assessed_medium",
+      "word": "probably result",
+      "finding": "Nicotine EC probably result in increased quit rates compared to non-nicotine EC (moderate-certainty evidence, limited by imprecision).",
+      "certainty": "moderate"
+    }
+  }
+}

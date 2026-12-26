@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s10194-023-01671-5",
+  "published": "2023-10-10",
+  "title": "European Headache Federation (EHF) critical reappraisal and meta-analysis of oral drugs in migraine prevention - part 3: topiramate",
+  "authors": "Raffaelli et al. (2023)",
+  "results": {
+    "topiramate": {
+      "title": "Does topiramate prevent migraine?",
+      "topic": "Migraine",
+      "subfield": "2728",
+      "result": "confirmed",
+      "word": "high-quality evidence",
+      "finding": "There is high-quality evidence of the efficacy of topiramate in the prophylaxis of migraine, albeit its use poses a risk of adverse events that may lead to treatment discontinuation, with a negative effect on patient satisfaction and adherence to care.",
+      "certainty": "high"
+    }
+  }
+}

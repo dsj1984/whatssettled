@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s12883-020-01694-4",
+  "published": "2020-04-06",
+  "title": "Tranexamic acid is associated with reduced mortality, hemorrhagic expansion, and vascular occlusive events in traumatic brain injury - meta-analysis of randomized controlled trials",
+  "authors": "July et al. (2020)",
+  "results": {
+    "brain-injury": {
+      "title": "Does tranexamic acid reduce deaths after traumatic brain injury?",
+      "topic": "Emergency care",
+      "subfield": "2711",
+      "result": "confirmed",
+      "word": "high certainty of evidence",
+      "finding": "GRADE was performed for the RCT with low risk of bias subgroup, it showed a high certainty of evidence for lower mortality, less hemorrhage expansion, and similar need for neurosurgical intervention in TXA group compared to placebo group.",
+      "certainty": "high"
+    }
+  }
+}

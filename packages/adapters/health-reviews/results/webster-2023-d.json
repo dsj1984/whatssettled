@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/14651858.cd015248.pub2",
+  "published": "2023-02-23",
+  "title": "Positive pressure therapy for Ménière's disease",
+  "authors": "Webster et al. (2023)",
+  "results": {
+    "menieres-pressure": {
+      "title": "Does positive pressure therapy relieve Ménière's disease?",
+      "topic": "Balance and hearing",
+      "subfield": "2733",
+      "result": "stated_open",
+      "word": "very low certainty",
+      "finding": "There are few RCTs that compare this intervention to placebo or no treatment, and the evidence that is currently available from these studies is of low or very low certainty.",
+      "certainty": "very low"
+    }
+  }
+}

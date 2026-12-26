@@ -1,0 +1,17 @@
+{
+  "doi": "10.36660/abc.20250675",
+  "published": "2026-10-26",
+  "title": "Effectiveness of Implantable Cardioverter-Defibrillator Therapy for Primary Prevention in Patients with Nonischemic Heart Failure with Reduced Ejection Fraction",
+  "authors": "Rohde et al. (2026)",
+  "results": {
+    "sudden-death": {
+      "title": "Do implanted defibrillators prevent sudden cardiac death?",
+      "topic": "Heart",
+      "subfield": "2705",
+      "result": "confirmed",
+      "word": "high-certainty evidence",
+      "finding": "ICD therapy was associated with a statistically significant reduction in SCD (relative risk [RR] 0.41; 95%CI 0.26-0.65; high-certainty evidence) and cardiovascular mortality (RR 0.75; 95%CI 0.59-0.95; high-certainty evidence).",
+      "certainty": "high"
+    }
+  }
+}
