@@ -59,7 +59,7 @@ function instancesIn(item: RawItem) {
         submitter: wordOrNull(submitter),
         group: wordOrNull(group),
         // A star marks a value that nobody has proved to be the best.
-        objective: wordOrNull(objective.replace('*', '')),
+        objective: wordOrNull(objective.replaceAll('*', '')),
       },
     };
   });
