@@ -43,7 +43,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
 }
 {
   answers.length > 0 && (
-    <Section title="What is known" note="Each answer links to where it comes from.">
+    <Section title="What is known">
       <dl class="answers">
         {answers.map(({ question, kind, answer, quote, source, url }) => (
           <div>
@@ -60,7 +60,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
   )
 }
 {topic && topic.lists.length > 0 && <TopicLists topic={topic} />}
-<Section title="What each source says" note="Every source on record, with a link to it." id="evidence">
+<Section title="What each source says" id="evidence">
   <table class="stack" role="table">
     <caption class="vh">Every source on record, with a link to it</caption>
     <thead role="rowgroup">
@@ -90,7 +90,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
 </Section>
 {
   facts.length > 0 && (
-    <Section title="Details" note={says?.source ? `As given by ${says.source}.` : 'What the sources add.'}>
+    <Section title="Details" note={says?.source ? `As given by ${says.source}.` : undefined}>
       <dl class="facts">
         {facts.map((fact) => (
           <div>

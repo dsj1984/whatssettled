@@ -11,7 +11,7 @@ const MOST = 5;
 const events = Astro.props.events.toReversed();
 const groups = [events.slice(0, MOST), events.slice(MOST)].filter((group) => group.length > 0);
 ---
-<Section title="Timeline" note="Newest first." id="timeline">
+<Section title="Timeline" id="timeline">
   {
     groups.map((group, i) => {
       const list = (

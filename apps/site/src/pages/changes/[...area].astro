@@ -1,6 +1,5 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import DateLine from '../../components/DateLine.astro';
 import Picks from '../../components/Picks.astro';
 import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
@@ -38,7 +37,6 @@ const title = area ? `Recent changes: ${area.name}` : 'Recent changes';
       paper came out. Newest first. When we correct our own records, it is under
       <a href="/changes/ours">Corrections and updates</a> instead.
     </p>
-    <DateLine asOf={siteIndex().asOf} />
   </div>
   <section>
     <nav class="mb-7" aria-label="Areas"><Picks links={links} current={area ? `/changes/${area.slug}` : '/changes'} /></nav>

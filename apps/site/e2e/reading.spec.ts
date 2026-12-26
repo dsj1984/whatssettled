@@ -385,6 +385,16 @@ test('a reader searches, filters and sorts the sources, and can share the result
   await expect(rows.first()).toContainText('New data on hold');
 });
 
+test('each source shows its license and credit on request', async ({ page }) => {
+  await page.goto(PAGES.sources);
+  const row = page.getByRole('row', { name: /Example Registry/ });
+  const terms = row.locator('.license > div');
+  await expect(terms).toBeHidden();
+  await row.getByText('License', { exact: false }).first().click();
+  await expect(terms).toBeVisible();
+  await expect(terms).toContainText(/License|license/);
+});
+
 test('the rings of a field leave when another filter joins, and come back', async ({ page }) => {
   await page.goto('/browse/field/physics');
   const rings = page.locator('#explore-settled .share');
@@ -430,8 +440,10 @@ test('a page says when its sources were checked and when it last changed', async
   await dates.getByRole('link').click();
   await expect(page.locator('#checked')).toContainText('Formal Conjectures: ');
 
+  // The date for the whole site is in the footer alone.
   await page.goto(PAGES.field);
-  await expect(page.locator('.dates')).toContainText('Site last checked for updates');
+  await expect(page.locator('.dates')).toHaveCount(0);
+  await expect(page.getByRole('contentinfo')).toContainText('Last checked');
 });
 
 test('a reader copies the BibTeX entry of a problem', async ({ page, context }) => {

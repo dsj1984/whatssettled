@@ -25,7 +25,11 @@ export function filledAddresses(index: SiteIndex): string[] {
     const { own, collections } = fieldShares(index, filter.field ?? '');
     const shares = [...(own ? [own] : []), ...collections];
     return [
-      ...shares.flatMap(({ href, parts }) => [href, ...parts.map((part) => part.href)]),
+      ...shares.flatMap(({ href, settledHref, parts }) => [
+        href,
+        settledHref,
+        ...parts.map((part) => part.href),
+      ]),
       ...['open', 'settled'].map((ring) => hrefOf({ ...EVERYTHING, ...filter, ring })),
     ];
   });

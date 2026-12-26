@@ -1,5 +1,4 @@
 ---
-import DateLine from '../../components/DateLine.astro';
 import Section from '../../components/Section.astro';
 import { count } from '../../explore/view.ts';
 import Page from '../../layouts/Page.astro';
@@ -41,7 +40,6 @@ const parts = PARTS.map((part) => ({
       Statuses that changed because our records did. None of these is a new finding. Those are
       under <a href="/changes">Recent changes</a>.
     </p>
-    <DateLine asOf={siteIndex().asOf} />
   </div>
   {
     parts.map(({ reason, title, note, updates }) => (

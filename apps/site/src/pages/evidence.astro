@@ -1,6 +1,5 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import DateLine from '../components/DateLine.astro';
 import Section from '../components/Section.astro';
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
@@ -24,7 +23,6 @@ const hasMedical = parts.some(({ groups }) =>
     <p class="ask">What held up, what was overturned, what is in dispute and what is still to be found, across all fields.</p>
     <div class="band-links">
       <p>One problem can be in several groups. Each opens as a list that you can filter by field.</p>
-      <DateLine asOf={index.asOf} />
     </div>
   </div>
   {

@@ -86,6 +86,9 @@ Every page about something is built the same way, whatever its field.
 6. "About this page", always last: how to cite it, where its facts are from, when each of
    its sources was last checked, and how to report an error.
 
+A note says something that the name of the section does not. Leave it out otherwise. When
+the whole site was last checked is in the footer and on Sources, and not on other pages.
+
 Add no notes about our own process, such as who wrote a text or that nobody has reviewed a
 page. About says it once, and every page has "Report an error".
 
@@ -140,8 +143,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   collections count in small groups. `RingNote` links to the explanation, once on
   field pages and on Progress. The solid part is
   settled, the striped part was settled recently, and the color is the area.
-- Every ring has its own key beside it (`RingParts`), with the same three lines
-  everywhere. The home page has no words about how we count, to stay calm.
+- Every ring has its own key beside it: `RingParts`, or one line in a row of rings
+  (`RingRow`). The home page has no words about how we count, to stay calm.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 

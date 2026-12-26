@@ -33,6 +33,8 @@ export interface SettledShare {
   period: string;
   /** The list of everything it counts. */
   href: string;
+  /** The list of its settled problems, earlier and recent. */
+  settledHref: string;
   /** The parts of the ring, in the same words everywhere. */
   parts: { part: Part; text: string; count: number; href: string | null }[];
   /** Some problems are about health, so the page has to say that it gives no advice. */
@@ -378,6 +380,7 @@ function shareOf(
   const sizes = { done: done - recent, fresh: recent, rest: total - done };
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
+    settledHref: to('settled'),
     ...share,
     problems: inProblems(entries.length),
     period: period.text,
@@ -417,8 +420,6 @@ export const plainShare = perIndex((index): Pick<SettledShare, 'settled' | 'tota
 
 /** A percentage of fewer problems than this would say nothing. */
 export const LEAST_PROBLEMS = 5;
-/** More rings than this in one field would hide its list. */
-export const MOST_PARTS = 4;
 
 const entriesByField = perIndex((index) => {
   const byField = new Map<string, Entry[]>();
@@ -442,10 +443,6 @@ function sharesOf(index: SiteIndex, fields: readonly string[], period: Period): 
 
 interface FieldShares {
   own: FieldShare | null;
-  /** Its largest parts. */
-  parts: FieldShare[];
-  /** Every part is there. */
-  isComplete: boolean;
   /** Its large collections, on the page of a field without parts. */
   collections: FieldShare[];
 }
@@ -463,29 +460,21 @@ function collectionsIn(field: string, own: readonly Entry[], period: Period): Fi
     });
 }
 
-/** The ring of a field, and those of its parts. A part that holds the whole field adds nothing. */
+/** The ring of a field. Its parts are filters beside its list, so they have none there. */
 export function fieldShares(index: SiteIndex, field: string): FieldShares {
   const own = entriesByField(index).get(field) ?? [];
-  if (own.length < LEAST_PROBLEMS)
-    return { own: null, parts: [], isComplete: true, collections: [] };
+  if (own.length < LEAST_PROBLEMS) return { own: null, collections: [] };
   const period = periodFor(index, own);
-  const parts = fieldGroups(index).flatMap(({ filter, problems }) =>
-    filter.field &&
-    index.fields.get(filter.field)?.parent_id === field &&
-    problems.length < own.length
-      ? [{ id: filter.field, isLarge: problems.length >= LEAST_PROBLEMS }]
-      : [],
+  // A part that holds the whole field adds nothing.
+  const hasParts = fieldGroups(index).some(
+    ({ filter, problems }) =>
+      filter.field &&
+      index.fields.get(filter.field)?.parent_id === field &&
+      problems.length < own.length,
   );
-  const shown = parts.filter(({ isLarge }) => isLarge).slice(0, MOST_PARTS);
   return {
     own: sharesOf(index, [field], period)[0] ?? null,
-    parts: sharesOf(
-      index,
-      shown.map(({ id }) => id),
-      period,
-    ),
-    isComplete: shown.length === parts.length,
-    collections: parts.length > 0 ? [] : collectionsIn(field, own, period),
+    collections: hasParts ? [] : collectionsIn(field, own, period),
   };
 }
 
