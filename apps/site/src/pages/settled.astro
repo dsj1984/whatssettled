@@ -8,10 +8,19 @@ import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { aiAnswers } from '../lib/ai-answers.ts';
 import { coverage, LEAST_OF_EACH } from '../lib/coverage.ts';
-import { allShares, LEAST_PROBLEMS, whatARingIs } from '../lib/settled-share.ts';
+import {
+  allShares,
+  LEAST_PROBLEMS,
+  overallShare,
+  percentSettled,
+  plainShare,
+  whatARingIs,
+} from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 const { period, areas, tooFew } = allShares(siteIndex());
+const grouped = percentSettled(overallShare(siteIndex()));
+const plain = percentSettled(plainShare(siteIndex()));
 const covered = coverage(siteIndex());
 const { claims } = aiAnswers(siteIndex());
 ---
@@ -23,6 +32,11 @@ const { claims } = aiAnswers(siteIndex());
   <div class="band full">
     <h1>How much is settled?</h1>
     <p class="ask">{whatARingIs(period)}</p>
+    <p class="evidence">
+      <strong>{grouped}% of all problems are settled</strong>, or {plain}% when every entry counts
+      on its own. The {grouped}% counts long lists of similar entries, such as planets, in small
+      groups.
+    </p>
     <p class="evidence">
       {/* Without a single unchecked claim, the list was last read before we saved the claims. */}
       {claims.unchecked > 0 && (
