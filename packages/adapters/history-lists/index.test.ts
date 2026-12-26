@@ -80,3 +80,15 @@ it.each([
   ['U-47', 'U-47'],
   ['Le Griffon', 'Le Griffon'],
 ])('names the ship %s', (name, words) => expect(shipInWords(name)).toBe(words));
+
+it('says what the museum of a disputed painting writes', () => {
+  const record = records.find(({ native_id }) => native_id === 'polish-rider-author');
+  if (!record) throw new Error('The Polish Rider is missing');
+  expect(emitFacts(adapter, record).statements[0]?.context_json).toMatchObject({
+    facts: [
+      { name: 'What its museum says', value: expect.stringContaining('By Rembrandt') },
+      { name: 'Studies of the painting' },
+      { name: 'More about it' },
+    ],
+  });
+});

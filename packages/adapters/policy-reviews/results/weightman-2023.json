@@ -1,0 +1,26 @@
+{
+  "doi": "10.1002/cl2.1329",
+  "published": "2023-05-17",
+  "title": "Exploring the effect of case management in homelessness per components: A systematic review of effectiveness and implementation, with meta-analysis and thematic synthesis",
+  "authors": "Weightman et al. (2023)",
+  "results": {
+    "homelessness": {
+      "title": "Does a case manager help people out of homelessness?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "superior to usual care",
+      "finding": "Case management of any description was superior to usual care for homelessness outcomes",
+      "effect": "−0.51 standard deviations"
+    },
+    "mental-health": {
+      "title": "Does a case manager improve the mental health of homeless people?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "not_replicated",
+      "word": "not more or less effective",
+      "finding": "case management of any description was not more or less effective compared to usual care for an individual's mental health",
+      "effect": "0.02 standard deviations"
+    }
+  }
+}

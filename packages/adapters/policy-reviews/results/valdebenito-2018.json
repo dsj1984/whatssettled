@@ -1,0 +1,25 @@
+{
+  "doi": "10.4073/csr.2018.1",
+  "published": "2018-01-09",
+  "title": "School-based interventions for reducing disciplinary school exclusion: a systematic review",
+  "authors": "Valdebenito et al. (2018)",
+  "results": {
+    "short": {
+      "title": "Can schools reduce how often pupils are excluded?",
+      "topic": "Schools",
+      "subfield": "own:behavior-and-attendance",
+      "result": "confirmed",
+      "word": "small and significant drop",
+      "finding": "School-based interventions cause a small and significant drop in exclusion rates during the first six months after intervention (on average), but this effect is not sustained",
+      "trials": 37
+    },
+    "behaviour": {
+      "title": "Do school programs against exclusion improve antisocial behaviour?",
+      "topic": "Schools",
+      "subfield": "own:behavior-and-attendance",
+      "result": "not_replicated",
+      "word": "no impact",
+      "finding": "There is no impact of the interventions on antisocial behaviour"
+    }
+  }
+}

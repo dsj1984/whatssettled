@@ -1,0 +1,17 @@
+{
+  "doi": "10.1002/cl2.70019",
+  "published": "2025-01-17",
+  "title": "The effectiveness of psychosocial interventions for reducing problematic substance use, mental ill health, and housing instability in people experiencing homelessness in high income countries: A systematic review and meta-analysis",
+  "authors": "O'Leary et al. (2025)",
+  "results": {
+    "housing": {
+      "title": "Does psychological help keep homeless people housed?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "not_replicated",
+      "word": "statistically significant only for substance abuse and mental ill-health",
+      "finding": "psychosocial interventions were more effective than standard care in relation to all three of our outcomes of interest, although were statistically significant only for substance abuse and mental ill-health",
+      "effect": "−0.10 standard deviations"
+    }
+  }
+}

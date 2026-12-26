@@ -1,0 +1,17 @@
+{
+  "doi": "10.4073/csr.2018.3",
+  "published": "2018-02-28",
+  "title": "Effectiveness of interventions to reduce homelessness: a systematic review and meta-analysis",
+  "authors": "Munthe-Kaas et al. (2018)",
+  "results": {
+    "programs": {
+      "title": "Do housing programs and case managers reduce homelessness better than the usual services?",
+      "topic": "Homelessness",
+      "subfield": "own:housing",
+      "result": "confirmed",
+      "word": "performed better than the usual services",
+      "finding": "the included interventions performed better than the usual services in all comparisons",
+      "studies": 43
+    }
+  }
+}

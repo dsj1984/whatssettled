@@ -10,7 +10,7 @@ import {
 import { slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { ARTICLES, manifest } from './manifest.ts';
-import { QUESTIONS, SHIPS, TREASURE_QUESTIONS, TREASURES } from './names.ts';
+import { MORE_FACTS, QUESTIONS, SHIPS, TREASURE_QUESTIONS, TREASURES } from './names.ts';
 
 /** Later losses are fresh grief, or a matter for the police, and not yet history. */
 const LAST_YEAR = 1976;
@@ -117,13 +117,16 @@ function questionAbout(
     subfield: about.subfield,
     value: about.value,
     word: about.word,
-    ...(about.answer ? { facts: [{ name: 'The answer', value: about.answer }] } : {}),
+    facts: [
+      ...(about.answer ? [{ name: 'The answer', value: about.answer }] : []),
+      ...(MORE_FACTS[id] ?? []),
+    ],
   };
 }
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const list = listOf(item);
