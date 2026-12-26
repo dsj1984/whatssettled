@@ -1,0 +1,28 @@
+{
+  "report": "Climate Science Special Report, 2017: Our globally changing climate",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001311",
+  "statements": {
+    "natural-swings": {
+      "title": "Can natural swings such as El Niño explain decades of global warming?",
+      "topic": "Warming",
+      "subfield": "own:climate-change",
+      "grade": "Very high confidence",
+      "finding": "The global influence of natural variability, however, is limited to a small fraction of observed climate trends over decades."
+    },
+    "warmest": {
+      "title": "Are recent decades the warmest in 1,700 years?",
+      "topic": "Warming",
+      "subfield": "own:climate-change",
+      "grade": "High confidence",
+      "finding": "Longer-term climate records over past centuries and millennia indicate that average temperatures in recent decades over much of the world have been much higher, and have risen faster during this time period, than at any time in the past 1,700 years or more, the time period for which the global distribution of surface temperatures can be reconstructed."
+    },
+    "heavy-rain-world": {
+      "title": "Is heavy rain becoming more frequent around the world?",
+      "topic": "Rain",
+      "subfield": "own:extreme-weather",
+      "grade": "Very high confidence",
+      "finding": "The frequency and intensity of extreme heat and heavy precipitation events are increasing in most continental regions of the world."
+    }
+  }
+}

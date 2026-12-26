@@ -1,0 +1,24 @@
+{
+  "doi": "10.5194/acp-18-1379-2018",
+  "published": "2018-02-06",
+  "title": "Evidence for a continuous decline in lower stratospheric ozone offsetting ozone layer recovery",
+  "authors": "Ball et al. (2018)",
+  "results": {
+    "lower": {
+      "title": "Has ozone kept falling in the lowest part of the ozone layer since 1998?",
+      "topic": "The ozone layer",
+      "subfield": "own:atmosphere",
+      "result": "candidate",
+      "word": "has indeed continued to decline since 1998",
+      "finding": "Here we report evidence from multiple satellite measurements that ozone in the lower stratosphere between 60° S and 60° N has indeed continued to decline since 1998."
+    },
+    "cause": {
+      "title": "Why does ozone keep falling in the lowest part of the ozone layer?",
+      "topic": "The ozone layer",
+      "subfield": "own:atmosphere",
+      "result": "stated_open",
+      "word": "are not clear",
+      "finding": "The reasons for the continued reduction of lower stratospheric ozone are not clear; models do not reproduce these trends, and thus the causes now urgently need to be established."
+    }
+  }
+}

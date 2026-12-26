@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10750-023-05181-y",
+  "published": "2023-03-13",
+  "title": "A meta-analysis of drought effects on litter decomposition in streams",
+  "authors": "Ferreira et al. (2023)",
+  "results": {
+    "leaves": {
+      "title": "Does drought slow the decay of leaves in streams?",
+      "topic": "Life in rivers",
+      "subfield": "own:droughts",
+      "result": "confirmed",
+      "word": "reduced litter decomposition by 43% overall",
+      "finding": "Drought reduced litter decomposition by 43% overall, which can impact energy and matter fluxes along heterotrophic food webs."
+    }
+  }
+}

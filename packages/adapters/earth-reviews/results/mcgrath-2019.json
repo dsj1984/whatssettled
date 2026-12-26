@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/essd-11-355-2019",
+  "published": "2019-03-11",
+  "title": "A rare intercomparison of nutrient analysis at sea: lessons learned and recommendations to enhance comparability of open-ocean nutrient data",
+  "authors": "McGrath et al. (2019)",
+  "results": {
+    "nutrients": {
+      "title": "Do ships agree on the nutrients in surface seawater, where there is little of them?",
+      "topic": "Ocean measurements",
+      "subfield": "own:measurement",
+      "result": "mixed",
+      "word": "The largest differences between data sets were observed in the low-nutrient surface waters",
+      "finding": "The largest differences between data sets were observed in the low-nutrient surface waters and results highlight the value of using three reference materials (low, middle and high concentration) to cover the full range of expected nutrients and identify bias and non-linearity in the calibrations."
+    }
+  }
+}

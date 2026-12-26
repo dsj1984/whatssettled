@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/jfr3.70125",
+  "published": "2025-09-22",
+  "title": "A Systematic Review of Forest Cover for Catchment‐Scale Flood Mitigation: A Nature‐Based Solution",
+  "authors": "Herath et al. (2025)",
+  "results": {
+    "forests": {
+      "title": "Does planting more forest lower flood peaks?",
+      "topic": "River floods",
+      "subfield": "own:floods",
+      "result": "confirmed",
+      "word": "reduce peak flow by 10%",
+      "finding": "For example, a 20% increase in forest cover tends to reduce peak flow by 10% across small, medium, and large catchments."
+    },
+    "clearing": {
+      "title": "Does clearing forest make floods higher?",
+      "topic": "River floods",
+      "subfield": "own:floods",
+      "result": "confirmed",
+      "word": "deforestation consistently increases peak flows",
+      "finding": "An asymmetric hydrological response is evident: deforestation consistently increases peak flows, whereas afforestation yields gradual reductions, which are shaped by forest maturity, spatial distribution, and modeling assumptions."
+    }
+  }
+}

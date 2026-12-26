@@ -1,0 +1,56 @@
+{
+  "report": "Climate Science Special Report, 2017: Extreme storms",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001317",
+  "statements": {
+    "hurricanes": {
+      "title": "Have people added to the rise in Atlantic hurricanes since the 1970s?",
+      "topic": "Hurricanes",
+      "subfield": "own:extreme-weather",
+      "grade": "Medium confidence",
+      "finding": "Human activities have contributed substantially to observed ocean–atmosphere variability in the Atlantic Ocean, and these changes have contributed to the observed upward trend in North Atlantic hurricane activity since the 1970s."
+    },
+    "hurricane-rain": {
+      "title": "Will hurricanes bring more rain in a warmer world?",
+      "topic": "Hurricanes",
+      "subfield": "own:extreme-weather",
+      "grade": "High confidence",
+      "finding": "For Atlantic and eastern North Pacific hurricanes and western North Pacific typhoons, increases are projected in precipitation rates and intensity."
+    },
+    "tornado-days": {
+      "title": "Do US tornadoes now come on fewer days, but more at a time?",
+      "topic": "Tornadoes",
+      "subfield": "own:extreme-weather",
+      "grade": "Medium confidence",
+      "finding": "Tornado activity in the United States has become more variable, particularly over the 2000s, with a decrease in the number of days per year with tornadoes and an increase in the number of tornadoes on these days."
+    },
+    "hail": {
+      "title": "Has hail become worse in the United States?",
+      "topic": "Hail",
+      "subfield": "own:extreme-weather",
+      "grade": "Low confidence",
+      "finding": "Confidence in past trends for hail and severe thunderstorm winds, however, is low."
+    },
+    "snowstorms": {
+      "title": "Are snowstorms rarer at the southern edge of the snowy United States?",
+      "topic": "Snow",
+      "subfield": "own:extreme-weather",
+      "grade": "Medium confidence",
+      "finding": "There has been a trend toward earlier snowmelt and a decrease in snowstorm frequency on the southern margins of climatologically snowy areas."
+    },
+    "arctic-storms": {
+      "title": "Does the warming Arctic bring severe winter storms to the United States?",
+      "topic": "Snow",
+      "subfield": "own:extreme-weather",
+      "grade": "Low confidence",
+      "finding": "Potential linkages between the frequency and intensity of severe winter storms in the United States and accelerated warming in the Arctic have been postulated, but they are complex, and, to some extent, contested, and confidence in the connection is currently low."
+    },
+    "rivers-in-sky": {
+      "title": "Will strong rivers of moist air strike the US West Coast more often?",
+      "topic": "Rain",
+      "subfield": "own:atmosphere",
+      "grade": "Medium confidence",
+      "finding": "The frequency and severity of landfalling “atmospheric rivers” on the U.S. West Coast (narrow streams of moisture that account for 30%–40% of the typical snowpack and annual precipitation in the region and are associated with severe flooding events) will increase as a result of increasing evaporation and resulting higher atmospheric water vapor that occurs with increasing temperature."
+    }
+  }
+}

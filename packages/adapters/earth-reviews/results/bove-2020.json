@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fmars.2020.00127",
+  "published": "2020-03-03",
+  "title": "Meta-Analysis Reveals Reduced Coral Calcification Under Projected Ocean Warming but Not Under Acidification Across the Caribbean Sea",
+  "authors": "Bove et al. (2020)",
+  "results": {
+    "acid": {
+      "title": "Does more acid seawater slow the growth of Caribbean corals?",
+      "topic": "Coral reefs",
+      "subfield": "1910",
+      "result": "not_replicated",
+      "word": "did not clearly reduce calcification rates",
+      "finding": "Calcification rates were reduced for corals reared under warming alone, but acidification and the combination of both stressors did not clearly reduce calcification rates."
+    },
+    "warming": {
+      "title": "Does warmer water slow the growth of Caribbean corals?",
+      "topic": "Coral reefs",
+      "subfield": "1910",
+      "result": "confirmed",
+      "word": "Calcification rates were reduced for corals reared under warming alone",
+      "finding": "Calcification rates were reduced for corals reared under warming alone, but acidification and the combination of both stressors did not clearly reduce calcification rates."
+    }
+  }
+}

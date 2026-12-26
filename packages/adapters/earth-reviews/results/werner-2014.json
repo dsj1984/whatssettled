@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0088834",
+  "published": "2014-02-25",
+  "title": "Allometries of Maximum Growth Rate versus Body Mass at Maximum Growth Indicate That Non-Avian Dinosaurs Had Growth Rates Typical of Fast Growing Ectothermic Sauropsids",
+  "authors": "Werner and Griebeler (2014)",
+  "results": {
+    "growth": {
+      "title": "Can growth rates alone show whether dinosaurs were warm-blooded?",
+      "topic": "Dinosaurs",
+      "subfield": "own:ancient-life",
+      "result": "not_replicated",
+      "word": "impossible to rule out either of the two thermoregulation strategies",
+      "finding": "Compared to other vertebrate growth rates, the overall high variability in growth rates of extant groups and the high overlap between individual growth rates of endothermic and ectothermic extant species make it impossible to rule out either of the two thermoregulation strategies for studied dinosaurs."
+    }
+  }
+}

@@ -964,6 +964,27 @@ Checked 2026-12-26, after an outside review of the site asked for these subjects
 - **NIST's review of firearm examination.** Not yet published.
 - **Solar cell efficiency tables, version 68.** CC BY-NC. Version 69 is CC BY and can replace 66 once its text is in an open archive.
 
+### Water, oceans, weather, natural hazards, maps and fossils
+
+Checked 2026-12-26, after a fourth outside review found these subjects thin. Fossils had 42 open questions and no answers. All sources were copied once.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [US Geological Survey FAQs](https://www.usgs.gov/faqs) | `earth-answers` | Work of the US government | 41 questions on earthquakes, volcanoes, landslides, floods and the magnetic field | The words that decide each one are on the page. "Sometimes" is a candidate, "geophysicists differ" and "no one knows" are open |
+| [Ocean Facts](https://oceanservice.noaa.gov/facts/), National Ocean Service | `earth-answers` | Work of the US government | 29 questions on the ocean and the shape of the Earth | The same |
+| [Severe Weather 101](https://www.nssl.noaa.gov/education/svrwx101/), National Severe Storms Laboratory | `earth-answers` | Work of the US government | 22 questions on tornadoes, lightning, hail and snow | The same |
+| [Weather and climate extremes](https://wmo.int/), World Meteorological Organization | `earth-answers` | Text may be reproduced with an acknowledgement | 9 weather records that its experts checked | A record that the experts accepted is settled. One that they rejected is not found |
+| 129 papers | `earth-reviews` | CC BY, checked in OpenAlex and, where it says so, in Crossref | 141 findings on water, oceans, weather, hazards, maps, measurement and fossils | Each finding is a sentence of the abstract. A review or a long record can support or reject a claim. A single study that supports one side of a debate is mostly a candidate |
+| Climate Science Special Report, 2017, eight chapters on [NASA's report server](https://ntrs.nasa.gov/citations/20180001310) | `climate-science-report` | Work of the US government | 28 findings with a rating | High and very high confidence are high. "Medium to high" is medium. Findings that `nca5` has are left out |
+
+**Looked at and not used:**
+
+- **The rest of the US Geological Survey's FAQs.** The site stopped answering after about 55 pages, so only those are used.
+- **Storm Prediction Center.** Its robots.txt closes the site.
+- **Hurricane questions of NOAA's Atlantic laboratory.** It refuses automated readers.
+- **The table of weather extremes of the World Meteorological Organization.** It loads by script. Its press releases say what the experts decided.
+- **Lists of dinosaurs and of state weather records.** Large sets of near-identical entries, which would hide the other subjects.
+
 ### Settled questions for fields that had almost none
 
 Checked 2026-12-26. Materials, chemical engineering, the environment, climate and farming showed 0 to 7% settled, because their sources were lists of open questions. These sources record answers. All were copied once, so nothing needs upkeep.

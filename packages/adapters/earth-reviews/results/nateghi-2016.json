@@ -1,0 +1,32 @@
+{
+  "doi": "10.1371/journal.pone.0158375",
+  "published": "2016-08-10",
+  "title": "Statistical Analysis of the Effectiveness of Seawalls and Coastal Forests in Mitigating Tsunami Impacts in Iwate and Miyagi Prefectures",
+  "authors": "Nateghi et al. (2016)",
+  "results": {
+    "tall": {
+      "title": "Did tall seawalls save lives in Japan's tsunamis?",
+      "topic": "Tsunamis",
+      "subfield": "own:disaster-prevention",
+      "result": "confirmed",
+      "word": "reducing both death rates and the damage rates of residential buildings",
+      "finding": "We analyze municipality-level and sub-municipality-level data on the impacts of the 1896, 1933, 1960, and 2011 tsunamis, finding that seawalls larger than 5 m in height generally have served a protective role in these past events, reducing both death rates and the damage rates of residential buildings."
+    },
+    "low": {
+      "title": "Did low seawalls protect towns in Japan's tsunamis?",
+      "topic": "Tsunamis",
+      "subfield": "own:disaster-prevention",
+      "result": "not_replicated",
+      "word": "encouraged development in vulnerable areas and exacerbated damage",
+      "finding": "However, seawalls smaller than 5 m in height appear to have encouraged development in vulnerable areas and exacerbated damage."
+    },
+    "forests": {
+      "title": "Did coastal forests go with fewer deaths in Japan's tsunamis?",
+      "topic": "Tsunamis",
+      "subfield": "own:disaster-prevention",
+      "result": "candidate",
+      "word": "inversely related to death and destruction rates",
+      "finding": "Moreover, the area of coastal forests was found to be inversely related to death and destruction rates, indicating that forests either mitigated the impacts of these tsunamis, or displaced development that would otherwise have been damaged."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-017-08481-1",
+  "published": "2017-08-11",
+  "title": "Global assessment of flood and storm extremes with increased temperatures",
+  "authors": "Wasko and Sharma (2017)",
+  "results": {
+    "floods": {
+      "title": "Does heavier rain in a warmer world always bring bigger floods?",
+      "topic": "Floods",
+      "subfield": "own:floods",
+      "result": "not_replicated",
+      "word": "little evidence to suggest that increases in heavy rainfall events at higher temperatures result in similar increases in streamflow",
+      "finding": "We find little evidence to suggest that increases in heavy rainfall events at higher temperatures result in similar increases in streamflow, with most regions throughout the world showing decreased streamflow with higher temperatures."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0178979",
+  "published": "2017-06-05",
+  "title": "Reproducibility of up-flow column percolation tests for contaminated soils",
+  "authors": "Yasutaka et al. (2017)",
+  "results": {
+    "soil": {
+      "title": "Do laboratories agree on what washes out of polluted soil?",
+      "topic": "Soil tests",
+      "subfield": "own:measurement",
+      "result": "confirmed",
+      "word": "Overall results showed good reproducibility",
+      "finding": "Overall results showed good reproducibility (expressed in terms of the coefficient of variation, CV, calculated by dividing the standard deviation by the mean), as the CV was lower than 30% in more than 90% of the test results associated with Soil I."
+    }
+  }
+}

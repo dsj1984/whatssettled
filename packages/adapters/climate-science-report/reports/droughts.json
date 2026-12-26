@@ -1,0 +1,49 @@
+{
+  "report": "Climate Science Special Report, 2017: Droughts, floods and wildfires",
+  "published": "2017-11-03",
+  "url": "https://ntrs.nasa.gov/citations/20180001310",
+  "statements": {
+    "dust-bowl": {
+      "title": "Is the Dust Bowl of the 1930s still the worst drought in US records?",
+      "topic": "Droughts",
+      "subfield": "own:droughts",
+      "grade": "Very high confidence",
+      "finding": "Recent droughts and associated heat waves have reached record intensity in some regions of the United States; however, by geographical scale and duration, the Dust Bowl era of the 1930s remains the benchmark drought and extreme heat event in the historical record."
+    },
+    "drought-rain": {
+      "title": "Have people changed the lack of rain in recent US droughts?",
+      "topic": "Droughts",
+      "subfield": "own:droughts",
+      "grade": "High confidence",
+      "finding": "Little evidence is found for a human influence on observed precipitation deficits, but much evidence is found for a human influence on surface soil moisture deficits due to increased evapotranspiration caused by higher temperatures."
+    },
+    "drought-soil": {
+      "title": "Will most US soils become drier as the climate warms?",
+      "topic": "Droughts",
+      "subfield": "own:droughts",
+      "grade": "Medium confidence",
+      "finding": "Future decreases in surface (top 10 cm) soil moisture from anthropogenic forcing over most of the United States are likely as the climate warms under higher scenarios."
+    },
+    "snowpack": {
+      "title": "Is human warming melting the snow of the western United States earlier?",
+      "topic": "Snow",
+      "subfield": "2312",
+      "grade": "High confidence",
+      "finding": "Earlier spring melt and reduced snow water equivalent have been formally attributed to human-induced warming and will very likely be exacerbated as the climate continues to warm."
+    },
+    "river-floods": {
+      "title": "Has human warming made US rivers flood more?",
+      "topic": "Floods",
+      "subfield": "own:floods",
+      "grade": "Medium confidence",
+      "finding": "However, formal attribution approaches have not established a significant connection of increased riverine flooding to human-induced climate change, and the timing of any emergence of a future detectable anthropogenic change in flooding is unclear."
+    },
+    "fires": {
+      "title": "Are there more large forest fires in the western United States than in the 1980s?",
+      "topic": "Wildfires",
+      "subfield": "own:extreme-weather",
+      "grade": "High confidence",
+      "finding": "The incidence of large forest fires in the western United States and Alaska has increased since the early 1980s and is projected to further increase in those regions as the climate warms, with profound changes to certain ecosystems."
+    }
+  }
+}

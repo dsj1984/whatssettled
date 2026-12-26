@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0048990",
+  "published": "2012-11-07",
+  "title": "A Phylogenomic Approach to Vertebrate Phylogeny Supports a Turtle-Archosaur Affinity and a Possible Paraphyletic Lissamphibia",
+  "authors": "Fong et al. (2012)",
+  "results": {
+    "turtles": {
+      "title": "Are turtles close relatives of crocodiles and birds?",
+      "topic": "Origins of animal groups",
+      "subfield": "own:ancient-life",
+      "result": "candidate",
+      "word": "support emerged for a sister relationship between turtles and either crocodilians or archosaurs",
+      "finding": "After removing putatively biased sites, support emerged for a sister relationship between turtles and either crocodilians or archosaurs, as well as for a caecilian-salamander sister relationship within Lissamphibia, with Lissamphibia potentially paraphyletic."
+    }
+  }
+}

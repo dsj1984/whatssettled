@@ -15,7 +15,8 @@ const statementSchema = z.strictObject({
   /** What the panel looked at, as a question in our words. */
   title: z.string().endsWith('?'),
   topic: z.string().min(1),
-  subfield: z.string().regex(/^\d{4}$/),
+  /** The code of a subfield, or one of our own parts. */
+  subfield: z.string().regex(/^(?:\d{4}|own:[a-z-]+)$/),
   /** As the report writes it, such as "Moderate". */
   grade: z.string().min(1),
   /** The sentence of the report, which can also say that there is no effect. */

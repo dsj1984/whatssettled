@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/lom3.10300",
+  "published": "2019-01-09",
+  "title": "An international intercomparison of stable carbon isotope composition measurements of dissolved inorganic carbon in seawater",
+  "authors": "Cheng et al. (2019)",
+  "results": {
+    "carbon": {
+      "title": "Do laboratories measure the carbon in seawater as exactly as ocean science needs?",
+      "topic": "Ocean measurements",
+      "subfield": "own:measurement",
+      "result": "mixed",
+      "word": "is attainable, but only if",
+      "finding": "Our results demonstrate that the accuracy/uncertainty target proposed by the Global Ocean Observing System (±0.05‰) is attainable, but only if an aqueous phase reference material for δ13C‐DIC is made available and used by the measurement community."
+    }
+  }
+}

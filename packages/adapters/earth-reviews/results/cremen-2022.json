@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-021-27807-2",
+  "published": "2022-02-08",
+  "title": "Investigating the potential effectiveness of earthquake early warning across Europe",
+  "authors": "Cremen et al. (2022)",
+  "results": {
+    "warning": {
+      "title": "Could earthquake early warning work in Europe?",
+      "topic": "Earthquakes",
+      "subfield": "own:disaster-prevention",
+      "result": "mixed",
+      "word": "under certain conditions, EEW could be effective for some parts of Europe",
+      "finding": "Our mapped feasibility results show that, under certain conditions, EEW could be effective for some parts of Europe."
+    }
+  }
+}
