@@ -67,7 +67,7 @@ the 1,500 whose papers are cited most have $42, once, as `arxiv`, and the rest f
 have $37, once, as `arxiv-rest`. They are fixed in `questions/arxiv-papers.json`, and the model reads the abstract too. Until
 January 17, 2027 a ceiling (`CEILING` in `money.ts`) holds for all rounds and months
 together. The
-questions from MathOverflow have $35, once, as `mathoverflow`, on a key of their own
+questions from MathOverflow have $42, once, as `mathoverflow`, on a key of their own
 (`ANTHROPIC_API_KEY_DAN_ORG`), which stops at $200 for all its rounds and does not count
 toward the ceiling. We keep only the title of such a question, so the model reads its
 text on MathOverflow, and we never store that. A question
@@ -86,3 +86,16 @@ before you add it.
 - **Another model or prompt:** start the Explain workflow with `trial_writers`
   set, for example to `opus:low,haiku:medium`. It writes questions for the same
   sample with each model, publishes nothing, and reports quality and cost.
+
+## Problems a computer could settle
+
+The list "Good for AI" takes in open problems of mathematics that a model found to
+have an answer a program can check. The work has $25, once, as `checkable`, on
+the key of its own. It runs only when somebody starts the workflow "Good for AI"
+in the data repository, so new problems are not sorted by themselves.
+
+- **How many are left, and what it cost:** `pnpm explain checkable plan` and
+  `pnpm explain checkable status`, with `--data ../whatssettled-data`.
+- **A problem does not belong on the list:** set the `state` of its row in
+  `records/computer_checks.ndjson` to `withdrawn`. It stays off while its
+  statement stays the same.

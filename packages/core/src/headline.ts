@@ -15,6 +15,13 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
+/** Headline rules that mean no live claim covers the whole statement. See SPEC 3.3. */
+const OPEN_RULES: ReadonlySet<string> = new Set(['H11', 'H12', 'H13', 'H14', 'H15', 'H17']);
+
+export function isOpenRule(rule: string): boolean {
+  return OPEN_RULES.has(rule);
+}
+
 export const HEADLINE_RULE_VERSION = 13;
 
 /** Everything the rules look at for one statement. */

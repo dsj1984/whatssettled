@@ -403,15 +403,23 @@ const contents = [
   <Section title="Problems that are good for AI" id="good-for-ai" prose>
     <p>
       AI makes the most progress where its work can be checked. So the filter
-      <a href="/browse/with/good-for-ai">Good for AI</a> shows problems with two things: a main part
-      that is still open, and a statement of that part in Lean, a language for proofs. A computer
-      can then check every step of a proposed answer.
+      <a href="/browse/with/good-for-ai">Good for AI</a> shows problems with a main part that is still
+      open, where a computer can check a proposed answer. There are three ways to get on the list:
     </p>
+    <ul>
+      <li>The open part is written in Lean, a language for proofs. A computer can then check every
+        step of a proof.</li>
+      <li>It is one test case from a published list, such as the shortest tour through a given set of
+        cities. A finite calculation answers it.</li>
+      <li>One object that a program can check would settle it, such as a counterexample, or a finite
+        calculation would. AI models read the open problems of mathematics to find these, and two
+        separate readings had to agree.</li>
+    </ul>
     <p>
-      We leave out questions that ask for a value, such as the best possible constant. A computer can
+      From the problems in Lean we leave out those that ask for a value, such as the best possible constant. A computer can
       check that an answer to them is true, and a person still has to judge whether it says anything new.
       The Lean statements come from <a href="https://github.com/google-deepmind/formal-conjectures">Formal
-      Conjectures</a>. Most are in mathematics, so other fields have few or none. The filter does not
+      Conjectures</a>. Most of the list is mathematics, so other fields have few or none. The filter does not
       say that a problem is easy, or that the Lean statement asks exactly what its author meant.
     </p>
   </Section>

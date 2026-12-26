@@ -1,5 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
+import { checkableSchema, screenSchema } from './checkable/schema.ts';
 import {
   costOf,
   KEYS,
@@ -66,6 +67,8 @@ const FORMATS = {
   check: zodOutputFormat(checkSchema),
   question: zodOutputFormat(questionDraftSchema),
   'question-check': zodOutputFormat(questionCheckSchema),
+  'checkable-screen': zodOutputFormat(screenSchema),
+  checkable: zodOutputFormat(checkableSchema),
 };
 
 export function toBatchRequest(

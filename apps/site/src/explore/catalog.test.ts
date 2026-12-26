@@ -176,7 +176,7 @@ describe('filters', () => {
   it('still say what a yes-or-no filter means beside a field', async () => {
     const both = await view({ field: 'mathematics', with: ['good-for-ai'] });
     expect(both.heading.name).toBe('Problems');
-    expect(both.heading.text).toMatch(/^Open problems that are written in Lean/);
+    expect(both.heading.text).toMatch(/^Open problems where a computer can check/);
   });
 
   it('sort by name with numbers as numbers', async () => {

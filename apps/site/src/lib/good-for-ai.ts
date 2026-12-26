@@ -1,4 +1,4 @@
-import type { Problem, Statement } from '@whatssettled/core';
+import { isFiniteCase, type Problem, type Statement } from '@whatssettled/core';
 import type { SiteIndex } from './dataset.ts';
 import { headlineOf, isOpen, leadStatements } from './status.ts';
 
@@ -7,7 +7,7 @@ import { headlineOf, isOpen, leadStatements } from './status.ts';
  * is a value to find, Lean accepts any true one, such as the question said in other words.
  * A person then has to judge it, so those do not count.
  */
-function isCheckable(index: SiteIndex, statement: Statement): boolean {
+function isInLean(index: SiteIndex, statement: Statement): boolean {
   const formal = (index.versionsByStatement.get(statement.id) ?? []).findLast(
     ({ kind }) => kind === 'formal',
   );
@@ -16,10 +16,24 @@ function isCheckable(index: SiteIndex, statement: Statement): boolean {
   return record?.fields_json.question !== 'value';
 }
 
-/** One of its main parts is open, and a computer can check an answer to that part. */
+/** It is one test case from a list, such as the shortest tour through these cities. */
+function isTestCase(index: SiteIndex, statement: Statement): boolean {
+  return (index.versionsByStatement.get(statement.id) ?? []).some((version) =>
+    isFiniteCase(version.source_record_version_id),
+  );
+}
+
+/**
+ * One of its main parts is open, and a computer can check an answer: the part is written in
+ * Lean or is a test case, or AI readers found that a program could settle the problem.
+ */
 export function isGoodForAi(index: SiteIndex, problem: Problem): boolean {
-  return leadStatements(index, problem.id).some(
-    (statement) =>
-      isOpen(headlineOf(index, statement).headline_rule) && isCheckable(index, statement),
+  const open = leadStatements(index, problem.id).filter((statement) =>
+    isOpen(headlineOf(index, statement).headline_rule),
+  );
+  if (open.length === 0) return false;
+  return (
+    index.computerCheckByProblem.has(problem.id) ||
+    open.some((statement) => isInLean(index, statement) || isTestCase(index, statement))
   );
 }

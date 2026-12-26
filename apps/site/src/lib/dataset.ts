@@ -90,6 +90,11 @@ export function indexDataset(data: Dataset, info: DataInfo) {
         .filter((q) => q.language === 'en' && q.state !== 'withdrawn')
         .map((q) => [q.problem_id, q]),
     ),
+    computerCheckByProblem: new Map(
+      data.computer_checks
+        .filter((row) => row.state === 'ai_checked')
+        .map((row) => [row.problem_id, row]),
+    ),
     papersByProblem: grouped(
       data.paper_problems.map((link) => ({ link, paper: must(papers, link.paper_id) })),
       ({ link }) => link.problem_id,

@@ -102,6 +102,12 @@ export const TABLES = {
     kind: 'record',
     partition: 'hash',
   },
+  computer_checks: {
+    schema: records.computerCheck,
+    key: ['problem_id'],
+    kind: 'record',
+    partition: 'single',
+  },
   corrections: { schema: records.correction, key: ['id'], kind: 'record', partition: 'single' },
   discrepancies: {
     schema: records.discrepancy,

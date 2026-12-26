@@ -38,7 +38,7 @@ interface Context {
 }
 
 /** Parts of one file belong to several problems, and each problem is asked about twice or more. */
-function readOnce(reader: QuestionReader): QuestionReader {
+export function readOnce(reader: QuestionReader): QuestionReader {
   const texts = new Map<string, Promise<string | null>>();
   const papers = new Map<string, ReturnType<QuestionReader['read']>>();
   const once = (key: string, read: () => Promise<string | null>) => {
