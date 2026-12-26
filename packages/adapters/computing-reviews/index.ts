@@ -11,5 +11,6 @@ export const adapter = defineReviewAdapter({
   keyPrefix: 'computing-review',
   // Each result names its own.
   subfield: null,
+  calledPaper: true,
   guards: { minRecords: 100, maxChangePct: 10, maxGonePct: 5 },
 });

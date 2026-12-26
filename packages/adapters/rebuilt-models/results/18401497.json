@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.18401497",
+  "published": "2026-01-28",
+  "title": "Learning with Noisy Labels [~Re]visited",
+  "authors": "Hudovernik et al. (2026)",
+  "results": {
+    "result": {
+      "title": "Are human labeling mistakes harder for a computer to learn from than random ones?",
+      "topic": "Artificial intelligence",
+      "result": "mixed",
+      "word": "reproduce some of the claims",
+      "finding": "We successfully reproduce some of the claims but identify some quantitative discrepancies."
+    }
+  }
+}

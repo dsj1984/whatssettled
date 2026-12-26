@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574711",
+  "published": "2022-05-23",
+  "title": "[Re] Replication Study of DECAF: Generating Fair Synthetic Data Using Causally-Aware Generative Networks",
+  "authors": "Shulev et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can made-up data free of bias replace real data that is biased?",
+      "topic": "Fairness of computers",
+      "result": "mixed",
+      "word": "numerically not comparable",
+      "finding": "However, while the fairness metrics generally match the original paper they are numerically not comparable in absolute or relative terms."
+    }
+  }
+}

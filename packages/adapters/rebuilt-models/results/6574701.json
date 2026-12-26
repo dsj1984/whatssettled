@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574701",
+  "published": "2022-05-23",
+  "title": "[Re] Graph Edit Networks",
+  "authors": "Stropnik and Oražem (2022)",
+  "results": {
+    "result": {
+      "title": "Can a network learn how one graph turns into another?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "perfect scores on synthetic data sets",
+      "finding": "We were able to reproduce GEN’s out-performance of a chosen baseline and its perfect scores on synthetic data sets."
+    }
+  }
+}

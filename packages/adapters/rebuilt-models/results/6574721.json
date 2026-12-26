@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574721",
+  "published": "2022-05-23",
+  "title": "[Re] Learning Unknown from Correlations: Graph Neural Network for Inter-novel-protein Interaction Prediction",
+  "authors": "Zrimšek (2022)",
+  "results": {
+    "result": {
+      "title": "Can a network foresee which newly found proteins bind to each other?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "partially) confirm all authors claims",
+      "finding": "Even with these discrepancies we still managed to (at least partially) confirm all authors claims."
+    }
+  }
+}

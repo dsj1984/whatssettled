@@ -74,10 +74,18 @@ export interface ReviewSource extends Pick<Adapter, 'guards' | 'parserVersion'> 
   readonly keyPrefix: string;
   /** Where a page stands when its result does not say. */
   readonly subfield: string | null;
+  /** What a page calls its source. Not every paper pools the studies of others. */
+  readonly calledPaper?: true;
 }
 
 /** An adapter for reviews copied into this repository, one file each. Only their own verdicts are read. */
-export function defineReviewAdapter({ keyPrefix, subfield: usual, ...source }: ReviewSource) {
+export function defineReviewAdapter({
+  keyPrefix,
+  subfield: usual,
+  calledPaper,
+  ...source
+}: ReviewSource) {
+  const kind = calledPaper ? 'paper' : 'review';
   return defineAdapter({
     ...source,
 
@@ -111,17 +119,17 @@ export function defineReviewAdapter({ keyPrefix, subfield: usual, ...source }: R
         saidBy: { id: `authors-of-${slugify(result.doi)}`, name: result.authors, kind: 'team' },
         facts: [
           { name: 'Subject', value: result.topic },
-          ...fact('What the review says', result.finding),
+          ...fact(`What the ${kind} says`, result.finding),
           ...fact('Average effect', result.effect),
           ...fact('Experiments compared', result.trials),
           ...fact('Studies compared', result.studies),
           ...fact('People in them', result.participants),
-          ...fact('Certainty, as the review grades it', result.certainty),
+          ...fact(`Certainty, as the ${kind} grades it`, result.certainty),
           ...fact(
             'Difference between experiments that chance does not explain',
             result.spread === undefined ? undefined : `${result.spread}%`,
           ),
-          { name: 'Review', value: result.review, url: record.url },
+          { name: calledPaper ? 'Paper' : 'Review', value: result.review, url: record.url },
         ],
       });
     },

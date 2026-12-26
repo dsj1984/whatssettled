@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574669",
+  "published": "2022-05-23",
+  "title": "[Re] Exacerbating Algorithmic Bias through Fairness Attacks",
+  "authors": "Tafuro et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can attackers make a program less fair by adding bad data?",
+      "topic": "Fairness of computers",
+      "result": "mixed",
+      "word": "support 3 out of 5 claims",
+      "finding": "However, in a specific setting motivated by the authors’ code (more details in section 3), we managed to obtain results that support 3 out of 5 claims."
+    }
+  }
+}

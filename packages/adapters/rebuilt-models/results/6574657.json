@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574657",
+  "published": "2022-05-23",
+  "title": "[Re] An Implementation of Fair Robust Learning",
+  "authors": "Hardy (2022)",
+  "results": {
+    "result": {
+      "title": "Does training against attacks make a program less fair to some groups of images?",
+      "topic": "Fairness of computers",
+      "result": "confirmed",
+      "word": "lead to classwise performance discrepancies",
+      "finding": "This work finds that (1) adversarial training does in fact lead to classwise performance discrepancies not only in standard error (accuracy) but also in attack robustness, (2) these discrepancies exacerbate existing biases in the model, (3) upweighting the standard and robust errors of poorly performing classes during training decreased this discrepancy for both both the standard error and robustness and (4) increasing the attack margin for poorly performing classes during training also decreased these discrepancies, at the cost of some performance."
+    }
+  }
+}

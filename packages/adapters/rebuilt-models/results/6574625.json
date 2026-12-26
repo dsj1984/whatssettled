@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574625",
+  "published": "2022-05-23",
+  "title": "[Re] Counterfactual Generative Networks",
+  "authors": "Ankit et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Do networks that imagine “what if” images give the same results when tested again?",
+      "topic": "Artificial intelligence",
+      "result": "mixed",
+      "word": "some deviations were observed",
+      "finding": "Overall, we found many experiments yielding identical results while some deviations were observed with both the Counterfactual Generative Network and the subsequent classification task."
+    }
+  }
+}
