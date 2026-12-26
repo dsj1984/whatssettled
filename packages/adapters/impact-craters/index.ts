@@ -33,7 +33,9 @@ const rowsOf = (html: string) =>
       [...row.matchAll(/<td\b[^>]*>(.*?)<\/td>/gs)].map(([, cell = '']) =>
         cell
           .replace(/<sup\b[^>]*class="[^"]*reference.*?<\/sup>/gs, '')
-          .replace(/<style\b.*?<\/style>/gs, ''),
+          // Style sheets, which are text to a reader of plain words.
+          .split(/<style\b.*?<\/style>/gs)
+          .join(' '),
       ),
     )
     .filter((cells) => cells.length > 0);
