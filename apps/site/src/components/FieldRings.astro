@@ -1,6 +1,6 @@
 ---
 import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
-import { fieldShares, percentSettled } from '../lib/settled-share.ts';
+import { fieldShares, settledText } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import Ring from './Ring.astro';
 import RingNote from './RingNote.astro';
@@ -17,7 +17,7 @@ const { own, collections } = fieldShares(siteIndex(), Astro.props.field);
     <section class="settled one ring-card">
       <Ring small share={own} id={own.field} />
       <div>
-        <h2>How much is settled here<span class="vh">: {percentSettled(own)}%</span></h2>
+        <h2>How much is settled here<span class="vh">: {settledText(own)}</span></h2>
         <RingParts share={own} />
         <p class="fine dim">
           Recently means {own.period}.{' '}<RingNote />{own.medical && ` ${NOT_MEDICAL_ADVICE}`}

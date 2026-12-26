@@ -376,6 +376,11 @@ function shareOf(
     ['rest', entries.length - settled.length, 'not settled', 'open'],
   ] as const;
   const percents = percentsOf(share);
+  const sizes = {
+    done: share.settled - share.fresh,
+    fresh: share.fresh,
+    rest: share.total - share.settled,
+  };
   return {
     href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
     settledHref: to('settled'),
@@ -384,7 +389,7 @@ function shareOf(
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
-      text: `${percents[part]}% ${words}`,
+      text: `${n > 0 ? inWords(sizes[part], share.total, percents[part]) : '0%'} ${words}`,
       count: n,
       href: n > 0 ? to(slug) : null,
     })),
@@ -506,6 +511,18 @@ export const allShares = perIndex((index) => {
 export function percentSettled({ settled, total }: Pick<SettledShare, 'settled' | 'total'>) {
   if (settled === 0 || settled === total) return settled === 0 ? 0 : 100;
   return Math.min(99, Math.max(1, Math.round((100 * settled) / total)));
+}
+
+/**
+ * Below half a percent it says "<1%", and from there a whole number, at least 1%. Something
+ * that exists never shows as 0%, also when groups leave nothing of it.
+ */
+const inWords = (size: number, total: number, percent: number) =>
+  size / total < 0.005 ? '<1%' : `${Math.max(1, percent)}%`;
+
+/** The settled share as people read it. For the length of a bar, use the number. */
+export function settledText(share: Pick<SettledShare, 'settled' | 'total'>) {
+  return share.settled === 0 ? '0%' : inWords(share.settled, share.total, percentSettled(share));
 }
 
 /** Whole numbers that add up to 100, and to what the ring says. */
