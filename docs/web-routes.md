@@ -38,8 +38,14 @@ reason with no entries has no page. A status always has one. A field includes th
 fields below it.
 
 A list has at most 50 pages as files. Combined filters, sorting and later pages use a
-query, and need JavaScript: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
+query: `/browse?field=…&group=…&status=…&with=…&ring=…&sort=…&page=…`. `/search`
 takes the same. `apps/site/src/explore/state.ts` writes and reads these addresses.
+
+The Worker answers `/browse` with a query (`apps/site/src/filled-lists`). The parts of a
+ring, a collection and a group of `/evidence` arrive with the first 10 pages of their own list. A
+query with a single filter leads to the page of that filter. Every other query arrives without a list,
+and needs JavaScript to load it. It never shows all problems as if they were the answer.
+
 `kind` is one of the kinds in `explore/series.ts`, such as `detections`, which searches fold.
 `ring` is a part of a ring, such as `recent`, or `recent.math` for an area. The parts are in
 `RING_PARTS` in `apps/site/src/explore/files.ts`.

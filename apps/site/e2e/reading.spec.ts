@@ -275,6 +275,40 @@ test.describe('without scripts', () => {
     await expect(page.locator('#explore-rows li')).not.toHaveCount(0);
   });
 
+  test('a part of a ring and a group of evidence show their own problems', async ({ page }) => {
+    await page.goto('/browse/field/physics');
+    const open = page.locator('#explore-settled .one').getByRole('link', { name: /not settled/ });
+    const counted = /, (\d+) problem/.exec((await open.textContent()) ?? '')?.[1];
+    await open.click();
+    await expect(page).toHaveURL(/\?field=physics&ring=open$/);
+    await expect(page).toHaveTitle('Physics: Not settled | What’s Settled');
+    await expect(page.locator('#explore-title')).toHaveText('Physics: Not settled');
+    await expect(page.locator('#explore-count')).toHaveText(`${counted} problems`);
+    await expect(page.locator('#explore-rows > li')).toHaveCount(Math.min(50, Number(counted)));
+
+    await page.goto('/evidence');
+    const group = page.locator('main a[href^="/browse?evidence="]').first();
+    await group.click();
+    const shown = await page.locator('#explore-rows > li').count();
+    expect(shown).toBeGreaterThan(0);
+    await expect(page.locator('#explore-count')).toHaveText(
+      `${shown} ${shown === 1 ? 'problem' : 'problems'}`,
+    );
+  });
+
+  test('a filter that needs scripts never shows all problems as its answer', async ({ page }) => {
+    await page.goto('/browse?field=physics&status=open');
+    await expect(page.locator('#explore-title')).toHaveText('Problems');
+    await expect(page.locator('#explore-rows > li')).toHaveCount(0);
+    await expect(page.locator('#explore-count')).toBeEmpty();
+    // One filter alone has a page of its own, and a query without a filter means all.
+    await page.goto('/browse?group=disputed');
+    await expect(page).toHaveURL('/browse/group/disputed');
+    await page.goto('/browse?utm_source=x');
+    await expect(page.locator('#explore-title')).toHaveText('All problems');
+    await expect(page.locator('#explore-rows > li')).toHaveCount(50);
+  });
+
   test('search offers another way in', async ({ page }) => {
     await page.goto('/search');
     await expect(
