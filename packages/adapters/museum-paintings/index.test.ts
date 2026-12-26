@@ -5,13 +5,15 @@ import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { expect, it } from 'vitest';
 import { adapter } from './index.ts';
 
-const item = {
-  name: 'paintings.json',
+const fileOf = (name: string) => ({
+  name,
   url: adapter.manifest.homeUrl,
-  body: readFileSync(path.join(import.meta.dirname, 'results/paintings.json'), 'utf8'),
+  body: readFileSync(path.join(import.meta.dirname, 'results', name), 'utf8'),
   context: {},
-};
-const records = readItem(adapter, item);
+});
+const item = fileOf('paintings.json');
+const changed = fileOf('reattributed.json');
+const records = [item, changed].flatMap((each) => readItem(adapter, each));
 const factsOf = (title: string) => {
   const record = records.find((each) => each.title === title);
   if (!record) throw new Error(`${title} is missing`);
@@ -19,7 +21,7 @@ const factsOf = (title: string) => {
 };
 
 describeAdapterContract(adapter, {
-  fixtures: [item],
+  fixtures: [item, changed],
   unknownStatus: { ...item, body: item.body.replace('"Possibly"', '"Perhaps"') },
 });
 
@@ -38,6 +40,19 @@ it('takes a name that a museum withdrew as answered', () => {
   });
 });
 
-it('gives each its own title', () => {
+it('says who a museum names in place of the old name', () => {
+  expect(factsOf('Did Giovanni Bellini paint “The Flight into Egypt”?')).toMatchObject({
+    page: { key: 'painting:nga-32' },
+    statements: [
+      {
+        body: 'The museum once gave this work to Giovanni Bellini. It now gives it to Vittore Carpaccio.',
+      },
+    ],
+    positions: [{ value: 'solved_unspecified', original_word: 'Now given to Vittore Carpaccio' }],
+  });
+});
+
+it('gives each its own title and its own page', () => {
+  expect(new Set(records.map(({ native_id }) => native_id)).size).toBe(records.length);
   expect(new Set(records.map(({ title }) => title)).size).toBe(records.length);
 });

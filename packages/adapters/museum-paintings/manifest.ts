@@ -25,5 +25,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-26',
   },
   attribution: 'The Metropolitan Museum of Art and the National Gallery of Art, December 2026',
-  stores: ['title', 'culture', 'date', 'museum', 'number', 'painter', 'painting', 'word'],
+  stores: ['title', 'culture', 'date', 'museum', 'now', 'number', 'painter', 'painting', 'word'],
 });

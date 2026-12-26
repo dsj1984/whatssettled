@@ -1157,6 +1157,15 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/replication-reports:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/reprodb:
     dependencies:
       '@whatssettled/adapter-kit':
