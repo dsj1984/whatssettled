@@ -11,7 +11,6 @@ export function sitemapParts(index: SiteIndex): string[][] {
   const paths = [
     '/',
     '/browse',
-    '/disagreements',
     '/settled',
     '/waits',
     '/changes',

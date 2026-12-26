@@ -19,10 +19,6 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/group/{group}` | Problems in one of the seven groups of statuses, such as `held-up` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
-| `/disagreements` | Where sources differ |
-| `/disagreements/field/{field}` | The same, for one whole field |
-| `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
-| `/disagreements/source/{source}` | The same, for one source |
 | `/settled` | How much is settled: a ring for each whole field |
 | `/waits` | How long answers took, and what became of early drug approvals |
 | `/changes` | Statuses that moved because of news, newest first |

@@ -13,7 +13,7 @@ const SHORTEST = 3;
 const VIEWS = [
   { icon: 'settled', text: 'Recently settled', path: '/browse?ring=recent' },
   { icon: 'disputed', text: 'Disputed or mixed', path: '/browse/group/disputed' },
-  { icon: 'a-disagreement', text: 'Sources disagree', path: '/disagreements' },
+  { icon: 'a-disagreement', text: 'Sources disagree', path: '/browse/with/a-disagreement' },
   { icon: 'a-prize', text: 'Has a prize', path: '/browse/with/a-prize' },
   { icon: 'good-for-ai', text: 'Good for AI', path: '/browse/with/good-for-ai' },
 ] as const;
@@ -136,7 +136,7 @@ export function attach(box: HTMLInputElement, options: HTMLElement): void {
   const follow = (item: Element | undefined) => {
     // Paths come from our own catalog. Anything else is not followed.
     const path = item instanceof HTMLElement ? item.dataset.path : undefined;
-    if (path && /^\/(p|search|browse|disagreements)\b/.test(path))
+    if (path && /^\/(p|search|browse)\b/.test(path))
       location.assign(new URL(path, location.origin));
   };
   // Before the box loses the focus, which closes the list.

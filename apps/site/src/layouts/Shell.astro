@@ -17,7 +17,7 @@ export interface Props {
   title: string;
   description: string;
   /** Which menu item this page belongs to. */
-  section?: 'browse' | 'disagreements' | 'how-it-works' | 'sources' | 'donate';
+  section?: 'browse' | 'how-it-works' | 'sources' | 'donate';
   /** Gives the page the color and the drawing of an area. `all` has every color. */
   area?: AreaSlug | 'all' | null | undefined;
   /** False on pages that carry their own search box. */
@@ -38,7 +38,6 @@ const {
 } = Astro.props;
 const { asOf, sample, hasClaims, menu } = Astro.props.info;
 const links = [
-  { id: 'disagreements', text: 'Disagreements' },
   { id: 'how-it-works', text: 'How it works' },
   { id: 'sources', text: 'Sources' },
   { id: 'donate', text: 'Donate' },
