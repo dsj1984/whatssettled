@@ -1364,6 +1364,18 @@ Checked 2026-12-26. An outside review found that a few large lists made up most 
 
 **Still without a source:** conservation, museums, ethics and settled questions of philosophy.
 
+### Wars, World Bank projects and UK competition cases
+
+Checked 2026-12-26, from a list of sources that another reviewer gave. None of these is a scientific result. The pages say that an office decided or rated something, and by which word.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [UCDP Conflict Termination Dataset](https://ucdp.uu.se/downloads/), version 4-2024 (Kreutz 2010) | `armed-conflicts` | CC BY 4.0 | 568 periods of war since 1946, 61 of them still fought in 2024 | One page for each period of fighting. 52 periods that end without a stated outcome are left out. "Low activity" is worded as fading, not as peace, and the page names the next period of the same conflict |
+| [IEG project ratings](https://financesone.worldbank.org/ieg-world-bank-project-performance-ratings/DS00053) of the World Bank | `world-bank-projects` | CC BY 4.0 | 563 of 12,747 projects | Only projects whose name states one of eleven subjects, such as tourism or floods. Old names that were cut short are left out. The latest rating counts. A rating does not show an effect, and every page says so |
+| [Cases of the UK Competition and Markets Authority](https://www.gov.uk/cma-cases), through the search of GOV.UK | `uk-competition-cases` | Open Government Licence 3.0 | About 1,410 mergers and 100 consumer cases | A merger that was cleared, cleared on terms or blocked is settled. One that was given up, sent on or not covered by the law gets no page. The question about a consumer case never says that the company broke the law |
+
+**Looked at and not used:** the [appeal decisions of the Planning Inspectorate](https://acp.planninginspectorate.gov.uk). Each of the roughly 25,000 decides whether one address may build something. Without names and addresses, which we would leave out, a page would say nothing to a reader.
+
 ## Key solved problems of any age
 
 Checked 2026-12-24. Whoever solved them, and whenever.

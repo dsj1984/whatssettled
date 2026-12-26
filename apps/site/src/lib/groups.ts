@@ -205,6 +205,14 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   // What the drug is for, then its part of medicine.
   'liver-harm': ({ text }) => [`${text('group')}, ${text('use')}`, text('group')],
   recoveries: ({ text }) => [text('group')],
+  // The part of the world, and the decade in which it began, from an ID such as "218-1-1948".
+  wars: ({ id, text }) => [`${text('topic')}, ${firstMatch(id, /-(\d{3})\d$/)}`, text('topic')],
+  // What it is about, by the decade of the rating.
+  'bank-projects': ({ text }) => [
+    `${text('topic')}, ${text('decided').slice(0, 3)}`,
+    text('topic'),
+  ],
+  'competition-cases': ({ text }) => [`${text('kind')}, ${text('sector')}`, text('kind')],
 };
 
 /** Each source record as it is now. A position keeps the version it was read from. */
