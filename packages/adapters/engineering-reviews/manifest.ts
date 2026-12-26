@@ -31,6 +31,7 @@ export const manifest = defineManifest({
     'doi',
     'finding',
     'published',
+    'replaces',
     'result',
     'review',
     'subfield',

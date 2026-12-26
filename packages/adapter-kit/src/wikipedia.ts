@@ -87,6 +87,8 @@ export interface ListedQuestion {
   readonly key: string;
   /** The page, when another source has one for the same question. Otherwise the key. */
   readonly page?: string;
+  /** Pages that are gone because this one asks the same. Their addresses lead here. */
+  readonly replaces?: readonly string[] | undefined;
   readonly title: string;
   readonly names?: readonly string[];
   readonly label: string;
@@ -151,6 +153,7 @@ export function listedFacts(question: ListedQuestion): FactsInput {
       title,
       names: [...names],
       subfields: [question.subfield],
+      ...(question.replaces ? { replaces: [...question.replaces] } : {}),
       // The other source named its page, and that name stays.
       ...(page === key ? { opens: question.opens ?? true } : { opens: 'alone' as const }),
     },

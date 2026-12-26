@@ -24,6 +24,7 @@ const thing = z.object({
   tier: z.enum(['formal', 'empirical']).default('formal'),
   opens: z.union([z.boolean(), z.literal('alone')]).default(true),
   also: z.array(z.string()).default([]),
+  replaces: z.array(z.string()).default([]),
   saidBy: z.string().nullable().default(null),
   days: z.string().default('9.6'),
   /** The paper it rests on. */
@@ -74,10 +75,10 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
     emit(record) {
       const fields = thing.parse(record.fields);
       const speaker = nameActor(fields.saidBy ?? 'Nobody Else');
-      const { key, own, title, subfields, opens, also, doi, about } = fields;
+      const { key, own, title, subfields, opens, also, replaces, doi, about } = fields;
       const agrees = { days: Number(fields.days) };
       return {
-        page: key === null ? null : { key, title, subfields, opens, also, agrees },
+        page: key === null ? null : { key, title, subfields, opens, also, replaces, agrees },
         actors: [speaker],
         statements: key
           ? [
@@ -359,6 +360,25 @@ describe('pages that sources ask for', () => {
       expect(data.statements.map((row) => row.lifecycle).toSorted()).toEqual(['active', 'merged']);
       two = two.map((each) => ({ ...each, key: 'planet:b', opens: true }));
       expect((await run()).active).toHaveLength(2);
+    });
+
+    it('lead from a page that is gone to the one that replaces it', async () => {
+      one = [{ id: 'x', key: 'planet:a', own: 'planet:a', value: 'open', title: 'Kepler-1 b' }];
+      two = [{ id: 'y', key: 'planet:b', own: 'planet:b', value: 'open', title: 'KOI-1' }];
+      const before = (await run()).active;
+      const [first, second] = ['Kepler-1 b', 'KOI-1'].map((title) =>
+        before.find((row) => row.title === title),
+      );
+      one = one.map((each) => ({ ...each, replaces: ['planet:b'] }));
+      // A page that a record still opens stays.
+      expect((await run()).active).toHaveLength(2);
+      two = [];
+      // Only a record absent twice in a row is gone.
+      await run();
+      const { active, data } = await run();
+      expect(active).toMatchObject([{ id: first?.id }]);
+      const old = data.problems.find((row) => row.id === second?.id);
+      expect(old).toMatchObject({ lifecycle: 'merged', successor_id: first?.id });
     });
 
     it('keep the number of a page that only one of them had', async () => {

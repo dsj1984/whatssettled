@@ -5,12 +5,13 @@
   "authors": "Ma et al. (2025)",
   "results": {
     "low-emission-zones": {
-      "title": "Do low emission zones cut the pollution from city traffic?",
+      "title": "Do low emission zones clean the air of delivery traffic?",
       "topic": "City traffic",
       "subfield": "3313",
       "result": "confirmed",
       "word": "LEZs consistently reduce emissions",
-      "finding": "Evidence reveals that LEZs consistently reduce emissions (e.g., PM 10, NO x) by 20–34%, while policies like time window restrictions yield further logistical and environmental benefits under favorable conditions."
+      "finding": "Evidence reveals that LEZs consistently reduce emissions (e.g., PM 10, NO x) by 20–34%, while policies like time window restrictions yield further logistical and environmental benefits under favorable conditions.",
+      "replaces": ["society-review:ma-2025-trucks"]
     }
   }
 }
