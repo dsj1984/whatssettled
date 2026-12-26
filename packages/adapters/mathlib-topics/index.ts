@@ -117,7 +117,6 @@ export const adapter = defineAdapter({
     return listedFacts({
       key: `mathlib-topic:${record.native_id}`,
       title: record.title ?? '',
-      names: [`Mathlib/${record.native_id}.lean`],
       label: 'The topic',
       question: null,
       quote: about ? { text: about, license: 'Apache-2.0' } : undefined,

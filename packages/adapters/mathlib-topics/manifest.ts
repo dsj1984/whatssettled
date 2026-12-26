@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'mathlib-topics',
-  name: 'Mathlib, by topic',
+  name: 'Mathlib, the Lean library',
   homeUrl: 'https://github.com/leanprover-community/mathlib4',
   role: 'registry',
   kind: 'git',

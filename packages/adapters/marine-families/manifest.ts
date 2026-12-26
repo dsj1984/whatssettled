@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'marine-families',
-  name: 'World Register of Marine Species, by family',
+  name: 'WoRMS, the marine species register',
   homeUrl: 'https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527',
   role: 'registry',
   kind: 'json-api',
