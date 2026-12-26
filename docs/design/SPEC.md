@@ -1885,11 +1885,11 @@ Lists have their own addresses under `/browse` and `/disagreements`. The full se
 
 Header: name, a menu of every field, Disagreements, How it works, Donate, and a search box. Footer: About, API and data, a way to report an error on GitHub or by email, the day of the last check, and the license of the data. The owner asked for a simpler one on 2026-12-25. The code and its license are on About only. What the menu holds is not repeated there. Corrections are linked from How it works, and recent changes from the home page. On a phone the menu holds the other pages too, and the search box is a round button that opens over the header. The box offers problems while the reader types, with the field of each, and offers to look in one field only. `Ctrl` or `⌘` with `K` reaches it from any page.
 
-**Four areas.** With 24 fields in use, a flat list no longer helps. Every field belongs to one of four areas: Mathematics and computing, Physical world, Life and health, Mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
+**Six areas.** With more than 30 fields in use, a flat list no longer helps. Every field belongs to one of six areas: Mathematics and computing, Physical world, Engineering and technology, Life and health, Mind and society, Humanities and history. There were four until 2026-12-26, when an outside review asked for more. Engineering, energy, materials and chemical engineering left the physical world, and history, archaeology, the arts, philosophy and linguistics left mind and society. `apps/site/src/lib/areas.ts` holds which. An area is a way to group and to color, and has no page of its own.
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and four yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
 
-**Seven groups of statuses.** The 32 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
+**Seven groups of statuses.** The 38 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
 
 ### 6.2 Design language
 
@@ -1923,10 +1923,12 @@ Body text is 17 px on 1.6 line height, at most 66 characters wide. Titles in lis
 | --- | --- | --- | --- |
 | Mathematics and computing | `#2f4bd8`, `#8ea2ff` | `#1d2f96`, `#b9c5ff` | Prime numbers on a spiral |
 | Physical world | `#0096a6`, `#35bccb` | `#044e57`, `#9be4ec` | Orbits |
+| Engineering and technology | `#5c6b80`, `#cbd5e1` | `#36414f`, `#dde4ec` | A lattice of beams |
 | Life and health | `#8c1f72`, `#e07cc4` | `#701a5b`, `#f5b8e2` | Two strands |
 | Mind and society | `#c06a00`, `#f0a04b` | `#743600`, `#ffcf9a` | People and their ties |
+| Humanities and history | `#6b3a1f`, `#a9805f` | `#572d16`, `#e3c4ae` | Arches of an aqueduct |
 
-There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The four can be told apart by readers who do not see all colors. "Sources disagree" is bold ink with its own mark.
+There is **no green and no red**. A color says which area something belongs to. It never says true or false, and never marks a status. The name of the field is always beside it. The six were compared as readers see them who do not see all colors. "Sources disagree" is bold ink with its own mark.
 
 ### 6.3 Showing status
 
@@ -1964,7 +1966,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the four areas, one short line with the number of problems, then three recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
+- **Order:** the question "What do we really know?" and one line on what to do here, search box, one card for each of the six areas, three in a row on a desktop, one short line with the number of problems, then three recent changes with a link to the rest. Disagreements are in the menu and long waits are linked from `/settled`, so neither is here.
 - **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
 - **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards that holds the total. The same day they cut the line to that and a link to `/settled`, and then asked for the number of sources in it. That is the number the Sources page opens with, and it links there. What the bars show, the period that "recently" means, how we count and that this is not medical advice are on `/settled` and How it works, and medical pages carry their own caution.
 - **Recent changes** have their own page, `/changes`, with the latest 50. The home page shows three, one per problem (`topChanges` in `lib/lists.ts`). Each area with news in the last 30 days has one before any area has two. Within that, those that took a problem out of "Open" come first, then the newest. A mark on each row says how well it is checked by now, so that a proof checked by a computer and a claim in a new paper do not look alike: "Claimed, not checked" for the second, although the problem still counts as open. `/changes/{area}` has the changes of one area, and `/changes/feed/` an Atom feed for everything, each area and each whole field (`lib/feeds.ts`). Each row says who did what (`lib/change-text.ts`), such as "Jason Fang and Jason Bell claimed a counterexample in a new arXiv paper", and never whether they are right. The kind of answer is named only where the title of the paper names it. Both hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
@@ -2052,7 +2054,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Dates:** only from sources whose dates mean "settled then", listed in `DATES`, and from checks, repeats and retractions. A date of an edit does not count. What has no date counts as settled earlier, unless we saw its source change from open to settled. A first import never counts as new.
 - **Home cards:** every field of an area is a small link, with nothing folded away, over a bar that shows its settled share. The bar takes the place of the dividers that the owner asked for on 2026-12-24, and they picked it on 2026-12-25. A field with fewer than five problems has a thin line and no share. The fields stay in the order of the menu and are never sorted by share. The names are short (`SHORT_NAMES` in `lib/areas.ts`), and the full one is in the link for screen readers.
 - **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
-- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there but the note of an asterisk.
+- **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there but the note of an asterisk. On the home page one note under the cards serves all of them, so that the page fits a window.
 
 #### How long an answer takes
 

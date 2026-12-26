@@ -45,8 +45,10 @@ const INK_2 = '#474d59';
 const AREA_COLORS: Record<AreaSlug, string> = {
   math: '#1d2f96',
   physical: '#044e57',
+  engineering: '#36414f',
   life: '#701a5b',
   society: '#743600',
+  humanities: '#572d16',
 };
 
 const font = (file: string) => fileURLToPath(new URL(`fonts/${file}`, import.meta.url));
@@ -124,7 +126,7 @@ export async function drawPreview({ title, line, area }: Preview): Promise<Buffe
           { ...heading, left: MARGIN, top: TEXT_TOP },
           ...(body ? [{ ...body, left: MARGIN, top: TEXT_TOP + heading.height + GAP }] : []),
         ])
-        // The mark has all four colors only on the picture of the site itself.
+        // The mark has its colors only on the picture of the site itself.
         .png({ palette: true, colours: area ? 32 : 256 })
         .toBuffer()
     );

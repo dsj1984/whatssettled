@@ -165,3 +165,17 @@ it('has a place for the subjects of the third outside review', () => {
     expect(OPEN_FIELDS.has(place?.field ?? ''), part).toBe(true);
   }
 });
+
+it('has the arts beside philosophy and religion', () => {
+  for (const [subfield, id] of [
+    ['1208', 'arts/literature'],
+    ['1210', 'arts/music'],
+    ['1213', 'arts/visual-arts'],
+    ['1211', 'arts-and-humanities/philosophy'],
+  ] as const) {
+    const place = placeOfSubfield(subfield);
+    expect(place).toMatchObject({ tier: 'interpretive' });
+    expect(place?.rows.at(-1)?.id).toBe(id);
+    expect(OPEN_FIELDS.has(place?.field ?? ''), id).toBe(true);
+  }
+});

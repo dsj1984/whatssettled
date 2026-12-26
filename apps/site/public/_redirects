@@ -62,3 +62,12 @@
 /browse/field/decision-sciences/statistics-probability-and-uncertainty/* /browse/field/statistics/statistical-methods 301
 /browse/field/decision-sciences /browse/field/psychology/decisions 301
 /browse/field/decision-sciences/* /browse/field/psychology/decisions 301
+# The arts became a field of their own on 2026-12-26.
+/browse/field/arts-and-humanities/literature-and-literary-theory /browse/field/arts/literature 301
+/browse/field/arts-and-humanities/literature-and-literary-theory/* /browse/field/arts/literature 301
+/browse/field/arts-and-humanities/museology /browse/field/arts/museums 301
+/browse/field/arts-and-humanities/museology/* /browse/field/arts/museums 301
+/browse/field/arts-and-humanities/music /browse/field/arts/music 301
+/browse/field/arts-and-humanities/music/* /browse/field/arts/music 301
+/browse/field/arts-and-humanities/visual-arts-and-performing-arts /browse/field/arts/visual-arts 301
+/browse/field/arts-and-humanities/visual-arts-and-performing-arts/* /browse/field/arts/visual-arts 301
