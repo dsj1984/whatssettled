@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmats.2015.00072",
+  "published": "2015-12-17",
+  "title": "Fatigue Performance of Laser Additive Manufactured Ti–6Al–4V in Very High Cycle Fatigue Regime up to 109 Cycles",
+  "authors": "Wycisk et al. (2015)",
+  "results": {
+    "titanium": {
+      "title": "Is there a load so small that printed titanium never breaks from it?",
+      "topic": "Metal fatigue",
+      "subfield": "2211",
+      "result": "not_replicated",
+      "word": "no conventional fatigue limit",
+      "finding": "For all conditions, the results show no conventional fatigue limit but a constant increase in fatigue life with decreasing loads."
+    }
+  }
+}

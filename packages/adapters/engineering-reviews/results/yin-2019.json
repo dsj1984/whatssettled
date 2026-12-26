@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-019-10035-0",
+  "published": "2019-05-01",
+  "title": "Hydrogen embrittlement in metallic nanowires",
+  "authors": "Yin et al. (2019)",
+  "results": {
+    "nanowires": {
+      "title": "Does hydrogen make tiny metal wires brittle by keeping defects from forming at the surface?",
+      "topic": "Hydrogen in metals",
+      "subfield": "2211",
+      "result": "confirmed",
+      "word": "governed by the hydrogen-induced suppression",
+      "finding": "In-situ stress relaxation experiments and simulations reveal that the observed embrittlement in metallic nanowires is governed by the hydrogen-induced suppression of dislocation nucleation at the free surface of NWs."
+    }
+  }
+}

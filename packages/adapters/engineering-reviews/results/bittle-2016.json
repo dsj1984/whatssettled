@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/ncomms10908",
+  "published": "2016-03-10",
+  "title": "Mobility overestimation due to gated contacts in organic field-effect transistors",
+  "authors": "Bittle et al. (2016)",
+  "results": {
+    "mobility": {
+      "title": "Do common tests make organic transistors look faster than they are?",
+      "topic": "Transistors",
+      "subfield": "own:semiconductors",
+      "result": "confirmed",
+      "word": "overestimated by one order of magnitude or more",
+      "finding": "As a result, extracted mobility values from d.c. current-voltage characterization are overestimated by one order of magnitude or more."
+    }
+  }
+}

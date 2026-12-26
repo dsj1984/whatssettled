@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s43247-023-01060-5",
+  "published": "2023-11-15",
+  "title": "Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates",
+  "authors": "Burgess et al. (2023)",
+  "results": {
+    "moon-hydrogen": {
+      "title": "Do minerals in the soil of the Moon hold hydrogen from the Sun?",
+      "topic": "Minerals of the Moon",
+      "subfield": "own:minerals",
+      "result": "confirmed",
+      "word": "reveal solar-wind hydrogen",
+      "finding": "Here we present transmission electron microscopy analyses of Apollo lunar soil 79221 that reveal solar-wind hydrogen concentrated in vesicles as molecular hydrogen in the calcium-phosphates apatite and merrillite."
+    }
+  }
+}

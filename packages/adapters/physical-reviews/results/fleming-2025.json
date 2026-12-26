@@ -1,0 +1,16 @@
+{
+  "doi": "10.1364/oe.559868",
+  "published": "2025-06-20",
+  "title": "High-efficiency, high-count-rate 2D superconducting nanowire single-photon detector array",
+  "authors": "Fleming et al. (2025)",
+  "results": {
+    "photon-camera": {
+      "title": "Can a camera of superconducting wires count single photons without its pixels disturbing each other?",
+      "topic": "Light detectors",
+      "subfield": "3105",
+      "result": "confirmed",
+      "word": "no evidence of crosstalk",
+      "finding": "A full performance characterization is presented, including a dark count rate of 15 cps per pixel, mean full-width-half-maximum (FWHM) jitter of 112 ps per pixel, a 3-dB maximum count rate of 645 Mcps and no evidence of crosstalk at the 0.1% level."
+    }
+  }
+}

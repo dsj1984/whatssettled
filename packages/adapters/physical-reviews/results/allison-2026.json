@@ -1,0 +1,16 @@
+{
+  "doi": "10.1103/c2x7-6gq7",
+  "published": "2026-10-26",
+  "title": "Initial performance of the Radar Echo Telescope for Cosmic Rays: Pathfinder for a next-generation neutrino detector",
+  "authors": "Allison et al. (2026)",
+  "results": {
+    "radar": {
+      "title": "Can a radar station that looks for particle showers run in the ice of Greenland?",
+      "topic": "Particle detectors",
+      "subfield": "3105",
+      "result": "confirmed",
+      "word": "have been demonstrated",
+      "finding": "We show that the technical aspects of running a radar-based particle cascade detector in the ice have been demonstrated."
+    }
+  }
+}

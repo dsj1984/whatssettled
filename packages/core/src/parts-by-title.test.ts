@@ -77,6 +77,14 @@ it.each([
     ['decision-sciences/management-science-and-operations-research'],
   ],
   ['1710', 'The role of comments in software readability', ['software/software-engineering']],
+  ['3107', 'Raman effect', ['chemistry/spectroscopy']],
+  ['1606', 'Dissipative structures', ['physics/statistical-and-nonlinear-physics']],
+  ['3103', 'Origin of merging black holes', ['astronomy/gravitational-waves']],
+  [
+    '1910',
+    'Is there more ambient marine noise than there was?',
+    ['physics/acoustics-and-ultrasonics'],
+  ],
 ])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
 });

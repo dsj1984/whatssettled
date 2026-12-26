@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.apgeochem.2013.04.013",
+  "published": "2013-05-14",
+  "title": "Geochemical and isotopic variations in shallow groundwater in areas of the Fayetteville Shale development, north-central Arkansas",
+  "authors": "Warner et al. (2013)",
+  "results": {
+    "fayetteville": {
+      "title": "Did shale gas wells in Arkansas pollute shallow drinking water?",
+      "topic": "Groundwater",
+      "subfield": "own:groundwater",
+      "result": "not_replicated",
+      "word": "no direct evidence of contamination",
+      "finding": "The integration of multiple geochemical and isotopic proxies shows no direct evidence of contamination in shallow drinking-water aquifers associated with natural gas extraction from the Fayetteville Shale."
+    }
+  }
+}

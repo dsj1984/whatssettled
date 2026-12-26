@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/feart.2021.670771",
+  "published": "2021-05-17",
+  "title": "Fault Triggering Mechanisms for Hydraulic Fracturing-Induced Seismicity From the Preston New Road, UK Case Study",
+  "authors": "Kettlety et al. (2021)",
+  "results": {
+    "preston": {
+      "title": "Did fracking near Preston New Road in England set off earthquakes that people felt?",
+      "topic": "Earthquakes caused by people",
+      "subfield": "1908",
+      "result": "confirmed",
+      "word": "generated felt induced seismicity",
+      "finding": "Injection through both wells generated felt induced seismicity—an M L 1.6 during PNR-1z injection in 2018 and an M L 2.9 during PNR-2 in 2019—and the microseismic observations show that each operation activated different faults with different orientations."
+    }
+  }
+}

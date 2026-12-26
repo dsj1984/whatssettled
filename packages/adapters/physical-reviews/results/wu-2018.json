@@ -1,0 +1,16 @@
+{
+  "doi": "10.1128/mbio.00515-18",
+  "published": "2018-07-05",
+  "title": "Signature Arsenic Detoxification Pathways in\n            Halomonas\n            sp. Strain GFAJ-1",
+  "authors": "Wu et al. (2018)",
+  "results": {
+    "arsenic": {
+      "title": "Does the bacterium GFAJ-1 survive arsenic by getting rid of it?",
+      "topic": "Life as we do not know it",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "attributable to the cooccurrence of these two unusual arsenic detoxification mechanisms",
+      "finding": "This study concludes that the survival of GFAJ-1 in high arsenic concentrations is attributable to the cooccurrence of these two unusual arsenic detoxification mechanisms."
+    }
+  }
+}

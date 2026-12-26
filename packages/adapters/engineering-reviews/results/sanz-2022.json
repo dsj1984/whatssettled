@@ -1,0 +1,16 @@
+{
+  "doi": "10.1617/s11527-022-02050-3",
+  "published": "2022-10-04",
+  "title": "Experimental verification of indirect tests for stress-crack opening curve of concrete in tension from a round robin test: application to railway sleeper elements",
+  "authors": "Sanz et al. (2022)",
+  "results": {
+    "concrete-cracks": {
+      "title": "Do simple tests show how cracks in concrete open?",
+      "topic": "Concrete",
+      "subfield": "2211",
+      "result": "confirmed",
+      "word": "satisfactory",
+      "finding": "The results of the round-robin test have been satisfactory, thus, supporting the viability of the RILEM and ACI proposals."
+    }
+  }
+}

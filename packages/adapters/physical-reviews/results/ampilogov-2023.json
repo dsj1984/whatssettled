@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/1748-0221/18/09/p09021",
+  "published": "2023-09-01",
+  "title": "Exposing a fibre-based dual-readout calorimeter to a positron beam",
+  "authors": "Ampilogov et al. (2023)",
+  "results": {
+    "tubes": {
+      "title": "Can a particle detector be built from thin tubes with fibers inside?",
+      "topic": "Particle detectors",
+      "subfield": "3105",
+      "result": "confirmed",
+      "word": "confirm the validity of the tube-based mechanical option",
+      "finding": "These results confirm the validity of the tube-based mechanical option and SiPM readout as a promising one for future developments."
+    }
+  }
+}

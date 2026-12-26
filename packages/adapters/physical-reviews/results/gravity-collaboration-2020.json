@@ -1,0 +1,16 @@
+{
+  "doi": "10.1051/0004-6361/202037813",
+  "published": "2020-04-16",
+  "title": "Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole",
+  "authors": "GRAVITY Collaboration et al. (2020)",
+  "results": {
+    "s2": {
+      "title": "Does the orbit of a star near our galaxy's black hole turn as Einstein's theory says?",
+      "topic": "Giant black holes",
+      "subfield": "own:galaxies",
+      "result": "confirmed",
+      "word": "first detection",
+      "finding": "In this Letter we report the first detection of the General Relativity (GR) Schwarzschild Precession (SP) in S2’s orbit."
+    }
+  }
+}

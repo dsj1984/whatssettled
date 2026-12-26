@@ -1,0 +1,16 @@
+{
+  "doi": "10.48130/nc-0025-0003",
+  "published": "2025-11-25",
+  "title": "Biochar amendments mitigate trace gas emissions in organic waste composting: a meta-analysis",
+  "authors": "Xu et al. (2025)",
+  "results": {
+    "compost": {
+      "title": "Does charcoal cut the methane and ammonia that compost gives off?",
+      "topic": "Gases from compost",
+      "subfield": "2304",
+      "result": "confirmed",
+      "word": "significantly reduced",
+      "finding": "Biochar amendment significantly reduced emissions of CH4 (53.7%), N2O (49.8%), and NH3 (35.9%), but had no significant effect on CO2 emissions."
+    }
+  }
+}

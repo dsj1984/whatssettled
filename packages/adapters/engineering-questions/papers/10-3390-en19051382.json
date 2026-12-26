@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/en19051382",
+  "title": "Decarbonization of EU Road Freight Transport in the Short and Medium Term Through Renewable Liquid Fuels—A Review",
+  "authors": "Almeida and others",
+  "year": "2026",
+  "published": "2026-03-09",
+  "license": "CC-BY-4.0",
+  "topic": "Renewable diesel",
+  "subfield": "2103",
+  "questions": {
+    "1": "Does diesel made from plant oil with hydrogen give off more nitrogen oxides?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Biodiesel raises concerns over long-term engine durability, while HVO requires further evidence on its impact on NOx emissions and fuel lubricity.",
+      "word": "requires further evidence"
+    }
+  }
+}

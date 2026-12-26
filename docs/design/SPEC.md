@@ -243,6 +243,8 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `looted-art`, `spoliation-panel` | Claims for looted and disputed objects from Wikipedia, and 21 reports of a UK panel, in this repository | Copied once | Pages for works that went back, or did not, positions | Root |
+| `uk-wrecks` | 542 records of the UK Hydrographic Office, through EMODnet, in this repository | Copied once | Pages for ships whose wreck was seen, positions | Root |
+| `isidore-manuscripts` | 507 dates from the catalog of Isidore manuscripts, in this repository | Copied once | Pages for when a manuscript was written, positions | Root |
 | `music-manuscripts` | 641 records of the RISM catalog, in this repository | Copied once | Pages for music under a doubtful or wrong composer, positions | Root |
 | `history-myths`, `historical-mysteries`, `doubtful-texts`, `science-history` | Facts from Wikipedia's lists and articles, in this repository | Written once | Pages for old beliefs, unexplained events, disputed texts and disputes over who was first, positions | Root |
 | `minerals` | Wikipedia's list of recognized minerals, 22 pages | Once a month | Pages for minerals, approved, doubtful or struck out, positions | Root |

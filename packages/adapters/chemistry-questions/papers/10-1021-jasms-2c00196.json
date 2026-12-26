@@ -1,0 +1,17 @@
+{
+  "doi": "10.1021/jasms.2c00196",
+  "title": "Comparability of Steroid Collision Cross Sections Using Three Different IM-HRMS Technologies: An Interplatform Study",
+  "authors": "Feuerstein and others",
+  "year": "2022",
+  "published": "2022-09-01",
+  "license": "CC-BY-4.0",
+  "topic": "Ion mobility",
+  "subfield": "1602",
+  "questions": {
+    "1": {
+      "title": "Why do different instruments disagree on the size of a few steroid ions?",
+      "quote": "However, a small fraction of ions (<1.5%) showed larger biases of up to 7% indicating that differences in the ion conformation sampled on different instrument types need to be further investigated.",
+      "word": "need to be further investigated"
+    }
+  }
+}

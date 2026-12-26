@@ -1,0 +1,16 @@
+{
+  "doi": "10.1073/pnas.2216830120",
+  "published": "2023-01-17",
+  "title": "Path instability of an air bubble rising in water",
+  "authors": "Herrada et al. (2023)",
+  "results": {
+    "zigzag": {
+      "title": "Does a bubble zigzag upward because it changes shape as the water flows around it?",
+      "topic": "Bubbles",
+      "subfield": "own:fluids",
+      "result": "confirmed",
+      "word": "we now demonstrate a new mechanism",
+      "finding": "While it was previously believed that the bubble's wake becomes unstable, we now demonstrate a new mechanism, based on the interplay between flow and bubble deformation."
+    }
+  }
+}

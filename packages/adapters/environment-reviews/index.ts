@@ -7,9 +7,9 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
   keyPrefix: 'environment-review',
   // Each result names its own.
   subfield: null,
-  guards: { minRecords: 110, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 119, maxChangePct: 10, maxGonePct: 5 },
 });

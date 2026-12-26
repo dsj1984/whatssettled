@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fclim.2025.1657058",
+  "published": "2026-01-13",
+  "title": "Evidence for carbon dioxide removal via enhanced rock weathering with steel slag, though not basalt, in a midwestern U.S. field trial",
+  "authors": "Maxbauer et al. (2026)",
+  "results": {
+    "slag": {
+      "title": "Does steel slag on acidic farm soil take up carbon dioxide?",
+      "topic": "Taking up carbon dioxide",
+      "subfield": "1906",
+      "result": "confirmed",
+      "word": "clear evidence of CDR",
+      "finding": "Overall, our results demonstrate clear evidence of CDR from applying steel slag amendments to acidic cropland soils while also highlighting the difficulty of greenhouse gas reduction accounting from enhanced weathering and the variable outcomes that can occur depending on feedstock and soil type."
+    },
+    "basalt": {
+      "title": "Did coarse crushed basalt change farm soils in a trial in the American Midwest?",
+      "topic": "Taking up carbon dioxide",
+      "subfield": "1906",
+      "result": "not_replicated",
+      "word": "coarse-grained crushed basalt did not generate significant change",
+      "finding": "In addition, coarse-grained crushed basalt did not generate significant change in any of the soils."
+    }
+  }
+}
