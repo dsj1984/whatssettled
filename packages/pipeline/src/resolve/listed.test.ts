@@ -395,4 +395,53 @@ describe('pages that sources ask for', () => {
       expect((await run()).active).toEqual(active);
     });
   });
+
+  describe('two lists with the same question', () => {
+    const QUESTION = 'Does sleeping longer make people remember more?';
+    const asks = (id: string, more: Partial<Thing> = {}): Thing => ({
+      id,
+      key: `planet:${id}`,
+      value: 'open',
+      title: QUESTION,
+      ...more,
+    });
+
+    it('get one page from the start, and only one number', async () => {
+      one = [asks('x')];
+      two = [asks('y', { title: 'Does sleeping longer make people remember more' })];
+      const { active, data, listed } = await run();
+      expect(active).toMatchObject([{ title: QUESTION }]);
+      expect(data.problems).toHaveLength(1);
+      expect(currentPositions(data).map((row) => row.source_id)).toHaveLength(2);
+      expect(listed.joined).toEqual([['planet:x', 'planet:y']]);
+    });
+
+    it('join when both have a page already, and the newer address leads to the older', async () => {
+      two = [asks('y')];
+      one = [];
+      const [older] = (await run()).active;
+      one = [asks('x', { title: 'Something else' })];
+      const newer = (await run()).active.find((row) => row.id !== older?.id);
+      one = [asks('x')];
+      const { active, data } = await run();
+      expect(active).toMatchObject([{ id: older?.id }]);
+      expect(data.problems.find((row) => row.id === newer?.id)).toMatchObject({
+        lifecycle: 'merged',
+        successor_id: older?.id,
+      });
+      expect((await run()).active).toEqual(active);
+    });
+
+    it('stay apart when one source knows two things of that name', async () => {
+      one = [asks('x'), asks('z')];
+      two = [asks('y')];
+      expect((await run()).active).toHaveLength(3);
+    });
+
+    it('stay apart when their measurements differ', async () => {
+      one = [asks('x', { days: '5' })];
+      two = [asks('y', { days: '50' })];
+      expect((await run()).active).toHaveLength(2);
+    });
+  });
 });

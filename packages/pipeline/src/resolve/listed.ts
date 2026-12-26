@@ -6,6 +6,7 @@ import {
   normalizeAlias,
   type Row,
 } from '@whatssettled/core';
+import { pageNumber, withoutDuplicates } from './duplicates.ts';
 import type { Entry } from './entries.ts';
 import { joinByOtherNames } from './joins.ts';
 import { ABOUT_TAKING, isAboutTaking } from './medical.ts';
@@ -26,6 +27,10 @@ export interface ListedReport {
   readonly listed: number;
   /** Things without a page, by the reason. */
   readonly heldBack: Readonly<Record<string, number>>;
+  /** Pages that joined one of another source because both ask the same. Keys, not numbers. */
+  readonly joined: readonly (readonly [into: string, key: string])[];
+  /** Titles of new pages kept back as probable duplicates. */
+  readonly suspected: readonly string[];
 }
 
 /** Every problem that has a page, leaving out the pages made here. */
@@ -91,7 +96,14 @@ export function pagesOfLists(
     heldBack[why] = (heldBack[why] ?? 0) + 1;
   };
   const asking = entries.filter((entry) => !entry.gone && entry.facts.page !== null);
-  const { groups, unclear, contradicted, repeated } = joinByOtherNames(asking);
+  const { groups: named, unclear, contradicted, repeated } = joinByOtherNames(asking);
+  const keysOf = (group: readonly Entry[]) =>
+    group.map((entry) => pageKey(entry.facts.page?.key ?? ''));
+  const { groups, repeats, joined, suspected } = withoutDuplicates(
+    named,
+    pageNumber(ledger, keysOf),
+  );
+  for (const _ of suspected) hold('probably the question of another page, from the same paper');
   for (const _ of unclear) hold('names that fit more than one page');
   for (const _ of contradicted) hold('another thing under the same name');
   for (const _ of repeated) hold('the exact measurement of another page');
@@ -111,7 +123,7 @@ export function pagesOfLists(
       continue;
     }
     // A page keeps its number when a source with another name for the thing takes it over.
-    const keys = [opener, ...group].flatMap((entry) => pageKey(entry.facts.page?.key ?? ''));
+    const keys = keysOf([opener, ...group]);
     const key = keys.find((each) => ledger.find(each) !== null) ?? pageKey(page.key);
     const named = page.subfields
       .flatMap(placesOfCode)
@@ -159,10 +171,11 @@ export function pagesOfLists(
         continue;
       }
     }
-    // Those that had a page of their own under the key they still give their statement, and
-    // those that a record says it replaces.
-    const absorbs = group
+    // Those that had a page of their own under their key or the one they still give their
+    // statement, and those that a record says it replaces.
+    const absorbs = [...group, ...(repeats.get(group) ?? [])]
       .flatMap(({ facts }) => [
+        pageKey(facts.page?.key ?? ''),
         ...facts.statements.map((statement) => pageKey(statement.key)),
         ...(facts.page?.replaces ?? []).map(pageKey),
       ])
@@ -185,5 +198,14 @@ export function pagesOfLists(
     });
     members.set(key, group);
   }
-  return { pages, members, report: { listed: pages.length, heldBack } };
+  return {
+    pages,
+    members,
+    report: {
+      listed: pages.length,
+      heldBack,
+      joined,
+      suspected: suspected.flatMap(([opener]) => opener?.facts.page?.title ?? []),
+    },
+  };
 }
