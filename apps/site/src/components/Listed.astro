@@ -16,7 +16,7 @@ const { says, lines, facts, papers, reading, isQuestion, topic } = listed;
 ---
 <Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
 {
-  says && isQuestion && !(topic && says.text === null) && (
+  says && (topic ? says.text !== null : isQuestion) && (
     <Section title={topic ? 'About this topic' : 'The question'} prose>
       {says.text ? (
         <>
@@ -40,7 +40,7 @@ const { says, lines, facts, papers, reading, isQuestion, topic } = listed;
     </Section>
   )
 }
-{topic && <TopicLists topic={topic} />}
+{topic && topic.lists.length > 0 && <TopicLists topic={topic} />}
 <Section title="What each source says" note="Every source on record, with a link to it." id="evidence">
   <table class="stack" role="table">
     <caption class="vh">Every source on record, with a link to it</caption>

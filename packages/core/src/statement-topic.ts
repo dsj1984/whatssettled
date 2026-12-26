@@ -22,15 +22,14 @@ export const statementTopic = z.strictObject({
   base: z.url({ protocol: /^https$/ }).optional(),
   /** Whether a search for the exact name of an entry leads to this page. */
   findable: z.boolean().default(false),
-  lists: z
-    .array(
-      z.strictObject({
-        /** What its entries have in common, such as "Yes: 616 languages". */
-        name: z.string().min(1),
-        entries: z.array(topicEntry).min(1),
-      }),
-    )
-    .min(1),
+  /** Empty when there is nothing to list, such as a family without a species in doubt. */
+  lists: z.array(
+    z.strictObject({
+      /** What its entries have in common, such as "Yes: 616 languages". */
+      name: z.string().min(1),
+      entries: z.array(topicEntry).min(1),
+    }),
+  ),
 });
 export type StatementTopic = z.output<typeof statementTopic>;
 export type StatementTopicInput = z.input<typeof statementTopic>;

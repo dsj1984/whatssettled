@@ -157,6 +157,7 @@ export const adapter = defineAdapter({
       names: [id, question],
       label: 'The question',
       question: null,
+      quote: about ? { text: about, license: 'CC-BY-4.0' } : undefined,
       subfield: 'own:grammar',
       tier: 'empirical',
       value: unknown === 0 ? 'solved_unspecified' : 'partly_settled',
@@ -165,7 +166,6 @@ export const adapter = defineAdapter({
       article: record.url,
       facts: [
         { name: 'As Grambank asks it', value: question },
-        ...(about ? [{ name: 'What it means', value: about }] : []),
         { name: 'Subject', value: subject },
       ],
       topic: {
