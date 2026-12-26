@@ -5,13 +5,10 @@
 # genes and health are left out on purpose. The format is that of references.yaml, and nothing
 # here goes out of date.
 
-- problem: "What is the exact energy functional of density functional theory?"
-  read:
-    - "https://en.wikipedia.org/wiki/Water"
-
 - problem: "Why is Saturn so warm, and why does Jupiter have such a large magnetic field?"
   read:
     - "https://en.wikipedia.org/wiki/Saturn"
+    - "https://en.wikipedia.org/wiki/Jupiter"
 
 - problem: "Is the sea rising around Tuvalu?"
   read:
@@ -34,11 +31,6 @@
   read:
     - "https://en.wikipedia.org/wiki/Bat"
     - "https://en.wikipedia.org/wiki/Environmental_impact_of_wind_power"
-
-- problem: "Can cars be protected from rust without lead in the primer?"
-  read:
-    - "https://en.wikipedia.org/wiki/Lead"
-    - "https://en.wikipedia.org/wiki/Electrophoretic_deposition"
 
 - problem: "What governs tsunami generation characteristics for a given great earthquake?"
   read:
@@ -93,7 +85,6 @@
 - problem: "Do we have free will?"
   read:
     - "https://en.wikipedia.org/wiki/Free_will"
-    - "https://en.wikipedia.org/wiki/Neuroscience_of_free_will"
 
 - problem: "Transistor effect"
   read:
@@ -140,11 +131,6 @@
   read:
     - "https://en.wikipedia.org/wiki/J._J._Thomson"
     - "https://en.wikipedia.org/wiki/Electron"
-
-- problem: "Perception: do humans and dogs have a preference for more rhythmically regular tail movements?"
-  read:
-    - "https://en.wikipedia.org/wiki/Tail"
-    - "https://en.wikipedia.org/wiki/Dog_communication"
 
 - problem: "Granitization"
   read:
@@ -358,10 +344,6 @@
 - problem: "Khoisan language family"
   read:
     - "https://en.wikipedia.org/wiki/Khoisan_languages"
-
-- problem: "Moons of Jupiter: How, when, and in what form were solids delivered to the disk?"
-  read:
-    - "https://en.wikipedia.org/wiki/Galilean_moons"
 
 - problem: "Are the Protocols of the Elders of Zion the record of a real meeting?"
   read:
@@ -618,17 +600,9 @@
   read:
     - "https://en.wikipedia.org/wiki/Confirmation_bias"
 
-- problem: "Can one protein foam dye any type of fiber?"
-  read:
-    - "https://en.wikipedia.org/wiki/Dye"
-
 - problem: "What was Theia, the body that struck Earth to make the Moon, made of?"
   read:
     - "https://en.wikipedia.org/wiki/Theia_(hypothetical_planet)"
-
-- problem: "Cathode spots of an electric arc: why do spots move in the opposite direction to the E × B drift?"
-  read:
-    - "https://en.wikipedia.org/wiki/Electric_arc"
 
 - problem: "Plum pudding model"
   read:
@@ -1021,10 +995,6 @@
   read:
     - "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction"
 
-- problem: "Is it reasonable to risk a brain injury for a sport you love?"
-  read:
-    - "https://en.wikipedia.org/wiki/Chronic_traumatic_encephalopathy"
-
 - problem: "Has the Himalayan Quail been found again?"
   read:
     - "https://en.wikipedia.org/wiki/Himalayan_quail"
@@ -1282,6 +1252,10 @@
 - problem: "Did climate change make Hurricane Milton of 2024 stronger?"
   read:
     - "https://en.wikipedia.org/wiki/Hurricane_Milton"
+
+- problem: "What is the exact energy functional of density functional theory?"
+  read:
+    - "https://en.wikipedia.org/wiki/Density_functional_theory"
 
 - problem: "Bayes' theorem"
   read:
@@ -1810,10 +1784,6 @@
   read:
     - "https://en.wikipedia.org/wiki/Hydrogen_embrittlement"
 
-- problem: "How will climate variability and water limitations hinder carbon sequestration efforts?"
-  read:
-    - "https://en.wikipedia.org/wiki/Carbon_sequestration"
-
 - problem: "How can ultra-intense beams be used to ignite fusion reactions in hydrogen fuel?"
   read:
     - "https://en.wikipedia.org/wiki/Inertial_confinement_fusion"
@@ -2064,14 +2034,6 @@
 - problem: "Is Silverpit (Atlantic Ocean) an impact crater?"
   read:
     - "https://en.wikipedia.org/wiki/Silverpit_crater"
-
-- problem: "Was there gene flow from modern humans into Neanderthals?"
-  read:
-    - "https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans"
-
-- problem: "Are there cases where strange metal behavior is not associated with a [quantum critical point]?"
-  read:
-    - "https://en.wikipedia.org/wiki/Fermi_liquid_theory"
 
 - problem: "Noether's theorem"
   read:
@@ -2579,10 +2541,6 @@
   read:
     - "https://en.wikipedia.org/wiki/Lie_detection"
 
-- problem: "Can marks on DNA show how old an unknown person is?"
-  read:
-    - "https://en.wikipedia.org/wiki/Epigenetic_clock"
-
 - problem: "Can a foam put out burning fuel without fluorinated chemicals?"
   read:
     - "https://en.wikipedia.org/wiki/Firefighting_foam"
@@ -2990,6 +2948,11 @@
 - problem: "Who wrote the Rhetoric to Alexander?"
   read:
     - "https://en.wikipedia.org/wiki/Rhetoric_to_Alexander"
+
+- problem: "Can cars be protected from rust without lead in the primer?"
+  read:
+    - "https://en.wikipedia.org/wiki/Electrophoretic_deposition"
+    - "https://en.wikipedia.org/wiki/Primer_(paint)"
 
 - problem: "Is there a copy of the film “Humor Risk” (1921)?"
   read:
