@@ -65,3 +65,18 @@ it('hands over a folder of context, and stops when a file it needs is missing', 
   const missing = fetchGit({ ...source, context: ['docs/*.md'] });
   await expect(missing[Symbol.asyncIterator]().next()).rejects.toThrow('has no file docs/*.md');
 });
+
+it('reads the commit asked for, also when the source has moved on', async () => {
+  const source = { url: pathToFileURL(dir).href, include: ['/data/b.txt'], context: [], commit };
+  writeFileSync(path.join(dir, 'data/b.txt'), 'newer');
+  git('add', '.');
+  git(
+    ...['-c', 'user.name=t', '-c', 'user.email=t@example.org', '-c', 'commit.gpgsign=false'],
+    ...['commit', '-q', '-m', 'newer'],
+  );
+  expect(git('rev-parse', 'HEAD')).not.toBe(commit);
+  expect(await probeGit(source)).toBe(commit);
+  const items = [];
+  for await (const item of fetchGit(source)) items.push(item);
+  expect(items).toMatchObject([{ body: 'b', context: { commit } }]);
+});

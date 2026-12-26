@@ -21,6 +21,11 @@ const gitInput = z.strictObject({
      * stands for any name within one folder, such as `docs/*.md`.
      */
     context: z.array(z.string()).default([]),
+    /** For a source that is read once: the commit to read, instead of the newest one. */
+    commit: z
+      .string()
+      .regex(/^[0-9a-f]{40}$/)
+      .optional(),
   }),
 });
 

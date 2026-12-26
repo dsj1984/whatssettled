@@ -179,10 +179,10 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     text('kind'),
   ],
   'grammar-questions': ({ text }) => [text('subject')],
-  // The folders of the library, from the inside out.
+  // A part of the library, such as "Topology/Compactness". Deeper folders are too narrow.
   'proof-topics': ({ text }) => {
-    const folders = text('folder').split('/');
-    return folders.map((_, i) => folders.slice(0, folders.length - i).join('/'));
+    const [area = '', part] = text('folder').split('/');
+    return [part ? `${area}/${part}` : area, area];
   },
   // The kind of disease, the narrowest first. Without one, by how it runs in families.
   'rare-diseases': ({ text }) => [...text('kinds').split('\n'), text('inheritance')],
