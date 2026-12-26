@@ -67,7 +67,7 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
 export function narrowedByTitle(place: Place, title: string): Place {
   const parts = BY_TITLE[place.rows.at(-1)?.id ?? ''];
   // A rated program is about what it should improve, and not about the words in its name.
-  const about = /^Effect of .* on (.+)$/.exec(title)?.[1] ?? title;
+  const about = title.startsWith('Effect of ') ? (title.split(' on ').at(-1) ?? title) : title;
   const part = parts?.find(([, words]) => words.test(about))?.[0];
   return (part === undefined ? null : placeOfOwnField(part)) ?? place;
 }
