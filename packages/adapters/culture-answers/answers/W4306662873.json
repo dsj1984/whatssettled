@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4306662873",
+    "name": "Valentowitsch"
+  },
+  "list": "Hollywood caught in two worlds? The impact of the Bechdel test on the international box office performance of cinematic films",
+  "url": "https://doi.org/10.1007/s11002-022-09652-5",
+  "topic": "Film",
+  "decided": "2022",
+  "subfield": "own:film",
+  "answers": {
+    "bechdel-box-office": {
+      "title": "Do films that pass the Bechdel test earn more outside the United States?",
+      "verdict": "argued",
+      "word": "significantly improves international box office earnings",
+      "quote": "it is shown that passing the test significantly improves international box office earnings",
+      "details": {
+        "What the paper says": "Yes, though by how much depends on the country.",
+        "Authors": "Valentowitsch"
+      }
+    }
+  }
+}

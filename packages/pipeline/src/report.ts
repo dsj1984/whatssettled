@@ -44,6 +44,11 @@ export function formatResolve(report: ResolveReport): string {
     }),
     `Findings: ${report.findings.listed} with a page. Held back: ${heldBack.join(', ') || 'none'}`,
     `Pages from lists: ${report.listed.listed}. Held back: ${waiting.join(', ') || 'none'}`,
+    ...list(
+      'Pages that joined another one with the same title',
+      report.listed.joined.map(([into, key]) => `${key} into ${into}`),
+    ),
+    ...list('New pages kept back as probable duplicates', report.listed.suspected),
     `Possible matches: ${report.queued} to review, ${report.waiting} waiting behind them, ${report.discarded} too weak`,
   ].join('\n');
 }

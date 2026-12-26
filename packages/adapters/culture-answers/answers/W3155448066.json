@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3155448066",
+    "name": "Höflmayer and others"
+  },
+  "list": "Early alphabetic writing in the ancient Near East: the ‘missing link’ from Tel Lachish",
+  "url": "https://doi.org/10.15184/aqy.2020.157",
+  "topic": "Writing systems",
+  "decided": "2021",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "lachish-alphabet": {
+      "title": "When did the alphabet reach the southern Levant?",
+      "verdict": "argued",
+      "word": "fifteenth century BC",
+      "quote": "Dating to the fifteenth century BC, this inscription is currently the oldest securely dated alphabetic inscription from the Southern Levant",
+      "details": {
+        "What the paper says": "By the 15th century BC, the date of an inscription from Tel Lachish.",
+        "Authors": "Höflmayer and others"
+      }
+    }
+  }
+}

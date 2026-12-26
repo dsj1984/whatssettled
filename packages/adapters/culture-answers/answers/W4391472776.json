@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4391472776",
+    "name": "Ferrara and others"
+  },
+  "list": "The invention of writing on Rapa Nui (Easter Island). New radiocarbon dates on the Rongorongo script",
+  "url": "https://doi.org/10.1038/s41598-024-53063-7",
+  "topic": "Writing systems",
+  "decided": "2024",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "rongorongo": {
+      "title": "Did the people of Easter Island invent writing on their own?",
+      "verdict": "argued",
+      "word": "predates the arrival of external influence",
+      "quote": "Our results suggest that the use of the script could be placed to a horizon that predates the arrival of external influence.",
+      "details": {
+        "What the paper says": "Perhaps. The wood of one tablet is older than the arrival of Europeans.",
+        "Authors": "Ferrara and others"
+      }
+    }
+  }
+}

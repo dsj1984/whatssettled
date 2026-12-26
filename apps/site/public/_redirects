@@ -88,6 +88,9 @@
 /waits /ai 301
 # The page of disagreements became a filter on 2026-12-26.
 /disagreements /browse/with/a-disagreement 301
+# How it works became a part of About on 2026-12-26. Browsers keep the # part of an old link.
+/how-it-works /about 301
+/how-it-works/corrections /about/corrections 301
 # The later pages of the same lists.
 # Lists that moved when a part of a field became one of its own, or got a clearer name.
 /browse/field/computer-science/artificial-intelligence/* /browse/field/artificial-intelligence/:splat 301

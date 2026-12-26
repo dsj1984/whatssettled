@@ -17,11 +17,10 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/changes',
     ...AREAS.map(({ slug }) => `/changes/${slug}`),
     '/changes/ours',
-    '/how-it-works',
-    '/how-it-works/corrections',
     '/sources',
     '/api',
     '/about',
+    '/about/corrections',
     '/donate',
     ...[
       ...fieldGroups(index),

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4291915093",
+    "name": "Beauchet and others"
+  },
+  "list": "Benefits of a 3-month cycle of weekly virtual museum tours in community dwelling older adults: Results of a randomized controlled trial",
+  "url": "https://doi.org/10.3389/fmed.2022.969122",
+  "topic": "Museums",
+  "decided": "2022",
+  "subfield": "own:museums",
+  "answers": {
+    "virtual-tours": {
+      "title": "Do weekly virtual museum tours help older people feel less isolated?",
+      "verdict": "found",
+      "word": "significant improvements in their social isolation",
+      "quote": "The intervention group showed significant improvements in their social isolation, wellbeing, quality of life and frailty scores when compared to the control group",
+      "details": {
+        "What the paper says": "Yes, in a trial of three months in Montreal.",
+        "Authors": "Beauchet and others"
+      }
+    }
+  }
+}

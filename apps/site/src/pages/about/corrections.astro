@@ -12,7 +12,7 @@ const corrections = data.corrections.toSorted((a, b) =>
 <Page
   title="Corrections | What’s Settled"
   description="Every correction we have made, newest first."
-  section="how-it-works"
+  section="about"
 >
   <div class="band">
     <h1>Corrections</h1>
@@ -25,7 +25,7 @@ const corrections = data.corrections.toSorted((a, b) =>
     {
       corrections.length === 0 && (
         <p>
-          None yet. <a href={reportUrl('/how-it-works/corrections')}>Report an error</a>
+          None yet. <a href={reportUrl('/about/corrections')}>Report an error</a>
         </p>
       )
     }

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4200402224",
+    "name": "Gasteiger and others"
+  },
+  "list": "Deploying social robots in museum settings: A quasi-systematic review exploring purpose and acceptability",
+  "url": "https://doi.org/10.1177/17298814211066740",
+  "topic": "Museums",
+  "decided": "2021",
+  "subfield": "own:museums",
+  "answers": {
+    "robots": {
+      "title": "Do visitors accept robots in museums?",
+      "verdict": "found",
+      "word": "acceptable for use within museum settings",
+      "quote": "many of the robots were found to be acceptable for use within museum settings",
+      "details": {
+        "What the paper says": "Mostly, in the studies reviewed.",
+        "Authors": "Gasteiger and others"
+      }
+    }
+  }
+}

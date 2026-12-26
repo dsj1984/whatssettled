@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7236820908",
+    "name": "Hunter and others"
+  },
+  "list": "Using Archival Research, Maritime Archaeology, Artefact Conservation, and Heritage Outreach to Locate, Investigate, and Preserve Koning Willem de Tweede, a 19th-Century Dutch Merchant Vessel Wrecked in Australia",
+  "url": "https://doi.org/10.3390/heritage9110491",
+  "topic": "Lost ships",
+  "decided": "2026",
+  "subfield": "own:lost-things",
+  "answers": {
+    "koning-willem": {
+      "title": "Has the wreck of the Koning Willem de Tweede been found?",
+      "verdict": "settled",
+      "word": "was discovered in waters near Robe",
+      "quote": "In March 2025, the shipwreck site of the 19th-century Dutch merchant vessel Koning Willem de Tweede was discovered in waters near Robe, South Australia.",
+      "details": {
+        "What the paper says": "Yes, in March 2025, near Robe in South Australia.",
+        "Authors": "Hunter and others"
+      }
+    }
+  }
+}

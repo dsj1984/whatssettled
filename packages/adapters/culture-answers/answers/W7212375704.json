@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7212375704",
+    "name": "Nieto"
+  },
+  "list": "On the archaeological evidence of mansiones along the Roman roads of Hispania in the Antonine Itinerary: The case of Mellaria (Fuente Obejuna, Córdoba, Spain)",
+  "url": "https://doi.org/10.1016/j.jasrep.2026.106073",
+  "topic": "Roman roads",
+  "decided": "2026",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "mellaria": {
+      "title": "Was the large building at Mellaria in Spain a Roman road station?",
+      "verdict": "argued",
+      "word": "classified within the standard class of Roman mansiones",
+      "quote": "Archaeomorphological analysis and comparative assessment at an imperial scale allow this complex to be classified within the standard class of Roman mansiones",
+      "details": {
+        "What the paper says": "Yes. The plan of the building matches those of known road stations.",
+        "Authors": "Nieto"
+      }
+    }
+  }
+}

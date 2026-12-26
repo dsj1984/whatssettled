@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4392913909",
+    "name": "Kjeldsberg and others"
+  },
+  "list": "A Database of Post-2002 Dead Sea Scrolls-like Fragments",
+  "url": "https://doi.org/10.5334/johd.140",
+  "topic": "Doubtful finds",
+  "decided": "2024",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "post-2002-scrolls": {
+      "title": "Are the Dead Sea Scroll fragments sold since 2002 real?",
+      "verdict": "argued",
+      "word": "now commonly believed to be modern forgeries",
+      "quote": "Even though the fragments are now commonly believed to be modern forgeries",
+      "details": {
+        "What the paper says": "Most scholars now take them for modern forgeries.",
+        "Authors": "Kjeldsberg and others"
+      }
+    }
+  }
+}

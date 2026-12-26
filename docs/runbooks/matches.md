@@ -26,6 +26,14 @@ any entry that no rule attaches.
 
 ## Join two pages that lists brought
 
+Pages of different sources with the same title join by themselves on every run, before
+anything is published, and the newer address leads to the older page. Case, punctuation,
+articles and plurals do not matter. `pnpm resolve` prints what it joined, and which new
+pages it kept back because they rest on a paper that another page rests on. Nobody has to
+look at that list. The rules are in `packages/pipeline/src/resolve/duplicates.ts`.
+
+The rest of this section is for two pages that ask the same in other words.
+
 A page of `solved-physics`, `nobel-physics` or another list has a key, such as
 `nobel-physics:2017-941`. To join a second list's page to it, make that key the
 `page` of the second record in its adapter, as `PRIZED` in

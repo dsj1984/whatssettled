@@ -56,6 +56,9 @@ it.each([
   ['1104', 'Is a third of marine fish stocks overfished?', ['zoology/fisheries']],
   ['1409', 'Do museum exhibitions bring visitors back?', ['art-history/museums']],
   ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
+  ['1205', 'Did Plato write the Seventh Letter?', ['history/authorship']],
+  ['own:manuscripts', 'Who wrote the Epistle to the Hebrews?', ['history/authorship']],
+  ['own:manuscripts', 'Are the clay tablets of Glozel ancient?', ['history/doubtful-finds']],
   [
     '1603',
     'Which salt makes a sodium-ion battery last?',
@@ -87,4 +90,6 @@ it('adds nothing where the word means something else, or the page has another ti
   expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
   // Its pages say what a program computed, and not what a study found.
   expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);
+  expect(addedTo('own:manuscripts', 'Did the Essenes grant privileges to Austria?')).toEqual([]);
+  expect(addedTo('own:manuscripts', 'Did Clement write of a secret Gospel of Mark?')).toEqual([]);
 });

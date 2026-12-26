@@ -4,7 +4,7 @@ import { manifest } from './manifest.ts';
 /** Open questions of the humanities, accounting, development and geography, as papers call them open. */
 export const adapter = defineQuestionPapers({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'humanities-question',
-  guards: { minRecords: 105, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 125, maxChangePct: 10, maxGonePct: 5 },
 });

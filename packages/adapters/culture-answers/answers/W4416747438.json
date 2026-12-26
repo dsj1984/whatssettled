@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4416747438",
+    "name": "Eskandari and others"
+  },
+  "list": "New Radiocarbon Evidence from Shahdad and the Earliest Datable Linear Elamite Text",
+  "url": "https://doi.org/10.1515/za-2025-0012",
+  "topic": "Writing systems",
+  "decided": "2025",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "linear-elamite-age": {
+      "title": "When was Linear Elamite first written?",
+      "verdict": "argued",
+      "word": "the early centuries of the 3 rd millennium BCE",
+      "quote": "also contained a ceramic vessel bearing a Linear Elamite inscription, which can thus be attributed to the early centuries of the 3 rd millennium BCE",
+      "details": {
+        "What the paper says": "By the early centuries of the third millennium BC, from a grave at Shahdad in Iran.",
+        "Authors": "Eskandari and others"
+      }
+    }
+  }
+}

@@ -87,7 +87,7 @@ Every page about something is built the same way, whatever its field.
    its sources was last checked, and how to report an error.
 
 Add no notes about our own process, such as who wrote a text or that nobody has reviewed a
-page. How it works says it once, and every page has "Report an error".
+page. About says it once, and every page has "Report an error".
 
 Leave out a section that has nothing to show, unless its absence is information. Keep the
 order, which is in [SPEC 6.5](design/SPEC.md#65-pages). Do not draw a section by hand.

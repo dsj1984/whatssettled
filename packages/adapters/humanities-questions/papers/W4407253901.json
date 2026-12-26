@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s12520-025-02175-w",
+  "title": "Analysing Roman itineraries using GIS tooling: the case of the road XIX (mansions from Tude to Luco Augusti)",
+  "authors": "Álvarez and Fernández",
+  "year": "2025",
+  "published": "2025-02-07",
+  "license": "CC-BY-4.0",
+  "topic": "Roman roads",
+  "subfield": "own:roman-roads",
+  "questions": {
+    "1": "Where were the stations of Roman road XIX between Tude and Lucus Augusti?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "One of the sections, from Tude to Luco Augusti, has aroused a greater debate, based on several basic problems: (1) the identification of the mansions, (2) the lack of consensus in the measurements of the distances",
+      "word": "lack of consensus"
+    }
+  }
+}
