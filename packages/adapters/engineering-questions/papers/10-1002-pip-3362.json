@@ -1,0 +1,19 @@
+{
+  "doi": "10.1002/pip.3362",
+  "title": "Progress in the understanding of light‐ and elevated temperature‐induced degradation in silicon solar cells: A review",
+  "authors": "Chen and others",
+  "year": "2020",
+  "published": "2020-11-17",
+  "license": "CC-BY-4.0",
+  "topic": "Solar cells",
+  "subfield": "own:semiconductors",
+  "questions": {
+    "1": "What makes silicon solar cells lose power when they are warm and in the light?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the joint effort of many research groups, the root cause of the degradation is still unknown.",
+      "word": "still unknown"
+    }
+  }
+}

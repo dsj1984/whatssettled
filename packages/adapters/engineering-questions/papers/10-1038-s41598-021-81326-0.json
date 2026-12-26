@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-021-81326-0",
+  "title": "Temperature dependence of molybdenum dialkyl dithiocarbamate (MoDTC) tribofilms via time-resolved Raman spectroscopy",
+  "authors": "Garcia and others",
+  "year": "2021",
+  "published": "2021-02-11",
+  "license": "CC-BY-4.0",
+  "topic": "Lubricants",
+  "subfield": "2210",
+  "questions": {
+    "1": "How does the oil additive MoDTC form its slippery film?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "MoDTC-induced MoS2 tribofilms have been studied extensively ex-situ; however, there is no consensus on the chemical mechanism of its formation process.",
+      "word": "no consensus"
+    }
+  }
+}

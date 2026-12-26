@@ -1,0 +1,19 @@
+{
+  "doi": "10.1063/5.0275123",
+  "title": "Short-range order in binary and multiple principal element alloys: A review",
+  "authors": "Liu and others",
+  "year": "2025",
+  "published": "2025-06-26",
+  "license": "CC-BY-4.0",
+  "topic": "Metals",
+  "subfield": "2210",
+  "questions": {
+    "1": "Does hidden order among the atoms make high-entropy alloys stronger?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite extensive efforts to elucidate SRO, particularly in face-centered cubic (fcc) 3d transition metal-based MPEAs, several key aspects remain under debate: the conditions under which SRO forms, the reliability of characterization methods for detecting SRO, and its quantitative impact on mechanical performance.",
+      "word": "remain under debate"
+    }
+  }
+}

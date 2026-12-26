@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.rser.2024.114739",
+  "title": "Environmental assessment of smart energy management systems at distribution level — A review",
+  "authors": "Durillon and Bossu",
+  "year": "2024",
+  "published": "2024-07-31",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2208",
+  "questions": {
+    "1": "Do smart energy management systems help or harm the environment overall?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Secondly, when environmental considerations are addressed, there is no consensus on the positive or negative impact of these systems.",
+      "word": "no consensus"
+    }
+  }
+}

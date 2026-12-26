@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s13636-025-00434-1",
+  "title": "A data-driven exploration of elevation cues in HRTFs: an explainable AI perspective across multiple datasets",
+  "authors": "De Rus and others",
+  "year": "2025",
+  "published": "2025-12-15",
+  "license": "CC-BY-4.0",
+  "topic": "Sound",
+  "subfield": "1711",
+  "questions": {
+    "1": "Which cues in a sound tell us how high up its source is?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While prior studies have advanced our understanding of sound localization cues, the interplay between spectral features and elevation perception is still not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

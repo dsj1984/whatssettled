@@ -1,0 +1,19 @@
+{
+  "doi": "10.1088/1742-6596/2648/1/012006",
+  "title": "Wave Energy Converters and Hydraulic Power Take-off: analysis of a possible control strategy",
+  "authors": "Barone and others",
+  "year": "2023",
+  "published": "2023-12-01",
+  "license": "CC-BY-3.0",
+  "topic": "Wave energy",
+  "subfield": "2212",
+  "questions": {
+    "1": "How can a wave power machine stay in step with real, irregular seas?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, how to implement sub-optimal phase control in real seas remains an open problem.",
+      "word": "open problem"
+    }
+  }
+}

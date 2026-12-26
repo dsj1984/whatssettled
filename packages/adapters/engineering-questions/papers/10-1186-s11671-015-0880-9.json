@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s11671-015-0880-9",
+  "title": "Conductive-bridging random access memory: challenges and opportunity for 3D architecture",
+  "authors": "Jana and others",
+  "year": "2015",
+  "published": "2015-04-18",
+  "license": "CC-BY-4.0",
+  "topic": "Computer memory",
+  "subfield": "own:semiconductors",
+  "questions": {
+    "1": "How do the metal threads grow that store data in one kind of memory chip?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the growth dynamics of the metallic filament in different switching materials are still debated.",
+      "word": "still debated"
+    }
+  }
+}

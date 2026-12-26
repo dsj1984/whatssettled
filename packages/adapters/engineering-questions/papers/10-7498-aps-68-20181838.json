@@ -1,0 +1,19 @@
+{
+  "doi": "10.7498/aps.68.20181838",
+  "title": "Experimental study on 1/f intrinsic thermal noise in optical fibers",
+  "authors": "Huang and others",
+  "year": "2019",
+  "published": "2019-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Optical fibers",
+  "subfield": "2208",
+  "questions": {
+    "1": "What causes the slow thermal noise in optical fibers?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the mechanism of the intrinsic thermal noise which has a 1/f spectral density remains unclear so far.",
+      "word": "remains unclear"
+    }
+  }
+}

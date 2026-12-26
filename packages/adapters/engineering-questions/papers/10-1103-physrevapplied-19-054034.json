@@ -1,0 +1,19 @@
+{
+  "doi": "10.1103/physrevapplied.19.054034",
+  "title": "Asynchronous Reversible Computing Unveiled Using Ballistic Shift Registers",
+  "authors": "Osborn and Wustmann",
+  "year": "2023",
+  "published": "2023-05-10",
+  "license": "CC-BY-4.0",
+  "topic": "Computing hardware",
+  "subfield": "2208",
+  "questions": {
+    "1": "What is the best way to build a computer that can run backward to save energy?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "How best to implement reversible gates and architectures remains an open problem.",
+      "word": "open problem"
+    }
+  }
+}

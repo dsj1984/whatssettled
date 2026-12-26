@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/access.2022.3141235",
+  "title": "Reactive Power Markets: A Review",
+  "authors": "Wolgast and others",
+  "year": "2022",
+  "published": "2022-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Power grids",
+  "subfield": "2208",
+  "questions": {
+    "1": "How can a market pay for the reactive power that keeps grid voltage steady?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, market-based reactive power procurement is a difficult and yet unsolved problem.",
+      "word": "unsolved problem"
+    }
+  }
+}

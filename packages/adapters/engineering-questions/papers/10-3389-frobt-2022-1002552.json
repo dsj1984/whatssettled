@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/frobt.2022.1002552",
+  "title": "Editorial: Advancements in trajectory optimization and model predictive control for legged systems",
+  "authors": "Mingo Hoffman and others",
+  "year": "2022",
+  "published": "2022-09-21",
+  "license": "CC-BY-4.0",
+  "topic": "Walking robots",
+  "subfield": "2207",
+  "questions": {
+    "1": "How can walking robots plan their movements ahead in the real world?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it still remains an open question how to effectively employ TO and MPC on real legged systems.",
+      "word": "open question"
+    }
+  }
+}

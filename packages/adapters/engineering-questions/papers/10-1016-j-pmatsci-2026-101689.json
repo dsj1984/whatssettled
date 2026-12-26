@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.pmatsci.2026.101689",
+  "title": "The effect of processing and metallurgical parameters on recrystallization in single crystal nickel-based superalloys – A review",
+  "authors": "Zang and others",
+  "year": "2026",
+  "published": "2026-03-05",
+  "license": "CC-BY-4.0",
+  "topic": "Turbine blades",
+  "subfield": "2210",
+  "questions": {
+    "1": "Why do unwanted new grains appear at random in single-crystal turbine blades?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the appearance of RX displays stochastic characteristics, the underlying causes of which are not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

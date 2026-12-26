@@ -1,0 +1,19 @@
+{
+  "doi": "10.1021/acsomega.3c03577",
+  "title": "Development of Simplified and Efficient Sample Preparation Methods for the Analysis of Problem Material within the Diesel Fuel Delivery System",
+  "authors": "Wilson and others",
+  "year": "2023",
+  "published": "2023-09-25",
+  "license": "CC-BY-4.0",
+  "topic": "Engines",
+  "subfield": "2203",
+  "questions": {
+    "1": "Why do diesel fuel filters clog?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It is not fully understood why fuel filter blockages occur; as a result, there has been an international increase in research into the cause of fuel filter plugging.",
+      "word": "not fully understood"
+    }
+  }
+}

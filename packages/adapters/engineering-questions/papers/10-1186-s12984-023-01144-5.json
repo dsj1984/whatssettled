@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12984-023-01144-5",
+  "title": "Control strategies used in lower limb exoskeletons for gait rehabilitation after brain injury: a systematic review and analysis of clinical effectiveness",
+  "authors": "de Miguel-Fernández and others",
+  "year": "2023",
+  "published": "2023-02-19",
+  "license": "CC-BY-4.0",
+  "topic": "Exoskeletons",
+  "subfield": "2204",
+  "questions": {
+    "1": "Which way of steering an exoskeleton best helps people walk again after a brain injury?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it is still an open question which exoskeleton control strategies can more effectively stimulate motor function recovery.",
+      "word": "open question"
+    }
+  }
+}

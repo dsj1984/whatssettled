@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.jpowsour.2021.230859",
+  "title": "Parametrization of physics-based battery models from input–output data: A review of methodology and current research",
+  "authors": "Andersson and others",
+  "year": "2022",
+  "published": "2022-01-13",
+  "license": "CC-BY-4.0",
+  "topic": "Batteries",
+  "subfield": "own:energy-storage",
+  "questions": {
+    "1": "Which numbers matter most in a computer model of a battery?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Nonetheless, no consensus on parameter importance could be shown.",
+      "word": "no consensus"
+    }
+  }
+}

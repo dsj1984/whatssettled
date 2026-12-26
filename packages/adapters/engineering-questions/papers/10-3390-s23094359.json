@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s23094359",
+  "title": "A Literature Survey on AI-Aided Beamforming and Beam Management for 5G and 6G Systems",
+  "authors": "da Silva Brilhante and others",
+  "year": "2023",
+  "published": "2023-04-28",
+  "license": "CC-BY-4.0",
+  "topic": "Wireless networks",
+  "subfield": "2208",
+  "questions": {
+    "1": "Which AI method is best for steering radio beams in 5G and 6G networks?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Furthermore, identifying the most-suitable algorithm for a given scenario remains an open question.",
+      "word": "open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1049/gtd2.70268",
+  "title": "Analytical Frameworks and Theories of Electric Power in Non‐Linear Circuits",
+  "authors": "Escudero and Ibarra",
+  "year": "2026",
+  "published": "2026-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Electric power theory",
+  "subfield": "2208",
+  "questions": {
+    "1": "How should electric power be defined in circuits that distort the current?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Several theories have been proposed, but no consensus has been reached.",
+      "word": "no consensus has been reached"
+    }
+  }
+}
