@@ -22,6 +22,7 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
   'subfields/1313', // Molecular medicine
   'subfields/2307', // Health, toxicology and mutagenesis
   'subfields/2713', // Epidemiology
+  'subfields/2738', // Psychiatry and mental health
   'subfields/2739', // Public health
   'subfields/2803', // Biological psychiatry
   'subfields/2808', // Neurology
@@ -31,12 +32,14 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
 ]);
 
 /**
- * Whole fields that follow the rules for medicine although many of their papers are not
+ * Subjects that follow the rules for medicine although many of their papers are not
  * medical. Some link a gene to an illness, and none of their subjects says so.
  */
 const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
   'fields/13', // Genetics and molecular biology
   'fields/28', // Neuroscience
+  'subfields/1307', // Cell biology
+  'subfields/1309', // Developmental biology
 ]);
 
 /** Whether a field with this number, such as `fields/27`, is about health itself. */

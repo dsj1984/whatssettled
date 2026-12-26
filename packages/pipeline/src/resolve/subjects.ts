@@ -1,5 +1,6 @@
 import {
   type Field,
+  fieldByNumber,
   OPEN_FIELDS,
   type Place,
   placeOfCode,
@@ -152,6 +153,7 @@ const ALSO_IN: Readonly<Record<string, string>> = {
   '60': 'probability',
   '62': 'statistical-theory',
   '68': 'theory',
+  '90': 'optimization',
 };
 
 /** Every place of a class of mathematics, that class first. */
@@ -161,6 +163,23 @@ export function placesOfSubject(subject: Subject): Place[] {
   return other ? [own, other] : [own];
 }
 
+/** OpenAlex files the study of the mind through the brain under neuroscience. */
+export const COGNITIVE_NEUROSCIENCE = '2805';
+export const PSYCHOLOGY = '32';
+
+/** The same part, as a part of psychology. */
+export function inPsychology({ rows }: Place): Place {
+  const parent = fieldByNumber(PSYCHOLOGY);
+  const part = rows.at(-1);
+  if (!parent || !part) throw new Error('Psychology is missing from the fields');
+  const id = `${parent.id}/${part.id.split('/').at(-1)}`;
+  return {
+    field: PSYCHOLOGY,
+    tier: parent.tier,
+    rows: [parent, { ...part, id, parent_id: parent.id }],
+  };
+}
+
 /** Where a page belongs, from what an adapter gives under `page.subfields`. */
 export function placesOfCode(code: string): Place[] {
   const mscClass = code.startsWith('msc:') ? code.slice(4) : SUBFIELD_CLASSES[code];
@@ -168,6 +187,8 @@ export function placesOfCode(code: string): Place[] {
   if (subject) return placesOfSubject(subject);
   const place = placeOfCode(code);
   if (!place) throw new Error(`There is no subject called ${code}`);
+  // Papers on it are in psychology. The questions join them, so that one list has all.
+  if (code === COGNITIVE_NEUROSCIENCE) return [place, inPsychology(place)];
   // Mathematics had its row before it had a number, and that row stays as it is.
   return [place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place];
 }

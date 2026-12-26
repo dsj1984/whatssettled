@@ -258,7 +258,7 @@ describe('the field of a paper', () => {
 
   it('is its best subject in a field that is open', () => {
     expect(fieldIds(subject('32', '3207'))).toEqual(['psychology', 'psychology/social-psychology']);
-    expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('social-sciences');
+    expect(fieldIds(subject('12', '1202'), subject('33', '3312'))[0]).toBe('sociology');
   });
 
   it('stays in genetics or neuroscience when medicine is a second subject', () => {
@@ -273,20 +273,20 @@ describe('the field of a paper', () => {
     ]);
   });
 
-  it('is medicine when that comes first, even beside psychology', () => {
-    expect(fieldIds(subject('27', '2738'), subject('32', '3207'))[0]).toBe('medicine');
+  it('is mental health when that comes first, even beside psychology', () => {
+    expect(fieldIds(subject('27', '2738'), subject('32', '3207'))[0]).toBe('mental-health');
   });
 
   it('is medicine and not engineering when a paper is about both', () => {
     const biomedical = subject('22', '2204');
     expect(fieldIds(biomedical)[0]).toBe('engineering');
-    expect(fieldIds(biomedical, subject('27', '2738'))[0]).toBe('medicine');
+    expect(fieldIds(biomedical, subject('27', '2730'))[0]).toBe('medicine');
   });
 
   it('is the narrower of two subjects when the first is a broad one', () => {
     expect(fieldIds(subject('32', '3204'))[0]).toBe('psychology');
     expect(fieldIds(subject('32', '3204'), subject('33', '3304'))).toEqual(['education']);
-    expect(fieldIds(subject('33', '3312'), subject('32', '3207'))[0]).toBe('social-sciences');
+    expect(fieldIds(subject('33', '3312'), subject('32', '3207'))[0]).toBe('sociology');
     expect(fieldIds(subject('33', '3312'), subject('33', '3320'))).toEqual([
       'law-and-politics',
       'law-and-politics/politics',

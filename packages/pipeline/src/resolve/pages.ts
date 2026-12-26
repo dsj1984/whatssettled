@@ -127,6 +127,20 @@ export function writePages(
   };
 }
 
+/** The fields with a problem in them or below them. One that lost its last problem goes. */
+export function usedFields({
+  fields,
+  problem_fields,
+}: Pick<PageTables, 'fields' | 'problem_fields'>): Row<'fields'>[] {
+  const rows = new Map(fields.map((row) => [row.id, row]));
+  const used = new Set<string>();
+  for (const { field_id } of problem_fields) {
+    for (let id: string | null = field_id; id !== null; id = rows.get(id)?.parent_id ?? null)
+      used.add(id);
+  }
+  return fields.filter(({ id }) => used.has(id));
+}
+
 /**
  * The wordings of a statement, with the one it has now as the newest. A source can go back
  * to an earlier text. That gets a new number, and the row it had goes, since each text has one.
