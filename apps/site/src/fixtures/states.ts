@@ -423,6 +423,7 @@ export function buildStates(): Dataset {
   addDiseases(b);
   addWaits(b);
   addShares(b);
+  addAiAnswers(b);
   return b.build();
 }
 
@@ -949,8 +950,7 @@ function addResults(b: DatasetBuilder): void {
 /** Invented records under the names of the sources that `waits.ts` reads. */
 function addWaits(b: DatasetBuilder): void {
   const lists = { 'solved-physics': 'physics', kourovka: 'mathematics/number-theory' } as const;
-  const drugs = 'fda-early-approvals';
-  for (const id of [...Object.keys(lists), drugs]) {
+  for (const id of Object.keys(lists)) {
     b.source({ id, name: `Example of ${id}`, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
   }
   let number = 1300;
@@ -978,22 +978,54 @@ function addWaits(b: DatasetBuilder): void {
       solution,
     });
   }
-  const approvals = [
-    ['approved_early', '2009-09-24', null, '2017-06-30', true],
-    ['approved_early', '1996-09-06', null, '2015-03-31', false],
-    ['benefit_verified', '2003-04-24', '2021-03-11', null, true],
-    ['approval_withdrawn', '2011-02-03', '2023-04-06', null, null],
-  ] as const;
-  approvals.forEach(([value, approved_on, decided_on, trials_due, sold], i) => {
-    const drug = `Waitline ${i + 1}`;
-    add(drugs, 'medicine', `${drug}, approved early`, value, {
-      drug,
-      approved_on,
-      decided_on,
-      trials_due,
-      sold,
-    });
+}
+
+/** Invented answers under the names of the sources that `ai-answers.ts` reads. */
+function addAiAnswers(b: DatasetBuilder): void {
+  const list = 'vibemathed';
+  b.source({
+    id: list,
+    name: `Example of ${list}`,
+    home_url: `${EXAMPLE}/${list}`,
+    kind: 'registry',
   });
+  const answers = [
+    ['lean-verified', '2025-10-04', 1950, 'Number theory', null],
+    ['expert-verified', '2025-12-20', 2020, 'Combinatorics', null],
+    ['site-confirmed', '2025-12', null, 'Combinatorics', null],
+    ['lean-verified', '2025', 2001, 'Number theory', null],
+    // Another list still calls it open, so it does not count.
+    ['expert-verified', '2025-11-02', 1859, 'Number theory', 'open'],
+    ['lean-verified', '2025-12-09', 1980, 'Number theory', 'solved_unspecified'],
+  ] as const;
+  answers.forEach(([checked, settled_on, asked_in, group, erdos], i) => {
+    const id = `S${1430 + i}`;
+    b.problem({
+      id: `P${1430 + i}`,
+      title: `Example: a question that AI helped answer, ${i + 1}`,
+      fields: ['mathematics/number-theory'],
+      statements: [{ id, label: 'The question' }],
+    });
+    const url = `${EXAMPLE}/${id}`;
+    const fields = { checked, settled_on, asked_in, group, model: 'Example model', people: [] };
+    b.position({ statement: id, source: list, value: 'proved', word: 'resolved', url, fields });
+    if (erdos) {
+      b.position({
+        statement: id,
+        source: 'erdos-db',
+        value: erdos,
+        word: erdos,
+        url: `${url}/list`,
+        on: '2025-12-10',
+      });
+    }
+  });
+  for (const [i, claimed_on] of ['2025-11-30', '2025-12-01', '2025-12'].entries()) {
+    b.record(list, `claim-${i}:unchecked`, `${EXAMPLE}/claim-${i}`, {
+      claimed_on,
+      group: 'Number theory',
+    });
+  }
 }
 
 /** Two lists that keep their open entries, for the rings on the home page. */

@@ -1,0 +1,163 @@
+---
+import DateLine from '../components/DateLine.astro';
+import MonthBars from '../components/MonthBars.astro';
+import Section from '../components/Section.astro';
+import WaitBars from '../components/WaitBars.astro';
+import WaitList from '../components/WaitList.astro';
+import { count } from '../explore/view.ts';
+import Page from '../layouts/Page.astro';
+import { aiAnswers, CHECKERS, monthName, waitsOf } from '../lib/ai-answers.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import { plural } from '../lib/text.ts';
+import { longestFirst, waitsBySubject, yearsOf } from '../lib/waits.ts';
+
+const MOST_LISTED = 5;
+
+const index = siteIndex();
+const ai = aiAnswers(index);
+const { answers, compared, first } = ai;
+const since = first ? monthName(first) : '';
+const waits = waitsOf(answers).sort(longestFirst);
+const before = waitsBySubject(index);
+const groupTheory = before.get('Group theory') ?? [];
+const physics = before.get('Physics') ?? [];
+const longest = Math.max(0, ...[...waits, ...groupTheory].map(yearsOf));
+const share = Math.round((100 * compared.withAi) / Math.max(1, compared.count));
+const saysOf = new Map(CHECKERS.map(({ word, says }) => [word, says]));
+const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No date'))];
+---
+<Page
+  title="Is AI speeding up answers? | What’s Settled"
+  description="Questions that AI helped answer, month by month, and who checked each answer."
+>
+  <div class="band full">
+    <h1>Is AI speeding up answers?</h1>
+    <p class="ask">
+      {answers.length > 0
+        ? `In mathematics, AI has helped answer ${count(answers.length)} questions since ${since}, each checked by someone other than its authors. Whether answers come faster overall is not known, as no record shows what people would have found without it.`
+        : 'No checked answer that AI helped find is on record yet.'}
+    </p>
+    <div class="band-links">
+      <p>Mathematics only, from <a href="https://vibemathed.com/">VibeMathed</a>. We found no such record for other fields.</p>
+      <DateLine asOf={index.asOf} />
+    </div>
+  </div>
+  {answers.length > 0 && (
+    <>
+      <Section title="Checked answers, month by month" id="months">
+        <p class="dim">
+          By the month the answer came out. The latest months will still grow, because a check can take
+          months.
+          {ai.withoutMonth > 0 && ` Not shown: ${count(ai.withoutMonth)} with only a year on record.`}
+        </p>
+        <MonthBars months={ai.byMonth} label="Checked answers" />
+        {ai.contested > 0 && (
+          <p class="fine dim">
+            We leave out {count(ai.contested)} more that VibeMathed counts as answered, because another source
+            does not agree or our page asks a wider question.
+          </p>
+        )}
+        {ai.unchecked > 0 && (
+          <>
+            <h3 class="mt-6 mb-2">Claimed, but not checked by anyone else</h3>
+            <p class="dim">
+              For {count(ai.unchecked)} more questions someone says that AI helped find a full answer, and nobody
+              else has confirmed it. These bars have their own height scale.
+            </p>
+            <MonthBars months={ai.uncheckedByMonth} label="Unchecked claims" />
+          </>
+        )}
+      </Section>
+      <Section title="By branch of mathematics, and who checked" id="branches">
+        <table class="stack" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" scope="col">Branch</th>
+              <th role="columnheader" scope="col">Answers</th>
+              {CHECKERS.map(({ name }) => <th role="columnheader" scope="col">{name} checked</th>)}
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {ai.byBranch.map(({ branch, count: n, checked }) => (
+              <tr role="row">
+                <th role="rowheader" scope="row">{branch}</th>
+                <td role="cell" class="num" data-l="Answers">{n}</td>
+                {CHECKERS.map(({ name }, i) => (
+                  <td role="cell" class="num" data-l={`${name} checked`}>{checked[i]}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="fine dim">
+          A computer checks the proof in a language called Lean, and a reader confirms that it proves the right
+          statement. VibeMathed means the people who keep that list. An expert is a named mathematician.
+        </p>
+      </Section>
+      {compared.count > 0 && (
+        <Section title="With and without AI: the Erdős problems" id="erdos">
+          <p class="dim">
+            Paul Erdős left more than a thousand questions, and one database dates when each was marked as settled.
+            Of the {count(compared.count)} marked since {since}, {count(compared.withAi)} ({share}%) have a
+            checked answer that AI helped find.
+          </p>
+          <MonthBars
+            months={compared.byMonth}
+            label="Erdős problems marked as settled"
+            partLabel="with a checked answer that AI helped find"
+          />
+          <p class="fine dim">
+            Dark: AI helped, and the answer was checked. Pale: no checked part of AI is on record. The month is when
+            the database marked it, which can be long after the answer was found.
+          </p>
+        </Section>
+      )}
+      {waits.length > 0 && (
+        <Section title="How long the questions had waited" id="waits">
+          <p class="dim">
+            Years from question to answer, for the {count(waits.length)} answers with both years on record.
+            Many are famous old questions, so long waits are no surprise.
+          </p>
+          <WaitBars waits={waits} longest={longest} />
+          {groupTheory.length > 0 && (
+            <>
+              <h3 class="mt-6 mb-2">For comparison: group theory</h3>
+              <p class="dim">
+                {count(groupTheory.length)} solved problems from the Kourovka Notebook, a list that mathematicians
+                have kept since 1965. Nearly all were solved before AI could help.
+              </p>
+              <WaitBars waits={groupTheory} longest={longest} />
+            </>
+          )}
+          <p class="fine dim">
+            Left to right: years waited. The higher the bar, the more waits of that length. Each chart has its own
+            height scale.
+          </p>
+          <h3 class="mt-6 mb-2">The longest waits that AI helped end</h3>
+          <WaitList waits={waits.slice(0, MOST_LISTED)} />
+          {physics.length > 0 && (
+            <>
+              <h3 class="mt-6 mb-2">The longest waits in physics, for comparison</h3>
+              <WaitList waits={physics.slice(0, MOST_LISTED)} />
+            </>
+          )}
+        </Section>
+      )}
+      <Section title="Every checked answer" id="answers">
+        {months.map(([month, list], i) => (
+          <details class="part" open={i === 0}>
+            <summary>{month}: {count(list.length)} {plural(list.length, 'answer')}</summary>
+            <ul class="answers">
+              {list.map(({ title, path, branch, model, checked }) => (
+                <li>
+                  <a class="title" href={path}>{title}</a>
+                  <span class="dim">{branch}{model && `. AI: ${model}`}. {saysOf.get(checked)}.</span>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </Section>
+    </>
+  )}
+</Page>

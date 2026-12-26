@@ -32,7 +32,7 @@ export const PAGES = {
   disagreements: '/browse/with/a-disagreement',
   settled: '/settled',
   rings: '/browse/field/physics',
-  waits: '/waits',
+  ai: '/ai',
   changes: '/changes',
   changesIn: '/changes/life',
   ours: '/changes/ours',

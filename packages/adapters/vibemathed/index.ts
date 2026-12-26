@@ -94,6 +94,9 @@ const entrySchema = z.object({
 });
 type Entry = z.infer<typeof entrySchema>;
 
+/** What is kept of a claim that nobody else has checked: enough to count it by month. */
+const claimSchema = z.object({ claimed_on: z.string().nullable(), group: z.string() });
+
 const fieldsSchema = z.object({
   asked_by: z.string().nullable(),
   asked_in: z.number().nullable(),
@@ -116,6 +119,18 @@ const isSettled = ({ slug, resolution, verification }: Entry) =>
   readStatus(CHECKS, verification) !== null &&
   !LEFT_OUT.has(slug);
 
+/** Somebody says that the whole question is answered, and nobody else has checked it. */
+const isUnchecked = ({ slug, resolution, verification }: Entry) =>
+  (readStatus(RESOLUTIONS, resolution) || resolution === 'candidate') &&
+  (verification === 'unreviewed' || verification === 'lean-checked') &&
+  !LEFT_OUT.has(slug);
+
+/**
+ * A claim has a record of its own. When it is checked, or a check is taken back, one record goes
+ * and the other comes, so no position outlives its check.
+ */
+const UNCHECKED = ':unchecked';
+
 const erdosNumber = ({ slug, problemNumber }: Entry) =>
   problemNumber?.toString() ?? /^erdos-(\d+)-/.exec(slug)?.[1] ?? null;
 
@@ -128,10 +143,18 @@ function pageOf(slug: string): string {
 /** Problems that people and AI models settled together, with who checked the answer. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
-  parse: (item) =>
-    entriesIn(item.body)
+  parse: (item) => [
+    ...entriesIn(item.body)
+      .filter(isUnchecked)
+      .map(({ slug, name, solveDate, fieldGroup }) => ({
+        native_id: `${slug}${UNCHECKED}`,
+        url: `https://vibemathed.com/problem/${slug}`,
+        title: name,
+        fields: { claimed_on: solveDate, group: fieldGroup },
+      })),
+    ...entriesIn(item.body)
       .filter(isSettled)
       .map((entry) => ({
         native_id: entry.slug,
@@ -149,12 +172,17 @@ export const adapter = defineAdapter({
           model: entry.model,
           people: entry.humanCollaborators ?? [],
           result: entry.solveType,
-          settled_on: entry.solveDate?.length === 7 ? entry.solveDate.slice(0, 4) : entry.solveDate,
+          settled_on: entry.solveDate,
           source: entry.sourceUrl,
         },
       })),
+  ],
 
   emit(record): FactsInput {
+    if (record.native_id.endsWith(UNCHECKED)) {
+      readStatus(SUBJECTS, claimSchema.parse(record.fields).group);
+      return {};
+    }
     const fields = fieldsSchema.parse(record.fields);
     const { erdos, people, source } = fields;
     const slug = record.native_id;
@@ -191,7 +219,8 @@ export const adapter = defineAdapter({
       word: `resolved, ${fields.result}, ${fields.checked}`,
       url: record.url,
       article: record.url,
-      on: fields.settled_on,
+      // A position has a day or a year, and no month.
+      on: fields.settled_on?.length === 7 ? fields.settled_on.slice(0, 4) : fields.settled_on,
       facts: details,
     });
     return {
@@ -202,5 +231,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => entriesIn(item.body),
-  guards: { minRecords: 150, maxChangePct: 20, maxGonePct: 10 },
+  guards: { minRecords: 900, maxChangePct: 20, maxGonePct: 10 },
 });

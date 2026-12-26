@@ -1,0 +1,63 @@
+---
+import { count } from '../explore/view.ts';
+import { type MonthCount, monthName } from '../lib/ai-answers.ts';
+
+interface Props {
+  months: readonly MonthCount[];
+  /** What the bars count, such as "Checked answers". */
+  label: string;
+  /** What the dark part of each bar is, where the bars have two parts. */
+  partLabel?: string;
+}
+const { months, label, partLabel } = Astro.props;
+
+const HEIGHT = 120;
+const TOP = 20;
+const BASE = TOP + HEIGHT;
+const tallest = Math.max(1, ...months.map((each) => each.count));
+const step = 100 / Math.max(1, months.length);
+const percent = (n: number) => `${n.toFixed(2)}%`;
+const height = (n: number) => (HEIGHT * n) / tallest;
+const says = (each: MonthCount) =>
+  `${monthName(each.month)}: ${count(each.count)}${partLabel ? `, ${count(each.part ?? 0)} ${partLabel}` : ''}`;
+const short = (month: string) => monthName(month).slice(0, 3);
+/** The first month and each January also name the year. */
+const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
+---
+<svg
+  class="bars"
+  height={BASE + 40}
+  role="img"
+  aria-label={`${label} by month. ${months.map(says).join('. ')}.`}
+>
+  {
+    months.map((each, i) => {
+      const dark = partLabel ? (each.part ?? 0) : each.count;
+      const x = percent(i * step + step * 0.1);
+      const width = percent(step * 0.8);
+      const middle = percent((i + 0.5) * step);
+      return (
+        <g>
+          <title>{says(each)}</title>
+          <rect x={percent(i * step)} width={percent(step)} height={BASE} class="hit" />
+          {each.count > dark && (
+            <rect class="rest" x={x} width={width} y={(BASE - height(each.count)).toFixed(1)} height={height(each.count - dark).toFixed(1)} />
+          )}
+          {dark > 0 && (
+            <rect x={x} width={width} y={(BASE - height(dark)).toFixed(1)} height={height(dark).toFixed(1)} />
+          )}
+          {each.count > 0 && (
+            <text class="n" x={middle} y={(BASE - height(each.count) - 6).toFixed(1)} text-anchor="middle">
+              {each.count}
+            </text>
+          )}
+          <text class:list={['month', { odd: i % 3 !== 0 }]} x={middle} y={BASE + 18} text-anchor="middle">{short(each.month)}</text>
+          {yearAt(each.month, i) && (
+            <text x={middle} y={BASE + 36} text-anchor="middle">{each.month.slice(0, 4)}</text>
+          )}
+        </g>
+      );
+    })
+  }
+  <line x2="100%" y1={BASE} y2={BASE} />
+</svg>

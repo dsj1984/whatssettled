@@ -230,6 +230,12 @@ function datesOfChecks(index: SiteIndex, statement: Statement, status: string): 
   return [firstOf(dates) ?? []].flat();
 }
 
+/** A problem with several main parts is settled when the last one is. */
+export function isSettledProblem(index: SiteIndex, problem: Problem): boolean {
+  const parts = leadStatements(index, problem.id);
+  return parts.length > 0 && parts.every((part) => isSettledPart(index, part));
+}
+
 function settledOn(index: SiteIndex, statement: Statement): string | null {
   const checks = datesOfChecks(index, statement, statusOf(index, statement));
   return [...checks, ...datesInLists(index, statement)].toSorted()[0] ?? null;
@@ -237,8 +243,7 @@ function settledOn(index: SiteIndex, statement: Statement): string | null {
 
 function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'group' | 'weight'> {
   const parts = leadStatements(index, problem.id);
-  // A problem with several main parts is settled when the last one is.
-  const isSettled = parts.length > 0 && parts.every((part) => isSettledPart(index, part));
+  const isSettled = isSettledProblem(index, problem);
   const dates = isSettled ? parts.map((part) => settledOn(index, part)) : [];
   return {
     isSettled,

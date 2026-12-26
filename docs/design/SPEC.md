@@ -236,7 +236,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `knotinfo` | One table of KnotInfo, in this repository | Copied once | Pages for the unknotting numbers of knots, positions | Root |
 | `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
 | `mathlib`, `metamath`, `isabelle-afp` | The named theorems of three proof libraries, in this repository | Copied once | Pages for well-known theorems that no other source has, positions | Root |
-| `vibemathed` | One file of VibeMathed | Once a week | Pages for questions of mathematics that people and AI models settled, positions | Root |
+| `vibemathed` | One file of VibeMathed | Once a week | Pages for questions of mathematics that people and AI models settled, positions. The count of unchecked claims on `/ai` | Root |
 | `rediscovered-species` | One table of Scheffers et al. (2011), in this repository | Copied once | Pages for amphibians, birds and mammals that were lost and found again, positions | Root |
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
@@ -2023,7 +2023,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 #### Home ([mockup](mockups/home.html))
 
 - **Purpose:** get a visitor to a problem, and show why this exists.
-- **Order:** the question "What do we really know?", search box, four large figures (problems, share settled, fields and sources, each a link), one card for each of the six areas, three in a row on a desktop, a link to how we count, then a divider in the colors of the areas and six recent changes with a link to the rest. Disagreements are a filter and long waits are linked from `/settled`, so neither is here.
+- **Order:** the question "What do we really know?", search box, four large figures (problems, share settled, fields and sources, each a link), one card for each of the six areas, three in a row on a desktop, a link to how we count, then a divider in the colors of the areas and six recent changes with a link to the rest. Below the link to how we count, one line leads to `/ai`. Disagreements are a filter, so they are not here.
 - **Area card:** the ring with its key, and every field of the area. The owner asked for a shorter page on 2026-12-24 and picked cards that join ring and fields. On 2026-12-25 they picked wide ones, two in a row, with the fields beside the ring. Nothing new goes on it unless something leaves.
 - **Top and note:** the owner asked on 2026-12-25 for a lower top part without examples under the search box, and for a short line under the cards. On 2026-12-26 they asked to celebrate the total, picked large figures above the cards, and took out the line under the question. The share settled counts every problem once and in the same way as the rings (`overallShare` in `lib/settled-share.ts`). The cards and the figures fit a window of 1711 x 1179; recent changes may need scrolling. The number of sources is the one the Sources page opens with. What the bars show, the period that "recently" means, how we count and that this is not medical advice are on `/settled` and How it works, and medical pages carry their own caution.
 - **Recent changes** have their own page, `/changes`, with the latest 50. The home page shows six, one per problem (`topChanges` in `lib/lists.ts`). Each area with news in the last 30 days has one before any area has two. Within that, those that took a problem out of "Open" come first, then the newest. A mark on each row says how well it is checked by now, so that a proof checked by a computer and a claim in a new paper do not look alike: "Claimed, not checked" for the second, although the problem still counts as open. `/changes/{area}` has the changes of one area, and `/changes/feed/` an Atom feed for everything, each area and each whole field (`lib/feeds.ts`). A title links to the top of the problem's page, never to a part of it. Each row says who did what (`lib/change-text.ts`), such as "Jason Fang and Jason Bell claimed a counterexample in a new arXiv paper", and never whether they are right. The kind of answer is named only where the title of the paper names it. Both hold only what moved because of news (`lib/movement.ts`): a source changed its answer, somebody checked or disputed a claim within 60 days, or a new paper came out. A source we read for the first time, or name differently, is our own work and goes to `/changes/ours`.
@@ -2110,14 +2110,17 @@ Pages about a finding or an entry on a list follow the same order with their own
 - **Links:** a card opens every problem that its ring counts. Each part of the ring, and its line in the key, opens exactly those it counts. The owner asked for this on 2026-12-24.
 - **Words:** the same three lines beside every ring: settled earlier, recently settled, not settled. The owner asked on 2026-12-24 for rings that are simple and the same in every domain, so nothing else goes there.
 
-#### How long an answer takes
+#### Is AI speeding up answers?
 
-- **Purpose:** show progress without a score. A line runs from the year a question was asked to the year it was answered.
-- **Way in:** a link on `/settled`. The home page had one until 2026-12-25, when the owner found it of little use there, because few fields have both years.
-- **Page `/waits`:** for each field, how long waits were and the longest ones. Then what became of the drugs that the FDA approved early.
-- **Counts:** the page counts early approvals by outcome. The owner approved this as the first exception to "no solved totals" on 2026-12-24. The counts are decisions of one regulator, not a score for a field or a lab.
-- **Which sources:** only those that give both years: `solved-physics`, `kourovka` and `fda-early-approvals`. `flora` is left out, because it holds only some repeats, and "first repeated in" would often be wrong.
-- **Medicine:** the caution shows on the page, and withdrawn approvals say that the lists give no reason.
+- **Purpose:** show what AI has helped answer so far, and who checked it. The owner chose this page on 2026-12-26 in place of `/waits`, which showed how long answers took and was hard to connect with the rest of the site. `/waits` leads here.
+- **Way in:** one line below the cards of the home page, and a link on `/settled`.
+- **What counts:** an answer to the whole question, in `vibemathed`, that an expert, Lean with a reader of the statement, or the keepers of that list checked. It counts only if our page shows the whole question as settled. That leaves out questions another list still has as open or claimed, such as the Riemann hypothesis, and answers to a variant or a part. The page says how many it leaves out.
+- **Unchecked claims:** counted by month in a chart of their own, because they outnumber the checked answers and a fall in checked answers can be a wait for checks. They give no page and no status.
+- **With and without AI:** the problems of Erdős are the one list that dates all its answers, so the page shows which part of them AI helped answer. The dates say when the database marked a problem, not when it was solved.
+- **What it does not say:** that AI makes a field faster. No record shows what people would have found without it. There is no forecast, because the record starts in 2025 (owner's choice, 2026-12-26).
+- **Only mathematics:** no other source we read records the part that AI had in an answer.
+- **How long the questions had waited:** the best of the old page. The solved problems of the Kourovka Notebook and of physics stand beside it for comparison. Early drug approvals left the page, because they have nothing to do with AI. Their statuses still have lists.
+- **Counts:** these are an exception to "no solved totals", like the rings. The page never ranks AI models or labs.
 
 #### How it works ([mockup](mockups/how-it-works.html))
 

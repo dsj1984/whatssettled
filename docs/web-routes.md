@@ -20,7 +20,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
 | `/settled` | How much is settled: a ring for each whole field |
-| `/waits` | How long answers took, and what became of early drug approvals |
+| `/ai` | Whether AI speeds up answers: what it helped answer, by month, and who checked it |
 | `/changes` | Statuses that moved because of news, newest first |
 | `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |

@@ -16,13 +16,7 @@ const ticks = Array.from(
   { length: Math.floor((end - first) / TICK) + 1 },
   (_, i) => first + i * TICK,
 );
-const outcomes = new Set(waits.map(({ outcome }) => outcome));
 const years = (n: number) => (n === 1 ? '1 year' : `${n} years`);
-const KEY = [
-  ['answered', 'Answered'],
-  ['withdrawn', 'Early approval withdrawn'],
-  ['waiting', 'Still waiting'],
-] as const;
 ---
 <ol class="waits">
   {
@@ -31,26 +25,19 @@ const KEY = [
         <span>
           <a class="title" href={wait.path}>{wait.title}</a>
           <span class="dim">
-            {wait.subject}, {Math.floor(wait.from)} to{' '}
-            {wait.outcome === 'waiting' ? 'now' : Math.floor(wait.to)}
+            {wait.subject}, {wait.from} to {wait.to}
           </span>
-          {wait.outcome === 'withdrawn' && <span class="vh">, early approval withdrawn</span>}
         </span>
         <svg class="wait" height="24" aria-hidden="true">
           {ticks.map((year) => <line class="tick" x1={at(year)} x2={at(year)} y2="100%" />)}
-          <line class={wait.outcome} x1={at(wait.from)} x2={at(wait.to)} y1="50%" y2="50%" />
+          <line x1={at(wait.from)} x2={at(wait.to)} y1="50%" y2="50%" />
           <svg x={at(wait.from)} y="50%" overflow="visible"><path d="M0-6V6" /></svg>
           <svg x={at(wait.to)} y="50%" overflow="visible">
-            {wait.outcome === 'withdrawn' ? (
-              <path d="M-5-5 5 5M-5 5 5-5" />
-            ) : (
-              <circle class={wait.outcome} r="5" />
-            )}
+            <circle r="5" />
           </svg>
         </svg>
         <span class="years">
           {years(yearsOf(wait))}
-          {wait.outcome === 'waiting' && ' so far'}
         </span>
       </li>
     ))
@@ -61,21 +48,3 @@ const KEY = [
     {ticks.map((year) => <text x={at(year)} y="14" text-anchor="middle">{year}</text>)}
   </svg>
 </div>
-{
-  outcomes.size > 1 && (
-    <ul class="key" aria-label="What the ends of the lines mean">
-      {KEY.filter(([outcome]) => outcomes.has(outcome)).map(([outcome, text]) => (
-        <li>
-          <svg class="wait end" viewBox="-7 -7 14 14" aria-hidden="true">
-            {outcome === 'withdrawn' ? (
-              <path d="M-5-5 5 5M-5 5 5-5" />
-            ) : (
-              <circle class={outcome} r="5" />
-            )}
-          </svg>
-          {text}
-        </li>
-      ))}
-    </ul>
-  )
-}

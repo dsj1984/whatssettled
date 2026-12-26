@@ -1604,7 +1604,7 @@ body[data-area="all"] {
 
   /* home */
   /*
-   * The page is about 73rem tall on a desktop. A taller window shares its spare
+   * The page is about 75rem tall on a desktop. A taller window shares its spare
    * height between the parts. A shorter one gets none, to keep scrolling low.
    */
   main:has(.hero) {
@@ -1612,7 +1612,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 66rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 68rem) * 0.18, 3rem);
     }
   }
   .hero {
@@ -1805,6 +1805,9 @@ body[data-area="all"] {
     text-align: center;
     text-wrap: balance;
     color: var(--ink-2);
+  }
+  .areas-note + .areas-note {
+    margin-top: 0.375rem;
   }
   /* home: the latest changes, one line each where there is room */
   .news-title {
@@ -2076,20 +2079,8 @@ body[data-area="all"] {
     stroke: var(--line);
     stroke-width: 1;
   }
-  .wait line.waiting {
-    stroke-dasharray: 2 5;
-  }
-  .wait circle.answered {
+  .wait circle {
     fill: var(--ink);
-  }
-  .wait circle.waiting {
-    fill: var(--paper);
-  }
-  .wait.end {
-    width: 0.875rem;
-    height: 0.875rem;
-    min-height: 0;
-    align-self: center;
   }
   .waits-axis svg {
     grid-column: 2;
@@ -2101,16 +2092,15 @@ body[data-area="all"] {
     font-size: 0.875rem;
     fill: var(--ink-2);
   }
-  .waits-axis + .key,
-  .waits-axis + .key + p {
-    margin-top: 1rem;
-  }
   .bars {
     display: block;
     overflow: visible;
     width: 100%;
     fill: var(--ink);
     stroke: none;
+  }
+  .bars + .fine {
+    margin-top: 0.75rem;
   }
   .bars line {
     stroke: var(--line);
@@ -2119,37 +2109,31 @@ body[data-area="all"] {
     stroke: var(--ink-2);
     stroke-dasharray: 3 3;
   }
-  .outcomes > li {
-    display: grid;
-    grid-template-columns: 17rem minmax(0, 1fr);
-    gap: 0.75rem 1.5rem;
-    padding-block: 1.25rem;
+  /* The part of a bar that the text beside it speaks of is dark, and the rest is pale. */
+  .bars .rest {
+    fill: color-mix(in srgb, var(--ink) 24%, var(--paper));
+  }
+  /* Shows the count wherever a pointer is in the column of a month. */
+  .bars .hit {
+    fill: transparent;
+  }
+  .bars .n {
+    font-weight: 600;
+    fill: var(--ink);
+  }
+  .answers li {
+    margin: 0;
+    padding-block: 0.5rem;
     border-top: 1px solid var(--line);
     font-size: 0.9375rem;
+    line-height: 1.45;
   }
-  .dots {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 5px;
-    margin: 0;
-    max-width: none;
-    align-content: start;
+  .answers .dim {
+    display: block;
   }
-  .dots i {
-    width: 10px;
-    height: 10px;
-    border: 5px solid var(--ink);
-    border-radius: 50%;
-  }
-  .dots.waiting i {
-    border-width: 1.5px;
-  }
-  .dots.withdrawn i {
-    border: 0;
-    border-radius: 0;
-    background:
-      linear-gradient(45deg, transparent 43%, var(--ink) 43% 57%, transparent 57%),
-      linear-gradient(-45deg, transparent 43%, var(--ink) 43% 57%, transparent 57%);
+  td.num,
+  th.num {
+    font-variant-numeric: tabular-nums;
   }
 
   /* lists */
@@ -2417,8 +2401,7 @@ body[data-area="all"] {
   }
   @media (max-width: 59.99rem) {
     .waits li,
-    .waits-axis,
-    .outcomes > li {
+    .waits-axis {
       grid-template-columns: minmax(0, 1fr);
     }
     .waits li {
@@ -2428,6 +2411,9 @@ body[data-area="all"] {
     .waits svg {
       grid-area: 2 / 1 / auto / -1;
       height: 24px;
+    }
+    .bars .odd {
+      display: none;
     }
     .waits-axis svg {
       grid-column: 1;
