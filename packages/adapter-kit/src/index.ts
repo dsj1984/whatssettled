@@ -21,6 +21,7 @@ export * from './nobel.ts';
 export * from './papers.ts';
 export * from './periods.ts';
 export * from './planets.ts';
+export * from './proof-libraries.ts';
 export * from './question-papers.ts';
 export * from './ratings.ts';
 export * from './record.ts';

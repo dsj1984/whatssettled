@@ -1,0 +1,2629 @@
+[
+  {
+    "page": "named-theorem:abels-inequality",
+    "name": "Abel's inequality",
+    "subject": "26",
+    "statement": "A sum of products can be bounded by the largest partial sum of one factor when the other factor only decreases.",
+    "item": "Finset.sum_mul_le_sum_mul_of_sum_range_le",
+    "file": "Algebra/Order/Chebyshev.lean"
+  },
+  {
+    "page": "named-theorem:abels-limit-theorem",
+    "name": "Abel's limit theorem",
+    "subject": "40",
+    "statement": "If a power series converges at a point on the edge of its disk, its sum there is the limit of its values inside.",
+    "item": "Complex.tendsto_tsum_powerSeries_nhdsWithin_stolzSet",
+    "file": "Analysis/Complex/AbelLimit.lean"
+  },
+  {
+    "page": "named-theorem:ade-inequality",
+    "name": "ADE inequality",
+    "subject": "11",
+    "statement": "Three whole numbers above 1 have reciprocals that add up to more than 1 only in a few cases: 2, 2 and any number, or 2, 3 and one of 3, 4 or 5.",
+    "item": "Rat.one_lt_one_div_add_one_div_add_one_div_iff",
+    "file": "NumberTheory/ADEInequality.lean"
+  },
+  {
+    "page": "named-theorem:affine-communication-lemma",
+    "name": "Affine communication lemma",
+    "subject": "14",
+    "statement": "A property of affine open sets that passes to smaller pieces and can be glued holds for all of them once it holds for enough to cover the scheme.",
+    "item": "AlgebraicGeometry.of_affine_open_cover",
+    "file": "AlgebraicGeometry/AffineScheme.lean"
+  },
+  {
+    "page": "named-theorem:alexander-subbase-theorem",
+    "name": "Alexander subbase theorem",
+    "subject": "54",
+    "statement": "A space is compact if every cover by sets of a chosen subbase has a finite subcover.",
+    "item": "isCompact_generateFrom",
+    "file": "Topology/Compactness/Compact.lean"
+  },
+  {
+    "page": "named-theorem:alternate-segment-theorem",
+    "name": "Alternate segment theorem",
+    "subject": "51",
+    "statement": "The angle between a tangent and a chord of a circle equals the angle that the chord makes on the other side of the circle.",
+    "item": "EuclideanGeometry.Sphere.two_zsmul_oangle_tangent_eq",
+    "file": "Geometry/Euclidean/Angle/Sphere.lean"
+  },
+  {
+    "page": "named-theorem:ardens-lemma",
+    "name": "Arden's lemma",
+    "subject": "68",
+    "statement": "The equation X = AX + B between languages has the solution A*B, and no other when A leaves out the empty word.",
+    "item": "Language.self_eq_mul_add_iff",
+    "file": "Computability/Language.lean"
+  },
+  {
+    "page": "named-theorem:artinrees-lemma",
+    "name": "Artin–Rees lemma",
+    "subject": "13",
+    "statement": "Powers of an ideal meet a submodule in a regular way once the powers are high enough.",
+    "item": "Ideal.exists_pow_inf_eq_pow_smul",
+    "file": "RingTheory/Filtration.lean"
+  },
+  {
+    "page": "named-theorem:artintate-lemma",
+    "name": "Artin–Tate lemma",
+    "subject": "13",
+    "statement": "If a finitely generated algebra is a finite module over a ring in between, then that ring is a finitely generated algebra too.",
+    "item": "fg_of_fg_of_fg",
+    "file": "RingTheory/Adjoin/Tower.lean"
+  },
+  {
+    "page": "named-theorem:azumahoeffding-inequality",
+    "name": "Azuma–Hoeffding inequality",
+    "subject": "60",
+    "statement": "A martingale with bounded steps rarely strays far from where it started.",
+    "item": "ProbabilityTheory.measure_sum_ge_le_of_hasCondSubgaussianMGF",
+    "file": "Probability/Moments/SubGaussian.lean"
+  },
+  {
+    "page": "named-theorem:baers-criterion",
+    "name": "Baer's criterion",
+    "subject": "16",
+    "statement": "A module is injective if maps into it from every ideal of the ring extend to the whole ring.",
+    "item": "Module.Baer.injective",
+    "file": "Algebra/Module/Injective.lean"
+  },
+  {
+    "page": "named-theorem:bernoullis-inequality",
+    "name": "Bernoulli's inequality",
+    "subject": "26",
+    "statement": "For a real number x of at least -1 and a whole number n, (1 + x) to the power n is at least 1 + nx.",
+    "item": "one_add_mul_le_pow_of_sq_nonneg",
+    "file": "Algebra/Order/Ring/Pow.lean"
+  },
+  {
+    "page": "named-theorem:bezouts-identity",
+    "name": "Bézout's identity",
+    "subject": "11",
+    "statement": "The greatest common divisor of two whole numbers is a sum of whole multiples of the two.",
+    "item": "Int.gcd_eq_gcd_ab",
+    "file": "Data/Int/GCD.lean"
+  },
+  {
+    "page": "named-theorem:binets-formula",
+    "name": "Binet's formula",
+    "subject": "11",
+    "statement": "Each Fibonacci number can be computed directly from powers of the golden ratio and its conjugate.",
+    "item": "Real.coe_fib_eq",
+    "file": "NumberTheory/Real/GoldenRatio.lean"
+  },
+  {
+    "page": "named-theorem:bipolar-theorem",
+    "name": "Bipolar theorem",
+    "subject": "46",
+    "statement": "The polar of the polar of a set is the smallest closed convex set that holds the set and zero.",
+    "item": "LinearMap.flip_polar_polar",
+    "file": "Analysis/LocallyConvex/Bipolar.lean"
+  },
+  {
+    "page": "named-theorem:blichfeldts-theorem",
+    "name": "Blichfeldt's theorem",
+    "subject": "11",
+    "statement": "A region of the plane or of space with more volume than one cell of a lattice holds two points whose difference is in the lattice.",
+    "item": "MeasureTheory.exists_pair_mem_lattice_not_disjoint_vadd",
+    "file": "MeasureTheory/Group/GeometryOfNumbers.lean"
+  },
+  {
+    "page": "named-theorem:borelcantelli-lemma",
+    "name": "Borel–Cantelli lemma",
+    "subject": "60",
+    "statement": "If the probabilities of a list of events have a finite sum, then with probability one only finitely many of them happen.",
+    "item": "MeasureTheory.measure_limsup_cofinite_eq_zero",
+    "file": "MeasureTheory/OuterMeasure/BorelCantelli.lean"
+  },
+  {
+    "page": "named-theorem:brittons-lemma",
+    "name": "Britton's lemma",
+    "subject": "20",
+    "statement": "In an HNN extension of a group, a word that equals the identity must contain a pattern that lets it be shortened.",
+    "item": "HNNExtension.ReducedWord.toList_eq_nil_of_mem_of_range",
+    "file": "GroupTheory/HNNExtension.lean"
+  },
+  {
+    "page": "named-theorem:burali-forti-paradox",
+    "name": "Burali-Forti paradox",
+    "subject": "03",
+    "statement": "There is no set of all ordinal numbers.",
+    "item": "ZFSet.isOrdinal_notCMem_univ",
+    "file": "SetTheory/ZFC/Ordinal.lean"
+  },
+  {
+    "page": "named-theorem:burnsides-lemma",
+    "name": "Burnside's lemma",
+    "subject": "20",
+    "statement": "The number of patterns that differ under a group of symmetries is the average number of patterns that a symmetry leaves unchanged.",
+    "item": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group",
+    "file": "GroupTheory/GroupAction/Quotient.lean"
+  },
+  {
+    "page": "named-theorem:burnsides-normal-p-complement-theorem",
+    "name": "Burnside's normal p-complement theorem",
+    "subject": "20",
+    "statement": "If a Sylow subgroup of a finite group lies in the center of its normalizer, the group has a normal subgroup that complements it.",
+    "item": "MonoidHom.ker_transferSylow_isComplement'",
+    "file": "GroupTheory/Transfer.lean"
+  },
+  {
+    "page": "named-theorem:cantorbendixson-theorem",
+    "name": "Cantor–Bendixson theorem",
+    "subject": "54",
+    "statement": "Every closed set of a Polish space is a perfect set together with a countable set.",
+    "item": "exists_countable_union_perfect_of_isClosed",
+    "file": "Topology/Perfect.lean"
+  },
+  {
+    "page": "named-theorem:cartans-criterion-for-solvability",
+    "name": "Cartan's criterion for solvability",
+    "subject": "17",
+    "statement": "The Killing form tells whether a Lie algebra over a field of characteristic zero is solvable.",
+    "item": "LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero",
+    "file": "Algebra/Lie/CartanCriterion.lean"
+  },
+  {
+    "page": "named-theorem:cassinis-identity",
+    "name": "Cassini's identity",
+    "subject": "11",
+    "statement": "The product of the two neighbors of a Fibonacci number differs from its square by exactly 1.",
+    "item": "Int.fib_succ_mul_fib_pred_sub_fib_sq",
+    "file": "Data/Int/Fib/Lemmas.lean"
+  },
+  {
+    "page": "named-theorem:catalans-identity-for-fibonacci-numbers",
+    "name": "Catalan's identity for Fibonacci numbers",
+    "subject": "11",
+    "statement": "The square of a Fibonacci number differs from the product of two that are equally far from it by the square of another Fibonacci number.",
+    "item": "Int.fib_add_sq_sub_fib_mul_fib_add_two_mul",
+    "file": "Data/Int/Fib/Lemmas.lean"
+  },
+  {
+    "page": "named-theorem:cauchydavenport-theorem",
+    "name": "Cauchy–Davenport theorem",
+    "subject": "11",
+    "statement": "For two sets of remainders modulo a prime p, the number of different sums is at least the sizes added together minus 1, or p if that is smaller.",
+    "item": "ZMod.cauchy_davenport",
+    "file": "Combinatorics/Additive/CauchyDavenport.lean"
+  },
+  {
+    "page": "named-theorem:cauchyschwarz-inequality",
+    "name": "Cauchy–Schwarz inequality",
+    "subject": "15",
+    "statement": "The inner product of two vectors is never larger than the product of their lengths.",
+    "item": "inner_mul_inner_self_le",
+    "file": "Analysis/InnerProductSpace/Basic.lean"
+  },
+  {
+    "page": "named-theorem:chapmankolmogorov-equation",
+    "name": "Chapman–Kolmogorov equation",
+    "subject": "60",
+    "statement": "The chances of a Markov process over a long time follow from those over two shorter times put one after the other.",
+    "item": "ProbabilityTheory.Kernel.pow_add",
+    "file": "Probability/Kernel/Composition/Comp.lean"
+  },
+  {
+    "page": "named-theorem:chebyshevs-inequality",
+    "name": "Chebyshev's inequality",
+    "subject": "60",
+    "statement": "A random quantity is more than k standard deviations from its mean with a probability of at most 1 divided by k squared.",
+    "item": "ProbabilityTheory.meas_ge_le_evariance_div_sq",
+    "file": "Probability/Moments/Variance.lean"
+  },
+  {
+    "page": "named-theorem:chebyshevs-sum-inequality",
+    "name": "Chebyshev's sum inequality",
+    "subject": "26",
+    "statement": "When two lists are sorted the same way, the average of their products is at least the product of their averages.",
+    "item": "MonovaryOn.sum_smul_sum_le_card_smul_sum",
+    "file": "Algebra/Order/Chebyshev.lean"
+  },
+  {
+    "page": "named-theorem:chevalleys-theorem-on-constructible-sets",
+    "name": "Chevalley's theorem on constructible sets",
+    "subject": "14",
+    "statement": "A map of finite presentation between schemes sends constructible sets to constructible sets.",
+    "item": "AlgebraicGeometry.Scheme.Hom.isLocallyConstructible_image",
+    "file": "AlgebraicGeometry/Morphisms/FinitePresentation.lean"
+  },
+  {
+    "page": "named-theorem:chicken-mcnugget-theorem",
+    "name": "Chicken McNugget theorem",
+    "subject": "11",
+    "statement": "For two whole numbers a and b without a common factor, the largest number that cannot be paid with coins of a and b is ab - a - b.",
+    "item": "frobeniusNumber_pair",
+    "file": "NumberTheory/FrobeniusNumber.lean"
+  },
+  {
+    "page": "named-theorem:class-equation",
+    "name": "Class equation",
+    "subject": "20",
+    "statement": "The size of a finite group is the size of its center plus the sizes of its other conjugacy classes.",
+    "item": "Group.nat_card_center_add_sum_card_noncenter_eq_card",
+    "file": "GroupTheory/ClassEquation.lean"
+  },
+  {
+    "page": "named-theorem:class-number-formula",
+    "name": "Class number formula",
+    "subject": "11",
+    "statement": "The size of the class group and the regulator of a number field appear in the residue of its zeta function.",
+    "item": "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT",
+    "file": "NumberTheory/NumberField/DedekindZeta.lean"
+  },
+  {
+    "page": "named-theorem:cramers-rule",
+    "name": "Cramer's rule",
+    "subject": "15",
+    "statement": "The solution of a system of linear equations with one solution can be written with determinants.",
+    "item": "Matrix.mulVec_cramer",
+    "file": "LinearAlgebra/Matrix/Adjugate.lean"
+  },
+  {
+    "page": "named-theorem:descartes-rule-of-signs",
+    "name": "Descartes' rule of signs",
+    "subject": "26",
+    "statement": "A real polynomial has at most as many positive roots as its coefficients change sign.",
+    "item": "Polynomial.roots_countP_pos_le_signVariations",
+    "file": "Algebra/Polynomial/RuleOfSigns.lean"
+  },
+  {
+    "page": "named-theorem:dicksons-lemma",
+    "name": "Dickson's lemma",
+    "subject": "06",
+    "statement": "Every set of vectors of natural numbers has finitely many smallest members.",
+    "item": "WellQuasiOrdered.pi",
+    "file": "Order/WellQuasiOrder.lean"
+  },
+  {
+    "page": "named-theorem:doobs-maximal-inequality",
+    "name": "Doob's maximal inequality",
+    "subject": "60",
+    "statement": "How far a martingale ever rises is bounded by where it stands at the end.",
+    "item": "MeasureTheory.maximal_ineq",
+    "file": "Probability/Martingale/OptionalStopping.lean"
+  },
+  {
+    "page": "named-theorem:dynkins-pi-lambda-theorem",
+    "name": "Dynkin's pi-lambda theorem",
+    "subject": "28",
+    "statement": "A collection closed under complements and countable disjoint unions holds the whole sigma-algebra of any family inside it that is closed under intersections.",
+    "item": "MeasurableSpace.DynkinSystem.generateFrom_eq",
+    "file": "MeasureTheory/PiSystem.lean"
+  },
+  {
+    "page": "named-theorem:eisensteins-lemma",
+    "name": "Eisenstein's lemma",
+    "subject": "11",
+    "statement": "Whether a number is a square modulo an odd prime can be read from the parity of a sum of rounded quotients.",
+    "item": "ZMod.eisenstein_lemma",
+    "file": "NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean"
+  },
+  {
+    "page": "named-theorem:erdoskaplansky-theorem",
+    "name": "Erdős–Kaplansky theorem",
+    "subject": "15",
+    "statement": "The dual of an infinite-dimensional vector space has a dimension equal to its number of elements.",
+    "item": "rank_dual_eq_card_dual_of_aleph0_le_rank'",
+    "file": "LinearAlgebra/Dimension/ErdosKaplansky.lean"
+  },
+  {
+    "page": "named-theorem:eulers-four-square-identity",
+    "name": "Euler's four-square identity",
+    "subject": "11",
+    "statement": "The product of two sums of four squares is a sum of four squares.",
+    "item": "euler_four_squares",
+    "file": "NumberTheory/SumFourSquares.lean"
+  },
+  {
+    "page": "named-theorem:farkas-lemma",
+    "name": "Farkas' lemma",
+    "subject": "52",
+    "statement": "Either a system of linear inequalities has a solution or there is a simple proof that it has none.",
+    "item": "ProperCone.hyperplane_separation",
+    "file": "Analysis/Convex/Cone/Dual.lean"
+  },
+  {
+    "page": "named-theorem:fatous-lemma",
+    "name": "Fatou's lemma",
+    "subject": "28",
+    "statement": "The integral of the lower limit of nonnegative functions is at most the lower limit of their integrals.",
+    "item": "MeasureTheory.lintegral_liminf_le",
+    "file": "MeasureTheory/Integral/Lebesgue/Add.lean"
+  },
+  {
+    "page": "named-theorem:fine-and-wilfs-theorem",
+    "name": "Fine and Wilf's theorem",
+    "subject": "68",
+    "statement": "A long enough word that repeats with two periods also repeats with their greatest common divisor.",
+    "item": "List.HasPeriod.gcd",
+    "file": "Data/List/PeriodicityLemma.lean"
+  },
+  {
+    "page": "named-theorem:fkg-inequality",
+    "name": "FKG inequality",
+    "subject": "60",
+    "statement": "On a distributive lattice with a log-supermodular measure, two increasing functions are never negatively correlated.",
+    "item": "fkg",
+    "file": "Combinatorics/SetFamily/FourFunctions.lean"
+  },
+  {
+    "page": "named-theorem:fodors-lemma",
+    "name": "Fodor's lemma",
+    "subject": "03",
+    "statement": "A function that sends every ordinal of a stationary set to a smaller one takes some value on a stationary set.",
+    "item": "exists_isStationary_preimage_singleton",
+    "file": "SetTheory/Cardinal/Cofinality/Club.lean"
+  },
+  {
+    "page": "named-theorem:gagliardonirenbergsobolev-inequality",
+    "name": "Gagliardo–Nirenberg–Sobolev inequality",
+    "subject": "46",
+    "statement": "The size of a function that vanishes far away is controlled by the size of its first derivatives.",
+    "item": "MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq",
+    "file": "Analysis/FunctionalSpaces/SobolevInequality.lean"
+  },
+  {
+    "page": "named-theorem:gausss-lemma-in-number-theory",
+    "name": "Gauss's lemma in number theory",
+    "subject": "11",
+    "statement": "Whether a number is a square modulo an odd prime follows from counting how many of its multiples have large remainders.",
+    "item": "ZMod.gauss_lemma",
+    "file": "NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean"
+  },
+  {
+    "page": "named-theorem:gelfands-formula-for-the-spectral-radius",
+    "name": "Gelfand's formula for the spectral radius",
+    "subject": "46",
+    "statement": "The spectral radius of an element of a Banach algebra is the limit of the n-th roots of the norms of its powers.",
+    "item": "pow_eNorm_pow_one_div_tendsto_nhds_spectralRadius",
+    "file": "Analysis/Normed/Algebra/GelfandFormula.lean"
+  },
+  {
+    "page": "named-theorem:gibbs-inequality",
+    "name": "Gibbs' inequality",
+    "subject": "94",
+    "statement": "The relative entropy between two probability distributions is never negative.",
+    "item": "InformationTheory.integral_llr_add_sub_measure_univ_nonneg",
+    "file": "InformationTheory/KullbackLeibler/Basic.lean"
+  },
+  {
+    "page": "named-theorem:goldbachs-theorem-on-fermat-numbers",
+    "name": "Goldbach's theorem on Fermat numbers",
+    "subject": "11",
+    "statement": "No two different Fermat numbers have a common factor.",
+    "item": "Nat.coprime_fermatNumber_fermatNumber",
+    "file": "NumberTheory/Fermat.lean"
+  },
+  {
+    "page": "named-theorem:goursats-lemma",
+    "name": "Goursat's lemma",
+    "subject": "20",
+    "statement": "Subgroups of a product of two groups correspond to isomorphisms between quotients of subgroups of the two.",
+    "item": "Submonoid.exists_mulEquiv_eq_mgraph",
+    "file": "Algebra/Group/Graph.lean"
+  },
+  {
+    "page": "named-theorem:gruns-lemma",
+    "name": "Grün's lemma",
+    "subject": "20",
+    "statement": "A perfect group divided by its center has a trivial center.",
+    "item": "Group.IsPerfect.center_quotient_center_eq_bot",
+    "file": "GroupTheory/IsPerfect.lean"
+  },
+  {
+    "page": "named-theorem:hallwitt-identity",
+    "name": "Hall–Witt identity",
+    "subject": "20",
+    "statement": "A product of three nested commutators in any group equals the identity.",
+    "item": "conj_commutatorElement_left_commutatorElement_mul",
+    "file": "GroupTheory/Commutator/Basic.lean"
+  },
+  {
+    "page": "named-theorem:harriskleitman-inequality",
+    "name": "Harris–Kleitman inequality",
+    "subject": "05",
+    "statement": "Two families of sets that are closed under taking subsets are never negatively correlated.",
+    "item": "IsLowerSet.le_card_inter_finset'",
+    "file": "Combinatorics/SetFamily/HarrisKleitman.lean"
+  },
+  {
+    "page": "named-theorem:hausdorff-maximal-principle",
+    "name": "Hausdorff maximal principle",
+    "subject": "03",
+    "statement": "Every partially ordered set has a chain that cannot be made longer.",
+    "item": "maxChain_spec",
+    "file": "Order/CompleteLattice/Chain.lean"
+  },
+  {
+    "page": "named-theorem:hausdorffalexandroff-theorem",
+    "name": "Hausdorff–Alexandroff theorem",
+    "subject": "54",
+    "statement": "Every compact metric space that is not empty is a continuous image of the Cantor set.",
+    "item": "exists_nat_bool_continuous_surjective_of_compact",
+    "file": "Topology/MetricSpace/HausdorffAlexandroff.lean"
+  },
+  {
+    "page": "named-theorem:hensels-lemma",
+    "name": "Hensel's lemma",
+    "subject": "13",
+    "statement": "A simple root of a polynomial modulo a prime can be lifted to a root in the p-adic integers.",
+    "item": "HenselianRing.exists_isRoot",
+    "file": "RingTheory/Henselian.lean"
+  },
+  {
+    "page": "named-theorem:hermiteminkowski-theorem",
+    "name": "Hermite–Minkowski theorem",
+    "subject": "11",
+    "statement": "Every number field other than the rational numbers has a discriminant larger than 1 in size.",
+    "item": "NumberField.abs_discr_gt_two",
+    "file": "NumberTheory/NumberField/Discriminant/Basic.lean"
+  },
+  {
+    "page": "named-theorem:hermites-theorem-on-discriminants",
+    "name": "Hermite's theorem on discriminants",
+    "subject": "11",
+    "statement": "There are only finitely many number fields with a discriminant below a given bound.",
+    "item": "NumberField.finite_of_discr_bdd",
+    "file": "NumberTheory/NumberField/Discriminant/Basic.lean"
+  },
+  {
+    "page": "named-theorem:hoeffdings-inequality",
+    "name": "Hoeffding's inequality",
+    "subject": "60",
+    "statement": "A sum of independent bounded random quantities rarely strays far from its mean.",
+    "item": "ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun",
+    "file": "Probability/Moments/SubGaussian.lean"
+  },
+  {
+    "page": "named-theorem:hoeffdings-lemma",
+    "name": "Hoeffding's lemma",
+    "subject": "60",
+    "statement": "A bounded random quantity with mean zero has an exponential moment no larger than that of a matching normal one.",
+    "item": "ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc_of_integral_eq_zero",
+    "file": "Probability/Moments/SubGaussian.lean"
+  },
+  {
+    "page": "named-theorem:holleys-inequality",
+    "name": "Holley's inequality",
+    "subject": "60",
+    "statement": "A simple condition on two measures on a distributive lattice makes one give larger averages to every increasing function.",
+    "item": "holley",
+    "file": "Combinatorics/SetFamily/FourFunctions.lean"
+  },
+  {
+    "page": "named-theorem:inclusionexclusion-principle",
+    "name": "Inclusion–exclusion principle",
+    "subject": "05",
+    "statement": "The size of a union of finite sets follows from the sizes of all their intersections, added and subtracted in turn.",
+    "item": "Finset.inclusion_exclusion_card_biUnion",
+    "file": "Combinatorics/Enumerative/InclusionExclusion.lean"
+  },
+  {
+    "page": "named-theorem:integral-test-for-convergence",
+    "name": "Integral test for convergence",
+    "subject": "40",
+    "statement": "A series of decreasing positive terms converges when the integral of the matching function is finite.",
+    "item": "AntitoneOn.summable_of_integrableOn_Ioi",
+    "file": "Analysis/SumIntegralComparisons.lean"
+  },
+  {
+    "page": "named-theorem:isosceles-triangle-theorem",
+    "name": "Isosceles triangle theorem",
+    "subject": "51",
+    "statement": "The angles opposite two equal sides of a triangle are equal.",
+    "item": "EuclideanGeometry.angle_eq_angle_of_dist_eq",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "named-theorem:jacobian-criterion",
+    "name": "Jacobian criterion",
+    "subject": "14",
+    "statement": "Whether a variety is smooth at a point can be read from the rank of a matrix of derivatives.",
+    "item": "Algebra.FormallySmooth.iff_injective_lTensor_residueField",
+    "file": "RingTheory/Smooth/Local.lean"
+  },
+  {
+    "page": "named-theorem:jensens-formula",
+    "name": "Jensen's formula",
+    "subject": "30",
+    "statement": "The average of the logarithm of an analytic function on a circle is given by its value at the center and its zeros inside.",
+    "item": "MeromorphicOn.circleAverage_log_norm",
+    "file": "Analysis/Complex/JensenFormula.lean"
+  },
+  {
+    "page": "named-theorem:jensens-inequality",
+    "name": "Jensen's inequality",
+    "subject": "26",
+    "statement": "A convex function of an average is at most the average of the function.",
+    "item": "ConvexOn.map_sum_le",
+    "file": "Analysis/Convex/Jensen.lean"
+  },
+  {
+    "page": "named-theorem:jordan-decomposition-of-signed-measures",
+    "name": "Jordan decomposition of signed measures",
+    "subject": "28",
+    "statement": "Every signed measure is the difference of two measures that live on separate sets.",
+    "item": "MeasureTheory.SignedMeasure.toSignedMeasure_toJordanDecomposition",
+    "file": "MeasureTheory/VectorMeasure/Decomposition/Jordan.lean"
+  },
+  {
+    "page": "named-theorem:jordans-inequality",
+    "name": "Jordan's inequality",
+    "subject": "26",
+    "statement": "For angles between 0 and a right angle, the sine is at least 2/π times the angle.",
+    "item": "Real.mul_le_sin",
+    "file": "Analysis/SpecialFunctions/Trigonometric/Bounds.lean"
+  },
+  {
+    "page": "named-theorem:kleitmans-theorem-on-intersecting-families",
+    "name": "Kleitman's theorem on intersecting families",
+    "subject": "05",
+    "statement": "A union of k intersecting families of subsets of n things leaves out at least 2 to the power n - k subsets.",
+    "item": "Finset.card_biUnion_le_of_intersecting",
+    "file": "Combinatorics/SetFamily/Kleitman.lean"
+  },
+  {
+    "page": "named-theorem:kolmogorovs-zeroone-law",
+    "name": "Kolmogorov's zero–one law",
+    "subject": "60",
+    "statement": "An event that depends only on the far tail of independent events has probability 0 or 1.",
+    "item": "ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop",
+    "file": "Probability/Independence/ZeroOne.lean"
+  },
+  {
+    "page": "named-theorem:konigs-infinity-lemma",
+    "name": "Kőnig's infinity lemma",
+    "subject": "05",
+    "statement": "An infinite tree in which every point has finitely many branches has an infinite path.",
+    "item": "exists_seq_covby_of_forall_covby_finite",
+    "file": "Order/KonigLemma.lean"
+  },
+  {
+    "page": "named-theorem:korselts-criterion",
+    "name": "Korselt's criterion",
+    "subject": "11",
+    "statement": "A composite number is a Carmichael number exactly when it has no repeated prime factor and p - 1 divides n - 1 for each prime factor p.",
+    "item": "Nat.isCarmichael_iff_korselt",
+    "file": "NumberTheory/CarmichaelNumber.lean"
+  },
+  {
+    "page": "named-theorem:krulls-height-theorem",
+    "name": "Krull's height theorem",
+    "subject": "13",
+    "statement": "In a Noetherian ring, a prime ideal that is minimal over n elements has height at most n.",
+    "item": "Ideal.height_le_spanRank_toENat_of_mem_minimalPrimes",
+    "file": "RingTheory/Ideal/KrullsHeightTheorem.lean"
+  },
+  {
+    "page": "named-theorem:krulls-intersection-theorem",
+    "name": "Krull's intersection theorem",
+    "subject": "13",
+    "statement": "In a Noetherian local ring, only zero lies in every power of a proper ideal.",
+    "item": "Ideal.iInf_pow_eq_bot_of_isLocalRing",
+    "file": "RingTheory/Filtration.lean"
+  },
+  {
+    "page": "named-theorem:krulls-theorem-on-maximal-ideals",
+    "name": "Krull's theorem on maximal ideals",
+    "subject": "13",
+    "statement": "Every ring that is not zero has a maximal ideal.",
+    "item": "Ideal.exists_le_maximal",
+    "file": "RingTheory/Ideal/Maximal.lean"
+  },
+  {
+    "page": "named-theorem:kummerdedekind-theorem",
+    "name": "Kummer–Dedekind theorem",
+    "subject": "11",
+    "statement": "How a prime splits in a larger number ring can be read from how a polynomial factors modulo that prime.",
+    "item": "KummerDedekind.emultiplicity_factors_map_eq_emultiplicity",
+    "file": "NumberTheory/KummerDedekind.lean"
+  },
+  {
+    "page": "named-theorem:la-hires-theorem",
+    "name": "La Hire's theorem",
+    "subject": "51",
+    "statement": "A point lies on the polar line of a second point exactly when the second lies on the polar line of the first.",
+    "item": "EuclideanGeometry.Sphere.mem_polar_iff_mem_polar",
+    "file": "Geometry/Euclidean/Sphere/PolePolar.lean"
+  },
+  {
+    "page": "named-theorem:landaus-inequality-for-polynomials",
+    "name": "Landau's inequality for polynomials",
+    "subject": "12",
+    "statement": "The Mahler measure of a polynomial is at most the square root of the sum of the squares of its coefficients.",
+    "item": "Polynomial.mahlerMeasure_le_sqrt_sum_sq_norm_coeff",
+    "file": "Analysis/Polynomial/MahlerMeasure.lean"
+  },
+  {
+    "page": "named-theorem:law-of-cosines",
+    "name": "Law of cosines",
+    "subject": "51",
+    "statement": "The square of one side of a triangle follows from the other two sides and the angle between them.",
+    "item": "InnerProductGeometry.norm_sub_sq_eq_norm_sq_add_norm_sq_sub_two_mul_norm_mul_norm_mul_cos_angle",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "named-theorem:law-of-sines",
+    "name": "Law of sines",
+    "subject": "51",
+    "statement": "In a triangle, the ratio of a side to the sine of the opposite angle is the same for all three sides.",
+    "item": "InnerProductGeometry.sin_angle_mul_norm_eq_sin_angle_mul_norm",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "named-theorem:law-of-the-unconscious-statistician",
+    "name": "Law of the unconscious statistician",
+    "subject": "60",
+    "statement": "The mean of a function of a random quantity can be computed from the distribution of the quantity itself.",
+    "item": "MeasureTheory.pdf.lintegral_pdf_mul",
+    "file": "Probability/Density.lean"
+  },
+  {
+    "page": "named-theorem:law-of-total-probability",
+    "name": "Law of total probability",
+    "subject": "60",
+    "statement": "The probability of an event is the sum of its probabilities in each of the cases that cover everything.",
+    "item": "ProbabilityTheory.sum_meas_smul_cond_fiber",
+    "file": "Probability/ConditionalProbability.lean"
+  },
+  {
+    "page": "named-theorem:law-of-total-variance",
+    "name": "Law of total variance",
+    "subject": "60",
+    "statement": "The variance of a quantity is the mean of its conditional variance plus the variance of its conditional mean.",
+    "item": "ProbabilityTheory.integral_condVar_add_variance_condExp",
+    "file": "Probability/CondVar.lean"
+  },
+  {
+    "page": "named-theorem:lefschetz-principle",
+    "name": "Lefschetz principle",
+    "subject": "03",
+    "statement": "A first-order statement holds for the complex numbers exactly when it holds for algebraically closed fields of all large enough characteristics.",
+    "item": "FirstOrder.Field.ACF_zero_realize_iff_infinite_ACF_prime_realize",
+    "file": "ModelTheory/Algebra/Field/IsAlgClosed.lean"
+  },
+  {
+    "page": "named-theorem:legendres-formula-for-factorials",
+    "name": "Legendre's formula for factorials",
+    "subject": "11",
+    "statement": "How often a prime divides n factorial follows from the digits of n written in that prime as the base.",
+    "item": "Nat.Prime.emultiplicity_factorial",
+    "file": "Data/Nat/Multiplicity.lean"
+  },
+  {
+    "page": "named-theorem:lhopitals-rule",
+    "name": "L'Hôpital's rule",
+    "subject": "26",
+    "statement": "The limit of a quotient in which both parts go to zero is the limit of the quotient of the derivatives, when that exists.",
+    "item": "HasDerivAt.lhopital_zero_nhds",
+    "file": "Analysis/Calculus/LHopital.lean"
+  },
+  {
+    "page": "named-theorem:lifting-the-exponent-lemma",
+    "name": "Lifting the exponent lemma",
+    "subject": "11",
+    "statement": "How often a prime divides a difference of two n-th powers follows from how often it divides the difference and n.",
+    "item": "Int.emultiplicity_pow_sub_pow",
+    "file": "NumberTheory/Multiplicity.lean"
+  },
+  {
+    "page": "named-theorem:lucaslehmer-test",
+    "name": "Lucas–Lehmer test",
+    "subject": "11",
+    "statement": "A Mersenne number is prime if a short sequence of squarings modulo that number ends in zero.",
+    "item": "lucas_lehmer_sufficiency",
+    "file": "NumberTheory/LucasLehmer.lean"
+  },
+  {
+    "page": "named-theorem:lusins-separation-theorem",
+    "name": "Lusin's separation theorem",
+    "subject": "03",
+    "statement": "Two analytic sets without a common point can be separated by a Borel set.",
+    "item": "MeasureTheory.AnalyticSet.measurablySeparable",
+    "file": "MeasureTheory/Constructions/Polish/Basic.lean"
+  },
+  {
+    "page": "named-theorem:lusinsouslin-theorem",
+    "name": "Lusin–Souslin theorem",
+    "subject": "03",
+    "statement": "A continuous one-to-one image of a Borel set of a Polish space is a Borel set.",
+    "item": "MeasureTheory.measurableSet_range_of_continuous_injective",
+    "file": "MeasureTheory/Constructions/Polish/Basic.lean"
+  },
+  {
+    "page": "named-theorem:lym-inequality",
+    "name": "LYM inequality",
+    "subject": "05",
+    "statement": "In a family of subsets in which none contains another, the shares that the subsets take of all sets of their size add up to at most 1.",
+    "item": "Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose",
+    "file": "Combinatorics/SetFamily/LYM.lean"
+  },
+  {
+    "page": "named-theorem:machins-formula-for-pi",
+    "name": "Machin's formula for pi",
+    "subject": "11",
+    "statement": "A quarter of π is four times the arctangent of 1/5 minus the arctangent of 1/239.",
+    "item": "Real.four_mul_arctan_inv_5_sub_arctan_inv_239",
+    "file": "Analysis/SpecialFunctions/Trigonometric/Arctan.lean"
+  },
+  {
+    "page": "named-theorem:maricaschonheim-inequality",
+    "name": "Marica–Schönheim inequality",
+    "subject": "05",
+    "statement": "A finite family of sets has at least as many different set differences as it has members.",
+    "item": "Finset.le_card_diffs_mul_card_diffs",
+    "file": "Combinatorics/SetFamily/FourFunctions.lean"
+  },
+  {
+    "page": "named-theorem:markovs-inequality",
+    "name": "Markov's inequality",
+    "subject": "60",
+    "statement": "A nonnegative random quantity is at least a with a probability of at most its mean divided by a.",
+    "item": "MeasureTheory.mul_meas_ge_le_lintegral₀",
+    "file": "MeasureTheory/Integral/Lebesgue/Markov.lean"
+  },
+  {
+    "page": "named-theorem:matrix-determinant-lemma",
+    "name": "Matrix determinant lemma",
+    "subject": "15",
+    "statement": "Adding a column times a row to a matrix changes its determinant by a simple factor.",
+    "item": "Matrix.det_one_add_replicateCol_mul_replicateRow",
+    "file": "LinearAlgebra/Matrix/SchurComplement.lean"
+  },
+  {
+    "page": "named-theorem:maximum-modulus-principle",
+    "name": "Maximum modulus principle",
+    "subject": "30",
+    "statement": "An analytic function that is not constant never reaches its largest size inside its domain.",
+    "item": "Complex.norm_eventually_eq_of_isLocalMax",
+    "file": "Analysis/Complex/AbsMax.lean"
+  },
+  {
+    "page": "named-theorem:michael-selection-theorem",
+    "name": "Michael selection theorem",
+    "subject": "54",
+    "statement": "A map that assigns closed convex sets to points in a lower semicontinuous way has a continuous choice of one point in each.",
+    "item": "LowerHemicontinuous.exists_continuous_selection",
+    "file": "Topology/Semicontinuity/Michael.lean"
+  },
+  {
+    "page": "named-theorem:nakayamas-lemma",
+    "name": "Nakayama's lemma",
+    "subject": "13",
+    "statement": "If multiplying a finitely generated module by the Jacobson radical changes nothing, the module is zero.",
+    "item": "Submodule.eq_bot_of_le_smul_of_le_jacobson_bot",
+    "file": "RingTheory/Nakayama.lean"
+  },
+  {
+    "page": "named-theorem:noether-normalization-lemma",
+    "name": "Noether normalization lemma",
+    "subject": "13",
+    "statement": "A finitely generated algebra over a field is a finite extension of a ring of polynomials.",
+    "item": "exists_integral_inj_algHom_of_fg",
+    "file": "RingTheory/NoetherNormalization.lean"
+  },
+  {
+    "page": "named-theorem:northcotts-theorem",
+    "name": "Northcott's theorem",
+    "subject": "11",
+    "statement": "Only finitely many algebraic numbers have a bounded degree and a bounded height.",
+    "item": "Polynomial.finite_mahlerMeasure_le",
+    "file": "NumberTheory/MahlerMeasure.lean"
+  },
+  {
+    "page": "named-theorem:optional-sampling-theorem",
+    "name": "Optional sampling theorem",
+    "subject": "60",
+    "statement": "A martingale stopped at two bounded random times keeps its mean from the earlier to the later.",
+    "item": "MeasureTheory.Martingale.stoppedValue_min_ae_eq_condExp",
+    "file": "Probability/Martingale/OptionalSampling.lean"
+  },
+  {
+    "page": "named-theorem:pepins-test",
+    "name": "Pépin's test",
+    "subject": "11",
+    "statement": "A Fermat number F is prime when 3 to the power (F - 1)/2 is one less than a multiple of F.",
+    "item": "Nat.pepin_primality",
+    "file": "NumberTheory/Fermat.lean"
+  },
+  {
+    "page": "named-theorem:pigeonhole-principle",
+    "name": "Pigeonhole principle",
+    "subject": "05",
+    "statement": "If more things than boxes are put into the boxes, some box holds at least two.",
+    "item": "Finset.exists_ne_map_eq_of_card_lt_of_maps_to",
+    "file": "Data/Finset/Card.lean"
+  },
+  {
+    "page": "named-theorem:plunneckeruzsa-inequality",
+    "name": "Plünnecke–Ruzsa inequality",
+    "subject": "11",
+    "statement": "If adding a set to another makes it only a little larger, then adding many copies does so too.",
+    "item": "Finset.pluennecke_ruzsa_inequality_pow_div_pow_mul",
+    "file": "Combinatorics/Additive/PluenneckeRuzsa.lean"
+  },
+  {
+    "page": "named-theorem:poisson-summation-formula",
+    "name": "Poisson summation formula",
+    "subject": "42",
+    "statement": "The sum of a smooth function over the whole numbers equals the sum of its Fourier transform over them.",
+    "item": "Real.tsum_eq_tsum_fourier",
+    "file": "Analysis/Fourier/PoissonSummation.lean"
+  },
+  {
+    "page": "named-theorem:poissonjensen-formula",
+    "name": "Poisson–Jensen formula",
+    "subject": "30",
+    "statement": "The size of a meromorphic function inside a disk follows from its values on the edge and its zeros and poles.",
+    "item": "MeromorphicOn.log_norm_meromorphicTrailingCoeffAt",
+    "file": "Analysis/Complex/JensenFormula.lean"
+  },
+  {
+    "page": "named-theorem:popovicius-inequality-on-variances",
+    "name": "Popoviciu's inequality on variances",
+    "subject": "60",
+    "statement": "The variance of a quantity between m and M is at most a quarter of the square of M - m.",
+    "item": "ProbabilityTheory.variance_le_sq_of_bounded",
+    "file": "Probability/Moments/Variance.lean"
+  },
+  {
+    "page": "named-theorem:ptolemys-inequality",
+    "name": "Ptolemy's inequality",
+    "subject": "51",
+    "statement": "For any four points, the product of two of the distances is at most the sum of the products of the two other pairs of opposite distances.",
+    "item": "EuclideanGeometry.mul_dist_le_mul_dist_add_mul_dist",
+    "file": "Geometry/Euclidean/Inversion/Basic.lean"
+  },
+  {
+    "page": "named-theorem:rabins-irreducibility-test",
+    "name": "Rabin's irreducibility test",
+    "subject": "11",
+    "statement": "Whether a polynomial over a finite field can be factored can be decided from a few greatest common divisors.",
+    "item": "Polynomial.irreducible_iff_dvd_X_pow_card_pow_sub_X_and_isCoprime'",
+    "file": "FieldTheory/Finite/Extension.lean"
+  },
+  {
+    "page": "named-theorem:rayleighs-theorem-on-beatty-sequences",
+    "name": "Rayleigh's theorem on Beatty sequences",
+    "subject": "11",
+    "statement": "For two irrational numbers whose reciprocals add up to 1, the rounded-down multiples of the two hit every positive whole number exactly once.",
+    "item": "Irrational.beattySeq_symmDiff_beattySeq_pos",
+    "file": "NumberTheory/Rayleigh.lean"
+  },
+  {
+    "page": "named-theorem:rearrangement-inequality",
+    "name": "Rearrangement inequality",
+    "subject": "26",
+    "statement": "The sum of products of two lists is largest when both are sorted the same way.",
+    "item": "MonovaryOn.sum_smul_comp_perm_le_sum_smul",
+    "file": "Algebra/Order/Rearrangement.lean"
+  },
+  {
+    "page": "named-theorem:representer-theorem",
+    "name": "Representer theorem",
+    "subject": "46",
+    "statement": "The best fit in a reproducing kernel space is a combination of the kernels at the data points.",
+    "item": "RKHS.mem_topologicalClosure_span_kerFun",
+    "file": "Analysis/InnerProductSpace/Reproducing.lean"
+  },
+  {
+    "page": "named-theorem:rieszmarkovkakutani-theorem",
+    "name": "Riesz–Markov–Kakutani theorem",
+    "subject": "28",
+    "statement": "Every positive linear functional on the continuous functions with compact support is an integral.",
+    "item": "NNRealRMK.integral_rieszMeasure",
+    "file": "MeasureTheory/Integral/RieszMarkovKakutani/NNReal.lean"
+  },
+  {
+    "page": "named-theorem:rieszs-theorem-on-finite-dimension",
+    "name": "Riesz's theorem on finite dimension",
+    "subject": "46",
+    "statement": "A normed space in which a neighborhood of zero is totally bounded has finite dimension.",
+    "item": "FiniteDimensional.of_totallyBounded_nhds_zero",
+    "file": "Topology/Algebra/Module/FiniteDimension.lean"
+  },
+  {
+    "page": "named-theorem:roths-theorem-on-arithmetic-progressions",
+    "name": "Roth's theorem on arithmetic progressions",
+    "subject": "11",
+    "statement": "A set that holds a fixed share of the numbers up to N has three evenly spaced members once N is large.",
+    "item": "roth_3ap_theorem",
+    "file": "Combinatorics/Additive/Corner/Roth.lean"
+  },
+  {
+    "page": "named-theorem:ruzsas-covering-lemma",
+    "name": "Ruzsa's covering lemma",
+    "subject": "11",
+    "statement": "If A + B is not much larger than B, then A is covered by few copies of B - B.",
+    "item": "Finset.ruzsa_covering_mul",
+    "file": "Combinatorics/Additive/RuzsaCovering.lean"
+  },
+  {
+    "page": "named-theorem:ruzsas-triangle-inequality",
+    "name": "Ruzsa's triangle inequality",
+    "subject": "11",
+    "statement": "The sizes of difference sets of three finite sets obey a rule like that for the sides of a triangle.",
+    "item": "Finset.ruzsa_triangle_inequality_div_div_div",
+    "file": "Combinatorics/Additive/PluenneckeRuzsa.lean"
+  },
+  {
+    "page": "named-theorem:sauershelah-lemma",
+    "name": "Sauer–Shelah lemma",
+    "subject": "05",
+    "statement": "A family of sets with a small VC dimension has at most polynomially many members.",
+    "item": "Finset.card_le_card_shatterer",
+    "file": "Combinatorics/SetFamily/Shatter.lean"
+  },
+  {
+    "page": "named-theorem:schreiers-lemma",
+    "name": "Schreier's lemma",
+    "subject": "20",
+    "statement": "From generators of a group and representatives of the cosets of a subgroup one gets generators of the subgroup.",
+    "item": "Subgroup.closure_mul_image_eq",
+    "file": "GroupTheory/Schreier.lean"
+  },
+  {
+    "page": "named-theorem:schwarz-lemma",
+    "name": "Schwarz lemma",
+    "subject": "30",
+    "statement": "An analytic map of the unit disk to itself that keeps the center moves no point farther from it.",
+    "item": "Complex.dist_le_div_mul_dist_of_mapsTo_ball",
+    "file": "Analysis/Complex/Schwarz.lean"
+  },
+  {
+    "page": "named-theorem:second-borelcantelli-lemma",
+    "name": "Second Borel–Cantelli lemma",
+    "subject": "60",
+    "statement": "If independent events have probabilities with an infinite sum, then with probability one infinitely many of them happen.",
+    "item": "ProbabilityTheory.measure_limsup_eq_one",
+    "file": "Probability/BorelCantelli.lean"
+  },
+  {
+    "page": "named-theorem:sedrakyans-inequality",
+    "name": "Sedrakyan's inequality",
+    "subject": "26",
+    "statement": "The squares of some numbers, each divided by a positive weight, add up to at least the square of their sum divided by the total weight.",
+    "item": "Finset.sq_sum_div_le_sum_sq_div",
+    "file": "Algebra/Order/BigOperators/Ring/Finset.lean"
+  },
+  {
+    "page": "named-theorem:shrinking-lemma",
+    "name": "Shrinking lemma",
+    "subject": "54",
+    "statement": "In a normal space, an open cover in which each point lies in few sets can be shrunk to one whose closures still fit.",
+    "item": "exists_subset_iUnion_closure_subset",
+    "file": "Topology/ShrinkingLemma.lean"
+  },
+  {
+    "page": "named-theorem:splitting-lemma",
+    "name": "Splitting lemma",
+    "subject": "18",
+    "statement": "For a short exact sequence of modules, having a section and having a retraction both mean that the middle one is a direct sum.",
+    "item": "Function.Exact.split_tfae",
+    "file": "Algebra/Exact/Basic.lean"
+  },
+  {
+    "page": "named-theorem:stickelbergers-theorem-on-discriminants",
+    "name": "Stickelberger's theorem on discriminants",
+    "subject": "11",
+    "statement": "The discriminant of a number field leaves the remainder 0 or 1 when divided by 4.",
+    "item": "NumberField.discr_emod_four_eq_zero_or_one",
+    "file": "NumberTheory/NumberField/Discriminant/Basic.lean"
+  },
+  {
+    "page": "named-theorem:stones-separation-theorem",
+    "name": "Stone's separation theorem",
+    "subject": "52",
+    "statement": "Two disjoint convex sets lie in two convex sets that are complements of each other.",
+    "item": "exists_convex_convex_compl_subset",
+    "file": "Analysis/Convex/StoneSeparation.lean"
+  },
+  {
+    "page": "named-theorem:strong-law-of-large-numbers",
+    "name": "Strong law of large numbers",
+    "subject": "60",
+    "statement": "The average of independent repeats of a random quantity tends to its mean with probability one.",
+    "item": "ProbabilityTheory.strong_law_ae_real",
+    "file": "Probability/StrongLaw.lean"
+  },
+  {
+    "page": "named-theorem:suslins-theorem-on-borel-sets",
+    "name": "Suslin's theorem on Borel sets",
+    "subject": "03",
+    "statement": "A set is a Borel set when both the set and its complement are analytic.",
+    "item": "MeasureTheory.AnalyticSet.measurableSet_of_compl",
+    "file": "MeasureTheory/Constructions/Polish/Basic.lean"
+  },
+  {
+    "page": "named-theorem:szemeredis-regularity-lemma",
+    "name": "Szemerédi's regularity lemma",
+    "subject": "05",
+    "statement": "The points of any large graph can be split into a bounded number of parts so that the edges between most pairs of parts look random.",
+    "item": "szemeredi_regularity",
+    "file": "Combinatorics/SimpleGraph/Regularity/Lemma.lean"
+  },
+  {
+    "page": "named-theorem:tannerys-theorem",
+    "name": "Tannery's theorem",
+    "subject": "40",
+    "statement": "The limit of a series can be taken term by term when the terms are bounded by those of one convergent series.",
+    "item": "tendsto_tsum_of_dominated_convergence",
+    "file": "Analysis/Normed/Group/Tannery.lean"
+  },
+  {
+    "page": "named-theorem:tarskivaught-test",
+    "name": "Tarski–Vaught test",
+    "subject": "03",
+    "statement": "A part of a structure is an elementary substructure when it holds an example for each statement of existence that is true in the whole.",
+    "item": "FirstOrder.Language.Embedding.isElementary_of_exists",
+    "file": "ModelTheory/ElementaryMaps.lean"
+  },
+  {
+    "page": "named-theorem:three-subgroups-lemma",
+    "name": "Three subgroups lemma",
+    "subject": "20",
+    "statement": "If two of the three triple commutators of three subgroups are trivial, so is the third.",
+    "item": "Subgroup.commutator_commutator_eq_bot_of_rotate",
+    "file": "GroupTheory/Commutator/Basic.lean"
+  },
+  {
+    "page": "named-theorem:triangle-counting-lemma",
+    "name": "Triangle counting lemma",
+    "subject": "05",
+    "statement": "Three parts of a graph with regular pairs between them hold about as many triangles as a random graph would.",
+    "item": "SimpleGraph.triangle_counting'",
+    "file": "Combinatorics/SimpleGraph/Triangle/Counting.lean"
+  },
+  {
+    "page": "named-theorem:triangle-inequality-for-angles",
+    "name": "Triangle inequality for angles",
+    "subject": "51",
+    "statement": "The angle between two vectors is at most the sum of the angles that they make with a third.",
+    "item": "InnerProductGeometry.angle_le_angle_add_angle",
+    "file": "Geometry/Euclidean/Angle/Unoriented/TriangleInequality.lean"
+  },
+  {
+    "page": "named-theorem:triangle-removal-lemma",
+    "name": "Triangle removal lemma",
+    "subject": "05",
+    "statement": "A graph with few triangles can be made free of them by taking away few edges.",
+    "item": "SimpleGraph.FarFromTriangleFree.le_card_cliqueFinset",
+    "file": "Combinatorics/SimpleGraph/Triangle/Removal.lean"
+  },
+  {
+    "page": "named-theorem:urysohns-lemma",
+    "name": "Urysohn's lemma",
+    "subject": "54",
+    "statement": "In a normal space, two disjoint closed sets can be separated by a continuous function.",
+    "item": "exists_continuous_zero_one_of_isClosed",
+    "file": "Topology/UrysohnsLemma.lean"
+  },
+  {
+    "page": "named-theorem:valuative-criterion-for-morphisms-of-schemes",
+    "name": "Valuative criterion for morphisms of schemes",
+    "subject": "14",
+    "statement": "Whether a morphism of schemes is separated or proper can be tested on valuation rings.",
+    "item": "AlgebraicGeometry.IsProper.eq_valuativeCriterion",
+    "file": "AlgebraicGeometry/ValuativeCriterion.lean"
+  },
+  {
+    "page": "named-theorem:vertical-angles-theorem",
+    "name": "Vertical angles theorem",
+    "subject": "51",
+    "statement": "Opposite angles where two lines cross are equal.",
+    "item": "EuclideanGeometry.angle_eq_angle_of_angle_eq_pi_of_angle_eq_pi",
+    "file": "Geometry/Euclidean/Angle/Unoriented/Affine.lean"
+  },
+  {
+    "page": "named-theorem:vitalicaratheodory-theorem",
+    "name": "Vitali–Carathéodory theorem",
+    "subject": "28",
+    "statement": "Every integrable function can be squeezed between two semicontinuous ones whose integrals are close.",
+    "item": "MeasureTheory.exists_lt_lowerSemicontinuous_integral_lt",
+    "file": "MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean"
+  },
+  {
+    "page": "named-theorem:von-neumanns-mean-ergodic-theorem",
+    "name": "Von Neumann's mean ergodic theorem",
+    "subject": "37",
+    "statement": "The averages of a vector under the powers of an isometry of a Hilbert space converge to its projection on the fixed vectors.",
+    "item": "LinearMap.tendsto_birkhoffAverage_of_ker_subset_closure",
+    "file": "Analysis/InnerProductSpace/MeanErgodic.lean"
+  },
+  {
+    "page": "named-theorem:weierstrass-approximation-theorem",
+    "name": "Weierstrass approximation theorem",
+    "subject": "41",
+    "statement": "Every continuous function on a closed interval is a limit of polynomials that approach it evenly.",
+    "item": "polynomialFunctions_closure_eq_top",
+    "file": "Topology/ContinuousMap/Weierstrass.lean"
+  },
+  {
+    "page": "named-theorem:weinsteinaronszajn-identity",
+    "name": "Weinstein–Aronszajn identity",
+    "subject": "15",
+    "statement": "The determinants of I + AB and of I + BA are equal.",
+    "item": "Matrix.det_one_add_mul_comm",
+    "file": "LinearAlgebra/Matrix/SchurComplement.lean"
+  },
+  {
+    "page": "named-theorem:woodbury-matrix-identity",
+    "name": "Woodbury matrix identity",
+    "subject": "15",
+    "statement": "The inverse of a matrix after a change of low rank follows from the old inverse and a small matrix.",
+    "item": "Matrix.add_mul_mul_inv_eq_sub",
+    "file": "LinearAlgebra/Matrix/NonsingularInverse.lean"
+  },
+  {
+    "page": "named-theorem:zhu-shijies-identity",
+    "name": "Zhu Shijie's identity",
+    "subject": "05",
+    "statement": "The entries along a diagonal of Pascal's triangle add up to an entry in the next row.",
+    "item": "Nat.sum_Icc_choose",
+    "file": "Data/Nat/Choose/Sum.lean"
+  },
+  {
+    "page": "named-theorem:zorns-lemma",
+    "name": "Zorn's lemma",
+    "subject": "03",
+    "statement": "A partially ordered set in which every chain has an upper bound has a maximal member.",
+    "item": "zorn_le",
+    "file": "Order/Zorn.lean"
+  },
+  {
+    "page": "theorem:Q1008566",
+    "name": "Gauss–Lucas theorem",
+    "subject": "30",
+    "item": "Polynomial.rootSet_derivative_subset_convexHull_rootSet",
+    "file": "Analysis/Complex/Polynomial/GaussLucas.lean"
+  },
+  {
+    "page": "theorem:Q1032886",
+    "name": "Hales–Jewett theorem",
+    "subject": "05",
+    "item": "Combinatorics.Line.exists_mono_in_high_dimension",
+    "file": "Combinatorics/HalesJewett.lean"
+  },
+  {
+    "page": "theorem:Q1033910",
+    "name": "Cantor–Bernstein–Schroeder theorem",
+    "subject": "03",
+    "item": "Function.Embedding.schroeder_bernstein",
+    "file": "SetTheory/Cardinal/SchroederBernstein.lean"
+  },
+  {
+    "page": "theorem:Q1038716",
+    "name": "Identity theorem",
+    "subject": "30",
+    "item": "AnalyticOnNhd.eqOn_of_preconnected_of_frequently_eq",
+    "file": "Analysis/Analytic/IsolatedZeros.lean"
+  },
+  {
+    "page": "theorem:Q1047749",
+    "name": "Turán's theorem",
+    "subject": "05",
+    "item": "SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph",
+    "file": "Combinatorics/SimpleGraph/Extremal/Turan.lean"
+  },
+  {
+    "page": "theorem:Q1050203",
+    "name": "Cantor's intersection theorem",
+    "subject": "26",
+    "item": "IsCompact.nonempty_sInter_of_directed_nonempty_isCompact_isClosed",
+    "file": "Topology/Compactness/Compact.lean"
+  },
+  {
+    "page": "theorem:Q1057919",
+    "name": "Sylow theorems",
+    "subject": "20",
+    "item": "Sylow.exists_subgroup_card_pow_prime",
+    "file": "GroupTheory/Sylow.lean"
+  },
+  {
+    "page": "theorem:Q1065257",
+    "name": "Squeeze theorem",
+    "subject": "26",
+    "item": "tendsto_of_tendsto_of_tendsto_of_le_of_le'",
+    "file": "Topology/Order/Basic.lean"
+  },
+  {
+    "page": "theorem:Q1065966",
+    "name": "Isomorphism theorem",
+    "subject": "16",
+    "item": "QuotientGroup.quotientKerEquivRange",
+    "file": "GroupTheory/QuotientGroup/Basic.lean"
+  },
+  {
+    "page": "theorem:Q1067156",
+    "name": "Dominated convergence theorem",
+    "subject": "28",
+    "item": "MeasureTheory.tendsto_integral_of_dominated_convergence",
+    "file": "MeasureTheory/Integral/DominatedConvergence.lean"
+  },
+  {
+    "page": "theorem:Q1067156X",
+    "name": "Bounded convergence theorem",
+    "subject": "28",
+    "item": "MeasureTheory.FiniteMeasure.tendsto_lintegral_nn_of_le_const",
+    "file": "MeasureTheory/Measure/FiniteMeasure.lean"
+  },
+  {
+    "page": "theorem:Q1068085",
+    "name": "Closed graph theorem",
+    "subject": "46",
+    "item": "LinearMap.continuous_of_isClosed_graph",
+    "file": "Analysis/Normed/Operator/Banach.lean"
+  },
+  {
+    "page": "theorem:Q1068283",
+    "name": "Löwenheim–Skolem theorem",
+    "subject": "03",
+    "item": "FirstOrder.Language.exists_elementaryEmbedding_card_eq",
+    "file": "ModelTheory/Satisfiability.lean"
+  },
+  {
+    "page": "theorem:Q1068976",
+    "name": "Hilbert's Nullstellensatz",
+    "subject": "14",
+    "item": "MvPolynomial.vanishingIdeal_zeroLocus_eq_radical",
+    "file": "RingTheory/Nullstellensatz.lean"
+  },
+  {
+    "page": "theorem:Q107710112",
+    "name": "Cantor's isomorphism theorem",
+    "subject": "06",
+    "item": "Order.iso_of_countable_dense",
+    "file": "Order/CountableDenseLinearOrder.lean"
+  },
+  {
+    "page": "theorem:Q1077462",
+    "name": "König's theorem (set theory)",
+    "subject": "03",
+    "item": "Cardinal.sum_lt_prod",
+    "file": "SetTheory/Cardinal/Order.lean"
+  },
+  {
+    "page": "theorem:Q1082910",
+    "name": "Euler's partition theorem",
+    "subject": "11",
+    "item": "Nat.Partition.card_odds_eq_card_distincts",
+    "file": "Combinatorics/Enumerative/Partition/Glaisher.lean"
+  },
+  {
+    "page": "theorem:Q1097021",
+    "name": "Minkowski's theorem",
+    "subject": "11",
+    "item": "MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure",
+    "file": "MeasureTheory/Group/GeometryOfNumbers.lean"
+  },
+  {
+    "page": "theorem:Q11352023",
+    "name": "Vitali convergence theorem",
+    "subject": "28",
+    "item": "MeasureTheory.tendstoInMeasure_iff_tendsto_Lp",
+    "file": "MeasureTheory/Function/UnifTight.lean"
+  },
+  {
+    "page": "theorem:Q1137014",
+    "name": "Tychonoff's theorem",
+    "subject": "54",
+    "item": "isCompact_pi_infinite",
+    "file": "Topology/Compactness/Compact.lean"
+  },
+  {
+    "page": "theorem:Q1137206",
+    "name": "Taylor's theorem",
+    "subject": "26",
+    "item": "taylor_mean_remainder_lagrange",
+    "file": "Analysis/Calculus/Taylor.lean"
+  },
+  {
+    "page": "theorem:Q1139041",
+    "name": "Cauchy's theorem (group theory)",
+    "subject": "20",
+    "item": "exists_prime_orderOf_dvd_card",
+    "file": "GroupTheory/Perm/Cycle/Type.lean"
+  },
+  {
+    "page": "theorem:Q1140119",
+    "name": "Morera's theorem",
+    "subject": "30",
+    "item": "Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn",
+    "file": "Analysis/Complex/HasPrimitives.lean"
+  },
+  {
+    "page": "theorem:Q1148215",
+    "name": "Mitchell's embedding theorem",
+    "subject": "18",
+    "item": "CategoryTheory.Abelian.freyd_mitchell",
+    "file": "CategoryTheory/Abelian/FreydMitchell.lean"
+  },
+  {
+    "page": "theorem:Q1149022",
+    "name": "Fubini's theorem",
+    "subject": "28",
+    "item": "MeasureTheory.integral_prod",
+    "file": "MeasureTheory/Integral/Prod.lean"
+  },
+  {
+    "page": "theorem:Q1149458",
+    "name": "Compactness theorem",
+    "subject": "03",
+    "item": "FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable",
+    "file": "ModelTheory/Satisfiability.lean"
+  },
+  {
+    "page": "theorem:Q11518",
+    "name": "Pythagorean theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two",
+    "file": "Geometry/Euclidean/Angle/Unoriented/RightAngle.lean"
+  },
+  {
+    "page": "theorem:Q1153584",
+    "name": "Monotone convergence theorem",
+    "subject": "26",
+    "item": "MeasureTheory.integral_tendsto_of_tendsto_of_antitone",
+    "file": "MeasureTheory/Integral/Bochner/Basic.lean"
+  },
+  {
+    "page": "theorem:Q1187646",
+    "name": "Fundamental theorem on homomorphisms",
+    "subject": "16",
+    "item": "QuotientGroup.quotientKerEquivRange",
+    "file": "GroupTheory/QuotientGroup/Basic.lean"
+  },
+  {
+    "page": "theorem:Q1188392",
+    "name": "Zeckendorf's theorem",
+    "subject": "11",
+    "item": "Nat.zeckendorfEquiv",
+    "file": "Data/Nat/Fib/Zeckendorf.lean"
+  },
+  {
+    "page": "theorem:Q1191319",
+    "name": "Radon–Nikodym theorem",
+    "subject": "28",
+    "item": "MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq",
+    "file": "MeasureTheory/Measure/Decomposition/RadonNikodym.lean"
+  },
+  {
+    "page": "theorem:Q1191709",
+    "name": "Egorov's theorem",
+    "subject": "28",
+    "item": "MeasureTheory.tendstoUniformlyOn_of_ae_tendsto",
+    "file": "MeasureTheory/Function/Egorov.lean"
+  },
+  {
+    "page": "theorem:Q1217677",
+    "name": "Fundamental theorem of calculus",
+    "subject": "26",
+    "item": "intervalIntegral.integral_hasStrictDerivAt_of_tendsto_ae_right",
+    "file": "MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean"
+  },
+  {
+    "page": "theorem:Q1227703",
+    "name": "Dirichlet's approximation theorem",
+    "subject": "11",
+    "item": "AddCircle.exists_norm_nsmul_le",
+    "file": "NumberTheory/WellApproximable.lean"
+  },
+  {
+    "page": "theorem:Q1243340",
+    "name": "Birkhoff–Von Neumann theorem",
+    "subject": "15",
+    "item": "doublyStochastic_eq_convexHull_permMatrix",
+    "file": "Analysis/Convex/Birkhoff.lean"
+  },
+  {
+    "page": "theorem:Q1259814",
+    "name": "Nielsen–Schreier theorem",
+    "subject": "20",
+    "item": "Subgroup.isFreeGroupOfIsFreeGroup",
+    "file": "GroupTheory/FreeGroup/NielsenSchreier.lean"
+  },
+  {
+    "page": "theorem:Q1306095",
+    "name": "Whitney embedding theorem",
+    "subject": "57",
+    "item": "exists_embedding_euclidean_of_compact",
+    "file": "Geometry/Manifold/WhitneyEmbedding.lean"
+  },
+  {
+    "page": "theorem:Q132427",
+    "name": "Rademacher's theorem",
+    "subject": "26",
+    "item": "LipschitzOnWith.ae_differentiableWithinAt",
+    "file": "Analysis/Calculus/Rademacher.lean"
+  },
+  {
+    "page": "theorem:Q1346677",
+    "name": "Tietze extension theorem",
+    "subject": "54",
+    "item": "BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding",
+    "file": "Topology/TietzeExtension.lean"
+  },
+  {
+    "page": "theorem:Q1357684",
+    "name": "Riesz representation theorem",
+    "subject": "46",
+    "item": "InnerProductSpace.toDual",
+    "file": "Analysis/InnerProductSpace/Dual.lean"
+  },
+  {
+    "page": "theorem:Q137164",
+    "name": "Besicovitch covering theorem",
+    "subject": "26",
+    "item": "Besicovitch.exists_disjoint_closedBall_covering_ae",
+    "file": "MeasureTheory/Covering/Besicovitch.lean"
+  },
+  {
+    "page": "theorem:Q1426292",
+    "name": "Banach–Steinhaus theorem",
+    "subject": "46",
+    "item": "banach_steinhaus",
+    "file": "Analysis/Normed/Operator/BanachSteinhaus.lean"
+  },
+  {
+    "page": "theorem:Q1443036",
+    "name": "Parseval's theorem",
+    "subject": "42",
+    "item": "AddCircle.tsum_sq_fourierCoeff",
+    "file": "Analysis/Fourier/AddCircle.lean"
+  },
+  {
+    "page": "theorem:Q1457052",
+    "name": "Well-ordering theorem",
+    "subject": "03",
+    "item": "exists_wellFoundedLT",
+    "file": "SetTheory/Cardinal/Order.lean"
+  },
+  {
+    "page": "theorem:Q1471282",
+    "name": "Radon's theorem",
+    "subject": "52",
+    "item": "Convex.radon_partition",
+    "file": "Analysis/Convex/Radon.lean"
+  },
+  {
+    "page": "theorem:Q1472120",
+    "name": "Hellinger–Toeplitz theorem",
+    "subject": "46",
+    "item": "LinearMap.IsSymmetric.continuous",
+    "file": "Analysis/InnerProductSpace/Symmetric.lean"
+  },
+  {
+    "page": "theorem:Q1477053",
+    "name": "Arzelà–Ascoli theorem",
+    "subject": "46",
+    "item": "BoundedContinuousFunction.arzela_ascoli",
+    "file": "Topology/ContinuousMap/Bounded/ArzelaAscoli.lean"
+  },
+  {
+    "page": "theorem:Q1506253",
+    "name": "Euclid's theorem",
+    "subject": "11",
+    "item": "Nat.exists_infinite_primes",
+    "file": "Data/Nat/Prime/Infinite.lean"
+  },
+  {
+    "page": "theorem:Q1535225",
+    "name": "Łoś' theorem",
+    "subject": "03",
+    "item": "FirstOrder.Language.Ultraproduct.sentence_realize",
+    "file": "ModelTheory/Ultraproducts.lean"
+  },
+  {
+    "page": "theorem:Q154210",
+    "name": "CPCTC",
+    "subject": "51",
+    "item": "EuclideanGeometry.triangle_congruent_iff_dist_eq",
+    "file": "Geometry/Euclidean/Congruence.lean"
+  },
+  {
+    "page": "theorem:Q1551745",
+    "name": "Binomial inverse theorem",
+    "subject": "15",
+    "item": "Matrix.invOf_add_mul_mul'",
+    "file": "LinearAlgebra/Matrix/Invertible.lean"
+  },
+  {
+    "page": "theorem:Q1566341",
+    "name": "Hindman's theorem",
+    "subject": "05",
+    "item": "Hindman.FP_partition_regular",
+    "file": "Combinatorics/Hindman.lean"
+  },
+  {
+    "page": "theorem:Q1568811",
+    "name": "Hahn decomposition theorem",
+    "subject": "28",
+    "item": "MeasureTheory.SignedMeasure.exists_isCompl_positive_negative",
+    "file": "MeasureTheory/VectorMeasure/Decomposition/Hahn.lean"
+  },
+  {
+    "page": "theorem:Q1572474",
+    "name": "Lindemann–Weierstrass theorem",
+    "subject": "11",
+    "item": "Complex.linearIndependent_exp",
+    "file": "NumberTheory/Transcendental/Lindemann/Basic.lean"
+  },
+  {
+    "page": "theorem:Q16251580",
+    "name": "Matiyasevich's theorem",
+    "subject": "03",
+    "item": "Pell.matiyasevic",
+    "file": "NumberTheory/PellMatiyasevic.lean"
+  },
+  {
+    "page": "theorem:Q1632433",
+    "name": "Helly's theorem",
+    "subject": "52",
+    "item": "Convex.helly_theorem",
+    "file": "Analysis/Convex/Radon.lean"
+  },
+  {
+    "page": "theorem:Q17005116",
+    "name": "Birkhoff's representation theorem",
+    "subject": "06",
+    "item": "LatticeHom.birkhoffSet",
+    "file": "Order/Birkhoff.lean"
+  },
+  {
+    "page": "theorem:Q17098298",
+    "name": "Jacobson density theorem",
+    "subject": "13",
+    "item": "jacobson_density",
+    "file": "RingTheory/SimpleModule/Basic.lean"
+  },
+  {
+    "page": "theorem:Q172298",
+    "name": "Lasker–Noether theorem",
+    "subject": "13",
+    "item": "Submodule.isPrimary_decomposition_pairwise_ne_radical",
+    "file": "RingTheory/Lasker.lean"
+  },
+  {
+    "page": "theorem:Q1727461",
+    "name": "Intersecting secants theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_zero",
+    "file": "Geometry/Euclidean/Sphere/Power.lean"
+  },
+  {
+    "page": "theorem:Q1752621",
+    "name": "Sylvester's law of inertia",
+    "subject": "11",
+    "item": "QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared",
+    "file": "LinearAlgebra/QuadraticForm/Real.lean"
+  },
+  {
+    "page": "theorem:Q1766814",
+    "name": "Smn theorem",
+    "subject": "68",
+    "item": "Nat.Partrec.Code.smn",
+    "file": "Computability/PartrecCode.lean"
+  },
+  {
+    "page": "theorem:Q179208",
+    "name": "Cayley's theorem",
+    "subject": "20",
+    "item": "Equiv.Perm.subgroupOfMulAction",
+    "file": "GroupTheory/Perm/Subgroup.lean"
+  },
+  {
+    "page": "theorem:Q179467",
+    "name": "Fourier theorem",
+    "subject": "43",
+    "item": "MeasureTheory.Integrable.fourierInv_fourier_eq",
+    "file": "Analysis/Fourier/Inversion.lean"
+  },
+  {
+    "page": "theorem:Q180345",
+    "name": "Rational root theorem",
+    "subject": "12",
+    "item": "num_dvd_of_is_root",
+    "file": "RingTheory/Polynomial/RationalRoot.lean"
+  },
+  {
+    "page": "theorem:Q180345X",
+    "name": "Integral root theorem",
+    "subject": "12",
+    "item": "isInteger_of_is_root_of_monic",
+    "file": "RingTheory/Polynomial/RationalRoot.lean"
+  },
+  {
+    "page": "theorem:Q1816952",
+    "name": "Schur's lemma",
+    "subject": "20",
+    "item": "CategoryTheory.finrank_endomorphism_simple_eq_one",
+    "file": "CategoryTheory/Preadditive/Schur.lean"
+  },
+  {
+    "page": "theorem:Q182505",
+    "name": "Bayes' theorem",
+    "subject": "60",
+    "item": "ProbabilityTheory.cond_eq_inv_mul_cond_mul",
+    "file": "Probability/ConditionalProbability.lean"
+  },
+  {
+    "page": "theorem:Q18630480",
+    "name": "Euler's quadrilateral theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq",
+    "file": "Geometry/Euclidean/EulerQuadrilateral.lean"
+  },
+  {
+    "page": "theorem:Q188295",
+    "name": "Fermat's little theorem",
+    "subject": "11",
+    "item": "ZMod.pow_card_sub_one_eq_one",
+    "file": "FieldTheory/Finite/Basic.lean"
+  },
+  {
+    "page": "theorem:Q189136",
+    "name": "Mean value theorem",
+    "subject": "26",
+    "item": "exists_deriv_eq_slope",
+    "file": "Analysis/Calculus/Deriv/MeanValue.lean"
+  },
+  {
+    "page": "theorem:Q1893717",
+    "name": "Rice's theorem",
+    "subject": "68",
+    "item": "ComputablePred.rice",
+    "file": "Computability/Halting.lean"
+  },
+  {
+    "page": "theorem:Q1896455",
+    "name": "Varignon's theorem",
+    "subject": "51",
+    "item": "midpoint_midpoint_midpoint_rotate",
+    "file": "LinearAlgebra/AffineSpace/Midpoint.lean"
+  },
+  {
+    "page": "theorem:Q190391",
+    "name": "Central limit theorem",
+    "subject": "60",
+    "item": "ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub",
+    "file": "Probability/CentralLimitTheorem.lean"
+  },
+  {
+    "page": "theorem:Q190556",
+    "name": "De Moivre's theorem",
+    "subject": "30",
+    "item": "Complex.cos_add_sin_mul_I_pow",
+    "file": "Analysis/Complex/Trigonometric.lean"
+  },
+  {
+    "page": "theorem:Q192760",
+    "name": "Fundamental theorem of algebra",
+    "subject": "30",
+    "item": "Complex.isAlgClosed",
+    "file": "Analysis/Complex/Polynomial/Basic.lean"
+  },
+  {
+    "page": "theorem:Q193286",
+    "name": "Rolle's theorem",
+    "subject": "26",
+    "item": "exists_deriv_eq_zero",
+    "file": "Analysis/Calculus/LocalExtr/Rolle.lean"
+  },
+  {
+    "page": "theorem:Q1933521",
+    "name": "Kleene's recursion theorem",
+    "subject": "03",
+    "item": "Nat.Partrec.Code.fixed_point₂",
+    "file": "Computability/PartrecCode.lean"
+  },
+  {
+    "page": "theorem:Q193878",
+    "name": "Chinese remainder theorem",
+    "subject": "11",
+    "item": "Ideal.quotientInfRingEquivPiQuotient",
+    "file": "RingTheory/Ideal/Quotient/Operations.lean"
+  },
+  {
+    "page": "theorem:Q193910",
+    "name": "Euler's theorem",
+    "subject": "11",
+    "item": "Nat.ModEq.pow_totient",
+    "file": "FieldTheory/Finite/Basic.lean"
+  },
+  {
+    "page": "theorem:Q1966978",
+    "name": "Lévy continuity theorem",
+    "subject": "60",
+    "item": "MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun",
+    "file": "MeasureTheory/Measure/LevyConvergence.lean"
+  },
+  {
+    "page": "theorem:Q2027347",
+    "name": "Optional stopping theorem",
+    "subject": "60",
+    "item": "MeasureTheory.submartingale_iff_expected_stoppedValue_mono",
+    "file": "Probability/Martingale/OptionalStopping.lean"
+  },
+  {
+    "page": "theorem:Q2093886",
+    "name": "Primitive element theorem",
+    "subject": "12",
+    "item": "Field.exists_primitive_element",
+    "file": "FieldTheory/PrimitiveElement.lean"
+  },
+  {
+    "page": "theorem:Q2096184",
+    "name": "Plancherel theorem",
+    "subject": "42",
+    "item": "SchwartzMap.integral_inner_fourier_fourier",
+    "file": "Analysis/Distribution/SchwartzSpace/Fourier.lean"
+  },
+  {
+    "page": "theorem:Q20971632",
+    "name": "Lie's theorem",
+    "subject": "17",
+    "item": "LieModule.exists_nontrivial_weightSpace_of_isSolvable",
+    "file": "Algebra/Lie/LieTheorem.lean"
+  },
+  {
+    "page": "theorem:Q213603",
+    "name": "Ceva's theorem",
+    "subject": "51",
+    "item": "Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line",
+    "file": "Analysis/Normed/Affine/Ceva.lean"
+  },
+  {
+    "page": "theorem:Q220680",
+    "name": "Banach fixed-point theorem",
+    "subject": "54",
+    "item": "ContractingWith.exists_fixedPoint",
+    "file": "Topology/MetricSpace/Contracting.lean"
+  },
+  {
+    "page": "theorem:Q2226625",
+    "name": "Commandino's theorem",
+    "subject": "51",
+    "item": "Affine.Simplex.point_vsub_centroid_eq_smul_vsub",
+    "file": "LinearAlgebra/AffineSpace/Simplex/Centroid.lean"
+  },
+  {
+    "page": "theorem:Q2226677",
+    "name": "Gelfand–Mazur theorem",
+    "subject": "46",
+    "item": "NormedRing.algEquivComplexOfComplete",
+    "file": "Analysis/Normed/Algebra/GelfandFormula.lean"
+  },
+  {
+    "page": "theorem:Q2226786",
+    "name": "Sperner's theorem",
+    "subject": "05",
+    "item": "IsAntichain.sperner",
+    "file": "Combinatorics/SetFamily/LYM.lean"
+  },
+  {
+    "page": "theorem:Q2226800",
+    "name": "Schur–Zassenhaus theorem",
+    "subject": "20",
+    "item": "Subgroup.exists_left_complement'_of_coprime",
+    "file": "GroupTheory/SchurZassenhaus.lean"
+  },
+  {
+    "page": "theorem:Q2226868",
+    "name": "Geometric mean theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two",
+    "file": "Geometry/Euclidean/Angle/Unoriented/RightAngle.lean"
+  },
+  {
+    "page": "theorem:Q226014",
+    "name": "Poincaré recurrence theorem",
+    "subject": "37",
+    "item": "MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem",
+    "file": "Dynamics/Ergodic/Conservative.lean"
+  },
+  {
+    "page": "theorem:Q2266397",
+    "name": "Intersecting chords theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi",
+    "file": "Geometry/Euclidean/Sphere/Power.lean"
+  },
+  {
+    "page": "theorem:Q2267175",
+    "name": "Tangent-secant theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant",
+    "file": "Geometry/Euclidean/Sphere/Power.lean"
+  },
+  {
+    "page": "theorem:Q2275191",
+    "name": "Lebesgue differentiation theorem",
+    "subject": "26",
+    "item": "VitaliFamily.ae_tendsto_lintegral_div",
+    "file": "MeasureTheory/Covering/Differentiation.lean"
+  },
+  {
+    "page": "theorem:Q22952648",
+    "name": "Uncountability of the continuum",
+    "subject": "03",
+    "item": "Cardinal.not_countable_real",
+    "file": "Analysis/Real/Cardinality.lean"
+  },
+  {
+    "page": "theorem:Q2379132",
+    "name": "Going-up and going-down theorems",
+    "subject": "13",
+    "item": "Ideal.exists_ideal_over_prime_of_isIntegral_of_isDomain",
+    "file": "RingTheory/Ideal/GoingUp.lean"
+  },
+  {
+    "page": "theorem:Q245098",
+    "name": "Intermediate value theorem",
+    "subject": "26",
+    "item": "intermediate_value_Icc",
+    "file": "Topology/Order/IntermediateValue.lean"
+  },
+  {
+    "page": "theorem:Q2471737",
+    "name": "Carathéodory's theorem (convex hull)",
+    "subject": "52",
+    "item": "convexHull_eq_union",
+    "file": "Analysis/Convex/Caratheodory.lean"
+  },
+  {
+    "page": "theorem:Q2525646",
+    "name": "Jordan–Hölder theorem",
+    "subject": "20",
+    "item": "CompositionSeries.jordan_holder",
+    "file": "Order/JordanHolder.lean"
+  },
+  {
+    "page": "theorem:Q253214",
+    "name": "Heine–Borel theorem",
+    "subject": "26",
+    "item": "Metric.isCompact_iff_isClosed_bounded",
+    "file": "Topology/MetricSpace/Bounded.lean"
+  },
+  {
+    "page": "theorem:Q25378690",
+    "name": "Ionescu-Tulcea theorem",
+    "subject": "60",
+    "item": "ProbabilityTheory.Kernel.traj",
+    "file": "Probability/Kernel/IonescuTulcea/Traj.lean"
+  },
+  {
+    "page": "theorem:Q258374",
+    "name": "Carathéodory's theorem (measure theory)",
+    "subject": "28",
+    "item": "MeasureTheory.OuterMeasure.caratheodory",
+    "file": "MeasureTheory/OuterMeasure/Caratheodory.lean"
+  },
+  {
+    "page": "theorem:Q2631152",
+    "name": "Carathéodory's extension theorem",
+    "subject": "28",
+    "item": "MeasureTheory.AddContent.measure",
+    "file": "MeasureTheory/OuterMeasure/OfAddContent.lean"
+  },
+  {
+    "page": "theorem:Q26708",
+    "name": "Binomial theorem",
+    "subject": "05",
+    "item": "add_pow",
+    "file": "Data/Nat/Choose/Sum.lean"
+  },
+  {
+    "page": "theorem:Q276082",
+    "name": "Wilson's theorem",
+    "subject": "11",
+    "item": "ZMod.wilsons_lemma",
+    "file": "NumberTheory/Wilson.lean"
+  },
+  {
+    "page": "theorem:Q282649",
+    "name": "Pentagonal number theorem",
+    "subject": "11",
+    "item": "PowerSeries.WithPiTopology.hasProd_one_sub_X_pow",
+    "file": "Combinatorics/Enumerative/Pentagonal/PowerSeries.lean"
+  },
+  {
+    "page": "theorem:Q288465",
+    "name": "Orbit-stabilizer theorem",
+    "subject": "20",
+    "item": "MulAction.orbitEquivQuotientStabilizer",
+    "file": "GroupTheory/GroupAction/Quotient.lean"
+  },
+  {
+    "page": "theorem:Q2919401",
+    "name": "Ostrowski's theorem",
+    "subject": "11",
+    "item": "Rat.AbsoluteValue.equiv_real_or_padic",
+    "file": "NumberTheory/Ostrowski.lean"
+  },
+  {
+    "page": "theorem:Q303402",
+    "name": "Rank–nullity theorem",
+    "subject": "15",
+    "item": "LinearMap.rank_range_add_rank_ker",
+    "file": "LinearAlgebra/Dimension/RankNullity.lean"
+  },
+  {
+    "page": "theorem:Q318767",
+    "name": "Abel's theorem",
+    "subject": "26",
+    "item": "Complex.tendsto_tsum_powerSeries_nhdsWithin_stolzCone",
+    "file": "Analysis/Complex/AbelLimit.lean"
+  },
+  {
+    "page": "theorem:Q3229335",
+    "name": "Borel–Carathéodory theorem",
+    "subject": "30",
+    "item": "Complex.borelCaratheodory",
+    "file": "Analysis/Complex/BorelCaratheodory.lean"
+  },
+  {
+    "page": "theorem:Q3229352",
+    "name": "Vitali covering theorem",
+    "subject": "28",
+    "item": "Vitali.exists_disjoint_covering_ae",
+    "file": "MeasureTheory/Covering/Vitali.lean"
+  },
+  {
+    "page": "theorem:Q338886",
+    "name": "Divergence theorem",
+    "subject": "26",
+    "item": "MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable",
+    "file": "MeasureTheory/Integral/DivergenceTheorem.lean"
+  },
+  {
+    "page": "theorem:Q3527102",
+    "name": "Kruskal–Katona theorem",
+    "subject": "05",
+    "item": "Finset.kruskal_katona",
+    "file": "Combinatorics/SetFamily/KruskalKatona.lean"
+  },
+  {
+    "page": "theorem:Q3527118",
+    "name": "Mahler's theorem",
+    "subject": "11",
+    "item": "PadicInt.hasSum_mahler",
+    "file": "NumberTheory/Padics/MahlerBasis.lean"
+  },
+  {
+    "page": "theorem:Q3527166",
+    "name": "Steinhaus theorem",
+    "subject": "28",
+    "item": "MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos",
+    "file": "MeasureTheory/Measure/Haar/Basic.lean"
+  },
+  {
+    "page": "theorem:Q3527189",
+    "name": "Lattice theorem",
+    "subject": "16",
+    "item": "QuotientGroup.quotientQuotientEquivQuotient",
+    "file": "GroupTheory/QuotientGroup/Basic.lean"
+  },
+  {
+    "page": "theorem:Q3527205",
+    "name": "Dimension theorem for vector spaces",
+    "subject": "15",
+    "item": "mk_eq_mk_of_basis",
+    "file": "LinearAlgebra/Dimension/StrongRankCondition.lean"
+  },
+  {
+    "page": "theorem:Q3527215",
+    "name": "Hilbert projection theorem",
+    "subject": "46",
+    "item": "exists_norm_eq_iInf_of_complete_convex",
+    "file": "Analysis/InnerProductSpace/Projection/Minimal.lean"
+  },
+  {
+    "page": "theorem:Q3527217",
+    "name": "M. Riesz extension theorem",
+    "subject": "46",
+    "item": "riesz_extension",
+    "file": "Analysis/Convex/Cone/Extension.lean"
+  },
+  {
+    "page": "theorem:Q3527219",
+    "name": "Weierstrass preparation theorem",
+    "subject": "32",
+    "item": "PowerSeries.exists_isWeierstrassFactorization",
+    "file": "RingTheory/PowerSeries/WeierstrassPreparation.lean"
+  },
+  {
+    "page": "theorem:Q3527230",
+    "name": "Von Staudt–Clausen theorem",
+    "subject": "11",
+    "item": "Bernoulli.vonStaudt_clausen",
+    "file": "NumberTheory/Bernoulli.lean"
+  },
+  {
+    "page": "theorem:Q3527241",
+    "name": "Krull's principal ideal theorem",
+    "subject": "13",
+    "item": "Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes",
+    "file": "RingTheory/Ideal/KrullsHeightTheorem.lean"
+  },
+  {
+    "page": "theorem:Q3527250",
+    "name": "Hadamard three-lines theorem",
+    "subject": "30",
+    "item": "Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip",
+    "file": "Analysis/Complex/Hadamard.lean"
+  },
+  {
+    "page": "theorem:Q3527263",
+    "name": "Kleene fixed-point theorem",
+    "subject": "06",
+    "item": "fixedPoints.lfp_eq_sSup_iterate",
+    "file": "Order/FixedPoints/Kleene.lean"
+  },
+  {
+    "page": "theorem:Q371685",
+    "name": "Kraft–McMillan theorem",
+    "subject": "68",
+    "item": "InformationTheory.IsUniquelyDecodable.finsetSum_one_div_card_pow_length_le_one",
+    "file": "InformationTheory/Coding/KraftMcMillan.lean"
+  },
+  {
+    "page": "theorem:Q386292",
+    "name": "Prime number theorem",
+    "subject": "11",
+    "item": "Nat.isEquivalent_primeCounting",
+    "file": "NumberTheory/LSeries/WeakPNT.lean"
+  },
+  {
+    "page": "theorem:Q3984053",
+    "name": "Fourier inversion theorem",
+    "subject": "43",
+    "item": "Continuous.fourierInv_fourier_eq",
+    "file": "Analysis/Fourier/Inversion.lean"
+  },
+  {
+    "page": "theorem:Q4116459",
+    "name": "Niven's theorem",
+    "subject": "11",
+    "item": "niven",
+    "file": "NumberTheory/Niven.lean"
+  },
+  {
+    "page": "theorem:Q420714",
+    "name": "Akra–Bazzi theorem",
+    "subject": "68",
+    "item": "AkraBazziRecurrence.isBigO_asympBound",
+    "file": "Computability/AkraBazzi/AkraBazzi.lean"
+  },
+  {
+    "page": "theorem:Q422187",
+    "name": "Myhill–Nerode theorem",
+    "subject": "68",
+    "item": "Language.isRegular_iff_finite_range_leftQuotient",
+    "file": "Computability/MyhillNerode.lean"
+  },
+  {
+    "page": "theorem:Q4378868",
+    "name": "Phragmén–Lindelöf theorem",
+    "subject": "30",
+    "item": "PhragmenLindelof.horizontal_strip",
+    "file": "Analysis/Complex/PhragmenLindelof.lean"
+  },
+  {
+    "page": "theorem:Q459547",
+    "name": "Ptolemy's theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical",
+    "file": "Geometry/Euclidean/Sphere/Ptolemy.lean"
+  },
+  {
+    "page": "theorem:Q468391",
+    "name": "Bolzano–Weierstrass theorem",
+    "subject": "26",
+    "item": "tendsto_subseq_of_frequently_bounded",
+    "file": "Topology/MetricSpace/Sequences.lean"
+  },
+  {
+    "page": "theorem:Q4695203",
+    "name": "Four functions theorem",
+    "subject": "05",
+    "item": "four_functions_theorem",
+    "file": "Combinatorics/SetFamily/FourFunctions.lean"
+  },
+  {
+    "page": "theorem:Q470877",
+    "name": "Stirling's theorem",
+    "subject": "26",
+    "item": "Stirling.tendsto_stirlingSeq_sqrt_pi",
+    "file": "Analysis/SpecialFunctions/Stirling.lean"
+  },
+  {
+    "page": "theorem:Q472883",
+    "name": "Quadratic reciprocity theorem",
+    "subject": "11",
+    "item": "legendreSym.quadratic_reciprocity",
+    "file": "NumberTheory/LegendreSymbol/QuadraticReciprocity.lean"
+  },
+  {
+    "page": "theorem:Q474881",
+    "name": "Cantor's theorem",
+    "subject": "03",
+    "item": "Function.cantor_surjective",
+    "file": "Logic/Function/Basic.lean"
+  },
+  {
+    "page": "theorem:Q4830725",
+    "name": "Ax–Grothendieck theorem",
+    "subject": "03",
+    "item": "ax_grothendieck_zeroLocus",
+    "file": "FieldTheory/AxGrothendieck.lean"
+  },
+  {
+    "page": "theorem:Q4878586",
+    "name": "Beck's monadicity theorem",
+    "subject": "18",
+    "item": "CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers",
+    "file": "CategoryTheory/Monad/Monadicity.lean"
+  },
+  {
+    "page": "theorem:Q4950096",
+    "name": "Bourbaki–Witt theorem",
+    "subject": "06",
+    "item": "ChainCompletePartialOrder.nonempty_fixedPoints_of_inflationary",
+    "file": "Order/BourbakiWitt.lean"
+  },
+  {
+    "page": "theorem:Q4971339",
+    "name": "British flag theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_of_angle_eq_pi_div_two",
+    "file": "Geometry/Euclidean/BritishFlag.lean"
+  },
+  {
+    "page": "theorem:Q505798",
+    "name": "Lagrange's theorem (group theory)",
+    "subject": "20",
+    "item": "Subgroup.card_subgroup_dvd_card",
+    "file": "GroupTheory/Coset/Card.lean"
+  },
+  {
+    "page": "theorem:Q510197",
+    "name": "Tutte theorem",
+    "subject": "05",
+    "item": "SimpleGraph.tutte",
+    "file": "Combinatorics/SimpleGraph/Tutte.lean"
+  },
+  {
+    "page": "theorem:Q5165492",
+    "name": "Continuous mapping theorem",
+    "subject": "60",
+    "item": "MeasureTheory.TendstoInDistribution.continuous_comp",
+    "file": "MeasureTheory/Function/ConvergenceInDistribution.lean"
+  },
+  {
+    "page": "theorem:Q5171652",
+    "name": "Corners theorem",
+    "subject": "11",
+    "item": "corners_theorem_nat",
+    "file": "Combinatorics/Additive/Corner/Roth.lean"
+  },
+  {
+    "page": "theorem:Q530152",
+    "name": "Picard–Lindelöf theorem",
+    "subject": "34",
+    "item": "IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt",
+    "file": "Analysis/ODE/ExistUnique.lean"
+  },
+  {
+    "page": "theorem:Q536640",
+    "name": "Hall's marriage theorem",
+    "subject": "05",
+    "item": "Finset.all_card_le_biUnion_card_iff_exists_injective",
+    "file": "Combinatorics/Hall/Basic.lean"
+  },
+  {
+    "page": "theorem:Q537618",
+    "name": "Banach–Alaoglu theorem",
+    "subject": "46",
+    "item": "WeakDual.isCompact_polar",
+    "file": "Analysis/Normed/Module/WeakDual.lean"
+  },
+  {
+    "page": "theorem:Q5421989",
+    "name": "Exterior angle theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.exterior_angle_eq_angle_add_angle",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "theorem:Q5437947",
+    "name": "Fatou–Lebesgue theorem",
+    "subject": "26",
+    "item": "MeasureTheory.lintegral_liminf_le",
+    "file": "MeasureTheory/Integral/Lebesgue/Add.lean"
+  },
+  {
+    "page": "theorem:Q5445112",
+    "name": "Fernique's theorem",
+    "subject": "28",
+    "item": "ProbabilityTheory.IsGaussian.exists_integrable_exp_sq",
+    "file": "Probability/Distributions/Gaussian/Fernique.lean"
+  },
+  {
+    "page": "theorem:Q5463860",
+    "name": "Focal subgroup theorem",
+    "subject": "16",
+    "item": "Subgroup.commutator_inf_eq_focalSubgroup",
+    "file": "GroupTheory/Focal.lean"
+  },
+  {
+    "page": "theorem:Q550402",
+    "name": "Dirichlet's theorem on arithmetic progressions",
+    "subject": "11",
+    "item": "Nat.infinite_setOfPred_prime_and_eq_mod",
+    "file": "NumberTheory/LSeries/PrimesInAP.lean"
+  },
+  {
+    "page": "theorem:Q5566491",
+    "name": "Glaisher's theorem",
+    "subject": "11",
+    "item": "Nat.Partition.card_restricted_eq_card_countRestricted",
+    "file": "Combinatorics/Enumerative/Partition/Glaisher.lean"
+  },
+  {
+    "page": "theorem:Q5638886",
+    "name": "Hahn embedding theorem",
+    "subject": "06",
+    "item": "hahnEmbedding_isOrderedAddMonoid",
+    "file": "RingTheory/HahnSeries/HahnEmbedding.lean"
+  },
+  {
+    "page": "theorem:Q570779",
+    "name": "Vieta's formulas",
+    "subject": "13",
+    "item": "Multiset.prod_X_add_C_eq_sum_esymm",
+    "file": "RingTheory/Polynomial/Vieta.lean"
+  },
+  {
+    "page": "theorem:Q576478",
+    "name": "Liouville's theorem (complex analysis)",
+    "subject": "30",
+    "item": "Differentiable.apply_eq_apply_of_bounded",
+    "file": "Analysis/Complex/Liouville.lean"
+  },
+  {
+    "page": "theorem:Q595466",
+    "name": "Dini's theorem",
+    "subject": "26",
+    "item": "Monotone.tendstoLocallyUniformly_of_forall_tendsto",
+    "file": "Topology/UniformSpace/Dini.lean"
+  },
+  {
+    "page": "theorem:Q609612",
+    "name": "Knaster–Tarski theorem",
+    "subject": "06",
+    "item": "fixedPoints.completeLattice",
+    "file": "Order/FixedPoints.lean"
+  },
+  {
+    "page": "theorem:Q619985",
+    "name": "Multinomial theorem",
+    "subject": "05",
+    "item": "Finset.sum_pow_eq_sum_piAntidiag_of_commute",
+    "file": "Data/Nat/Choose/Multinomial.lean"
+  },
+  {
+    "page": "theorem:Q642620",
+    "name": "Krein–Milman theorem",
+    "subject": "52",
+    "item": "closure_convexHull_extremePoints",
+    "file": "Analysis/Convex/KreinMilman.lean"
+  },
+  {
+    "page": "theorem:Q643826",
+    "name": "Slutsky's theorem",
+    "subject": "60",
+    "item": "MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const",
+    "file": "MeasureTheory/Function/ConvergenceInDistribution.lean"
+  },
+  {
+    "page": "theorem:Q656198",
+    "name": "Maschke's theorem",
+    "subject": "20",
+    "item": "MonoidAlgebra.Submodule.exists_isCompl",
+    "file": "RepresentationTheory/Maschke.lean"
+  },
+  {
+    "page": "theorem:Q656645",
+    "name": "Hilbert's basis theorem",
+    "subject": "13",
+    "item": "Polynomial.isNoetherianRing",
+    "file": "RingTheory/Polynomial/Basic.lean"
+  },
+  {
+    "page": "theorem:Q656772",
+    "name": "Cayley–Hamilton theorem",
+    "subject": "15",
+    "item": "Matrix.aeval_self_charpoly",
+    "file": "LinearAlgebra/Matrix/Charpoly/Basic.lean"
+  },
+  {
+    "page": "theorem:Q660799",
+    "name": "Darboux's theorem (analysis)",
+    "subject": "26",
+    "item": "exists_hasDerivWithinAt_eq_of_gt_of_lt",
+    "file": "Analysis/Calculus/Darboux.lean"
+  },
+  {
+    "page": "theorem:Q670235",
+    "name": "Fundamental theorem of arithmetic",
+    "subject": "11",
+    "item": "Nat.primeFactorsList_unique",
+    "file": "Data/Nat/Factors.lean"
+  },
+  {
+    "page": "theorem:Q6783821",
+    "name": "Mason–Stothers theorem",
+    "subject": "12",
+    "item": "Polynomial.abc",
+    "file": "NumberTheory/FLT/MasonStothers.lean"
+  },
+  {
+    "page": "theorem:Q6813106",
+    "name": "Mellin inversion theorem",
+    "subject": "30",
+    "item": "mellinInv_mellin_eq",
+    "file": "Analysis/MellinInversion.lean"
+  },
+  {
+    "page": "theorem:Q716171",
+    "name": "Erdős–Ginzburg–Ziv theorem",
+    "subject": "11",
+    "item": "ZMod.erdos_ginzburg_ziv",
+    "file": "Combinatorics/Additive/ErdosGinzburgZiv.lean"
+  },
+  {
+    "page": "theorem:Q718875",
+    "name": "Erdős–Ko–Rado theorem",
+    "subject": "05",
+    "item": "Finset.erdos_ko_rado",
+    "file": "Combinatorics/SetFamily/KruskalKatona.lean"
+  },
+  {
+    "page": "theorem:Q720469",
+    "name": "Chevalley–Warning theorem",
+    "subject": "12",
+    "item": "char_dvd_card_solutions_of_sum_lt",
+    "file": "FieldTheory/ChevalleyWarning.lean"
+  },
+  {
+    "page": "theorem:Q7208500",
+    "name": "Poisson limit theorem",
+    "subject": "60",
+    "item": "ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop",
+    "file": "Probability/Distributions/Poisson/PoissonLimitThm.lean"
+  },
+  {
+    "page": "theorem:Q7249519",
+    "name": "Prokhorov's theorem",
+    "subject": "28",
+    "item": "isCompact_setOfPred_finiteMeasure_mass_le_compl_isCompact_le",
+    "file": "MeasureTheory/Measure/Prokhorov.lean"
+  },
+  {
+    "page": "theorem:Q727102",
+    "name": "Fermat's theorem (stationary points)",
+    "subject": "26",
+    "item": "IsLocalExtr.deriv_eq_zero",
+    "file": "Analysis/Calculus/LocalExtr/Basic.lean"
+  },
+  {
+    "page": "theorem:Q739403",
+    "name": "Stewart's theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_mul_dist_add_dist_sq_mul_dist",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "theorem:Q7432915",
+    "name": "Schroeder–Bernstein theorem for measurable spaces",
+    "subject": "28",
+    "item": "MeasurableEmbedding.schroederBernstein",
+    "file": "MeasureTheory/MeasurableSpace/Embedding.lean"
+  },
+  {
+    "page": "theorem:Q7433182",
+    "name": "Schwartz–Zippel theorem",
+    "subject": "12",
+    "item": "MvPolynomial.schwartz_zippel_sup_sum",
+    "file": "Algebra/MvPolynomial/SchwartzZippel.lean"
+  },
+  {
+    "page": "theorem:Q752375",
+    "name": "Extreme value theorem",
+    "subject": "26",
+    "item": "IsCompact.exists_isMinOn",
+    "file": "Topology/Order/Compact.lean"
+  },
+  {
+    "page": "theorem:Q756946",
+    "name": "Lagrange's four-square theorem",
+    "subject": "11",
+    "item": "Nat.sum_four_squares",
+    "file": "NumberTheory/SumFourSquares.lean"
+  },
+  {
+    "page": "theorem:Q764287",
+    "name": "Van der Waerden's theorem",
+    "subject": "05",
+    "item": "Combinatorics.exists_mono_homothetic_copy",
+    "file": "Combinatorics/HalesJewett.lean"
+  },
+  {
+    "page": "theorem:Q765987",
+    "name": "Heine–Cantor theorem",
+    "subject": "51",
+    "item": "CompactSpace.uniformContinuous_of_continuous",
+    "file": "Topology/UniformSpace/HeineCantor.lean"
+  },
+  {
+    "page": "theorem:Q7660749",
+    "name": "Sylvester's determinant theorem",
+    "subject": "15",
+    "item": "Matrix.det_one_add_mul_comm",
+    "file": "LinearAlgebra/Matrix/SchurComplement.lean"
+  },
+  {
+    "page": "theorem:Q776578",
+    "name": "Artin–Wedderburn theorem",
+    "subject": "16",
+    "item": "IsSimpleRing.exists_algEquiv_matrix_divisionRing",
+    "file": "RingTheory/SimpleModule/WedderburnArtin.lean"
+  },
+  {
+    "page": "theorem:Q7888360",
+    "name": "Structure theorem for finitely generated modules over a principal ideal domain",
+    "subject": "16",
+    "item": "Module.equiv_free_prod_directSum",
+    "file": "Algebra/Module/PID.lean"
+  },
+  {
+    "page": "theorem:Q791663",
+    "name": "Beatty's theorem",
+    "subject": "11",
+    "item": "Irrational.beattySeq_symmDiff_beattySeq_pos",
+    "file": "NumberTheory/Rayleigh.lean"
+  },
+  {
+    "page": "theorem:Q810431",
+    "name": "Basel problem",
+    "subject": "26",
+    "item": "hasSum_zeta_two",
+    "file": "NumberTheory/ZetaValues.lean"
+  },
+  {
+    "page": "theorem:Q842953",
+    "name": "Lebesgue's density theorem",
+    "subject": "54",
+    "item": "Besicovitch.ae_tendsto_measure_inter_div",
+    "file": "MeasureTheory/Covering/Besicovitch.lean"
+  },
+  {
+    "page": "theorem:Q848375",
+    "name": "Implicit function theorem",
+    "subject": "26",
+    "item": "ImplicitFunctionData.implicitFunction",
+    "file": "Analysis/Calculus/Implicit.lean"
+  },
+  {
+    "page": "theorem:Q853067",
+    "name": "Solutions to Pell's equation",
+    "subject": "11",
+    "item": "Pell.eq_pell",
+    "file": "NumberTheory/PellMatiyasevic.lean"
+  },
+  {
+    "page": "theorem:Q859122",
+    "name": "Cauchy–Hadamard theorem",
+    "subject": "30",
+    "item": "FormalMultilinearSeries.radius_inv_eq_limsup",
+    "file": "Analysis/Analytic/RadiusLiminf.lean"
+  },
+  {
+    "page": "theorem:Q866116",
+    "name": "Hahn–Banach theorem",
+    "subject": "46",
+    "item": "exists_extension_norm_eq",
+    "file": "Analysis/Normed/Module/HahnBanach.lean"
+  },
+  {
+    "page": "theorem:Q869647",
+    "name": "Szpilrajn extension theorem",
+    "subject": "03",
+    "item": "extend_partialOrder",
+    "file": "Order/Extension/Linear.lean"
+  },
+  {
+    "page": "theorem:Q872088",
+    "name": "Boolean prime ideal theorem",
+    "subject": "03",
+    "item": "DistribLattice.prime_ideal_of_disjoint_filter_ideal",
+    "file": "Order/PrimeSeparator.lean"
+  },
+  {
+    "page": "theorem:Q877489",
+    "name": "Apollonius's theorem",
+    "subject": "51",
+    "item": "EuclideanGeometry.dist_sq_add_dist_sq_eq_two_mul_dist_midpoint_sq_add_half_dist_sq",
+    "file": "Geometry/Euclidean/Triangle.lean"
+  },
+  {
+    "page": "theorem:Q914517",
+    "name": "Fermat's theorem on sums of two squares",
+    "subject": "11",
+    "item": "Nat.Prime.sq_add_sq",
+    "file": "NumberTheory/SumTwoSquares.lean"
+  },
+  {
+    "page": "theorem:Q931001",
+    "name": "Inverse function theorem",
+    "subject": "26",
+    "item": "HasStrictFDerivAt.to_localInverse",
+    "file": "Analysis/Calculus/InverseFunctionTheorem/FDeriv.lean"
+  },
+  {
+    "page": "theorem:Q939927",
+    "name": "Stone–Weierstrass theorem",
+    "subject": "46",
+    "item": "ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints",
+    "file": "Topology/ContinuousMap/StoneWeierstrass.lean"
+  },
+  {
+    "page": "theorem:Q944297",
+    "name": "Open mapping theorem (functional analysis)",
+    "subject": "46",
+    "item": "ContinuousLinearMap.isOpenMap",
+    "file": "Analysis/Normed/Operator/Banach.lean"
+  },
+  {
+    "page": "theorem:Q967972",
+    "name": "Open mapping theorem (complex analysis)",
+    "subject": "30",
+    "item": "AnalyticOnNhd.is_constant_or_isOpen",
+    "file": "Analysis/Complex/OpenMapping.lean"
+  },
+  {
+    "page": "theorem:Q978688",
+    "name": "Gershgorin circle theorem",
+    "subject": "15",
+    "item": "eigenvalue_mem_ball",
+    "file": "LinearAlgebra/Matrix/Gershgorin.lean"
+  },
+  {
+    "page": "theorem:Q9993851",
+    "name": "Lax–Milgram theorem",
+    "subject": "35",
+    "item": "IsCoercive.continuousLinearEquivOfBilin",
+    "file": "Analysis/InnerProductSpace/LaxMilgram.lean"
+  }
+]

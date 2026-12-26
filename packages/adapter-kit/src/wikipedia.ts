@@ -95,6 +95,9 @@ export interface ListedQuestion {
   readonly subfield: string;
   readonly tier: Tier;
   readonly value:
+    | 'proved'
+    | 'disproved'
+    | 'independent'
     | 'solved_unspecified'
     | 'open'
     | 'stated_open'

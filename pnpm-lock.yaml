@@ -764,6 +764,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/isabelle-afp:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/itis:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -842,6 +848,12 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/mathlib:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+
   packages/adapters/mathoverflow:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -862,6 +874,12 @@ importers:
       '@whatssettled/core':
         specifier: workspace:*
         version: link:../../core
+
+  packages/adapters/metamath:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
 
   packages/adapters/minerals:
     dependencies:
@@ -1348,6 +1366,15 @@ importers:
       '@whatssettled/core':
         specifier: workspace:*
         version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/vibemathed:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
       zod:
         specifier: 4.6.7
         version: 4.6.7
