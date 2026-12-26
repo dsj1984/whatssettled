@@ -41,8 +41,18 @@ const DECISIONS = {
   verified: 'benefit_verified',
   gone: 'approval_withdrawn',
   refused: 'refuted',
+  /** Turned down at first, and approved when the company asked again. */
+  second_try: 'confirmed',
+  second_try_gone: 'approval_withdrawn',
 } as const;
-const decisionSchema = z.enum(['early', 'verified', 'gone', 'refused']);
+const decisionSchema = z.enum([
+  'early',
+  'verified',
+  'gone',
+  'refused',
+  'second_try',
+  'second_try_gone',
+]);
 type Decision = z.output<typeof decisionSchema>;
 
 /** What becomes of an early approval. "Lapsed" is one that the company never used. */
@@ -60,6 +70,11 @@ const fieldsSchema = z.object({
   decided_on: z.iso.date().nullable(),
   /** The year of the approval or the refusal, which never changes. */
   year: z.string().regex(/^\d{4}$/),
+  /** The year in which a medicine that was turned down got its approval after all. */
+  approved_later: z
+    .string()
+    .regex(/^\d{4}$/)
+    .nullable(),
   group: z.enum(['cancer', 'infection', 'other']),
 });
 
@@ -70,7 +85,10 @@ const bodySchema = z.object({
   medicines: z.array(medicineSchema),
   /** The pages of medicines that were on our list as approved early. */
   once_early: z.array(z.string()),
+  /** By the page of a refusal: the later approval of a medicine with the same name. */
+  approved_later: z.record(z.string(), z.object({ date: z.iso.date(), status: z.string() })),
 });
+type Later = z.output<typeof bodySchema>['approved_later'];
 
 /** "04/12/2026", with the day first. */
 function dateIn(text: string): string | null {
@@ -128,6 +146,25 @@ function startOf(text: string, length: number): string {
   return `${text.slice(0, length + 1).replace(/[\s,;:(]+\S*$/, '')}…`;
 }
 
+const plainName = (medicine: Medicine) =>
+  medicine.name_of_medicine.toLowerCase().split(' (')[0]?.trim() ?? '';
+
+/** A refusal keeps its row in the list when the medicine is approved years later, in another row. */
+function laterApprovals(refused: readonly Medicine[], all: readonly Medicine[]): Later {
+  const later: Later = {};
+  for (const medicine of refused) {
+    const refusedOn = decidedOn(medicine, 'refused') ?? '';
+    for (const other of all) {
+      if (other.category !== 'Human' || plainName(other) !== plainName(medicine)) continue;
+      const date = dateIn(other.marketing_authorisation_date);
+      if (date !== null && date > refusedOn) {
+        later[medicine.medicine_url] = { date, status: other.medicine_status };
+      }
+    }
+  }
+  return later;
+}
+
 async function* fetchMedicines(
   http: HttpClient,
   onceEarly: readonly string[],
@@ -139,44 +176,61 @@ async function* fetchMedicines(
     .filter((medicine) => decisionOn(medicine, early) !== null)
     .toSorted((a, b) => (a.ema_product_number < b.ema_product_number ? -1 : 1));
   const urls = new Set(medicines.map(({ medicine_url }) => medicine_url));
+  const refused = medicines.filter((medicine) => decisionOn(medicine, early) === 'refused');
   yield {
     name: 'medicines.json',
     url: MEDICINES_URL,
-    body: JSON.stringify({ medicines, once_early: onceEarly.filter((url) => urls.has(url)) }),
+    body: JSON.stringify({
+      medicines,
+      once_early: onceEarly.filter((url) => urls.has(url)),
+      approved_later: laterApprovals(refused, data),
+    }),
     context: {},
   };
 }
 
+const secondTry = (status: string): Decision =>
+  GONE.includes(status) ? 'second_try_gone' : 'second_try';
+
 function parseMedicines(item: RawItem) {
-  const { medicines, once_early } = bodySchema.parse(JSON.parse(item.body));
+  const { medicines, once_early, approved_later } = bodySchema.parse(JSON.parse(item.body));
   const early = new Set(once_early);
   return medicines.flatMap((medicine) => {
-    const decision = decisionOn(medicine, early);
+    const first = decisionOn(medicine, early);
+    const later = first === 'refused' ? approved_later[medicine.medicine_url] : undefined;
     const use = htmlToText(medicine.therapeutic_indication)
       .replace(/\s+/g, ' ')
       .replaceAll('â??', '’')
       .replace(/^.{0,120}? (?:is|are) indicated for:? (?:the )?/, '')
       .trim();
     const began =
-      dateIn(medicine.marketing_authorisation_date) ?? (decision && decidedOn(medicine, decision));
-    if (!decision || !use || !began) return [];
+      dateIn(medicine.marketing_authorisation_date) ?? (first && decidedOn(medicine, first));
+    if (!first || !use || !began) return [];
     const name = medicine.name_of_medicine.trim();
     const year = began.slice(0, 4);
-    const what = decision === 'refused' ? 'turned down' : 'approved early';
+    const what = first === 'refused' ? 'turned down' : 'approved early';
+    const laterYear = later?.date.slice(0, 4);
+    const since = laterYear ? ` and approved in ${laterYear}` : '';
     return [
       {
         native_id: medicine.ema_product_number.toLowerCase().replaceAll('/', '-'),
         url: medicine.medicine_url,
-        title: `${name}, ${what} in Europe in ${year}: “${startOf(use, 80)}”`,
+        title: `${name}, ${what} in Europe in ${year}${since}: “${startOf(use, 80)}”`,
         fields: {
           name,
           use: startOf(use, 400),
           area: medicine.therapeutic_area_mesh.split(';').join(', '),
           company: medicine.marketing_authorisation_developer_applicant_holder,
-          decision,
-          status: wordOf(medicine, decision),
-          decided_on: decidedOn(medicine, decision),
+          decision: later ? secondTry(later.status) : first,
+          status: later ? `Refused in ${year}, approved in ${laterYear}` : wordOf(medicine, first),
+          // The day of the approval says nothing about the day it ended.
+          decided_on: later
+            ? secondTry(later.status) === 'second_try'
+              ? later.date
+              : null
+            : decidedOn(medicine, first),
           year,
+          approved_later: laterYear ?? null,
           group: groupOf(medicine),
         },
       },
@@ -187,7 +241,7 @@ function parseMedicines(item: RawItem) {
 /** Drugs that Europe approved before their trials were finished, or turned down. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   probe: async () => null,
   fetch: async function* ({ http, known }) {
     yield* fetchMedicines(http, known('url'));
@@ -195,14 +249,17 @@ export const adapter = defineAdapter({
   parse: parseMedicines,
 
   emit(record): FactsInput {
-    const { name, use, area, company, decision, status, decided_on, year, group } =
+    const { name, use, area, company, decision, status, decided_on, year, approved_later, group } =
       fieldsSchema.parse(record.fields);
-    const isRefused = decision === 'refused';
+    const isRefused = decision === 'refused' || approved_later !== null;
     const body = isRefused
       ? `The European Medicines Agency weighed the benefits and risks of ${name} for this use: “${use}”`
       : `Europe approved ${name} before all trials were finished, for this use: “${use}”`;
     const facts = [
       { name: isRefused ? 'Turned down' : 'Early approval', value: year },
+      ...(approved_later
+        ? [{ name: 'Approved', value: `${approved_later}, perhaps for a narrower use` }]
+        : []),
       ...(decision === 'gone'
         ? [
             { name: 'Approval ended', value: decided_on ?? 'Date not given' },
