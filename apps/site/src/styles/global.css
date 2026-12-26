@@ -1934,9 +1934,9 @@ body[data-area="all"] {
     stroke-width: 2;
   }
   p.ring-note {
-    margin: 0;
+    margin: 0.125rem 0 0;
     font-size: 0.8125rem;
-    line-height: 1.5rem;
+    line-height: 1.25rem;
     color: var(--ink-2);
   }
   .ring-note a {
