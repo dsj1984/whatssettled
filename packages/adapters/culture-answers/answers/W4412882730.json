@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4412882730",
+    "name": "Bott"
+  },
+  "list": "‘A Perplexed Crocodile’ and Other Sculptures: Some Sheikh Ibada Fakes in the Rijksmuseum van Oudheden, Leiden",
+  "url": "https://doi.org/10.1177/03075133251361160",
+  "topic": "Doubtful finds",
+  "decided": "2025",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "perplexed-crocodile": {
+      "title": "Is the crocodile sculpture from Sheikh Ibada in Leiden ancient?",
+      "verdict": "argued",
+      "word": "examples of the Sheikh Ibada fakes",
+      "quote": "argues that they should be viewed as examples of the Sheikh Ibada fakes",
+      "details": {
+        "What the paper says": "No. It has the marks of a known group of modern fakes.",
+        "Authors": "Bott"
+      }
+    }
+  }
+}

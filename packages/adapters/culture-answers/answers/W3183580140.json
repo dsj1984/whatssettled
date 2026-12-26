@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3183580140",
+    "name": "Madricardo and others"
+  },
+  "list": "New evidence of a Roman road in the Venice Lagoon (Italy) based on high resolution seafloor reconstruction",
+  "url": "https://doi.org/10.1038/s41598-021-92939-w",
+  "topic": "Roman roads",
+  "decided": "2021",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "venice-lagoon": {
+      "title": "Did a Roman road cross what is now the Venice Lagoon?",
+      "verdict": "argued",
+      "word": "new evidence of the presence of an ancient Roman road",
+      "quote": "This study provides new evidence of the presence of an ancient Roman road in correspondence to a paleobeach ridge now submerged in the Venice Lagoon (Italy).",
+      "details": {
+        "What the paper says": "Yes. Its remains lie on an old beach ridge that is now under water.",
+        "Authors": "Madricardo and others"
+      }
+    }
+  }
+}

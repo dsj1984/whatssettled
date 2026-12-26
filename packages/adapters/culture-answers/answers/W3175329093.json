@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3175329093",
+    "name": "Hansson and others"
+  },
+  "list": "The Danish royal flagship gribshunden – Dendrochronology on a late medieval carvel sunk in the Baltic Sea",
+  "url": "https://doi.org/10.1016/j.dendro.2021.125861",
+  "topic": "Lost ships",
+  "decided": "2021",
+  "subfield": "own:lost-things",
+  "answers": {
+    "gribshunden": {
+      "title": "Where was the Danish royal ship Gribshunden built?",
+      "verdict": "argued",
+      "word": "close to the mouth of the River Meuse",
+      "quote": "Most likely, the ship was constructed in a shipyard close to the mouth of the River Meuse in the southern Netherlands.",
+      "details": {
+        "What the paper says": "Most likely near the mouth of the Meuse, from oak cut in the winter of 1482.",
+        "Authors": "Hansson and others"
+      }
+    }
+  }
+}

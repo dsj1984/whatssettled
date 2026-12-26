@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4221130615",
+    "name": "Bastholm and others"
+  },
+  "list": "The mysterious mould outbreak - A comprehensive fungal colonisation in a climate-controlled museum repository challenges the environmental guidelines for heritage collections",
+  "url": "https://doi.org/10.1016/j.culher.2022.02.009",
+  "topic": "Museums",
+  "decided": "2022",
+  "subfield": "own:museums",
+  "answers": {
+    "mould-in-stores": {
+      "title": "Can mould spread in a museum store with a controlled climate?",
+      "verdict": "found",
+      "word": "throughout the repository",
+      "quote": "Although the relative humidity was measured to meet the guidelines for heritage collections with no evidence of moisture or microclimate, hyaline and white fungal colonies were distributed on heritage artefacts throughout the repository.",
+      "details": {
+        "What the paper says": "Yes. It covered objects in a Danish store where the air was as dry as the guidelines ask.",
+        "Authors": "Bastholm and others"
+      }
+    }
+  }
+}

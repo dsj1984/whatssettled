@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7128510178",
+    "name": "Pažout"
+  },
+  "list": "Using Archaeological Road Data to Evaluate Limits of Topography on Road Location: Roman Roads in the Near East as a Test Case",
+  "url": "https://doi.org/10.1007/s10816-026-09766-4",
+  "topic": "Roman roads",
+  "decided": "2026",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "near-east-terrain": {
+      "title": "Did the shape of the land alone decide where Roman roads ran in the Near East?",
+      "verdict": "argued",
+      "word": "cultural variables have a stronger influence",
+      "quote": "It is argued that these results suggest that additional anthropic, cultural variables have a stronger influence on the layout of the Roman road network",
+      "details": {
+        "What the paper says": "No. Culture and people had more to do with the routes.",
+        "Authors": "Pažout"
+      }
+    }
+  }
+}

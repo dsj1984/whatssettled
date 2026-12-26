@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2013943347",
+    "name": "Altschuler and others"
+  },
+  "list": "Linguistic evidence supports date for Homeric epics",
+  "url": "https://doi.org/10.1002/bies.201200165",
+  "topic": "Classics",
+  "decided": "2013",
+  "subfield": "1205",
+  "answers": {
+    "date-of-homer": {
+      "title": "When were the epics of Homer composed?",
+      "verdict": "argued",
+      "word": "approximately 710-760 BCE",
+      "quote": "estimate a date of approximately 710-760 BCE for these great works",
+      "details": {
+        "What the paper says": "About 710 to 760 BC, by how fast words change.",
+        "Authors": "Altschuler and others"
+      }
+    }
+  }
+}

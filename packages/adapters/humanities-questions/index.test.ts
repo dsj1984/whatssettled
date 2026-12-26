@@ -61,6 +61,8 @@ it.each([
   ['1402', 'accounting'],
   ['3303', 'development'],
   ['3305', 'geography'],
+  ['own:museums', 'museums'],
+  ['own:periods', 'periods and dates'],
 ])('has questions of subfield %s, %s', (code) => {
   expect(records.filter(({ fields }) => fields.subfield === code).length).toBeGreaterThan(4);
 });

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4226080862",
+    "name": "LAURIN and HUMAR"
+  },
+  "list": "Phylogenetic signal in characters from Aristotle’s History of Animals",
+  "url": "https://doi.org/10.5852/cr-palevol2022v21a1",
+  "topic": "Classics",
+  "decided": "2022",
+  "subfield": "1205",
+  "answers": {
+    "aristotle-animals": {
+      "title": "Did Aristotle set out to classify the animals?",
+      "verdict": "argued",
+      "word": "probably among his secondary interests",
+      "quote": "even though taxonomy was obviously not Aristotle’s chief interest in Historia animalium, it was probably among his secondary interests",
+      "details": {
+        "What the paper says": "Not as his main aim, but probably as a second one.",
+        "Authors": "LAURIN and HUMAR"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4220701137",
+    "name": "Zucconi and others"
+  },
+  "list": "Fungi Affecting Wall Paintings of Historical Value: A Worldwide Meta-Analysis of Their Detected Diversity",
+  "url": "https://doi.org/10.3390/app12062988",
+  "topic": "Conservation",
+  "decided": "2022",
+  "subfield": "own:heritage",
+  "answers": {
+    "mural-fungi": {
+      "title": "Does the climate of a room decide which fungi grow on its wall paintings?",
+      "verdict": "not_found",
+      "word": "not strictly linked to environmental categories",
+      "quote": "Statistical analyses revealed that fungal communities were not strictly linked to environmental categories with different ventilation, temperature, and humidity.",
+      "details": {
+        "What the paper says": "Not strictly, across studies from all over the world.",
+        "Authors": "Zucconi and others"
+      }
+    }
+  }
+}

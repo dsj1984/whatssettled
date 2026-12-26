@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4400281290",
+    "name": "Heywood and others"
+  },
+  "list": "The Hollywood gender gap: the role of action films",
+  "url": "https://doi.org/10.1007/s10824-024-09514-0",
+  "topic": "Film",
+  "decided": "2024",
+  "subfield": "own:film",
+  "answers": {
+    "star-pay-gap": {
+      "title": "Is the pay gap between male and female film stars largest in action films?",
+      "verdict": "argued",
+      "word": "million-dollar gap among action movies",
+      "quote": "Our movie fixed effects estimate a much larger-million-dollar gap among action movies",
+      "details": {
+        "What the paper says": "Yes. In other genres the gap was small.",
+        "Authors": "Heywood and others"
+      }
+    }
+  }
+}

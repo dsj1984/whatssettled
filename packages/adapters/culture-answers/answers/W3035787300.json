@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3035787300",
+    "name": "Grządziel"
+  },
+  "list": "Using Remote Sensing Data to Identify Large Bottom Objects: The Case of World War II Shipwreck of General von Steuben",
+  "url": "https://doi.org/10.3390/geosciences10060240",
+  "topic": "Lost ships",
+  "decided": "2020",
+  "subfield": "own:lost-things",
+  "answers": {
+    "general-von-steuben": {
+      "title": "Has the wreck of the liner General von Steuben been identified?",
+      "verdict": "settled",
+      "word": "the identification of a new Baltic Sea wreck as the General von Steuben",
+      "quote": "The proposed approach led to the identification of a new Baltic Sea wreck as the General von Steuben, which was torpedoed in 1945 by soviet submarine.",
+      "details": {
+        "What the paper says": "Yes, from sonar images. A Soviet submarine sank the ship in the Baltic Sea in 1945.",
+        "Authors": "Grządziel"
+      }
+    }
+  }
+}

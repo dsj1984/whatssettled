@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2969223720",
+    "name": "Tzavellos and others"
+  },
+  "list": "Effectiveness of Nanolime as a Stone Consolidant: A 4-Year Study of Six Common UK Limestones",
+  "url": "https://doi.org/10.3390/ma12172673",
+  "topic": "Conservation",
+  "decided": "2019",
+  "subfield": "own:heritage",
+  "answers": {
+    "nanolime": {
+      "title": "Does nanolime strengthen every common English building limestone?",
+      "verdict": "mixed",
+      "word": "reduced after 4 years",
+      "quote": "results for other stones such as Portland and magnesian limestone showed that the initial beneficial effect of the treatment is reduced after 4 years",
+      "details": {
+        "What the paper says": "Some, such as Clunch and Bath stone. On others the gain faded within four years, and on Ham stone there was none.",
+        "Authors": "Tzavellos and others"
+      }
+    }
+  }
+}

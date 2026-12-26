@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2771795184",
+    "name": "Forst and Brown"
+  },
+  "list": "A Case Study: Was Private William Braine of the 1845 Franklin Expedition a Victim of Tuberculosis? + Supplementary Appendix 1 (See Article Tools)",
+  "url": "https://doi.org/10.14430/arctic4683",
+  "topic": "Historical events",
+  "decided": "2017",
+  "subfield": "own:historical-events",
+  "answers": {
+    "william-braine": {
+      "title": "Did tuberculosis kill William Braine of the Franklin expedition?",
+      "verdict": "argued",
+      "word": "unlikely that tuberculosis contributed directly to his death",
+      "quote": "The results show that it is unlikely that tuberculosis contributed directly to his death.",
+      "details": {
+        "What the paper says": "Probably not.",
+        "Authors": "Forst and Brown"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2116018449",
+    "name": "Harbeck and others"
+  },
+  "list": "Yersinia pestis DNA from Skeletal Remains from the 6th Century AD Reveals Insights into Justinianic Plague",
+  "url": "https://doi.org/10.1371/journal.ppat.1003349",
+  "topic": "Historical events",
+  "decided": "2013",
+  "subfield": "own:historical-events",
+  "answers": {
+    "justinianic-plague-cause": {
+      "title": "Did the plague bacterium cause the Plague of Justinian?",
+      "verdict": "settled",
+      "word": "confirm that Y. pestis was responsible",
+      "quote": "Our findings confirm that Y. pestis was responsible for the Justinianic Plague, which should end the controversy regarding the etiology of this pandemic.",
+      "details": {
+        "What the paper says": "Yes. Its DNA is in skeletons of the time from a cemetery in Bavaria.",
+        "Authors": "Harbeck and others"
+      }
+    }
+  }
+}

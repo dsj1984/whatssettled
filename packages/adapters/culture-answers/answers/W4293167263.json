@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4293167263",
+    "name": "Hansson"
+  },
+  "list": "Finding Scepter: assessing European influences in early Swedish shipbuilding and evaluating new excavation techniques",
+  "url": "https://doi.org/10.4000/archaeonautica.864",
+  "topic": "Lost ships",
+  "decided": "2021",
+  "subfield": "own:lost-things",
+  "answers": {
+    "scepter": {
+      "title": "Which ship lay under the old shipyard at Skeppsholmen in Stockholm?",
+      "verdict": "settled",
+      "word": "the first flagship of King Gustav II Adolf",
+      "quote": "With these results we could see that this ship was indeed the first flagship of King Gustav II Adolf.",
+      "details": {
+        "What the paper says": "Scepter, the first flagship of King Gustav II Adolf.",
+        "Authors": "Hansson"
+      }
+    }
+  }
+}

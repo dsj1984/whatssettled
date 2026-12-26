@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4309796544",
+    "name": "Pearson and others"
+  },
+  "list": "Authenticating coins of the ‘Roman emperor’ Sponsian",
+  "url": "https://doi.org/10.1371/journal.pone.0274285",
+  "topic": "Doubtful finds",
+  "decided": "2022",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "sponsian": {
+      "title": "Was there a Roman emperor called Sponsian?",
+      "verdict": "argued",
+      "word": "most likely an army commander",
+      "quote": "we suggest he was most likely an army commander in the isolated Roman Province of Dacia during the military crisis of the 260s CE",
+      "details": {
+        "What the paper says": "Most likely, as an army commander in Dacia. The coins that name him show wear and soil from long ago.",
+        "Authors": "Pearson and others"
+      }
+    }
+  }
+}

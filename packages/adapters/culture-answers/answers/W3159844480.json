@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3159844480",
+    "name": "Colleter and others"
+  },
+  "list": "The last battle of Anne of Brittany: Solving mass grave through an interdisciplinary approach (paleopathology, biological anthropology, history, multiple isotopes and radiocarbon dating)",
+  "url": "https://doi.org/10.1371/journal.pone.0248086",
+  "topic": "Historical events",
+  "decided": "2021",
+  "subfield": "own:historical-events",
+  "answers": {
+    "rennes-graves": {
+      "title": "Are the soldiers in the mass graves of Rennes from the siege of 1491?",
+      "verdict": "argued",
+      "word": "likely belong to soldiers from the two enemy armies",
+      "quote": "The skeletons likely belong to soldiers from the two enemy armies who fought during a major event of Breton history: the siege of Rennes in 1491",
+      "details": {
+        "What the paper says": "Probably. They seem to come from both armies.",
+        "Authors": "Colleter and others"
+      }
+    }
+  }
+}

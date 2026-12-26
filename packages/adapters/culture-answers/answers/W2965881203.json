@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2965881203",
+    "name": "Bosch-Roig and others"
+  },
+  "list": "Granite Pavement Nitrate Desalination: Traditional Methods vs. Biocleaning Methods",
+  "url": "https://doi.org/10.3390/su11154227",
+  "topic": "Conservation",
+  "decided": "2019",
+  "subfield": "own:heritage",
+  "answers": {
+    "nitrate-bacteria": {
+      "title": "Do bacteria clean salt from historic granite better than older methods?",
+      "verdict": "found",
+      "word": "bio-desalination was the more effective method tested",
+      "quote": "The findings showed that both techniques succeeded in reducing salt content, but bio-desalination was the more effective method tested.",
+      "details": {
+        "What the paper says": "Yes, on the granite floor of a chapel in Santiago de Compostela. Both ways removed salt.",
+        "Authors": "Bosch-Roig and others"
+      }
+    }
+  }
+}

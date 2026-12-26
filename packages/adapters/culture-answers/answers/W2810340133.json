@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2810340133",
+    "name": "Coombes and others"
+  },
+  "list": "Thermal blanketing by ivy (Hedera helix L.) can protect building stone from damaging frosts",
+  "url": "https://doi.org/10.1038/s41598-018-28276-2",
+  "topic": "Conservation",
+  "decided": "2018",
+  "subfield": "own:heritage",
+  "answers": {
+    "ivy-frost": {
+      "title": "Can ivy protect the stone of old buildings from frost?",
+      "verdict": "found",
+      "word": "reduced on average by 26%",
+      "quote": "Over two successive winters (2012/13 and 2013/14) the frequency of freezing events under ivy was reduced on average by 26%, their duration by 34% and their severity by 32%.",
+      "details": {
+        "What the paper says": "Yes. In tests, stone behind ivy froze less often, for less time and less hard. Ivy can still harm walls that it grows into.",
+        "Authors": "Coombes and others"
+      }
+    }
+  }
+}
