@@ -1,5 +1,7 @@
 # Cloudflare counts every rule from the first one with a * on as dynamic, and drops those after
 # the 100th. So the plain rules come first. A test holds the file to this.
+# How much is settled moved to its name in the menu on 2026-12-26.
+/settled /progress 301
 # Lists that moved when a part of a field became one of its own, or got a clearer name.
 /browse/field/computer-science/artificial-intelligence /browse/field/artificial-intelligence 301
 /browse/field/computer-science/computational-theory-and-mathematics /browse/field/computer-science/games 301

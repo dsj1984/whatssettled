@@ -138,11 +138,10 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that
   collections count in small groups. `RingNote` links to the explanation, once on
-  each page. The solid part is
+  field pages and on Progress. The solid part is
   settled, the striped part was settled recently, and the color is the area.
-- Every ring has its own key beside it (`RingParts`), and `whatARingIs` stands before
-  the first one of a page. The home page leaves that
-  sentence out, to stay calm. The key has the same three lines everywhere.
+- Every ring has its own key beside it (`RingParts`), with the same three lines
+  everywhere. The home page has no words about how we count, to stay calm.
 - Always show the empty ones. What is missing is information.
 - Headlines come from `packages/core`. Do not write one by hand.
 

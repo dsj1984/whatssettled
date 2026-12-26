@@ -30,7 +30,7 @@ export const PAGES = {
   status: '/browse/status/disputed',
   family: '/browse/group/disputed',
   disagreements: '/browse/with/a-disagreement',
-  settled: '/settled',
+  progress: '/progress',
   rings: '/browse/field/physics',
   ai: '/ai',
   evidence: '/evidence',

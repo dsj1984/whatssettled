@@ -17,10 +17,6 @@ import { statusOfRule } from './status-kinds.ts';
 /** Settled earlier, recently settled, or not settled. */
 type Part = 'done' | 'fresh' | 'rest';
 
-/** Said once above the rings of all fields. The words beside each ring do the rest. */
-export const whatARingIs = (period: string) =>
-  `Each ring counts every problem we have in a field. Recently means ${period}. Our lists vary, so do not rank fields by it.`;
-
 /** How many of the problems on this site have a clear answer, in an area or a field. */
 export interface SettledShare {
   /**
