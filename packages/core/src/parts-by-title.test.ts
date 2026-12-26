@@ -28,8 +28,6 @@ it('leaves a title that says no more than the field', () => {
 });
 
 it('tells crime from the courts', () => {
-  expect(partOf('3308', 'Do body cameras make police use less force?')).toBe(
-    'law-and-politics/crime',
-  );
+  expect(partOf('3308', 'Do body cameras make police use less force?')).toBe('criminology/crime');
   expect(partOf('3308', 'How can family courts listen to children?')).toBe('law-and-politics/law');
 });
