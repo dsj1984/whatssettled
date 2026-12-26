@@ -14,21 +14,15 @@ const { period, areas, tooFew } = allShares(siteIndex());
   title="How much is settled? | What’s Settled"
   description="The share of the problems on this site with a clear answer, for each field."
 >
-  <div class="band">
+  <div class="band full">
     <h1>How much is settled?</h1>
-    <p class="ask">The share of our problems with a clear answer, field by field.</p>
-    <DateLine asOf={siteIndex().asOf} />
+    <p class="ask">{whatARingIs(period)}</p>
+    <div class="band-links">
+      <p><RingNote /></p>
+      <p><a href="/ai">Is AI speeding up answers?</a></p>
+      <DateLine asOf={siteIndex().asOf} />
+    </div>
   </div>
-  <section class="prose">
-    <p>{whatARingIs(period)}</p>
-    <p class="dim">
-      The share is of the problems we have, and not of everything a field studies. It also
-      depends on which lists we read, so do not rank fields by it. Entries of large
-      collections, such as planets, count in small groups.
-      <RingNote />
-    </p>
-    <p><a href="/ai">Is AI speeding up answers?</a></p>
-  </section>
   {
     areas.map(({ slug, name, shares }) => (
       <div data-area={slug}>

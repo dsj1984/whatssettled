@@ -30,35 +30,33 @@ const months = [...Map.groupBy(answers, ({ on }) => (on ? monthName(on) : 'No da
   title="Is AI speeding up answers? | What’s Settled"
   description="Questions that AI helped answer, month by month, and who checked each answer."
 >
-  <div class="band">
+  <div class="band full">
     <h1>Is AI speeding up answers?</h1>
     <p class="ask">
       {answers.length > 0
-        ? `In mathematics, AI has helped answer ${count(answers.length)} questions since ${since}. Someone other than the authors has checked each answer.`
+        ? `In mathematics, AI has helped answer ${count(answers.length)} questions since ${since}, each checked by someone other than its authors. Whether answers come faster overall is not known, as no record shows what people would have found without it.`
         : 'No checked answer that AI helped find is on record yet.'}
     </p>
-    <DateLine asOf={index.asOf} />
+    <div class="band-links">
+      <p>Mathematics only, from <a href="https://vibemathed.com/">VibeMathed</a>. We found no such record for other fields.</p>
+      <DateLine asOf={index.asOf} />
+    </div>
   </div>
   {answers.length > 0 && (
     <>
-      <section class="prose">
-        <p>
-          Nobody can say yet whether answers come faster overall. No record shows which of these
-          questions people would have answered without AI, or how soon.
-        </p>
-        <p class="dim">
-          This covers mathematics only, because we read no source that keeps such a record for another
-          field. The answers come from <a href="https://vibemathed.com/">VibeMathed</a>.
-          {ai.contested > 0 && ` We leave out ${count(ai.contested)} more that it counts as answered, because our other sources do not agree or our page asks a wider question.`}
-        </p>
-      </section>
       <Section title="Checked answers, month by month" id="months">
         <p class="dim">
           By the month the answer came out. The latest months will still grow, because a check can take
           months.
-          {ai.withoutMonth > 0 && ` ${count(ai.withoutMonth)} ${plural(ai.withoutMonth, 'answer has', 'answers have')} no month on record and are not shown.`}
+          {ai.withoutMonth > 0 && ` Not shown: ${count(ai.withoutMonth)} with only a year on record.`}
         </p>
         <MonthBars months={ai.byMonth} label="Checked answers" />
+        {ai.contested > 0 && (
+          <p class="fine dim">
+            We leave out {count(ai.contested)} more that VibeMathed counts as answered, because another source
+            does not agree or our page asks a wider question.
+          </p>
+        )}
         {ai.unchecked > 0 && (
           <>
             <h3 class="mt-6 mb-2">Claimed, but not checked by anyone else</h3>
