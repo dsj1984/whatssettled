@@ -97,9 +97,10 @@ export const adapter = defineAdapter({
     const { cure, mondo, names, in_text, verdict } = fields;
     const name = record.title ?? in_text;
     const value = readStatus(VERDICTS, verdict);
-    const own = record.url.includes('medlineplus.gov')
-      ? manifest.name
-      : 'US Centers for Disease Control and Prevention';
+    const own =
+      new URL(record.url).hostname === 'medlineplus.gov'
+        ? manifest.name
+        : 'US Centers for Disease Control and Prevention';
     const from = (said: Said | null) => ({
       ...(said?.quote ? { quote: said.quote } : {}),
       source: said?.source ?? own,
