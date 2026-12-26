@@ -67,6 +67,12 @@ describe('search', () => {
     expect((await find('birch and swin'))[0]).toBe('P7');
   });
 
+  it('finds a merged problem by its old number and title, and shows the one that stayed', async () => {
+    for (const q of ['P904', 'p904', 'Example: a duplicate of the problem above']) {
+      expect(await find(q)).toEqual(['P903']);
+    }
+  });
+
   it('finds a problem by who claimed or checked it', async () => {
     expect(await find('sutherland')).toContain('P7');
   });

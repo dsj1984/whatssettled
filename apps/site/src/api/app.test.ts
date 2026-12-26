@@ -1,9 +1,10 @@
 import type { Entry } from '@whatssettled/pipeline';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { z } from 'zod';
+import { ALL_HEADLINES } from '../lib/headline-rules.ts';
 import { states } from '../lib/testing.ts';
 import { createWorker } from '../worker/worker.ts';
-import { ADVICE } from './advice.ts';
+import { ADVICE, HEADLINE_RULES } from './advice.ts';
 import { buildApiFiles } from './build.ts';
 import { checkRow } from './check.ts';
 import * as contract from './contract.ts';
@@ -227,6 +228,16 @@ describe('status', () => {
   it('follows a merge, and says so', async () => {
     const { match } = await statusOf('P904');
     expect(match).toMatchObject({ problem: 'P903', redirected_from: 'P904' });
+  });
+
+  it('answers about every problem and statement, whatever its headline rule', async () => {
+    const { statements, problems } = index.data;
+    for (const { id } of [...problems, ...statements].filter((row) => row.lifecycle === 'active')) {
+      expect((await statusOf(id)).advice, id).not.toBe('');
+    }
+    const rules = new Set(index.data.statement_status.map((row) => row.headline_rule));
+    expect(HEADLINE_RULES.filter((rule) => !rules.has(rule))).toEqual([]);
+    expect(new Set(HEADLINE_RULES)).toEqual(new Set(ALL_HEADLINES.map(({ rule }) => rule)));
   });
 
   it('gives the source its own word for an entry that is not matched', async () => {

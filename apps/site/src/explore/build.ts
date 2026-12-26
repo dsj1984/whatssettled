@@ -40,13 +40,17 @@ export interface CatalogEntry {
 const LARGE_WORD_FILE = 200_000;
 const NAMES_PER_FILE = 2000;
 const DAY_MS = 86_400_000;
+/** Of the problem, or of one that was merged into it. */
+const OUR_ID = /^P[1-9]\d*$/;
 
 function buildWords(entries: readonly CatalogEntry[]): Map<string, [number[], number[]]> {
   const words = new Map<string, [number[], number[]]>();
   entries.forEach(({ row, names, text }, n) => {
     const title = new Set(wordsOf(row.title));
     // An ID is found as a whole name. As a word it would add one entry for each problem.
-    const others = new Set(wordsOf([...names.filter((name) => name !== row.id), text].join(' ')));
+    const others = new Set(
+      wordsOf([...names.filter((name) => !OUR_ID.test(name)), text].join(' ')),
+    );
     const add = (word: string, place: 0 | 1) => {
       const found = words.get(word) ?? [[], []];
       found[place].push(n);
