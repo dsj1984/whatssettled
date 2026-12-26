@@ -4,7 +4,6 @@ import {
   WITH_GROUPS,
   type WithSlug,
 } from '../lib/status-groups.ts';
-import { SERIES, type SeriesSlug } from './series.ts';
 
 /** Problems on one page of a list. */
 export const PAGE_SIZE = 50;
@@ -31,8 +30,8 @@ export interface ExploreState {
   with: readonly WithSlug[];
   /** A part of a ring, such as "recent", or "recent.math" for an area. See `RING_PARTS`. */
   ring: string | null;
-  /** One of SERIES. */
-  kind: SeriesSlug | null;
+  /** A slug of SERIES. Only the catalog knows them, which keeps their names out of every list page. */
+  kind: string | null;
   sort: Sort;
   page: number;
 }
@@ -113,7 +112,7 @@ export function parseState(url: URL, fields: ReadonlySet<string>): ExploreState 
     status,
     with: WITH_GROUPS.map((g) => g.slug).filter((slug) => having.includes(slug)),
     ring: query.get('ring'),
-    kind: SERIES.find((s) => s.slug === query.get('kind'))?.slug ?? null,
+    kind: query.get('kind'),
     sort: SORTS.find((s) => s.slug === query.get('sort'))?.slug ?? 'suggested',
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
   };
