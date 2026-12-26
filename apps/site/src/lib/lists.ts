@@ -4,7 +4,6 @@ import {
   type Problem,
   problemPath,
   type Statement,
-  statementPath,
 } from '@whatssettled/core';
 import type { CatalogEntry } from '../explore/build.ts';
 import { isFoldable } from '../explore/series.ts';
@@ -306,6 +305,7 @@ export interface ChangeItem {
   date: string;
   iso: string;
   title: string;
+  /** The top of the problem's page, also when the change is about one part of it. */
   path: string;
   text: string;
   url: string;
@@ -343,7 +343,7 @@ function changeItem(index: SiteIndex, change: Change): ChangeItem {
     date: formatDate(change.at),
     iso: change.at,
     title: withPart(problem.title, several ? statement.label : null),
-    path: statementPath(problem, statement.id),
+    path: problemPath(problem),
     text: whatHappened(index, change),
     url: change.source_url,
     state: changeState(index, statement),
