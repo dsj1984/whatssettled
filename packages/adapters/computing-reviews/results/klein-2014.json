@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0115253",
+  "published": "2014-12-26",
+  "title": "Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot",
+  "authors": "Klein et al. (2014)",
+  "results": {
+    "rot": {
+      "title": "Do the web links in scientific papers stop working?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "confirmed",
+      "word": "one out of five STM articles",
+      "finding": "We find one out of five STM articles suffering from reference rot, meaning it is impossible to revisit the web context that surrounds them some time after their publication."
+    }
+  }
+}

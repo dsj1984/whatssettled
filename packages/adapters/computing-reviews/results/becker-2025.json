@@ -1,0 +1,16 @@
+{
+  "doi": "10.48550/arxiv.2507.09089",
+  "published": "2025-07-12",
+  "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+  "authors": "Becker et al. (2025)",
+  "results": {
+    "speed": {
+      "title": "Did AI tools of early 2025 make experienced programmers faster?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "increases completion time by 19%",
+      "finding": "Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down."
+    }
+  }
+}

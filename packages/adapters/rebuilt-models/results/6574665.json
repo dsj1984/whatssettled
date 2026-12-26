@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574665",
+  "published": "2022-05-23",
+  "title": "[Re] Strategic classification made practical: reproduction",
+  "authors": "Kolkman et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can a program stay accurate when people change their data to please it?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "reproduce the original results",
+      "finding": "We were able to reproduce the original results and examine the performance of the proposed model in an environment where strategic and non-strategic users both present."
+    }
+  }
+}

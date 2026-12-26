@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574637",
+  "published": "2022-05-23",
+  "title": "[Re] Data-Driven Methods for Balancing Fairness and Efficiency in Ride-Pooling",
+  "authors": "Boer et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can ride-sharing be made fairer to drivers by sharing income?",
+      "topic": "Fairness of computers",
+      "result": "confirmed",
+      "word": "able to reduce wage inequality",
+      "finding": "Also, income redistribution is able to reduce wage inequality, albeit to a lesser degree."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.5234931",
+  "published": "2021-08-23",
+  "title": "[Re] Three-dimensional wake topology and propulsive performance of low-aspect-ratio pitching-rolling plates",
+  "authors": "Mesnard and Barba (2021)",
+  "results": {
+    "result": {
+      "title": "Does a rebuilt simulation of a flapping wing show the same swirls in its wake?",
+      "topic": "Nature",
+      "result": "confirmed",
+      "word": "declare the replication successful",
+      "finding": "We declare the replication successful, and make fully available all the digital artifacts and workflow definitions, including software build recipes and container images, as well as secondary data and post-processing code."
+    }
+  }
+}

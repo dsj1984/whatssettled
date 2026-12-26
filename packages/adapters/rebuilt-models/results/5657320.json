@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.5657320",
+  "published": "2021-09-11",
+  "title": "[Re] Context-Dependent Encoding of Fear and Extinction Memories in a Large-Scale Network Model of the Basal Amygdala",
+  "authors": "Carvalho et al. (2021)",
+  "results": {
+    "result": {
+      "title": "Does a rebuilt model of the brain’s fear center learn and forget fear the same way?",
+      "topic": "Models of the brain",
+      "result": "confirmed",
+      "word": "reproduce the original results qualitatively",
+      "finding": "In this replication, we implemented the models using Python (for the mean-field model) and Brian 2 (for the spiking neuron model), and we were able to reproduce the original results qualitatively."
+    }
+  }
+}

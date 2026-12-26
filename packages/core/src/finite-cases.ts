@@ -5,8 +5,11 @@
 const FINITE_SOURCES: ReadonlySet<string> = new Set([
   'miplib',
   'minlplib',
+  'psplib',
+  'qaplib',
   'salesman-tours',
   'scheduling-benchmarks',
+  'steinlib',
 ]);
 
 /** Takes the ID of the source record version that a statement came from. */

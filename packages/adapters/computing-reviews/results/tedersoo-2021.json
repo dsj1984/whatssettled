@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41597-021-00981-0",
+  "published": "2021-07-27",
+  "title": "Data sharing practices and data availability upon request differ across scientific disciplines",
+  "authors": "Tedersoo et al. (2021)",
+  "results": {
+    "request": {
+      "title": "Does it work to promise data “upon request”?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "are inefficient",
+      "finding": "We observed that statements of data availability upon (reasonable) request are inefficient and should not be allowed by journals."
+    }
+  }
+}

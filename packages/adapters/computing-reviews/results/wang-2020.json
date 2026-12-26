@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3324884.3416585",
+  "published": "2020-12-21",
+  "title": "Assessing and restoring reproducibility of Jupyter notebooks",
+  "authors": "Wang et al. (2020)",
+  "results": {
+    "order": {
+      "title": "Can published computer notebooks simply be run again?",
+      "topic": "Computing in science",
+      "subfield": "own:computational-science",
+      "result": "not_replicated",
+      "word": "73% of them would not be reproducible",
+      "finding": "In a sample of 936 published notebooks that would be executable in principle, we found that 73% of them would not be reproducible with straightforward approaches, requiring humans to infer (and often guess) the order in which the authors created the cells."
+    }
+  }
+}

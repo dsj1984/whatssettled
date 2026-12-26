@@ -1,0 +1,16 @@
+{
+  "doi": "10.1145/3808165",
+  "published": "2026-06-30",
+  "title": "The Effect of Complexity and Provenance on Code Review Decisions: Evidence from a Controlled Experiment",
+  "authors": "Singh et al. (2026)",
+  "results": {
+    "provenance": {
+      "title": "Do reviewers judge a change differently when they know that AI wrote it?",
+      "topic": "Writing software",
+      "subfield": "own:software-studies",
+      "result": "not_replicated",
+      "word": "no statistically supported effect",
+      "finding": "In contrast, provenance labels had no statistically supported effect on review outcomes."
+    }
+  }
+}

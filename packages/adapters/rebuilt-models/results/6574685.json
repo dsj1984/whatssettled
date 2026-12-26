@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574685",
+  "published": "2022-05-23",
+  "title": "[Re] Replicating and Improving GAN2Shape Through Novel Shape Priors and Training Steps",
+  "authors": "Galatolo and Nilsson (2022)",
+  "results": {
+    "result": {
+      "title": "Can the 3D shape of an object be read from one image, using an image generator?",
+      "topic": "Artificial intelligence",
+      "result": "mixed",
+      "word": "varying degrees of success",
+      "finding": "We replicate the results of Pan et al. on a subset of the LSUN Cat, LSUN Car and CelebA datasets and observe varying degrees of success."
+    }
+  }
+}

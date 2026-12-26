@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/su15064730",
+  "published": "2023-03-07",
+  "title": "A Meta-Analysis of Green Supply Chain Management Practices and Firm Performance",
+  "authors": "Holling and Backhaus (2023)",
+  "results": {
+    "green": {
+      "title": "Do green supply chains go with higher profits and sales?",
+      "topic": "Managing supply chains",
+      "subfield": "1803",
+      "result": "confirmed",
+      "word": "significant mean positive relationship",
+      "finding": "Based on 408 correlation coefficients (N = 30,568) from 134 studies, we find a significant mean positive relationship between GSCM practices and firm performance in general (r = 0.442), and in particular, for market-based, managerial, and accounting-based performance.",
+      "studies": 134
+    }
+  }
+}

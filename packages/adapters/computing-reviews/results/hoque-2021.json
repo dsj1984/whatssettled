@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.tra.2021.03.015",
+  "published": "2021-04-01",
+  "title": "Estimating the uncertainty of traffic forecasts from their historical accuracy",
+  "authors": "Hoque et al. (2021)",
+  "results": {
+    "traffic": {
+      "title": "Do as many cars use new roads as was forecast?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "mixed",
+      "word": "6% lower than forecast",
+      "finding": "Our results show that the median post-opening traffic is 6% lower than forecast."
+    }
+  }
+}

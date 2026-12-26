@@ -1,0 +1,52 @@
+const CHIPS = 'layouts of a computer chip';
+const RANDOM = 'random networks';
+const HARD = 'random networks that cannot be simplified';
+const WIRES = 'wire routing problems from industry';
+const points = (count: string) => `sets of ${count} random points`;
+
+/** What the networks of each set are, in our words. */
+export const SETS: Readonly<Record<string, string>> = {
+  '1R': 'flat grids for a building',
+  '2R': 'three-dimensional grids for a building',
+  ALUE: CHIPS,
+  ALUT: CHIPS,
+  B: RANDOM,
+  C: RANDOM,
+  D: RANDOM,
+  DIW: CHIPS,
+  DMXA: CHIPS,
+  E: RANDOM,
+  ES10FST: points('10'),
+  ES20FST: points('20'),
+  ES30FST: points('30'),
+  ES40FST: points('40'),
+  ES50FST: points('50'),
+  ES60FST: points('60'),
+  ES70FST: points('70'),
+  ES80FST: points('80'),
+  ES90FST: points('90'),
+  ES100FST: points('100'),
+  ES250FST: points('250'),
+  ES500FST: points('500'),
+  ES1000FST: points('1,000'),
+  ES10000FST: points('10,000'),
+  GAP: CHIPS,
+  GENE: 'networks from genetics',
+  I080: HARD,
+  I160: HARD,
+  I320: HARD,
+  I640: HARD,
+  LIN: 'layouts of rectangular blocks',
+  MC: RANDOM,
+  MSM: CHIPS,
+  P4E: 'networks that link every pair of points',
+  P4Z: 'networks that link every pair of points',
+  P6E: 'networks with few links',
+  PUC: 'networks built to be hard',
+  SP: 'networks built by hand',
+  TAQ: CHIPS,
+  TSPFST: 'point sets of the traveling salesman problem',
+  WRP3: WIRES,
+  WRP4: WIRES,
+  X: 'maps of sights and cities',
+};

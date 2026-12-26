@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.7800679",
+  "published": "2023-03-31",
+  "title": "[Re] Object Detection Meets Knowledge Graphs",
+  "authors": "Lemmens et al. (2023)",
+  "results": {
+    "result": {
+      "title": "Does common knowledge help a program find objects in photos?",
+      "topic": "Artificial intelligence",
+      "result": "not_replicated",
+      "word": "can not be confirmed",
+      "finding": "The claim of the authors of [the paper] can not be confirmed for both described approaches."
+    }
+  }
+}

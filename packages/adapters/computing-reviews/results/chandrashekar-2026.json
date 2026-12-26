@@ -1,0 +1,17 @@
+{
+  "doi": "10.1098/rsos.250377",
+  "published": "2026-01-21",
+  "title": "Using prediction markets and forecasting surveys to predict 28 replication outcomes of classic articles in social psychology and judgement and decision making",
+  "authors": "Chandrashekar et al. (2026)",
+  "results": {
+    "replication-28": {
+      "title": "Do betting prices tell which classic findings of psychology will hold up?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "candidate",
+      "word": "only suggestive evidence",
+      "finding": "We concluded only suggestive evidence for associations of replication outcomes with prediction market prices (r = 0.43, 95% CI [0.07, 0.69]) and average survey beliefs (r = 0.26, 95% CI [–0.12, 0.58]).",
+      "studies": 28
+    }
+  }
+}

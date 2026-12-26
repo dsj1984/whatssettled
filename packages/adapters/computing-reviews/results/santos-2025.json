@@ -1,0 +1,16 @@
+{
+  "doi": "10.7717/peerj-cs.3001",
+  "published": "2025-07-24",
+  "title": "Deep learning in time series forecasting with transformer models and RNNs",
+  "authors": "Santos et al. (2025)",
+  "results": {
+    "weather-transformers": {
+      "title": "Do transformer models forecast weather series well over long periods?",
+      "topic": "Forecasting",
+      "subfield": "own:forecasting",
+      "result": "confirmed",
+      "word": "stood out for their accuracy",
+      "finding": "Transformer-based models such as Informer, iTransformer, Former, and patch time series transformer (PatchTST) stood out for their accuracy in capturing long-term patterns, with Informer showing the best performance."
+    }
+  }
+}

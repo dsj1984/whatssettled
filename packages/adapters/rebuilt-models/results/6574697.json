@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574697",
+  "published": "2022-05-23",
+  "title": "[Re] Reproducibility Report: Contrastive Learning of Socially-aware Motion Representations",
+  "authors": "Sen et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Does learning from near-collisions help robots foresee where people walk?",
+      "topic": "Artificial intelligence",
+      "result": "confirmed",
+      "word": "reproduce majority of the results",
+      "finding": "We were able to reproduce majority of the results claimed in the paper except the SocialLSTM and Directional-LSTM models due to lack of time, and got a maximum of 2% deviation from that of the original paper."
+    }
+  }
+}

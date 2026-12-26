@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574693",
+  "published": "2022-05-23",
+  "title": "[Re] Differentiable Spatial Planning using Transformers",
+  "authors": "Ranjan et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Does a transformer plan routes better than older learned planners?",
+      "topic": "Artificial intelligence",
+      "result": "not_replicated",
+      "word": "fails to support the paper",
+      "finding": "We reproduced the accuracy for the SPT planner module to within 14.7% of reported value, which, while outperforming the baselines in select cases, fails to support the paper’s conclusion that it outperforms the baselines."
+    }
+  }
+}

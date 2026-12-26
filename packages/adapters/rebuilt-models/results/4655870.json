@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.4655870",
+  "published": "2021-04-01",
+  "title": "[Re] A Neurodynamical Model for Working Memory",
+  "authors": "Boraud and Strock (2021)",
+  "results": {
+    "result": {
+      "title": "Can a small network of artificial nerve cells hold something in memory, also when built again?",
+      "topic": "Models of the brain",
+      "result": "confirmed",
+      "word": "successfully replicated the results",
+      "finding": "In this work, we successfully replicated the results of the article A Neurodynamical Model for Working Memory written by Razvan Pascanu and Herbert Jaeger."
+    }
+  }
+}

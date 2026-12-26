@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.6574673",
+  "published": "2022-05-23",
+  "title": "[Re] Replication Study of \"Fairness and Bias in Online Selection\"",
+  "authors": "Mast et al. (2022)",
+  "results": {
+    "result": {
+      "title": "Can one hire fairly from a line of candidates who must be judged one by one?",
+      "topic": "Fairness of computers",
+      "result": "confirmed",
+      "word": "support all claims",
+      "finding": "The reproduced results support all claims made in [the paper]."
+    }
+  }
+}

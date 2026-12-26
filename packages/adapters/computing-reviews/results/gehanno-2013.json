@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/1472-6947-13-7",
+  "published": "2013-01-09",
+  "title": "Is the coverage of google scholar enough to be used alone for systematic reviews",
+  "authors": "Gehanno et al. (2013)",
+  "results": {
+    "scholar-coverage": {
+      "title": "Does Google Scholar list the studies that medical reviews are built on?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "confirmed",
+      "word": "is 100%",
+      "finding": "The coverage of GS for the studies included in the systematic reviews is 100%."
+    }
+  }
+}

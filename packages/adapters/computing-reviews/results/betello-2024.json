@@ -1,0 +1,16 @@
+{
+  "doi": "10.1109/access.2024.3522049",
+  "published": "2024-12-24",
+  "title": "A Reproducible Analysis of Sequential Recommender Systems",
+  "authors": "Betello et al. (2024)",
+  "results": {
+    "sequence": {
+      "title": "Does the attention-based recommender SASRec always beat the older GRU4Rec?",
+      "topic": "Search and data",
+      "subfield": "own:search-studies",
+      "result": "not_replicated",
+      "word": "does not consistently outperform",
+      "finding": "For instance, SASRec does not consistently outperform GRU4Rec."
+    }
+  }
+}
