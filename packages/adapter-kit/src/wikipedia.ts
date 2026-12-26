@@ -49,6 +49,39 @@ export function wikiPieces(html: string): WikiPiece[] {
     .filter(({ text }) => !CONTENTS.test(text));
 }
 
+/**
+ * The cells of every row, in all tables with borders, without the numbers of the notes. A cell that
+ * stands beside several rows is in each of them.
+ */
+export function wikiRows(html: string): string[][] {
+  const clean = html
+    .replace(/ data-mw=(?:"[^"]*"|'[^']*')/g, '')
+    .replace(/<sup\b[^>]*class="[^"]*reference.*?<\/sup>/gs, '');
+  const tables = clean.matchAll(/<table\b[^>]*class="[^"]*wikitable.*?<\/table>/gs);
+  return [...tables].flatMap(([table]) => {
+    /** By column: a cell that goes on, and for how many more rows. */
+    const open = new Map<number, { cell: string; left: number }>();
+    return [...table.matchAll(/<tr\b.*?<\/tr>/gs)].map(([tr]) => {
+      const cells = [...tr.matchAll(/<t[dh]\b([^>]*)>(.*?)<\/t[dh]>/gs)];
+      const row: string[] = [];
+      for (;;) {
+        const above = open.get(row.length);
+        if (above && above.left > 0) {
+          above.left -= 1;
+          row.push(above.cell);
+          continue;
+        }
+        const next = cells.shift();
+        if (!next) return row;
+        const [, attributes = '', cell = ''] = next;
+        const left = Number(/\browspan="(\d+)"/.exec(attributes)?.[1] ?? 1) - 1;
+        open.set(row.length, { cell, left });
+        row.push(cell);
+      }
+    });
+  });
+}
+
 export interface ListedQuestion {
   /** Names the question for good, such as `script:linear-b`. */
   readonly key: string;

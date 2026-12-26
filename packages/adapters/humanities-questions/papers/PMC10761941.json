@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41467-023-44516-0",
+  "title": "Spontaneous emergence of rudimentary music detectors in deep neural networks",
+  "authors": "Kim and others",
+  "year": "2024",
+  "published": "2024-01-02",
+  "license": "CC-BY-4.0",
+  "topic": "Music",
+  "subfield": "1210",
+  "questions": {
+    "1": "Why does the music of different societies have so much in common?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "One interesting but unanswered question is what might create these commonalities or differences in music from various societies.",
+      "word": "interesting but unanswered question"
+    }
+  }
+}

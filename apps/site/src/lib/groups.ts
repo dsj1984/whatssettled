@@ -98,6 +98,9 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'cell-genes': ({ text }) => [text('needed')],
   // The kind of animal, and the decade when it was last seen.
   'lost-species': ({ text }) => [`${text('kind')}, ${text('last_seen').slice(0, 3)}`, text('kind')],
+  films: ({ text }) => [text('year').slice(0, 3)],
+  // By the century of the report.
+  islands: ({ text }) => [text('year').slice(0, -2)],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
 };
 

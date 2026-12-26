@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s13194-020-00330-9",
+  "title": "The dissipative approach to quantum field theory: conceptual foundations and ontological implications",
+  "authors": "Oldofredi and Öttinger",
+  "year": "2020",
+  "published": "2020-12-17",
+  "license": "CC-BY-4.0",
+  "topic": "Philosophy",
+  "subfield": "1211",
+  "questions": {
+    "1": "Is the world made of fields?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "On the one hand, several no-go theorems have been proven to demonstrate the impossibility of a particle ontology in relativistic quantum field theory, on the other hand, it is still an open question whether a field ontology is obtainable.",
+      "word": "still an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/jintelligence14090218",
+  "title": "Evaluation of Large Language Models as Tools, Models, and Partners in Creative Thinking Research: A Selective Narrative Review with the GCA Framework",
+  "authors": "Huang and others",
+  "year": "2026",
+  "published": "2026-09-11",
+  "license": "CC-BY-4.0",
+  "topic": "Literature",
+  "subfield": "1208",
+  "questions": {
+    "1": "Who is the author of a text that an AI helped to write?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The first is authorship attribution: who—or what—should be credited for AI-generated content remains unresolved.",
+      "word": "remains unresolved"
+    }
+  }
+}

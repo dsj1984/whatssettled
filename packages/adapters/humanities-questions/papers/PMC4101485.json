@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/brainsci4020405",
+  "title": "Can Musical Training Influence Brain Connectivity? Evidence from Diffusion Tensor MRI",
+  "authors": "Moore and others",
+  "year": "2014",
+  "published": "2014-06-10",
+  "license": "CC-BY-3.0",
+  "topic": "Music",
+  "subfield": "1210",
+  "questions": {
+    "1": "Is there an age after which music lessons shape the brain less?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Furthermore, as most studies of motor training have not included questions about a critical developmental window, this currently remains an open question in the field, and perhaps one where musical training studies might make a particular contribution.",
+      "word": "remains an open question"
+    }
+  }
+}

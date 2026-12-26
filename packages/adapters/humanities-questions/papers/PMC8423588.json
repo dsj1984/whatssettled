@@ -1,0 +1,19 @@
+{
+  "doi": "10.1093/texcom/tgab043",
+  "title": "Neural Dynamics of Inhibitory Control in Musicians with Absolute Pitch: Theta Synchrony as an Oscillatory Signature of Information Conflict",
+  "authors": "Sharma and others",
+  "year": "2021",
+  "published": "2021-07-03",
+  "license": "CC-BY-4.0",
+  "topic": "Music",
+  "subfield": "1210",
+  "questions": {
+    "1": "How do people with absolute pitch link a note to its name?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While current models of AP [absolute pitch] posit strong automatic association between pitch and verbal label, the nature of this association in AP is still debated.",
+      "word": "is still debated"
+    }
+  }
+}
