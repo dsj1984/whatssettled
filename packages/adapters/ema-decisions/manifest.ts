@@ -29,6 +29,7 @@ export const manifest = defineManifest({
   attribution: 'European Medicines Agency, list of medicines',
   stores: [
     'title',
+    'approved_later',
     'area',
     'company',
     'decided_on',

@@ -56,3 +56,41 @@ it('leaves out ordinary approvals, copies of a drug and animals', () => {
   for (const name of ['Adzynma', 'Fymskina', 'Porcilis Strep', 'SomaKit TOC', 'Yorlivi'])
     expect(names).not.toContain(name);
 });
+
+it('says when a medicine that was turned down got its approval later', async () => {
+  const { data } = JSON.parse(body) as { data: Record<string, string>[] };
+  const refusal = data.find((each) => each.name_of_medicine === 'Kinselby');
+  const approval = (status: string) => ({
+    ...refusal,
+    medicine_status: status,
+    opinion_status: 'Positive',
+    marketing_authorisation_date: '02/03/2028',
+    medicine_url: `${refusal?.medicine_url}-0`,
+  });
+  const readWith = async (status: string) => {
+    const list = JSON.stringify({ data: [refusal, approval(status)] });
+    const read: RawItem[] = [];
+    const http = { get: async () => ({ body: list }) };
+    for await (const each of adapter.fetch({ ...context, http } as unknown as FetchContext))
+      read.push(each);
+    const [record, ...others] = read.flatMap((each) => readItem(adapter, each));
+    if (!record) throw new Error('Nothing was read');
+    expect(others).toEqual([]);
+    return emitFacts(adapter, record);
+  };
+  expect(await readWith('Authorised')).toMatchObject({
+    page: {
+      title: expect.stringMatching(
+        /^Kinselby, turned down in Europe in 2026 and approved in 2028: “/,
+      ),
+    },
+    positions: [
+      {
+        value: 'confirmed',
+        original_word: 'Refused in 2026, approved in 2028',
+        asserted_at: '2028-03-02',
+      },
+    ],
+  });
+  expect((await readWith('Withdrawn')).positions).toMatchObject([{ value: 'approval_withdrawn' }]);
+});
