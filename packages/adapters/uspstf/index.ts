@@ -126,7 +126,7 @@ async function* fetchTopics(http: HttpClient): AsyncIterable<RawItem> {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   // The list of topics says only the year, so a check could miss a new grade.
   probe: async () => null,
   fetch: ({ http }) => fetchTopics(http),
@@ -141,6 +141,8 @@ export const adapter = defineAdapter({
       label: 'The question',
       question: `Do the benefits outweigh the harms? Service: “${topic}”. Group: “${group}”.`,
       subfield,
+      // The task force writes for family doctors: all of it is care outside hospitals.
+      also: ['2714'],
       tier: 'empirical',
       value,
       word: `Grade ${grade}`,

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1007/s40279-021-01445-6",
+  "published": "2021-04-03",
+  "title": "Effects of Heat Acclimation and Acclimatisation on Maximal Aerobic Capacity Compared to Exercise Alone in Both Thermoneutral and Hot Environments: A Meta-Analysis and Meta-Regression",
+  "authors": "Waldron et al. (2021)",
+  "results": {
+    "heat": {
+      "title": "Does getting used to heat raise the most oxygen a body can use?",
+      "topic": "Exercise and the body",
+      "subfield": "2737",
+      "result": "confirmed",
+      "word": "can enhance",
+      "finding": "HA [heat acclimation] can enhance [Formula: see text] adaptation in thermoneutral or hot environments, with or without control group consideration, by at least a small and up to a moderate-large amount, with the larger improvements occurring in the heat.",
+      "studies": 28
+    }
+  }
+}

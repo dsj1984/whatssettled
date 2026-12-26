@@ -1,0 +1,20 @@
+{
+  "doi": "10.1111/ijd.70285",
+  "published": "2026-01-17",
+  "title": "Sirolimus for Secondary Prevention of Cutaneous Squamous Cell Carcinoma in Kidney Transplant Recipients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "authors": "Foerster et al. (2026)",
+  "results": {
+    "sirolimus": {
+      "title": "Does switching to sirolimus lead to fewer new skin cancers after a kidney transplant?",
+      "topic": "Skin cancer after a transplant",
+      "subfield": "2747",
+      "result": "confirmed",
+      "word": "Certainty of evidence was high",
+      "finding": "Certainty of evidence was high for cSCC [squamous cell skin cancer] incidence and low for adverse events due to heterogeneity and selective reporting.",
+      "effect": "Incidence rate ratio 0.51 (95% CI 0.39-0.67)",
+      "trials": 4,
+      "participants": 393,
+      "certainty": "high"
+    }
+  }
+}

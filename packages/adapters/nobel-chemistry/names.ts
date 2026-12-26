@@ -29,7 +29,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
     question: 'Can the most reactive element be obtained by itself?',
     subfield: '1604',
   },
-  '1907-166': { title: 'Cell-free fermentation', subfield: '1303' },
+  '1907-166': { title: 'Cell-free fermentation', subfield: '1303', also: ['2402'] },
   '1908-167': {
     title: 'Disintegration of the elements',
     question: 'Can one element turn into another by itself?',
@@ -162,6 +162,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
   '1972-241': {
     title: 'Biologically active conformation',
     subfield: '1303',
+    also: ['1304'],
   },
   '1973-244': {
     title: 'Sandwich compounds',
@@ -178,7 +179,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
     question: 'Can order arise by itself in a system far from equilibrium?',
     subfield: '1606',
   },
-  '1978-251': { title: 'Chemiosmotic theory', subfield: '1303' },
+  '1978-251': { title: 'Chemiosmotic theory', subfield: '1303', also: ['1304'] },
   '1981-257': {
     title: 'Course of chemical reactions',
     question: 'Can the outer electrons of molecules tell how they will react?',
@@ -216,8 +217,12 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
     question: 'Can carbon atoms form closed, hollow cages?',
     subfield: '1604',
   },
-  '1997-287': { title: 'Synthesis of adenosine triphosphate (ATP)', subfield: '1303' },
-  '1997-289': { title: 'Ion-transporting enzyme', subfield: '1303' },
+  '1997-287': {
+    title: 'Synthesis of adenosine triphosphate (ATP)',
+    subfield: '1303',
+    also: ['1304'],
+  },
+  '1997-289': { title: 'Ion-transporting enzyme', subfield: '1303', also: ['1304'] },
   '1999-292': {
     title: 'Transition states of chemical reactions',
     question: 'Can the moment be seen when a chemical bond breaks?',
@@ -228,8 +233,8 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
     question: 'Can a plastic conduct electricity?',
     subfield: '1605',
   },
-  '2003-769': { title: 'Water channels', subfield: '1303' },
-  '2003-770': { title: 'Ion channels', subfield: '1303' },
+  '2003-769': { title: 'Water channels', subfield: '1303', also: ['1304'] },
+  '2003-770': { title: 'Ion channels', subfield: '1303', also: ['1304'] },
   '2004-779': { title: 'Ubiquitin-mediated protein degradation', subfield: '1303' },
   '2006-806': { title: 'Molecular basis of eukaryotic transcription', subfield: '1312' },
   '2007-816': {
@@ -243,7 +248,7 @@ export const ENTRIES: Readonly<Record<string, NobelEntry>> = {
     question: 'Can the atoms of a solid be ordered in a pattern that never repeats?',
     subfield: '1604',
   },
-  '2012-878': { title: 'G-protein-coupled receptors', subfield: '1303' },
+  '2012-878': { title: 'G-protein-coupled receptors', subfield: '1303', also: ['1304'] },
   '2015-921': { title: 'DNA repair', subfield: '1312' },
   '2023-1029': {
     title: 'Quantum dots',

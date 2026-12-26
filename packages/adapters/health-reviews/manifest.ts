@@ -25,7 +25,7 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-26',
   },
   attribution:
-    'The authors of 243 systematic reviews, some of them Cochrane reviews, each named on its page',
+    'The authors of 244 systematic reviews, some of them Cochrane reviews, each named on its page',
   stores: [
     'authors',
     'certainty',

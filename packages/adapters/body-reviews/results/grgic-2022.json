@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph192114048",
+  "published": "2022-10-28",
+  "title": "Use It or Lose It? A Meta-Analysis on the Effects of Resistance Training Cessation (Detraining) on Muscle Size in Older Adults",
+  "authors": "Grgic (2022)",
+  "results": {
+    "detraining": {
+      "title": "Do older people lose muscle again when they stop training?",
+      "topic": "Muscles in old age",
+      "subfield": "1302",
+      "result": "confirmed",
+      "word": "significant decrease in muscle size following training cessation",
+      "finding": "Compared to the post-resistance training data, there was a significant decrease in muscle size following training cessation (Cohen's d: -0.83; 95% confidence interval: -1.30, -0.36)."
+    }
+  }
+}

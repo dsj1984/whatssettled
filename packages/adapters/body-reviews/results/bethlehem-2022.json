@@ -1,0 +1,35 @@
+{
+  "doi": "10.1038/s41586-022-04554-y",
+  "published": "2022-04-06",
+  "title": "Brain charts for the human lifespan",
+  "authors": "Bethlehem et al. (2022)",
+  "results": {
+    "gray": {
+      "title": "Does the gray matter of the brain reach its largest size in childhood?",
+      "topic": "The growing brain",
+      "subfield": "2806",
+      "result": "confirmed",
+      "word": "peaking at 5.9 years",
+      "finding": "[Gray matter volume] showed an initial strong increase in GMV from mid-gestation onwards, peaking at 5.9 years (95% bootstrap confidence interval (CI) 5.8–6.1), followed by a near-linear decrease.",
+      "participants": 101457
+    },
+    "white": {
+      "title": "Does the white matter of the brain keep growing until adulthood?",
+      "topic": "The growing brain",
+      "subfield": "2806",
+      "result": "confirmed",
+      "word": "peaking at 28.7 years",
+      "finding": "WMV also increased rapidly from mid-gestation to early childhood, peaking at 28.7 years (95% bootstrap CI 28.1–29.2), with subsequent accelerated decline in WMV after 50 years.",
+      "participants": 101457
+    },
+    "deep": {
+      "title": "Does the gray matter deep in the brain reach its largest size in the teenage years?",
+      "topic": "The growing brain",
+      "subfield": "2806",
+      "result": "confirmed",
+      "word": "peaking in adolescence",
+      "finding": "Subcortical GMV showed an intermediate growth pattern compared with GMV and WMV, peaking in adolescence at 14.4 years (95% bootstrap CI 14.0–14.7).",
+      "participants": 101457
+    }
+  }
+}

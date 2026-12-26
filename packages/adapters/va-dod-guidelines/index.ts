@@ -31,6 +31,9 @@ const STRENGTHS = {
   'Strong against': 'not_replicated',
 } as const;
 
+/** Guidelines on the common long illnesses of adults, which doctors of internal medicine treat. */
+const INTERNAL_MEDICINE: ReadonlySet<string> = new Set(['ckd', 'copd', 'dm', 'htn', 'lipids']);
+
 const guidelineOf = (item: RawItem) => guidelineSchema.parse(JSON.parse(item.body));
 
 /**
@@ -40,7 +43,7 @@ const guidelineOf = (item: RawItem) => guidelineSchema.parse(JSON.parse(item.bod
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const { recommendations, url, ...about } = guidelineOf(item);
@@ -61,6 +64,7 @@ export const adapter = defineAdapter({
       label: 'The question',
       question: null,
       subfield,
+      also: INTERNAL_MEDICINE.has(record.native_id.replace(/-\d+$/, '')) ? ['2724'] : [],
       tier: 'empirical',
       value: readStatus(STRENGTHS, strength),
       word: strength,

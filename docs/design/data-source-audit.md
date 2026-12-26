@@ -595,6 +595,21 @@ A fourth outside review found that lists of species make up most of ecology, and
 - **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
 - **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
 
+### Life and health, to cover more subjects, 2026-12-26
+
+27 subjects of life and health fell short of the rule in [SPEC 6.5](SPEC.md). For 14 of them the pages were there already and only had to be filed under a second subject, by `parts-by-title.ts` or by an `also` in the names of a source.
+
+**Added, all CC BY and copied once:**
+
+| Source | Adapter | What it gives | Trap |
+| --- | --- | --- | --- |
+| 24 reviews, found through OpenAlex | `body-reviews` | 27 questions on aging, anatomy, exercise, behavior and the growing brain | No treatments and no risks of illness. Those belong to `health-reviews`, where only high certainty is an answer. A pooled result that is statistically clear counts here. A pooled result of no difference was left out, because it does not show that there is none |
+| 19 more reviews | `life-reviews` | 19 questions on garden crops, food, useful microbes and fishing | The rules on sea turtles rest on records of one country's boats, and not on a pool of studies |
+| One more review | `health-reviews` | Skin cancer after a kidney transplant, with high certainty | |
+| Three papers with a box of open questions | `biology-questions` | 17 questions on the hypothalamus, the autonomic nerves and useful microbes | |
+
+**Not used:** the results of trials at [ClinicalTrials.gov](https://clinicaltrials.gov/robots.txt), which an outside reviewer proposed the same day. Its `robots.txt` still keeps programs out of `/api/`. And a p-value below 0.05 for the main outcome says neither in which direction the result points nor whether the treatment helps, so a page about it would settle nothing.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.

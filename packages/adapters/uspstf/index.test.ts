@@ -33,7 +33,10 @@ describeAdapterContract(adapter, {
 it('makes one page for each group of people, with the grade in the words of the task force', () => {
   const [first, ...others] = factsOf('breast-cancer-screening');
   expect(first).toMatchObject({
-    page: { title: 'Breast Cancer: Screening (Women aged 40 to 74 years)', subfields: ['2730'] },
+    page: {
+      title: 'Breast Cancer: Screening (Women aged 40 to 74 years)',
+      subfields: ['2730', '2714'],
+    },
     statements: [
       {
         body: 'Do the benefits outweigh the harms? Service: “Breast Cancer: Screening”. Group: “Women aged 40 to 74 years”.',
@@ -64,7 +67,7 @@ it('tells a small benefit from none', () => {
 it('joins two services for the same people when the grade is the same, and leaves out others', () => {
   const oral = factsOf('oral-health-adults-screening-preventive-interventions');
   expect(oral).toHaveLength(1);
-  expect(oral[0]?.page?.subfields).toEqual(['3500']);
+  expect(oral[0]?.page?.subfields).toEqual(['3500', '2714']);
   expect(factsOf('falls-prevention-community-dwelling-older-adults-interventions')).toEqual([]);
 });
 

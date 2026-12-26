@@ -1,0 +1,17 @@
+{
+  "doi": "10.7759/cureus.11531",
+  "published": "2020-11-17",
+  "title": "Sciatic Nerve Variants and the Piriformis Muscle: A Systematic Review and Meta-Analysis",
+  "authors": "Poutoglidou et al. (2020)",
+  "results": {
+    "sciatic": {
+      "title": "Does the sciatic nerve usually pass undivided below the piriformis muscle?",
+      "topic": "Nerves",
+      "subfield": "2702",
+      "result": "confirmed",
+      "word": "the most common variant, with 90% pooled prevalence",
+      "finding": "The typical morphological pattern (type A, with the SN [sciatic nerve] passing undivided below the PM [piriformis muscle]) was found to be the most common variant, with 90% pooled prevalence.",
+      "studies": 44
+    }
+  }
+}

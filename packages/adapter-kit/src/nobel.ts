@@ -13,6 +13,8 @@ export interface NobelEntry {
   readonly question?: string;
   /** A subfield of OpenAlex, or one of our own. */
   readonly subfield: string;
+  /** Other subfields that would miss it. */
+  readonly also?: readonly string[];
 }
 
 interface NobelOptions {
@@ -105,7 +107,7 @@ export function nobelAdapter(options: NobelOptions): Adapter {
 
   const adapter: Adapter = defineAdapter({
     manifest,
-    parserVersion: '1',
+    parserVersion: '2',
 
     parse(item) {
       const { nobelPrizes } = answerSchema.parse(JSON.parse(item.body));
@@ -145,6 +147,7 @@ export function nobelAdapter(options: NobelOptions): Adapter {
         label: entry?.question ? 'The question' : 'The discovery',
         question: entry?.question ?? null,
         subfield: entry?.subfield ?? options.subfield,
+        also: entry?.also,
         tier: 'empirical',
         value: 'awarded',
         word: motivation,

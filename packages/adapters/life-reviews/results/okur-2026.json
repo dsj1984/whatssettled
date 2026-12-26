@@ -1,0 +1,17 @@
+{
+  "doi": "10.22175/mmb.24779",
+  "published": "2026-08-19",
+  "title": "High-Pressure Processing for Microbial Inactivation in Raw Chicken: Systematic Review and Meta-Analysis",
+  "authors": "Okur et al. (2026)",
+  "results": {
+    "pressure": {
+      "title": "Does very high pressure kill germs in raw chicken?",
+      "topic": "Food safety",
+      "subfield": "1106",
+      "result": "confirmed",
+      "word": "average log reduction of 2.23",
+      "finding": "The pooled MA demonstrated an average log reduction of 2.23 (95% CI: 1.91, 2.55), ranging from 0 to 7.78 log reductions across pathogen species and treatment conditions.",
+      "studies": 18
+    }
+  }
+}

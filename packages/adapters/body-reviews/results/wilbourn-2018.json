@@ -1,0 +1,17 @@
+{
+  "doi": "10.1098/rstb.2016.0447",
+  "published": "2018-01-15",
+  "title": "The relationship between telomere length and mortality risk in non-model vertebrate systems: a meta-analysis",
+  "authors": "Wilbourn et al. (2018)",
+  "results": {
+    "telomeres": {
+      "title": "Do birds with short telomeres die earlier?",
+      "topic": "Aging",
+      "subfield": "1302",
+      "result": "confirmed",
+      "word": "consistent association between short telomeres and increased mortality risk in birds",
+      "finding": "Our results provide support for a consistent association between short telomeres and increased mortality risk in birds, but also highlight the need for more research into non-avian vertebrates and the reasons why different telomere measurement methods may yield different results.",
+      "studies": 27
+    }
+  }
+}
