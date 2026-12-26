@@ -1,0 +1,15 @@
+{
+  "year": "2024",
+  "doi": "10.1186/s12919-024-00306-0",
+  "title": "Risk stratification in breast screening workshop",
+  "authors": "Anderson et al.",
+  "published": "2024-10-24",
+  "license": "CC-BY-4.0",
+  "word": "question",
+  "topic": "Breast cancer screening",
+  "subfield": "2730",
+  "questions": {
+    "4": "Can information from mammogram be used to predict who will develop BC [breast cancer] in next 5 years?",
+    "5": "How can we personalise BC [breast cancer] risk based on the combined effects of established risk factors for the disease?"
+  }
+}

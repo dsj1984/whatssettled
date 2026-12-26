@@ -1,0 +1,18 @@
+{
+  "year": "2016",
+  "doi": "10.1038/npjmgrav.2016.31",
+  "title": "Towards human exploration of space: the THESEUS review series on cardiovascular, respiratory, and renal research priorities",
+  "authors": "Aubert et al.",
+  "published": "2016-12-01",
+  "license": "CC-BY-4.0",
+  "word": "knowledge gaps",
+  "topic": "Health in space",
+  "subfield": "2727",
+  "elsewhere": {
+    "3": "2737"
+  },
+  "questions": {
+    "3": "How can the level of deconditioning [loss of fitness in space] that is acceptable to crews, who must be rehabilitated on return to Earth, be determined?",
+    "6": "How does renal stone formation relate to bone loss during very long space missions?"
+  }
+}

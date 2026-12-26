@@ -1,0 +1,18 @@
+{
+  "year": "2019",
+  "doi": "10.1186/s12916-019-1338-1",
+  "title": "A rapid research needs appraisal methodology to identify evidence gaps to inform clinical research priorities in response to outbreaks-results from the Lassa fever pilot",
+  "authors": "Sigfrid et al.",
+  "published": "2019-06-11",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Lassa fever",
+  "subfield": "2725",
+  "questions": {
+    "2": "Lassa fever: What is the true incidence of asymptomatic infection; is the reported 85% of asymptomatic infections true or is there a diversity of clinical presentation?",
+    "3": "What are the clinical characteristics of Lassa fever in different at-risk populations?",
+    "4": "Lassa fever: What are the long-term health sequelae and what is their frequency, severity, and duration?",
+    "6": "What is the cause of platelet dysfunction in acutely ill Lassa patients?",
+    "9": "Lassa fever: What is the risk of transmission from different body fluids and organs?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2025",
+  "doi": "10.1038/s41437-025-00799-1",
+  "title": "Unanswered questions when human karyotyping shows a supernumerary chromosome",
+  "authors": "Liehr and Fuchs",
+  "published": "2025-09-30",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Extra small chromosomes",
+  "subfield": "2716",
+  "questions": {
+    "1": "How are sSMCs [small extra chromosomes] formed?",
+    "4": "Why do blood cells with tetrasomy 12p [four copies of a part of chromosome 12] lose their sSMC(12) [small extra chromosome made of chromosome 12]?",
+    "5": "Why are sSMCs [small extra chromosomes] preferentially lost in fast dividing tissues?"
+  }
+}

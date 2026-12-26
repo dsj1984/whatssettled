@@ -1,0 +1,15 @@
+{
+  "year": "2026",
+  "doi": "10.1093/immadv/ltag024",
+  "title": "Seeing the big picture: imaging in immunotherapy",
+  "authors": "Lau",
+  "published": "2026-10-16",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "Imaging in cancer immunotherapy",
+  "subfield": "2741",
+  "questions": {
+    "6": "Can imaging distinguish immune activation [caused by immunotherapy] from disease progression or treatment-related inflammation?",
+    "8": "Can imaging biomarkers predict treatment response, resistance, or immune-related adverse events and guide patient stratification and treatment selection?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2019",
+  "doi": "10.1063/1.5115554",
+  "title": "Occlusive thrombosis in arteries",
+  "authors": "Kim et al.",
+  "published": "2019-11-19",
+  "license": "CC-BY-4.0",
+  "word": "future directions",
+  "topic": "Clots in the arteries",
+  "subfield": "2720",
+  "questions": {
+    "1": "What aspects of vWF [von Willebrand factor, a clotting protein] function play a different role in arterial thrombosis compared to hemostasis?",
+    "3": "Can we balance thrombosis and bleeding risk by controlling the vWF [von Willebrand factor, a clotting protein] length?",
+    "5": "Can we develop simple small molecule drugs to antagonistically target vWF [von Willebrand factor, a clotting protein]?"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "year": "2021",
+  "doi": "10.1111/hex.13289",
+  "title": "Prioritizing Chinese medicine clinical research questions in cancer palliative care from patient and caregiver perspectives",
+  "authors": "Wong et al.",
+  "published": "2021-06-09",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Acupuncture in cancer care",
+  "subfield": "2707",
+  "questions": {
+    "1": "Is adding manual acupuncture on top of opioids more effective in reducing pain among adult patients receiving cancer palliative care?",
+    "5": "Is adding manual acupuncture on top of opioids more effective in reducing dyspnoea [shortness of breath] among adult patients receiving cancer palliative care?",
+    "10": "Is adding manual acupuncture on top of conventional care more effective in reducing anxiety among adult patients receiving cancer palliative care?"
+  }
+}

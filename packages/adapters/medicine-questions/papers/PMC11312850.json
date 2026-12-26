@@ -1,0 +1,16 @@
+{
+  "year": "2024",
+  "doi": "10.3390/ijms25158324",
+  "title": "Epigenetic Landscapes of Pain: DNA Methylation Dynamics in Chronic Pain",
+  "authors": "Xiong et al.",
+  "published": "2024-07-30",
+  "license": "CC-BY-4.0",
+  "word": "unanswered questions",
+  "topic": "DNA marks in chronic pain",
+  "subfield": "2703",
+  "questions": {
+    "1": "Is there a causal relationship between DNA methylation [a chemical mark on DNA] and the occurrence of chronic pain in humans?",
+    "2": "Do DNA methylation [a chemical mark on DNA] changes result from chronic pain or precede its emergence?",
+    "4": "How rapidly do DNA methylation [a chemical mark on DNA] changes occur, and are they persistent during chronic pain?"
+  }
+}

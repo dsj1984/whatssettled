@@ -1,0 +1,15 @@
+{
+  "year": "2022",
+  "doi": "10.3390/cells11040670",
+  "title": "Programmed Cell Death in Cystinosis",
+  "authors": "Ames and Thoene",
+  "published": "2022-02-15",
+  "license": "CC-BY-4.0",
+  "word": "future directions",
+  "topic": "Cystinosis",
+  "subfield": "2727",
+  "questions": {
+    "2": "Is lysosomal cystine storage essential for causing increased apoptosis [cell death in cystinosis] or does the increased intralysosomal cystine content simply represent an epiphenomenon of the disease?",
+    "7": "What accounts for the milder phenotypes in intermediate and ocular cystinosis, and why do they show a lower elevation in apoptosis [cell death] for a given cystine content than the nephropathic lines [cells from the severe kidney form]?"
+  }
+}

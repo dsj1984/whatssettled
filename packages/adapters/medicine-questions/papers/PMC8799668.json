@@ -1,0 +1,17 @@
+{
+  "year": "2022",
+  "doi": "10.1038/s41533-021-00266-4",
+  "title": "Prioritising primary care respiratory research needs: results from the 2020 International Primary Care Respiratory Group (IPCRG) global e-Delphi exercise",
+  "authors": "Abdel-Aal et al.",
+  "published": "2022-01-28",
+  "license": "CC-BY-4.0",
+  "word": "open questions",
+  "topic": "Lung disease in primary care",
+  "subfield": "2714",
+  "questions": {
+    "1": "What is the best way to manage chronic/ persistent cough in primary care?",
+    "2": "What are the best ways to monitor asthma in primary care?",
+    "3": "What steps could be taken to prevent exacerbations and progression of asthma?",
+    "7": "What methods could be used to enhance adherence to asthma controller therapy?"
+  }
+}

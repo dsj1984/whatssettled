@@ -1,0 +1,23 @@
+{
+  "year": "2026",
+  "doi": "10.1038/s41415-026-9884-3",
+  "title": "Delivering Better Oral Health: keep building evidence",
+  "authors": "Gallagher et al.",
+  "published": "2026-11-13",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Prevention in dentistry",
+  "subfield": "3500",
+  "elsewhere": {
+    "5": "3506"
+  },
+  "questions": {
+    "1": "Preventing tooth decay: Which combination of fluoride delivery mechanisms work best in high-risk patients?",
+    "2": "Preventing tooth decay: Is there a role for sugar-free chewing gum?",
+    "4": "Does telling people to remove plaque make any difference?",
+    "6": "How effective is attending for regular checks of the health of gum and bone and professional oral hygiene around implants in the prevention and early detection of peri-implantitis?",
+    "10": "What are the dietary causes of dental erosion?",
+    "11": "What preventive interventions work for tooth wear in vivo [in the mouth]?",
+    "5": "Does diabetic control improve periodontal health and conversely, do good personal and professional periodontal care improve diabetic outcomes?"
+  }
+}
