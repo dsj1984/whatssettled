@@ -33,7 +33,7 @@ const FIELDS: Readonly<
   },
   '12': {
     id: 'arts-and-humanities',
-    name: 'Philosophy and humanities',
+    name: 'Philosophy and religion',
     tier: 'interpretive',
     subfields: {
       '1200': 'General Arts and Humanities',
@@ -458,6 +458,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   },
   // OpenAlex has archaeology twice, under the humanities and under the social sciences.
   archaeology: { name: 'Archaeology and anthropology', tier: 'interpretive' },
+  arts: { name: 'Arts and literature', tier: 'interpretive' },
   astronomy: { name: 'Astronomy', tier: 'empirical', openalex_id: 'subfields/3103' },
   climate: { name: 'Climate science', tier: 'empirical' },
   cryptography: { name: 'Cryptography', tier: 'security' },
@@ -480,6 +481,10 @@ const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
   '1202': 'history',
   '1203': 'linguistics',
   '1204': 'archaeology',
+  '1208': 'literature',
+  '1209': 'museums',
+  '1210': 'music',
+  '1213': 'visual-arts',
   '1702': 'artificial-intelligence',
   '1707': 'computer-vision',
   '1712': 'software-engineering',
@@ -657,6 +662,10 @@ const OWN_PARTS: Readonly<
   poverty: { name: 'Poverty and aid', field: '20' },
   families: { name: 'Families and child welfare', field: '33' },
   housing: { name: 'Housing and homelessness', field: '33' },
+  literature: { name: 'Literature', field: 'arts', openalex_id: 'subfields/1208' },
+  museums: { name: 'Museums', field: 'arts', openalex_id: 'subfields/1209' },
+  music: { name: 'Music', field: 'arts', openalex_id: 'subfields/1210' },
+  'visual-arts': { name: 'Art and film', field: 'arts', openalex_id: 'subfields/1213' },
   periods: { name: 'Periods and dates', field: 'archaeology' },
   'lost-places': { name: 'Lost places', field: 'archaeology' },
   'roman-roads': { name: 'Roman roads', field: 'archaeology' },
@@ -675,7 +684,7 @@ const OWN_PARTS: Readonly<
  */
 export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '11', // Agriculture and veterinary science
-  '12', // Philosophy and humanities
+  '12', // Philosophy and religion
   '13', // Genetics and molecular biology
   '14', // Business
   '15', // Chemical engineering
@@ -696,6 +705,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   '33', // Social sciences
   'archaeology',
   'artificial-intelligence',
+  'arts',
   'astronomy',
   'climate',
   'cryptography',
