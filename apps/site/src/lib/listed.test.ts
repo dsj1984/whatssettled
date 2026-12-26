@@ -52,6 +52,15 @@ describe('a page that rests on lists', () => {
     expect(entry?.names).toEqual(expect.arrayContaining(['Exemplum primum', 'Exemplum tertium']));
   });
 
+  it('answers the questions about a disease, with the words of the source', () => {
+    expect(buildListed(states, problemOf('P1413'))).toMatchObject({
+      status: 'no-cure-yet',
+      headline: 'No cure yet, according to Example health agency.',
+      answers: [{ kind: 'yes' }, {}, {}, { quote: 'There is no cure.' }],
+      reading: { anchor: 'diseases' },
+    });
+  });
+
   it('gives the wording of a question, or says that we may not copy it', () => {
     expect(buildListed(states, problemOf('P1240'))).toMatchObject({
       isQuestion: true,

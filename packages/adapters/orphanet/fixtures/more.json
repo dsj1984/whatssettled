@@ -1,0 +1,466 @@
+[
+  {
+    "code": "30",
+    "name": "Hereditary orotic aciduria",
+    "in_text": "hereditary orotic aciduria",
+    "genes": ["UMPS"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Neonatal", "Infancy"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0009797",
+    "names": [
+      "orotic aciduria",
+      "orotidylic decarboxylase deficiency",
+      "uridine monophosphate synthetase deficiency"
+    ],
+    "kinds": [
+      "orotic aciduria",
+      "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+      "megaloblastic anemia",
+      "macrocytic anemia",
+      "inborn disorder of pyrimidine metabolism",
+      "hereditary anemia",
+      "deficiency anemia",
+      "inborn disorder of purine or pyrimidine metabolism"
+    ]
+  },
+  {
+    "code": "361",
+    "name": "Familial glucocorticoid deficiency",
+    "in_text": "familial glucocorticoid deficiency",
+    "genes": ["MC2R", "TXNRD2", "MRAP", "NNT"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Childhood", "Infancy"],
+    "prevalence": null,
+    "mondo": "MONDO:0008733",
+    "names": [],
+    "kinds": [
+      "familial glucocorticoid deficiency",
+      "chronic primary adrenal insufficiency",
+      "primary adrenal insufficiency",
+      "adrenocortical insufficiency",
+      "adrenal cortex disorder",
+      "adrenal gland disorder",
+      "endocrine system disorder",
+      "disease by body system or component"
+    ]
+  },
+  {
+    "code": "726",
+    "name": "Alpers-Huttenlocher syndrome",
+    "in_text": "Alpers-Huttenlocher syndrome",
+    "genes": ["POLG"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Adult", "Childhood", "Adolescent", "Infancy"],
+    "prevalence": "<1 in 1,000,000 people in Europe",
+    "mondo": "MONDO:0008758",
+    "names": [
+      "mitochondrial DNA depletion syndrome 4a",
+      "Alpers progressive sclerosing poliodystrophy",
+      "Alpers syndrome",
+      "progressive neuronal degeneration of childhood with liver disease"
+    ],
+    "kinds": [
+      "mitochondrial DNA depletion syndrome 4a",
+      "mitochondrial DNA depletion syndrome, hepatocerebral form",
+      "mitochondrial DNA depletion syndrome",
+      "mitochondrial oxidative phosphorylation disorder",
+      "hereditary peripheral neuropathy",
+      "inborn mitochondrial metabolism disorder",
+      "inborn disorder of energy metabolism",
+      "inherited neurodegenerative disorder"
+    ]
+  },
+  {
+    "code": "1131",
+    "name": "X-linked mandibulofacial dysostosis",
+    "in_text": "X-linked mandibulofacial dysostosis",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["X-linked recessive"],
+    "onset": ["Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0010539",
+    "names": [
+      "mandibulofacial dysostosis, Toriello type",
+      "X-linked branchial arch syndrome",
+      "X-linked mandibulofacial dysostosis with limb anomalies"
+    ],
+    "kinds": [
+      "X-linked mandibulofacial dysostosis",
+      "syndromic disease",
+      "disease by body system or component",
+      "human disease",
+      "disease"
+    ]
+  },
+  {
+    "code": "1527",
+    "name": "Craniosynostosis, Philadelphia type",
+    "in_text": "craniosynostosis, Philadelphia type",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["Autosomal dominant"],
+    "onset": ["Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0015467",
+    "names": [],
+    "kinds": [
+      "craniosynostosis, Philadelphia type",
+      "syndromic craniosynostosis",
+      "craniosynostosis",
+      "synostosis",
+      "dysostosis",
+      "bone development disease",
+      "skeletal dysplasia",
+      "bone disorder"
+    ]
+  },
+  {
+    "code": "2021",
+    "name": "Fibrochondrogenesis",
+    "in_text": "fibrochondrogenesis",
+    "genes": ["COL11A2", "COL11A1"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal dominant", "Autosomal recessive"],
+    "onset": ["Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0016068",
+    "names": [],
+    "kinds": [
+      "fibrochondrogenesis",
+      "osteochondrodysplasia",
+      "bone development disease",
+      "skeletal dysplasia",
+      "bone disorder",
+      "skeletal system disorder",
+      "musculoskeletal system disorder",
+      "hereditary disease"
+    ]
+  },
+  {
+    "code": "2405",
+    "name": "Thickened earlobes-conductive deafness syndrome",
+    "in_text": "thickened earlobes-conductive deafness syndrome",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["Autosomal dominant"],
+    "onset": ["All ages"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0007504",
+    "names": ["Escher-Hirt syndrome"],
+    "kinds": [
+      "thickened earlobes-conductive deafness syndrome",
+      "hereditary disease",
+      "disease of genetic or genomic mechanism",
+      "disease by etiologic mechanism",
+      "human disease",
+      "disease"
+    ]
+  },
+  {
+    "code": "2801",
+    "name": "Juvenile Paget disease",
+    "in_text": "juvenile Paget disease",
+    "genes": ["TNFRSF11B"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Childhood"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0009394",
+    "names": [
+      "familial osteoectasia",
+      "Hereditary Hyperphosphatasia",
+      "hereditary hyperphosphatasia",
+      "hyperostosis corticalis deformans juvenilis"
+    ],
+    "kinds": [
+      "juvenile Paget disease",
+      "bone Paget disease",
+      "hyperostosis",
+      "metabolic bone disorder",
+      "bone remodeling disease",
+      "bone disorder",
+      "skeletal system disorder",
+      "musculoskeletal system disorder"
+    ]
+  },
+  {
+    "code": "3191",
+    "name": "Subaortic stenosis-short stature syndrome",
+    "in_text": "subaortic stenosis-short stature syndrome",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": [],
+    "onset": ["Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0010082",
+    "names": ["Onat syndrome"],
+    "kinds": [
+      "subaortic stenosis-short stature syndrome",
+      "syndromic disease",
+      "disease by body system or component",
+      "human disease",
+      "disease"
+    ]
+  },
+  {
+    "code": "36387",
+    "name": "Genetic epilepsy with febrile seizure plus",
+    "in_text": "genetic epilepsy with febrile seizure plus",
+    "genes": ["SCN1B", "FGF13", "GABRG2", "SLC32A1", "PRRT2", "CPA6", "SCN1A", "STX1B", "HCN1"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal dominant"],
+    "onset": ["Childhood"],
+    "prevalence": null,
+    "mondo": "MONDO:0018214",
+    "names": ["generalized epilepsy with febrile seizures plus"],
+    "kinds": [
+      "generalized epilepsy with febrile seizures plus",
+      "generalized epilepsy",
+      "epilepsy",
+      "brain disorder",
+      "central nervous system disorder",
+      "nervous system disorder",
+      "disease by body system or component",
+      "human disease"
+    ]
+  },
+  {
+    "code": "75378",
+    "name": "Oligocone trichromacy",
+    "in_text": "Oligocone trichromacy",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive", "Autosomal dominant"],
+    "onset": ["Adolescent", "Adult", "Childhood", "Infancy"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0019151",
+    "names": ["Oligocone syndrome"],
+    "kinds": [
+      "oligocone trichromacy",
+      "inherited retinal dystrophy",
+      "hereditary disease",
+      "disease of genetic or genomic mechanism",
+      "disease by etiologic mechanism",
+      "human disease",
+      "disease"
+    ]
+  },
+  {
+    "code": "85279",
+    "name": "KDM5C-related syndromic X-linked intellectual disability",
+    "in_text": "KDM5C-related syndromic X-linked intellectual disability",
+    "genes": ["KDM5C"],
+    "linked_genes": [],
+    "inheritance": ["X-linked recessive"],
+    "onset": ["Childhood"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0010355",
+    "names": ["intellectual developmental disorder, X-linked, syndromic, Claes-Jensen type"],
+    "kinds": [
+      "intellectual developmental disorder, X-linked, syndromic, Claes-Jensen type",
+      "X-linked syndromic intellectual disability",
+      "X-linked intellectual disability",
+      "syndromic intellectual disability",
+      "intellectual disability",
+      "multiple congenital anomalies/dysmorphic syndrome-intellectual disability",
+      "neurodevelopmental disorder",
+      "multiple congenital anomalies/dysmorphic syndrome"
+    ]
+  },
+  {
+    "code": "93357",
+    "name": "SPONASTRIME dysplasia",
+    "in_text": "SPONASTRIME dysplasia",
+    "genes": ["TONSL"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Neonatal", "Infancy"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0010068",
+    "names": [
+      "spondyloepimetaphyseal dysplasia, sponastrime type",
+      "spondylar and nasal changes with striations of the metaphyses (SPONASTRIME) dysplasia",
+      "spondyloepimetaphyseal dysplasia, Sponastrime type"
+    ],
+    "kinds": [
+      "spondyloepimetaphyseal dysplasia, sponastrime type",
+      "spondyloepimetaphyseal dysplasia",
+      "osteochondrodysplasia",
+      "bone development disease",
+      "skeletal dysplasia",
+      "bone disorder",
+      "skeletal system disorder",
+      "musculoskeletal system disorder"
+    ]
+  },
+  {
+    "code": "98895",
+    "name": "Becker muscular dystrophy",
+    "in_text": "Becker muscular dystrophy",
+    "genes": ["DMD"],
+    "linked_genes": [],
+    "inheritance": ["X-linked recessive"],
+    "onset": ["Childhood", "Adolescent", "Adult", "Elderly"],
+    "prevalence": "1-9 in 100,000 people worldwide",
+    "mondo": "MONDO:0010311",
+    "names": ["Becker dystrophinopathy"],
+    "kinds": [
+      "Becker muscular dystrophy",
+      "DMD-related muscular dystrophy",
+      "muscular dystrophy",
+      "myopathy",
+      "skeletal muscle disorder",
+      "muscle tissue disorder",
+      "neuromuscular disease",
+      "musculoskeletal system disorder"
+    ]
+  },
+  {
+    "code": "101330",
+    "name": "Porphyria cutanea tarda",
+    "in_text": "porphyria cutanea tarda",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["Autosomal dominant", "Multigenic/multifactorial"],
+    "onset": ["Adult"],
+    "prevalence": "1-9 in 100,000 people in Europe",
+    "mondo": "MONDO:0015104",
+    "names": [],
+    "kinds": [
+      "porphyria cutanea tarda",
+      "hepatic porphyria",
+      "porphyria",
+      "porphyrin metabolism disease",
+      "liver disorder",
+      "dermatitis",
+      "hepatobiliary disorder",
+      "inflammatory disease"
+    ]
+  },
+  {
+    "code": "169110",
+    "name": "Immunoglobulin heavy chain deficiency",
+    "in_text": "immunoglobulin heavy chain deficiency",
+    "genes": [],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Adult", "Childhood", "Adolescent"],
+    "prevalence": null,
+    "mondo": "MONDO:0015697",
+    "names": [],
+    "kinds": [
+      "immunoglobulin heavy chain deficiency",
+      "inborn error of immunity",
+      "immune system disorder",
+      "disease by body system or component",
+      "human disease",
+      "disease"
+    ]
+  },
+  {
+    "code": "228390",
+    "name": "Frontonasal dysplasia-alopecia-genital anomalies syndrome",
+    "in_text": "frontonasal dysplasia-alopecia-genital anomalies syndrome",
+    "genes": ["ALX4"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Infancy", "Antenatal", "Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0013268",
+    "names": [
+      "frontonasal dysplasia with alopecia and genital anomaly",
+      "ALX4-related FNDAG",
+      "craniofrontonasal dysplasia with alopecia and hypogonadism",
+      "frontonasal dysplasia type 2",
+      "frontonasal dysplasia with alopecia and genital abnomality"
+    ],
+    "kinds": [
+      "frontonasal dysplasia with alopecia and genital anomaly",
+      "frontonasal dysplasia",
+      "dysostosis",
+      "bone development disease",
+      "bone disorder",
+      "skeletal system disorder",
+      "integumentary system disorder",
+      "musculoskeletal system disorder"
+    ]
+  },
+  {
+    "code": "263662",
+    "name": "Familial multiple meningioma",
+    "in_text": "familial multiple meningioma",
+    "genes": ["SMARCB1", "SMARCE1"],
+    "linked_genes": ["SUFU"],
+    "inheritance": ["Autosomal dominant"],
+    "onset": ["All ages"],
+    "prevalence": null,
+    "mondo": "MONDO:0016995",
+    "names": [],
+    "kinds": [
+      "familial multiple meningioma",
+      "tumor of meninges",
+      "central nervous system neoplasm",
+      "nervous system neoplasm",
+      "central nervous system disorder",
+      "neoplasm",
+      "neoplastic disease or syndrome",
+      "cancer or benign tumor"
+    ]
+  },
+  {
+    "code": "306504",
+    "name": "Interstitial lung disease-nephrotic syndrome-epidermolysis bullosa syndrome",
+    "in_text": "interstitial lung disease-nephrotic syndrome-epidermolysis bullosa syndrome",
+    "genes": ["ITGA3"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["Infancy", "Neonatal"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0013881",
+    "names": [
+      "epidermolysis bullosa, junctional 7, with interstitial lung disease and nephrotic syndrome"
+    ],
+    "kinds": [
+      "epidermolysis bullosa, junctional 7, with interstitial lung disease and nephrotic syndrome",
+      "junctional epidermolysis bullosa",
+      "inherited epidermolysis bullosa",
+      "epidermolysis bullosa",
+      "vesiculobullous skin disease",
+      "epidermal disease",
+      "skin disorder",
+      "integumentary system disorder"
+    ]
+  },
+  {
+    "code": "352447",
+    "name": "Progressive external ophthalmoplegia-myopathy-emaciation syndrome",
+    "in_text": "progressive external ophthalmoplegia-myopathy-emaciation syndrome",
+    "genes": ["MGME1"],
+    "linked_genes": [],
+    "inheritance": ["Autosomal recessive"],
+    "onset": ["All ages"],
+    "prevalence": "<1 in 1,000,000 people worldwide",
+    "mondo": "MONDO:0014039",
+    "names": [
+      "mitochondrial DNA depletion syndrome 11",
+      "mitochondrial DNA maintenance syndrome due to MGME1 deficiency",
+      "mtDNA maintenance syndrome due to MGME1 deficiency",
+      "PEO-myopathy-emaciation syndrome"
+    ],
+    "kinds": [
+      "mitochondrial DNA depletion syndrome 11",
+      "mitochondrial DNA depletion syndrome",
+      "mitochondrial oxidative phosphorylation disorder",
+      "inborn mitochondrial metabolism disorder",
+      "inborn disorder of energy metabolism",
+      "developmental anomaly of metabolic origin",
+      "inborn errors of metabolism",
+      "developmental defect during embryogenesis"
+    ]
+  }
+]

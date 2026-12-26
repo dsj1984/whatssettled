@@ -908,6 +908,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/adapters/medlineplus:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/metamath:
     dependencies:
       '@whatssettled/adapter-kit':
@@ -1066,6 +1078,18 @@ importers:
       '@whatssettled/adapter-kit':
         specifier: workspace:*
         version: link:../../adapter-kit
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
+  packages/adapters/orphanet:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
       zod:
         specifier: 4.6.7
         version: 4.6.7

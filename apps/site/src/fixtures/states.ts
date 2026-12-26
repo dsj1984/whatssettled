@@ -420,6 +420,7 @@ export function buildStates(): Dataset {
   addSettled(b);
   addVerdicts(b);
   addTopic(b);
+  addDiseases(b);
   addWaits(b);
   addShares(b);
   return b.build();
@@ -693,6 +694,56 @@ function addTopic(b: DatasetBuilder): void {
     value: 'partly_settled',
     word: '40 species accepted, 3 names in doubt',
     url: `${EXAMPLE}/list-one/1400`,
+  });
+}
+
+/** What a health agency says about invented diseases, and whether one has a medicine. */
+function addDiseases(b: DatasetBuilder): void {
+  for (const [id, name] of [
+    ['medlineplus', 'Example health agency'],
+    ['orphanet', 'Example list of rare diseases'],
+  ] as const) {
+    b.source({ id, name, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
+  }
+  const diseases = [
+    ['that nobody catches any more', 'medlineplus', 'solved_unspecified', 'Eradicated in 1980.'],
+    ['with a cure', 'medlineplus', 'confirmed', 'Example medicine can cure it.'],
+    ['with a cure for some', 'medlineplus', 'mixed', 'It can be cured when it is found early.'],
+    ['without a cure', 'medlineplus', 'stated_open', 'There is no cure.'],
+    ['that goes away', 'medlineplus', 'candidate', 'Most people get better in a week.'],
+    ['with a treatment', 'medlineplus', 'reported', 'Treatment is with example medicine.'],
+    ['with an approved medicine', 'orphanet', 'confirmed', 'Approved'],
+    ['without an approved medicine', 'orphanet', 'stated_open', 'None found'],
+  ] as const;
+  diseases.forEach(([name, source, value, word], i) => {
+    const id = `S${1410 + i}`;
+    const url = `${EXAMPLE}/${id}`;
+    const from = { source: 'Example health agency', url };
+    b.problem({
+      id: `P${1410 + i}`,
+      title: `Example: a disease ${name}`,
+      fields: ['physics'],
+      statements: [
+        {
+          id,
+          label: 'The cure',
+          finding: null,
+          answers: [
+            { question: 'Is the cause known?', kind: 'yes', answer: 'Yes.', ...from },
+            { question: 'Can it be prevented?', kind: 'no', answer: 'No.', ...from },
+            { question: 'Can it be treated?', kind: 'partly', answer: 'In part.', ...from },
+            {
+              question: 'Can it be cured?',
+              kind: 'unknown',
+              answer: 'See above.',
+              quote: word,
+              ...from,
+            },
+          ],
+        },
+      ],
+    });
+    b.position({ statement: id, source, value, word, url });
   });
 }
 

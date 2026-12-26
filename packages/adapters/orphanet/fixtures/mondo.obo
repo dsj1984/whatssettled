@@ -1,0 +1,66 @@
+format-version: 1.2
+
+[Term]
+id: MONDO:0002457
+name: Treacher-Collins syndrome
+synonym: "Franceschetti-Klein syndrome" EXACT [icd11.foundation:969026676, Orphanet:861]
+synonym: "mandibulofacial dysostosis" RELATED EXCLUDE []
+synonym: "mandibulofacial dysostosis without limb anomalies" EXACT [Orphanet:861]
+synonym: "MFD1" RELATED ABBREVIATION [GARD:0009124]
+synonym: "TCOF" RELATED ABBREVIATION [GARD:0009124]
+synonym: "TCS" RELATED ABBREVIATION [GARD:0009124]
+synonym: "Treacher Collins Syndrome" EXACT [DOID:2908, NCIT:C75018, NORD:1785, OMIMPS:154500] {OMO:0002001="https://w3id.org/information-resource-registry/nord"}
+synonym: "Treacher Collins syndrome" EXACT [DOID:2908, NCIT:C75018, OMIMPS:154500]
+synonym: "Treacher-Collins syndrome" EXACT [icd11.foundation:969026676, Orphanet:861] {OMO:0002001="https://w3id.org/information-resource-registry/clingen"}
+xref: Orphanet:861 {source="MONDO:equivalentTo", source="OMIM:154500"}
+is_a: MONDO:0000426 {source="DOID:2908", source="MONDO:Redundant"} ! autosomal dominant disease
+is_a: MONDO:0002254 {source="DOID:2908", source="MONDO:Redundant", source="NCIT:C75018"} ! syndromic disease
+is_a: MONDO:0015161 {source="Orphanet:861"} ! multiple congenital anomalies/dysmorphic syndrome without intellectual disability
+is_a: MONDO:0015483 {source="Orphanet:861", source="icd11.foundation:969026676"} ! mandibulofacial dysostosis
+
+[Term]
+id: MONDO:0008752
+name: Alexander disease
+synonym: "Alexander disease" EXACT [DOID:4252, icd11.foundation:2023359698, NCIT:C84545, OMIM:203450, Orphanet:58]
+synonym: "alexanders leukodystrophy" RELATED [GARD:0005774]
+synonym: "ALXDRD" RELATED ABBREVIATION []
+synonym: "AxD" EXACT [Orphanet:58]
+synonym: "megalencephaly in infancy accompanied by progressive spasticity and dementia" RELATED [GARD:0005774]
+xref: Orphanet:58 {source="OMIM:203450", source="MONDO:equivalentTo"}
+is_a: MONDO:0005559 {source="Orphanet:58", source="https://orcid.org/0000-0001-5208-3432"} ! neurodegenerative disease
+is_a: MONDO:0019046 {source="DOID:4252", source="NCIT:C84545", source="Orphanet:58", source="icd11.foundation:2023359698"} ! leukodystrophy
+is_a: MONDO:0024237 {source="MONDO:Redundant", source="Orphanet:58", source="https://orcid.org/0000-0001-5208-3432"} ! inherited neurodegenerative disorder
+
+[Term]
+id: MONDO:0016239
+name: cystinosis
+synonym: "cystine diathesis" RELATED [GARD:0006236]
+synonym: "cystine disease" RELATED [GARD:0006236]
+synonym: "cystine storage disease" EXACT [DOID:1064, icd11.foundation:733715856]
+synonym: "Cystinoses" RELATED [GARD:0006236]
+synonym: "cystinosis" EXACT [DOID:1064, ICD10CM:E72.04, icd11.foundation:733715856, NCIT:C2976, Orphanet:213] {OMO:0002001="https://w3id.org/information-resource-registry/clingen"}
+synonym: "Protein defect of cystin transport" EXACT [Orphanet:213]
+xref: Orphanet:213 {source="DOID:1064", source="MONDO:equivalentTo"}
+is_a: MONDO:0003847 {source="MESH:D003554/inferred", source="MONDO:Redundant", source="NCIT:C2976", source="Orphanet:213/inferred"} ! hereditary disease
+is_a: MONDO:0019246 {source="Orphanet:213"} ! inborn disorder of lysosomal amino acid transport
+
+[Term]
+id: MONDO:0018105
+name: Wolfram syndrome
+synonym: "diabetes insipidus, diabetes mellitus, optic atrophy, and deafness syndrome" EXACT [NCIT:C35133]
+synonym: "diabetes insipidus-diabetes mellitus-optic atrophy-deafness syndrome" EXACT [Orphanet:3463]
+synonym: "diabetes mellitus and insipidus with optic atrophy and deafness" EXACT []
+synonym: "DIDMOAD" EXACT ABBREVIATION [NCIT:C35133]
+synonym: "DIDMOAD syndrome" EXACT [Orphanet:3463]
+synonym: "Wolfram syndrome" EXACT [DOID:10632, icd11.foundation:151381747, NCIT:C35133, Orphanet:3463] {OMO:0002001="https://w3id.org/information-resource-registry/clingen"}
+xref: Orphanet:3463 {source="DOID:10632", source="MONDO:equivalentTo"}
+is_a: MONDO:0002254 {source="DOID:10632", source="MONDO:Redundant", source="NCIT:C35133"} ! syndromic disease
+
+[Term]
+id: MONDO:0019079
+name: proximal spinal muscular atrophy
+synonym: "SMA" EXACT ABBREVIATION [Orphanet:70]
+xref: Orphanet:70 {source="MONDO:equivalentTo"}
+is_a: MONDO:0001516 {source="https://orcid.org/0000-0002-2825-0621"} ! spinal muscular atrophy
+is_a: MONDO:0020127 {source="Orphanet:70"} ! hereditary peripheral neuropathy
+is_a: MONDO:0024257 {source="Orphanet:70"} ! hereditary motor neuron disease

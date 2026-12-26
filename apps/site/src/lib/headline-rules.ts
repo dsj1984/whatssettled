@@ -258,6 +258,46 @@ export const LISTED_HEADLINE_TABLE = [
   },
   { rule: 'E31', say: 'Rejected by (source).', when: 'An office refused it' },
   {
+    rule: 'E34',
+    say: 'Wiped out, according to (source).',
+    when: 'A disease that nobody catches any more, anywhere',
+  },
+  {
+    rule: 'E35',
+    say: 'Can be cured, according to (source).',
+    when: 'A health agency says that treatment ends the disease',
+  },
+  {
+    rule: 'E36',
+    say: 'Can be cured in some cases, according to (source).',
+    when: 'It depends on the kind of disease, on the stage, or on who can have the treatment',
+  },
+  {
+    rule: 'E37',
+    say: 'No cure yet, according to (source).',
+    when: 'Treatment can still help, and the page says how far',
+  },
+  {
+    rule: 'E38',
+    say: 'A medicine for it is approved, according to (source).',
+    when: 'An approved use names the disease. The medicine may ease it and not cure it',
+  },
+  {
+    rule: 'E39',
+    say: 'We found no approved medicine for it on the list of (source).',
+    when: 'No approved use names the disease. Other treatment may exist',
+  },
+  {
+    rule: 'E40',
+    say: 'Most people get better, according to (source).',
+    when: 'The body often clears the disease, with or without treatment',
+  },
+  {
+    rule: 'E41',
+    say: 'Can be treated, according to (source). We found no statement about a cure.',
+    when: 'The source describes a treatment and does not say whether it ends the disease',
+  },
+  {
     rule: 'E8',
     say: 'Listed as confirmed by (source).',
     when: 'A list says so, and no list says otherwise',

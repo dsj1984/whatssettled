@@ -1,6 +1,8 @@
 import {
+  answersOf,
   factsOf,
   type Problem,
+  type StatementAnswer,
   type StatementFact,
   type StatementTopic,
   type Tier,
@@ -93,6 +95,15 @@ const TOPIC_READING: Reading = {
   isQuote: false,
 };
 
+/** For the page of a disease. */
+const DISEASE_READING: Reading = {
+  text: 'We pass on what health agencies and medical databases say, as of the day we read them. A treatment or an approved medicine can ease a disease without curing it. Ask a doctor about your own case.',
+  anchor: 'diseases',
+  link: 'How we answer these questions',
+  words: 'In its words',
+  isQuote: true,
+};
+
 /** A page that rests on what lists say, and neither on a proof nor on repeat studies. */
 export interface Listed {
   /** The status group, by its slug. */
@@ -108,6 +119,8 @@ export interface Listed {
   /** A question of mathematics, whose wording holds formulas. */
   isQuestion: boolean;
   lines: ListedLine[];
+  /** The questions that the page of a disease answers one by one. */
+  answers: StatementAnswer[];
   facts: StatementFact[];
   /** The entries of a page about a whole topic. */
   topic: StatementTopic | null;
@@ -183,17 +196,20 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const isQuestion = tier === 'formal';
   const status = statusOfRule(headline_rule).slug;
   const topic = wording ? topicOf(wording.context_json) : null;
+  const answers = wording ? answersOf(wording.context_json) : [];
   const text = wording && wording.body !== problem.title ? wording.body : null;
   return {
     reading: topic
       ? TOPIC_READING
-      : status === 'settled' && !isQuestion
-        ? SETTLED_READING
-        : status === 'open' && !isQuestion
-          ? OPEN_READING
-          : tier && tier in READING
-            ? READING[tier as keyof typeof READING]
-            : READING.empirical,
+      : answers.length > 0
+        ? DISEASE_READING
+        : status === 'settled' && !isQuestion
+          ? SETTLED_READING
+          : status === 'open' && !isQuestion
+            ? OPEN_READING
+            : tier && tier in READING
+              ? READING[tier as keyof typeof READING]
+              : READING.empirical,
     status,
     headline: headlineText(index, statement),
     says:
@@ -217,6 +233,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
         ? formatDate(position.asserted_at)
         : `Seen on ${formatDate(position.observed_at)}`,
     })),
+    answers,
     facts: wording ? factsOf(wording.context_json) : [],
     topic,
     papers: (index.claimLinksByStatement.get(statement.id) ?? []).map(({ claim_id }) => {

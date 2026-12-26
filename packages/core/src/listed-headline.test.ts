@@ -152,6 +152,24 @@ describe('a word that rests on more than a list', () => {
     ['not_replicated', 'advice', 'E29', 'Advised against by Registry A.'],
     ['confirmed', 'regulator', 'E30', 'Approved by Registry A.'],
     ['refuted', 'regulator', 'E31', 'Rejected by Registry A.'],
+    ['candidate', 'cure', 'E40', 'Most people get better, according to Registry A.'],
+    [
+      'reported',
+      'cure',
+      'E41',
+      'Can be treated, according to Registry A. We found no statement about a cure.',
+    ],
+    ['solved_unspecified', 'cure', 'E34', 'Wiped out, according to Registry A.'],
+    ['confirmed', 'cure', 'E35', 'Can be cured, according to Registry A.'],
+    ['mixed', 'cure', 'E36', 'Can be cured in some cases, according to Registry A.'],
+    ['stated_open', 'cure', 'E37', 'No cure yet, according to Registry A.'],
+    ['confirmed', 'medicine', 'E38', 'A medicine for it is approved, according to Registry A.'],
+    [
+      'stated_open',
+      'medicine',
+      'E39',
+      'We found no approved medicine for it on the list of Registry A.',
+    ],
   ] as const)('says %s of %s', (value, kind, rule, text) => {
     expect(listedHeadline({ listed: [said(value, kind)], dissent: [] })).toEqual({
       rule,

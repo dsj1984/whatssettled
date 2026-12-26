@@ -24,7 +24,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   settled: {
     mark: 'listed',
     note: 'A source we name lists it as proved, disproved, solved or given up, and none that we read differs',
-    rules: ['H16', 'E22', 'E23', 'C9', 'I5'],
+    rules: ['H16', 'E22', 'E23', 'E34', 'C9', 'I5'],
   },
   conflicting: { mark: 'problem', note: 'Two checked claims with opposite results', rules: ['H1'] },
   disputed: {
@@ -134,7 +134,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   approved: {
     mark: 'listed',
     note: 'An office allows it under its own rules. That is a decision, and not a study',
-    rules: ['E30'],
+    rules: ['E30', 'E38'],
     finding: true,
   },
   rejected: {
@@ -225,6 +225,42 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     mark: 'none',
     note: 'A page about a whole topic. A part of what the source lists there is still in doubt',
     rules: ['E33'],
+    finding: true,
+  },
+  'can-be-cured': {
+    mark: 'listed',
+    note: 'A health agency says that the disease can be cured',
+    rules: ['E35'],
+    finding: true,
+  },
+  'cured-in-some-cases': {
+    mark: 'none',
+    note: 'A cure depends on the kind of disease, on the stage, or on who can have the treatment',
+    rules: ['E36'],
+    finding: true,
+  },
+  'no-cure-yet': {
+    mark: 'none',
+    note: 'A health agency says so. Treatment can still help',
+    rules: ['E37'],
+    finding: true,
+  },
+  'no-medicine-yet': {
+    mark: 'none',
+    note: 'No approved use on the lists we read names the disease. Other treatment may exist',
+    rules: ['E39'],
+    finding: true,
+  },
+  'most-get-better': {
+    mark: 'none',
+    note: 'A health agency says that most people recover, often without a cure',
+    rules: ['E40'],
+    finding: true,
+  },
+  'can-be-treated': {
+    mark: 'none',
+    note: 'A health agency describes a treatment, and we found no statement about a cure',
+    rules: ['E41'],
     finding: true,
   },
 };

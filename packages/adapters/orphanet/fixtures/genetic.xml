@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JDBOR>
+<Disorder id="2">
+<OrphaCode>58</OrphaCode>
+<ExpertLink lang="en">http://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=58</ExpertLink>
+<Name lang="en">Alexander disease</Name>
+<DisorderType id="21394">
+<Name lang="en">Disease</Name>
+</DisorderType>
+</Disorder>
+<Disorder id="633">
+<OrphaCode>70</OrphaCode>
+<ExpertLink lang="en">http://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=70</ExpertLink>
+<Name lang="en">Proximal spinal muscular atrophy</Name>
+<DisorderType id="21394">
+<Name lang="en">Disease</Name>
+</DisorderType>
+</Disorder>
+<Disorder id="11">
+<OrphaCode>213</OrphaCode>
+<ExpertLink lang="en">http://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=213</ExpertLink>
+<Name lang="en">Cystinosis</Name>
+<DisorderType id="21394">
+<Name lang="en">Disease</Name>
+</DisorderType>
+</Disorder>
+<Disorder id="293">
+<OrphaCode>861</OrphaCode>
+<ExpertLink lang="en">http://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=861</ExpertLink>
+<Name lang="en">Treacher-Collins syndrome</Name>
+<DisorderType id="21401">
+<Name lang="en">Malformation syndrome</Name>
+</DisorderType>
+</Disorder>
+<Disorder id="812">
+<OrphaCode>3463</OrphaCode>
+<ExpertLink lang="en">http://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=3463</ExpertLink>
+<Name lang="en">Wolfram syndrome</Name>
+<DisorderType id="21394">
+<Name lang="en">Disease</Name>
+</DisorderType>
+</Disorder>
+</JDBOR>

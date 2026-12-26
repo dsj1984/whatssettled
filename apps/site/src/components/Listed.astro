@@ -12,7 +12,8 @@ interface Props {
   id: string | undefined;
 }
 const { listed, id } = Astro.props;
-const { says, lines, facts, papers, reading, isQuestion, topic } = listed;
+const { says, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
+const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
 <Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
 {
@@ -37,6 +38,24 @@ const { says, lines, facts, papers, reading, isQuestion, topic } = listed;
           {says.url && <a href={says.url}>Read the question there</a>}
         </p>
       )}
+    </Section>
+  )
+}
+{
+  answers.length > 0 && (
+    <Section title="What is known" note="Each answer links to where it comes from.">
+      <dl class="answers">
+        {answers.map(({ question, kind, answer, quote, source, url }) => (
+          <div>
+            <dt>{question}</dt>
+            <dd>
+              <span class="cell"><Mark mark={SIGNS[kind]} /><span>{answer}</span></span>
+              {quote && <q class="block">{quote}</q>}
+              <a class="small" href={url}>{source}</a>
+            </dd>
+          </div>
+        ))}
+      </dl>
     </Section>
   )
 }

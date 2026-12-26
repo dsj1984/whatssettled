@@ -169,9 +169,23 @@ const READERS: Readonly<Record<string, Read>> = {
   'particle-data-group': ({ group }) => [
     shared('particles', group, 0.7, (name) => `In the same group: ${name}`),
   ],
-  gencc: ({ gene, gene_id, disease, disease_id }) => [
+  gencc: ({ gene, gene_id, disease, disease_id, kinds }) => [
     shared('gene', gene_id, 1, () => `About the same gene, ${gene}`),
     shared('disease', disease_id, 1, () => `About the same disease, ${disease}`),
+    ...textsOf(kinds)
+      .slice(0, 2)
+      .map((kind) => shared('kind', kind, 0.6, () => `Also about ${kind}`)),
+  ],
+  // GenCC, Orphanet and Mondo give the same disease the same number.
+  medlineplus: ({ in_text, mondo, mondo_name }) => [
+    shared('disease', mondo, 1, () => `About the same disease, ${in_text}`),
+    shared('kind', mondo_name, 0.6, (name) => `Also about ${name}`),
+  ],
+  orphanet: ({ in_text, mondo, kinds }) => [
+    shared('disease', mondo, 1, () => `About the same disease, ${in_text}`),
+    ...textsOf(kinds)
+      .slice(0, 2)
+      .map((kind) => shared('kind', kind, 0.6, () => `Also about ${kind}`)),
   ],
   'mammal-diversity': ({ name, family }) => [
     shared('genus', textOf(name)?.split(' ')[0], 1, (genus) => `In the same genus, ${genus}`),

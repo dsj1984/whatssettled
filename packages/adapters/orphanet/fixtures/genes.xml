@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JDBOR>
+<Disorder id=":411510" class="Disorder">
+<Name lang="en">Treacher-Collins syndrome</Name>
+<DisorderGeneAssociationList count="4">
+<DisorderGeneAssociation id=":782379" class="DisorderGeneAssociation">
+<Type id=":218" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) in</Name>
+</Type>
+<Gene id=":664455" class="Gene">
+<Name lang="en">RNA polymerase I and III subunit C</Name>
+<Smb>POLR1C</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="6">
+<SynonymName lang="en">AC40</SynonymName>
+<SynonymName lang="en">RPAC1</SynonymName>
+<SynonymName lang="en">RPA5</SynonymName>
+<SynonymName lang="en">RPA39</SynonymName>
+<SynonymName lang="en">RPA40</SynonymName>
+<SynonymName lang="en">RPC40</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="2">
+<PreviousName lang="en">polymerase (RNA) I polypeptide C, 30kDa</PreviousName>
+<PreviousName lang="en">RNA polymerase I subunit C</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="6">
+<GeneExternalReferenceSourceAssociation id=":704895" class="GeneExternalReferenceSourceAssociation">
+<Reference>20194</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":704894" class="GeneExternalReferenceSourceAssociation">
+<Reference>610060</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":704893" class="GeneExternalReferenceSourceAssociation">
+<Reference>O15160</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":706633" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000171453</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":706634" class="GeneExternalReferenceSourceAssociation">
+<Reference>O15160</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":766359" class="GeneExternalReferenceSourceAssociation">
+<Reference>POLR1C</Reference>
+<ExternalReferenceSource id=":366589" class="ExternalReferenceSource">
+<Source>ClinVar</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":652463" class="Locus">
+<Name>6p21.1</Name>
+</Locus>
+<OrphaNumber>250183</OrphaNumber>
+</Gene>
+<SourceOfValidation>20301704[PMID]</SourceOfValidation>
+</DisorderGeneAssociation>
+<DisorderGeneAssociation id=":782384" class="DisorderGeneAssociation">
+<Type id=":218" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) in</Name>
+</Type>
+<Gene id=":664423" class="Gene">
+<Name lang="en">RNA polymerase I and III subunit D</Name>
+<Smb>POLR1D</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="6">
+<SynonymName lang="en">RPA16</SynonymName>
+<SynonymName lang="en">AC19</SynonymName>
+<SynonymName lang="en">MGC9850</SynonymName>
+<SynonymName lang="en">RPA9</SynonymName>
+<SynonymName lang="en">RPAC2</SynonymName>
+<SynonymName lang="en">RPO1-3</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="2">
+<PreviousName lang="en">RNA polymerase I subunit D</PreviousName>
+<PreviousName lang="en">polymerase (RNA) I polypeptide D, 16kDa</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="7">
+<GeneExternalReferenceSourceAssociation id=":736411" class="GeneExternalReferenceSourceAssociation">
+<Reference>P0DPB5</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":704884" class="GeneExternalReferenceSourceAssociation">
+<Reference>613715</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":706635" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000186184</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":704883" class="GeneExternalReferenceSourceAssociation">
+<Reference>20422</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":706636" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q9Y2S0</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":766354" class="GeneExternalReferenceSourceAssociation">
+<Reference>POLR1D</Reference>
+<ExternalReferenceSource id=":366589" class="ExternalReferenceSource">
+<Source>ClinVar</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":736408" class="GeneExternalReferenceSourceAssociation">
+<Reference>P0DPB6</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":653134" class="Locus">
+<Name>13q12.2</Name>
+</Locus>
+<OrphaNumber>250168</OrphaNumber>
+</Gene>
+<SourceOfValidation>20301704[PMID]</SourceOfValidation>
+</DisorderGeneAssociation>
+<DisorderGeneAssociation id=":781873" class="DisorderGeneAssociation">
+<Type id=":218" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) in</Name>
+</Type>
+<Gene id=":679530" class="Gene">
+<Name lang="en">treacle ribosome biogenesis factor 1</Name>
+<Smb>TCOF1</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="2">
+<SynonymName lang="en">treacle</SynonymName>
+<SynonymName lang="en">TCS</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="1">
+<PreviousName lang="en">Treacher Collins-Franceschetti syndrome 1</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="6">
+<GeneExternalReferenceSourceAssociation id=":698821" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q13428</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":696070" class="GeneExternalReferenceSourceAssociation">
+<Reference>11654</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":764636" class="GeneExternalReferenceSourceAssociation">
+<Reference>TCOF1</Reference>
+<ExternalReferenceSource id=":366589" class="ExternalReferenceSource">
+<Source>ClinVar</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":733036" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q13428</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":706637" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000070814</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":696069" class="GeneExternalReferenceSourceAssociation">
+<Reference>606847</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":652983" class="Locus">
+<Name>5q32-q33.1</Name>
+</Locus>
+<OrphaNumber>120003</OrphaNumber>
+</Gene>
+<SourceOfValidation>20301704[PMID]</SourceOfValidation>
+</DisorderGeneAssociation>
+<DisorderGeneAssociation id=":783766" class="DisorderGeneAssociation">
+<Type id=":218" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) in</Name>
+</Type>
+<Gene id=":668720" class="Gene">
+<Name lang="en">RNA polymerase I subunit B</Name>
+<Smb>POLR1B</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="5">
+<SynonymName lang="en">RPA2</SynonymName>
+<SynonymName lang="en">FLJ10816</SynonymName>
+<SynonymName lang="en">FLJ21921</SynonymName>
+<SynonymName lang="en">RPA135</SynonymName>
+<SynonymName lang="en">Rpo1-2</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="1">
+<PreviousName lang="en">polymerase (RNA) I polypeptide B, 128kDa</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="5">
+<GeneExternalReferenceSourceAssociation id=":736310" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q9H9Y6</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":736313" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000125630</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":736312" class="GeneExternalReferenceSourceAssociation">
+<Reference>602000</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":736311" class="GeneExternalReferenceSourceAssociation">
+<Reference>20454</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":736309" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q9H9Y6</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":652823" class="Locus">
+<Name>2q14.1</Name>
+</Locus>
+<OrphaNumber>597004</OrphaNumber>
+</Gene>
+<SourceOfValidation>25790162[PMID]</SourceOfValidation>
+</DisorderGeneAssociation>
+</DisorderGeneAssociationList>
+<DisorderType id=":368" class="DisorderType">
+<Name lang="en">Malformation syndrome</Name>
+</DisorderType>
+<OrphaCode>861</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=861</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+<Disorder id=":429419" class="Disorder">
+<Name lang="en">Wolfram syndrome</Name>
+<DisorderGeneAssociationList count="2">
+<DisorderGeneAssociation id=":782267" class="DisorderGeneAssociation">
+<Type id=":218" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) in</Name>
+</Type>
+<Gene id=":660028" class="Gene">
+<Name lang="en">CDGSH iron sulfur domain 2</Name>
+<Smb>CISD2</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="6">
+<SynonymName lang="en">endoplasmic reticulum intermembrane small protein</SynonymName>
+<SynonymName lang="en">mitoNEET related 1</SynonymName>
+<SynonymName lang="en">NAF-1</SynonymName>
+<SynonymName lang="en">Miner1</SynonymName>
+<SynonymName lang="en">nutrient-deprivation autophagy factor-1</SynonymName>
+<SynonymName lang="en">ERIS</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="4">
+<PreviousName lang="en">Wolfram syndrome 2</PreviousName>
+<PreviousName lang="en">WFS2</PreviousName>
+<PreviousName lang="en">ZCD2</PreviousName>
+<PreviousName lang="en">zinc finger, CDGSH-type domain 2</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="6">
+<GeneExternalReferenceSourceAssociation id=":701905" class="GeneExternalReferenceSourceAssociation">
+<Reference>611507</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":701904" class="GeneExternalReferenceSourceAssociation">
+<Reference>24212</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":701906" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q8N5K1</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":733110" class="GeneExternalReferenceSourceAssociation">
+<Reference>Q8N5K1</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":765902" class="GeneExternalReferenceSourceAssociation">
+<Reference>CISD2</Reference>
+<ExternalReferenceSource id=":366589" class="ExternalReferenceSource">
+<Source>ClinVar</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":707170" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000145354</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":652509" class="Locus">
+<Name>4q24</Name>
+</Locus>
+<OrphaNumber>166722</OrphaNumber>
+</Gene>
+<SourceOfValidation/>
+</DisorderGeneAssociation>
+<DisorderGeneAssociation id=":784923" class="DisorderGeneAssociation">
+<Type id=":206" class="DisorderGeneAssociationType">
+<Name lang="en">Disease-causing germline mutation(s) (loss of function) in</Name>
+</Type>
+<Gene id=":680601" class="Gene">
+<Name lang="en">wolframin ER transmembrane glycoprotein</Name>
+<Smb>WFS1</Smb>
+<SynonymSymbolList count="0">
+</SynonymSymbolList>
+<SynonymNameList count="2">
+<SynonymName lang="en">DIDMOAD</SynonymName>
+<SynonymName lang="en">WFS</SynonymName>
+</SynonymNameList>
+<PreviousSymbolList count="0">
+</PreviousSymbolList>
+<PreviousNameList count="4">
+<PreviousName lang="en">Wolfram syndrome 1 (wolframin)</PreviousName>
+<PreviousName lang="en">DFNA38</PreviousName>
+<PreviousName lang="en">DFNA6</PreviousName>
+<PreviousName lang="en">DFNA14</PreviousName>
+</PreviousNameList>
+<GeneType id=":384" class="GeneType">
+<Name lang="en">gene with protein product</Name>
+</GeneType>
+<GeneExternalReferenceSourceAssociationList count="6">
+<GeneExternalReferenceSourceAssociation id=":696360" class="GeneExternalReferenceSourceAssociation">
+<Reference>12762</Reference>
+<ExternalReferenceSource id=":366571" class="ExternalReferenceSource">
+<Source>HGNC</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":707171" class="GeneExternalReferenceSourceAssociation">
+<Reference>ENSG00000109501</Reference>
+<ExternalReferenceSource id=":366569" class="ExternalReferenceSource">
+<Source>Ensembl</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":764737" class="GeneExternalReferenceSourceAssociation">
+<Reference>WFS1</Reference>
+<ExternalReferenceSource id=":366589" class="ExternalReferenceSource">
+<Source>ClinVar</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":707172" class="GeneExternalReferenceSourceAssociation">
+<Reference>O76024</Reference>
+<ExternalReferenceSource id=":366578" class="ExternalReferenceSource">
+<Source>Reactome</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":698926" class="GeneExternalReferenceSourceAssociation">
+<Reference>O76024</Reference>
+<ExternalReferenceSource id=":366573" class="ExternalReferenceSource">
+<Source>SwissProt</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+<GeneExternalReferenceSourceAssociation id=":696359" class="GeneExternalReferenceSourceAssociation">
+<Reference>606201</Reference>
+<ExternalReferenceSource id=":366572" class="ExternalReferenceSource">
+<Source>OMIM</Source>
+</ExternalReferenceSource>
+</GeneExternalReferenceSourceAssociation>
+</GeneExternalReferenceSourceAssociationList>
+<Locus id=":652550" class="Locus">
+<Name>4p16.1</Name>
+</Locus>
+<OrphaNumber>120514</OrphaNumber>
+</Gene>
+<SourceOfValidation>16806192[PMID]_12913071[PMID]</SourceOfValidation>
+</DisorderGeneAssociation>
+</DisorderGeneAssociationList>
+<DisorderType id=":358" class="DisorderType">
+<Name lang="en">Disease</Name>
+</DisorderType>
+<OrphaCode>3463</OrphaCode>
+<DisorderGroup id=":394" class="DisorderGroup">
+<Name lang="en">Disorder</Name>
+</DisorderGroup>
+<ExpertLinkList count="1">
+<ExpertLink>https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&amp;Expert=3463</ExpertLink>
+</ExpertLinkList>
+</Disorder>
+</JDBOR>

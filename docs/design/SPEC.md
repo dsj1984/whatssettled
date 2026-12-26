@@ -1434,6 +1434,14 @@ These rules come first when a source with a list of its own takes a position:
 | E29 | `not_replicated` by such panels only | Advised against by {source}. |
 | E30 | `confirmed` by regulators only | Approved by {source}. |
 | E31 | `refuted` by regulators only | Rejected by {source}. |
+| E34 | `solved_unspecified` for a disease | Wiped out, according to {source}. |
+| E35 | `confirmed` for the cure of a disease | Can be cured, according to {source}. |
+| E36 | `mixed` for the cure of a disease | Can be cured in some cases, according to {source}. |
+| E37 | `stated_open` for the cure of a disease | No cure yet, according to {source}. |
+| E38 | `confirmed` for a medicine for a disease | A medicine for it is approved, according to {source}. |
+| E39 | `stated_open` for a medicine for a disease | We found no approved medicine for it on the list of {source}. |
+| E40 | `candidate` for the cure of a disease | Most people get better, according to {source}. |
+| E41 | `reported` for the cure of a disease | Can be treated, according to {source}. We found no statement about a cure. |
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
