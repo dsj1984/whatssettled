@@ -1,4 +1,5 @@
 import { expect } from '@playwright/test';
+import { DONATE_URL } from '../src/lib/links.ts';
 import { PAGES } from './pages.ts';
 import { test } from './test.ts';
 
@@ -243,6 +244,17 @@ test('links to How it works lead to the same part of About', async ({ page }) =>
   await expect(page.locator('#periods p')).toBeInViewport();
   await page.goto('/how-it-works/corrections');
   await expect(page).toHaveURL(PAGES.corrections);
+});
+
+test('giving opens Stripe in a new page, after saying that it cannot be refunded', async ({
+  page,
+}) => {
+  await page.goto(PAGES.donate);
+  const give = page.getByRole('link', { name: 'Donate with Stripe' });
+  await expect(give).toHaveAttribute('href', DONATE_URL);
+  await expect(give).toHaveAttribute('target', '_blank');
+  await expect(give).toHaveAccessibleDescription(/non-refundable/);
+  await expect(give).toBeInViewport({ ratio: 1 });
 });
 
 test('a reader can report an error with or without a GitHub account', async ({ page }) => {
