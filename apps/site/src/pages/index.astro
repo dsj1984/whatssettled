@@ -9,7 +9,7 @@ import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
 
 const index = siteIndex();
-const changes = topChanges(index, 3);
+const changes = topChanges(index, 6);
 ---
 <Page
   title="What’s Settled"
@@ -19,7 +19,6 @@ const changes = topChanges(index, 3);
 >
   <div class="hero">
     <h1>{INTRO}</h1>
-    <p>{INTRO_LINE}</p>
     <SearchForm big />
   </div>
   <AreaCards areas={areaMenu(index)} />
