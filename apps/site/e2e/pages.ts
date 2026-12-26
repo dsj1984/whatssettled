@@ -33,7 +33,7 @@ export const PAGES = {
   reason: '/disagreements/reason/different-versions',
   settled: '/settled',
   rings: '/browse/field/physics',
-  waits: '/waits',
+  ai: '/ai',
   changes: '/changes',
   changesIn: '/changes/life',
   ours: '/changes/ours',

@@ -24,7 +24,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/disagreements/reason/{reason}` | The same, for one kind of disagreement |
 | `/disagreements/source/{source}` | The same, for one source |
 | `/settled` | How much is settled: a ring for each whole field |
-| `/waits` | How long answers took, and what became of early drug approvals |
+| `/ai` | Whether AI speeds up answers: what it helped answer, by month, and who checked it |
 | `/changes` | Statuses that moved because of news, newest first |
 | `/changes/{area}` | The same for one of the six areas: `math`, `physical`, `engineering`, `life`, `society` or `humanities` |
 | `/changes/feed/{what}.xml` | The same as an Atom feed: `all`, an area, or a whole field such as `medicine` |

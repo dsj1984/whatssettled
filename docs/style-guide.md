@@ -134,7 +134,7 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
 - Every mark has its name in words beside it. Shape carries the meaning, not
   color.
 - Never add marks up: no totals, percentages or progress bars. The exceptions, the
-  rings, the bars under the fields on the home page and early drug approvals on `/waits`, are in [SPEC 6.5](design/SPEC.md#65-pages).
+  rings, the bars under the fields on the home page and the answers on `/ai`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that
   collections count in small groups. `RingNote` links to the explanation, once on
@@ -164,6 +164,7 @@ These are in `apps/site/src/components/`.
 | `DisagreementList` | Any list of disagreements |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |
+| `MonthBars` | How many answers came in each month, with a dark part where two are compared |
 | `Section` | Every section of a page: name and note, then content |
 | `Answer` | "Where it stands", at the top of a page |
 | `Related` | The last links of a page: problems worth reading next, grouped by the reason |

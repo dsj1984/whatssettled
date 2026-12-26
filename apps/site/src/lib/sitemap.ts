@@ -13,7 +13,7 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/browse',
     '/disagreements',
     '/settled',
-    '/waits',
+    '/ai',
     '/changes',
     ...AREAS.map(({ slug }) => `/changes/${slug}`),
     '/changes/ours',

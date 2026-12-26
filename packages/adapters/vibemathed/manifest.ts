@@ -29,6 +29,7 @@ export const manifest = defineManifest({
     'asked_by',
     'asked_in',
     'checked',
+    'claimed_on',
     'erdos',
     'group',
     'model',

@@ -55,7 +55,18 @@ it('gives no direction to a solved problem of Erdős', () => {
   expect(new Set(values)).toEqual(new Set(['solved_unspecified']));
 });
 
-it('reads only whole results that somebody else has checked', () => {
+it('counts a claim that nobody else has checked, and takes no status from it', () => {
+  const claims = records.filter(({ native_id }) => native_id.endsWith(':unchecked'));
+  expect(claims.length).toBeGreaterThan(0);
+  for (const { native_id, fields } of claims) {
+    expect(Object.keys(fields)).toEqual(['claimed_on', 'group']);
+    const facts = factsOf(native_id);
+    expect(facts.page).toBeNull();
+    expect([...facts.statements, ...facts.positions, ...facts.refs]).toEqual([]);
+  }
+});
+
+it('gives a status only to whole results that somebody else has checked', () => {
   const { problems } = JSON.parse(item.body) as {
     problems: { slug: string; resolution: string; verification: string }[];
   };

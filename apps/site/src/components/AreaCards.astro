@@ -1,5 +1,6 @@
 ---
 import { count } from '../explore/view.ts';
+import { aiAnswers, monthName } from '../lib/ai-answers.ts';
 import { SHORT_NAMES } from '../lib/areas.ts';
 import { activeProblems } from '../lib/lists.ts';
 import { allShares, areaShares, overallShare, percentSettled } from '../lib/settled-share.ts';
@@ -19,6 +20,7 @@ const settledIn = new Map(
     shares.map((share) => [share.field, percentSettled(share)]),
   ),
 );
+const ai = aiAnswers(siteIndex());
 const overall = overallShare(siteIndex());
 const figures = [
   { href: '/browse', figure: count(activeProblems(siteIndex()).length), words: 'problems' },
@@ -90,4 +92,9 @@ const cards = Astro.props.areas.map((area) => ({
     }
   </ul>
   <p class="areas-note"><RingNote /></p>
+  {ai.first && (
+    <p class="areas-note">
+      AI has helped answer {count(ai.answers.length)} math questions since {monthName(ai.first)}. <a href="/ai">Is it speeding up answers?</a>
+    </p>
+  )}
 </section>

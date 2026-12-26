@@ -49,7 +49,7 @@ it('counts a clear yes or no as settled, and nothing else', () => {
   const left = clear.filter(({ id }) => !unclear.has(id) && !settled.has(id));
   // Someone claims a checked proof of each, and a list still calls it open.
   expect(left.map(({ title }) => title)).toContain('Riemann hypothesis');
-  expect(left.every(({ id }) => ['P2', 'P3', 'P4', 'P8', 'P921'].includes(id))).toBe(true);
+  expect(left.every(({ id }) => ['P2', 'P3', 'P4', 'P8', 'P921', 'P1434'].includes(id))).toBe(true);
 });
 
 it('adds up to 100%, with the same three lines and one period for every ring', () => {
