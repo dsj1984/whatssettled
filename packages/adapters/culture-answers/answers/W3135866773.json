@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3135866773",
+    "name": "Fiddyment and others"
+  },
+  "list": "Girding the loins? Direct evidence of the use of a medieval English parchment birthing girdle from biomolecular analysis",
+  "url": "https://doi.org/10.1098/rsos.202055",
+  "topic": "Manuscripts",
+  "decided": "2021",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "birth-girdle": {
+      "title": "Was a medieval parchment girdle really worn during childbirth?",
+      "verdict": "argued",
+      "word": "actively used during childbirth",
+      "quote": "This suggests that the birth roll was actively used during childbirth.",
+      "details": {
+        "What the paper says": "Yes. It carries traces of the fluids of birth, and of honey, milk and other remedies.",
+        "Authors": "Fiddyment and others"
+      }
+    }
+  }
+}

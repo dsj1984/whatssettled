@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2511437404",
+    "name": "Kramer and others"
+  },
+  "list": "Impact of ASHRAE’s museum climate classes on energy consumption and indoor climate fluctuations: Full-scale measurements in museum Hermitage Amsterdam",
+  "url": "https://doi.org/10.1016/j.enbuild.2016.08.016",
+  "topic": "Museums",
+  "decided": "2016",
+  "subfield": "own:museums",
+  "answers": {
+    "climate-classes": {
+      "title": "Does letting the climate of a museum vary a little save much energy?",
+      "verdict": "found",
+      "word": "Class AA saved 49% and Class A saved 63%",
+      "quote": "The results show that Class AA saved 49% and Class A saved 63% compared to the Reference setpoint strategy.",
+      "details": {
+        "What the paper says": "Yes. It saved about half or more in a year of tests at the Hermitage Amsterdam.",
+        "Authors": "Kramer and others"
+      }
+    }
+  }
+}

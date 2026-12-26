@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4385247120",
+    "name": "Parcero-Oubina and others"
+  },
+  "list": "Remote Sensing and GIS Modelling of Roman Roads in South West Britain",
+  "url": "https://doi.org/10.5334/jcaa.109",
+  "topic": "Roman roads",
+  "decided": "2023",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "south-west-britain": {
+      "title": "Were the Roman roads of south-west Britain laid out for carts?",
+      "verdict": "argued",
+      "word": "privileged the movement of animal-drawn wheel vehicles",
+      "quote": "The results indicate that this network privileged the movement of animal-drawn wheel vehicles, avoiding where possible areas subject to flooding risks.",
+      "details": {
+        "What the paper says": "Yes. The routes suit carts drawn by animals, and they avoid land that floods.",
+        "Authors": "Parcero-Oubina and others"
+      }
+    }
+  }
+}

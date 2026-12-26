@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7208750983",
+    "name": "Sims-Williams"
+  },
+  "list": "Bactrian in Two Scripts",
+  "url": "https://doi.org/10.1163/15728536-06803002",
+  "topic": "Writing systems",
+  "decided": "2025",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "kushan-script": {
+      "title": "Which language is written in the Kushan script?",
+      "verdict": "settled",
+      "word": "Bactrian",
+      "quote": "the overall conclusion that the language of the texts in this script is Bactrian",
+      "details": {
+        "What the paper says": "Bactrian, an Iranian language.",
+        "Authors": "Sims-Williams"
+      }
+    }
+  }
+}

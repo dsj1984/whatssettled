@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4285388055",
+    "name": "Corazza and others"
+  },
+  "list": "Unsupervised deep learning supports reclassification of Bronze age cypriot writing system",
+  "url": "https://doi.org/10.1371/journal.pone.0269544",
+  "topic": "Writing systems",
+  "decided": "2022",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "cypro-minoan": {
+      "title": "Is Cypro-Minoan one script or several?",
+      "verdict": "argued",
+      "word": "a unitary, single Cypro-Minoan script",
+      "quote": "the validation of a unitary, single Cypro-Minoan script, rather than the current division into three subgroups",
+      "details": {
+        "What the paper says": "One. The signs differ mostly because they were written on different objects.",
+        "Authors": "Corazza and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2796115062",
+    "name": "Noble and others"
+  },
+  "list": "The development of the Pictish symbol system: inscribing identity beyond the edges of Empire",
+  "url": "https://doi.org/10.15184/aqy.2018.68",
+  "topic": "Writing systems",
+  "decided": "2018",
+  "subfield": "own:writing-systems",
+  "answers": {
+    "pictish-symbols": {
+      "title": "Were the Pictish symbols a kind of writing?",
+      "verdict": "argued",
+      "word": "probably an elaborate, non-alphabetic writing system",
+      "quote": "These symbols were probably an elaborate, non-alphabetic writing system",
+      "details": {
+        "What the paper says": "Probably, though not with an alphabet.",
+        "Authors": "Noble and others"
+      }
+    }
+  }
+}

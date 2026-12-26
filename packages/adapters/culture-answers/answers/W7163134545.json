@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7163134545",
+    "name": "Eriksson and Koivikko"
+  },
+  "list": "Falken 1631–1651: The Identification, Initial Archaeological Survey and Reconstruction of the Wreck of a Swedish Warship Located in the Finnish Archipelago",
+  "url": "https://doi.org/10.1080/10572414.2026.2659665",
+  "topic": "Lost ships",
+  "decided": "2026",
+  "subfield": "own:lost-things",
+  "answers": {
+    "falken": {
+      "title": "Which ship is the Varmbådan Wreck in the Finnish archipelago?",
+      "verdict": "settled",
+      "word": "the Swedish warship Falken",
+      "quote": "Recent research has identified the ship as the Swedish warship Falken, built in Stockholm in 1631, and which sank in 1651.",
+      "details": {
+        "What the paper says": "The Swedish warship Falken, which was built in 1631 and sank in 1651.",
+        "Authors": "Eriksson and Koivikko"
+      }
+    }
+  }
+}

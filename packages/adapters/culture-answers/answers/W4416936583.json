@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4416936583",
+    "name": "Pap and others"
+  },
+  "list": "Who Lies in the Five Mass Graves of the 1526 Battle of Mohács?",
+  "url": "https://doi.org/10.1007/s10761-025-00808-3",
+  "topic": "Historical events",
+  "decided": "2025",
+  "subfield": "own:historical-events",
+  "answers": {
+    "mohacs-graves": {
+      "title": "Do the mass graves of Mohács hold prisoners executed after the battle of 1526?",
+      "verdict": "argued",
+      "word": "killed in combat, not prisoners executed",
+      "quote": "Evidence suggests the graves contain multiethnic soldiers—including German Landsknechts—killed in combat, not prisoners executed August 31, 1526, as previously hypothesized.",
+      "details": {
+        "What the paper says": "No. They seem to hold soldiers of several peoples who died in the fighting.",
+        "Authors": "Pap and others"
+      }
+    }
+  }
+}

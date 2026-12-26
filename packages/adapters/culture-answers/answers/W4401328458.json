@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4401328458",
+    "name": "Cao and others"
+  },
+  "list": "Reexamining the Kuleshov effect: Behavioral and neural evidence from authentic film experiments",
+  "url": "https://doi.org/10.1371/journal.pone.0308295",
+  "topic": "Film",
+  "decided": "2024",
+  "subfield": "own:film",
+  "answers": {
+    "kuleshov-effect": {
+      "title": "Does the Kuleshov effect exist in real films?",
+      "verdict": "argued",
+      "word": "affirm the existence of the Kuleshov effect",
+      "quote": "These results affirm the existence of the Kuleshov effect within authentic films.",
+      "details": {
+        "What the paper says": "Yes. Viewers read fear or joy into a neutral face after a fearful or happy scene.",
+        "Authors": "Cao and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4321371703",
+    "name": "Castro and others"
+  },
+  "list": "The Ribadeo I Shipwreck, Galleon “San Giacomo di Galizia”—From Excavation to Interpretation",
+  "url": "https://doi.org/10.3390/heritage6020112",
+  "topic": "Lost ships",
+  "decided": "2023",
+  "subfield": "own:lost-things",
+  "answers": {
+    "ribadeo": {
+      "title": "Which ship is the wreck found at Ribadeo in Spain in 2011?",
+      "verdict": "settled",
+      "word": "identified as the San Giacomo di Galizia",
+      "quote": "The Ribadeo shipwreck, identified as the San Giacomo di Galizia, lost in 1597 at Ribadeo",
+      "details": {
+        "What the paper says": "The San Giacomo di Galizia, a warship of Spain that was lost in 1597.",
+        "Authors": "Castro and others"
+      }
+    }
+  }
+}

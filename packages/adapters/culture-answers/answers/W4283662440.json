@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4283662440",
+    "name": "Malešič and others"
+  },
+  "list": "Evaluation of Bookkeeper mass deacidification based on historical book papers",
+  "url": "https://doi.org/10.1007/s10570-022-04681-9",
+  "topic": "Conservation",
+  "decided": "2022",
+  "subfield": "own:heritage",
+  "answers": {
+    "bookkeeper": {
+      "title": "Does deacidifying old books with the Bookkeeper process make them last much longer?",
+      "verdict": "not_found",
+      "word": "highly limited",
+      "quote": "paper lifetime prolongation after Bookkeeper deacidification treatment is highly limited for most of the investigated paper samples",
+      "details": {
+        "What the paper says": "No, for most of the old papers tested. The gain was small.",
+        "Authors": "Malešič and others"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w7215067278",
+    "name": "Lewis and Crema"
+  },
+  "list": "Generative inference model reveals political and economic motivations for road construction in past societies",
+  "url": "https://doi.org/10.1057/s41599-026-09179-4",
+  "topic": "Roman roads",
+  "decided": "2026",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "one-rule-for-slopes": {
+      "title": "Did Roman road builders follow one rule for how steep a road could be?",
+      "verdict": "argued",
+      "word": "not conforming to a single unifying straightness-gradient trade-off",
+      "quote": "Our results reveal substantial variability, with Roman roads not conforming to a single unifying straightness-gradient trade-off.",
+      "details": {
+        "What the paper says": "No. In Wales, how much a road avoided slopes differed from road to road.",
+        "Authors": "Lewis and Crema"
+      }
+    }
+  }
+}

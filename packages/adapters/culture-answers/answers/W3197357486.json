@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w3197357486",
+    "name": "Redfern"
+  },
+  "list": "Colour palettes in US film trailers: a comparative analysis of movie barcode",
+  "url": "https://doi.org/10.6092/issn.2532-8816/12468",
+  "topic": "Film",
+  "decided": "2021",
+  "subfield": "own:film",
+  "answers": {
+    "trailer-colours": {
+      "title": "Do film trailers use different colours for each genre?",
+      "verdict": "argued",
+      "word": "colours in the nine genres are similar",
+      "quote": "The results show that colours in the nine genres are similar",
+      "details": {
+        "What the paper says": "Hardly. Dark orange and blue tones lead in all nine genres.",
+        "Authors": "Redfern"
+      }
+    }
+  }
+}

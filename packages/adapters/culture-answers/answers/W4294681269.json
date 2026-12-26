@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4294681269",
+    "name": "Ripoll and others"
+  },
+  "list": "Evaluation of nanoparticulate consolidants applied to Novelda Stone (Spain)",
+  "url": "https://doi.org/10.3989/mc.2022.11621",
+  "topic": "Conservation",
+  "decided": "2022",
+  "subfield": "own:heritage",
+  "answers": {
+    "novelda-stone": {
+      "title": "Can nanoparticles strengthen decaying Novelda stone?",
+      "verdict": "not_found",
+      "word": "none of the treatments is suitable",
+      "quote": "we can conclude that none of the treatments is suitable for the treatment of Novelda stone",
+      "details": {
+        "What the paper says": "None of the treatments tested was suitable.",
+        "Authors": "Ripoll and others"
+      }
+    }
+  }
+}

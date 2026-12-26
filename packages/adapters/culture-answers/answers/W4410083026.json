@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4410083026",
+    "name": "de Lara"
+  },
+  "list": "ILLUMINATING THE PARTHENON",
+  "url": "https://doi.org/10.1017/s0068245424000145",
+  "topic": "Classics",
+  "decided": "2025",
+  "subfield": "1205",
+  "answers": {
+    "parthenon-light": {
+      "title": "Was it bright inside the Parthenon?",
+      "verdict": "argued",
+      "word": "generally quite dark and dim",
+      "quote": "The results suggest that this temple, contrary to long-standing beliefs that imagined the interior as a ‘bright marble space’, was generally quite dark and dim.",
+      "details": {
+        "What the paper says": "No. By a computer model of the light, it was mostly dark.",
+        "Authors": "de Lara"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4409459851",
+    "name": "Trupp and others"
+  },
+  "list": "The impact of viewing art on well-being—a systematic review of the evidence base and suggested mechanisms",
+  "url": "https://doi.org/10.1080/17439760.2025.2481041",
+  "topic": "Museums",
+  "decided": "2025",
+  "subfield": "own:museums",
+  "answers": {
+    "art-wellbeing": {
+      "title": "Does looking at art improve every kind of well-being?",
+      "verdict": "mixed",
+      "word": "no strong support for other well-being outcomes",
+      "quote": "While convergent evidence exists for eudemonic well-being, we found no strong support for other well-being outcomes.",
+      "details": {
+        "What the paper says": "No. Studies agree on a sense of meaning and growth, and not on other kinds.",
+        "Authors": "Trupp and others"
+      }
+    }
+  }
+}
