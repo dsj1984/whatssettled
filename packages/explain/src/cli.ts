@@ -16,6 +16,8 @@ import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { tellOwner } from './limits.ts';
 import { createAnthropicModel } from './model.ts';
 import { RECENT_CAP_USD, WRITING_CAP_USD, worstCost } from './money.ts';
+import { NEWS_USAGE, newsCommand } from './news/cli.ts';
+import { newsState } from './news/state.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
 import { outcomeState } from './outcomes/state.ts';
 import { buildPack } from './pack.ts';
@@ -43,6 +45,7 @@ ${QUESTIONS_USAGE}
 ${CHECKABLE_USAGE}
 ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
+${NEWS_USAGE}
 
 --data defaults to ./data. "run" needs one of the two API keys and spends money, up to
 $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
@@ -71,6 +74,8 @@ const { values, positionals } = parseArgs({
     by: { type: 'string' },
     writers: { type: 'string' },
     recent: { type: 'boolean', default: false },
+    problems: { type: 'string' },
+    since: { type: 'string' },
   },
 });
 const [command, subject, third] = positionals;
@@ -121,6 +126,7 @@ async function main(): Promise<void> {
   const checkable = await checkableState.read(values.data);
   const answers = await answerState.read(values.data);
   const outcomes = await outcomeState.read(values.data);
+  const news = await newsState.read(values.data);
   if (command === 'answers') {
     await answersCommand(subject, {
       store,
@@ -131,6 +137,24 @@ async function main(): Promise<void> {
         ...texts.batches,
         ...questions.batches,
         ...checkable.batches,
+        ...outcomes.batches,
+        ...news.batches,
+      ],
+      keepGoing,
+    });
+    return;
+  }
+  if (command === 'news') {
+    await newsCommand(subject, {
+      store,
+      root: values.data,
+      problems: values.problems,
+      since: values.since,
+      otherCharges: () => [
+        ...texts.batches,
+        ...questions.batches,
+        ...checkable.batches,
+        ...answers.batches,
         ...outcomes.batches,
       ],
       keepGoing,
@@ -150,6 +174,7 @@ async function main(): Promise<void> {
         ...questions.batches,
         ...checkable.batches,
         ...answers.batches,
+        ...news.batches,
       ],
       keepGoing,
     });
@@ -177,6 +202,7 @@ async function main(): Promise<void> {
         ...questions.batches,
         ...answers.batches,
         ...outcomes.batches,
+        ...news.batches,
       ];
       await checkableCommand(subject, { ...common, reader: readOnce(common.reader), otherCharges });
       return;
@@ -186,6 +212,7 @@ async function main(): Promise<void> {
       ...checkable.batches,
       ...answers.batches,
       ...outcomes.batches,
+      ...news.batches,
     ];
     await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
     return;
@@ -283,6 +310,7 @@ async function main(): Promise<void> {
       ...checkable.batches,
       ...answers.batches,
       ...outcomes.batches,
+      ...news.batches,
     ],
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.

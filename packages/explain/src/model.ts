@@ -12,6 +12,7 @@ import {
   NO_USAGE,
   pricedAs,
   regionFactor,
+  SEARCH_USD,
   type Usage,
 } from './money.ts';
 import { outcomeCheckSchema, outcomeDraftSchema } from './outcomes/schema.ts';
@@ -94,6 +95,19 @@ export function toBatchRequest(
   };
 }
 
+/**
+ * The JSON of the reply. A reply that used a tool can put remarks before it, and comes in
+ * several pieces when it cites what it read.
+ */
+function answerIn({ content }: Anthropic.Message): string {
+  const lastTool = content.findLastIndex((block) => block.type.endsWith('_tool_result'));
+  const text = content
+    .slice(lastTool + 1)
+    .flatMap((block) => (block.type === 'text' ? block.text : []))
+    .join('');
+  return lastTool < 0 ? text : text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1);
+}
+
 export function readMessage(message: Anthropic.Message): ModelReply {
   const { usage } = message;
   const spent: Usage = {
@@ -105,14 +119,14 @@ export function readMessage(message: Anthropic.Message): ModelReply {
     output_tokens: usage.output_tokens,
   };
   const region = usage.inference_geo ?? undefined;
-  const usd = costOf(spent, pricedAs(message.model)) * regionFactor(region);
+  const searches = usage.server_tool_use?.web_search_requests ?? 0;
+  const usd = costOf(spent, pricedAs(message.model)) * regionFactor(region) + searches * SEARCH_USD;
   // A refusal, a cut-off or `schema_enforcement_failed` can leave JSON that parses but is not whole.
   if (message.stop_reason !== 'end_turn') {
     return { json: null, reason: `stopped with ${message.stop_reason}`, usage: spent, usd, region };
   }
-  const text = message.content.findLast((block) => block.type === 'text')?.text ?? '';
   try {
-    return { json: JSON.parse(text), reason: null, usage: spent, usd, region };
+    return { json: JSON.parse(answerIn(message)), reason: null, usage: spent, usd, region };
   } catch {
     return { json: null, reason: 'the reply was not JSON', usage: spent, usd, region };
   }
