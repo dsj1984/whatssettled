@@ -16,7 +16,7 @@ export const manifest = defineManifest({
   file: { dir: 'packages/adapters/health-reviews/results', extensions: ['.json'] },
   license: {
     spdx: 'CC-BY-4.0',
-    note: 'Each page names and links its review',
+    note: 'One, by the World Health Organization, is under CC BY 3.0 IGO. Each page names and links its review',
     checkedAt: '2026-12-26',
   },
   access: {
@@ -25,7 +25,7 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-26',
   },
   attribution:
-    'The authors of 246 systematic reviews, some of them Cochrane reviews, each named on its page',
+    'The authors of 249 reviews and guidelines, some of them Cochrane reviews, each named on its page',
   stores: [
     'authors',
     'certainty',

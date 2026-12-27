@@ -26,6 +26,14 @@ const STATEMENTS: Readonly<Record<string, string | null>> = {
   'yang-mills-the-maths-gap': null,
 };
 
+/**
+ * The problems that no other source opens a page for, with the class of mathematics they are
+ * in and the small pages that stood in for them, whose addresses lead here.
+ */
+const PAGES: Readonly<Record<string, { subfield: string; replaces: readonly string[] }>> = {
+  'hodge-conjecture': { subfield: 'msc:14', replaces: ['arxiv-problem:2105.04695'] },
+};
+
 const PRIZE = 1_000_000;
 
 const ENTITIES: Readonly<Record<string, string>> = { amp: '&', '#038': '&', '#8217': '’' };
@@ -53,7 +61,7 @@ function sectionsOf(html: string) {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     return sectionsOf(item.body).flatMap(({ heading, tiles }) =>
@@ -71,7 +79,18 @@ export const adapter = defineAdapter({
     const value = readStatus(SECTIONS, section);
     const key = record.native_id;
     const statement = readStatus(STATEMENTS, key);
+    const page = PAGES[key];
     return {
+      ...(page
+        ? {
+            page: {
+              key: `clay:${key}`,
+              title: record.title ?? key,
+              subfields: [page.subfield],
+              replaces: [...page.replaces],
+            },
+          }
+        : {}),
       statements: [
         {
           key,

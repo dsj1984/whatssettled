@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "pmc4019876",
+    "name": "Hauser and others"
+  },
+  "list": "The mystery of language evolution",
+  "url": "https://doi.org/10.3389/fpsyg.2014.00401",
+  "topic": "The origin of language",
+  "decided": "2014",
+  "subfield": "1203",
+  "answers": {
+    "origin-of-language": {
+      "title": "How did human language begin?",
+      "verdict": "open",
+      "word": "remain as mysterious as ever",
+      "quote": "the most fundamental questions about the origins and evolution of our linguistic capacity remain as mysterious as ever",
+      "details": {
+        "What the paper says": "Nobody knows. Animals, fossils and genes have told us little so far.",
+        "Authors": "Hauser and others"
+      }
+    }
+  }
+}

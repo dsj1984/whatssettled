@@ -1,0 +1,16 @@
+{
+  "doi": "10.5334/pb.274",
+  "published": "2018-06-01",
+  "title": "Why Humans Fail in Solving the Monty Hall Dilemma: A Systematic Review",
+  "authors": "Saenen et al. (2018)",
+  "results": {
+    "monty-hall": {
+      "title": "Should you switch doors in the Monty Hall problem?",
+      "topic": "The Monty Hall problem",
+      "subfield": "msc:60",
+      "result": "proved",
+      "word": "switching is the optimal behaviour",
+      "finding": "By applying Bayes’ Theorem with the correct prior, and marginal likelihoods, it can be derived that switching is the optimal behaviour with a probability of 2/3 to win the prize, while sticking to the initial choice only yields a 1/3 probability."
+    }
+  }
+}

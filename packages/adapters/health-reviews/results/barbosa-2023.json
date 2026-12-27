@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s12941-023-00623-w",
+  "published": "2023-08-07",
+  "title": "Pan-American Guidelines for the treatment of SARS-CoV-2/COVID-19: a joint evidence-based guideline of the Brazilian Society of Infectious Diseases (SBI) and the Pan-American Association of Infectious Diseases (API)",
+  "authors": "Barbosa et al. (2023)",
+  "results": {
+    "ivermectin": {
+      "title": "Does ivermectin prevent deaths or hospital stays from COVID-19?",
+      "topic": "COVID-19",
+      "subfield": "2725",
+      "result": "unlikely",
+      "word": "did not reduce mortality",
+      "finding": "As compared with placebo, ivermectin did not reduce mortality (three RCTs, n = 3425, absolute risk difference of 0.0%; 95% CI − 1.0% to 1.0%; moderate certainty in evidence) or hospitalisation (three RCTs, n = 3425, absolute risk difference of − 2.0%; 95% CI − 3.0% to 0.0%; moderate certainty in evidence).",
+      "trials": 3,
+      "participants": 3425,
+      "certainty": "moderate"
+    }
+  }
+}

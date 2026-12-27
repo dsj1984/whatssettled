@@ -9,8 +9,13 @@ import { slugify } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
-/** The third section, "Partially solved games", holds chess and Go, which are open. */
 const SECTIONS = { Solved_games: 'solved', 'Weak-solves': 'weakly solved' } as const;
+
+/**
+ * Of the third section only the two that nobody has solved on the board people play on. The
+ * others there are families of games, or are open for some sizes of the board only.
+ */
+const PARTLY = { id: 'Partially_solved_games', how: 'partially solved', names: ['Chess', 'Go'] };
 
 /** As for conjectures: a newer result gets time to be checked by others first. */
 const LAST_YEAR = 2023;
@@ -21,10 +26,10 @@ const fieldsSchema = z.object({ how: z.string(), year: z.string().nullable() });
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
-    return Object.entries(SECTIONS).flatMap(([id, solved]) =>
+    const solvedGames = Object.entries(SECTIONS).flatMap(([id, solved]) =>
       wikiSection(item.body, id)
         .split(/(?=<dt\b)/)
         .slice(1)
@@ -50,6 +55,22 @@ export const adapter = defineAdapter({
           ];
         }),
     );
+    const openGames = wikiSection(item.body, PARTLY.id)
+      .split(/(?=<dt\b)/)
+      .flatMap((part) => {
+        const [, name = ''] = /^<dt\b[^>]*>(.*?)<\/dt>/s.exec(part) ?? [];
+        const title = htmlToText(name);
+        if (!PARTLY.names.includes(title)) return [];
+        return [
+          {
+            native_id: slugify(title),
+            url: wikiArticle(name) ?? manifest.homeUrl,
+            title,
+            fields: { how: PARTLY.how, year: null },
+          },
+        ];
+      });
+    return [...solvedGames, ...openGames];
   },
 
   emit(record) {
@@ -63,7 +84,7 @@ export const adapter = defineAdapter({
       question: `Who wins ${name}, or is it a draw, when nobody makes a mistake?`,
       subfield: 'own:games',
       tier: 'computational',
-      value: 'solved_unspecified',
+      value: how === PARTLY.how ? 'stated_open' : 'solved_unspecified',
       word: year ? `${how}, ${year}` : how,
       url: manifest.homeUrl,
       article: record.url,

@@ -57,3 +57,16 @@ it('asks nothing twice, and puts each question under a subject we have', () => {
   for (const { native_id, fields } of records)
     expect(isPlace(String(fields.subfield)), native_id).toBe(true);
 });
+
+it.each([
+  ['saenen-2018-monty-hall', 'proved'],
+  ['suntsova-2020-common-ancestor', 'confirmed'],
+  ['chen-2025-malaria-vaccines', 'confirmed'],
+  ['geoghegan-2020-mmr-autism', 'not_replicated'],
+  ['li-2018-bicep2', 'not_replicated'],
+  ['torrijos-muelas-2021-ten-percent', 'not_replicated'],
+  ['wang-2025-lk-99', 'not_replicated'],
+  ['williams-2024-perpetual-motion', 'not_replicated'],
+])('answers a famous question, %s', (id, value) => {
+  expect(factsOf(id).positions).toMatchObject([{ value }]);
+});

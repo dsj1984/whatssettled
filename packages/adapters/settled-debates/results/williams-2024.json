@@ -1,0 +1,16 @@
+{
+  "doi": "10.1119/5.0102604",
+  "published": "2024-01-01",
+  "title": "A “Perpetual Motion Machine” Powered by Electromagnetism",
+  "authors": "Williams (2024)",
+  "results": {
+    "perpetual-motion": {
+      "title": "Can a perpetual motion machine run forever and give free energy?",
+      "topic": "The laws of thermodynamics",
+      "subfield": "3109",
+      "result": "not_replicated",
+      "word": "generally impossible",
+      "finding": "Students should know that this is generally impossible because of energy losses due to friction or other nonconservative forces, or because some assumption has been made that violates the first or second law of thermodynamics (or both)."
+    }
+  }
+}
