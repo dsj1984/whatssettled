@@ -139,7 +139,7 @@ Three findings shape the design:
 
 **Use:** one claim for each comparator challenge and each manuscript, evidence at comparator level.
 
-**As built, 2026-12-24.** 384 records. OpenAI is recorded as claiming and formalizing, never as checking itself. Of 32 distinct proof files that Formal Conjectures links to, 27 are the proof of exactly one challenge.
+**As built, 2026-12-24.** 384 records. OpenAI is recorded as claiming and formalizing, never as checking itself. Of 32 distinct proof files that Formal Conjectures links to, 27 are the proof of exactly one challenge. Since 2026-12-27 the abstracts and the text of the challenges are read too, so that a new release reaches the pages by itself: [SPEC 3.6 and 4.12](SPEC.md#412-finding-new-results).
 
 ## OEIS
 

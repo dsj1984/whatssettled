@@ -467,6 +467,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H12 | The only live claims have the effect `partial` | Open. Partial results are claimed. |
 | H14 | A source has the position `claimed`, and we hold no claim | {source} notes a claim. We hold no record of it. |
 | H17 | A source has the position `stated_open`, and none has `open` | Listed as open by {source}. We have not checked whether it still is. |
+| H19 | None of the above, and a paper that names the problem has not been read, or could not be, see 4.12 | Open. A paper names this problem, and we have not read it yet. |
 | H13 | Otherwise | Open. We know of no claimed proof. |
 
 If a discrepancy is open, append: "{N} source(s) still say {value}." For `claimed`, the value reads "open, with a proof claimed".
@@ -481,6 +482,7 @@ Details the table leaves open, as built:
 - **Earlier wording.** If the best claim is about a formal wording that has been replaced, append: "It is about an earlier wording of the statement."
 - **H14** exists because "We know of no claimed proof" is false when a source we read knows of one. It begins with "Open." only if a source has the position `open`. Otherwise the word would be our own finding.
 - **H15** says "open" because an unread paper is no evidence, and a post even less. It needs one that is not withdrawn and rests on no unproved assumption.
+- **H19** exists for the same reason as H14. It names no source and takes no side, and it is no news in the list of recent changes. The reader usually replaces it within a day.
 - **H16** comes after claims. A list can count a proof within days, and then the record of who checked it says more. In lists of problems its status is "Settled".
 - **H10**, **H14**, **H16** and **H17** name only sources that are `live` or `degraded`, and never a copy.
 
@@ -533,6 +535,7 @@ Rules run in order. The first match wins and its name is stored as provenance.
 | `A4` | Erdős number equals the number in `ErdosProblems/N.lean` | 0.99 for the problem. Parts are matched only by A2 or A3 |
 | `A5` | A `formal_proof` link in the declaration points at the evidence URL or Palomar ID | 0.99 |
 | `A6` | Same external ID (DOI, arXiv ID with the same theorem label, Palomar ID) | 0.98 |
+| `A10` | The claim's own Lean theorem has the name and the wording of the statement | 0.99 |
 
 Expected precision is an *estimate*. Measured on 2026-12-24 on 200 pairs of real entries: none of the 73 pairs that must stay apart was joined, and 115 of the 127 that belong together were. The other 12 share only a title, which is never enough. Claude labeled the pairs, and no mathematician has checked the labels, so this measures the rules and not the sources.
 
@@ -541,6 +544,7 @@ As built:
 - **A problem is one Formal Conjectures file or one Erdős number.** The declaration `erdos_N` in the file of number N is the whole problem, and everything else there is a part or a variant. A file with no such declaration still gets a statement for the whole, so the number has something to attach to.
 - **IDs survive change.** They come from the ledgers and from where earlier runs attached each entry. A declaration that disappears while another with the same text appears in its file is a rename and keeps its ID. An entry that leaves every source is `removed`, never deleted.
 - **A5 attaches a claim.** It joins a claim to a statement when the declaration links to its Palomar entry, or to a file on GitHub that holds its proof, at any commit. A link to a whole repository says too little and joins nothing. When one file proves several claims, none is joined and the run reports it.
+- **A10 attaches a claim by what it states.** `openai-math` gives the text of each theorem in its challenge files. When the end of the theorem's name is a full Lean name we list and the text after the name is the same, the claim joins that statement, for the wording it repeats. Tried on 473 challenge files on 2026-12-27: 14 pairs fit, 13 of them already joined by hand or by Andrew Sutherland's checks, none wrongly. The same words can rest on other definitions. That is for a check to find, and the page says that none is on record.
 - **A3 and A6 are not built.** Nothing has needed them.
 - **A source can name the statement itself.** `sutherland` gives a file in Formal Conjectures and the end of a declaration's name, where the text is the same. It must fit exactly one declaration.
 - **A claim's direction** comes from what Formal Conjectures says about the statement, unless a curated link states it. A curated link wins.
@@ -570,7 +574,7 @@ Not built yet: the subject code and the two model comparisons. So far the queue 
 
 - **0.50 or more:** goes to the review queue.
 - **Below 0.50:** discarded, but counted.
-- **No score is ever accepted automatically.** Only rules A1 to A6 accept. Section 4.11 adds A7 and A8 for other fields.
+- **No score is ever accepted automatically.** Only rules A1 to A6 and A10 accept. Section 4.11 adds A7 and A8 for other fields.
 
 #### Relations
 
@@ -782,7 +786,7 @@ CREATE TABLE claim_statements (
   claim_id        TEXT NOT NULL REFERENCES claims(id),
   statement_version_id TEXT NOT NULL REFERENCES statement_versions(id),
   effect          TEXT NOT NULL,                  -- checked in code by tier: 'proves', 'disproves', 'partial', 'independent', 'translates'
-  match_rule      TEXT NOT NULL,                  -- 'A5' or 'curated'
+  match_rule      TEXT NOT NULL,                  -- 'A5', 'A10' or 'curated'
   PRIMARY KEY (claim_id, statement_version_id)
 );
 CREATE TABLE evidence (
@@ -1824,6 +1828,14 @@ Registries record a result days or months after it appears. This step hears of i
 
 **Websites.** Some results are announced on a website first, and some never become a paper. So the same step reads the posts of five labs (OpenAI, Google DeepMind, Google Research, Harmonic, Axiom) and four blogs (Terence Tao, Gil Kalai, the Xena Project, the Lean community). They come from an RSS feed or, where there is none, from the sitemap. Each post from 2026-10-01 on is opened once, and only the passages that name a problem go to the reader, at most 3,000 characters. Every match is a lead, a number too, because a post can give one in passing. Of 174 posts read on 2026-12-24, 14 named a listed problem. One of them was the only sign we had of a claim: Google Research's of a proof of the three-dimensional Bochner–Riesz conjecture.
 
+**Papers of a claimant.** `openai-math` lists over 760 manuscripts, and few of them name one of our statements formally. So each run also takes their titles and abstracts from the saved records, without another request. Three things differ from arXiv:
+
+- A paper that names a problem is listed on its page at once, as not read yet, and an open statement gets headline H19. A page never says "we know of no claimed proof" while a manuscript that names the problem waits.
+- A third rule, `title`, finds a paper whose title shares the rare words of ours, such as "Halving lines in the plane" and "A power saving for planar halving lines". It is wrong about half the time, so nothing shows until the reader agrees.
+- A paper is matched against each problem once, so a problem listed later still finds an old manuscript. A new edition is read again.
+
+A problem whose main statements the source already claims in full is left out. On 2026-12-27 this gave 86 leads, about $1 to read.
+
 Left out: Anthropic and Quanta Magazine, whose terms do not allow programs to read their pages, and Math, Inc., whose sitemap has no dates. For OpenAI only the summaries in the feed are read. Its manuscripts are a source of their own.
 
 **Which papers concern us.** Measured on 49,544 papers from October to December 2026:
@@ -1837,7 +1849,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **What the paper says.** A model reads the title and abstract beside our statements and answers with one of `settles`, `partial`, `about`, `mentions` or `different`, the statements that are settled in full, whether the result rests on something unproved, and one quote. Code rejects a quote that is not in the paper word for word. When the answer is `settles` or `partial`, a second request looks for the reason why it could be wrong. The weaker of the two answers counts, and only the statements that both name.
 
-**What it can change.** The page lists the paper with its own words, and says that it does not count as evidence. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated.
+**What it can change.** The page lists the paper with its own words, and says that it does not count as evidence. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated, and what the claim says about a statement counts before the reading.
 
 **Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$15 a month** in code, apart from the limits on writing: [Scheduled jobs](../scheduled-jobs.md). Requests of one run are answered in the next.
 

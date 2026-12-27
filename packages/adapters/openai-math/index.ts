@@ -8,7 +8,7 @@ import {
   type StoredRecord,
 } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
-import { parseContents, parseHistory, parseScope } from './contents.ts';
+import { parseContents, parseHistory, parseScope, parseStatements, workOf } from './contents.ts';
 import { manifest } from './manifest.ts';
 
 const BLOB = 'https://github.com/openai/math/blob/main';
@@ -28,6 +28,7 @@ const familyFields = z.object({
       results: z.array(z.string()),
       solution: z.string(),
       theorems: z.array(z.string()),
+      statements: z.array(z.object({ name: z.string(), statement: z.string() })).default([]),
       axioms: z.array(z.string()),
     }),
   ),
@@ -38,6 +39,7 @@ const familyFields = z.object({
       folder: z.string(),
       file: z.string(),
       dated: z.string().nullable(),
+      abstract: z.string().default(''),
     }),
   ),
   released: z.string().nullable(),
@@ -57,11 +59,16 @@ function readChallenge(context: Readonly<Record<string, string>>, name: string) 
   return {
     solution: `lean/${solution_module.replaceAll('.', '/')}.lean`,
     theorems: theorem_names,
+    statements: parseStatements(
+      context[`lean/ComparatorChallenges/${name}.lean`] ?? '',
+      theorem_names,
+    ),
     axioms: permitted_axioms,
   };
 }
 
-type Claim = Omit<ClaimInput, 'actor_role' | 'same_as' | 'about'>;
+type Claim = Omit<ClaimInput, 'actor_role' | 'same_as' | 'about' | 'theorems'> &
+  Pick<Partial<ClaimInput>, 'theorems'>;
 type Paper = FamilyFields['manuscripts'][number];
 
 function paperEvidence(paper: Paper, claim_key: string, commit: string | null): EvidenceInput {
@@ -114,6 +121,7 @@ function emitFamily(record: StoredRecord, fields: FamilyFields): FactsInput {
       not_shown: fields.limits.join(' ') || null,
       source_url: scopeUrl,
       actor_ids: [OPENAI.id],
+      theorems: challenge.statements,
     };
     claims.push(claim);
     evidence.push({
@@ -150,7 +158,22 @@ function emitFamily(record: StoredRecord, fields: FamilyFields): FactsInput {
     evidence.push(item);
     assert(claim, 'claimed', 'asserted');
   }
-  return { actors: [OPENAI], claims, evidence, assertions };
+  const papers = fields.manuscripts.flatMap((paper) => {
+    const dated = paper.dated ?? fields.released;
+    if (dated === null) return [];
+    return [
+      {
+        key: workOf(paper.folder),
+        title: paper.title,
+        abstract: paper.abstract,
+        part_of: record.title,
+        url: link(`preprints/${paper.folder}/${paper.file}`),
+        authors: [OPENAI.name],
+        dated,
+      },
+    ];
+  });
+  return { actors: [OPENAI], claims, evidence, assertions, papers };
 }
 
 function emitWithdrawn(record: StoredRecord, withdrawn_on: string): FactsInput {
@@ -186,7 +209,7 @@ function emitWithdrawn(record: StoredRecord, withdrawn_on: string): FactsInput {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const { context } = item;

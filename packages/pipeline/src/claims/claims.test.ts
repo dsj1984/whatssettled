@@ -278,6 +278,62 @@ describe('A5: a proof link in Formal Conjectures', () => {
   });
 });
 
+describe("A10: the claim's own theorem is the listed statement", () => {
+  const lab = (name: string, statement: string): FactsInput => ({
+    actors: [LAB],
+    claims: [claim({ theorems: [{ name, statement }] })],
+    evidence: [proof(PROOF)],
+    assertions: [says('claimed', 'asserted')],
+  });
+
+  it('attaches it by name and wording, also behind a namespace of the lab', async () => {
+    await world.statement('Demo.main', 'open', [], ': 1  +\n 1 = 2');
+    await world.save('lab', '1', lab('Lab.Numbers.Demo.main', ': 1 + 1 = 2'));
+    const { report, data } = await world.run();
+    expect(report.byRule).toEqual({ A10: 1 });
+    expect(data.claim_statements).toMatchObject([{ effect: 'proves', match_rule: 'A10' }]);
+    // A claim, and no more than that.
+    expect(data.statement_status[0]?.headline_rule).toBe('H8');
+  });
+
+  it.each([
+    ['Lab.Demo.main', ': 1 + 1 = 3'],
+    ['Lab.Other.main', ': 1 + 1 = 2'],
+    ['main', ': 1 + 1 = 2'],
+  ])('attaches nothing for %s%s', async (name, statement) => {
+    await world.statement('Demo.main', 'open', [], ': 1 + 1 = 2');
+    await world.save('lab', '1', lab(name, statement));
+    const { data } = await world.run();
+    expect(data.claims).toEqual([]);
+  });
+
+  it('disproves a statement that the registry negated', async () => {
+    await world.statement('Demo.main', 'disproved', [], ': ¬ ∀ n, n = 0');
+    await world.save('lab', '1', lab('Demo.main', ': ¬ ∀ n, n = 0'));
+    expect((await world.run()).data.claim_statements[0]?.effect).toBe('disproves');
+  });
+
+  it('stays with the wording that it states', async () => {
+    await world.statement('Demo.main', 'open', [], ': old');
+    await world.run();
+    world.later();
+    await world.statement('Demo.main', 'open', [], ': new');
+    await world.save('lab', '1', lab('Demo.main', ': old'));
+    const { data } = await world.run();
+    expect(data.claim_statements.map((row) => row.statement_version_id)).toEqual(['S1.v1']);
+  });
+
+  it('leaves the word to a curated link that says it is only a part', async () => {
+    world.curation = parseClaimCuration(
+      [{ claim: 'lab:1#c', about: [{ lean_name: 'Demo.main', effect: 'partial' }] }],
+      [],
+    );
+    await world.statement('Demo.main', 'open', [], ': 1 = 1');
+    await world.save('lab', '1', lab('Demo.main', ': 1 = 1'));
+    expect((await world.run()).data.claim_statements).toMatchObject([{ effect: 'partial' }]);
+  });
+});
+
 describe('curated links', () => {
   const check = (more: Partial<Claim>, assertions = [passed()]): FactsInput => ({
     actors: [CHECKER],

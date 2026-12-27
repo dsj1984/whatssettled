@@ -242,7 +242,7 @@ async function runDiscover(args: string[]): Promise<void> {
 
   const reports: SourceReport[] = [];
   if (!values.send) {
-    reports.push(...(await discover({ data, state })));
+    reports.push(...(await discover({ data, state, adapters: await loadAdapters(repoRoot) })));
     await save();
   }
   if (holdsKey()) {

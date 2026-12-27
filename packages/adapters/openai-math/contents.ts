@@ -7,6 +7,7 @@ export interface Manuscript {
   readonly folder: string;
   readonly file: string;
   readonly dated: string | null;
+  readonly abstract: string;
 }
 
 export interface Family {
@@ -50,6 +51,11 @@ function plain(text: string): string {
   return stripTags(text).replace(/\s+/g, ' ').trim();
 }
 
+/** The folder without its date, which stays the same when a new edition comes out. */
+export function workOf(folder: string): string {
+  return folder.replace(/-(?:\d{4}-\d{2}-\d{2}|[A-Z][a-z]+-\d{1,2}-\d{4})$/, '');
+}
+
 /** CONTENTS.md is one table: a cell for each family, then one for each of its manuscripts. */
 export function parseContents(markdown: string): Family[] {
   const families: { number: string; title: string; manuscripts: Manuscript[] }[] = [];
@@ -70,6 +76,7 @@ export function parseContents(markdown: string): Family[] {
       folder: link[2],
       file: link[3],
       dated: dateOfFolder(link[2]),
+      abstract: plain(cell.slice(link[0].length).replace(/\$`(.*?)`\$/gs, '$$$1$$')),
     });
   }
   return families;
@@ -119,6 +126,30 @@ export function parseHistory(markdown: string): History {
     }
   }
   return { announced, withdrawn };
+}
+
+/**
+ * What a challenge file states under each name, without comments. The files hold one `sorry`
+ * for each result. A name that can not be found that way is left out, so its claim waits for
+ * the reader instead.
+ */
+export function parseStatements(
+  lean: string,
+  names: readonly string[],
+): { name: string; statement: string }[] {
+  const code = lean.replace(/\/-[\s\S]*?-\//g, '').replace(/--[^\n]*/g, '');
+  const found = code.matchAll(
+    /^[ \t]*(?:@\[[^\]]*\]\s*)?(?:theorem|lemma)\s+([^\s:({[⦃]+)((?:(?!^[ \t]*(?:theorem|lemma)\s)[\s\S])*?):=\s*(?:by\s+)?sorry\b/gm,
+  );
+  const stated = [...found].map(([, name = '', text = '']) => ({
+    name,
+    text: text.replace(/\s+/g, ' ').trim(),
+  }));
+  return names.flatMap((name) => {
+    const fits = stated.filter((each) => name === each.name || name.endsWith(`.${each.name}`));
+    const [only] = fits;
+    return only?.text && fits.length === 1 ? [{ name, statement: only.text }] : [];
+  });
 }
 
 export interface Scope {

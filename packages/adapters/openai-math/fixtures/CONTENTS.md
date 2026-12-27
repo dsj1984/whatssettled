@@ -525,6 +525,8 @@
 
 &emsp;[On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf)
 
+For every elliptic curve <i>E</i> over ℚ, the order of $`L(E,s)`$ at 1 is the rank of $`E(\mathbb{Q})`$.
+
 </td>
 </tr></tbody>
 <tbody><tr>

@@ -1,10 +1,16 @@
-import { createHttpClient, type HttpClient, type SourceManifest } from '@whatssettled/adapter-kit';
+import {
+  type Adapter,
+  createHttpClient,
+  type HttpClient,
+  type SourceManifest,
+} from '@whatssettled/adapter-kit';
 import {
   compareText,
   type Dataset,
   minorProblems,
   type Paper,
   shortHash,
+  verdictOf,
 } from '@whatssettled/core';
 import { type SourceReport, sourceRow } from '../ingest.ts';
 import { ulid } from '../ulid.ts';
@@ -12,7 +18,8 @@ import { arxiv } from './arxiv.ts';
 import { Matcher } from './match.ts';
 import { listPosts, matchPost, openPost, type PostMatch } from './news.ts';
 import { type FoundPaper, type OaiFeed, readOaiFeed } from './oai.ts';
-import type { DiscoverState, Lead } from './state.ts';
+import { takeReleases } from './releases.ts';
+import { type DiscoverState, newLead } from './state.ts';
 import { type FeedManifest, websites } from './websites.ts';
 
 /** Raise this when the parser or the matcher changes. It is stored with every run. */
@@ -62,6 +69,8 @@ export interface DiscoverOptions {
   readonly data: Dataset;
   readonly state: DiscoverState;
   readonly feeds?: readonly FeedSource[];
+  /** The sources whose own papers are looked through too. */
+  readonly adapters?: readonly Adapter[];
   readonly now?: () => Date;
   readonly http?: (manifest: SourceManifest) => HttpClient;
   readonly maxPages?: number;
@@ -69,26 +78,28 @@ export interface DiscoverOptions {
 
 /**
  * Leaves out the pages that a reference work opened for results that are long proved. Many
- * papers name those, none of them settles anything, and reading each one costs money. Also
- * leaves out questions that few people know, whose titles borrow the names of famous ones.
+ * papers name those, none of them settles anything, and reading each one costs money.
  */
-function withoutUnwanted(data: Dataset): Dataset {
+function withoutReferences(data: Dataset): Dataset {
   const references = new Set(
     data.sources.filter((row) => row.kind === 'reference').map((row) => row.id),
   );
-  const minor = minorProblems(data);
   const known = new Set(
     data.positions
       .filter((row) => row.match_rule === 'A9' && references.has(row.source_id))
+      .filter((row) => verdictOf(row.value) === 'settled')
       .map((row) => row.statement_id),
   );
   const problems = new Set(
     data.statements.filter((row) => known.has(row.id)).map((row) => row.problem_id),
   );
-  return {
-    ...data,
-    problems: data.problems.filter((row) => !problems.has(row.id) && !minor.has(row.id)),
-  };
+  return { ...data, problems: data.problems.filter((row) => !problems.has(row.id)) };
+}
+
+/** Also leaves out questions that few people know, whose titles borrow the names of famous ones. */
+function withoutMinor(data: Dataset): Dataset {
+  const minor = minorProblems(data);
+  return { ...data, problems: data.problems.filter((row) => !minor.has(row.id)) };
 }
 
 /**
@@ -98,7 +109,9 @@ function withoutUnwanted(data: Dataset): Dataset {
 export async function discover(options: DiscoverOptions): Promise<SourceReport[]> {
   const { data, state } = options;
   const now = options.now ?? (() => new Date());
-  const matcher = new Matcher(withoutUnwanted(data));
+  const wanted = withoutReferences(data);
+  takeReleases(data, wanted, state, options.adapters ?? [], now().toISOString());
+  const matcher = new Matcher(withoutMinor(wanted));
   const reports: SourceReport[] = [];
   for (const feed of options.feeds ?? FEEDS) {
     const { manifest } = feed;
@@ -339,29 +352,9 @@ class Intake {
   }
 }
 
-function newLead(
-  paperId: string,
-  problemId: string,
-  rule: Lead['rule'],
-  { title, abstract, comments }: FoundPaper,
-): Lead {
-  return {
-    paper_id: paperId,
-    problem_id: problemId,
-    rule,
-    title,
-    abstract,
-    comments,
-    stage: 'read',
-    retried: false,
-    batch_id: null,
-    reading: null,
-  };
-}
-
 function dropOldestLeads(state: DiscoverState): void {
   const newestFirst = state.leads
-    .filter((lead) => lead.batch_id === null && lead.stage === 'read' && lead.rule === 'name')
+    .filter((lead) => lead.batch_id === null && lead.stage === 'read' && lead.rule !== 'number')
     .sort((a, b) => compareText(b.paper_id, a.paper_id));
   const dropped = new Set(newestFirst.slice(MAX_WAITING));
   state.leads = state.leads.filter((lead) => !dropped.has(lead));

@@ -15,11 +15,16 @@ export const manifest = defineManifest({
   git: {
     url: 'https://github.com/openai/math',
     include: ['/CONTENTS.md'],
-    context: ['history.md', 'lean/docs/*.md', 'lean/ComparatorChallenges/*.json'],
+    context: [
+      'history.md',
+      'lean/docs/*.md',
+      'lean/ComparatorChallenges/*.json',
+      'lean/ComparatorChallenges/*.lean',
+    ],
   },
   license: {
     spdx: 'Apache-2.0',
-    note: 'Titles, scope notes and links are kept. The manuscripts are not copied',
+    note: 'Titles, abstracts, formal statements, scope notes and links are kept. The manuscripts are not copied',
     checkedAt: '2026-12-24',
   },
   access: {

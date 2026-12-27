@@ -36,8 +36,9 @@ const SAYS: Record<Paper['kind'], Record<NonNullable<PaperProblem['says']>, stri
 const ORDER = ['settles', 'partial', 'about', null, 'mentions'];
 const MOST_AUTHORS = 4;
 
-function arxivNumber(url: string): string | null {
-  return /arxiv\.org\/(?:abs|pdf|html)\/(\d{4}\.\d{4,5})/.exec(url)?.[1] ?? null;
+/** One paper has several addresses on arXiv, and one for each version. */
+function addressOf(url: string): string {
+  return /arxiv\.org\/(?:abs|pdf|html)\/(\d{4}\.\d{4,5})/.exec(url)?.[1] ?? url;
 }
 
 /** Papers and posts found for a problem, except those that a claim on the page already rests on. */
@@ -49,15 +50,12 @@ export function papersOf(index: SiteIndex, problemId: string): FoundPaper[] {
   );
   const shown = new Set(
     claims.flatMap((id) => [
-      arxivNumber(index.claims.get(id)?.source_url ?? ''),
-      ...(index.evidenceByClaim.get(id) ?? []).map((row) => arxivNumber(row.url)),
+      addressOf(index.claims.get(id)?.source_url ?? ''),
+      ...(index.evidenceByClaim.get(id) ?? []).map((row) => addressOf(row.url)),
     ]),
   );
   return found
-    .filter(({ paper }) => {
-      const number = arxivNumber(paper.url);
-      return number === null || !shown.has(number);
-    })
+    .filter(({ paper }) => !shown.has(addressOf(paper.url)))
     .toSorted(
       (a, b) =>
         Number(a.paper.withdrawn) - Number(b.paper.withdrawn) ||
@@ -69,7 +67,9 @@ export function papersOf(index: SiteIndex, problemId: string): FoundPaper[] {
 
 function saysOf(index: SiteIndex, { paper, link }: FoundPaper): string {
   if (paper.withdrawn) return 'Withdrawn by its authors';
-  if (link.says === null) return 'Gives the number of this problem. Not read yet';
+  if (link.says === null) {
+    return `Gives the ${link.match_rule} of this problem. Not read yet`;
+  }
   const labels = link.statement_ids_json.flatMap((id) => index.statements.get(id)?.label ?? []);
   const several = (index.statementsByProblem.get(link.problem_id) ?? []).length > 1;
   const what = several && labels.length > 0 ? joinList(labels.map((l) => `“${l}”`)) : 'this';

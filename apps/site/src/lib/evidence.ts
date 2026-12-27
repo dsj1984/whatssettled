@@ -166,7 +166,7 @@ const RULES: Readonly<Record<EvidenceSlug, (facts: Facts) => boolean>> = {
     !isPhilosophy &&
     from('historical-problems', 'history-lists', 'culture-lists', 'open-questions'),
   benchmarks: ({ rule, from }) =>
-    rule('H13', 'H17') &&
+    rule('H13', 'H17', 'H19') &&
     from(
       'miplib',
       'minlplib',
@@ -177,7 +177,7 @@ const RULES: Readonly<Record<EvidenceSlug, (facts: Facts) => boolean>> = {
       'steinlib',
     ),
   priorities: ({ rule, from }) =>
-    rule('E25', 'C10', 'H13', 'H17') &&
+    rule('E25', 'C10', 'H13', 'H17', 'H19') &&
     from(
       'priority-lists',
       'uk-research-questions',

@@ -133,6 +133,35 @@ describe('each headline rule', () => {
     expect(world.headline).toEqual(['H14', text]);
   });
 
+  it('H19: a paper that names the problem was not read yet', () => {
+    world.data.papers.push({
+      id: 'a:1',
+      source_id: 'a',
+      kind: 'paper',
+      title: 'On this question',
+      authors_json: ['A. Author'],
+      url: 'https://example.org/paper',
+      version_date: '2026-12-20',
+      withdrawn: false,
+      found_at: at,
+    });
+    world.data.paper_problems.push({
+      paper_id: 'a:1',
+      problem_id: 'P1',
+      match_rule: 'name',
+      says: null,
+      conditional: false,
+      statement_ids_json: [],
+      quote: null,
+      read_by: null,
+      read_at: null,
+    });
+    const text = 'Open. A paper names this problem, and we have not read it yet.';
+    expect(world.headline).toEqual(['H19', text]);
+    for (const paper of world.data.papers) paper.withdrawn = true;
+    expect(world.headline[0]).toBe('H13');
+  });
+
   it('H17: open only in the words of whoever asked', () => {
     world.position('a', 'stated_open');
     expect(world.headline).toEqual([

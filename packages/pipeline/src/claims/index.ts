@@ -305,7 +305,8 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
     ...group,
     members: group.members.map((member) => ({ ...member, ...withNotices(member, notices) })),
   }));
-  const found = findLinks(groups, entries, statementsByName(data));
+  const versionsOf = groupBy(data.statement_versions, (version) => version.statement_id);
+  const found = findLinks(groups, entries, statementsByName(data), versionsOf);
 
   const active = new Set(
     data.statements.filter((row) => row.lifecycle === 'active').map((row) => row.id),
@@ -321,7 +322,6 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
 
   const rows = new Rows(data);
   writeActors(listed, curation.actors, rows);
-  const versionsOf = groupBy(data.statement_versions, (version) => version.statement_id);
   const attached = groupBy(data.claim_statements, (row) => row.claim_id);
   const byRule: Record<string, number> = {};
   for (const group of listed) {
@@ -331,10 +331,13 @@ export async function linkClaims(options: ClaimsOptions): Promise<ClaimsReport> 
     const claim_id = ledgers.claim.issue(group.ref, now);
     const before = new Set(attached.get(claim_id)?.map((row) => row.statement_version_id));
     rows.remove('claim_statements', (row) => row.claim_id === claim_id);
-    for (const { statementId, effect, rule } of linksOf(group)) {
+    for (const { statementId, effect, rule, versionIds } of linksOf(group)) {
       byRule[rule] = (byRule[rule] ?? 0) + 1;
       const versions = versionsOf.get(statementId) ?? [];
-      for (const { id } of versionsFor(versions, before, lastCheck(assertions))) {
+      const about = versionIds
+        ? versions.filter(({ id }) => versionIds.includes(id) || before.has(id))
+        : versionsFor(versions, before, lastCheck(assertions));
+      for (const { id } of about) {
         rows.put('claim_statements', {
           claim_id,
           statement_version_id: id,

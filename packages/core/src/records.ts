@@ -323,7 +323,10 @@ export const PAPER_SAYS = ['settles', 'partial', 'about', 'mentions'] as const;
 export const paperProblem = z.strictObject({
   paper_id: sourceRecordIdText,
   problem_id: problemId,
-  /** `number`: it gives the number of the problem. `name`: it uses its name, and a model agreed. */
+  /**
+   * `number`: it gives the number of the problem. `name`: it uses its name, and a model agreed
+   * or, for a paper of a source we read, has not looked yet.
+   */
   match_rule: z.enum(['number', 'name']),
   /** Null until it has been read. */
   says: z.enum(PAPER_SAYS).nullable(),

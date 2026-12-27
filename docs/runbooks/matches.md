@@ -47,7 +47,8 @@ other, and name the key of the lost page under `replaces` in the result that sta
 
 ## Attach a claim to a problem
 
-A claim is joined by itself when Formal Conjectures links to its proof. To join
+A claim is joined by itself when Formal Conjectures links to its proof, or when the claim's
+own Lean theorem has the name and the wording of the statement. To join
 another, add it to `curation/claims.yaml` with the Lean name of the statement and
 what the claim does to it. Read both wordings first. To add a check that was
 published only as a web page, follow `curation/evidence/README.md`.

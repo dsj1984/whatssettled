@@ -11,6 +11,7 @@ const headline = (words: readonly string[], ofList: readonly string[] = []) => {
     stated_open_by: [],
     listed_open: false,
     found: null,
+    unread: false,
     dissent: [],
     listed: [
       ...words.map((word, i) => ({ name: `Scholar ${i}`, value: 'argued', word, by_list: false })),
