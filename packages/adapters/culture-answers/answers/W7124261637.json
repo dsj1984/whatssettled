@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w7124261637",
+    "name": "Francis"
+  },
+  "list": "Repugnance without Mere Addition",
+  "url": "https://doi.org/10.1017/s0266267125100631",
+  "topic": "Ethics",
+  "decided": "2026",
+  "subfield": "own:ethics",
+  "answers": {
+    "mere-addition": {
+      "title": "Can ethics avoid the repugnant conclusion by denying that extra happy lives do no harm?",
+      "verdict": "settled",
+      "word": "we cannot avoid this version of the Repugnant Conclusion even if we deny the Mere Addition Principle",
+      "quote": "An impossibility theorem is provided which shows that we cannot avoid this version of the Repugnant Conclusion even if we deny the Mere Addition Principle",
+      "details": {
+        "What the paper says": "No, not in the additive version that the paper studies. The other assumptions are enough to lead there.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Francis"
+      }
+    }
+  }
+}

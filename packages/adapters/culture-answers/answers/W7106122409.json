@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w7106122409",
+    "name": "Cantwell"
+  },
+  "list": "The shortest and strongest triviality proof – ever?",
+  "url": "https://doi.org/10.1093/analys/anae054",
+  "topic": "Philosophy",
+  "decided": "2025",
+  "subfield": "1211",
+  "answers": {
+    "conditionals": {
+      "title": "Can two simple rules for the chance of “if A, then B” hold together with the usual rule for chances?",
+      "verdict": "settled",
+      "word": "only at the expense of complete triviality",
+      "quote": "two simple principles N and P concerning probabilities of conditionals can be combined with the standard ratio analysis of conditional probability only at the expense of complete triviality",
+      "details": {
+        "What the paper says": "No. Then every statement would be either certain or impossible. Which rule to give up stays open.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Cantwell"
+      }
+    }
+  }
+}

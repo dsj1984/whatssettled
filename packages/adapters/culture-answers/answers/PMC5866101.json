@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "pmc5866101",
+    "name": "Bernardini and others"
+  },
+  "list": "Discovery of ancient Roman “highway” reveals geomorphic changes in karst environments during historic times",
+  "url": "https://doi.org/10.1371/journal.pone.0194939",
+  "topic": "Roman roads",
+  "decided": "2018",
+  "subfield": "own:roman-roads",
+  "answers": {
+    "trieste-sinkholes": {
+      "title": "Did sinkholes swallow part of a Roman road near Trieste?",
+      "verdict": "argued",
+      "word": "evidence of a Roman main road swallowed by sinkholes",
+      "quote": "Our results provide the first known evidence of a Roman main road swallowed by sinkholes",
+      "details": {
+        "What the paper says": "Yes. Tracks cut by a sinkhole and over 200 hobnails of Roman shoes point to a main road.",
+        "Authors": "Bernardini and others"
+      }
+    }
+  }
+}

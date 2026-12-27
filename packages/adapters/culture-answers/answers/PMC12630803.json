@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "pmc12630803",
+    "name": "Bozza and others"
+  },
+  "list": "The Bayes factor to discriminate Molière and Corneille as authors of classical French plays",
+  "url": "https://doi.org/10.1038/s41598-025-24499-2",
+  "topic": "Authorship",
+  "decided": "2025",
+  "subfield": "own:authorship",
+  "answers": {
+    "moliere": {
+      "title": "Did Molière write his own plays?",
+      "verdict": "argued",
+      "word": "strongly support the hypothesis that Corneille did not write Molière’s literary plays",
+      "quote": "Results strongly support the hypothesis that Corneille did not write Molière’s literary plays.",
+      "details": {
+        "What the paper says": "Yes. A comparison of style points to Molière and away from Corneille.",
+        "Authors": "Bozza and others"
+      }
+    }
+  }
+}

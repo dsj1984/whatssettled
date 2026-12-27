@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "pmc9643276",
+    "name": "Harrenstein and others"
+  },
+  "list": "A Mathematical Analysis of an Election System Proposed by Gottlob Frege",
+  "url": "https://doi.org/10.1007/s10670-020-00318-0",
+  "topic": "Philosophy",
+  "decided": "2020",
+  "subfield": "1211",
+  "answers": {
+    "frege-election": {
+      "title": "Would the election system of the philosopher Gottlob Frege give each side its fair share in the long run?",
+      "verdict": "settled",
+      "word": "guarantees a proportional representation of political opinions in the long run",
+      "quote": "We prove that this sensitivity to past elections guarantees a proportional representation of political opinions in the long run.",
+      "details": {
+        "What the paper says": "Yes. Votes for a candidate who loses carry over to the next election, so minorities get their turn.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Harrenstein and others"
+      }
+    }
+  }
+}

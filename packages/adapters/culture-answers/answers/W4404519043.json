@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w4404519043",
+    "name": "Wang and Kim"
+  },
+  "list": "Aggregating credences into beliefs: agenda conditions for impossibility results",
+  "url": "https://doi.org/10.1007/s00355-024-01566-7",
+  "topic": "Philosophy",
+  "decided": "2024",
+  "subfield": "1211",
+  "answers": {
+    "credences": {
+      "title": "Can a group turn its members’ degrees of belief into plain beliefs without giving a few members all the say?",
+      "verdict": "settled",
+      "word": "only oligarchic rules satisfy universal domain, proposition-wise independence, respect for unanimity, and deductive closure of collective beliefs",
+      "quote": "Precisely the path-connected and pair-negatable agendas lead to the ‘oligarchy result’—only oligarchic rules satisfy universal domain, proposition-wise independence, respect for unanimity, and deductive closure of collective beliefs.",
+      "details": {
+        "What the paper says": "Not on every set of linked questions, if each question is judged by itself and the beliefs must fit together. The paper proves on which sets it fails.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Wang and Kim"
+      }
+    }
+  }
+}

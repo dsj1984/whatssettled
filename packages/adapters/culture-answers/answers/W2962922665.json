@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w2962922665",
+    "name": "Kleinberg and others"
+  },
+  "list": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+  "url": "https://doi.org/10.4230/LIPIcs.ITCS.2017.43",
+  "topic": "Ethics",
+  "decided": "2017",
+  "subfield": "own:ethics",
+  "answers": {
+    "fair-scores": {
+      "title": "Can a risk score be fair to two groups in three common senses at once?",
+      "verdict": "settled",
+      "word": "there is no method that can satisfy these three conditions simultaneously",
+      "quote": "we prove that except in highly constrained special cases, there is no method that can satisfy these three conditions simultaneously",
+      "details": {
+        "What the paper says": "No, unless the score is always right or both groups have the same rate of what it predicts. Scores for the risk of a new crime are one case.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Kleinberg and others"
+      }
+    }
+  }
+}

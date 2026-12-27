@@ -357,6 +357,13 @@ const ALSO_BY_TITLE: readonly {
     words: /\b(?:moral(?:s|ity)?|ethic\w*)\b/i,
     from: ['arts-and-humanities'],
   },
+  // What to do, whom to help and which lives to bring about, in titles without either word.
+  {
+    part: 'own:ethics',
+    words:
+      /\b(?:cause one death|we ought to do|right to have a child|barely worth living|do we owe|stop wild animals|risk a brain injury|must companies speak)\b/i,
+    from: ['arts-and-humanities/philosophy'],
+  },
   {
     part: 'own:misinformation',
     words: /\b(?:misinformation|disinformation|fake[- ]news|fact-check\w*|conspirac\w+)\b/i,

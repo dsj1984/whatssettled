@@ -56,6 +56,8 @@ it.each([
   ['1104', 'Is a third of marine fish stocks overfished?', ['zoology/fisheries']],
   ['1409', 'Do museum exhibitions bring visitors back?', ['art-history/museums']],
   ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
+  ['1211', 'May you cause one death to save five people?', ['arts-and-humanities/ethics']],
+  ['1211', 'Do we owe less to people who are far away?', ['arts-and-humanities/ethics']],
   ['1205', 'Did Plato write the Seventh Letter?', ['history/authorship']],
   ['own:manuscripts', 'Who wrote the Epistle to the Hebrews?', ['history/authorship']],
   ['own:manuscripts', 'Are the clay tablets of Glozel ancient?', ['history/doubtful-finds']],
