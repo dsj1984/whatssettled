@@ -2152,7 +2152,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 | State | Behaviour |
 | --- | --- |
 | Contested | The disagreement note moves above the checks. H1 and H2 wording |
-| No claims | A line says "Nothing is claimed yet, as far as we know." The checks are left out. When another version has a claim, the line says so |
+| No claims | A line says "We have no claim on record." The checks are left out. When another version has a claim, the line says so |
 | No explanation | "We have not written a plain-language explanation yet." The formal statement moves up |
 | AI-checked explanation | No note |
 | Out of date | Note: "The statement changed on {date}. This text describes the earlier version." |

@@ -21,7 +21,7 @@ const { statement: s, asOf } = Astro.props;
   <summary>Claims and checks<span class="vh">, {s.id}</span> <span class="n">{s.claims.length}</span></summary>
   <div>
     {s.claims.map((claim) => <ClaimTable claim={claim} asOf={asOf} />)}
-    {s.claims.length === 0 && <p>We know of no claim about this part.</p>}
+    {s.claims.length === 0 && <p>We have no claim about this part on record.</p>}
   </div>
 </details>
 <details>
