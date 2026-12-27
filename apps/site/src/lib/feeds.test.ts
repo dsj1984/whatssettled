@@ -34,3 +34,19 @@ it('is a feed without entries where nothing moved', () => {
   expect(xml).not.toContain('<entry>');
   expect(xml).toContain(`<updated>${states.asOf}</updated>`);
 });
+
+it('leaves out control characters, which XML does not allow', () => {
+  const [first] = recentChanges(states, 1).items;
+  const problem = states.data.problems.find(({ id }) => first?.path.includes(id));
+  if (!problem) throw new Error('The sample has no change');
+  const { title } = problem;
+  problem.title = `A\u0002B\u000bC ${title}`;
+  try {
+    // A copy, because lists are kept for each index.
+    expect(feedXml({ ...states }, { slug: 'all', name: 'All', page: '/' })).toContain(
+      '<title>ABC ',
+    );
+  } finally {
+    problem.title = title;
+  }
+});

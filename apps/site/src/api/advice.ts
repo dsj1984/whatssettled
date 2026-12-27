@@ -1,4 +1,4 @@
-import type { ALL_HEADLINES } from '../lib/headline-rules.ts';
+import type { HeadlineRule } from '@whatssettled/core';
 
 /** The license of every answer. Texts from a source name their own. */
 export const LICENSE = 'CC-BY-4.0';
@@ -30,10 +30,8 @@ export const ADVICE = {
   unknown: 'Not in this index. That is not evidence that the problem is open.',
 } as const;
 
-type Rule = (typeof ALL_HEADLINES)[number]['rule'];
-
 /** A rule that is missing here does not compile. Without that, its pages had no answer at all. */
-const BY_RULE: Readonly<Record<Rule, keyof typeof ADVICE>> = {
+const BY_RULE: Readonly<Record<HeadlineRule, keyof typeof ADVICE>> = {
   H1: 'contested',
   H2: 'contested',
   H3: 'settled',
@@ -125,10 +123,8 @@ const BY_RULE: Readonly<Record<Rule, keyof typeof ADVICE>> = {
   C10: 'question',
 };
 
-export const HEADLINE_RULES: readonly string[] = Object.keys(BY_RULE);
-
 export function adviceFor(rule: string): (typeof ADVICE)[keyof typeof ADVICE] {
-  const advice = Object.hasOwn(BY_RULE, rule) ? BY_RULE[rule as Rule] : undefined;
+  const advice = Object.hasOwn(BY_RULE, rule) ? BY_RULE[rule as HeadlineRule] : undefined;
   if (!advice) throw new Error(`There is no advice for the headline rule ${rule}`);
   return ADVICE[advice];
 }

@@ -46,6 +46,21 @@ export function problemView(index: SiteIndex, problem: Problem): ProblemView {
   };
 }
 
+/** Dollar signs mark formulas in every text that is written for readers. */
+function hasFormula({ page }: ProblemView): boolean {
+  const { explanation, question, statements } = page;
+  const words = statements.map(({ plain, formal }) => [plain, formal.map((f) => f.inWords)]);
+  return JSON.stringify([explanation, question, words]).includes('$');
+}
+
+/** What the pages made so far showed. */
+const formulas = perIndex(() => new Map<Problem, boolean>());
+
+/** A page that was made before is not made again for this, because all of them take minutes. */
+export function pageHasFormula(index: SiteIndex, problem: Problem): boolean {
+  return formulas(index).get(problem) ?? hasFormula(problemView(index, problem));
+}
+
 /**
  * A merged problem leads to the one that replaced it, at the line that tells the
  * reader why they are on another page.
@@ -53,7 +68,10 @@ export function problemView(index: SiteIndex, problem: Problem): ProblemView {
 export function storedPage(index: SiteIndex, problem: Problem): StoredPage | null {
   const survivor = survivorOf(problem, index.problems);
   if (survivor !== problem) return { movedTo: `${problemPath(survivor)}#from-${problem.id}` };
-  return problem.lifecycle === 'active' ? { view: problemView(index, problem) } : null;
+  if (problem.lifecycle !== 'active') return null;
+  const view = problemView(index, problem);
+  formulas(index).set(problem, hasFormula(view));
+  return { view };
 }
 
 /** The headers of the block `/*` in a Cloudflare `_headers` file. */

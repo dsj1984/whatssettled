@@ -6,7 +6,7 @@
 # What's Settled
 
 A public registry of problems, claims and verification status across fields of
-knowledge, starting with mathematics.
+knowledge.
 
 It aggregates from existing sources with full provenance, shows what is open,
 claimed, checked or refuted, and explains every problem in plain language: what
@@ -15,10 +15,10 @@ it asks, why it matters, and what a solution would change.
 ## Status
 
 Live at [whatssettled.com](https://whatssettled.com), with an
-[API and downloads](https://whatssettled.com/api). Its records are updated twice a
-day in [whatssettled-data](https://github.com/dsj1984/whatssettled-data). It covers
-mathematics, psychology, the social sciences, which mammals count as species,
-and planets, particles and gravitational waves.
+[API and downloads](https://whatssettled.com/api). Its records are updated four
+times a day in [whatssettled-data](https://github.com/dsj1984/whatssettled-data). It covers
+mathematics, the sciences, medicine, engineering, computing, the social sciences and the
+humanities.
 The design is in [`docs/design/`](docs/design/SPEC.md).
 
 ## Principles

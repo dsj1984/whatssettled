@@ -1,3 +1,4 @@
+import { HEADLINE_RULES } from '@whatssettled/core';
 import type { Entry } from '@whatssettled/pipeline';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { z } from 'zod';
@@ -5,7 +6,7 @@ import { must } from '../lib/dataset.ts';
 import { ALL_HEADLINES } from '../lib/headline-rules.ts';
 import { states } from '../lib/testing.ts';
 import { createWorker } from '../worker/worker.ts';
-import { ADVICE, HEADLINE_RULES } from './advice.ts';
+import { ADVICE } from './advice.ts';
 import { buildApiFiles } from './build.ts';
 import { checkRow } from './check.ts';
 import * as contract from './contract.ts';

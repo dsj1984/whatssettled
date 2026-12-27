@@ -35,6 +35,11 @@ export function feeds(index: SiteIndex): Feed[] {
   ];
 }
 
+/** XML allows no control characters, and one in a title would break the whole feed. */
+const xml = (text: string) =>
+  // biome-ignore lint/suspicious/noControlCharactersInRegex: these are what has to go
+  escapeHtml(text.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g, ''));
+
 /** Atom, RFC 4287. An entry keeps its ID for good, so a reader shows each change once. */
 export function feedXml(index: SiteIndex, { slug, name, page, fields }: Feed): string {
   const { items } = recentChanges(index, MOST_ENTRIES, fields);
@@ -42,10 +47,10 @@ export function feedXml(index: SiteIndex, { slug, name, page, fields }: Feed): s
   const entries = items.map(
     ({ id, iso, title, path, text, state, sciences }) => `  <entry>
     <id>tag:whatssettled.com,2026:change/${escapeHtml(id)}</id>
-    <title>${escapeHtml(title)}</title>
+    <title>${xml(title)}</title>
     <link rel="alternate" type="text/html" href="${escapeHtml(SITE_ORIGIN + path)}"/>
     <updated>${escapeHtml(iso)}</updated>
-${sciences.map((science) => `    <category term="${escapeHtml(science)}"/>\n`).join('')}    <summary>${escapeHtml(`${text} Status now: ${state.text}.`)}</summary>
+${sciences.map((science) => `    <category term="${escapeHtml(science)}"/>\n`).join('')}    <summary>${xml(`${text} Status now: ${state.text}.`)}</summary>
   </entry>
 `,
   );

@@ -4,9 +4,8 @@ import { problemPath, SITE_ORIGIN } from '@whatssettled/core';
 import { activeProblems } from '../src/lib/lists.ts';
 import { siteIndex } from '../src/lib/site-data.ts';
 import { siteInfo } from '../src/lib/site-info.ts';
-import { problemsAsFiles, problemView } from '../src/problem-pages/build.ts';
+import { pageHasFormula, problemsAsFiles, problemView } from '../src/problem-pages/build.ts';
 import type { RenderProblem } from '../src/problem-pages/render.ts';
-import type { ProblemView } from '../src/problem-pages/stored.ts';
 import { CLIENT } from './dist.ts';
 
 // Fails the build on what would only show up after a deploy: too many files,
@@ -45,13 +44,6 @@ export function problemsIn(page: string, html: string, known: ReadonlySet<string
   return problems;
 }
 
-/** Dollar signs mark formulas in every text that is written for readers. */
-function hasFormula({ page }: ProblemView): boolean {
-  const { explanation, question, statements } = page;
-  const words = statements.map(({ plain, formal }) => [plain, formal.map((f) => f.inWords)]);
-  return JSON.stringify([explanation, question, words]).includes('$');
-}
-
 /** Pages from the Worker that are looked at, besides every one with a formula. */
 const RENDERED = 1000;
 
@@ -67,8 +59,8 @@ async function* renderedPages(): AsyncGenerator<[page: string, html: string]> {
   const others = activeProblems(index).filter((problem) => !asFile.has(problem));
   const step = Math.max(1, Math.floor(others.length / RENDERED));
   for (const [i, problem] of others.entries()) {
+    if (i % step !== 0 && !pageHasFormula(index, problem)) continue;
     const view = problemView(index, problem);
-    if (i % step !== 0 && !hasFormula(view)) continue;
     const path = problemPath(problem);
     const response = await renderProblem(new Request(`${SITE_ORIGIN}${path}`), {
       view,

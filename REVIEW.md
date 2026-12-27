@@ -32,5 +32,8 @@ triggers it, and what goes wrong.
 
 ## Defects found here
 
-None recorded yet. Add a class of defect once it has shipped and automated
-checks did not catch it.
+Add a class of defect once it has shipped and automated checks did not catch it.
+
+- **A new status rule or source that one of the lists about it does not know.** On
+  2026-12-26 the API failed for 24,447 problems this way. Headline rules are a closed list
+  since, so ask the same of any new kind of value.

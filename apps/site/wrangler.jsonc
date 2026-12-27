@@ -9,11 +9,12 @@
   // A second address for checks after a deploy, hidden from search engines.
   "workers_dev": true,
   "preview_urls": true,
-  "observability": { "enabled": true },
+  // Errors, but not a line per request: that would hold addresses and searches of readers.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   // Pull request previews need this block, and `preview_urls` for an address.
-  // It inherits no bindings. Previews read the real downloads, which they cannot change.
+  // It inherits no bindings. The downloads are left out, because a binding can also write, and a
+  // preview runs code that is not merged yet. There, /downloads/ answers as if it had no files.
   "previews": {
-    "r2_buckets": [{ "binding": "DOWNLOADS", "bucket_name": "whatssettled-downloads" }],
     "ratelimits": [
       { "name": "API_LIMIT", "namespace_id": "7102", "simple": { "limit": 20, "period": 10 } }
     ]

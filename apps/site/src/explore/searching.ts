@@ -21,6 +21,9 @@ interface Scored {
 }
 const byScore = (a: Scored, b: Scored) => b.score - a.score || a.row - b.row;
 
+/** Words of a search that count. Each takes memory in the Worker, which has 128 MB. */
+const MOST_TERMS = 12;
+
 /** With fewer matches than this, the closest others are shown too. */
 const FEW = 10;
 /** Closest matches shown. */
@@ -82,6 +85,7 @@ export async function rank(query: string, reader: Reader): Promise<Ranked> {
   let terms = termsOf(typed, isSkipped);
   // "What is it" is a search of nothing but such words.
   if (terms.length === 0) terms = termsOf(wordsOf(typed.join(' ')), () => false);
+  terms = terms.slice(0, MOST_TERMS);
   const [titles, ...matched] = await Promise.all([
     reader.titles(),
     ...terms.map(async (term, i) => {

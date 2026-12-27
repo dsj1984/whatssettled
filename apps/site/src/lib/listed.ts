@@ -252,7 +252,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
       text !== null || (isQuestion && !isAskedByTitle)
         ? {
             text,
-            url: typeof url === 'string' ? url : null,
+            url: typeof url === 'string' && /^https?:\/\//.test(url) ? url : null,
             source: isOurs ? null : (source?.name ?? null),
             license: isQuestion ? (wording?.license_spdx ?? null) : null,
           }

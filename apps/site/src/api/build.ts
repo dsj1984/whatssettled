@@ -4,6 +4,7 @@ import {
   compareText,
   DISCREPANCY_TYPES,
   type Discrepancy,
+  HEADLINE_RULES,
   NOT_MEDICAL_ADVICE,
   type Position as PositionRow,
   type Problem,
@@ -21,7 +22,6 @@ import { papersOf } from '../lib/papers.ts';
 import { rowState } from '../lib/row-state.ts';
 import { headlineOf, leadStatements } from '../lib/status.ts';
 import { buildPacks, packsFor } from '../packs/build.ts';
-import { HEADLINE_RULES } from './advice.ts';
 import { buildRefs, type EntryOf } from './build-refs.ts';
 import { checkProblem, checkRow } from './check.ts';
 import type {

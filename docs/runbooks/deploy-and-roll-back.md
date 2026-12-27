@@ -14,8 +14,17 @@ answers are wrong it puts the previous version back and the run fails.
 Revert the cause first, or the next data run will publish it again:
 
 - **Bad code:** revert the pull request on GitHub and merge the revert.
-- **Bad data:** `git revert` the commit in `whatssettled-data`, push it, then run
-  the Deploy workflow.
+- **Bad data:** revert the commit in `whatssettled-data`, but keep the numbers of pages in
+  `ids/` and the record of money spent in `state/`. Check that a site can be built from the
+  result, push it, then run the Deploy workflow:
+
+  ```sh
+  # in whatssettled-data
+  git revert --no-commit <commit>
+  git restore --staged --worktree --source=HEAD -- ids state
+  # in whatssettled
+  pnpm run build:db ../whatssettled-data /tmp/check.sqlite
+  ```
 
 If the site must be fixed before that finishes, open
 [the Roll back workflow](https://github.com/dsj1984/whatssettled/actions/workflows/rollback.yml)
