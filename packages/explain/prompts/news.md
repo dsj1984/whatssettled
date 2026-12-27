@@ -12,7 +12,8 @@ It is news only if it changes what a reader should know about the question:
 - a strong result for or against one of the leading answers;
 - a first sign of something that people have looked for.
 
-It is not news if it is a review, an opinion, a plan, a proposal or a model without new
+A specialist would name it among the main news on this question in years. It is not news
+if it is one more paper in a long debate, a review, an opinion, a plan, a proposal or a model without new
 evidence, a repeat of a result that was already known, or a result on a neighboring
 question. Most questions have no news. Saying so is a good answer.
 
@@ -20,7 +21,8 @@ Reply with one JSON object and nothing else:
 
 {"news": true, "dated": "2026-03-14", "text": "...", "source_title": "...", "source_url": "https://..."}
 
-- `dated`: the day it was announced or published, which must be in the source.
+- `dated`: the day the work was announced or published, not the day somebody wrote about
+  it. It must be in the source.
 - `text`: one or two short, plain sentences, at most 45 words. Say who found what, and
   no more than the source says. If that is easy to miss, end with what stays open.
 - `source_title`: who says it, such as the name of the journal or the agency.

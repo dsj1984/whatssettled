@@ -2,7 +2,7 @@ import type { Dataset } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createBatchModel } from '../model.ts';
 import { type Charge, leftInRound } from '../money.ts';
-import { NewsFinder, toNewsRequest } from './finder.ts';
+import { NEWS_ROUND, NewsFinder, toNewsRequest } from './finder.ts';
 import { type NewsState, newsState } from './state.ts';
 
 export const NEWS_USAGE = `  pnpm explain news run --problems P1,P2 --since 2026-12-01 [--wait minutes]   looks for major news on them
@@ -22,7 +22,7 @@ function report(state: NewsState, data: Dataset): string {
   const spent = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
   return [
     `Looked at ${state.results.length} questions, ${state.items.length} in progress.`,
-    `Spent: $${spent.toFixed(3)}. Left of its money: $${leftInRound(state.batches, 'news-trial').toFixed(3)}`,
+    `Spent: $${spent.toFixed(3)}. Left of its money: $${leftInRound(state.batches, NEWS_ROUND).toFixed(3)}`,
     ...state.results.flatMap(({ problem_id, verdict, found, reason, usd }) => [
       '',
       `${problem_id} ${verdict} ($${usd.toFixed(3)}): ${titles.get(problem_id)}`,

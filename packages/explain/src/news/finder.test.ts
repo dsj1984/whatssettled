@@ -61,6 +61,36 @@ describe('NewsFinder', () => {
     expect(sent[1]?.user).toContain(FOUND.source_url);
   });
 
+  it('prints the line as the second reader corrected it', async () => {
+    const line = { ...FOUND, dated: '2026-03-02', source_url: 'https://example.org/paper' };
+    const { state, finish } = setup({
+      'P1-news': [news()],
+      'P1-news-check': [reply({ verdict: 'confirmed', reason: 'The date was wrong.', line })],
+    });
+    await finish();
+    expect(state.results).toMatchObject([{ verdict: 'confirmed', found: line }]);
+  });
+
+  it.each([
+    ['wrong', 1],
+    ['confirmed', 0],
+    ['none', 0],
+  ] as const)('asks again after older rules said %s: %i times', async (verdict, times) => {
+    const { state, sent, finish } = setup({ 'P1-news': [NOTHING] });
+    state.results.push({
+      problem_id: 'P1',
+      prompt_version: 'news-older',
+      since: '2026-01-01',
+      verdict,
+      found: null,
+      reason: '',
+      usd: 0.1,
+    });
+    await finish();
+    expect(sent).toHaveLength(times);
+    expect(state.results).toHaveLength(1);
+  });
+
   it.each([
     ['nothing was found', NOTHING],
     ['the news is older than the first day', news({ dated: '2025-12-31' })],
@@ -83,10 +113,10 @@ describe('NewsFinder', () => {
   it('stops at the sum that was approved', async () => {
     const spent = {
       submitted_at: '2026-12-27T19:00:00Z',
-      reserved_usd: 4.84,
-      settled: { usd: 4.84 },
+      reserved_usd: 44.84,
+      settled: { usd: 44.84 },
       key: 'extra',
-      round: 'news-trial',
+      round: 'news-round',
     } as const;
     const { state, sent, finish } = setup(
       { 'P1-news': [NOTHING] },
@@ -103,10 +133,13 @@ describe('NewsFinder', () => {
 });
 
 describe('toNewsRequest', () => {
-  it('lets the first reader search and the second only open pages', () => {
+  it('lets the first reader search and the second open pages', () => {
     const tools = (stage: NewsRequest['stage']) =>
       toNewsRequest({ id: 'P1', stage, user: 'u' }).params.tools;
     expect(tools('news')).toMatchObject([{ name: 'web_search', max_uses: 3 }]);
-    expect(tools('news-check')).toMatchObject([{ name: 'web_fetch', max_uses: 2 }]);
+    expect(tools('news-check')).toMatchObject([
+      { name: 'web_fetch', max_uses: 3 },
+      { name: 'web_search', max_uses: 1 },
+    ]);
   });
 });
