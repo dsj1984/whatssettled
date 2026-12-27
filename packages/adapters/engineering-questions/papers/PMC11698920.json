@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.heliyon.2024.e40668",
+  "title": "Heterogeneous material models for finite element analysis of the human mandible bone – A systematic review",
+  "authors": "Soodmand and others",
+  "year": "2024",
+  "published": "2024-11-30",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of bone",
+  "subfield": "2206",
+  "questions": {
+    "1": "Can the stiffness of a jaw bone be worked out from its density in a scan?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In this context, there has been no consensus on the reliability of such density-modulus relationships for the mandible bone, which makes comparison of different FE studies difficult.",
+      "word": "no consensus on the reliability"
+    }
+  }
+}

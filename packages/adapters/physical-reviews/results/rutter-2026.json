@@ -1,0 +1,16 @@
+{
+  "doi": "10.1073/pnas.2619198123",
+  "published": "2026-08-10",
+  "title": "Molecular assembly as a universal biosignature measurable by mass spectrometry",
+  "authors": "Rutter et al. (2026)",
+  "results": {
+    "assembly": {
+      "title": "Can the complexity of molecules, measured with a mass spectrometer, serve as a sign of life?",
+      "topic": "Life beyond Earth",
+      "subfield": "own:life-beyond-earth",
+      "result": "candidate",
+      "word": "quantifiable biosignature",
+      "finding": "These findings establish molecular assembly as a physically grounded, quantifiable biosignature measurable by mass spectrometry whose interpretation depends on careful control of instrumental effects, offering a scalable route to life detection on future planetary missions."
+    }
+  }
+}

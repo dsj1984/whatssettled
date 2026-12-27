@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41598-026-46684-7",
+  "published": "2026-04-07",
+  "title": "Increasing landslide susceptibility and intensity under climate change for Aotearoa New Zealand",
+  "authors": "Dreyer et al. (2026)",
+  "results": {
+    "new-zealand": {
+      "title": "Would a storm like Cyclone Gabrielle trigger more landslides in a warmer climate?",
+      "topic": "Landslides",
+      "subfield": "own:landslides",
+      "result": "candidate",
+      "word": "more landslides than the 2023 event",
+      "finding": "Here we show that under a + 2 °C warming scenario, a Cyclone Gabrielle-like storm could trigger up to ~ 90,000 more landslides than the 2023 event, while the area experiencing extreme landslide densities might increase by up to 34%."
+    }
+  }
+}

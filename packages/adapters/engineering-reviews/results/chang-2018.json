@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s40729-018-0119-5",
+  "published": "2018-03-08",
+  "title": "Finite element analysis of dental implants with validation: to what extent can we expect the model to predict biological phenomena? A literature review and proposal for classification of a validation process",
+  "authors": "Chang et al. (2018)",
+  "results": {
+    "dental": {
+      "title": "Are computer models of dental implants usually checked well against real experiments?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "not_replicated",
+      "word": "still rare",
+      "finding": "Validation techniques with a high level of sufficiency and efficiency are still rare in FEA studies of dental implants."
+    }
+  }
+}

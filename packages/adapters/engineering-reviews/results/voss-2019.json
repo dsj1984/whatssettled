@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0216813",
+  "published": "2019-05-17",
+  "title": "Multiple Aneurysms AnaTomy CHallenge 2018 (MATCH)—Phase Ib: Effect of morphology on hemodynamics",
+  "authors": "Voß et al. (2019)",
+  "results": {
+    "outlines": {
+      "title": "Does the way an aneurysm is outlined on a scan change the blood flow a computer model predicts?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "confirmed",
+      "word": "MATCH reveals the effect",
+      "finding": "CONCLUSIONS: MATCH reveals the effect of state-of-the-art segmentation algorithms on subsequent hemodynamic simulations for IA research."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.fuproc.2024.108163",
+  "title": "Hydrogen production by the water-gas shift reaction: A comprehensive review on catalysts, kinetics, and reaction mechanism",
+  "authors": "Dehimi and others",
+  "year": "2024",
+  "published": "2024-11-28",
+  "license": "CC-BY-4.0",
+  "topic": "Making hydrogen",
+  "subfield": "1508",
+  "questions": {
+    "1": {
+      "title": "Which path does the reaction of carbon monoxide with steam take on a catalyst?",
+      "quote": "However, understanding the contrast between the redox and associative mechanisms and the nature of intermediates in the WGS pathway remains unclear.",
+      "word": "remains unclear"
+    }
+  }
+}

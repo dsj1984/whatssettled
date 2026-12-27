@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma17246220",
+  "title": "A Review of Additive Manufacturing of Biodegradable Fe and Zn Alloys for Medical Implants Using Laser Powder Bed Fusion (LPBF)",
+  "authors": "Limón and others",
+  "year": "2024",
+  "published": "2024-12-19",
+  "license": "CC-BY-4.0",
+  "topic": "Metals that dissolve in the body",
+  "subfield": "2500",
+  "questions": {
+    "1": {
+      "title": "Why do printed iron and zinc implants with different pores corrode at different rates?",
+      "quote": "Lastly, scaffold design, including porosity and functional grading, adds variability to observed corrosion rates, with no consensus on the underlying causes.",
+      "word": "no consensus on the underlying causes"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijms22010316",
+  "title": "Radon Exposure—Therapeutic Effect and Cancer Risk",
+  "authors": "Maier and others",
+  "year": "2020",
+  "published": "2020-12-30",
+  "license": "CC-BY-4.0",
+  "topic": "Radon",
+  "subfield": "3108",
+  "questions": {
+    "1": "How much radiation from radon reaches each part of the lung?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although there are a lot of simulations, the exact dose to different parts of the lung remains unclear as there are no experimental data to ascertain these simulations.",
+      "word": "remains unclear"
+    }
+  }
+}

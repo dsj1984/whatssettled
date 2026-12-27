@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/molecules28093883",
+  "title": "Emerging Strategies for Enhancing Propionate Conversion in Anaerobic Digestion: A Review",
+  "authors": "Mu and others",
+  "year": "2023",
+  "published": "2023-05-04",
+  "license": "CC-BY-4.0",
+  "topic": "Biogas",
+  "subfield": "2305",
+  "questions": {
+    "1": "How do materials that conduct electricity help microbes to make biogas?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "There have been various strategies proposed to enhance the degradation of propionate; however, the mechanisms of some of the regulation methods, such as the addition of conductive materials, are not completely understood and need further in-depth studies.",
+      "word": "not completely understood"
+    }
+  }
+}

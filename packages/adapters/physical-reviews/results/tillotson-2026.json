@@ -1,0 +1,16 @@
+{
+  "doi": "10.1088/2053-1583/ae2ca1",
+  "published": "2026-02-20",
+  "title": "A large interlaboratory electron diffraction study of monolayer graphene",
+  "authors": "Tillotson et al. (2026)",
+  "results": {
+    "graphene-layer": {
+      "title": "Can electron diffraction tell a single layer of graphene from thicker flakes?",
+      "topic": "Tests by many laboratories",
+      "subfield": "2500",
+      "result": "confirmed",
+      "word": "with high confidence",
+      "finding": "We find that when this methodology is followed, 1LG can be distinguished from bilayer or thicker material with high confidence where analysis of a single SAED pattern gives I { 2 ¯ 110 } / I { 1 1 ¯ 00 } < 1.2, even in the absence of precise specimen tilting."
+    }
+  }
+}

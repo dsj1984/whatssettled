@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-024-45454-1",
+  "published": "2024-02-10",
+  "title": "Tailoring tokamak error fields to control plasma instabilities and transport",
+  "authors": "Yang et al. (2024)",
+  "results": {
+    "error-fields": {
+      "title": "Can small flaws in the magnetic field of a fusion device be shaped to calm the edge of its plasma?",
+      "topic": "Fusion plasma",
+      "subfield": "own:plasma",
+      "result": "confirmed",
+      "word": "We design and demonstrate",
+      "finding": "We design and demonstrate such an edge-localized 3D response in the KSTAR facility, benefiting from its unique flexibility to change many degrees of freedom in the 3D coil space for the various fusion plasma regimes."
+    }
+  }
+}

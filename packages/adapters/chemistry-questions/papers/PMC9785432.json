@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym14245384",
+  "title": "Recent Advances in Limiting Fatigue Damage Accumulation Induced by Self-Heating in Polymer–Matrix Composites",
+  "authors": "Amraei and Katunin",
+  "year": "2022",
+  "published": "2022-12-09",
+  "license": "CC-BY-4.0",
+  "topic": "Fatigue of composites",
+  "subfield": "2500",
+  "questions": {
+    "1": {
+      "title": "Does a core inside a composite make it fail faster when repeated load heats it up?",
+      "quote": "Whether the use of cores accelerates the rate of thermal fatigue failure is still an open question.",
+      "word": "still an open question"
+    }
+  }
+}

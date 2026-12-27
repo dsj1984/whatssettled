@@ -104,6 +104,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'qaplib',
   'rebuilt-models',
   'recall-investigations',
+  'safer-chemicals',
   'rediscovered-species',
   'research-methods',
   'rewild-lost-species',

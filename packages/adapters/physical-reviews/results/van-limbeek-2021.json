@@ -1,0 +1,16 @@
+{
+  "doi": "10.1039/d0sm01570a",
+  "published": "2021-03-21",
+  "title": "How ambient conditions affect the Leidenfrost temperature",
+  "authors": "van Limbeek et al. (2021)",
+  "results": {
+    "leidenfrost": {
+      "title": "Does air pressure change how hot a plate must be for drops to float on their own vapor?",
+      "topic": "Heat transfer",
+      "subfield": "1507",
+      "result": "confirmed",
+      "word": "increase (decrease) in",
+      "finding": "Here we investigate the dependence of the Leidenfrost temperature on the ambient conditions: first, by increasing (decreasing) the ambient pressure, we find an increase (decrease) in TL."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.5194/nhess-23-1095-2023",
+  "title": "Multi-event assessment of typhoon-triggered landslide susceptibility in the Philippines",
+  "authors": "Jones and others",
+  "year": "2023",
+  "published": "2023-03-15",
+  "license": "CC-BY-4.0",
+  "topic": "Landslides after typhoons",
+  "subfield": "own:landslides",
+  "questions": {
+    "1": "Do typhoons set off landslides on the same kinds of slopes in different parts of the Philippines?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Finally, by undertaking a high-level comparison of the Abuan and Itogon susceptibility models through space, we preliminarily suggest that there may be spatial dependency in typhoon-triggered landslides in the Philippines but that further work into issues of spatial dependency in this region is required.",
+      "word": "further work into issues of spatial dependency"
+    }
+  }
+}

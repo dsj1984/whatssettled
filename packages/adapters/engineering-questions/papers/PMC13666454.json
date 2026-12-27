@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ma19194156",
+  "title": "Toward Intelligent Fatigue Management of Welded Metal Sheet Structures by Integrating Simulation, Sensing, and Machine Learning",
+  "authors": "Cheng and others",
+  "year": "2026",
+  "published": "2026-09-29",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of welds",
+  "subfield": "2206",
+  "questions": {
+    "1": "Can a computer model capture the stresses left in a weld without taking too long?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite all these advancements, accurately capturing residual stresses and weld irregularities, while preserving computational efficiency, remains an open challenge for researchers.",
+      "word": "remains an open challenge"
+    }
+  }
+}

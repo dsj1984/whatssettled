@@ -1,0 +1,16 @@
+{
+  "doi": "10.1001/jamainternmed.2026.2199",
+  "published": "2026-07-27",
+  "title": "High-Efficiency Particulate Air Filters to Prevent Winter Respiratory Infections in Care Homes",
+  "authors": "Hay et al. (2026)",
+  "results": {
+    "care-homes": {
+      "title": "Do air filters prevent winter infections in care homes?",
+      "topic": "Air filters",
+      "subfield": "1506",
+      "result": "not_replicated",
+      "word": "there was no difference in resident respiratory infection rates",
+      "finding": "Conclusions and Relevance: In this cluster randomized clinical trial, there was no difference in resident respiratory infection rates in care homes with HEPA filters in communal areas and bedrooms."
+    }
+  }
+}

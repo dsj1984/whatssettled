@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.bioactmat.2023.09.017",
+  "title": "Decellularized extracellular matrix biomaterials for regenerative therapies: Advances, challenges and clinical prospects",
+  "authors": "Golebiowska and others",
+  "year": "2023",
+  "published": "2023-10-04",
+  "license": "CC-BY-4.0",
+  "topic": "Tissue without cells",
+  "subfield": "1502",
+  "questions": {
+    "1": {
+      "title": "What is the best way to strip the cells from a tissue so that the rest can be used as a scaffold?",
+      "quote": "Numerous decellularization procedures have been investigated, however, there is currently no consensus regarding optimal methods, as this is often tissue-/source- and application specific.",
+      "word": "no consensus regarding optimal methods"
+    }
+  }
+}

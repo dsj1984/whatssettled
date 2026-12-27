@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fnut.2020.00007",
+  "title": "The Myth of Cultured Meat: A Review",
+  "authors": "Chriki and Hocquette",
+  "year": "2020",
+  "published": "2020-02-07",
+  "license": "CC-BY-4.0",
+  "topic": "Cultured meat",
+  "subfield": "1502",
+  "questions": {
+    "1": {
+      "title": "Does meat grown from cells cause fewer greenhouse gases than meat from animals?",
+      "quote": "Regarding GHG, there is no consensus on the potential advantages in terms of GHG emissions of lab-grown meat compared to conventional meat on a short-term or long-term basis.",
+      "word": "no consensus on the potential advantages"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/feart.2020.00293",
+  "published": "2020-07-16",
+  "title": "A 36-Year Record of Rock Avalanches in the Saint Elias Mountains of Alaska, With Implications for Future Hazards",
+  "authors": "Bessette-Kirton and Coe (2020)",
+  "results": {
+    "alaska": {
+      "title": "Did rock avalanches in the Saint Elias Mountains of Alaska cluster in the warmest years?",
+      "topic": "Landslides",
+      "subfield": "own:landslides",
+      "result": "confirmed",
+      "word": "correlated with above average air temperatures",
+      "finding": "We observed a distinct temporal cluster of 41 rock avalanches from 2013 through 2016 that correlated with above average air temperatures (including the three warmest years on record in Alaska, 2014–2016); this cluster was similar to a temporal cluster of recent rock avalanches in nearby Glacier Bay National Park and Preserve."
+    }
+  }
+}

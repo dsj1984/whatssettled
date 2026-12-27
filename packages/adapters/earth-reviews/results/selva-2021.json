@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-021-25815-w",
+  "published": "2021-09-28",
+  "title": "Probabilistic tsunami forecasting for early warning",
+  "authors": "Selva et al. (2021)",
+  "results": {
+    "forecasting": {
+      "title": "Can tsunami warnings state how sure they are and still be accurate?",
+      "topic": "Tsunamis",
+      "subfield": "own:tsunamis",
+      "result": "candidate",
+      "word": "demonstrating forecasting accuracy",
+      "finding": "Here we report an implementation for near-source early warning and test it systematically by hindcasting the great 2010 M8.8 Maule (Chile) and the well-studied 2003 M6.8 Zemmouri-Boumerdes (Algeria) tsunamis, as well as all the Mediterranean earthquakes that triggered alert messages at the Italian Tsunami Warning Centre since its inception in 2015, demonstrating forecasting accuracy over a wide range of magnitudes and earthquake types."
+    }
+  }
+}

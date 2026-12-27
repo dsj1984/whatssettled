@@ -646,6 +646,39 @@ const ALSO_BY_TITLE: readonly {
     ],
   },
   {
+    part: '3108',
+    words:
+      /\b(?:radiation|radioactive (?:elements?|waste)|radon|x-rays and gamma rays|ultraviolet (?:[a-c] )?light)\b/i,
+    from: [
+      'chemistry/electrochemistry',
+      'chemistry/inorganic-chemistry',
+      'energy',
+      'engineering',
+      'environment',
+      'materials',
+      'pharmacology/chemical-hazards',
+    ],
+  },
+  {
+    part: '1507',
+    words:
+      /\b(?:bubbles?|boiling well|cooling by evaporation|heat transfer|jets of fluid|jet of liquid|tiny jets)\b/i,
+    from: ['civil-engineering/buildings', 'engineering/mechanical-engineering', 'physics/fluids'],
+  },
+  {
+    part: '2206',
+    words:
+      /\b(?:computer models?|detailed (?:flow )?simulations?|simulated membrane|one simulation)\b/i,
+    from: [
+      'aerospace',
+      'chemical-engineering/filtration-and-separation',
+      'civil-engineering/architecture',
+      'electrical-engineering/energy-storage',
+      'engineering/mechanical-engineering',
+      'physics/measurement',
+    ],
+  },
+  {
     part: 'own:birds',
     words: /\b(?:birds?|avian|seabirds?|songbirds?|waterfowl|raptors)\b/i,
     from: [

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s11157-023-09644-5",
+  "title": "Phytoremediation for the indoor environment: a state-of-the-art review",
+  "authors": "Matheson and others",
+  "year": "2023",
+  "published": "2023-02-27",
+  "license": "CC-BY-4.0",
+  "topic": "Cleaning air with plants",
+  "subfield": "2305",
+  "questions": {
+    "1": "Do bacteria added to indoor plants keep cleaning the air once the system is in use?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It should be noted these studies involved passive systems exposed to high concentrations of VOCs; it remains unknown whether inoculated endophytic and phyllospheric bacterial communities could be sustained within in-situ active systems.",
+      "word": "remains unknown"
+    }
+  }
+}

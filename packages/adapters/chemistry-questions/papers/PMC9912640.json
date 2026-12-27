@@ -1,0 +1,17 @@
+{
+  "doi": "10.1186/s40824-023-00348-z",
+  "title": "Immunogenicity of decellularized extracellular matrix scaffolds: a bottleneck in tissue engineering and regenerative medicine",
+  "authors": "Kasravi and others",
+  "year": "2023",
+  "published": "2023-02-09",
+  "license": "CC-BY-4.0",
+  "topic": "Tissue without cells",
+  "subfield": "1502",
+  "questions": {
+    "1": {
+      "title": "Which test shows that the immune system will accept a tissue stripped of its cells?",
+      "quote": "Taken together, there is no consensus for accepting the abovementioned criteria as a standard to predict decellularized scaffolds’ immunogenicity.",
+      "word": "no consensus for accepting"
+    }
+  }
+}

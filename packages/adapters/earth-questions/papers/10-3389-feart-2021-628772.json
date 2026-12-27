@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/feart.2021.628772",
+  "title": "Probabilistic Tsunami Hazard and Risk Analysis: A Review of Research Gaps",
+  "authors": "Behrens and others",
+  "year": "2021",
+  "published": "2021-04-29",
+  "license": "CC-BY-4.0",
+  "topic": "Tsunamis",
+  "subfield": "own:disaster-prevention",
+  "questions": {
+    "1": "Which measure of a tsunami best predicts the damage to buildings?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, no consensus on the most appropriate IM could be reached.",
+      "word": "no consensus on the most appropriate IM"
+    }
+  }
+}

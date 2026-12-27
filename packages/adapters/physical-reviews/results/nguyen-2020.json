@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10450-020-00253-0",
+  "published": "2020-09-11",
+  "title": "A reference high-pressure CH4 adsorption isotherm for zeolite Y: results of an interlaboratory study",
+  "authors": "Nguyen et al. (2020)",
+  "results": {
+    "zeolite-methane": {
+      "title": "Do reference measurements help laboratories check how much gas a zeolite takes up?",
+      "topic": "Tests by many laboratories",
+      "subfield": "2500",
+      "result": "confirmed",
+      "word": "demonstrated the usefulness",
+      "finding": "By requiring participants to replicate a high-pressure reference isotherm for carbon dioxide adsorption on NIST Reference Material RM 8852 (ZSM-5), this interlaboratory study also demonstrated the usefulness of reference isotherms in evaluating the performance of high-pressure adsorption experiments."
+    }
+  }
+}

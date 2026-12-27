@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano12234270",
+  "title": "The Pool-Boiling-Induced Deposition of Nanoparticles as the Transient Game Changer—A Review",
+  "authors": "Pereira and others",
+  "year": "2022",
+  "published": "2022-12-01",
+  "license": "CC-BY-4.0",
+  "topic": "Boiling",
+  "subfield": "1507",
+  "questions": {
+    "1": {
+      "title": "How do nanoparticles that settle on a heater change the way water boils?",
+      "quote": "Nevertheless, the identification of the underlying mechanism still remains unclear, given that it has already been attributed to the eventual nanoparticle sorting or, alternatively, to the pool-boiling capillary wicking through the deposition layer toward the center of the active nucleation sites.",
+      "word": "still remains unclear"
+    }
+  }
+}

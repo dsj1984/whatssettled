@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10518-022-01582-x",
+  "published": "2023-03-20",
+  "title": "Shake-table testing of a stone masonry building aggregate: overview of blind prediction study",
+  "authors": "Tomić et al. (2023)",
+  "results": {
+    "stone": {
+      "title": "Could experts predict how far a model stone building would move in an earthquake test?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "not_replicated",
+      "word": "general underestimation of displacements",
+      "finding": "Large coefficients of variation of predicted displacements and general underestimation of displacements in comparison with experimental results, except for DEM models, highlight the need for further consensus building on suitable modelling assumptions for such masonry aggregates."
+    }
+  }
+}

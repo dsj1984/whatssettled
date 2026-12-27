@@ -1,0 +1,17 @@
+{
+  "doi": "10.3389/fbioe.2019.00033",
+  "title": "New Applications of Synthetic Biology Tools for Cyanobacterial Metabolic Engineering",
+  "authors": "Santos-Merino and others",
+  "year": "2019",
+  "published": "2019-02-27",
+  "license": "CC-BY-4.0",
+  "topic": "Engineered microbes",
+  "subfield": "1502",
+  "questions": {
+    "1": {
+      "title": "Do the fastest-growing cyanobacteria also photosynthesize more when they are engineered to export a product?",
+      "quote": "However, it remains unknown if the fastest–growing strains of cyanobacteria (e.g., S. elongatus UTEX 2973 and S. elongatus PCC 11801) will also exhibit similar increases in photosynthetic flux when engineered to export bioproducts.",
+      "word": "remains unknown"
+    }
+  }
+}

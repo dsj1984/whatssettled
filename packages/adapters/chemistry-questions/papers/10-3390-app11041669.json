@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/app11041669",
+  "title": "Industrial Dust Explosions. A Brief Review",
+  "authors": "Eckhoff and Li",
+  "year": "2021",
+  "published": "2021-02-12",
+  "license": "CC-BY-4.0",
+  "topic": "Dust explosions",
+  "subfield": "1504",
+  "questions": {
+    "1": {
+      "title": "Does the usual way to size explosion vents also work for dust that burns very fast?",
+      "quote": "However, it is not clear to what extent the method is also applicable to very fast-burning dust clouds.",
+      "word": "not clear to what extent"
+    }
+  }
+}

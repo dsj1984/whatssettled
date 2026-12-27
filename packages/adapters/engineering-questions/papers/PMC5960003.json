@@ -1,0 +1,24 @@
+{
+  "doi": "10.1007/s00253-018-8990-9",
+  "title": "The mechanisms of granulation of activated sludge in wastewater treatment, its optimization, and impact on effluent quality",
+  "authors": "Wilén and others",
+  "year": "2018",
+  "published": "2018-04-28",
+  "license": "CC-BY-4.0",
+  "topic": "Wastewater treatment",
+  "subfield": "2305",
+  "questions": {
+    "1": "How do the microbes in wastewater clump into dense grains?",
+    "2": "Does the sludge that a plant starts with decide which microbes its grains hold?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Several granulation mechanisms have been proposed but no consensus has been achieved.",
+      "word": "no consensus has been achieved"
+    },
+    "2": {
+      "quote": "The exact role of the seeding sludge in the granule formation and evolution of the microbial AGS community is not completely understood.",
+      "word": "not completely understood"
+    }
+  }
+}

@@ -53,7 +53,7 @@ function idOf(name: string): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
 
   parse(item) {
     const id = idOf(item.name);
@@ -104,5 +104,5 @@ export const adapter = defineAdapter({
   },
 
   shapeOf: (item) => [paperOf(item)],
-  guards: { minRecords: 320, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 379, maxChangePct: 10, maxGonePct: 5 },
 });

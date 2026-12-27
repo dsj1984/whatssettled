@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41526-018-0043-2",
+  "title": "Limitations in predicting the space radiation health risk for exploration astronauts",
+  "authors": "Chancellor and others",
+  "year": "2018",
+  "published": "2018-04-03",
+  "license": "CC-BY-4.0",
+  "topic": "Radiation in space",
+  "subfield": "3108",
+  "questions": {
+    "1": "Can the slow, weak radiation of deep space be copied in tests with animals?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, it remains unclear whether the concurrent exposure to low-dose and dose-rate GCR radiation can be successfully emulated in small or large animal models.",
+      "word": "remains unclear whether"
+    }
+  }
+}

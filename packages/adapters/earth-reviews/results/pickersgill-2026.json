@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s43247-026-03618-5",
+  "published": "2026-06-09",
+  "title": "A long-lived impact-generated hydrothermal system at the Chicxulub impact structure",
+  "authors": "Pickersgill et al. (2026)",
+  "results": {
+    "hot-water": {
+      "title": "Did hot water flow under the Chicxulub crater for millions of years?",
+      "topic": "Impact craters",
+      "subfield": "own:impact-craters",
+      "result": "candidate",
+      "word": "at least 8 million years",
+      "finding": "We find that hydrothermal activity persisted for at least 8 million years (Myr), which is approximately four times longer than previously estimated by numerical simulations, palaeomagnetic records, and petrographic interpretations at Chicxulub, making it the longest-lived impact generated hydrothermal system documented on Earth."
+    }
+  }
+}

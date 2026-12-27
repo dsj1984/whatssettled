@@ -1,0 +1,19 @@
+{
+  "doi": "10.1111/odi.13381",
+  "title": "Patient‐specific finite element models of the human mandible: Lack of consensus on current set‐ups",
+  "authors": "Merema and others",
+  "year": "2020",
+  "published": "2020-07-09",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of bone",
+  "subfield": "2206",
+  "questions": {
+    "1": "How much do the assumptions behind a computer model of a jaw change its results?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, the approaches vary greatly and the assumptions, concerning for example material properties and boundary conditions, are not fully understood.",
+      "word": "not fully understood"
+    }
+  }
+}

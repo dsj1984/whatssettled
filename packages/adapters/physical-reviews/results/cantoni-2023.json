@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.addma.2023.103761",
+  "published": "2023-08-01",
+  "title": "Round-robin testing of commercial two-photon polymerization 3D printers",
+  "authors": "Cantoni et al. (2023)",
+  "results": {
+    "printers": {
+      "title": "Can commercial laser 3D printers make details smaller than a thousandth of a millimeter?",
+      "topic": "Tests by many laboratories",
+      "subfield": "2500",
+      "result": "confirmed",
+      "word": "achieved submicron resolution",
+      "finding": "All three printers successfully fabricated samples comprising various three-dimensional features and achieved submicron resolution and feature sizes, demonstrating the versatility and precision of two-photon polymerization direct laser writing."
+    }
+  }
+}
