@@ -32,6 +32,32 @@ cover a new state, add a problem to `states.ts`. To cover a new kind of page, ad
 its address to `apps/site/e2e/pages.ts`, which the accessibility and page weight
 tests read.
 
+## Search
+
+`apps/site/src/explore/famous-questions.json` holds the 100 famous questions that an outside
+review asked on 2026-12-27, with every wording it tried and the pages that answer them, and
+112 more searches of our own. `check-search.ts` asks search all of them and counts how many
+lead to their page in the first five results. The least that must is in `check-famous.ts`.
+
+- On a pull request that changes search it runs on all published problems, and blocks the merge.
+- Every six hours it asks the live site, because new data can bury an answer. It opens an issue.
+
+Run it yourself on the live site, or on a database that you built:
+
+```bash
+node apps/site/scripts/check-search.ts https://whatssettled.com
+SITE_DATABASE="$PWD/.data/site.sqlite" node apps/site/scripts/check-search.ts
+```
+
+A question without a page has an empty `pages` list and does not count. When you add its page,
+put the exact title there in the same pull request, or the ID if it has one. It counts from the
+day that the page is live. When a page is not found by what people call it, give it that name in
+`apps/site/src/lib/search-names.ts`. Words that mean the same everywhere go in
+`apps/site/src/explore/language.ts`. Do not lower a limit to make a change pass.
+
+The names in `search-names.ts` were written with these questions at hand, so the score says that
+the answers stay easy to find. It does not say how well search does on a question nobody listed.
+
 ## Ingestion fixtures
 
 _To fill in: how recorded source data is stored and refreshed._

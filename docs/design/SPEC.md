@@ -1966,6 +1966,7 @@ KaTeX runs at build time and ships MathML only, which every current browser draw
 | Replay | Rebuild from fixture snapshots and compare hashes | Every pull request |
 | Accessibility | axe-core on every page type at 390 and 1280 pixels, no sideways scrolling at 320 pixels or with wider text spacing, plus keyboard paths | Zero issues |
 | Pages | Playwright: search, open the BSD page, expand detail, follow a source link | Every pull request |
+| Search | 100 famous questions of an outside review and 112 searches of our own, each to its page in the first five results ([details](../testing-strategy.md#search)) | Every pull request that changes search. Opens an issue on the live site |
 | Links | Internal links in full. External links weekly, sampled | Broken internal link fails |
 | Budgets | Page weight, time to the main content, layout shift, file count, build time | See 5.8 |
 | Prose | Status words in an explanation, banned words, missing citations | Blocks publication |
@@ -2134,7 +2135,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 - **Many of a kind:** detections, planets, particles, gene links, species and other collections (`src/explore/series.ts`) come by the hundred. Drug approvals and rerun papers do not fold, because each title says what it is about. A search that also finds other pages shows the first three of a kind and one link to the rest. Fields without a result are not offered.
 - **Questions:** when nothing has every word, words that only ask, such as "why does", are left out.
 - **Loading:** the box works at once. After 0.2 seconds the page says "Searching…" and hides the old list, which would read as the answer to the new question.
-- **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." Then up to ten closest matches, which share the rarest words of the search, with a line that they may not answer it. When too little is shared there are none, only the single words that would find something. Then a link to report a missing problem.
+- **Empty:** "No problem matches '{q}'. That does not mean it is open or unknown." When problems share the rarest words of the search, it says "No problem has all of '{q}'. The closest ones are below." instead, and shows up to ten, with a line that they may not answer it. When too little is shared there are none, only the single words that would find something. Then a link to report a missing problem.
 - **No JavaScript:** a message and a link to browse.
 - **Error:** "Search and filters could not load. Browse the lists instead."
 

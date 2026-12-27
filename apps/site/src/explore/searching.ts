@@ -1,69 +1,150 @@
 import { normalizeAlias } from '@whatssettled/core/text';
-import { wordsOf } from './files.ts';
+import { isSkipped, ONE_OF_MANY, wordsOf } from './files.ts';
+import { type Term, termsOf } from './language.ts';
 import { isFoldable, SERIES, type SeriesSlug } from './series.ts';
 import { EVERYTHING, type ExploreState, hrefOf } from './state.ts';
 import { count, escapeHtml } from './view.ts';
 
-/** Words that shape a question and say nothing of its subject. */
-const ASKING = new Set(
-  'do does did can could will would should shall may might must be been being was were am has have had having what why how when where who whom whose which there their they them we us our you your i my me he she his her not no yes if so than then too very really ever still just about into out up over because other cause causes caused causing make makes made get gets'.split(
-    ' ',
-  ),
-);
+/** Where a page has a word, by the place of its list in a word file. The title says most. */
+export const PLACES = [1, 0.6, 0.3] as const;
+/** A word of a title counts for more when the title has few others: "Homeopathy". */
+const WHOLE_TITLE = 0.35;
+/** The order "Suggested" puts well-known problems first, so it decides between equal matches. */
+const WELL_KNOWN = 0.25;
+/** What an entry of a large collection loses: it is seldom meant, unless nothing else fits. */
+const SELDOM_MEANT = 0.15;
+const VAGUE_WEIGHT = 0.3;
 
-export const tellingWords = (query: string) =>
-  [...new Set(wordsOf(normalizeAlias(query)))].filter((word) => !ASKING.has(word));
+interface Scored {
+  row: number;
+  score: number;
+}
+const byScore = (a: Scored, b: Scored) => b.score - a.score || a.row - b.row;
 
-/** Closest matches shown when nothing has every word. */
+/** With fewer matches than this, the closest others are shown too. */
+const FEW = 10;
+/** Closest matches shown. */
 const MOST_NEAR = 10;
 /** How much of a search, by the weight of its words, a closest match has to share. */
 const NEAR_ENOUGH = 0.55;
+/** The same, for a match with its whole title in the search. */
+const TITLE_ENOUGH = 0.3;
 /** Words of such a search offered on their own. */
 const MOST_WORDS = 3;
 
-/**
- * For a search that finds nothing: the problems that share its rarest words, best first.
- * A match has to share most of it, and two words at least, or it would only mislead.
- * `withWord` gives 2 for each problem with the word in its title, 1 with it elsewhere.
- */
-export async function closest(
-  query: string,
-  problems: number,
-  withWord: (word: string) => Promise<Uint8Array>,
-) {
-  const words = await Promise.all(
-    tellingWords(query).map(async (word) => {
-      const found = await withWord(word);
-      const total = found.reduce((sum, place) => sum + (place > 0 ? 1 : 0), 0);
-      return { word, found, total, weight: Math.log((problems + 1) / (total + 1)) };
+export interface Ranked {
+  /** Best first. */
+  rows: Int32Array;
+  /** Nothing has every word, so `rows` holds what shares the most telling ones. */
+  isNear: boolean;
+  /** The words of such a search that something does have. */
+  words: { word: string; total: number }[];
+}
+
+interface Reader {
+  total: number;
+  /** How well each problem matches a word, from 0 to 1. The last word may still be typed. */
+  withWord: (word: string, isTyping: boolean) => Promise<Float32Array>;
+  /** The bytes of `TITLES`. */
+  titles: () => Promise<Uint8Array>;
+}
+
+/** The best way that each problem has to say a term. A way needs all of its words. */
+async function withTerm({ ways }: Term, reader: Reader, isLast: boolean): Promise<Float32Array> {
+  const best = new Float32Array(reader.total);
+  const found = await Promise.all(
+    ways.map(async ({ words, weight }, way) => {
+      const each = await Promise.all(
+        words.map((word, i) =>
+          reader.withWord(word, isLast && way === 0 && i === words.length - 1),
+        ),
+      );
+      return { each, weight };
     }),
   );
-  const whole = words.reduce((sum, { weight }) => sum + weight, 0);
-  const fewest = Math.min(2, words.length);
-  const near: { row: number; score: number }[] = [];
-  for (let row = 0; row < problems && whole > 0; row++) {
-    let shared = 0;
-    let weight = 0;
-    let inTitle = 0;
-    for (const word of words) {
-      const place = word.found[row] ?? 0;
-      if (place === 0) continue;
-      shared++;
-      weight += word.weight;
-      if (place === 2) inTitle += word.weight;
-    }
-    if (shared >= fewest && weight / whole >= NEAR_ENOUGH) {
-      near.push({ row, score: weight + inTitle });
+  for (const { each, weight } of found) {
+    for (let row = 0; row < reader.total; row++) {
+      let worst = 1;
+      for (const matches of each) worst = Math.min(worst, matches[row] ?? 0);
+      best[row] = Math.max(best[row] ?? 0, worst * weight);
     }
   }
-  near.sort((a, b) => b.score - a.score || a.row - b.row);
+  return best;
+}
+
+/**
+ * Every problem that has all telling words of a search, or says the same in others. When there is
+ * none, those that share the rarest words. A closest match has to share most of the search, and
+ * two words at least or its whole title, or it would only mislead.
+ */
+export async function rank(query: string, reader: Reader): Promise<Ranked> {
+  const typed = normalizeAlias(query).split(' ').filter(Boolean);
+  let terms = termsOf(typed, isSkipped);
+  // "What is it" is a search of nothing but such words.
+  if (terms.length === 0) terms = termsOf(wordsOf(typed.join(' ')), () => false);
+  const [titles, ...matched] = await Promise.all([
+    reader.titles(),
+    ...terms.map(async (term, i) => {
+      const isLast = i === terms.length - 1 && term.text === typed.at(-1);
+      const found = await withTerm(term, reader, isLast);
+      const total = found.reduce((sum, value) => sum + (value > 0 ? 1 : 0), 0);
+      const weight = Math.log(1 + reader.total / (total + 1)) * (term.isVague ? VAGUE_WEIGHT : 1);
+      return { ...term, found, total, weight };
+    }),
+  ]);
+  const whole = matched.reduce((sum, { weight }) => sum + weight, 0);
+  const fewest = Math.min(2, matched.length);
+  const scale = Math.log(reader.total + 1);
+  const full: Scored[] = [];
+  const near: Scored[] = [];
+  for (let row = 0; row < reader.total && whole > 0; row++) {
+    let isFull = true;
+    let shared = 0;
+    let weight = 0;
+    let score = 0;
+    let inTitle = 0;
+    for (const term of matched) {
+      const value = term.found[row] ?? 0;
+      if (value === 0) {
+        if (!term.isVague) isFull = false;
+        continue;
+      }
+      shared++;
+      weight += term.weight;
+      score += term.weight * value;
+      if (value > PLACES[1]) inTitle += term.ways[0]?.words.length ?? 1;
+    }
+    if (shared === 0) continue;
+    const title = titles[row] ?? 0;
+    const share = Math.min(1, inTitle / Math.max(1, title & (ONE_OF_MANY - 1)));
+    // A title that is all in the search, such as "Turbulence", is what most of it is about.
+    const isShared = shared >= fewest || share === 1;
+    if (!isFull && !(isShared && weight / whole >= (share === 1 ? TITLE_ENOUGH : NEAR_ENOUGH)))
+      continue;
+    const known = 1 - Math.log(row + 1) / scale;
+    (isFull ? full : near).push({
+      row,
+      score:
+        score / whole +
+        WHOLE_TITLE * share +
+        WELL_KNOWN * known -
+        ((title & ONE_OF_MANY) > 0 ? SELDOM_MEANT : 0),
+    });
+  }
+  // A few pages with every word can all miss the point, so the closest others stand among them.
+  const found = full.length >= FEW ? full : full.concat(near.sort(byScore).slice(0, MOST_NEAR));
+  found.sort(byScore);
+  const isNear = full.length === 0;
   return {
-    rows: Int32Array.from(near.slice(0, MOST_NEAR), ({ row }) => row),
-    words: words
-      .filter(({ total }) => total > 0)
-      .toSorted((a, b) => a.total - b.total)
-      .slice(0, MOST_WORDS)
-      .map(({ word, total }) => ({ word, total })),
+    rows: Int32Array.from(found, ({ row }) => row),
+    isNear,
+    words: isNear
+      ? matched
+          .filter(({ total }) => total > 0)
+          .toSorted((a, b) => a.total - b.total)
+          .slice(0, MOST_WORDS)
+          .map(({ text, total }) => ({ word: text, total }))
+      : [],
   };
 }
 
