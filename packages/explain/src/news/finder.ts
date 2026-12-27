@@ -43,8 +43,8 @@ const STAGES: Record<NewsItem['stage'], Stage> = {
       {
         type: 'web_fetch_20260318',
         name: 'web_fetch',
-        max_uses: 3,
-        max_content_tokens: 12_000,
+        max_uses: 2,
+        max_content_tokens: 8_000,
       },
       { type: 'web_search_20260318', name: 'web_search', max_uses: 1 },
     ],
