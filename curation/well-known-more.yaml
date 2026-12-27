@@ -1,9 +1,4660 @@
-# About 1,000 more well-known problems of every field but medicine, best known first, each
+# About 2,200 more well-known problems of every field but medicine, best known first, each
 # with what to read about it. The order is by how many languages of Wikipedia had an article
 # on the subject on 2026-12-26, with named theorems halved, or they would fill the top. They were chosen for the round that the owner approved that
 # day, and the last ones are there in case others are given up on. Near-identical entries,
 # genes and health are left out on purpose. The format is that of references.yaml, and nothing
 # here goes out of date.
+
+# The second part, chosen on 2026-12-27 when the owner added money: open questions of each
+# field, mysteries, myths, disputed authors and looted art. It stands first, because what is
+# left of the first part was given up on or is less known.
+
+- problem: "Where does the magnetic field of the quiet Sun come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sun#Magnetic_activity"
+    - "https://en.wikipedia.org/wiki/Sun"
+
+- problem: "Does history come from “his story”?"
+  read:
+    - "https://en.wikipedia.org/wiki/History"
+
+- problem: "Did Albert Einstein fail mathematics at school?"
+  read:
+    - "https://en.wikipedia.org/wiki/Albert_Einstein"
+
+- problem: "Does Mars have a solid inner core?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mars"
+
+- problem: "Was Beethoven completely deaf?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+
+- problem: "Why did Beethoven go deaf?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+
+- problem: "Is the skull in Salzburg Mozart’s?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+
+- problem: "Does woman come from “womb”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Woman"
+
+- problem: "When were the epics of Homer composed?"
+  read:
+    - "https://en.wikipedia.org/wiki/Homer"
+    - "https://en.wikipedia.org/wiki/Homeric_Question"
+
+- problem: "How do planets as dense as Mercury form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mercury_(planet)"
+
+- problem: "Why does Mercury have such a large iron core?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mercury_(planet)"
+
+- problem: "Is Jupiter warming along with the Earth?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jupiter"
+
+- problem: "When and how did Jupiter form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jupiter"
+
+- problem: "Why and when do trees die?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tree"
+
+- problem: "Where does a city end?"
+  read:
+    - "https://en.wikipedia.org/wiki/City"
+    - "https://en.wikipedia.org/wiki/Urban_area"
+
+- problem: "How is floral diversity generated, or why are there so many kinds of flowers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flower"
+
+- problem: "Where was Cervantes buried?"
+  read:
+    - "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+
+- problem: "Did Archimedes burn ships with mirrors?"
+  read:
+    - "https://en.wikipedia.org/wiki/Archimedes"
+
+- problem: "Is Columbus buried in Seville?"
+  read:
+    - "https://en.wikipedia.org/wiki/Christopher_Columbus"
+
+- problem: "What happens during and after [volcanic] unrest, and why?"
+  read:
+    - "https://en.wikipedia.org/wiki/Volcano"
+
+- problem: "Origin of snakes"
+  read:
+    - "https://en.wikipedia.org/wiki/Snake"
+
+- problem: "Who discovered oxygen?"
+  read:
+    - "https://en.wikipedia.org/wiki/Oxygen"
+
+- problem: "Is isle short for island?"
+  read:
+    - "https://en.wikipedia.org/wiki/Island"
+
+- problem: "Which stars made most of the carbon in the universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon"
+    - "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+
+- problem: "Where was Copernicus buried?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+
+- problem: "How heavy is the Milky Way?"
+  read:
+    - "https://en.wikipedia.org/wiki/Milky_Way"
+
+- problem: "What are the spiral arms of the Milky Way?"
+  read:
+    - "https://en.wikipedia.org/wiki/Milky_Way"
+
+- problem: "Did Americans of the early 19th century think that tomatoes were poisonous?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tomato"
+
+- problem: "Structure of black holes"
+  read:
+    - "https://en.wikipedia.org/wiki/Black_hole"
+
+- problem: "Where do the magnetic fields around black holes come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Black_hole"
+    - "https://en.wikipedia.org/wiki/Accretion_disk"
+
+- problem: "Did Mussolini make the trains run on time?"
+  read:
+    - "https://en.wikipedia.org/wiki/Benito_Mussolini"
+
+- problem: "Did the apostle Paul change his name from Saul?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+
+- problem: "Why are some giant stars so rich in lithium?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lithium"
+    - "https://en.wikipedia.org/wiki/Red-giant_branch"
+
+- problem: "Did “buck” for a dollar start in the slave trade?"
+  read:
+    - "https://en.wikipedia.org/wiki/United_States_dollar"
+
+- problem: "What happened to Roald Amundsen?"
+  read:
+    - "https://en.wikipedia.org/wiki/Roald_Amundsen"
+
+- problem: "How is the mineral of bone bound to collagen?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bone"
+
+- problem: "How should we understand zero as a mathematical entity?"
+  read:
+    - "https://en.wikipedia.org/wiki/0"
+
+- problem: "Where in the universe was fluorine made?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fluorine"
+
+- problem: "Where in galaxies was phosphorus made?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phosphorus"
+
+- problem: "Size of leaves"
+  read:
+    - "https://en.wikipedia.org/wiki/Leaf"
+
+- problem: "Origin of turtles"
+  read:
+    - "https://en.wikipedia.org/wiki/Turtle"
+
+- problem: "Did the Aztecs take Hernán Cortés for a god?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s"
+    - "https://en.wikipedia.org/wiki/Moctezuma_II"
+
+- problem: "Can there be emotion without consciousness?"
+  read:
+    - "https://en.wikipedia.org/wiki/Emotion"
+
+- problem: "Why did the plane of Antoine de Saint-Exupéry crash?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+
+- problem: "Where did the plane of Antoine de Saint-Exupéry go down?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry"
+
+- problem: "Cheaper titanium"
+  read:
+    - "https://en.wikipedia.org/wiki/Titanium"
+    - "https://en.wikipedia.org/wiki/Kroll_process"
+
+- problem: "When did people first settle Easter Island?"
+  read:
+    - "https://en.wikipedia.org/wiki/Easter_Island"
+
+- problem: "Was the butterfly once called a flutterby?"
+  read:
+    - "https://en.wikipedia.org/wiki/Butterfly"
+
+- problem: "Does golf stand for “Gentlemen Only, Ladies Forbidden”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Golf"
+
+- problem: "Is the high or the low dating of the Iron Age around the Mediterranean right?"
+  read:
+    - "https://en.wikipedia.org/wiki/Iron_Age"
+
+- problem: "Number of tropical cyclones"
+  read:
+    - "https://en.wikipedia.org/wiki/Tropical_cyclone"
+
+- problem: "Should the finds from Machu Picchu at Yale go back to Peru?"
+  read:
+    - "https://en.wikipedia.org/wiki/Machu_Picchu"
+
+- problem: "Who stole the Mona Lisa in 1911?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mona_Lisa"
+
+- problem: "Was President Zachary Taylor poisoned?"
+  read:
+    - "https://en.wikipedia.org/wiki/Zachary_Taylor"
+
+- problem: "Do people everywhere behave worse when they stop believing in free will?"
+  read:
+    - "https://en.wikipedia.org/wiki/Free_will"
+
+- problem: "Is helicopter made of “heli” and “copter”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Helicopter"
+
+- problem: "Was it bright inside the Parthenon?"
+  read:
+    - "https://en.wikipedia.org/wiki/Parthenon"
+
+- problem: "Are Mendel’s results too good to be true?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gregor_Mendel"
+
+- problem: "Does news stand for north, east, west and south?"
+  read:
+    - "https://en.wikipedia.org/wiki/News"
+
+- problem: "Lipid divide"
+  read:
+    - "https://en.wikipedia.org/wiki/Archaea"
+
+- problem: "Did Coca-Cola invent the look of Santa Claus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Santa_Claus"
+    - "https://en.wikipedia.org/wiki/Haddon_Sundblom"
+
+- problem: "Did Rosa Parks sit in the seats for white people?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rosa_Parks"
+    - "https://en.wikipedia.org/wiki/Montgomery_bus_boycott"
+
+- problem: "Did the Black Death start in central Eurasia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Black_Death"
+
+- problem: "Does the word kangaroo mean “I don’t know”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kangaroo"
+
+- problem: "What are the main forces/processes that form, drive, and destroy the plates?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plate_tectonics"
+
+- problem: "How likely is it for a rocky planet to experience plate tectonics?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plate_tectonics"
+
+- problem: "Was Tycho Brahe poisoned with mercury?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tycho_Brahe"
+
+- problem: "Did Paul’s letter to the Romans have its last chapter from the start?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
+
+- problem: "Did the Bolsheviks overthrow the Tsar?"
+  read:
+    - "https://en.wikipedia.org/wiki/October_Revolution"
+    - "https://en.wikipedia.org/wiki/February_Revolution"
+
+- problem: "Was the word female made from male?"
+  read:
+    - "https://en.wikipedia.org/wiki/Female"
+
+- problem: "Did Paul write that women should be silent in churches?"
+  read:
+    - "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians"
+
+- problem: "Kuiper cliff"
+  read:
+    - "https://en.wikipedia.org/wiki/Kuiper_belt"
+
+- problem: "How near was Rosalind Franklin to the structure of DNA?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rosalind_Franklin"
+
+- problem: "What did Caravaggio die of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Caravaggio"
+
+- problem: "Space problem of granite"
+  read:
+    - "https://en.wikipedia.org/wiki/Granite"
+
+- problem: "How did the asteroid belt form together with the rocky planets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Asteroid_belt"
+
+- problem: "Have Europa and Enceladus held oceans for the entire history of the Solar System?"
+  read:
+    - "https://en.wikipedia.org/wiki/Europa_(moon)"
+    - "https://en.wikipedia.org/wiki/Enceladus"
+
+- problem: "Does Judaism forbid burying people with tattoos in a Jewish cemetery?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tattoo"
+
+- problem: "Did Paul write the Epistle to the Ephesians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians"
+
+- problem: "What did Tutankhamun die of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tutankhamun"
+
+- problem: "Is sign language the same all over the world?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sign_language"
+
+- problem: "Does Wi-Fi stand for “wireless fidelity”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wi-Fi"
+
+- problem: "Was Snow White the first full-length animated film?"
+  read:
+    - "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)"
+
+- problem: "Did Rasputin survive poison and bullets before he drowned?"
+  read:
+    - "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+
+- problem: "Are atmospheres rare on Earth-sized planets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Exoplanet"
+
+- problem: "How was Rasputin killed?"
+  read:
+    - "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+
+- problem: "Did Marco Polo bring pasta to Italy from China?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pasta"
+
+- problem: "Does rap stand for “rhythm and poetry”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rapping"
+
+- problem: "At what threshold can climate or other abiotic change cause an extinction?"
+  read:
+    - "https://en.wikipedia.org/wiki/Extinction"
+
+- problem: "Did the apostle Peter write the Second Epistle of Peter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter"
+
+- problem: "Did Paul write the Epistle to the Colossians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistle_to_the_Colossians"
+
+- problem: "Was the Book of Daniel written in Babylon in the sixth century BC?"
+  read:
+    - "https://en.wikipedia.org/wiki/Book_of_Daniel"
+
+- problem: "Where was Nefertiti buried?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nefertiti"
+
+- problem: "Was Ronald Reagan nearly cast in Casablanca?"
+  read:
+    - "https://en.wikipedia.org/wiki/Casablanca_(film)"
+
+- problem: "What is the size and status of white shark populations?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_white_shark"
+
+- problem: "Why is there about as much dark matter as ordinary matter, within a factor of a few?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dark_matter"
+
+- problem: "Does any force besides gravity act between dark matter and ordinary matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dark_matter"
+    - "https://en.wikipedia.org/wiki/Fifth_force"
+
+- problem: "Did Paul write the Second Epistle to the Thessalonians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians"
+
+- problem: "Did Edison invent the light bulb?"
+  read:
+    - "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+
+- problem: "Does the Bible say that Mary Magdalene was a prostitute?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mary_Magdalene"
+
+- problem: "Should the Rosetta Stone go back to Egypt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rosetta_Stone"
+
+- problem: "Is the warming effect of carbon dioxide already used up?"
+  read:
+    - "https://en.wikipedia.org/wiki/Greenhouse_effect"
+    - "https://en.wikipedia.org/wiki/Radiative_forcing"
+
+- problem: "Does the greenhouse effect break the second law of thermodynamics?"
+  read:
+    - "https://en.wikipedia.org/wiki/Greenhouse_effect"
+
+- problem: "Did most Americans support the Moon program in the 1960s?"
+  read:
+    - "https://en.wikipedia.org/wiki/Apollo_program"
+
+- problem: "Why was Christopher Marlowe killed in 1593?"
+  read:
+    - "https://en.wikipedia.org/wiki/Christopher_Marlowe"
+
+- problem: "What happened to the writer Ambrose Bierce?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ambrose_Bierce"
+
+- problem: "Was Gavrilo Princip eating a sandwich before he shot Franz Ferdinand?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gavrilo_Princip"
+    - "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+
+- problem: "Laws of erosion"
+  read:
+    - "https://en.wikipedia.org/wiki/Erosion"
+
+- problem: "Reactor antineutrino anomaly"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutrino"
+
+- problem: "Purchasing power parity puzzle"
+  read:
+    - "https://en.wikipedia.org/wiki/Purchasing_power_parity"
+
+- problem: "How did the rocky planets form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Terrestrial_planet"
+    - "https://en.wikipedia.org/wiki/Nebular_hypothesis"
+
+- problem: "Does matter in the densest stars change abruptly into free quarks?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutron_star"
+    - "https://en.wikipedia.org/wiki/Quark_star"
+
+- problem: "What is at the core of a neutron star?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutron_star"
+
+- problem: "How did Rudolf Diesel die?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+
+- problem: "Where does the antimatter at the center of our galaxy come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Positron"
+    - "https://en.wikipedia.org/wiki/Galactic_Center"
+
+- problem: "Where do white dwarfs get their magnetic fields?"
+  read:
+    - "https://en.wikipedia.org/wiki/White_dwarf"
+
+- problem: "Who showed how mosquitoes carry human malaria?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ronald_Ross"
+
+- problem: "Is a hiccup a kind of cough?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hiccup"
+
+- problem: "How many medieval manuscripts have been lost?"
+  read:
+    - "https://en.wikipedia.org/wiki/Manuscript"
+    - "https://en.wikipedia.org/wiki/Medieval_literature"
+
+- problem: "Did the cooks of Catherine de’ Medici bring fine cooking to France?"
+  read:
+    - "https://en.wikipedia.org/wiki/Catherine_de'_Medici"
+    - "https://en.wikipedia.org/wiki/French_cuisine"
+
+- problem: "Do all quasars blow strong winds, or do we see only some from the right side?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasar"
+
+- problem: "Reading the past from landscapes"
+  read:
+    - "https://en.wikipedia.org/wiki/Geomorphology"
+
+- problem: "What slows down the spin of pulsars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pulsar"
+
+- problem: "Solar wind"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_wind"
+
+- problem: "What makes the sudden switchbacks in the magnetic field of the solar wind?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_wind"
+    - "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+
+- problem: "Where does the slow solar wind come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_wind"
+
+- problem: "Was the author of the Satyricon the Petronius of Nero’s court?"
+  read:
+    - "https://en.wikipedia.org/wiki/Petronius"
+
+- problem: "Does emoji come from emoticon?"
+  read:
+    - "https://en.wikipedia.org/wiki/Emoji"
+
+- problem: "Did the Council of Nicaea choose the books of the Bible?"
+  read:
+    - "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+    - "https://en.wikipedia.org/wiki/Development_of_the_Christian_biblical_canon"
+
+- problem: "Did Napoleon’s soldiers shoot the nose off the Sphinx?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+
+- problem: "Was Julius Caesar born by caesarean section?"
+  read:
+    - "https://en.wikipedia.org/wiki/Caesarean_section"
+
+- problem: "Is coma an acronym?"
+  read:
+    - "https://en.wikipedia.org/wiki/Coma"
+
+- problem: "Who discovered the lymphatic system?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lymphatic_system"
+
+- problem: "Are the Dead Sea Scroll fragments sold since 2002 real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+
+- problem: "Are people lonelier because more of them live alone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Loneliness"
+    - "https://en.wikipedia.org/wiki/Loneliness_epidemic"
+
+- problem: "Did the Essenes write the Dead Sea Scrolls?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+
+- problem: "Were Roman soldiers paid in salt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Salary"
+
+- problem: "Does the Bible say that three kings visited the baby Jesus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Biblical_Magi"
+
+- problem: "Is the fluorescent lamp named after an inventor called Flores?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fluorescent_lamp"
+    - "https://en.wikipedia.org/wiki/Fluorescence"
+
+- problem: "Did ninjas dress in black?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ninja"
+
+- problem: "Did colonial laws forbid serving lobster to servants too often?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lobster"
+
+- problem: "Warm side of the microwave background"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+    - "https://en.wikipedia.org/wiki/Axis_of_evil_(cosmology)"
+
+- problem: "How do eels migrate across the ocean to spawn?"
+  read:
+    - "https://en.wikipedia.org/wiki/European_eel"
+    - "https://en.wikipedia.org/wiki/Eel_life_history"
+
+- problem: "Why do counts of distant galaxies and the oldest light disagree on how fast we move?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+    - "https://en.wikipedia.org/wiki/CMB_cold_spot"
+
+- problem: "Is the oldest light in the universe slowly twisted on its way to us, and by what?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+
+- problem: "Who proved the Poincaré conjecture?"
+  read:
+    - "https://en.wikipedia.org/wiki/Grigori_Perelman"
+
+- problem: "Were kamikaze pilots sent out without the fuel to return?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kamikaze"
+
+- problem: "Did Anne Frank write her diary?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl"
+
+- problem: "Was Ignaz Semmelweis beaten to death in the asylum?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+
+- problem: "Are the seven deadly sins listed in the Bible?"
+  read:
+    - "https://en.wikipedia.org/wiki/Seven_deadly_sins"
+
+- problem: "Where did the carbon dioxide on the moons of Uranus come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Moons_of_Uranus"
+
+- problem: "Structure of the mantle"
+  read:
+    - "https://en.wikipedia.org/wiki/Earth's_mantle"
+
+- problem: "Do shared rituals make people kinder to everyone, or only to their own group?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ritual"
+
+- problem: "Who gave a human the first blood transfusion?"
+  read:
+    - "https://en.wikipedia.org/wiki/Blood_transfusion"
+
+- problem: "Exchange rate disconnect"
+  read:
+    - "https://en.wikipedia.org/wiki/Exchange_rate"
+
+- problem: "What in cosmic dust swallows light at 2175 angstroms?"
+  read:
+    - "https://en.wikipedia.org/wiki/Interstellar_medium"
+    - "https://en.wikipedia.org/wiki/Cosmic_dust"
+
+- problem: "How does the amino acid glycine form in space?"
+  read:
+    - "https://en.wikipedia.org/wiki/Glycine"
+
+- problem: "Was King Edward II murdered in 1327?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edward_II"
+
+- problem: "Paired sunspots"
+  read:
+    - "https://en.wikipedia.org/wiki/Sunspot"
+
+- problem: "Geocentric universe"
+  read:
+    - "https://en.wikipedia.org/wiki/Geocentrism"
+
+- problem: "Ptolemaic system"
+  read:
+    - "https://en.wikipedia.org/wiki/Geocentrism"
+    - "https://en.wikipedia.org/wiki/Ptolemy"
+
+- problem: "How do [sea turtles and other] animals navigate and orientate in the open sea?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sea_turtle"
+    - "https://en.wikipedia.org/wiki/Animal_navigation"
+
+- problem: "Do spiral arms make stars form faster, or only gather the gas?"
+  read:
+    - "https://en.wikipedia.org/wiki/Spiral_galaxy"
+    - "https://en.wikipedia.org/wiki/Density_wave_theory"
+
+- problem: "Who first saw sunspots with a telescope?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sunspot"
+
+- problem: "Who shot the Polish officers at Katyn?"
+  read:
+    - "https://en.wikipedia.org/wiki/Katyn_massacre"
+
+- problem: "Did people in the Middle Ages avoid baths?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bathing"
+
+- problem: "What makes the coldest brown dwarfs change in brightness?"
+  read:
+    - "https://en.wikipedia.org/wiki/Brown_dwarf"
+
+- problem: "Did Salieri poison Mozart?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antonio_Salieri"
+    - "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart"
+
+- problem: "Did Johann Bernoulli steal from his son Daniel?"
+  read:
+    - "https://en.wikipedia.org/wiki/Johann_Bernoulli"
+
+- problem: "Was King William Rufus murdered?"
+  read:
+    - "https://en.wikipedia.org/wiki/William_II_of_England"
+
+- problem: "Did an angry cook invent potato chips?"
+  read:
+    - "https://en.wikipedia.org/wiki/Potato_chips"
+    - "https://en.wikipedia.org/wiki/George_Speck"
+
+- problem: "Does our breathing add carbon dioxide to the air in the long run?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon_cycle"
+
+- problem: "Who made the Antikythera mechanism?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+
+- problem: "How exactly does a nova throw off its matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nova"
+
+- problem: "Is there a clear line between rocky planets with and without air?"
+  read:
+    - "https://en.wikipedia.org/wiki/Exosphere"
+    - "https://en.wikipedia.org/wiki/Terrestrial_planet"
+
+- problem: "How do dying stars like the Sun make nebulae that are not round?"
+  read:
+    - "https://en.wikipedia.org/wiki/Planetary_nebula"
+
+- problem: "Did the ancient Greeks call people who stayed out of politics idiots?"
+  read:
+    - "https://en.wikipedia.org/wiki/Idiot"
+
+- problem: "Is marmalade named after Mary, Queen of Scots?"
+  read:
+    - "https://en.wikipedia.org/wiki/Marmalade"
+
+- problem: "Was Ötzi running from the person who shot him?"
+  read:
+    - "https://en.wikipedia.org/wiki/%C3%96tzi"
+
+- problem: "When did globular clusters form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Globular_cluster"
+
+- problem: "Do globular clusters hold dark matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Globular_cluster"
+    - "https://en.wikipedia.org/wiki/Dark_matter"
+
+- problem: "How do globular clusters form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Globular_cluster"
+
+- problem: "Why do globular clusters hold several populations of stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Globular_cluster"
+
+- problem: "Do the mass graves of Mohács hold prisoners executed after the battle of 1526?"
+  read:
+    - "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs"
+
+- problem: "Did Mileva Marić help to write Einstein’s papers of 1905?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mileva_Mari%C4%87"
+
+- problem: "Was The Wizard of Oz the first film in color?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)"
+
+- problem: "Did most adults in the Middle Ages die in their thirties?"
+  read:
+    - "https://en.wikipedia.org/wiki/Life_expectancy"
+
+- problem: "What is the best way to forecast how long people will live?"
+  read:
+    - "https://en.wikipedia.org/wiki/Life_expectancy"
+
+- problem: "Did the earliest crowds of galaxies grow into the clusters of today?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galaxy_cluster"
+    - "https://en.wikipedia.org/wiki/Galaxy_cluster#protocluster"
+
+- problem: "Does the magnetic shield of Earth break open in bursts or steadily?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetosphere"
+
+- problem: "How was the image on the Shroud of Turin made?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shroud_of_Turin"
+
+- problem: "Did Benjamin Franklin want the turkey to be the symbol of the United States?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Seal_of_the_United_States"
+    - "https://en.wikipedia.org/wiki/Bald_eagle"
+
+- problem: "Did George Washington Carver invent peanut butter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Peanut_butter"
+    - "https://en.wikipedia.org/wiki/George_Washington_Carver"
+
+- problem: "Did Stalin order the murder of Sergei Kirov?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sergei_Kirov"
+
+- problem: "Were ancient galleys rowed by chained slaves?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galley"
+    - "https://en.wikipedia.org/wiki/Galley_slave"
+
+- problem: "Did Lincoln write the Gettysburg Address on the back of an envelope?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gettysburg_Address"
+
+- problem: "Planetary systems like ours"
+  read:
+    - "https://en.wikipedia.org/wiki/Planetary_system"
+    - "https://en.wikipedia.org/wiki/Exoplanet"
+
+- problem: "Should the Koh-i-Noor diamond go back to India?"
+  read:
+    - "https://en.wikipedia.org/wiki/Koh-i-Noor"
+
+- problem: "Did Robert Peary reach the North Pole in 1909?"
+  read:
+    - "https://en.wikipedia.org/wiki/Robert_Peary"
+
+- problem: "Are ultra-compact dwarf galaxies giant star clusters or the cores of torn-apart galaxies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dwarf_galaxy#Ultra-compact_dwarfs"
+    - "https://en.wikipedia.org/wiki/Dwarf_galaxy"
+
+- problem: "Do most dwarf galaxies have a giant black hole?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dwarf_galaxy"
+    - "https://en.wikipedia.org/wiki/Intermediate-mass_black_hole"
+
+- problem: "Are the faintest companions of the Milky Way galaxies or star clusters?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dwarf_galaxy"
+
+- problem: "Did the King of Denmark wear a yellow star?"
+  read:
+    - "https://en.wikipedia.org/wiki/Christian_X"
+    - "https://en.wikipedia.org/wiki/Yellow_badge"
+
+- problem: "Ovaries of basking sharks"
+  read:
+    - "https://en.wikipedia.org/wiki/Basking_shark"
+
+- problem: "Where did the dust in the early universe come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_dust"
+
+- problem: "What do single grains of cosmic dust look like?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_dust"
+
+- problem: "What drives the great outflow of the galaxy M82?"
+  read:
+    - "https://en.wikipedia.org/wiki/Messier_82"
+
+- problem: "Is The Tale of Igor’s Campaign a poem of the 12th century?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Tale_of_Igor's_Campaign"
+
+- problem: "Did Ptolemy take his star catalog from Hipparchus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Almagest"
+
+- problem: "How do subduction zones initiate?"
+  read:
+    - "https://en.wikipedia.org/wiki/Subduction"
+
+- problem: "How do planets form in the zone where water can be liquid?"
+  read:
+    - "https://en.wikipedia.org/wiki/Habitable_zone"
+
+- problem: "The Magellanic Clouds: Have the Clouds always been a binary pair?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magellanic_Clouds"
+
+- problem: "Was Germanicus poisoned?"
+  read:
+    - "https://en.wikipedia.org/wiki/Germanicus"
+
+- problem: "How do crystals first form and grow?"
+  read:
+    - "https://en.wikipedia.org/wiki/Crystallization"
+    - "https://en.wikipedia.org/wiki/Nucleation"
+
+- problem: "How do fullerenes form in flames?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fullerene"
+
+- problem: "What happens to planets when their star grows old?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_evolution"
+    - "https://en.wikipedia.org/wiki/Red_giant"
+
+- problem: "Did the son of Marie Antoinette escape from prison?"
+  read:
+    - "https://en.wikipedia.org/wiki/Louis_XVII"
+
+- problem: "Magnetic fields of magnetars"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetar"
+
+- problem: "Does cognition play a role in driving speciation in urban environments?"
+  read:
+    - "https://en.wikipedia.org/wiki/Speciation"
+
+- problem: "How do magnetars form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetar"
+
+- problem: "What makes magnetars flare?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetar"
+    - "https://en.wikipedia.org/wiki/Soft_gamma_repeater"
+
+- problem: "How do particles gain their energy at the edge of the Solar System?"
+  read:
+    - "https://en.wikipedia.org/wiki/Heliosphere"
+
+- problem: "Where and how do solar flares speed up particles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_flare"
+
+- problem: "Did l’Hôpital find the rule that has his name?"
+  read:
+    - "https://en.wikipedia.org/wiki/L'H%C3%B4pital's_rule"
+
+- problem: "Black holes and their galaxies"
+  read:
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+    - "https://en.wikipedia.org/wiki/M%E2%80%93sigma_relation"
+
+- problem: "Origin of short gamma-ray burst"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_burst"
+    - "https://en.wikipedia.org/wiki/Kilonova"
+
+- problem: "How do giant radio galaxies form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Radio_galaxy"
+
+- problem: "Why does the X-ray afterglow of many gamma-ray bursts stop fading for a while?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_burst"
+
+- problem: "How do the great storms on giant planets form, and how long do they last?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Red_Spot"
+
+- problem: "Why do some radio galaxies grow so much larger than all others?"
+  read:
+    - "https://en.wikipedia.org/wiki/Radio_galaxy"
+
+- problem: "How have [supermassive black holes] grown over cosmic time?"
+  read:
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+
+- problem: "Were the seeds of giant black holes light or heavy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+    - "https://en.wikipedia.org/wiki/Direct_collapse_black_hole"
+
+- problem: "Can life transcend the physicochemical limits exhibited by life on the Earth?"
+  read:
+    - "https://en.wikipedia.org/wiki/Extremophile"
+
+- problem: "How much do giant black holes grow by merging?"
+  read:
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+
+- problem: "Making ammonia at room temperature"
+  read:
+    - "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+    - "https://en.wikipedia.org/wiki/Nitrogen_fixation"
+
+- problem: "Did Americans think that buying Alaska was a folly?"
+  read:
+    - "https://en.wikipedia.org/wiki/Alaska_Purchase"
+
+- problem: "Did officers at Ellis Island change the names of immigrants?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ellis_Island"
+
+- problem: "Is Caesar salad named after Julius Caesar?"
+  read:
+    - "https://en.wikipedia.org/wiki/Caesar_salad"
+
+- problem: "Did Richard Byrd fly over the North Pole in 1926?"
+  read:
+    - "https://en.wikipedia.org/wiki/Richard_E._Byrd"
+
+- problem: "Did the shape of the land alone decide where Roman roads ran in the Near East?"
+  read:
+    - "https://en.wikipedia.org/wiki/Roman_roads"
+
+- problem: "Were Roman roads straighter than modern roads?"
+  read:
+    - "https://en.wikipedia.org/wiki/Roman_roads"
+
+- problem: "Why do people think less of speakers with a foreign accent?"
+  read:
+    - "https://en.wikipedia.org/wiki/Accent_(sociolinguistics)"
+
+- problem: "How much do magnetic fields and turbulence steer the birth of stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Star_formation"
+
+- problem: "When and how do gas clouds beat their own magnetism and collapse into stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Star_formation"
+    - "https://en.wikipedia.org/wiki/Molecular_cloud"
+
+- problem: "Is the cosmological constant Λ, the dominant constituent of the Universe in the standard cosmological model, even consistent with quantum gravity?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmological_constant"
+    - "https://en.wikipedia.org/wiki/Dark_energy"
+
+- problem: "Is there a copy of the film “Wings” (1927)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wings_(1927_film)"
+
+- problem: "Who set fire to the Reichstag in 1933?"
+  read:
+    - "https://en.wikipedia.org/wiki/Reichstag_fire"
+
+- problem: "Did the Emancipation Proclamation free all slaves in the United States?"
+  read:
+    - "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+
+- problem: "Did the ancient Greeks sacrifice humans?"
+  read:
+    - "https://en.wikipedia.org/wiki/Human_sacrifice"
+
+- problem: "Should the Ishtar Gate in Berlin go back to Iraq?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ishtar_Gate"
+
+- problem: "Who was the False Dmitry who became tsar in 1605?"
+  read:
+    - "https://en.wikipedia.org/wiki/False_Dmitry_I"
+
+- problem: "Does tip stand for “to insure promptness”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gratuity"
+
+- problem: "Existence of God"
+  read:
+    - "https://en.wikipedia.org/wiki/Existence_of_God"
+
+- problem: "Is the rise of the sea slowing down?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sea_level_rise"
+
+- problem: "How far will people move away from a rising sea?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sea_level_rise"
+    - "https://en.wikipedia.org/wiki/Climate_migrant"
+
+- problem: "Will AI make people less religious?"
+  read:
+    - "https://en.wikipedia.org/wiki/Secularization"
+
+- problem: "Were the Middle Ages a dark age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dark_Ages_(historiography)"
+
+- problem: "Are musicians more likely to die at the age of 27?"
+  read:
+    - "https://en.wikipedia.org/wiki/27_Club"
+
+- problem: "Were people burned at the stake in the Salem witch trials?"
+  read:
+    - "https://en.wikipedia.org/wiki/Salem_witch_trials"
+
+- problem: "Did sweetened wine give the Romans most of their lead?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lead_poisoning"
+    - "https://en.wikipedia.org/wiki/Grape_syrup#Greco-Roman"
+
+- problem: "When is it right to have a child in a crowded world?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antinatalism"
+
+- problem: "Is there sexual selection in plants?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sexual_selection"
+
+- problem: "How does dust grow into bodies a kilometer wide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Planetesimal"
+    - "https://en.wikipedia.org/wiki/Accretion_(astrophysics)"
+
+- problem: "Did Space Invaders cause a shortage of coins in Japan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Space_Invaders"
+
+- problem: "Did Cass Elliot choke on a ham sandwich?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cass_Elliot"
+
+- problem: "Did John F. Kennedy call himself a jelly donut in Berlin?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ich_bin_ein_Berliner"
+
+- problem: "How did the young massive stars at the center of our galaxy get their tangled orbits?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galactic_Center"
+
+- problem: "Where is the missing oxygen that the stars of galaxies have made?"
+  read:
+    - "https://en.wikipedia.org/wiki/Metallicity"
+
+- problem: "How did the star cluster at the center of the Milky Way form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galactic_Center"
+
+- problem: "What blew the giant bubbles above and below our galaxy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galactic_Center#Gamma-_and_X-ray_emitting_Fermi_bubbles"
+
+- problem: "What makes the glowing threads at the center of our galaxy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galactic_Center"
+
+- problem: "Did the plague bacterium cause the Plague of Justinian?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plague_of_Justinian"
+
+- problem: "Moons of Jupiter: When did the Laplace resonance begin, and were there pre-existing resonances?"
+  read:
+    - "https://en.wikipedia.org/wiki/Orbital_resonance"
+    - "https://en.wikipedia.org/wiki/Galilean_moons"
+
+- problem: "How do some disk galaxies avoid forming a bar?"
+  read:
+    - "https://en.wikipedia.org/wiki/Barred_spiral_galaxy"
+
+- problem: "Where in the jets of black holes do gamma rays arise?"
+  read:
+    - "https://en.wikipedia.org/wiki/Blazar"
+
+- problem: "How can giant black holes flare within minutes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Blazar"
+
+- problem: "Did Chandrasekhar first find the limit for white dwarfs?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+
+- problem: "Where did the ships of La Pérouse go down?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup,_comte_de_Lap%C3%A9rouse"
+
+- problem: "Is the crowbar named after the workers who used it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Crowbar"
+
+- problem: "Ship of Theseus"
+  read:
+    - "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+
+- problem: "What carves the large holes in some planet-forming disks?"
+  read:
+    - "https://en.wikipedia.org/wiki/Protoplanetary_disk"
+
+- problem: "Is Alhama de Almería (Spain) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Alhama_de_Almer%C3%ADa"
+
+- problem: "Did Antonio Meucci invent the telephone before Bell?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antonio_Meucci"
+
+- problem: "Why did the warship Vasa sink on her first voyage?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vasa_(ship)"
+
+- problem: "Did Mallory and Irvine reach the top of Everest in 1924?"
+  read:
+    - "https://en.wikipedia.org/wiki/George_Mallory"
+
+- problem: "What happened to George Mallory on Everest?"
+  read:
+    - "https://en.wikipedia.org/wiki/George_Mallory"
+
+- problem: "How far do the winds of black holes reach?"
+  read:
+    - "https://en.wikipedia.org/wiki/Active_galactic_nucleus"
+
+- problem: "How long does a giant black hole stay active, and how often?"
+  read:
+    - "https://en.wikipedia.org/wiki/Active_galactic_nucleus"
+    - "https://en.wikipedia.org/wiki/Quasar"
+
+- problem: "Did the expanding Local Bubble trigger the birth of the young stars around us?"
+  read:
+    - "https://en.wikipedia.org/wiki/Local_Bubble"
+
+- problem: "What makes the ring of dust around feeding black holes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Active_galactic_nucleus"
+
+- problem: "Was the Codex Sinaiticus taken from its monastery rightly?"
+  read:
+    - "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+
+- problem: "Who first solved the cubic equation?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cubic_equation"
+
+- problem: "Did Mongol warriors invent steak tartare under their saddles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Steak_tartare"
+
+- problem: "How do the orbits of planets get tilted against the spin of their star?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hot_Jupiter"
+    - "https://en.wikipedia.org/wiki/Axial_tilt"
+
+- problem: "Do stars tear their hot Jupiters apart during their normal lives?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hot_Jupiter"
+
+- problem: "How do warm Jupiters form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hot_Jupiter"
+
+- problem: "How did hot Jupiters get so close to their stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hot_Jupiter"
+
+- problem: "Did six authors write the Historia Augusta?"
+  read:
+    - "https://en.wikipedia.org/wiki/Historia_Augusta"
+
+- problem: "Who was Pseudo-Dionysius the Areopagite?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite"
+
+- problem: "Was it illegal to drink alcohol in the United States during Prohibition?"
+  read:
+    - "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States"
+
+- problem: "Do badly placed weather stations create the warming trend?"
+  read:
+    - "https://en.wikipedia.org/wiki/Urban_heat_island"
+
+- problem: "Was the Indus script written in more than one direction?"
+  read:
+    - "https://en.wikipedia.org/wiki/Indus_script"
+
+- problem: "Is Philip II of Macedon buried in Tomb I at Vergina?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vergina"
+    - "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
+
+- problem: "Should the Parthenon marbles in London go back to Greece?"
+  read:
+    - "https://en.wikipedia.org/wiki/Elgin_Marbles"
+
+- problem: "Did Shakespeare write Titus Andronicus alone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Titus_Andronicus"
+
+- problem: "Did Aeschylus write Prometheus Bound?"
+  read:
+    - "https://en.wikipedia.org/wiki/Prometheus_Bound"
+
+- problem: "Who found the elementary proof of the prime number theorem?"
+  read:
+    - "https://en.wikipedia.org/wiki/Atle_Selberg"
+
+- problem: "Did the Dutch of the Golden Age wear black out of modesty?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dutch_Golden_Age"
+
+- problem: "How do red supergiants lose their mass?"
+  read:
+    - "https://en.wikipedia.org/wiki/Red_supergiant"
+    - "https://en.wikipedia.org/wiki/Betelgeuse"
+
+- problem: "Is the Nebra sky disc of the early Bronze Age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nebra_sky_disc"
+
+- problem: "Did Shakespeare write Timon of Athens alone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Timon_of_Athens"
+
+- problem: "Were the US interstates built to empty cities in a nuclear war?"
+  read:
+    - "https://en.wikipedia.org/wiki/Interstate_Highway_System"
+
+- problem: "Does sincere come from “without wax”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sincerity"
+
+- problem: "Does snob come from the Latin for “without nobility”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Snob"
+
+- problem: "Mind–body problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem"
+
+- problem: "Recovery of an acidified ocean"
+  read:
+    - "https://en.wikipedia.org/wiki/Ocean_acidification"
+
+- problem: "Steady state theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Steady-state_model"
+
+- problem: "Does it change with age how eerie children find robots that look almost human?"
+  read:
+    - "https://en.wikipedia.org/wiki/Uncanny_valley"
+
+- problem: "Should the Cullinan diamonds go back to South Africa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cullinan_Diamond"
+
+- problem: "Who forged Piltdown Man?"
+  read:
+    - "https://en.wikipedia.org/wiki/Piltdown_Man"
+
+- problem: "What killed the hikers at the Dyatlov Pass?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident"
+
+- problem: "Is Cinco de Mayo the independence day of Mexico?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cinco_de_Mayo"
+
+- problem: "Did the people of Easter Island invent writing on their own?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rongorongo"
+
+- problem: "Is Brushy Creek Feature (United States) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/St._Helena_Parish,_Louisiana"
+
+- problem: "Should the Holy Crown go back from the United States to Hungary?"
+  read:
+    - "https://en.wikipedia.org/wiki/Holy_Crown_of_Hungary"
+
+- problem: "Was the Baghdad Battery used to make electricity?"
+  read:
+    - "https://en.wikipedia.org/wiki/Baghdad_Battery"
+
+- problem: "Was Meriwether Lewis murdered?"
+  read:
+    - "https://en.wikipedia.org/wiki/Meriwether_Lewis"
+
+- problem: "Did medieval lords have a right to the wedding night of a bride?"
+  read:
+    - "https://en.wikipedia.org/wiki/Droit_du_seigneur"
+
+- problem: "El Niño and other tropical cycles"
+  read:
+    - "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+
+- problem: "Do films that pass the Bechdel test earn more outside the United States?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bechdel_test"
+
+- problem: "How often do other stars hurl out matter as the Sun does?"
+  read:
+    - "https://en.wikipedia.org/wiki/Coronal_mass_ejection"
+    - "https://en.wikipedia.org/wiki/Stellar_flare"
+
+- problem: "Are the great voids between galaxies magnetic, and why?"
+  read:
+    - "https://en.wikipedia.org/wiki/Void_(astronomy)"
+
+- problem: "What drives the Sun’s stealthy eruptions, which leave no trace on its surface?"
+  read:
+    - "https://en.wikipedia.org/wiki/Coronal_mass_ejection"
+
+- problem: "Does the rock on the Moon’s surface still show how its crust and mantle split apart?"
+  read:
+    - "https://en.wikipedia.org/wiki/Geology_of_the_Moon"
+
+- problem: "Should the bust of Nefertiti go back to Egypt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nefertiti_Bust"
+
+- problem: "Did Mrs. O’Leary’s cow start the Great Chicago Fire?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Chicago_Fire"
+    - "https://en.wikipedia.org/wiki/Catherine_O'Leary"
+
+- problem: "How fast planets form"
+  read:
+    - "https://en.wikipedia.org/wiki/Nebular_hypothesis"
+
+- problem: "How do young stars launch their jets?"
+  read:
+    - "https://en.wikipedia.org/wiki/T_Tauri_star"
+    - "https://en.wikipedia.org/wiki/Bipolar_outflow"
+
+- problem: "How did the heaviest merging black holes form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_black_hole"
+    - "https://en.wikipedia.org/wiki/Pair-instability_supernova"
+
+- problem: "Is Karakul (Tajikistan) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Karakul_(Tajikistan)"
+
+- problem: "Should the Stone of Scone go back to Scotland?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stone_of_Scone"
+
+- problem: "Where is the wreck of Columbus’s ship Santa María?"
+  read:
+    - "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_(ship)"
+
+- problem: "Did the Pilgrims wear black clothes and buckled hats?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pilgrims_(Plymouth_Colony)"
+    - "https://en.wikipedia.org/wiki/Capotain"
+
+- problem: "Did rock bands of the 1960s invent the concept album?"
+  read:
+    - "https://en.wikipedia.org/wiki/Concept_album"
+
+- problem: "End of the periodic table"
+  read:
+    - "https://en.wikipedia.org/wiki/Extended_periodic_table"
+
+- problem: "Do particles in the air hide part of global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_dimming"
+
+- problem: "How does electric charging by contact set off chemical reactions?"
+  read:
+    - "https://en.wikipedia.org/wiki/Triboelectric_effect"
+    - "https://en.wikipedia.org/wiki/Triboelectric_effect"
+
+- problem: "Do gifted children have more emotional and behavioral problems than others?"
+  read:
+    - "https://en.wikipedia.org/wiki/Intellectual_giftedness"
+
+- problem: "Who invented electronic television?"
+  read:
+    - "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+
+- problem: "Is the fat laughing Buddha a picture of the Buddha?"
+  read:
+    - "https://en.wikipedia.org/wiki/Budai"
+
+- problem: "Is there a curse written in the tomb of Tutankhamun?"
+  read:
+    - "https://en.wikipedia.org/wiki/Curse_of_the_pharaohs"
+
+- problem: "What sets off the most violent bursts of star birth in the early universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Starburst_galaxy"
+
+- problem: "How do the soot-like molecules found throughout space form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Polycyclic_aromatic_hydrocarbon"
+
+- problem: "Is there a copy of the film “The Passion of Joan of Arc” (1928)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc"
+
+- problem: "Did Apollodorus of Athens write the Library of Greek myths?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bibliotheca_(Apollodorus)"
+
+- problem: "Did Robert Millikan leave out data that did not fit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+
+- problem: "Was Anna Anderson the Grand Duchess Anastasia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Anna_Anderson"
+
+- problem: "Do fortune cookies come from China?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fortune_cookie"
+
+- problem: "Did medieval cooks use spices to hide the taste of bad meat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Medieval_cuisine"
+
+- problem: "Does innocent mean “not knowing”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Innocence"
+
+- problem: "Personal identity"
+  read:
+    - "https://en.wikipedia.org/wiki/Personal_identity"
+
+- problem: "Grand unification"
+  read:
+    - "https://en.wikipedia.org/wiki/Grand_Unified_Theory"
+
+- problem: "Can iron minerals in the clouds of Venus last long enough to darken them?"
+  read:
+    - "https://en.wikipedia.org/wiki/Atmosphere_of_Venus"
+
+- problem: "What swallows ultraviolet light in the clouds of Venus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Atmosphere_of_Venus"
+
+- problem: "Is Bosumtwi (Ghana) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lake_Bosumtwi"
+
+- problem: "Why did the power fail in Spain and Portugal in 2025?"
+  read:
+    - "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout"
+
+- problem: "Should the royal treasures of Abomey go back to Benin?"
+  read:
+    - "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey"
+
+- problem: "Could the Mechanical Turk play chess by itself?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mechanical_Turk"
+
+- problem: "What happened to the explorer Percy Fawcett?"
+  read:
+    - "https://en.wikipedia.org/wiki/Percy_Fawcett"
+
+- problem: "Demarcation problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Demarcation_problem"
+
+- problem: "When exactly in the year 79 did Vesuvius destroy Pompeii and Herculaneum?"
+  read:
+    - "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+
+- problem: "How does methane hydrate form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Methane_clathrate"
+
+- problem: "When did the last of the first generation of stars form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_population"
+
+- problem: "How do volcanoes and drifting continents change how long a planet stays fit for life?"
+  read:
+    - "https://en.wikipedia.org/wiki/Planetary_habitability"
+
+- problem: "What causes the long second period in the light of a third of old stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Asymptotic_giant_branch"
+
+- problem: "Should the Pergamon Altar go back to Turkey?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pergamon_Altar"
+
+- problem: "Should the Benin Bronzes in the British Museum go back to Nigeria?"
+  read:
+    - "https://en.wikipedia.org/wiki/Benin_Bronzes"
+
+- problem: "Should the Benin Bronzes in German museums go back to Nigeria?"
+  read:
+    - "https://en.wikipedia.org/wiki/Benin_Bronzes"
+
+- problem: "How were the first five books of the Bible put together?"
+  read:
+    - "https://en.wikipedia.org/wiki/Documentary_hypothesis"
+
+- problem: "Did Fleischmann and Pons get nuclear fusion in a jar in 1989?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cold_fusion"
+
+- problem: "Where did the Count of St. Germain come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Count_of_St._Germain"
+
+- problem: "Did the ancient Romans use the Roman salute?"
+  read:
+    - "https://en.wikipedia.org/wiki/Roman_salute"
+
+- problem: "Does 420 come from a police code for marijuana?"
+  read:
+    - "https://en.wikipedia.org/wiki/420_(cannabis_culture)"
+
+- problem: "Did Constantine make Christianity the religion of the Roman Empire?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edict_of_Thessalonica"
+    - "https://en.wikipedia.org/wiki/Constantine_the_Great_and_Christianity"
+
+- problem: "Magnetic cycles of other stars"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_cycle"
+    - "https://en.wikipedia.org/wiki/Stellar_magnetic_field"
+
+- problem: "Did a quiet time for volcanoes cause recent warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Volcanic_winter"
+
+- problem: "When did the alphabet reach the southern Levant?"
+  read:
+    - "https://en.wikipedia.org/wiki/History_of_the_alphabet"
+    - "https://en.wikipedia.org/wiki/Proto-Sinaitic_script"
+
+- problem: "How did the climate and atmospheric composition vary prior to the oldest ice records?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ice_core"
+
+- problem: "Is the solar cycle uneven because of chaos or of chance?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_cycle"
+
+- problem: "What delayed the rise of atmospheric O2 after the emergence of oxygenic photosynthesis?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Oxidation_Event"
+
+- problem: "Who killed the parents of Lizzie Borden?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lizzie_Borden"
+
+- problem: "Did Julius Caesar say “Et tu, Brute?” when he was killed?"
+  read:
+    - "https://en.wikipedia.org/wiki/Et_tu,_Brute%3F"
+
+- problem: "Problem of universals"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_universals"
+
+- problem: "Cosmological principle"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmological_principle"
+
+- problem: "Quantum effects in water"
+  read:
+    - "https://en.wikipedia.org/wiki/Properties_of_water"
+
+- problem: "Why are almost all known crystal structures periodic and only a few quasiperiodic?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasicrystal"
+
+- problem: "Is Frankenstein the name of the monster in Mary Shelley’s novel?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frankenstein's_monster"
+    - "https://en.wikipedia.org/wiki/Frankenstein"
+
+- problem: "Do the political terms left and right come from the Bible?"
+  read:
+    - "https://en.wikipedia.org/wiki/Left%E2%80%93right_political_spectrum"
+
+- problem: "Did the 1938 broadcast of The War of the Worlds cause a mass panic?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+
+- problem: "Were iron maidens used for torture in the Middle Ages?"
+  read:
+    - "https://en.wikipedia.org/wiki/Iron_maiden"
+
+- problem: "Did knights need a crane to get onto their horses?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plate_armour"
+
+- problem: "Did Michelangelo paint the Sistine Chapel lying on his back?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+
+- problem: "Existence of pentaquarks"
+  read:
+    - "https://en.wikipedia.org/wiki/Pentaquark"
+
+- problem: "Did the first Americans bring rock art with them, or invent it in South America?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rock_art"
+
+- problem: "Why do satellite galaxies line up in thin planes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Satellite_galaxy"
+
+- problem: "Why did some early galaxies grow so fast and then suddenly stop making stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution"
+
+- problem: "How did carbon-rich asteroids get into the asteroid belt?"
+  read:
+    - "https://en.wikipedia.org/wiki/C-type_asteroid"
+    - "https://en.wikipedia.org/wiki/Asteroid_belt"
+
+- problem: "Why do galaxies stop forming stars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution"
+
+- problem: "What are the jets of black holes made of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Astrophysical_jet"
+
+- problem: "Is there a copy of the film “Katsudō Shashin” (1907)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Katsud%C5%8D_Shashin"
+
+- problem: "Should the remains of Sarah Baartman go back to South Africa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sarah_Baartman"
+
+- problem: "Did Luke write “Father, forgive them”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sayings_of_Jesus_on_the_cross"
+
+- problem: "Did Shakespeare write all of Pericles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pericles,_Prince_of_Tyre"
+
+- problem: "Did Frederick Cook reach the North Pole in 1908?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frederick_Cook"
+
+- problem: "Did Frederick Cook climb Denali in 1906?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frederick_Cook"
+
+- problem: "What blew up the battleship Maine in 1898?"
+  read:
+    - "https://en.wikipedia.org/wiki/USS_Maine_(1890)"
+
+- problem: "Does nasty come from the cartoonist Thomas Nast?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thomas_Nast"
+
+- problem: "Did the eruption of Thera destroy the Minoan civilization?"
+  read:
+    - "https://en.wikipedia.org/wiki/Minoan_eruption"
+
+- problem: "Finding systematic errors"
+  read:
+    - "https://en.wikipedia.org/wiki/Observational_error"
+
+- problem: "Can the climate's own ups and downs explain the warming of the past century?"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_variability_and_change"
+
+- problem: "Is the Earth cooling again?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_cooling"
+
+- problem: "Did some of the crew of the Mary Rose grow up outside Britain?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mary_Rose"
+
+- problem: "Where did Jupiter’s Trojan asteroids come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jupiter_trojan"
+
+- problem: "What makes the faint gamma-ray glow of the whole sky?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_astronomy"
+
+- problem: "How strong are the magnetic fields deep inside stars, and what made them?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stellar_magnetic_field"
+
+- problem: "Why do the colors of Neptune’s Trojans go with their orbits?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neptune_trojan"
+
+- problem: "Is Kaali (Estonia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kaali_crater"
+
+- problem: "Did Shakespeare write Henry VIII alone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Henry_VIII_(play)"
+
+- problem: "Who was Gallus Anonymus, the first chronicler of Poland?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gallus_Anonymus"
+
+- problem: "Where did the ships of the Franklin expedition sink?"
+  read:
+    - "https://en.wikipedia.org/wiki/Franklin's_lost_expedition"
+
+- problem: "Why did the Mary Rose sink in 1545?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mary_Rose"
+
+- problem: "Where was Aztlán, the first home of the Aztecs?"
+  read:
+    - "https://en.wikipedia.org/wiki/Aztl%C3%A1n"
+
+- problem: "Was there a film of the 1990s with Sinbad as a genie?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sinbad_(comedian)"
+
+- problem: "Should the Horses of Saint Mark go back from Paris to Venice?"
+  read:
+    - "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark"
+
+- problem: "Did Galileo say “And yet it moves” at his trial?"
+  read:
+    - "https://en.wikipedia.org/wiki/And_yet_it_moves"
+
+- problem: "Can wheat be taught to stand the cold, and pass it on, as Lysenko said?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lysenkoism"
+
+- problem: "Did David Hughes detect radio waves before Hertz?"
+  read:
+    - "https://en.wikipedia.org/wiki/David_Edward_Hughes"
+
+- problem: "Who invented magnetic resonance imaging?"
+  read:
+    - "https://en.wikipedia.org/wiki/Raymond_Damadian"
+
+- problem: "Where did USS Indianapolis sink?"
+  read:
+    - "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)"
+
+- problem: "Did the medieval Church ban the tritone as the devil’s interval?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tritone"
+
+- problem: "Complexity of the minimum spanning tree problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Minimum_spanning_tree"
+
+- problem: "Average speed of Shellsort"
+  read:
+    - "https://en.wikipedia.org/wiki/Shellsort"
+
+- problem: "How do Grignard reagents form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Grignard_reagent"
+
+- problem: "Is Earth typical or a rarity among rocky planets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rare_Earth_hypothesis"
+
+- problem: "Do the most distant type Ia supernovae resemble the nearby ones used to measure the universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Type_Ia_supernova"
+
+- problem: "Where did the irregular moons of the giant planets come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Irregular_moon"
+
+- problem: "Did Mary Toft give birth to rabbits in 1726?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mary_Toft"
+
+- problem: "Where did Shackleton’s ship Endurance sink?"
+  read:
+    - "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+
+- problem: "What happened to the explorer Ludwig Leichhardt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ludwig_Leichhardt"
+
+- problem: "Did Hearst telegraph “You furnish the pictures, and I’ll furnish the war”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Frederic_Remington"
+    - "https://en.wikipedia.org/wiki/Yellow_journalism"
+
+- problem: "Is Easter named after the goddess Ishtar?"
+  read:
+    - "https://en.wikipedia.org/wiki/%C4%92ostre"
+    - "https://en.wikipedia.org/wiki/Easter"
+
+- problem: "Thinking machines"
+  read:
+    - "https://en.wikipedia.org/wiki/Philosophy_of_artificial_intelligence"
+    - "https://en.wikipedia.org/wiki/Chinese_room"
+
+- problem: "Sorites paradox"
+  read:
+    - "https://en.wikipedia.org/wiki/Sorites_paradox"
+
+- problem: "Is there a copy of the film “The House of the Devil” (1896)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_House_of_the_Devil_(1896_film)"
+
+- problem: "Did Shakespeare write Henry VI, Part 1 alone?"
+  read:
+    - "https://en.wikipedia.org/wiki/Henry_VI,_Part_1"
+
+- problem: "Did alternating or direct current win the war of the currents?"
+  read:
+    - "https://en.wikipedia.org/wiki/War_of_the_currents"
+
+- problem: "Did Louis Le Prince make the first moving picture on film?"
+  read:
+    - "https://en.wikipedia.org/wiki/Louis_Le_Prince"
+
+- problem: "What happened to the film pioneer Louis Le Prince?"
+  read:
+    - "https://en.wikipedia.org/wiki/Louis_Le_Prince"
+
+- problem: "Who was the second False Dmitry?"
+  read:
+    - "https://en.wikipedia.org/wiki/False_Dmitry_II"
+
+- problem: "Did Leibniz know the principle of least action before Maupertuis?"
+  read:
+    - "https://en.wikipedia.org/wiki/Action_principles"
+
+- problem: "Does the Bible say that the forbidden fruit was an apple?"
+  read:
+    - "https://en.wikipedia.org/wiki/Forbidden_fruit"
+
+- problem: "IBEX ribbon"
+  read:
+    - "https://en.wikipedia.org/wiki/Interstellar_Boundary_Explorer"
+
+- problem: "Beating the fast Fourier transform"
+  read:
+    - "https://en.wikipedia.org/wiki/Fast_Fourier_transform"
+
+- problem: "Was early Mars “warm and wet” or “cold and icy”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Climate_of_Mars"
+
+- problem: "Do active giant black holes make most of the high-energy neutrinos?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neutrino_astronomy"
+
+- problem: "Did Gordon Gould have a right to patents on the laser?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gordon_Gould"
+
+- problem: "Were Greek and Roman statues white?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture"
+    - "https://en.wikipedia.org/wiki/Polychrome"
+
+- problem: "Did Marie Antoinette say “Let them eat cake”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Let_them_eat_cake"
+
+- problem: "Did Dom Pérignon invent champagne?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dom_P%C3%A9rignon_(monk)"
+
+- problem: "Chemistry of the heaviest elements"
+  read:
+    - "https://en.wikipedia.org/wiki/Superheavy_element"
+    - "https://en.wikipedia.org/wiki/Relativistic_quantum_chemistry"
+
+- problem: "Hard problem of consciousness"
+  read:
+    - "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+
+- problem: "Does the Kuleshov effect exist in real films?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kuleshov_effect"
+
+- problem: "Are there stable compounds with a bond between two noble gas atoms other than xenon?"
+  read:
+    - "https://en.wikipedia.org/wiki/Noble_gas_compound"
+
+- problem: "Do traces of the first black hole seeds survive today?"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_black_hole"
+    - "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+
+- problem: "Do all fast radio bursts repeat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fast_radio_burst"
+
+- problem: "Do some of the merging black holes date from the Big Bang?"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_black_hole"
+
+- problem: "Did black holes form when the young universe changed state?"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_black_hole"
+
+- problem: "Is Popigai (Russia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Popigai_impact_structure"
+
+- problem: "Did Paul write the letters to Timothy and Titus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pastoral_epistles"
+
+- problem: "Did Shakespeare help to write The Two Noble Kinsmen?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Two_Noble_Kinsmen"
+
+- problem: "What happened to Flight 19?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flight_19"
+
+- problem: "What set the airship Hindenburg on fire?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+
+- problem: "Did François Vatel invent whipped cream?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vatel"
+    - "https://en.wikipedia.org/wiki/Whipped_cream"
+
+- problem: "Did the cowboys of the Old West wear cowboy hats?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cowboy_hat"
+    - "https://en.wikipedia.org/wiki/Bowler_hat"
+
+- problem: "Does the word gringo come from “Green, go home”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gringo"
+
+- problem: "Did a Frenchman with a horse named Nicole give pumpernickel its name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pumpernickel"
+
+- problem: "What limits populations"
+  read:
+    - "https://en.wikipedia.org/wiki/Population_dynamics"
+
+- problem: "Scientific realism"
+  read:
+    - "https://en.wikipedia.org/wiki/Scientific_realism"
+
+- problem: "Does space have a global shape that wraps around on itself?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shape_of_the_universe"
+
+- problem: "How did galaxies form that seem to lack dark matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dark_galaxy"
+    - "https://en.wikipedia.org/wiki/NGC_1052-DF2"
+
+- problem: "Do galaxy clusters follow the same law of acceleration as galaxies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Modified_Newtonian_dynamics"
+
+- problem: "How did chondrules, the tiny beads in meteorites, end up in the first planetary bodies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chondrule"
+
+- problem: "Is Manicouagan (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Manicouagan_Reservoir"
+
+- problem: "Did the apostle John write the Book of Revelation?"
+  read:
+    - "https://en.wikipedia.org/wiki/John_of_Patmos"
+
+- problem: "Did an official of Ptolemy II write the Letter of Aristeas?"
+  read:
+    - "https://en.wikipedia.org/wiki/Letter_of_Aristeas"
+
+- problem: "Did John Herschel see creatures on the Moon in 1835?"
+  read:
+    - "https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+
+- problem: "Who was the Unknown Woman of the Seine?"
+  read:
+    - "https://en.wikipedia.org/wiki/L'Inconnue_de_la_Seine"
+
+- problem: "What is behind the story of the green children of Woolpit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Green_children_of_Woolpit"
+
+- problem: "Was there a Dorian invasion of Greece?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dorian_invasion"
+
+- problem: "Rotation of galaxies"
+  read:
+    - "https://en.wikipedia.org/wiki/Galaxy_rotation_curve"
+
+- problem: "Better pricing of options"
+  read:
+    - "https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model"
+
+- problem: "Problem of induction"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_induction"
+
+- problem: "Did the people of Easter Island sail to the Americas and back?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories"
+    - "https://en.wikipedia.org/wiki/Easter_Island"
+
+- problem: "How do disk galaxies without a central bulge form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Disc_galaxy"
+    - "https://en.wikipedia.org/wiki/Bulge_(astronomy)"
+
+- problem: "What sets where debris discs form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Debris_disk"
+
+- problem: "Why does the light of galaxy disks fade outward by the same simple law?"
+  read:
+    - "https://en.wikipedia.org/wiki/Disc_galaxy"
+
+- problem: "What are the planets between Earth and Neptune in size made of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mini-Neptune"
+    - "https://en.wikipedia.org/wiki/Super-Earth"
+
+- problem: "Is there a copy of the film “Sherlock Holmes Baffled” (1900)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sherlock_Holmes_Baffled"
+
+- problem: "Should the Obelisk of Axum go back to Ethiopia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Obelisk_of_Axum"
+
+- problem: "Are the books of Hermes Trismegistus older than Moses?"
+  read:
+    - "https://en.wikipedia.org/wiki/Corpus_Hermeticum"
+
+- problem: "Where does the story of the woman taken in adultery come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery"
+
+- problem: "Did the story of the woman taken in adultery belong to the Gospel of John?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery"
+
+- problem: "Who was the Somerton Man?"
+  read:
+    - "https://en.wikipedia.org/wiki/Somerton_Man"
+
+- problem: "Did Polynesians and South Americans meet before Columbus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories"
+
+- problem: "Was Welsh rabbit first called Welsh rarebit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Welsh_rarebit"
+
+- problem: "Metal-organic frameworks that survive water"
+  read:
+    - "https://en.wikipedia.org/wiki/Metal%E2%80%93organic_framework"
+
+- problem: "Ecosystems as organisms"
+  read:
+    - "https://en.wikipedia.org/wiki/Superorganism"
+    - "https://en.wikipedia.org/wiki/Ecosystem"
+
+- problem: "Was the Sun dimmer when an ice age came with high carbon dioxide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox"
+
+- problem: "Does ominous music in a documentary make viewers think worse of sharks?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shark_attack"
+
+- problem: "When exactly did the climate shift around 2200 BC reach the eastern Mediterranean?"
+  read:
+    - "https://en.wikipedia.org/wiki/4.2-kiloyear_event"
+
+- problem: "Do we enjoy a groove because it makes us want to move, or the other way around?"
+  read:
+    - "https://en.wikipedia.org/wiki/Groove_(music)"
+
+- problem: "Is helicopter parenting a kind of its own, or a mix of warmth and control?"
+  read:
+    - "https://en.wikipedia.org/wiki/Helicopter_parent"
+
+- problem: "What keeps the storms at the poles of giant planets together?"
+  read:
+    - "https://en.wikipedia.org/wiki/Saturn's_hexagon"
+    - "https://en.wikipedia.org/wiki/Jupiter"
+
+- problem: "What are the climates of planets covered by oceans under hydrogen skies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hycean_planet"
+
+- problem: "Is there a copy of the film “The Cameraman” (1928)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Cameraman"
+
+- problem: "Did somebody draw the Vinland Map before Columbus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vinland_Map"
+
+- problem: "Does listening to Mozart make people smarter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mozart_effect"
+
+- problem: "Artificial photosynthesis"
+  read:
+    - "https://en.wikipedia.org/wiki/Artificial_photosynthesis"
+
+- problem: "Münchhausen trilemma"
+  read:
+    - "https://en.wikipedia.org/wiki/M%C3%BCnchhausen_trilemma"
+
+- problem: "Existence of time crystals"
+  read:
+    - "https://en.wikipedia.org/wiki/Time_crystal"
+
+- problem: "Does learning music help thinking in general, or only skills close to music?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mozart_effect"
+    - "https://en.wikipedia.org/wiki/Music_education"
+
+- problem: "Do only colliding neutron stars make the heaviest elements?"
+  read:
+    - "https://en.wikipedia.org/wiki/R-process"
+    - "https://en.wikipedia.org/wiki/Kilonova"
+
+- problem: "Is there a copy of the film “Different from the Others” (1919)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Different_from_the_Others"
+
+- problem: "Is Lappajärvi (Finland) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lake_Lappaj%C3%A4rvi"
+
+- problem: "Did Plato write the First Alcibiades?"
+  read:
+    - "https://en.wikipedia.org/wiki/First_Alcibiades"
+
+- problem: "Did Gustave Whitehead fly before the Wright brothers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gustave_Whitehead"
+
+- problem: "What happened at Mayerling in 1889?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mayerling_incident"
+
+- problem: "What happened to Andrée’s balloon expedition to the North Pole?"
+  read:
+    - "https://en.wikipedia.org/wiki/Andr%C3%A9e's_Arctic_balloon_expedition"
+
+- problem: "Is there a copy of the film “Sadie Thompson” (1928)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sadie_Thompson_(film)"
+
+- problem: "Was Columbus the first European to reach the Americas?"
+  read:
+    - "https://en.wikipedia.org/wiki/Norse_settlement_of_North_America"
+    - "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+
+- problem: "All-pairs shortest paths in strongly subcubic time"
+  read:
+    - "https://en.wikipedia.org/wiki/Shortest_path_problem"
+
+- problem: "Does the extra carbon dioxide in the air come from the ocean?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon_dioxide_in_the_atmosphere_of_Earth"
+
+- problem: "Does the waste heat of machines explain global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Waste_heat"
+
+- problem: "What conditions favor large seismic slips?"
+  read:
+    - "https://en.wikipedia.org/wiki/Megathrust_earthquake"
+
+- problem: "Which gases would show that a planet has no life?"
+  read:
+    - "https://en.wikipedia.org/wiki/Biosignature"
+
+- problem: "Is there a copy of the film “Drácula” (1931)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dracula_(1931_Spanish-language_film)"
+
+- problem: "Infinitude of Pell number primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Pell_number"
+
+- problem: "Who was the forger called Pseudo-Isidore?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pseudo-Isidore"
+
+- problem: "Did a soldier of the Trojan War write the diary of Dictys?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dictys_Cretensis"
+
+- problem: "Did Julius Caesar and Nero grant privileges to Austria?"
+  read:
+    - "https://en.wikipedia.org/wiki/Privilegium_Maius"
+
+- problem: "Was Perkin Warbeck a son of King Edward IV?"
+  read:
+    - "https://en.wikipedia.org/wiki/Perkin_Warbeck"
+
+- problem: "Where did the Titanic sink?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic"
+
+- problem: "Where did the wild boy of Aveyron come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Victor_of_Aveyron"
+
+- problem: "Who killed the family at Hinterkaifeck in 1922?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hinterkaifeck_murders"
+
+- problem: "Was Napoleon short?"
+  read:
+    - "https://en.wikipedia.org/wiki/Napoleon_complex"
+    - "https://en.wikipedia.org/wiki/Napoleon"
+
+- problem: "Does “rule of thumb” come from a law on beating wives?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rule_of_thumb"
+
+- problem: "Phi bond"
+  read:
+    - "https://en.wikipedia.org/wiki/Phi_bond"
+
+- problem: "Cosmic dawn"
+  read:
+    - "https://en.wikipedia.org/wiki/Reionization"
+    - "https://en.wikipedia.org/wiki/Dark_Ages"
+
+- problem: "Capacity of ALOHA"
+  read:
+    - "https://en.wikipedia.org/wiki/ALOHAnet"
+
+- problem: "Boundary between core and mantle"
+  read:
+    - "https://en.wikipedia.org/wiki/Core%E2%80%93mantle_boundary"
+
+- problem: "Horizon problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Horizon_problem"
+
+- problem: "How do the limits of the brain shape the music that people make?"
+  read:
+    - "https://en.wikipedia.org/wiki/Psychology_of_music"
+
+- problem: "Do false “aha” moments come from unconscious inference or from deliberate reasoning?"
+  read:
+    - "https://en.wikipedia.org/wiki/Eureka_effect"
+
+- problem: "In which places did the reionization of the universe begin?"
+  read:
+    - "https://en.wikipedia.org/wiki/Reionization"
+
+- problem: "Can lava worlds keep an atmosphere?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lava_planet"
+
+- problem: "How did the Moon lose its zinc but keep some of its water?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Moon"
+
+- problem: "Is there a copy of the film “Incubus” (1966)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Incubus_(1966_film)"
+
+- problem: "Is there a copy of the film “The Smiling Lieutenant” (1931)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Smiling_Lieutenant"
+
+- problem: "Eswarathasan–Levine conjectures on harmonic numerators"
+  read:
+    - "https://en.wikipedia.org/wiki/Harmonic_number"
+
+- problem: "Do the Cottingley photographs show fairies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+
+- problem: "Was “Sympathy for the Devil” playing when a man was killed at Altamont?"
+  read:
+    - "https://en.wikipedia.org/wiki/Altamont_Free_Concert"
+    - "https://en.wikipedia.org/wiki/Killing_of_Meredith_Hunter"
+
+- problem: "Did Hemingway write “For sale: baby shoes, never worn”?"
+  read:
+    - "https://en.wikipedia.org/wiki/For_sale:_baby_shoes,_never_worn"
+
+- problem: "Hessdalen lights"
+  read:
+    - "https://en.wikipedia.org/wiki/Hessdalen_lights"
+
+- problem: "P versus PSPACE"
+  read:
+    - "https://en.wikipedia.org/wiki/PSPACE"
+
+- problem: "Expanding Earth theory"
+  read:
+    - "https://en.wikipedia.org/wiki/Expanding_Earth"
+
+- problem: "Was there a Roman emperor called Sponsian?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sponsianus"
+
+- problem: "How do Be stars keep up the disks of gas around them?"
+  read:
+    - "https://en.wikipedia.org/wiki/Be_star"
+
+- problem: "Can biochemistry be based on elements other than those utilized by life on the Earth?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry"
+
+- problem: "Are intermediate-mass black holes a kind of their own?"
+  read:
+    - "https://en.wikipedia.org/wiki/Intermediate-mass_black_hole"
+
+- problem: "Are solvents other than water capable of supporting life?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry"
+
+- problem: "Is Wilkes Land 2 (Antarctica) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wilkes_Land_crater"
+
+- problem: "Is Lake Cheko (Russia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lake_Cheko"
+
+- problem: "The size of the least Miller--Rabin witness"
+  read:
+    - "https://en.wikipedia.org/wiki/Miller%E2%80%93Rabin_primality_test"
+
+- problem: "Leyland primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Leyland_number"
+
+- problem: "Factorial primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Factorial_prime"
+
+- problem: "The S₃-conjecture (conjugacy classes of distinct sizes)"
+  read:
+    - "https://en.wikipedia.org/wiki/Conjugacy_class"
+
+- problem: "Who wrote Edward III together with Shakespeare?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edward_III_(play)"
+
+- problem: "Did Shakespeare write Edward III?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edward_III_(play)"
+
+- problem: "Can water remember what was dissolved in it?"
+  read:
+    - "https://en.wikipedia.org/wiki/Water_memory"
+
+- problem: "Did John Couch Adams find Neptune together with Le Verrier?"
+  read:
+    - "https://en.wikipedia.org/wiki/Discovery_of_Neptune"
+
+- problem: "Who was Anonymus, who wrote the Deeds of the Hungarians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Anonymus_(notary_of_B%C3%A9la_III)"
+
+- problem: "Is there a copy of the film “It” (1927)?"
+  read:
+    - "https://en.wikipedia.org/wiki/It_(1927_film)"
+
+- problem: "Is there a copy of the film “Shadows” (1959)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shadows_(1958_film)"
+
+- problem: "Did Phil Collins write “In the Air Tonight” about a drowning?"
+  read:
+    - "https://en.wikipedia.org/wiki/In_the_Air_Tonight"
+
+- problem: "Did Edison electrocute the elephant Topsy to win the war of the currents?"
+  read:
+    - "https://en.wikipedia.org/wiki/Topsy_(elephant)"
+
+- problem: "Was Chopin’s Minute Waltz meant to last a minute?"
+  read:
+    - "https://en.wikipedia.org/wiki/Minute_Waltz"
+
+- problem: "Existence of one-way functions"
+  read:
+    - "https://en.wikipedia.org/wiki/One-way_function"
+
+- problem: "Static Universe"
+  read:
+    - "https://en.wikipedia.org/wiki/Static_universe"
+
+- problem: "What keeps loops in the Sun’s atmosphere swaying without fading?"
+  read:
+    - "https://en.wikipedia.org/wiki/Coronal_loop"
+
+- problem: "What will become of dark matter in the far future?"
+  read:
+    - "https://en.wikipedia.org/wiki/Future_of_an_expanding_universe"
+
+- problem: "Is there a copy of the film “A Thief Catcher” (1914)?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Thief_Catcher"
+
+- problem: "Is Loch Leven (United Kingdom) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Loch_Leven_(Kinross)"
+
+- problem: "Shanks's asymptotic conjecture for maximal prime gaps"
+  read:
+    - "https://en.wikipedia.org/wiki/Prime_gap"
+    - "https://en.wikipedia.org/wiki/Cram%C3%A9r's_conjecture"
+
+- problem: "Who should have Priam’s Treasure?"
+  read:
+    - "https://en.wikipedia.org/wiki/Priam's_Treasure"
+
+- problem: "Should the Codex Borbonicus go back to Mexico?"
+  read:
+    - "https://en.wikipedia.org/wiki/Codex_Borbonicus"
+
+- problem: "Is the inscription on the Praeneste brooch real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Praeneste_fibula"
+
+- problem: "Did Vikings carve the Kensington Runestone in Minnesota?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kensington_Runestone"
+
+- problem: "Who first found how much work makes how much heat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat"
+
+- problem: "Practical lithium–air battery"
+  read:
+    - "https://en.wikipedia.org/wiki/Lithium%E2%80%93air_battery"
+
+- problem: "Fast magnetic reconnection"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetic_reconnection"
+
+- problem: "Are [bird] feeders implicated in the spread of disease?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bird_feeder"
+
+- problem: "Why does magnetic reconnection happen at nearly the same speed everywhere?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetic_reconnection"
+
+- problem: "What opens the great rifts of Venus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Geology_of_Venus"
+
+- problem: "How small is the smallest clump of dark matter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dark_matter_halo"
+
+- problem: "Why are ordinary chondrites, the most common meteorites, so varied?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ordinary_chondrite"
+
+- problem: "Is there a copy of the film “A Daughter of the Gods” (1916)?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Daughter_of_the_Gods"
+
+- problem: "Is there a copy of the film “Oliver Twist” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Oliver_Twist_(1922_film)"
+
+- problem: "Is there a copy of the film “The Dull Sword” (1917)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Dull_Sword"
+
+- problem: "Is Logoisk (Belarus) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Logoisk_crater"
+
+- problem: "Is Wolfe Creek (Australia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wolfe_Creek_Crater"
+
+- problem: "Asymptotic density of powerful numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Powerful_number"
+
+- problem: "Should Kennewick Man be given to Native American tribes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kennewick_Man"
+
+- problem: "Should the Icelandic manuscripts in Denmark go back to Iceland?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flateyjarb%C3%B3k"
+
+- problem: "Did Mark mean to end the gospel at 16:8?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mark_16"
+
+- problem: "Did the Gospel of Mark first end with verses 9 to 20?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mark_16"
+
+- problem: "Did Clement of Alexandria write of a secret Gospel of Mark?"
+  read:
+    - "https://en.wikipedia.org/wiki/Secret_Gospel_of_Mark"
+
+- problem: "Why does Mendeleev have the credit for the periodic table, and not Meyer?"
+  read:
+    - "https://en.wikipedia.org/wiki/History_of_the_periodic_table"
+
+- problem: "Was the man who came back to Artigat in 1556 Martin Guerre?"
+  read:
+    - "https://en.wikipedia.org/wiki/Martin_Guerre"
+
+- problem: "What happened to Aeneas Mackintosh of the Ross Sea party?"
+  read:
+    - "https://en.wikipedia.org/wiki/Aeneas_Mackintosh"
+
+- problem: "Did German miss becoming the language of the United States by one vote?"
+  read:
+    - "https://en.wikipedia.org/wiki/Muhlenberg_legend"
+
+- problem: "Origin of sex"
+  read:
+    - "https://en.wikipedia.org/wiki/Evolution_of_sexual_reproduction"
+
+- problem: "One theory of human biases"
+  read:
+    - "https://en.wikipedia.org/wiki/Cognitive_bias"
+
+- problem: "Cypro-Minoan syllabary"
+  read:
+    - "https://en.wikipedia.org/wiki/Cypro-Minoan_script"
+
+- problem: "Does the slow swing of the Pacific Ocean explain global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pacific_decadal_oscillation"
+
+- problem: "Is Cypro-Minoan one script or several?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cypro-Minoan_script"
+
+- problem: "What are intermediate-luminosity red transients: mergers, outbursts or explosions?"
+  read:
+    - "https://en.wikipedia.org/wiki/Luminous_red_nova"
+
+- problem: "Is there a copy of the film “Hollywood” (1923)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hollywood_(1923_film)"
+
+- problem: "Is there a copy of the film “El Apóstol” (1917)?"
+  read:
+    - "https://en.wikipedia.org/wiki/El_Ap%C3%B3stol"
+
+- problem: "Is there a copy of the film “The Loves of Pharaoh” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Loves_of_Pharaoh"
+
+- problem: "Is Rochechouart (France) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rochechouart_impact_structure"
+
+- problem: "Is Keurusselkä (Finland) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Keurusselk%C3%A4"
+
+- problem: "Is Dellen (Sweden) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dellen"
+
+- problem: "Is Mistassini-Otish (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lake_Mistassini"
+
+- problem: "Should the zodiac of Dendera go back to Egypt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dendera_zodiac"
+
+- problem: "Did Plutarch write On the Education of Children?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pseudo-Plutarch"
+
+- problem: "Did Watson and Crick use Rosalind Franklin’s data without telling her?"
+  read:
+    - "https://en.wikipedia.org/wiki/Photo_51"
+
+- problem: "Did Richard Pearse of New Zealand fly before the Wright brothers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Richard_Pearse"
+
+- problem: "Who had the idea of a computer that stores its program?"
+  read:
+    - "https://en.wikipedia.org/wiki/Stored-program_computer"
+
+- problem: "What happened to the cruiser HMAS Sydney?"
+  read:
+    - "https://en.wikipedia.org/wiki/HMAS_Sydney_(D48)"
+
+- problem: "Who was Ambrosiaster, who wrote on the letters of Paul?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ambrosiaster"
+
+- problem: "Is there a copy of the film “Within Our Gates” (1920)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Within_Our_Gates"
+
+- problem: "Is there a copy of the film “Momotaro: Sacred Sailors” (1945)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Momotaro:_Sacred_Sailors"
+
+- problem: "Was nonce made from “number used once”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nonce_word"
+
+- problem: "Did 38 neighbors watch the murder of Kitty Genovese and do nothing?"
+  read:
+    - "https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese"
+    - "https://en.wikipedia.org/wiki/Bystander_effect"
+
+- problem: "Did old maps warn that “here be dragons”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Here_be_dragons"
+
+- problem: "Did people oppose Columbus because they thought the Earth was flat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth"
+    - "https://en.wikipedia.org/wiki/Christopher_Columbus"
+
+- problem: "Did medieval scholars believe that the Earth is flat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Myth_of_the_flat_Earth"
+
+- problem: "Was Jesus born on December 25?"
+  read:
+    - "https://en.wikipedia.org/wiki/Date_of_the_birth_of_Jesus"
+    - "https://en.wikipedia.org/wiki/Christmas"
+
+- problem: "Doomsday argument"
+  read:
+    - "https://en.wikipedia.org/wiki/Doomsday_argument"
+
+- problem: "Cosmic censorship"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis"
+
+- problem: "How do molecules form and survive in the interstellar medium?"
+  read:
+    - "https://en.wikipedia.org/wiki/Astrochemistry"
+
+- problem: "Does cosmic censorship still apply under the extreme conditions of collisions near the speed of light?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis"
+
+- problem: "Is there a copy of the film “Wake in Fright” (1971)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wake_in_Fright"
+
+- problem: "Is there a copy of the film “Momijigari” (1899)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Momijigari_(film)"
+
+- problem: "Is Boltysh (Ukraine) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Boltysh_crater"
+
+- problem: "Balanced prime conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Balanced_prime"
+
+- problem: "Did Paul Kammerer’s midwife toads inherit what their parents had learned?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paul_Kammerer"
+
+- problem: "Did Cyril Burt make up his data on twins?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cyril_Burt"
+
+- problem: "Was Lambert Simnel an earl with a claim to the English throne?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lambert_Simnel"
+
+- problem: "How did Amy Robsart die?"
+  read:
+    - "https://en.wikipedia.org/wiki/Amy_Robsart"
+
+- problem: "Is there a copy of the film “Regeneration” (1915)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Regeneration_(1915_film)"
+
+- problem: "Is there a copy of the film “Drakula halála” (1923)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Drakula_hal%C3%A1la"
+
+- problem: "Does handicap come from beggars with cap in hand?"
+  read:
+    - "https://en.wikipedia.org/wiki/Handicapping"
+
+- problem: "Is “Edelweiss” the national anthem of Austria?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edelweiss_(song)"
+
+- problem: "Did wealthy Romans have rooms for throwing up at dinner?"
+  read:
+    - "https://en.wikipedia.org/wiki/Vomitorium"
+
+- problem: "Revealed preference"
+  read:
+    - "https://en.wikipedia.org/wiki/Revealed_preference"
+
+- problem: "Molyneux’s problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Molyneux's_problem"
+
+- problem: "Origin of merging black holes"
+  read:
+    - "https://en.wikipedia.org/wiki/Binary_black_hole"
+
+- problem: "Cambridge capital controversy"
+  read:
+    - "https://en.wikipedia.org/wiki/Cambridge_capital_controversy"
+
+- problem: "Is methane the main cause of global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Atmospheric_methane"
+
+- problem: "Do people grow less spiteful with age?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ultimatum_game"
+
+- problem: "How did the gas between galaxies warm up in the young universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Warm%E2%80%93hot_intergalactic_medium"
+    - "https://en.wikipedia.org/wiki/Intergalactic_medium"
+
+- problem: "Is Neugrund (Estonia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neugrund_crater"
+
+- problem: "Is Shiva (Indian Ocean) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shiva_crater"
+
+- problem: "Is Suavjärvi (Russia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Suavj%C3%A4rvi"
+
+- problem: "Thabit numbers and Thabit primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Thabit_number"
+
+- problem: "Proth primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Thabit_number"
+    - "https://en.wikipedia.org/wiki/Proth_prime"
+
+- problem: "Finite p-Group Non-Inner Automorphisms"
+  read:
+    - "https://en.wikipedia.org/wiki/Inner_automorphism"
+
+- problem: "Who wrote the Rhetorica ad Herennium?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rhetorica_ad_Herennium"
+
+- problem: "Did Cicero write the Rhetorica ad Herennium?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rhetorica_ad_Herennium"
+
+- problem: "Did Shakespeare write all of The Passionate Pilgrim?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Passionate_Pilgrim"
+
+- problem: "Did Shakespeare write the later scenes of The Spanish Tragedy?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Spanish_Tragedy"
+
+- problem: "Did Ursus steal Tycho Brahe’s model of the planets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tychonic_system"
+
+- problem: "How did Cleopatra die?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Cleopatra"
+
+- problem: "Who was the alchemist Fulcanelli?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fulcanelli"
+
+- problem: "Was Karl Wilhelm Naundorff the lost king Louis XVII?"
+  read:
+    - "https://en.wikipedia.org/wiki/Karl_Wilhelm_Naundorff"
+
+- problem: "Who was Šćepan Mali, who ruled Montenegro as a dead tsar?"
+  read:
+    - "https://en.wikipedia.org/wiki/%C5%A0%C4%87epan_Mali"
+
+- problem: "Is there a copy of the film “From the Manger to the Cross” (1912)?"
+  read:
+    - "https://en.wikipedia.org/wiki/From_the_Manger_to_the_Cross"
+
+- problem: "Is “Puff, the Magic Dragon” about drugs?"
+  read:
+    - "https://en.wikipedia.org/wiki/Puff,_the_Magic_Dragon"
+
+- problem: "Masses of newborn stars"
+  read:
+    - "https://en.wikipedia.org/wiki/Initial_mass_function"
+
+- problem: "Telegony"
+  read:
+    - "https://en.wikipedia.org/wiki/Telegony_(inheritance)"
+
+- problem: "Were the Pictish symbols a kind of writing?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pictish_stone"
+
+- problem: "Where did Matthew find the prophecies that he quotes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Old_Testament_messianic_prophecies_quoted_in_the_New_Testament"
+
+- problem: "Which ion causes most of the hysteresis of perovskite solar cells?"
+  read:
+    - "https://en.wikipedia.org/wiki/Perovskite_solar_cell"
+
+- problem: "Why are lambda Boötis stars so poor in heavy elements?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lambda_Bo%C3%B6tis_star"
+
+- problem: "What sets off landslides on the Moon, impacts or moonquakes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Moonquake"
+
+- problem: "Are stars of different masses born in the same proportions everywhere?"
+  read:
+    - "https://en.wikipedia.org/wiki/Initial_mass_function"
+
+- problem: "Is there a copy of the film “La Fée aux Choux” (1896)?"
+  read:
+    - "https://en.wikipedia.org/wiki/La_F%C3%A9e_aux_Choux"
+
+- problem: "Is Haughton (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Haughton_impact_crater"
+
+- problem: "Is New Quebec/Pingualuit (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pingualuit_crater"
+
+- problem: "Is Acraman (Australia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Acraman_impact_structure"
+
+- problem: "Is Campo del Cielo (Argentina) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Campo_del_Cielo"
+
+- problem: "Can a prime p satisfy 2^(p-1) ≡ 1 (mod p²) and 3^(p-1) ≡ 1 (mod p²)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Wieferich_prime"
+
+- problem: "Why did the power fail in the northeast of the US and in Ontario in 2003?"
+  read:
+    - "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
+
+- problem: "Who should have the Seuso Treasure?"
+  read:
+    - "https://en.wikipedia.org/wiki/Seuso_Treasure"
+
+- problem: "Did Pythagoras write the Golden Verses?"
+  read:
+    - "https://en.wikipedia.org/wiki/Golden_Verses"
+
+- problem: "Do N-rays exist?"
+  read:
+    - "https://en.wikipedia.org/wiki/N-ray"
+
+- problem: "Is there a thicker kind of water, polywater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Polywater"
+
+- problem: "Who was Princess Tarakanova?"
+  read:
+    - "https://en.wikipedia.org/wiki/Princess_Tarakanova"
+
+- problem: "Was Princess Caraboo from a far island?"
+  read:
+    - "https://en.wikipedia.org/wiki/Princess_Caraboo"
+
+- problem: "Where is the wreck of the treasure ship Flor de la Mar?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flor_de_la_Mar"
+
+- problem: "Is there a copy of the film “Beyond the Rocks” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Beyond_the_Rocks_(film)"
+
+- problem: "Counterfactuals"
+  read:
+    - "https://en.wikipedia.org/wiki/Counterfactual_conditional"
+
+- problem: "Heat inside the Earth"
+  read:
+    - "https://en.wikipedia.org/wiki/Earth's_internal_heat_budget"
+
+- problem: "Spin of Saturn’s magnetic field"
+  read:
+    - "https://en.wikipedia.org/wiki/Magnetosphere_of_Saturn"
+
+- problem: "Making organic compounds with electricity"
+  read:
+    - "https://en.wikipedia.org/wiki/Electrosynthesis"
+
+- problem: "Strait of Anian"
+  read:
+    - "https://en.wikipedia.org/wiki/Strait_of_Ani%C3%A1n"
+
+- problem: "Was the Arctic warmer in 1940 than today?"
+  read:
+    - "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline"
+
+- problem: "How do group dynamics favour the evolution of cooperation?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cooperation_(evolution)"
+
+- problem: "Why do people behave better when others are watching?"
+  read:
+    - "https://en.wikipedia.org/wiki/Social_facilitation"
+
+- problem: "Can planets of red dwarf stars have liquid water and life?"
+  read:
+    - "https://en.wikipedia.org/wiki/Habitability_of_red_dwarf_systems"
+
+- problem: "Do rocky planets of red dwarf stars have atmospheres?"
+  read:
+    - "https://en.wikipedia.org/wiki/Habitability_of_red_dwarf_systems"
+
+- problem: "Are spiral arms lasting waves or short-lived patterns?"
+  read:
+    - "https://en.wikipedia.org/wiki/Density_wave_theory"
+    - "https://en.wikipedia.org/wiki/Spiral_galaxy"
+
+- problem: "Is there a copy of the film “The Toll of the Sea” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Toll_of_the_Sea"
+
+- problem: "Is there a copy of the film “A Blind Bargain” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Blind_Bargain"
+
+- problem: "Is Lac Iro (Chad) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Iro_Lake"
+
+- problem: "Is Gosses Bluff (Australia) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gosses_Bluff_impact_structure"
+
+- problem: "Infinitely many Wagstaff primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Wagstaff_prime"
+
+- problem: "Does Robert Capa’s “The Falling Soldier” show a real death?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Falling_Soldier"
+
+- problem: "Did Aristotle write the Secret of Secrets to Alexander?"
+  read:
+    - "https://en.wikipedia.org/wiki/Secretum_Secretorum"
+
+- problem: "Did Plato write the Epinomis?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epinomis"
+
+- problem: "Was Love’s Labour’s Won a lost play of Shakespeare?"
+  read:
+    - "https://en.wikipedia.org/wiki/Love's_Labour's_Won"
+
+- problem: "Is the inscription that names Jesus on the James Ossuary ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/James_Ossuary"
+
+- problem: "Did George Psalmanazar come from Formosa?"
+  read:
+    - "https://en.wikipedia.org/wiki/George_Psalmanazar"
+
+- problem: "Is there a copy of the film “Souls for Sale” (1923)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Souls_for_Sale"
+
+- problem: "Is there a copy of the film “Something Good – Negro Kiss” (1898)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Something_Good_%E2%80%93_Negro_Kiss"
+
+- problem: "Is there a copy of the film “Phantom” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phantom_(1922_film)"
+
+- problem: "Is there a copy of the film “Drag” (1929)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Drag_(1929_film)"
+
+- problem: "Is there a copy of the film “The Young Rajah” (1922)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Young_Rajah"
+
+- problem: "Where was King Richard III buried?"
+  read:
+    - "https://en.wikipedia.org/wiki/Exhumation_and_reburial_of_Richard_III_of_England"
+
+- problem: "Where did the treasure galleon San José sink?"
+  read:
+    - "https://en.wikipedia.org/wiki/Spanish_galleon_San_Jos%C3%A9"
+
+- problem: "Does adamant come from the Latin word for loving?"
+  read:
+    - "https://en.wikipedia.org/wiki/Adamant"
+
+- problem: "Multiple comparisons"
+  read:
+    - "https://en.wikipedia.org/wiki/Multiple_comparisons_problem"
+
+- problem: "Why old mountains still stand"
+  read:
+    - "https://en.wikipedia.org/wiki/Mountain_formation"
+
+- problem: "Adult form of Facetotecta"
+  read:
+    - "https://en.wikipedia.org/wiki/Facetotecta"
+
+- problem: "NC versus P"
+  read:
+    - "https://en.wikipedia.org/wiki/NC_(complexity)"
+
+- problem: "Hilbert's third problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_third_problem"
+
+- problem: "Does the Mauna Loa volcano spoil the record of carbon dioxide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mauna_Loa_Observatory"
+    - "https://en.wikipedia.org/wiki/Keeling_Curve"
+
+- problem: "Did two scribes copy the Great Isaiah Scroll?"
+  read:
+    - "https://en.wikipedia.org/wiki/Isaiah_Scroll"
+
+- problem: "Where did the Amaterasu particle, one of the most energetic ever seen, come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Amaterasu_particle"
+    - "https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray"
+
+- problem: "What drove the fire fountains of the Moon?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lunar_regolith"
+    - "https://en.wikipedia.org/wiki/Volcanism_on_the_Moon"
+
+- problem: "How intense and large can starspots be?"
+  read:
+    - "https://en.wikipedia.org/wiki/Starspot"
+
+- problem: "Is there a copy of the film “The Life of General Villa” (1914)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Life_of_General_Villa"
+
+- problem: "Is there a copy of the film “In Nacht und Eis” (1912)?"
+  read:
+    - "https://en.wikipedia.org/wiki/In_Nacht_und_Eis"
+
+- problem: "Is there a copy of the film “A Page of Madness” (1926)?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Page_of_Madness"
+
+- problem: "Is Mien (Sweden) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mien_(lake)"
+
+- problem: "Is Clearwater East (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Clearwater_Lakes"
+
+- problem: "Is Morokweng (South Africa) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Morokweng_impact_structure"
+
+- problem: "Is Clearwater West (Canada) an impact crater?"
+  read:
+    - "https://en.wikipedia.org/wiki/Clearwater_Lakes"
+
+- problem: "Erdős Problem 898"
+  read:
+    - "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Mordell_inequality"
+
+- problem: "Why did the power fail in northern and eastern India in July 2012?"
+  read:
+    - "https://en.wikipedia.org/wiki/2012_India_blackouts"
+
+- problem: "Did Seneca write the play Octavia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Octavia_(play)"
+
+- problem: "Did Howard Hughes tell his life to Clifford Irving?"
+  read:
+    - "https://en.wikipedia.org/wiki/Clifford_Irving"
+
+- problem: "Is the Maya Codex of Mexico real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Maya_Codex_of_Mexico"
+
+- problem: "Did Shakespeare write A Lover’s Complaint?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Lover's_Complaint"
+
+- problem: "Who may name elements 104 to 109?"
+  read:
+    - "https://en.wikipedia.org/wiki/Transfermium_Wars"
+
+- problem: "Did Candace Pert deserve a share of the prize for the opiate receptor?"
+  read:
+    - "https://en.wikipedia.org/wiki/Candace_Pert"
+
+- problem: "Who invented the balance spring of the watch?"
+  read:
+    - "https://en.wikipedia.org/wiki/Balance_spring"
+
+- problem: "What did Edgar Allan Poe die of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+
+- problem: "Did the Indo-Aryan languages begin in India?"
+  read:
+    - "https://en.wikipedia.org/wiki/Indigenous_Aryanism"
+
+- problem: "Who was Beethoven’s “Immortal Beloved”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Immortal_Beloved"
+
+- problem: "Did Nungesser and Coli reach America before they vanished in 1927?"
+  read:
+    - "https://en.wikipedia.org/wiki/L'Oiseau_Blanc"
+
+- problem: "Is there a copy of the film “The White Shadow” (1923)?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_White_Shadow_(film)"
+
+- problem: "Is there a copy of the film “Snow White” (1916)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Snow_White_(1916_film)"
+
+- problem: "Is there a copy of the film “Khraniteli” (1991)?"
+  read:
+    - "https://en.wikipedia.org/wiki/Khraniteli"
+
+- problem: "Did plague doctors wear beaked masks in the Middle Ages?"
+  read:
+    - "https://en.wikipedia.org/wiki/Plague_doctor_costume"
+    - "https://en.wikipedia.org/wiki/Plague_doctor"
+
+- problem: "Did a bug turn Gandhi into a warmonger in the first Civilization game?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nuclear_Gandhi"
+
+- problem: "Moral luck"
+  read:
+    - "https://en.wikipedia.org/wiki/Moral_luck"
+
+- problem: "Brightly colored bird eggs"
+  read:
+    - "https://en.wikipedia.org/wiki/Bird_egg"
+
+- problem: "When was Linear Elamite first written?"
+  read:
+    - "https://en.wikipedia.org/wiki/Linear_Elamite"
+
+- problem: "For how long did people live in the mammoth bone houses of Mezhyrich?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mezhyrich,_Cherkasy_Oblast"
+
+- problem: "How did the diamonds in ureilite meteorites form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ureilite"
+
+- problem: "What is the role of the weak magnetic field in Mercury’s evolution?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mercury's_magnetic_field"
+
+- problem: "How and when did the thin and thick disks of galaxies form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thick_disk"
+
+- problem: "Quarto: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Connect Four: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Free gomoku: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "Qubic: who wins with perfect play"
+  read:
+    - "https://en.wikipedia.org/wiki/Solved_game"
+
+- problem: "(m,k)-perfect numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Superperfect_number"
+
+- problem: "Refactorable Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Refactorable_number"
+
+- problem: "Infinitude of primorial primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Primorial_prime"
+    - "https://en.wikipedia.org/wiki/Euclid_number"
+
+- problem: "Should the Sultanganj Buddha go back to India?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sultanganj_Buddha"
+
+- problem: "Should the bronze “Victorious Youth” go back to Italy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Victorious_Youth"
+
+- problem: "Who wrote the first Hamlet, now lost?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ur-Hamlet"
+
+- problem: "Is part of the manuscript of Sir Thomas More in Shakespeare’s hand?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sir_Thomas_More_(play)"
+
+- problem: "Did Plato write the Seventh Letter?"
+  read:
+    - "https://en.wikipedia.org/wiki/Seventh_Letter"
+
+- problem: "Did Aristotle write On the Universe?"
+  read:
+    - "https://en.wikipedia.org/wiki/On_the_Universe"
+
+- problem: "Who discovered HIV?"
+  read:
+    - "https://en.wikipedia.org/wiki/History_of_HIV/AIDS"
+
+- problem: "Did Leibniz copy calculus from Newton?"
+  read:
+    - "https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy"
+
+- problem: "Did François de Loys find an ape in South America?"
+  read:
+    - "https://en.wikipedia.org/wiki/De_Loys's_ape"
+
+- problem: "Who committed the Villisca axe murders of 1912?"
+  read:
+    - "https://en.wikipedia.org/wiki/Villisca_axe_murders"
+
+- problem: "What happened to the diplomat Benjamin Bathurst?"
+  read:
+    - "https://en.wikipedia.org/wiki/Benjamin_Bathurst_(diplomat)"
+
+- problem: "Why did the Tay Bridge fall in 1879?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tay_Bridge_disaster"
+
+- problem: "Is there no Nobel Prize in mathematics because of a rival in love?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nobel_Prize_controversies"
+    - "https://en.wikipedia.org/wiki/G%C3%B6sta_Mittag-Leffler"
+
+- problem: "Does the word crap come from Thomas Crapper?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thomas_Crapper"
+
+- problem: "Did Vikings drink from the skulls of their enemies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Skull_cup"
+
+- problem: "Did Polish cavalry charge German tanks in 1939?"
+  read:
+    - "https://en.wikipedia.org/wiki/Charge_at_Krojanty"
+
+- problem: "Did Vikings wear helmets with horns?"
+  read:
+    - "https://en.wikipedia.org/wiki/Horned_helmet"
+
+- problem: "Gamma rays that should not reach us"
+  read:
+    - "https://en.wikipedia.org/wiki/Greisen%E2%80%93Zatsepin%E2%80%93Kuzmin_limit"
+    - "https://en.wikipedia.org/wiki/Extragalactic_background_light"
+
+- problem: "Why there is something rather than nothing"
+  read:
+    - "https://en.wikipedia.org/wiki/Why_is_there_anything_at_all%3F"
+
+- problem: "Fastest way to multiply two whole numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Multiplication_algorithm"
+
+- problem: "Loophole-free Bell test experiment"
+  read:
+    - "https://en.wikipedia.org/wiki/Bell_test"
+
+- problem: "Numerical solution for binary black hole"
+  read:
+    - "https://en.wikipedia.org/wiki/Numerical_relativity"
+    - "https://en.wikipedia.org/wiki/Binary_black_hole"
+
+- problem: "Did more Antarctic sea ice make up for the loss in the Arctic?"
+  read:
+    - "https://en.wikipedia.org/wiki/Antarctic_sea_ice"
+
+- problem: "Did drought bring down the Classic Maya?"
+  read:
+    - "https://en.wikipedia.org/wiki/Classic_Maya_collapse"
+
+- problem: "Do people share more fairly when they decide in a hurry?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dictator_game"
+
+- problem: "What makes the low hum of gravitational waves that pulsars reveal?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gravitational_wave_background"
+    - "https://en.wikipedia.org/wiki/Pulsar_timing_array"
+
+- problem: "How did planets end up with a year shorter than a day?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ultra-short_period_planet"
+
+- problem: "Why did the power fail in New York City in 1977?"
+  read:
+    - "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977"
+
+- problem: "Should the Euphronios Krater go back to Italy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Euphronios_Krater"
+
+- problem: "Did Xenophon write the Constitution of the Athenians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Pseudo-Xenophon)"
+
+- problem: "Are the Dead Sea Scroll fragments of the Museum of the Bible real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Museum_of_the_Bible"
+
+- problem: "Are the clay tablets of Glozel ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Glozel_artifacts"
+
+- problem: "Did the Orgueil meteorite carry a seed from space?"
+  read:
+    - "https://en.wikipedia.org/wiki/Orgueil_(meteorite)"
+
+- problem: "Did the Romanians always live north of the Danube?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Romanians"
+
+- problem: "Do Ashkenazi Jews descend from the Khazars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Khazar_hypothesis_of_Ashkenazi_ancestry"
+
+- problem: "Who was the Teacher of Righteousness of the Dead Sea Scrolls?"
+  read:
+    - "https://en.wikipedia.org/wiki/Teacher_of_Righteousness"
+
+- problem: "Less-fortunate numbers and Carpenter's conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Fortunate_number"
+
+- problem: "Were the pyramids of Egypt built by slaves?"
+  read:
+    - "https://en.wikipedia.org/wiki/Construction_of_the_Egyptian_pyramids"
+
+- problem: "New forms of nitrogen"
+  read:
+    - "https://en.wikipedia.org/wiki/Solid_nitrogen"
+
+- problem: "Topological qubits"
+  read:
+    - "https://en.wikipedia.org/wiki/Topological_quantum_computer"
+
+- problem: "Stretched orbits beyond Neptune"
+  read:
+    - "https://en.wikipedia.org/wiki/Extreme_trans-Neptunian_object"
+    - "https://en.wikipedia.org/wiki/Planet_Nine"
+
+- problem: "Chandler wobble"
+  read:
+    - "https://en.wikipedia.org/wiki/Chandler_wobble"
+
+- problem: "What are molecular knots really used for in nature?"
+  read:
+    - "https://en.wikipedia.org/wiki/Molecular_knot"
+
+- problem: "Did the Milky Way’s last great collision create its central bar?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gaia_Sausage"
+
+- problem: "Pierpont primes"
+  read:
+    - "https://en.wikipedia.org/wiki/Pierpont_prime"
+
+- problem: "Alaoglu–Erdős Conjectures on Colossally Abundant Numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Colossally_abundant_number"
+
+- problem: "Did Seneca write Hercules on Oeta?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hercules_Oetaeus"
+
+- problem: "Did the Zeno brothers of Venice reach America before Columbus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Zeno_map"
+
+- problem: "Did Patrick Matthew publish natural selection before Darwin?"
+  read:
+    - "https://en.wikipedia.org/wiki/Patrick_Matthew"
+
+- problem: "Did Galileo drop balls from the Leaning Tower of Pisa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Galileo's_Leaning_Tower_of_Pisa_experiment"
+
+- problem: "Do Hutu and Tutsi have different origins?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origins_of_Hutu,_Tutsi_and_Twa"
+
+- problem: "Where does the name of the Croats come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_hypotheses_of_the_Croats"
+
+- problem: "Did the Armenians come from the Balkans?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Armenians"
+
+- problem: "Did Tchaikovsky die of cholera?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Pyotr_Ilyich_Tchaikovsky"
+
+- problem: "What did Mozart die of?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Wolfgang_Amadeus_Mozart"
+
+- problem: "Did Shah Jahan cut off the hands of the builders of the Taj Mahal?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origins_and_architecture_of_the_Taj_Mahal"
+    - "https://en.wikipedia.org/wiki/Taj_Mahal"
+
+- problem: "Does the Chinese word for crisis mean danger and opportunity?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chinese_word_for_crisis"
+
+- problem: "Did Betsy Ross make the first flag of the United States?"
+  read:
+    - "https://en.wikipedia.org/wiki/Betsy_Ross_flag"
+    - "https://en.wikipedia.org/wiki/Betsy_Ross"
+
+- problem: "Did the Romans sow salt over the ruins of Carthage?"
+  read:
+    - "https://en.wikipedia.org/wiki/Salting_the_earth"
+
+- problem: "Skyquakes"
+  read:
+    - "https://en.wikipedia.org/wiki/Skyquake"
+
+- problem: "Affordable carbon capture from air"
+  read:
+    - "https://en.wikipedia.org/wiki/Direct_air_capture"
+
+- problem: "Equity premium puzzle"
+  read:
+    - "https://en.wikipedia.org/wiki/Equity_premium_puzzle"
+
+- problem: "Principle of individuation"
+  read:
+    - "https://en.wikipedia.org/wiki/Principle_of_individuation"
+
+- problem: "Hilbert's sixth problem: axioms of probability"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_sixth_problem"
+
+- problem: "Did the world warm just as fast before 1940 as since 1970?"
+  read:
+    - "https://en.wikipedia.org/wiki/Global_surface_temperature"
+
+- problem: "How good are the homing abilities of the domesticated cat?"
+  read:
+    - "https://en.wikipedia.org/wiki/Homing_(biology)"
+    - "https://en.wikipedia.org/wiki/Cat"
+
+- problem: "Are marine birds displaced from wind farms?"
+  read:
+    - "https://en.wikipedia.org/wiki/Environmental_impact_of_wind_power"
+
+- problem: "How exactly do sulfates destroy concrete?"
+  read:
+    - "https://en.wikipedia.org/wiki/Concrete_degradation"
+
+- problem: "Where did the first ripples in the density of the universe come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_fluctuations"
+    - "https://en.wikipedia.org/wiki/Cosmic_inflation"
+
+- problem: "Do superflares of other stars have the same cause as solar flares?"
+  read:
+    - "https://en.wikipedia.org/wiki/Superflare"
+    - "https://en.wikipedia.org/wiki/Solar_flare"
+
+- problem: "Why is dark matter spread so evenly in the centers of some dwarf galaxies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cuspy_halo_problem"
+
+- problem: "How did the quantum ripples of the early universe turn into ordinary ones?"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_fluctuations"
+
+- problem: "Why did the power fail in the northeast of the US and in Ontario in 1965?"
+  read:
+    - "https://en.wikipedia.org/wiki/Northeast_blackout_of_1965"
+
+- problem: "Why did the power fail in Texas in the winter of 2021?"
+  read:
+    - "https://en.wikipedia.org/wiki/2021_Texas_power_crisis"
+
+- problem: "Should the statue Hoa Hakananai’a go back to Easter Island?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hoa_Hakananai'a"
+
+- problem: "Did one prophet write the whole Book of Isaiah?"
+  read:
+    - "https://en.wikipedia.org/wiki/Deutero-Isaiah"
+
+- problem: "Did Aristotle write the Magna Moralia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Magna_Moralia"
+
+- problem: "Did Shakespeare write A Yorkshire Tragedy?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Yorkshire_Tragedy"
+
+- problem: "Did Aristotle write the Physiognomonics?"
+  read:
+    - "https://en.wikipedia.org/wiki/Physiognomonics"
+
+- problem: "Is the Ram Khamhaeng Inscription of Thailand of the 13th century?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ram_Khamhaeng_Inscription"
+
+- problem: "Did Benjamin Franklin fly a kite in a storm?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kite_experiment"
+
+- problem: "Where do the Basques come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Basques"
+
+- problem: "Did Vincent van Gogh shoot himself?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Vincent_van_Gogh"
+
+- problem: "Did the Etruscans come from Asia Minor?"
+  read:
+    - "https://en.wikipedia.org/wiki/Etruscan_origins"
+
+- problem: "How did the Azerbaijanis come to speak a Turkic language?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Azerbaijanis"
+
+- problem: "Transformation problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Transformation_problem"
+
+- problem: "Problem of the criterion"
+  read:
+    - "https://en.wikipedia.org/wiki/Problem_of_the_criterion"
+
+- problem: "Was 1934 the hottest year on record worldwide?"
+  read:
+    - "https://en.wikipedia.org/wiki/Instrumental_temperature_record"
+
+- problem: "Why does floral deception evolve?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mimicry_in_plants"
+    - "https://en.wikipedia.org/wiki/Pseudocopulation"
+
+- problem: "Do Uranus and Neptune hold superionic ice in their mantles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Superionic_water"
+    - "https://en.wikipedia.org/wiki/Uranus"
+
+- problem: "How do solar flares fling out bursts of particles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solar_energetic_particles"
+
+- problem: "Why did the power fail in Brazil and Paraguay in 2009?"
+  read:
+    - "https://en.wikipedia.org/wiki/2009_Brazil_and_Paraguay_blackout"
+
+- problem: "Should “El Negro” of Banyoles go back to Africa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Negro_of_Banyoles"
+
+- problem: "Did Anacreon write the Anacreontea?"
+  read:
+    - "https://en.wikipedia.org/wiki/Anacreontea"
+
+- problem: "Do the Albanians descend from the Illyrians?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Albanians"
+
+- problem: "What happened to the airliner Star Dust?"
+  read:
+    - "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident"
+
+- problem: "Why did the plane of General Sikorski crash in 1943?"
+  read:
+    - "https://en.wikipedia.org/wiki/1943_Gibraltar_Liberator_AL523_crash"
+
+- problem: "Is “May you live in interesting times” a Chinese curse?"
+  read:
+    - "https://en.wikipedia.org/wiki/May_you_live_in_interesting_times"
+
+- problem: "Did women burn their bras at the Miss America contest?"
+  read:
+    - "https://en.wikipedia.org/wiki/Miss_America_protest"
+
+- problem: "Does the Spanish “th” sound come from a king with a lisp?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phonological_history_of_Spanish_coronal_fricatives"
+
+- problem: "Were blue laws written on blue paper?"
+  read:
+    - "https://en.wikipedia.org/wiki/Blue_law"
+
+- problem: "Material implication"
+  read:
+    - "https://en.wikipedia.org/wiki/Paradoxes_of_material_implication"
+    - "https://en.wikipedia.org/wiki/Material_conditional"
+
+- problem: "Long-duration gamma-ray bursts"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_burst_progenitors"
+
+- problem: "Contracting Earth"
+  read:
+    - "https://en.wikipedia.org/wiki/Geophysical_global_cooling"
+
+- problem: "Where was the Danish royal ship Gribshunden built?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gribshunden"
+
+- problem: "Which language is written in the Kushan script?"
+  read:
+    - "https://en.wikipedia.org/wiki/Kushan_script"
+
+- problem: "Is morality a natural kind that science can describe?"
+  read:
+    - "https://en.wikipedia.org/wiki/Science_of_morality"
+
+- problem: "What are the fundamental limits of computing with chemical reactions?"
+  read:
+    - "https://en.wikipedia.org/wiki/Chemical_computer"
+
+- problem: "What keeps some planets so puffed up?"
+  read:
+    - "https://en.wikipedia.org/wiki/Puffy_planet"
+
+- problem: "How do gamma-ray bursts launch their jets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Gamma-ray_burst_progenitors"
+
+- problem: "Can we tell whether dark matter collides with itself, or whether exploding stars only make it look so?"
+  read:
+    - "https://en.wikipedia.org/wiki/Self-interacting_dark_matter"
+
+- problem: "How did the amount of lithium in the Milky Way change over time?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cosmological_lithium_problem"
+
+- problem: "Should the feather headdress of Moctezuma go back to Mexico?"
+  read:
+    - "https://en.wikipedia.org/wiki/Moctezuma's_headdress"
+
+- problem: "Did Shakespeare help to write Arden of Faversham?"
+  read:
+    - "https://en.wikipedia.org/wiki/Arden_of_Faversham"
+
+- problem: "Is the Bat Creek Stone an old Hebrew inscription in America?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bat_Creek_Stone"
+
+- problem: "Did Aristotle write the Problems?"
+  read:
+    - "https://en.wikipedia.org/wiki/Problems_(Aristotle)"
+
+- problem: "Is the Artemidorus Papyrus ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Artemidorus_Papyrus"
+
+- problem: "Did Shakespeare write Thomas Lord Cromwell?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thomas_Lord_Cromwell"
+
+- problem: "Did Moses write the first five books of the Bible?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mosaic_authorship"
+
+- problem: "Who invented radio?"
+  read:
+    - "https://en.wikipedia.org/wiki/Invention_of_radio"
+
+- problem: "Did John Heslop-Harrison find rare plants growing wild on the island of Rum?"
+  read:
+    - "https://en.wikipedia.org/wiki/John_William_Heslop-Harrison"
+
+- problem: "Who discovered the dwarf planet Haumea?"
+  read:
+    - "https://en.wikipedia.org/wiki/Controversy_over_the_discovery_of_Haumea"
+
+- problem: "Were the Huns the Xiongnu of Mongolia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Huns"
+
+- problem: "What happened to the airliner Star Tiger?"
+  read:
+    - "https://en.wikipedia.org/wiki/BSAA_Star_Tiger_disappearance"
+
+- problem: "What happened to the lost army of Cambyses?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lost_Army_of_Cambyses"
+
+- problem: "Was Napoleon poisoned with arsenic?"
+  read:
+    - "https://en.wikipedia.org/wiki/Death_of_Napoleon"
+
+- problem: "Was the Tichborne claimant the lost heir Roger Tichborne?"
+  read:
+    - "https://en.wikipedia.org/wiki/Tichborne_case"
+
+- problem: "Did Ice Age Europeans settle America first?"
+  read:
+    - "https://en.wikipedia.org/wiki/Solutrean_hypothesis"
+
+- problem: "Was the Beatles’ concert at Shea Stadium the first rock concert in a stadium?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Beatles'_1965_US_tour"
+    - "https://en.wikipedia.org/wiki/Shea_Stadium"
+
+- problem: "Is swag an acronym?"
+  read:
+    - "https://en.wikipedia.org/wiki/Swag"
+
+- problem: "Feldstein–Horioka puzzle"
+  read:
+    - "https://en.wikipedia.org/wiki/Feldstein%E2%80%93Horioka_puzzle"
+
+- problem: "Equity home bias"
+  read:
+    - "https://en.wikipedia.org/wiki/Equity_home_bias_puzzle"
+
+- problem: "Paleodictyon"
+  read:
+    - "https://en.wikipedia.org/wiki/Paleodictyon"
+
+- problem: "Fastest way to multiply matrices"
+  read:
+    - "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+    - "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication"
+
+- problem: "Hilbert's fourteenth problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_fourteenth_problem"
+
+- problem: "Hilbert's twenty-first problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_twenty-first_problem"
+
+- problem: "Hilbert's fifteenth problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_fifteenth_problem"
+
+- problem: "Hilbert's eleventh problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_eleventh_problem"
+
+- problem: "Did the CLOUD experiment at CERN show that cosmic rays cause global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/CLOUD_experiment"
+
+- problem: "Do people of all cultures hear the same emotions in music?"
+  read:
+    - "https://en.wikipedia.org/wiki/Music_and_emotion"
+
+- problem: "Does sad music imitate the voice, or does the voice imitate music?"
+  read:
+    - "https://en.wikipedia.org/wiki/Music_and_emotion"
+
+- problem: "Context: how do dog tail movements differ in social versus non-social contexts?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dog_communication"
+
+- problem: "How do moving images make people sick who are sitting still?"
+  read:
+    - "https://en.wikipedia.org/wiki/Virtual_reality_sickness"
+
+- problem: "How do radio galaxies get X-shaped wings?"
+  read:
+    - "https://en.wikipedia.org/wiki/X-shaped_radio_galaxy"
+
+- problem: "Why did the power fail in Venezuela in 2019?"
+  read:
+    - "https://en.wikipedia.org/wiki/2019_Venezuelan_blackouts"
+
+- problem: "Why did the power fail in Italy in 2003?"
+  read:
+    - "https://en.wikipedia.org/wiki/2003_Italy_blackout"
+
+- problem: "Why did the power fail in many countries of Europe in 2006?"
+  read:
+    - "https://en.wikipedia.org/wiki/2006_European_blackout"
+
+- problem: "Did Shakespeare write Sir John Oldcastle?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sir_John_Oldcastle"
+
+- problem: "Did Shakespeare write The London Prodigal?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_London_Prodigal"
+
+- problem: "Did Cicero write the Consolatio printed in 1583?"
+  read:
+    - "https://en.wikipedia.org/wiki/Consolatio"
+
+- problem: "Who wrote The London Prodigal?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_London_Prodigal"
+
+- problem: "Is the Jehoash Inscription ancient?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jehoash_Inscription"
+
+- problem: "Did Poincaré find special relativity before Einstein?"
+  read:
+    - "https://en.wikipedia.org/wiki/Relativity_priority_dispute"
+
+- problem: "Did Eddington bend his eclipse data of 1919 to fit Einstein?"
+  read:
+    - "https://en.wikipedia.org/wiki/Eddington_experiment"
+
+- problem: "Who sent the man who killed Leon Trotsky?"
+  read:
+    - "https://en.wikipedia.org/wiki/Assassination_of_Leon_Trotsky"
+
+- problem: "Where is the wreck of the Bonhomme Richard?"
+  read:
+    - "https://en.wikipedia.org/wiki/USS_Bonhomme_Richard_(1765)"
+
+- problem: "Were the first Rus Vikings?"
+  read:
+    - "https://en.wikipedia.org/wiki/Anti-Normanism"
+
+- problem: "Do the Kurds descend from the Medes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Kurds"
+
+- problem: "Did the young George Washington admit to cutting down a cherry tree?"
+  read:
+    - "https://en.wikipedia.org/wiki/Parson_Weems"
+    - "https://en.wikipedia.org/wiki/George_Washington"
+
+- problem: "Was the Declaration of Independence signed on July 4, 1776?"
+  read:
+    - "https://en.wikipedia.org/wiki/Signing_of_the_United_States_Declaration_of_Independence"
+
+- problem: "Were castle stairs built clockwise to hinder attackers?"
+  read:
+    - "https://en.wikipedia.org/wiki/Spiral_stairs"
+
+- problem: "Does posh stand for “port out, starboard home”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Port_Out,_Starboard_Home"
+
+- problem: "Is bombast named after Paracelsus, whose family name was Bombast?"
+  read:
+    - "https://en.wikipedia.org/wiki/Paracelsus"
+
+- problem: "Blood cells that collect vanadium"
+  read:
+    - "https://en.wikipedia.org/wiki/Vanabins"
+    - "https://en.wikipedia.org/wiki/Tunicate"
+
+- problem: "Moral knowledge"
+  read:
+    - "https://en.wikipedia.org/wiki/Moral_epistemology"
+
+- problem: "Light elements in the Earth’s core"
+  read:
+    - "https://en.wikipedia.org/wiki/Outer_core"
+    - "https://en.wikipedia.org/wiki/Earth's_inner_core"
+
+- problem: "Origin of cosmic magnetic fields"
+  read:
+    - "https://en.wikipedia.org/wiki/Primordial_magnetic_field"
+
+- problem: "Storm tracks"
+  read:
+    - "https://en.wikipedia.org/wiki/Storm_track"
+
+- problem: "L versus P"
+  read:
+    - "https://en.wikipedia.org/wiki/Log-space_reduction"
+    - "https://en.wikipedia.org/wiki/L_(complexity)"
+
+- problem: "Edit distance in strongly subquadratic time"
+  read:
+    - "https://en.wikipedia.org/wiki/Edit_distance"
+
+- problem: "Hilbert's nineteenth problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_nineteenth_problem"
+
+- problem: "Hilbert's eighteenth problem: space groups"
+  read:
+    - "https://en.wikipedia.org/wiki/Hilbert's_eighteenth_problem"
+
+- problem: "Horror vacui"
+  read:
+    - "https://en.wikipedia.org/wiki/Horror_vacui_(physics)"
+
+- problem: "Is the changing use of land the main cause of climate change?"
+  read:
+    - "https://en.wikipedia.org/wiki/Attribution_of_recent_climate_change"
+
+- problem: "Is ozone the main cause of global warming?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ozone_depletion_and_climate_change"
+
+- problem: "Can only humans hear a beat in music?"
+  read:
+    - "https://en.wikipedia.org/wiki/Beat_deafness"
+    - "https://en.wikipedia.org/wiki/Rhythm"
+
+- problem: "Are smell and taste two senses or one?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flavor"
+    - "https://en.wikipedia.org/wiki/Olfaction"
+
+- problem: "Who wrote the Songs of the Sabbath Sacrifice?"
+  read:
+    - "https://en.wikipedia.org/wiki/Songs_of_the_Sabbath_Sacrifice"
+
+- problem: "What is the relative importance of the various drivers of pollinator decline?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pollinator_decline"
+
+- problem: "Why did ancient glassmakers put bone ash in yellow glass?"
+  read:
+    - "https://en.wikipedia.org/wiki/Lead-tin-yellow"
+    - "https://en.wikipedia.org/wiki/Ancient_glass_trade"
+
+- problem: "Do students learn better in a virtual world than in a classroom?"
+  read:
+    - "https://en.wikipedia.org/wiki/Virtual_reality_applications#Education_and_training"
+
+- problem: "Which forms first in a spiral galaxy, the bulge or the disk?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bulge_(astronomy)"
+
+- problem: "Where did the oldest carbon-rich stars get their heavy elements?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbon-enhanced_metal-poor_star"
+    - "https://en.wikipedia.org/wiki/Carbon_star"
+
+- problem: "How do shock waves in space speed up particles?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fermi_acceleration"
+    - "https://en.wikipedia.org/wiki/Shock_wave"
+
+- problem: "What becomes of the little red dots?"
+  read:
+    - "https://en.wikipedia.org/wiki/Little_red_dot_(astronomical_object)"
+
+- problem: "Why does the X-ray light of black holes flicker in a rhythm?"
+  read:
+    - "https://en.wikipedia.org/wiki/Quasi-periodic_oscillation_(astronomy)"
+
+- problem: "Why are there so few carbonate rocks from early Mars?"
+  read:
+    - "https://en.wikipedia.org/wiki/Carbonates_on_Mars"
+
+- problem: "Can twin stars, equal in mass and different in size, really form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Twin_star"
+
+- problem: "Why did the power fail in Chile in 2025?"
+  read:
+    - "https://en.wikipedia.org/wiki/2025_Chile_blackout"
+
+- problem: "Why did the power fail in southern Brazil in 1999?"
+  read:
+    - "https://en.wikipedia.org/wiki/1999_Southern_Brazil_blackout"
+
+- problem: "Why did the power fail in Argentina, Uruguay and Paraguay in 2019?"
+  read:
+    - "https://en.wikipedia.org/wiki/2019_Argentina,_Paraguay_and_Uruguay_blackout"
+
+- problem: "Did Demosthenes write the speech Against Neaera?"
+  read:
+    - "https://en.wikipedia.org/wiki/Against_Neaera"
+
+- problem: "Who wrote the play Edmund Ironside?"
+  read:
+    - "https://en.wikipedia.org/wiki/Edmund_Ironside_(play)"
+
+- problem: "Did Shakespeare write the poem “Shall I Die”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shakespeare_apocrypha"
+
+- problem: "Was the Shapira Scroll a forgery?"
+  read:
+    - "https://en.wikipedia.org/wiki/Shapira_Scroll"
+
+- problem: "Does Double Falsehood contain Shakespeare’s lost play Cardenio?"
+  read:
+    - "https://en.wikipedia.org/wiki/Double_Falsehood"
+
+- problem: "Who invented the integrated circuit?"
+  read:
+    - "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit"
+
+- problem: "Did Darwin take the idea of natural selection from Wallace?"
+  read:
+    - "https://en.wikipedia.org/wiki/Publication_of_Darwin's_theory"
+
+- problem: "Did Argentina have nuclear fusion in 1951?"
+  read:
+    - "https://en.wikipedia.org/wiki/Huemul_Project"
+
+- problem: "Where do the Pashtuns come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Theories_of_Pashtun_origin"
+
+- problem: "Did invaders from Mesopotamia found ancient Egypt?"
+  read:
+    - "https://en.wikipedia.org/wiki/Dynastic_race_theory"
+
+- problem: "Where did the Serbs live before they came to the Balkans?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_hypotheses_of_the_Serbs"
+
+- problem: "Did Shakespeare write A Funeral Elegy?"
+  read:
+    - "https://en.wikipedia.org/wiki/A_Funeral_Elegy"
+
+- problem: "Are the letters of early popes in the Pseudo-Isidore collection real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pseudo-Isidorian_Decretals"
+
+- problem: "Did any child of the last tsar escape the shooting of 1918?"
+  read:
+    - "https://en.wikipedia.org/wiki/Execution_of_the_Romanov_family"
+
+- problem: "Why did the plane of Dag Hammarskjöld crash in 1961?"
+  read:
+    - "https://en.wikipedia.org/wiki/1961_Ndola_Transair_Sweden_DC-6_crash"
+
+- problem: "Did an apple fall on Newton’s head?"
+  read:
+    - "https://en.wikipedia.org/wiki/Isaac_Newton's_apple_tree"
+
+- problem: "Persistence paradox"
+  read:
+    - "https://en.wikipedia.org/wiki/Persistence_of_a_number"
+
+- problem: "Behrens–Fisher problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Behrens%E2%80%93Fisher_problem"
+
+- problem: "Solving parity games in polynomial time"
+  read:
+    - "https://en.wikipedia.org/wiki/Parity_game"
+
+- problem: "Aanderaa–Karp–Rosenberg conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Aanderaa%E2%80%93Karp%E2%80%93Rosenberg_conjecture"
+
+- problem: "Finding a simple closed quasigeodesic on a convex polyhedron"
+  read:
+    - "https://en.wikipedia.org/wiki/Theorem_of_the_three_geodesics"
+
+- problem: "Painlevé conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Painlev%C3%A9_conjecture"
+
+- problem: "Faster-than-light neutrino anomaly"
+  read:
+    - "https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly"
+
+- problem: "How did people come to punish others even when it does not pay?"
+  read:
+    - "https://en.wikipedia.org/wiki/Third-party_punishment"
+
+- problem: "When and how did the dense star clusters at the centers of galaxies form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nuclear_star_cluster"
+
+- problem: "What kept the Moon’s volcanoes going for so long?"
+  read:
+    - "https://en.wikipedia.org/wiki/Volcanism_on_the_Moon"
+
+- problem: "Why did the power fail on Java in 2019?"
+  read:
+    - "https://en.wikipedia.org/wiki/2019_Java_blackout"
+
+- problem: "Why did the power fail in Moscow in 2005?"
+  read:
+    - "https://en.wikipedia.org/wiki/2005_Moscow_power_blackouts"
+
+- problem: "Why did the power fail in Taiwan in 2017?"
+  read:
+    - "https://en.wikipedia.org/wiki/2017_Taiwan_blackout"
+
+- problem: "Who wrote the play Locrine?"
+  read:
+    - "https://en.wikipedia.org/wiki/Locrine"
+
+- problem: "Who wrote the play Thomas of Woodstock?"
+  read:
+    - "https://en.wikipedia.org/wiki/Thomas_of_Woodstock_(play)"
+
+- problem: "Did Shakespeare write The Second Maiden’s Tragedy?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Second_Maiden's_Tragedy"
+
+- problem: "Did Shakespeare write The Puritan?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Puritan"
+
+- problem: "Did Charles Redheffer build a machine that runs forever?"
+  read:
+    - "https://en.wikipedia.org/wiki/Charles_Redheffer"
+
+- problem: "Did a falling apple lead Newton to gravity?"
+  read:
+    - "https://en.wikipedia.org/wiki/Isaac_Newton's_apple_tree"
+
+- problem: "Did Jan Hendrik Schön build transistors from single molecules?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sch%C3%B6n_scandal"
+
+- problem: "Was the man without a memory of Collegno Professor Canella?"
+  read:
+    - "https://en.wikipedia.org/wiki/Bruneri-Canella_case"
+
+- problem: "Who was S. W. Erdnase, who wrote on cheating at cards?"
+  read:
+    - "https://en.wikipedia.org/wiki/S._W._Erdnase"
+
+- problem: "Do Native Americans descend from the lost tribes of Israel?"
+  read:
+    - "https://en.wikipedia.org/wiki/Jewish_Indian_theory"
+
+- problem: "Wick's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Wick's_theorem"
+
+- problem: "Mermin–Wagner theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Mermin%E2%80%93Wagner_theorem"
+
+- problem: "Minimax theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Minimax_theorem"
+
+- problem: "Kolmogorov–Arnold–Moser theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem"
+
+- problem: "Darboux's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Darboux's_theorem"
+
+- problem: "Glivenko–Cantelli theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Glivenko%E2%80%93Cantelli_theorem"
+
+- problem: "Intersecting secants theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Intersecting_secants_theorem"
+
+- problem: "Poncelet–Steiner theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Poncelet%E2%80%93Steiner_theorem"
+
+- problem: "Hardy–Ramanujan theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hardy%E2%80%93Ramanujan_theorem"
+
+- problem: "Kruskal's tree theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kruskal's_tree_theorem"
+
+- problem: "Theorem on friends and strangers"
+  read:
+    - "https://en.wikipedia.org/wiki/Theorem_on_friends_and_strangers"
+
+- problem: "Fourier inversion theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Fourier_inversion_theorem"
+
+- problem: "Kleene's recursion theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kleene's_recursion_theorem"
+
+- problem: "Lebesgue differentiation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Lebesgue_differentiation_theorem"
+
+- problem: "Conway circle theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Conway_circle_theorem"
+
+- problem: "Kelvin's circulation theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kelvin's_circulation_theorem"
+
+- problem: "Kawasaki's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Kawasaki's_theorem"
+
+- problem: "Löb's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/L%C3%B6b's_theorem"
+
+- problem: "Hasse–Minkowski theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hasse%E2%80%93Minkowski_theorem"
+
+- problem: "Schauder fixed-point theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Schauder_fixed-point_theorem"
+
+- problem: "Optional stopping theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Optional_stopping_theorem"
+
+- problem: "Church–Rosser theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem"
+
+- problem: "Brunn–Minkowski theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Brunn%E2%80%93Minkowski_theorem"
+
+- problem: "Euler's theorem (differential geometry)"
+  read:
+    - "https://en.wikipedia.org/wiki/Euler's_theorem_(differential_geometry)"
+
+- problem: "De Finetti's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/De_Finetti's_theorem"
+
+- problem: "Ugly duckling theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Ugly_duckling_theorem"
+
+- problem: "Fáry's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/F%C3%A1ry's_theorem"
+
+- problem: "Hales–Jewett theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Hales%E2%80%93Jewett_theorem"
+
+- problem: "Feuerbach's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Feuerbach's_theorem"
+
+- problem: "Herbrand's theorem"
+  read:
+    - "https://en.wikipedia.org/wiki/Herbrand's_theorem"
+
+- problem: "Did people ever say “ye” for “the” in English?"
+  read:
+    - "https://en.wikipedia.org/wiki/Ye_olde"
+    - "https://en.wikipedia.org/wiki/Thorn_(letter)"
+
+- problem: "Is military brat an acronym?"
+  read:
+    - "https://en.wikipedia.org/wiki/Military_brat"
+
+- problem: "Did George Washington have wooden teeth?"
+  read:
+    - "https://en.wikipedia.org/wiki/George_Washington's_teeth"
+
+- problem: "Number of questions needed for envy-free cake-cutting"
+  read:
+    - "https://en.wikipedia.org/wiki/Envy-free_cake-cutting"
+
+- problem: "Graph canonization versus graph isomorphism"
+  read:
+    - "https://en.wikipedia.org/wiki/Graph_canonization"
+
+- problem: "How did asteroid pairs form?"
+  read:
+    - "https://en.wikipedia.org/wiki/Asteroid_pair"
+
+- problem: "Do planets grow from pebbles or from larger bodies?"
+  read:
+    - "https://en.wikipedia.org/wiki/Pebble_accretion"
+
+- problem: "Did Shakespeare write Mucedorus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Mucedorus"
+
+- problem: "Did Shakespeare write The Merry Devil of Edmonton?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Merry_Devil_of_Edmonton"
+
+- problem: "Did the Sisson Documents prove that Lenin was a German agent?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sisson_Documents"
+
+- problem: "Who wrote the play Fair Em?"
+  read:
+    - "https://en.wikipedia.org/wiki/Fair_Em"
+
+- problem: "Did Shakespeare help to write The Birth of Merlin?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_Birth_of_Merlin"
+
+- problem: "Do cellists get “cello scrotum”?"
+  read:
+    - "https://en.wikipedia.org/wiki/Cello_scrotum"
+
+- problem: "Did the Goths come from Scandinavia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_stories_of_the_Goths"
+
+- problem: "Who was Agent 355, the woman in George Washington’s spy ring?"
+  read:
+    - "https://en.wikipedia.org/wiki/Agent_355"
+
+- problem: "Is till short for until?"
+  read:
+    - "https://en.wikipedia.org/wiki/Until"
+
+- problem: "Was Kool-Aid the drink of the Jonestown massacre?"
+  read:
+    - "https://en.wikipedia.org/wiki/Flavor_Aid"
+    - "https://en.wikipedia.org/wiki/Jonestown"
+
+- problem: "Did the Norse call Iceland by that name to keep settlers away?"
+  read:
+    - "https://en.wikipedia.org/wiki/Names_of_Iceland"
+
+- problem: "Pairs of free-floating planets"
+  read:
+    - "https://en.wikipedia.org/wiki/Jupiter-mass_binary_object"
+
+- problem: "Dynamic optimality conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Optimal_binary_search_tree"
+
+- problem: "Ten Martini problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Almost_Mathieu_operator"
+
+- problem: "Virtually Haken conjecture"
+  read:
+    - "https://en.wikipedia.org/wiki/Virtually_Haken_conjecture"
+
+- problem: "Did tuberculosis kill William Braine of the Franklin expedition?"
+  read:
+    - "https://en.wikipedia.org/wiki/William_Braine"
+    - "https://en.wikipedia.org/wiki/Franklin's_lost_expedition"
+
+- problem: "Did music begin as a learned habit that evolution later made inborn?"
+  read:
+    - "https://en.wikipedia.org/wiki/Evolutionary_musicology"
+
+- problem: "Do people everywhere like the same colors?"
+  read:
+    - "https://en.wikipedia.org/wiki/Color_preferences"
+
+- problem: "Can neon be oxidized at all, at any pressure?"
+  read:
+    - "https://en.wikipedia.org/wiki/Neon_compounds"
+
+- problem: "How can He form a stable compound without forming chemical bonds?"
+  read:
+    - "https://en.wikipedia.org/wiki/Helium_compounds"
+
+- problem: "Why do clusters of a few metal atoms glow?"
+  read:
+    - "https://en.wikipedia.org/wiki/Nanocluster"
+
+- problem: "Why are planets about 1.8 times the size of Earth so rare?"
+  read:
+    - "https://en.wikipedia.org/wiki/Small_planet_radius_gap"
+
+- problem: "Who wrote the Epistle to the Hebrews?"
+  read:
+    - "https://en.wikipedia.org/wiki/Authorship_of_the_Epistle_to_the_Hebrews"
+
+- problem: "Did Paul write the Epistle to the Hebrews?"
+  read:
+    - "https://en.wikipedia.org/wiki/Authorship_of_the_Epistle_to_the_Hebrews"
+
+- problem: "Is the Shroud of Turin as old as Jesus?"
+  read:
+    - "https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin"
+
+- problem: "Did Mary, Queen of Scots, write the Casket Letters?"
+  read:
+    - "https://en.wikipedia.org/wiki/Casket_letters"
+
+- problem: "Did the Wright brothers fly first?"
+  read:
+    - "https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight"
+
+- problem: "Did Alexander Graham Bell steal the telephone from Elisha Gray?"
+  read:
+    - "https://en.wikipedia.org/wiki/Elisha_Gray_and_Alexander_Bell_telephone_controversy"
+
+- problem: "Who was the rival poet of Shakespeare’s sonnets?"
+  read:
+    - "https://en.wikipedia.org/wiki/Rival_Poet"
+
+- problem: "Did the Olmecs come from Africa?"
+  read:
+    - "https://en.wikipedia.org/wiki/Olmec_alternative_origin_speculations"
+
+- problem: "Where do the Mapuche come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Mapuche"
+
+- problem: "What happened to the airliner Southern Cloud?"
+  read:
+    - "https://en.wikipedia.org/wiki/1931_Avro_Ten_Southern_Cloud_disappearance"
+
+- problem: "Did King Canute think that he could stop the tide?"
+  read:
+    - "https://en.wikipedia.org/wiki/King_Cnut_and_the_tide"
+
+- problem: "Did Abner Doubleday invent baseball?"
+  read:
+    - "https://en.wikipedia.org/wiki/Doubleday_myth"
+    - "https://en.wikipedia.org/wiki/Origins_of_baseball"
+
+- problem: "Does “brass monkey weather” come from cannonballs on ships?"
+  read:
+    - "https://en.wikipedia.org/wiki/Brass_monkey_(colloquialism)"
+
+- problem: "Compressing related data in separate places"
+  read:
+    - "https://en.wikipedia.org/wiki/Distributed_source_coding"
+
+- problem: "Backus–Kehoe–Kydland puzzle"
+  read:
+    - "https://en.wikipedia.org/wiki/Backus%E2%80%93Kehoe%E2%80%93Kydland_puzzle"
+
+- problem: "Home bias in trade"
+  read:
+    - "https://en.wikipedia.org/wiki/Home_bias_in_trade_puzzle"
+
+- problem: "Sampling of species problem"
+  read:
+    - "https://en.wikipedia.org/wiki/Unseen_species_problem"
+
+- problem: "Which crystal structures does ice have above 300 gigapascals?"
+  read:
+    - "https://en.wikipedia.org/wiki/Phases_of_ice"
+
+- problem: "What makes the anomalous microwave glow of our galaxy?"
+  read:
+    - "https://en.wikipedia.org/wiki/Spinning_dust"
+
+- problem: "Did Dante write the letter to Cangrande?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistle_to_Cangrande"
+
+- problem: "Did Alexander the Great write to Aristotle about the wonders of India?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistola_Alexandri_ad_Aristotelem"
+
+- problem: "Did Hilbert find the equations of general relativity before Einstein?"
+  read:
+    - "https://en.wikipedia.org/wiki/General_relativity_priority_dispute"
+
+- problem: "Did the Swiss come from Sweden?"
+  read:
+    - "https://en.wikipedia.org/wiki/Swiss_Swedish_origin_legend"
+
+- problem: "Where do the Székelys of Transylvania come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origin_of_the_Sz%C3%A9kelys"
+
+- problem: "Did India leave the 1950 World Cup because its team wanted to play barefoot?"
+  read:
+    - "https://en.wikipedia.org/wiki/India_at_the_FIFA_World_Cup"
+
+- problem: "Where does “the whole nine yards” come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/The_whole_nine_yards"
+
+- problem: "Capacity of the interference channel"
+  read:
+    - "https://en.wikipedia.org/wiki/Interference_channel"
+
+- problem: "Polynomial identity testing without random numbers"
+  read:
+    - "https://en.wikipedia.org/wiki/Polynomial_identity_testing"
+
+- problem: "What is the evolutionary function of venom in marine snakes?"
+  read:
+    - "https://en.wikipedia.org/wiki/Sea_snake"
+
+- problem: "What makes some materials glow for hours after the light is off?"
+  read:
+    - "https://en.wikipedia.org/wiki/Persistent_luminescence"
+
+- problem: "Where do the fast particles in the radio relics of galaxy clusters come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Radio_relics"
+
+- problem: "What sends out radio pulses that repeat only every few minutes to hours?"
+  read:
+    - "https://en.wikipedia.org/wiki/Long_period_radio_transient"
+
+- problem: "Did the tyrant Phalaris write the letters that have his name?"
+  read:
+    - "https://en.wikipedia.org/wiki/Epistles_of_Phalaris"
+
+- problem: "Are the Horn Papers on early Pennsylvania real?"
+  read:
+    - "https://en.wikipedia.org/wiki/Horn_Papers"
+
+- problem: "Did Newton take the law of gravity from Hooke?"
+  read:
+    - "https://en.wikipedia.org/wiki/Hooke%E2%80%93Newton_inverse_square_law_controversy"
+
+- problem: "Did V. J. Gupta find his fossils in the Himalayas?"
+  read:
+    - "https://en.wikipedia.org/wiki/Himalayan_fossil_hoax"
+
+- problem: "Where did the first kings of Yamato come from?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origins_of_the_Yamato_Kingship"
+
+- problem: "Do the Ainu descend from the Jomon people of Japan?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origins_of_the_Ainu"
+
+- problem: "Did the Shirazi of East Africa come from Persia?"
+  read:
+    - "https://en.wikipedia.org/wiki/Origins_of_the_Shirazi"
 
 - problem: "Why is Saturn so warm, and why does Jupiter have such a large magnetic field?"
   read:
