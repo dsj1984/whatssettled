@@ -8,6 +8,7 @@
     ".": "./index.ts"
   },
   "dependencies": {
-    "@whatssettled/adapter-kit": "workspace:*"
+    "@whatssettled/adapter-kit": "workspace:*",
+    "@whatssettled/core": "workspace:*"
   }
 }

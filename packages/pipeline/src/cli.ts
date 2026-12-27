@@ -180,7 +180,7 @@ async function runNew(args: string[]): Promise<void> {
   if (!id || !isScaffoldKind(values.kind)) throw new Error(USAGE);
   const folder = await scaffoldAdapter(repoRoot, id, values.kind);
   console.log(
-    `Wrote ${path.relative(repoRoot, folder)}. Run pnpm install, then fill in each TODO.`,
+    `Wrote ${path.relative(repoRoot, folder)}. Run pnpm install, fill in each TODO, and describe the source in packages/core/src/source-traits.ts.`,
   );
 }
 

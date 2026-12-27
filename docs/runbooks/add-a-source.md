@@ -25,8 +25,13 @@ one, and the states it goes through, are in
    `readStatus`, which stops at a word it does not know.
    To give each thing in the source a page of its own, return `page` from
    `emit`. See [Pages for a new field](#pages-for-a-new-field).
-6. Run `pnpm adapter:check`, then `pnpm ingest <id> --dry-run`.
-7. Open a pull request with the dry-run report and a paragraph for the
+6. Say what the source is like in `packages/core/src/source-traits.ts`: whether its words
+   can be quoted, whether people know its questions by name, and what its verdict rests on.
+   A test fails without this line. A source that needs more on its pages has optional lines in
+   `apps/site/src/lib`: `series.ts` (the name of a large collection), `connections.ts` (what
+   links its problems), `listed-answer.ts`, `settled-share.ts` and `evidence.ts`.
+7. Run `pnpm adapter:check`, then `pnpm ingest <id> --dry-run`.
+8. Open a pull request with the dry-run report and a paragraph for the
    [audit](../design/data-source-audit.md).
 
 A new source starts in `shadow`: it runs, and its records go to a separate
@@ -68,8 +73,8 @@ page: {
   position is `partly_settled` while the source doubts one of them.
 - Set `our_words: true` beside `facts` when the source has no such sentence and
   the adapter words it. `original_word` is the source's own word.
-  Where a source has only a mark, a number or a place on a list, describe it and add the
-  source to `packages/core/src/source-words.ts`, so that no page puts it in quotation marks.
+  Where a source has only a mark, a number or a place on a list, describe it and set
+  `words: 'ours'` in `source-traits.ts`, so that no page puts it in quotation marks.
 - Give a position a `said_by` when the source passes on the verdict of somebody
   else. It is the ID of an actor in the same record.
 - A claim in the record is about that page. To be about another page, use

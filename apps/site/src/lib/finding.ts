@@ -120,10 +120,6 @@ function kindOf(index: SiteIndex, problem: Problem): Kind | null {
   return tier === 'empirical' || tier === 'computational' ? tier : null;
 }
 
-export function isFinding(index: SiteIndex, problem: Problem): boolean {
-  return kindOf(index, problem) !== null;
-}
-
 /** The one paper that a finding was reported in. */
 function paperOf(index: SiteIndex, problem: Problem) {
   const kind = kindOf(index, problem);
