@@ -27,6 +27,8 @@ const thing = z.object({
   replaces: z.array(z.string()).default([]),
   saidBy: z.string().nullable().default(null),
   days: z.string().default('9.6'),
+  /** How we word its question, when the source has no text of its own. */
+  ours: z.string().nullable().default(null),
   /** The paper it rests on. */
   doi: z.string().nullable().default(null),
   /** What the paper is about, by the key of its page. */
@@ -88,10 +90,13 @@ function list(id: string, things: () => Thing[], papers = false): Adapter {
                 label: 'It',
                 kind: 'natural',
                 language: 'en',
-                body: `${title} exists.`,
+                body: fields.ours ?? `${title} exists.`,
                 identity_text: title,
                 lean_name: null,
-                context_json: { facts: [{ name: 'Days in its year', value: fields.days }] },
+                context_json: {
+                  facts: [{ name: 'Days in its year', value: fields.days }],
+                  ...(fields.ours ? { our_words: true } : {}),
+                },
                 license_spdx: null,
               },
             ]
@@ -200,6 +205,16 @@ describe('pages that sources ask for', () => {
       id: before.data.statement_versions[0]?.id,
       context_json: { facts: [{ value: '9.7' }] },
     });
+  });
+
+  it('take a better question in our own words without a new version of the statement', async () => {
+    one = [{ id: 'a', key: 'planet:a', value: 'open', ours: 'Is it real?' }];
+    const before = await run();
+    one = [{ id: 'a', key: 'planet:a', value: 'open', ours: 'Is it a planet?' }];
+    const { data } = await run();
+    expect(data.statement_versions).toMatchObject([
+      { id: before.data.statement_versions[0]?.id, body: 'Is it a planet?' },
+    ]);
   });
 
   it('keep the number of a page that goes, and bring it back', async () => {

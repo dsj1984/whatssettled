@@ -1284,7 +1284,7 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'ammonia-at-room-temperature',
         'ammonia synthesis',
         'Making ammonia at room temperature',
-        'Is there a way to make fertilizer on a large scale without great heat and pressure?',
+        'Is there a way to make ammonia on a large scale at room temperature and normal air pressure?',
       ],
     ]),
     ...list('1506', [

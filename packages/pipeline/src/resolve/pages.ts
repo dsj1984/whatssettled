@@ -144,7 +144,8 @@ export function usedFields({
 /**
  * The wordings of a statement, with the one it has now as the newest. A source can go back
  * to an earlier text. That gets a new number, and the row it had goes, since each text has one.
- * Details beside an unchanged text are replaced in place.
+ * Details beside an unchanged text are replaced in place, and so is a text in our own words
+ * for a question that stays the same.
  */
 function withWording(
   entry: Entry,
@@ -157,7 +158,10 @@ function withWording(
   const newest = byAge.at(-1);
   if (!input) return byAge;
   const context_json = { ...input.context_json, url: entry.record.url };
-  if (newest?.norm_hash === norm_hash) return [...byAge.slice(0, -1), { ...newest, context_json }];
+  if (newest?.norm_hash === norm_hash) {
+    const body = input.context_json.our_words === true ? input.body : newest.body;
+    return [...byAge.slice(0, -1), { ...newest, body, context_json }];
+  }
   const version: Row<'statement_versions'> = {
     id: `${statement_id}.v${newest ? versionNumber(newest) + 1 : 1}`,
     statement_id,
