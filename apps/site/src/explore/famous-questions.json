@@ -1,0 +1,1593 @@
+{
+  "famous": [
+    {
+      "question": "Is the Riemann hypothesis true?",
+      "pages": ["P1584"],
+      "searches": ["pattern of prime numbers", "Riemann hypothesis", "Riemann", "zeta zeros", "RH"]
+    },
+    {
+      "question": "Can smooth 3D fluid flow blow up in finite time?",
+      "pages": ["P1581"],
+      "searches": [
+        "can fluid flow blow up",
+        "Navier-Stokes existence and smoothness",
+        "Navier Stokes",
+        "fluid singularity",
+        "Navier Stokes equations"
+      ]
+    },
+    {
+      "question": "Does an elliptic curve’s L-function predict its rank?",
+      "pages": ["P1580"],
+      "searches": [
+        "number of solutions on elliptic curves",
+        "Birch and Swinnerton-Dyer conjecture",
+        "BSD",
+        "Birch Swinnerton Dyer",
+        "rank elliptic curves"
+      ]
+    },
+    {
+      "question": "Has anyone proved the abc conjecture?",
+      "pages": ["P2130"],
+      "searches": ["abc proof", "abc conjecture", "Mochizuki", "Masser Oesterlé", "abc"]
+    },
+    {
+      "question": "Must a set containing a unit segment in every direction have full dimension?",
+      "pages": ["P2244"],
+      "searches": [
+        "turn a needle in every direction",
+        "Kakeya conjecture",
+        "Kakeya",
+        "Kakeya set",
+        "Besicovitch set"
+      ]
+    },
+    {
+      "question": "How many pairs of points in a plane can be exactly one unit apart, asymptotically?",
+      "pages": ["P90"],
+      "searches": [
+        "pairs of points one unit apart",
+        "Erdős unit distance problem",
+        "unit distances",
+        "unit distance",
+        "Erdos distance"
+      ]
+    },
+    {
+      "question": "Is every quickly checkable problem quickly solvable?",
+      "pages": ["P1583"],
+      "searches": [
+        "can we solve problems as fast as we check them",
+        "P vs NP",
+        "P versus NP",
+        "P NP",
+        "polynomial time"
+      ]
+    },
+    {
+      "question": "Is every even number above two a sum of two primes?",
+      "pages": ["P2218"],
+      "searches": [
+        "even numbers sum of two primes",
+        "Goldbach conjecture",
+        "Goldbach",
+        "binary Goldbach",
+        "sum of two primes"
+      ]
+    },
+    {
+      "question": "Are there infinitely many twin primes?",
+      "pages": ["P2368"],
+      "searches": [
+        "primes two apart",
+        "twin prime conjecture",
+        "twin primes",
+        "bounded gaps",
+        "prime pairs"
+      ]
+    },
+    {
+      "question": "Does the 3n + 1 process always reach one?",
+      "pages": ["P2170"],
+      "searches": ["3n + 1", "Collatz conjecture", "Collatz", "3x+1", "hailstone"]
+    },
+    {
+      "question": "Are rational Hodge classes on smooth complex projective varieties algebraic?",
+      "pages": ["P27265"],
+      "searches": [
+        "shapes made from algebraic equations",
+        "Hodge conjecture",
+        "Hodge",
+        "algebraic cycles",
+        "Hodge classes",
+        "rational cohomology"
+      ]
+    },
+    {
+      "question": "Can one construct four-dimensional quantum Yang–Mills theory and prove a mass gap?",
+      "pages": ["P7479"],
+      "searches": [
+        "why is there a mass gap",
+        "Yang-Mills mass gap",
+        "Yang Mills",
+        "mass gap",
+        "quantum Yang Mills"
+      ]
+    },
+    {
+      "question": "Are there any odd perfect numbers?",
+      "pages": ["P2295"],
+      "searches": [
+        "odd perfect numbers",
+        "odd perfect number problem",
+        "odd perfect",
+        "perfect numbers",
+        "perfect number",
+        "odd perfect number conjecture"
+      ]
+    },
+    {
+      "question": "Are the decimal digits of pi normal?",
+      "pages": ["P2288"],
+      "searches": [
+        "are the digits of pi random",
+        "normality of pi",
+        "digits of pi",
+        "pi normal",
+        "normal numbers"
+      ]
+    },
+    {
+      "question": "Is chess a forced win or draw with perfect play?",
+      "pages": [],
+      "searches": [
+        "is chess solved",
+        "game-theoretic value of chess",
+        "chess",
+        "perfect chess",
+        "chess draw",
+        "chess perfect play"
+      ]
+    },
+    {
+      "question": "Can two positive nth powers sum to a positive nth power for n above two?",
+      "pages": ["P23411"],
+      "searches": [
+        "Fermat last theorem",
+        "Fermat’s Last Theorem",
+        "Fermat",
+        "Fermats last theorem",
+        "Wiles"
+      ]
+    },
+    {
+      "question": "Is every closed simply connected 3-manifold a 3-sphere?",
+      "pages": ["P1582"],
+      "searches": [
+        "three dimensional sphere problem",
+        "Poincaré conjecture",
+        "Poincare",
+        "three sphere",
+        "Perelman"
+      ]
+    },
+    {
+      "question": "Can every planar map be colored with four colors?",
+      "pages": ["P23452"],
+      "searches": [
+        "four colors for any map",
+        "four color theorem",
+        "four colour",
+        "four color",
+        "map coloring"
+      ]
+    },
+    {
+      "question": "Can a program always tell if any program will stop?",
+      "pages": ["P158318"],
+      "searches": [
+        "will a program ever stop",
+        "halting problem",
+        "halting",
+        "Turing halting",
+        "undecidability",
+        "computability theory halting"
+      ]
+    },
+    {
+      "question": "Can standard set theory decide the continuum hypothesis?",
+      "pages": ["P24426"],
+      "searches": [
+        "different sizes of infinity",
+        "continuum hypothesis",
+        "continuum",
+        "Cantor continuum",
+        "independence ZFC"
+      ]
+    },
+    {
+      "question": "What is the densest packing of identical spheres in three dimensions?",
+      "pages": ["P23462"],
+      "searches": [
+        "stacking oranges",
+        "Kepler conjecture",
+        "sphere packing",
+        "packing spheres",
+        "Kepler sphere"
+      ]
+    },
+    {
+      "question": "Can a circle be squared with straightedge and compass?",
+      "pages": ["P24297"],
+      "searches": [
+        "square a circle",
+        "squaring the circle",
+        "circle squaring",
+        "quadrature circle",
+        "straightedge compass",
+        "Lindemann Weierstrass"
+      ]
+    },
+    {
+      "question": "Are there infinitely many primes?",
+      "pages": ["P24348"],
+      "searches": [
+        "do primes go on forever",
+        "infinitude of primes",
+        "infinite primes",
+        "infinitely many primes",
+        "Euclid primes"
+      ]
+    },
+    {
+      "question": "Should you switch doors in the standard Monty Hall game?",
+      "pages": [],
+      "searches": [
+        "switch doors game show",
+        "Monty Hall problem",
+        "Monty Hall",
+        "three doors",
+        "switching doors",
+        "Monty"
+      ]
+    },
+    {
+      "question": "Can a general angle be trisected with straightedge and compass?",
+      "pages": ["P24524"],
+      "searches": [
+        "divide an angle into three",
+        "angle trisection",
+        "trisect",
+        "trisection",
+        "compass angle"
+      ]
+    },
+    {
+      "question": "Does dark energy change over time?",
+      "pages": ["P68338"],
+      "searches": [
+        "is dark energy changing",
+        "evolving dark energy",
+        "dark energy",
+        "cosmological constant",
+        "DESI"
+      ]
+    },
+    {
+      "question": "Has life been detected on K2-18 b?",
+      "pages": [],
+      "searches": [
+        "life on K2-18b",
+        "K2-18 b biosignatures",
+        "K2 18 b",
+        "K2 18b",
+        "dimethyl sulfide",
+        "life K2"
+      ]
+    },
+    {
+      "question": "Have we found evidence that establishes past life on Mars?",
+      "pages": ["P25601"],
+      "searches": [
+        "life on Mars",
+        "Martian biosignatures",
+        "Mars life",
+        "martian life",
+        "Perseverance"
+      ]
+    },
+    {
+      "question": "Does the muon’s magnetic moment establish new physics?",
+      "pages": ["P25695"],
+      "searches": [
+        "muon magnet mystery",
+        "muon g-2 anomaly",
+        "muon",
+        "muon g 2",
+        "magnetic moment muon"
+      ]
+    },
+    {
+      "question": "What is dark matter made of?",
+      "pages": ["P25767", "P90633"],
+      "searches": [
+        "what is dark matter",
+        "nature of dark matter",
+        "dark matter",
+        "missing mass",
+        "dark matter particles"
+      ]
+    },
+    {
+      "question": "Why is there more matter than antimatter?",
+      "pages": ["P25619"],
+      "searches": [
+        "why more matter than antimatter",
+        "baryon asymmetry",
+        "antimatter",
+        "matter antimatter asymmetry",
+        "baryogenesis"
+      ]
+    },
+    {
+      "question": "How do gravity and quantum mechanics fit together?",
+      "pages": ["P25798"],
+      "searches": [
+        "how does gravity work with quantum physics",
+        "quantum gravity",
+        "unification gravity",
+        "quantum general relativity",
+        "quantize gravity"
+      ]
+    },
+    {
+      "question": "Is information lost when black holes evaporate?",
+      "pages": ["P25609"],
+      "searches": [
+        "do black holes destroy information",
+        "black hole information paradox",
+        "information loss",
+        "black hole evaporation",
+        "Hawking information"
+      ]
+    },
+    {
+      "question": "Why do measurements of cosmic expansion disagree?",
+      "pages": ["P25825"],
+      "searches": [
+        "how fast is the universe expanding",
+        "Hubble tension",
+        "Hubble constant",
+        "Hubble discrepancy",
+        "expansion rate"
+      ]
+    },
+    {
+      "question": "Did the early universe undergo inflation?",
+      "pages": ["P25595"],
+      "searches": [
+        "did the universe expand instantly",
+        "cosmic inflation",
+        "inflation",
+        "inflationary universe",
+        "early universe inflation"
+      ]
+    },
+    {
+      "question": "Is there a ninth planet beyond Neptune?",
+      "pages": ["P25667"],
+      "searches": [
+        "hidden planet beyond Neptune",
+        "Planet Nine",
+        "planet 9",
+        "planet X",
+        "planet nine hypothesis"
+      ]
+    },
+    {
+      "question": "Are neutrinos their own antiparticles?",
+      "pages": ["P25866"],
+      "searches": [
+        "are neutrinos their own antiparticles",
+        "Majorana neutrinos",
+        "Majorana",
+        "neutrino nature",
+        "neutrinoless double beta decay"
+      ]
+    },
+    {
+      "question": "What causes fast radio bursts?",
+      "pages": ["P25789"],
+      "searches": [
+        "mystery radio flashes from space",
+        "fast radio bursts",
+        "FRBs",
+        "radio bursts",
+        "fast radio burst"
+      ]
+    },
+    {
+      "question": "Do gravitational waves exist?",
+      "pages": ["P25406"],
+      "searches": [
+        "ripples in spacetime",
+        "gravitational waves",
+        "LIGO",
+        "gravitational wave detection",
+        "gravitational radiation"
+      ]
+    },
+    {
+      "question": "Has the Higgs boson been found?",
+      "pages": ["P24647"],
+      "searches": [
+        "God particle",
+        "Higgs boson discovery",
+        "Higgs boson",
+        "Higgs particle",
+        "Higgs"
+      ]
+    },
+    {
+      "question": "Do neutrinos have mass?",
+      "pages": ["P25369"],
+      "searches": [
+        "do neutrinos weigh anything",
+        "neutrino oscillations",
+        "neutrino mass",
+        "neutrino masses",
+        "neutrino mixing"
+      ]
+    },
+    {
+      "question": "Is the universe’s expansion accelerating at late times?",
+      "pages": ["P25427"],
+      "searches": [
+        "is the universe expanding faster",
+        "accelerating expansion of the universe",
+        "accelerating universe",
+        "cosmic acceleration",
+        "expansion universe"
+      ]
+    },
+    {
+      "question": "Is there a supermassive black hole at the center of the Milky Way?",
+      "pages": ["P25413", "P179434"],
+      "searches": [
+        "black hole in our galaxy",
+        "Sagittarius A*",
+        "Milky Way black hole",
+        "galactic center",
+        "galactic centre",
+        "center of our galaxy",
+        "Milky Way giant black hole"
+      ]
+    },
+    {
+      "question": "Did OPERA detect faster-than-light neutrinos?",
+      "pages": ["P24654"],
+      "searches": [
+        "faster than light neutrinos",
+        "OPERA neutrino anomaly",
+        "OPERA",
+        "neutrino velocity",
+        "superluminal neutrinos"
+      ]
+    },
+    {
+      "question": "Did BICEP2 establish primordial gravitational waves?",
+      "pages": [],
+      "searches": [
+        "Big Bang gravity waves",
+        "BICEP2 primordial B modes",
+        "BICEP2",
+        "BICEP",
+        "primordial gravitational waves",
+        "gravitational waves dust"
+      ]
+    },
+    {
+      "question": "Can a twice-yearly injection prevent HIV infection?",
+      "pages": [],
+      "searches": [
+        "twice yearly HIV shot",
+        "lenacapavir HIV prevention",
+        "lenacapavir",
+        "Yeztugo",
+        "pre exposure prophylaxis",
+        "prevent HIV",
+        "HIV shot"
+      ]
+    },
+    {
+      "question": "Has a custom CRISPR treatment been given to a single baby for an inherited disease?",
+      "pages": [],
+      "searches": [
+        "gene editing baby treatment",
+        "personalized CRISPR therapy",
+        "KJ",
+        "CPS1",
+        "gene editing",
+        "CRISPR"
+      ]
+    },
+    {
+      "question": "Do approved malaria vaccines protect children?",
+      "pages": [],
+      "searches": [
+        "malaria shots for children",
+        "malaria vaccine efficacy",
+        "malaria vaccine",
+        "RTS S",
+        "R21 malaria",
+        "malaria vaccination"
+      ]
+    },
+    {
+      "question": "How did life first arise from nonliving matter?",
+      "pages": ["P25849"],
+      "searches": [
+        "how did life begin",
+        "abiogenesis",
+        "origin of life",
+        "first life",
+        "life on Earth"
+      ]
+    },
+    {
+      "question": "Why do we sleep?",
+      "pages": ["P25839"],
+      "searches": [
+        "why do we need sleep",
+        "function of sleep",
+        "sleep",
+        "purpose of sleep",
+        "why sleep"
+      ]
+    },
+    {
+      "question": "What causes Alzheimer’s disease?",
+      "pages": ["P167872"],
+      "searches": [
+        "what causes Alzheimer's",
+        "Alzheimer’s disease etiology",
+        "Alzheimer",
+        "Alzheimer's disease",
+        "amyloid hypothesis",
+        "Alzheimer's disease cured"
+      ]
+    },
+    {
+      "question": "What causes long COVID?",
+      "pages": ["P32523"],
+      "searches": [
+        "why does long covid happen",
+        "long COVID mechanisms",
+        "long COVID",
+        "post covid",
+        "PASC"
+      ]
+    },
+    {
+      "question": "How did the COVID-19 pandemic start?",
+      "pages": [],
+      "searches": [
+        "where did covid come from",
+        "origin of SARS-CoV-2",
+        "covid origins",
+        "lab leak",
+        "SARS CoV 2 origin",
+        "Covid 19 origin",
+        "coronavirus laboratory"
+      ]
+    },
+    {
+      "question": "Is there a broadly usable cure for HIV?",
+      "pages": ["P167654"],
+      "searches": [
+        "cure for HIV",
+        "HIV eradication",
+        "HIV cure",
+        "HIV infection cured",
+        "AIDS cure"
+      ]
+    },
+    {
+      "question": "What causes multiple sclerosis?",
+      "pages": ["P167724"],
+      "searches": [
+        "why do people get MS",
+        "multiple sclerosis etiology",
+        "multiple sclerosis",
+        "Epstein Barr multiple sclerosis",
+        "cause of MS",
+        "multiple sclerosis cured"
+      ]
+    },
+    {
+      "question": "Does smoking cause lung cancer?",
+      "pages": ["P167820", "P146863"],
+      "searches": [
+        "smoking and lung cancer",
+        "tobacco smoking lung cancer causality",
+        "lung cancer smoking",
+        "tobacco smoke",
+        "cigarette smoking",
+        "lung cancer cured",
+        "tobacco smoking"
+      ]
+    },
+    {
+      "question": "Does HIV cause AIDS?",
+      "pages": ["P172933"],
+      "searches": [
+        "does HIV cause AIDS",
+        "HIV causation of AIDS",
+        "HIV AIDS",
+        "AIDS denial",
+        "cause of AIDS",
+        "discovered HIV"
+      ]
+    },
+    {
+      "question": "Can bacteria cause peptic ulcers?",
+      "pages": ["P25543"],
+      "searches": [
+        "bacteria stomach ulcers",
+        "Helicobacter pylori peptic ulcer",
+        "Helicobacter",
+        "peptic ulcer",
+        "stomach ulcers",
+        "peptic ulcer cured",
+        "Helicobacter pylori"
+      ]
+    },
+    {
+      "question": "Can persistent HPV infection cause cervical cancer?",
+      "pages": ["P167648", "P146892"],
+      "searches": [
+        "virus causing cervical cancer",
+        "human papillomavirus cervical cancer",
+        "HPV cervical",
+        "papillomavirus",
+        "cervical cancer",
+        "cervical cancer cured"
+      ]
+    },
+    {
+      "question": "Did humans and chimpanzees share a common ancestor?",
+      "pages": [],
+      "searches": [
+        "are humans related to chimps",
+        "human chimpanzee common ancestry",
+        "human evolution",
+        "chimpanzees",
+        "common ancestor humans",
+        "humans apes",
+        "human chimpanzee"
+      ]
+    },
+    {
+      "question": "Can adult body cells be reprogrammed into pluripotent stem cells?",
+      "pages": ["P25498"],
+      "searches": [
+        "turn skin cells into stem cells",
+        "induced pluripotent stem cells",
+        "pluripotent",
+        "cell reprogramming",
+        "Yamanaka"
+      ]
+    },
+    {
+      "question": "Does the MMR vaccine cause autism?",
+      "pages": [],
+      "searches": [
+        "vaccines and autism",
+        "MMR vaccine autism",
+        "MMR",
+        "autism vaccine",
+        "Wakefield",
+        "measles autism",
+        "vaccination autism"
+      ]
+    },
+    {
+      "question": "Does homeopathy treat disease beyond placebo?",
+      "pages": ["P24582"],
+      "searches": [
+        "does homeopathy work",
+        "homeopathy efficacy",
+        "homeopathy",
+        "homoeopathy",
+        "homeopathic"
+      ]
+    },
+    {
+      "question": "Does ivermectin effectively treat COVID-19?",
+      "pages": [],
+      "searches": [
+        "ivermectin for covid",
+        "ivermectin COVID-19 treatment",
+        "ivermectin",
+        "covid treatment ivermectin",
+        "stromectol",
+        "ivermectin coronavirus"
+      ]
+    },
+    {
+      "question": "Can arsenic replace phosphorus in the DNA of the reported arsenic-life bacterium?",
+      "pages": [],
+      "searches": [
+        "arsenic life",
+        "GFAJ-1 arsenic DNA",
+        "GFAJ",
+        "arsenate bacteria",
+        "arsenic phosphorus",
+        "arsenic bacteria"
+      ]
+    },
+    {
+      "question": "Has laser fusion yielded more energy than the laser delivered to its target?",
+      "pages": ["P81529"],
+      "searches": [
+        "more energy out than in fusion",
+        "fusion ignition",
+        "nuclear fusion",
+        "fusion energy",
+        "NIF"
+      ]
+    },
+    {
+      "question": "Is the Antarctic ozone layer recovering?",
+      "pages": ["P178877"],
+      "searches": [
+        "is the ozone hole healing",
+        "Antarctic ozone recovery",
+        "ozone hole",
+        "ozone recovery",
+        "ozone layer"
+      ]
+    },
+    {
+      "question": "Can we predict the time, location and magnitude of a major earthquake?",
+      "pages": ["P174269"],
+      "searches": [
+        "can we predict earthquakes",
+        "earthquake prediction",
+        "predict earthquake",
+        "earthquakes",
+        "earthquake forecasting"
+      ]
+    },
+    {
+      "question": "Where did Earth’s water come from?",
+      "pages": [],
+      "searches": [
+        "where did ocean water come from",
+        "origin of Earth's water",
+        "origin of water",
+        "earth water",
+        "oceans origin",
+        "water came to Earth",
+        "Earth oceans"
+      ]
+    },
+    {
+      "question": "When might the Atlantic overturning circulation collapse?",
+      "pages": ["P174354"],
+      "searches": [
+        "will the Atlantic current stop",
+        "AMOC collapse",
+        "AMOC",
+        "Atlantic overturning",
+        "Gulf Stream collapse"
+      ]
+    },
+    {
+      "question": "What causes ball lightning?",
+      "pages": ["P25804"],
+      "searches": [
+        "floating balls of lightning",
+        "ball lightning",
+        "lightning balls",
+        "globular lightning",
+        "lightning"
+      ]
+    },
+    {
+      "question": "Is there a practical room-temperature superconductor at ordinary pressure?",
+      "pages": ["P25744"],
+      "searches": [
+        "room temperature superconductor",
+        "ambient pressure superconductivity",
+        "room temperature superconductors",
+        "high temperature superconductivity",
+        "room pressure superconductivity"
+      ]
+    },
+    {
+      "question": "Are humans causing recent global warming?",
+      "pages": ["P5885"],
+      "searches": [
+        "are humans causing global warming",
+        "anthropogenic climate change",
+        "global warming",
+        "human influence climate",
+        "climate change human activities",
+        "caused global warming"
+      ]
+    },
+    {
+      "question": "Do CFCs deplete stratospheric ozone?",
+      "pages": ["P25431"],
+      "searches": [
+        "spray cans and ozone hole",
+        "chlorofluorocarbon ozone depletion",
+        "ozone depletion",
+        "CFC",
+        "ozone hole",
+        "formation decomposition ozone"
+      ]
+    },
+    {
+      "question": "Do continents move?",
+      "pages": ["P24576"],
+      "searches": [
+        "do continents move",
+        "plate tectonics",
+        "continental drift",
+        "moving continents",
+        "tectonic plates",
+        "Wegener",
+        "moving plates"
+      ]
+    },
+    {
+      "question": "Did an asteroid drive the end-Cretaceous dinosaur extinction?",
+      "pages": ["P178844"],
+      "searches": [
+        "what killed the dinosaurs",
+        "Chicxulub impact extinction",
+        "dinosaur extinction",
+        "asteroid dinosaurs",
+        "Cretaceous extinction",
+        "killed dinosaurs",
+        "asteroid extinction",
+        "end Cretaceous"
+      ]
+    },
+    {
+      "question": "Can a perpetual motion machine supply unlimited free energy?",
+      "pages": [],
+      "searches": [
+        "free energy machine",
+        "perpetual motion",
+        "perpetual motion machine",
+        "first law thermodynamics",
+        "perpetuum mobile",
+        "energy conservation",
+        "conservation of energy"
+      ]
+    },
+    {
+      "question": "Was LK-99 a room-temperature superconductor?",
+      "pages": [],
+      "searches": [
+        "LK-99",
+        "LK-99 superconductivity",
+        "LK99",
+        "LK 99",
+        "lead apatite",
+        "superconductor copper"
+      ]
+    },
+    {
+      "question": "Did the 1989 cold fusion claim hold up?",
+      "pages": ["P172885"],
+      "searches": [
+        "cold fusion",
+        "Fleischmann Pons cold fusion",
+        "Pons",
+        "Fleischmann",
+        "low energy nuclear reactions"
+      ]
+    },
+    {
+      "question": "Is the Sun responsible for the recent global warming trend?",
+      "pages": ["P128274"],
+      "searches": [
+        "does the sun cause global warming",
+        "solar forcing recent warming",
+        "solar activity",
+        "sun global warming",
+        "solar variability"
+      ]
+    },
+    {
+      "question": "How does physical brain activity give rise to subjective experience?",
+      "pages": ["P25840"],
+      "searches": [
+        "why are we conscious",
+        "hard problem of consciousness",
+        "consciousness",
+        "subjective experience",
+        "qualia"
+      ]
+    },
+    {
+      "question": "Do humans have free will?",
+      "pages": ["P99413"],
+      "searches": [
+        "do we have free will",
+        "free will",
+        "free will problem",
+        "determinism",
+        "will free"
+      ]
+    },
+    {
+      "question": "Is there a single explanation for the origin of human language?",
+      "pages": [],
+      "searches": [
+        "how did language begin",
+        "origin of language",
+        "language evolution",
+        "language origins",
+        "human language",
+        "evolution of human language",
+        "speech origins"
+      ]
+    },
+    {
+      "question": "Does social media cause depression in adolescents?",
+      "pages": [],
+      "searches": [
+        "does social media make teens depressed",
+        "social media adolescent depression",
+        "social media depression",
+        "social media mental health",
+        "social media",
+        "social networks depression",
+        "depression teenagers"
+      ]
+    },
+    {
+      "question": "Does raising the minimum wage reduce employment?",
+      "pages": [],
+      "searches": [
+        "do higher minimum wages cost jobs",
+        "minimum wage employment effects",
+        "minimum wage",
+        "minimum wages",
+        "minimum wage jobs",
+        "wages employment"
+      ]
+    },
+    {
+      "question": "Does the death penalty deter murder?",
+      "pages": [],
+      "searches": [
+        "does the death penalty stop murders",
+        "capital punishment deterrence",
+        "death penalty",
+        "capital punishment",
+        "executions deterrence",
+        "deterrence homicide"
+      ]
+    },
+    {
+      "question": "What caused the collapse of the western Roman Empire?",
+      "pages": [],
+      "searches": [
+        "why did Rome fall",
+        "fall of the Western Roman Empire",
+        "fall of Rome",
+        "Roman collapse",
+        "Roman empire decline",
+        "Roman Empire fall",
+        "Rome collapse"
+      ]
+    },
+    {
+      "question": "Has the Indus script been deciphered?",
+      "pages": ["P25844"],
+      "searches": [
+        "can we read the Indus writing",
+        "Indus script decipherment",
+        "Indus script",
+        "Harappan",
+        "Indus writing"
+      ]
+    },
+    {
+      "question": "Has the Voynich manuscript been deciphered?",
+      "pages": ["P25886"],
+      "searches": [
+        "mysterious unreadable book",
+        "Voynich manuscript",
+        "Voynich",
+        "Voynich MS",
+        "MS 408"
+      ]
+    },
+    {
+      "question": "Who was Jack the Ripper?",
+      "pages": ["P25637"],
+      "searches": [
+        "who was Jack the Ripper",
+        "Jack the Ripper identity",
+        "Jack the Ripper",
+        "Whitechapel murders",
+        "Kosminski"
+      ]
+    },
+    {
+      "question": "Did Norse explorers reach North America before Columbus?",
+      "pages": ["P175925"],
+      "searches": [
+        "Vikings in America",
+        "Norse settlement of North America",
+        "Vikings North America",
+        "Vinland",
+        "L Anse aux Meadows",
+        "Columbus first European"
+      ]
+    },
+    {
+      "question": "Has the Linear B script been deciphered?",
+      "pages": ["P24543"],
+      "searches": [
+        "ancient Greek clay tablets",
+        "Linear B decipherment",
+        "Linear B",
+        "Ventris",
+        "Mycenaean Greek"
+      ]
+    },
+    {
+      "question": "Was the Black Death caused by the plague bacterium?",
+      "pages": ["P178776"],
+      "searches": [
+        "what caused the Black Death",
+        "Yersinia pestis Black Death",
+        "Black Death",
+        "plague bacterium",
+        "bubonic plague",
+        "plague cured",
+        "cause medieval plague"
+      ]
+    },
+    {
+      "question": "Did humans land on the Moon in 1969?",
+      "pages": ["P175956"],
+      "searches": [
+        "did we land on the moon",
+        "Apollo 11 Moon landing",
+        "Apollo 11",
+        "moon landing",
+        "moon hoax",
+        "Apollo moon",
+        "lunar landing"
+      ]
+    },
+    {
+      "question": "Do people use only ten percent of their brains?",
+      "pages": [],
+      "searches": [
+        "10 percent of the brain",
+        "ten percent brain myth",
+        "ten percent brain",
+        "brain myth",
+        "10 percent brain",
+        "tenth of brain",
+        "percent brains"
+      ]
+    },
+    {
+      "question": "Does matching teaching to a preferred learning style improve learning reliably?",
+      "pages": ["P88456"],
+      "searches": [
+        "learning styles",
+        "learning styles meshing hypothesis",
+        "learning style",
+        "visual learners",
+        "meshing hypothesis"
+      ]
+    },
+    {
+      "question": "Does listening to Mozart make children permanently smarter?",
+      "pages": ["P176003"],
+      "searches": [
+        "Mozart makes babies smarter",
+        "Mozart effect",
+        "Mozart",
+        "music intelligence",
+        "classical music IQ"
+      ]
+    },
+    {
+      "question": "Does a power pose reliably raise testosterone and lower cortisol?",
+      "pages": ["P4193"],
+      "searches": [
+        "power posing",
+        "power posing hormonal effects",
+        "power pose",
+        "power poses",
+        "expansive posture"
+      ]
+    },
+    {
+      "question": "Does subliminal exposure to words about old age reliably make people walk more slowly?",
+      "pages": ["P3164"],
+      "searches": [
+        "old words make you walk slower",
+        "elderly priming walking speed",
+        "elderly priming",
+        "social priming",
+        "walking speed"
+      ]
+    },
+    {
+      "question": "Did medieval Europeans generally believe the Earth was flat?",
+      "pages": ["P175905"],
+      "searches": [
+        "medieval flat earth",
+        "flat Earth myth Middle Ages",
+        "flat earth",
+        "medieval cosmology",
+        "Columbus flat earth"
+      ]
+    }
+  ],
+  "others": [
+    {
+      "search": "how was the moon made",
+      "pages": ["P25783"]
+    },
+    {
+      "search": "is there life on other planets",
+      "pages": ["P25737"]
+    },
+    {
+      "search": "are we alone in the universe",
+      "pages": ["P25737"]
+    },
+    {
+      "search": "aliens",
+      "pages": ["P25737"]
+    },
+    {
+      "search": "what happened to amelia earhart",
+      "pages": ["P25630"]
+    },
+    {
+      "search": "amelia earhart disappearance",
+      "pages": ["P25630"]
+    },
+    {
+      "search": "can computers think",
+      "pages": ["P25857"]
+    },
+    {
+      "search": "artificial intelligence consciousness",
+      "pages": ["P25857"]
+    },
+    {
+      "search": "why does time go forward",
+      "pages": ["P25594"]
+    },
+    {
+      "search": "direction of time",
+      "pages": ["P25594"]
+    },
+    {
+      "search": "is phrenology real",
+      "pages": ["P24598"]
+    },
+    {
+      "search": "reading personality from skull bumps",
+      "pages": ["P24598"]
+    },
+    {
+      "search": "phrenology pseudoscience",
+      "pages": ["P24598"]
+    },
+    {
+      "search": "where is cleopatra buried",
+      "pages": ["P25869"]
+    },
+    {
+      "search": "cleopatra's grave",
+      "pages": ["P25869"]
+    },
+    {
+      "search": "easter island writing",
+      "pages": ["P25762"]
+    },
+    {
+      "search": "rongorongo decipherment",
+      "pages": ["P25762"]
+    },
+    {
+      "search": "magnetic monopole existence",
+      "pages": ["P25660"]
+    },
+    {
+      "search": "why did sex evolve",
+      "pages": ["P25850"]
+    },
+    {
+      "search": "evolution of sexual reproduction",
+      "pages": ["P25850"]
+    },
+    {
+      "search": "is math complete goedel",
+      "pages": ["P23560"]
+    },
+    {
+      "search": "incompleteness theorem",
+      "pages": ["P23560"]
+    },
+    {
+      "search": "how many primes below a number",
+      "pages": ["P24255", "P172881", "P156201"]
+    },
+    {
+      "search": "distribution of primes",
+      "pages": ["P24255", "P172881", "P156201"]
+    },
+    {
+      "search": "ghost ship mary celeste",
+      "pages": ["P25739"]
+    },
+    {
+      "search": "abandoned ship crew vanished",
+      "pages": ["P25739"]
+    },
+    {
+      "search": "did polynesians reach south america",
+      "pages": ["P172774"]
+    },
+    {
+      "search": "were the crystal skulls made by aztecs",
+      "pages": ["P65044"]
+    },
+    {
+      "search": "crystal skull authenticity",
+      "pages": ["P65044"]
+    },
+    {
+      "search": "altaic languages",
+      "pages": ["P64304", "P64290"]
+    },
+    {
+      "search": "are turkish and mongolian related",
+      "pages": ["P64304", "P64290"]
+    },
+    {
+      "search": "capture co2 from the air cheaply",
+      "pages": ["P25837"]
+    },
+    {
+      "search": "direct air capture cost",
+      "pages": ["P25837"]
+    },
+    {
+      "search": "mature cells ipsc",
+      "pages": ["P25498"]
+    },
+    {
+      "search": "does the earth shrink",
+      "pages": ["P24597"]
+    },
+    {
+      "search": "parkinson's treatment",
+      "pages": ["P167765"]
+    },
+    {
+      "search": "what causes parkinsons",
+      "pages": ["P167765"]
+    },
+    {
+      "search": "fair voting system impossible",
+      "pages": ["P24371"]
+    },
+    {
+      "search": "ranked voting paradox",
+      "pages": ["P24371"]
+    },
+    {
+      "search": "solve quintic equation",
+      "pages": ["P23531"]
+    },
+    {
+      "search": "quintic formula",
+      "pages": ["P23531"]
+    },
+    {
+      "search": "negative mass antiprotons discovered",
+      "pages": ["P25417"]
+    },
+    {
+      "search": "who invented the telephone",
+      "pages": ["P172882"]
+    },
+    {
+      "search": "alexander graham bell elisha gray",
+      "pages": ["P172882"]
+    },
+    {
+      "search": "rosalind franklin dna",
+      "pages": ["P172925", "P172929"]
+    },
+    {
+      "search": "who really discovered dna structure",
+      "pages": ["P172925", "P172929"]
+    },
+    {
+      "search": "maya writing deciphered",
+      "pages": ["P24552"]
+    },
+    {
+      "search": "mayan hieroglyphs",
+      "pages": ["P24552"]
+    },
+    {
+      "search": "sunspots disappeared 1600s",
+      "pages": ["P25662"]
+    },
+    {
+      "search": "type 2 diabetes cure",
+      "pages": ["P167918"]
+    },
+    {
+      "search": "diabetes cure",
+      "pages": ["P167735", "P167918"]
+    },
+    {
+      "search": "who made the antikythera mechanism",
+      "pages": ["P172946"]
+    },
+    {
+      "search": "ancient greek computer",
+      "pages": ["P172946"]
+    },
+    {
+      "search": "bermuda triangle",
+      "pages": ["P174240"]
+    },
+    {
+      "search": "ships disappearing bermuda",
+      "pages": ["P174240"]
+    },
+    {
+      "search": "shroud of turin fake",
+      "pages": ["P174119", "P174136"]
+    },
+    {
+      "search": "did megalodon die out",
+      "pages": ["P174337"]
+    },
+    {
+      "search": "who discovered penicillin",
+      "pages": ["P25516"]
+    },
+    {
+      "search": "does growth mindset work",
+      "pages": ["P88890", "P88842", "P88633"]
+    },
+    {
+      "search": "neutron lifetime",
+      "pages": ["P25711"]
+    },
+    {
+      "search": "how long does a neutron live",
+      "pages": ["P25711", "P109218"]
+    },
+    {
+      "search": "kennedy berlin jelly donut",
+      "pages": ["P175946"]
+    },
+    {
+      "search": "is mind separate from the brain",
+      "pages": ["P25776"]
+    },
+    {
+      "search": "dualism mind and body",
+      "pages": ["P25776"]
+    },
+    {
+      "search": "what caused the big bang",
+      "pages": ["P68335"]
+    },
+    {
+      "search": "origin of the big bang",
+      "pages": ["P68335"]
+    },
+    {
+      "search": "cambrian explosion cause",
+      "pages": ["P25786"]
+    },
+    {
+      "search": "why did animal life suddenly appear",
+      "pages": ["P25786"]
+    },
+    {
+      "search": "how will the universe end",
+      "pages": ["P25753"]
+    },
+    {
+      "search": "heat death of the universe",
+      "pages": ["P25753"]
+    },
+    {
+      "search": "buckyballs",
+      "pages": ["P25432"]
+    },
+    {
+      "search": "heat as a fluid",
+      "pages": ["P24579"]
+    },
+    {
+      "search": "sun goes around the earth",
+      "pages": ["P24565"]
+    },
+    {
+      "search": "earth at the center of the universe",
+      "pages": ["P24565"]
+    },
+    {
+      "search": "geocentric model",
+      "pages": ["P24565"]
+    },
+    {
+      "search": "theseus paradox",
+      "pages": ["P25623"]
+    },
+    {
+      "search": "if every plank is replaced is it the same ship",
+      "pages": ["P25623"]
+    },
+    {
+      "search": "why is turbulence so hard",
+      "pages": ["P25647"]
+    },
+    {
+      "search": "faberge eggs missing",
+      "pages": ["P65061"]
+    },
+    {
+      "search": "did moliere write his plays",
+      "pages": ["P65220"]
+    },
+    {
+      "search": "catalan conjecture powers 8 and 9",
+      "pages": ["P2164"]
+    },
+    {
+      "search": "sum of four squares",
+      "pages": ["P23825"]
+    },
+    {
+      "search": "first exoplanet around a sunlike star",
+      "pages": ["P25358"]
+    },
+    {
+      "search": "who killed kirov",
+      "pages": ["P172787"]
+    },
+    {
+      "search": "persian princess mummy fake",
+      "pages": ["P65271"]
+    },
+    {
+      "search": "how do superconductors work",
+      "pages": ["P25425"]
+    },
+    {
+      "search": "splitting the atom",
+      "pages": ["P25484"]
+    },
+    {
+      "search": "nuclear fission discovery",
+      "pages": ["P25484"]
+    },
+    {
+      "search": "bohr atom",
+      "pages": ["P24584"]
+    },
+    {
+      "search": "what makes me the same person over time",
+      "pages": ["P25642"]
+    },
+    {
+      "search": "did people think tomatoes were poisonous",
+      "pages": ["P175911"]
+    },
+    {
+      "search": "poisonous tomatoes",
+      "pages": ["P175911"]
+    },
+    {
+      "search": "hundred year floods two years in a row",
+      "pages": ["P174200"]
+    },
+    {
+      "search": "does fiber stop diarrhea tube feeding",
+      "pages": ["P175761"]
+    },
+    {
+      "search": "sleep hygiene insomnia",
+      "pages": ["P177975"]
+    },
+    {
+      "search": "does meditation help back pain",
+      "pages": ["P178004"]
+    },
+    {
+      "search": "heated tobacco vs cigarettes",
+      "pages": ["P144379"]
+    },
+    {
+      "search": "summer vacation learning loss",
+      "pages": ["P88468"]
+    },
+    {
+      "search": "nuclear bombs triggering earthquakes",
+      "pages": ["P174208"]
+    },
+    {
+      "search": "ground opening up during earthquakes",
+      "pages": ["P174288"]
+    },
+    {
+      "search": "warming hiatus 1998",
+      "pages": ["P128284"]
+    },
+    {
+      "search": "anchoring effect",
+      "pages": ["P174024"]
+    },
+    {
+      "search": "do cannabis or ketamine treat migraines",
+      "pages": ["P178094"]
+    },
+    {
+      "search": "redistribution and happiness",
+      "pages": ["P177269"]
+    },
+    {
+      "search": "north east west south news",
+      "pages": ["P175990"]
+    },
+    {
+      "search": "ivosidenib leukemia",
+      "pages": ["P147753"]
+    },
+    {
+      "search": "neural networks can approximate any function",
+      "pages": ["P23897"]
+    },
+    {
+      "search": "ceo stock options performance",
+      "pages": ["P109301"]
+    },
+    {
+      "search": "hydrogen embrittlement of steel",
+      "pages": ["P147012"]
+    },
+    {
+      "search": "bitcoin mining renewable energy",
+      "pages": ["P93081"]
+    },
+    {
+      "search": "knee surgery vs physical therapy meniscus",
+      "pages": ["P178569"]
+    },
+    {
+      "search": "seawalls and mangroves coastal protection",
+      "pages": ["P178840"]
+    }
+  ]
+}

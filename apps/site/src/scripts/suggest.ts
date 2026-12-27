@@ -82,9 +82,7 @@ export function attach(box: HTMLInputElement, options: HTMLElement): void {
     if (query === '') return offer(VIEWS.map(view));
     if (query.length < SHORTEST) return close();
     const all = await open();
-    const exact = await all.search(query);
-    const isNear = exact.length === 0;
-    const found = isNear ? (await all.closest(query)).rows : exact;
+    const { rows: found, isNear } = await all.search(query);
     const rows = await all.rows(found.subarray(0, MOST));
     if (turn !== newest) return;
     if (rows.length === 0) return close();

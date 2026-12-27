@@ -8,15 +8,18 @@ import {
   type EvidenceFile,
   type ExactFile,
   exactFile,
+  ONE_OF_MANY,
   packColumns,
   type RingFile,
   ROWS_PER_FILE,
   statusBits,
+  TITLES,
   toGaps,
   type WordFile,
   wordFile,
   wordsOf,
 } from './files.ts';
+import { isFoldable } from './series.ts';
 import type { Row } from './view.ts';
 
 /** Everything the catalog holds about one problem. */
@@ -24,6 +27,8 @@ export interface CatalogEntry {
   row: Row;
   /** Whole names, numbers and identifiers, as a reader might type them. */
   names: string[];
+  /** Its question and the names of its parts, in the words of a reader. */
+  about: string;
   /** Anything else worth finding it by. */
   text: string;
   /** Places in the list of fields, with the fields above each one. */
@@ -41,33 +46,31 @@ const LARGE_WORD_FILE = 200_000;
 const NAMES_PER_FILE = 2000;
 const DAY_MS = 86_400_000;
 /** Of the problem, or of one that was merged into it. */
-const OUR_ID = /^P[1-9]\d*$/;
+export const OUR_ID = /^P[1-9]\d*$/;
 
-function buildWords(entries: readonly CatalogEntry[]): Map<string, [number[], number[]]> {
-  const words = new Map<string, [number[], number[]]>();
-  entries.forEach(({ row, names, text }, n) => {
-    const title = new Set(wordsOf(row.title));
+function buildWords(entries: readonly CatalogEntry[]): Map<string, number[][]> {
+  const words = new Map<string, number[][]>();
+  entries.forEach(({ row, names, about, text }, n) => {
     // An ID is found as a whole name. As a word it would add one entry for each problem.
-    const others = new Set(
-      wordsOf([...names.filter((name) => !OUR_ID.test(name)), text].join(' ')),
-    );
-    const add = (word: string, place: 0 | 1) => {
-      const found = words.get(word) ?? [[], []];
-      found[place].push(n);
-      words.set(word, found);
-    };
-    for (const word of title) add(word, 0);
-    for (const word of others) if (!title.has(word)) add(word, 1);
+    const others = names.filter((name) => !OUR_ID.test(name)).join(' ');
+    const seen = new Set<string>();
+    [row.title, `${others} ${about}`, text].forEach((part, place) => {
+      for (const word of wordsOf(part)) {
+        // The best place it has is the one that counts.
+        if (seen.has(word)) continue;
+        seen.add(word);
+        const found = words.get(word) ?? [[], [], []];
+        found[place]?.push(n);
+        words.set(word, found);
+      }
+    });
   });
   return words;
 }
 
 function wordFiles(entries: readonly CatalogEntry[]) {
   const words = [...buildWords(entries)].sort(([a], [b]) => compareText(a, b));
-  const packed = words.map(([word, [title, other]]): [string, WordFile[string]] => [
-    word,
-    [toGaps(title), toGaps(other)],
-  ]);
+  const packed = words.map(([word, lists]): [string, number[][]] => [word, lists.map(toGaps)]);
   const sizes = new Map<string, number>();
   for (const [word, lists] of packed) {
     const start = [...word].slice(0, 2).join('');
@@ -114,6 +117,11 @@ export function buildCatalogFiles(
   const words = wordFiles(entries);
   files.set('words.json', JSON.stringify([...words.files.keys()]));
   for (const [name, file] of words.files) files.set(`words/${name}.json`, JSON.stringify(file));
+  const titles = entries.map(({ row, series }) => {
+    const length = Math.min(ONE_OF_MANY - 1, new Set(wordsOf(row.title)).size);
+    return length + (isFoldable(series) ? ONE_OF_MANY : 0);
+  });
+  files.set(TITLES, gzipSync(Uint8Array.from(titles), { level: 9 }));
   const exact = exactFiles(entries);
   exact.forEach((file, i) => {
     files.set(`exact/${i}.json`, JSON.stringify(file));

@@ -29,8 +29,15 @@ export interface CatalogMeta {
   split: string[];
 }
 
-/** Word to problems: those with it in the title, then those with it elsewhere. */
-export type WordFile = Record<string, [title: number[], other: number[]]>;
+/**
+ * Word to problems: those with it in the title, then those with it in another name or the
+ * question, then those with it anywhere else.
+ */
+export type WordFile = Record<string, number[][]>;
+/** A byte for each problem: how many words its title has, and the bit ONE_OF_MANY. */
+export const TITLES = 'titles.gz';
+/** Set for an entry of a large collection, such as a planet. */
+export const ONE_OF_MANY = 128;
 /** Whole name, number or identifier to problems. */
 export type ExactFile = Record<string, number[]>;
 
@@ -141,12 +148,14 @@ export function unpackColumns(buffer: ArrayBuffer, total: number): Columns {
 
 /** Too common to tell problems apart. */
 const SKIPPED = new Set(
-  'a an and are as at by for from in is it of on or that the to with'.split(' '),
+  // The last one is left of "Alzheimer's".
+  'a an and are as at by for from in is it of on or that the to with s'.split(' '),
 );
+export const isSkipped = (word: string): boolean => SKIPPED.has(word);
 
 export function wordsOf(text: string): string[] {
   const words = normalizeAlias(text).split(' ').filter(Boolean);
-  const kept = words.filter((word) => !SKIPPED.has(word));
+  const kept = words.filter((word) => !isSkipped(word));
   return kept.length > 0 ? kept : words;
 }
 

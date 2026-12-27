@@ -38,9 +38,11 @@ export function draw(asked: ExploreState, result: ExploreResult): Drawn {
       'explore-title': name,
       'explore-note': text,
       'explore-count':
-        result.isNear || (result.total === 0 && state.q)
+        state.q && result.total === 0
           ? `No problem matches “${state.q}”${result.isNear ? '' : ' with these filters'}. That does not mean it is open or unknown.`
-          : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`,
+          : result.isNear
+            ? `No problem has all of “${state.q}”. The closest ones are below.`
+            : `${count(result.total)} ${result.total === 1 ? 'problem' : 'problems'}`,
     },
     html: {
       'explore-crumb': crumbHtml(state, result.fields),

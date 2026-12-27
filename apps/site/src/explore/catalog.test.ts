@@ -124,6 +124,7 @@ describe('many pages of one kind', () => {
     ...base,
     row: { ...base.row, id: `P${n}`, title },
     names: [title],
+    about: '',
     text: '',
     series,
   });
@@ -141,8 +142,8 @@ describe('many pages of one kind', () => {
   it('fold behind the first few, and open in full', async () => {
     const all = await (await large).explore({ ...EVERYTHING, q: 'waves' });
     expect(all).toMatchObject({ total: 62, pages: 1 });
-    expect(all.rows.map((row) => row.id)).toEqual(['P1', 'P2', 'P3', 'P4', 'P99']);
-    expect(all.folds).toEqual([{ after: 3, slug: 'detections', total: 60 }]);
+    expect(all.rows.map((row) => row.id)).toEqual(['P1', 'P99', 'P2', 'P3', 'P4']);
+    expect(all.folds).toEqual([{ after: 4, slug: 'detections', total: 60 }]);
     const only = await (await large).explore({ ...EVERYTHING, q: 'waves', kind: 'detections' });
     expect(only).toMatchObject({ total: 60, pages: 2, folds: [] });
     expect(only.kind).toBe('Gravitational wave detections');
@@ -214,6 +215,7 @@ describe('a very large word list', () => {
         alsoCalled: [],
       },
       names: [`P${n}`],
+      about: '',
       text: 'private',
       fields: [0],
       having: 0,
@@ -224,11 +226,11 @@ describe('a very large word list', () => {
   it('is split, and still finds everything', async () => {
     const large = await serve(buildCatalogFiles(entries, fields.slice(0, 1)));
     expect(large.meta.split).toContain('pr');
-    expect(await large.search('prime')).toHaveLength(30_000);
-    expect(await large.search('primi')).toHaveLength(30_000);
-    expect(Array.from(await large.search('prime 4321'))).toEqual([4321]);
-    expect(Array.from(await large.search('P59999'))).toEqual([59_999]);
-    expect(await large.search('pr')).toHaveLength(60_000);
+    expect((await large.search('prime')).rows).toHaveLength(30_000);
+    expect((await large.search('primi')).rows).toHaveLength(30_000);
+    expect(Array.from((await large.search('prime 4321')).rows)).toEqual([4321]);
+    expect(Array.from((await large.search('P59999')).rows)).toEqual([59_999]);
+    expect((await large.search('pr')).rows).toHaveLength(60_000);
   });
 });
 

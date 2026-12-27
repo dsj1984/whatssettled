@@ -1,5 +1,6 @@
 import {
   type Change,
+  factsOf,
   minorProblems,
   type Problem,
   problemPath,
@@ -20,6 +21,7 @@ import { isMovement, type OwnReason, ownReason } from './movement.ts';
 import { perIndex } from './per-index.ts';
 import { explanationOf, questionOf } from './problem-page.ts';
 import { disagreementNote, rowState } from './row-state.ts';
+import { SEARCH_NAMES } from './search-names.ts';
 import { seriesOf } from './series.ts';
 import { actorName, headlineOf, isOpen, leadStatements } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
@@ -269,6 +271,7 @@ export function catalogEntries(
   return activeProblems(index).map((problem) => ({
     row: buildRow(index, problem),
     names: searchTerms(index, problem, shared),
+    about: searchAbout(index, problem),
     text: searchText(index, problem),
     fields: [...fieldsWithParents(index, problem)].map((id) => place.get(id) ?? 0),
     having: WITH_GROUPS.reduce(
@@ -508,6 +511,7 @@ function searchTerms(index: SiteIndex, problem: Problem, shared: ReadonlySet<str
       ...aliases.map((a) => a.alias),
       ...endings,
       ...namesInTopic(index, problem),
+      ...[problem, ...merged].flatMap(({ id }) => SEARCH_NAMES[id] ?? []),
     ]),
   ];
 }
@@ -533,7 +537,28 @@ function sharedEndings(index: SiteIndex): Set<string> {
   return shared;
 }
 
-/** Its parts, its fields, who claimed or checked it, the explanation, and its repeats. */
+/** Its question, its parts, and the name that studies of it use. */
+function searchAbout(index: SiteIndex, problem: Problem): string {
+  const statements = index.statementsByProblem.get(problem.id) ?? [];
+  const question = questionOf(index, problem.id);
+  // Papers seldom name an effect as readers know it, and the studies that repeat them do.
+  const finding = buildFinding(index, problem);
+  return [
+    question ? inlineToText(question) : '',
+    finding?.says?.text ?? '',
+    // Of many pages alike, each has the same label.
+    ...(isFoldable(seriesOf(index, problem)) ? [] : statements)
+      .map((s) => s.label)
+      .filter((label) => !PLAIN_LABELS.has(label)),
+  ].join(' ');
+}
+
+/** What a page with one part calls it. Says nothing about the page. */
+const PLAIN_LABELS = new Set(['The claim', 'The theorem', 'The question', 'The conjecture']);
+/** Longer facts are lists of names or numbers. */
+const LONGEST_FACT = 1000;
+
+/** What its sources say, its fields, who claimed or checked it, the explanation, and its repeats. */
 function searchText(index: SiteIndex, problem: Problem): string {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   const claims = statements.flatMap((s) => index.claimLinksByStatement.get(s.id) ?? []);
@@ -545,14 +570,19 @@ function searchText(index: SiteIndex, problem: Problem): string {
   const written = explanation
     ? [...explanation.what_is_asked, ...explanation.why_it_matters].map(({ text }) => text)
     : [];
-  const question = questionOf(index, problem.id);
-  if (question) written.unshift(question);
-  // Papers seldom name an effect as readers know it, and the studies that repeat them do.
-  const finding = buildFinding(index, problem);
+  const wordings = statements.flatMap((s) => index.versionsByStatement.get(s.id)?.at(-1) ?? []);
+  // Of many pages alike, each says the same about another name, and the name is in the title.
+  const said = isFoldable(seriesOf(index, problem))
+    ? []
+    : wordings.flatMap(({ kind, body, context_json }) => [
+        kind === 'natural' ? (body ?? '') : '',
+        ...factsOf(context_json)
+          .map(({ value }) => value)
+          .filter((value) => /\p{L}{3}/u.test(value) && value.length <= LONGEST_FACT),
+      ]);
   return [
-    finding?.says?.text ?? '',
-    ...(finding?.repeats ?? []).map((study) => study.title),
-    ...statements.map((s) => s.label),
+    ...said,
+    ...(buildFinding(index, problem)?.repeats ?? []).map((study) => study.title),
     ...(index.fieldsByProblem.get(problem.id) ?? []).map(
       (f) => must(index.fields, f.field_id).name,
     ),
