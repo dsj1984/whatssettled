@@ -1,0 +1,188 @@
+[
+  {
+    "page": "theorem:Q1057919",
+    "name": "Sylow theorems",
+    "subject": "20",
+    "item": "Sylow's_theorem",
+    "file": "math-comp/blob/master/solvable/sylow.v"
+  },
+  {
+    "page": "theorem:Q505798",
+    "name": "Lagrange's theorem (group theory)",
+    "subject": "20",
+    "item": "Lagrange",
+    "file": "math-comp/blob/master/finite_group/fingroup.v"
+  },
+  {
+    "page": "theorem:Q179208",
+    "name": "Cayley's theorem",
+    "subject": "20",
+    "item": "Cayley_isog",
+    "file": "math-comp/blob/master/finite_group/action.v"
+  },
+  {
+    "page": "theorem:Q1139041",
+    "name": "Cauchy's theorem (group theory)",
+    "subject": "20",
+    "item": "Cauchy",
+    "file": "math-comp/blob/master/solvable/pgroup.v"
+  },
+  {
+    "page": "theorem:Q2525646",
+    "name": "Jordan–Hölder theorem",
+    "subject": "20",
+    "item": "JordanHolderUniqueness",
+    "file": "math-comp/blob/master/solvable/jordanholder.v"
+  },
+  {
+    "page": "theorem:Q2226800",
+    "name": "Schur–Zassenhaus theorem",
+    "subject": "20",
+    "item": "SchurZassenhaus_split",
+    "file": "math-comp/blob/master/solvable/hall.v"
+  },
+  {
+    "page": "theorem:Q1996305",
+    "name": "Burnside's theorem",
+    "subject": "20",
+    "item": "Burnside_p_a_q_b",
+    "file": "math-comp/blob/master/group_representation/integral_char.v"
+  },
+  {
+    "page": "theorem:Q48998319",
+    "name": "Frobenius reciprocity theorem",
+    "subject": "20",
+    "item": "Frobenius_reciprocity",
+    "file": "math-comp/blob/master/group_representation/classfun.v"
+  },
+  {
+    "page": "theorem:Q909517",
+    "name": "Feit–Thompson theorem",
+    "subject": "20",
+    "item": "Feit_Thompson",
+    "file": "odd-order/blob/master/theories/PFsection14.v"
+  },
+  {
+    "page": "theorem:Q656198",
+    "name": "Maschke's theorem",
+    "subject": "20",
+    "item": "mx_Maschke_pchar",
+    "file": "math-comp/blob/master/group_representation/mxrepresentation.v"
+  },
+  {
+    "page": "theorem:Q1816952",
+    "name": "Schur's lemma",
+    "subject": "20",
+    "item": "mx_Schur",
+    "file": "math-comp/blob/master/group_representation/mxrepresentation.v"
+  },
+  {
+    "page": "theorem:Q1420905",
+    "name": "Hilbert's theorem 90",
+    "subject": "11",
+    "item": "Hilbert's_theorem_90",
+    "file": "math-comp/blob/master/field/galois.v"
+  },
+  {
+    "page": "theorem:Q2093886",
+    "name": "Primitive element theorem",
+    "subject": "12",
+    "item": "Primitive_Element_Theorem",
+    "file": "math-comp/blob/master/field/separable.v"
+  },
+  {
+    "page": "theorem:Q943246",
+    "name": "Wedderburn's little theorem",
+    "subject": "13",
+    "item": "finDomain_mulrC",
+    "file": "math-comp/blob/master/field/finfield.v"
+  },
+  {
+    "page": "theorem:Q276082",
+    "name": "Wilson's theorem",
+    "subject": "11",
+    "item": "Wilson",
+    "file": "math-comp/blob/master/boot/binomial.v"
+  },
+  {
+    "page": "theorem:Q26708",
+    "name": "Binomial theorem",
+    "subject": "05",
+    "item": "expnDn",
+    "file": "math-comp/blob/master/boot/binomial.v"
+  },
+  {
+    "page": "theorem:Q188295",
+    "name": "Fermat's little theorem",
+    "subject": "11",
+    "item": "fermat_little",
+    "file": "math-comp/blob/master/boot/binomial.v"
+  },
+  {
+    "page": "theorem:Q193910",
+    "name": "Euler's theorem",
+    "subject": "11",
+    "item": "Euler_exp_totient",
+    "file": "math-comp/blob/master/solvable/cyclic.v"
+  },
+  {
+    "page": "theorem:Q656772",
+    "name": "Cayley–Hamilton theorem",
+    "subject": "15",
+    "item": "Cayley_Hamilton",
+    "file": "math-comp/blob/master/algebra/mxpoly.v"
+  },
+  {
+    "page": "named-theorem:bezouts-identity",
+    "name": "Bézout's identity",
+    "subject": "11",
+    "item": "Bezoutz",
+    "file": "math-comp/blob/master/algebra/intdiv.v"
+  },
+  {
+    "page": "named-theorem:burnsides-lemma",
+    "name": "Burnside's lemma",
+    "subject": "20",
+    "item": "Frobenius_Cauchy",
+    "file": "math-comp/blob/master/finite_group/action.v"
+  },
+  {
+    "page": "named-theorem:cauchyschwarz-inequality",
+    "name": "Cauchy–Schwarz inequality",
+    "subject": "15",
+    "item": "CauchySchwarz",
+    "file": "math-comp/blob/master/algebra/sesquilinear.v"
+  },
+  {
+    "page": "named-theorem:baersuzuki-theorem",
+    "name": "Baer–Suzuki theorem",
+    "subject": "20",
+    "statement": "Take an element x of a finite group and a prime p. If x and each of its conjugates together generate a group whose order is a power of p, then x lies in a normal subgroup whose order is a power of p.",
+    "item": "Baer_Suzuki",
+    "file": "math-comp/blob/master/solvable/sylow.v"
+  },
+  {
+    "page": "named-theorem:gaschutzs-theorem",
+    "name": "Gaschütz's theorem",
+    "subject": "20",
+    "statement": "Let H be an abelian normal subgroup of a finite group G, and P a subgroup that contains H and whose index in G has no factor in common with the order of H. Then H has a complement in G exactly when it has one in P.",
+    "item": "Gaschutz_split",
+    "file": "math-comp/blob/master/solvable/finmodule.v"
+  },
+  {
+    "page": "named-theorem:eisensteins-criterion",
+    "name": "Eisenstein's criterion",
+    "subject": "12",
+    "statement": "A polynomial with whole coefficients cannot be split into factors over the rationals if a prime divides every coefficient but the leading one, and its square does not divide the constant term.",
+    "item": "eisenstein_crit",
+    "file": "math-comp/blob/master/algebra/rat.v"
+  },
+  {
+    "page": "named-theorem:vandermondes-identity",
+    "name": "Vandermonde's identity",
+    "subject": "05",
+    "statement": "The number of ways to choose r things from m of one kind and n of another is the sum, over every k, of the ways to choose k of the first kind and r − k of the second.",
+    "item": "Vandermonde",
+    "file": "math-comp/blob/master/boot/binomial.v"
+  }
+]

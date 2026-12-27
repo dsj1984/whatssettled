@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13015-021-00203-7",
+  "published": "2021-12-29",
+  "title": "An improved approximation algorithm for the reversal and transposition distance considering gene order and intergenic sizes",
+  "authors": "Brito et al. (2021)",
+  "results": {
+    "transpositions": {
+      "title": "Is finding the fewest moved blocks that turn one gene order into another an NP-hard problem?",
+      "topic": "Rearranged genomes",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "which is NP-hard",
+      "finding": "The transposition event leads to the sorting by transpositions problem, which is NP-hard [5] and the best algorithm has an approximation factor of 1.375 [3]."
+    }
+  }
+}

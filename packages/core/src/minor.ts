@@ -74,6 +74,7 @@ export const MINOR_SOURCES: ReadonlySet<string> = new Set([
   'marine-names',
   'marine-species',
   'mathlib',
+  'math-comp',
   'mathlib-topics',
   'mathoverflow',
   'medical-reversals',

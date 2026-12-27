@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * that says it has settled a question itself is left out. */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'settled-debate',
   // Each result names its own.
   subfield: null,

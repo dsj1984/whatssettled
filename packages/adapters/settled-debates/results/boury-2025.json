@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s13015-025-00278-6",
+  "published": "2025-10-24",
+  "title": "RNA inverse folding can be solved in linear time for structures without isolated stacks or base pairs",
+  "authors": "Boury et al. (2025)",
+  "results": {
+    "rna-design": {
+      "title": "Is designing an RNA strand that folds into a given shape an NP-hard problem?",
+      "topic": "Folding of RNA",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "finally showed the NP-hardness",
+      "finding": "The classic complexity of inverse folding was only settled, in 2020, when Bonnet et al. [3] finally showed the NP-hardness of RNA folding in a classic base pairs maximization setting."
+    }
+  }
+}

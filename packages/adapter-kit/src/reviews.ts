@@ -16,10 +16,13 @@ const resultSchema = z.strictObject({
   /** Where the page stands, for a source whose reviews are about more than one subject. */
   subfield: z
     .string()
-    .regex(/^(?:\d{4}|own:[a-z-]+)$/)
+    .regex(/^(?:\d{4}|own:[a-z-]+|msc:\d{2})$/)
     .optional(),
   /** How the audit's rules read the finding. A probable effect is rated, and not confirmed. */
   result: z.enum([
+    // The first two are for a class of mathematics, where a proof decides.
+    'proved',
+    'disproved',
     'confirmed',
     'candidate',
     'mixed',
@@ -115,7 +118,7 @@ export function defineReviewAdapter({
         label: 'The question',
         question: null,
         subfield,
-        tier: 'empirical',
+        tier: subfield.startsWith('msc:') ? 'formal' : 'empirical',
         value: result.result,
         word: result.word,
         url: record.url,

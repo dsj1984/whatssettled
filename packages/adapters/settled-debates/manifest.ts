@@ -11,7 +11,7 @@ export const manifest = defineManifest({
   minIntervalMs: 0,
   staleAfterHours: 1500,
   upstream: null,
-  tiers: ['empirical'],
+  tiers: ['empirical', 'formal'],
   // Sentences of finished papers, copied once. Nothing needs to be kept up.
   file: { dir: 'packages/adapters/settled-debates/results', extensions: ['.json'] },
   license: {
@@ -24,7 +24,7 @@ export const manifest = defineManifest({
     robotsAllowed: true,
     checkedAt: '2026-12-26',
   },
-  attribution: 'The authors of 56 papers, each named on its page',
+  attribution: 'The authors of 63 papers, each named on its page',
   stores: [
     'title',
     'authors',
