@@ -46,7 +46,9 @@ At least one quote must state the answer itself.
 - Plain words and short sentences: 25 words at most, one idea each.
 - Explain a term that the explanation above does not explain, or do without it.
 - State facts calmly. No praise, no drama, no exclamation marks. Never mention the
-  pack, the page or the registry.
+  pack, the page, the registry, "the sources" or a list that the question comes from,
+  such as Wikipedia's lists of common misconceptions. If something is not known, say
+  that it is not known, or leave it out.
 - American spelling.
 - Allowed markup: `$...$` around mathematics in LaTeX, `**bold**` and `*italic*`. No
   links, lists or headings. Use a dollar sign only for mathematics.
