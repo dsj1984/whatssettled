@@ -141,7 +141,11 @@ const ENOUGH_TO_JUMP = 4;
     </div>
 
     {finding && <Finding finding={finding} id={page.statements[0]?.id} />}
-    {listed && <Listed listed={listed} id={page.statements[0]?.id} />}
+    {listed && (
+      <Listed listed={listed} id={page.statements[0]?.id}>
+        {page.outcome && <Outcome {...page.outcome} />}
+      </Listed>
+    )}
     {isProof && (
       <Answer>
         <div class:list={['groups', { split: filled.length > 1 }]}>
@@ -168,7 +172,7 @@ const ENOUGH_TO_JUMP = 4;
         {groups.filter(({ rows }) => rows.length === 0).map(({ empty }) => <p class="foot">{empty}</p>)}
       </Answer>
     )}
-    {page.outcome && <Outcome {...page.outcome} />}
+    {page.outcome && !listed && <Outcome {...page.outcome} />}
     {
       page.unreachable.map((note) => (
         <p class="bar mt-4">{note}</p>
