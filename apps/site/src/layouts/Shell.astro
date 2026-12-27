@@ -6,6 +6,7 @@ import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
 import { ANALYTICS_TOKEN, reportUrl } from '../lib/links.ts';
+import { NEW_TAB_NOTE } from '../lib/new-tabs.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
@@ -135,6 +136,7 @@ const canonical = new URL(
         </p>
       </div>
     </footer>
+    <p id={NEW_TAB_NOTE} hidden>Opens in a new tab</p>
     <script src="../scripts/page.ts"></script>
     {
       !sample && (

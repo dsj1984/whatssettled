@@ -186,6 +186,9 @@ it out, so wording is tested without a browser.
 - Say what is missing as plainly as what is there.
 - No exclamation marks, no "breakthrough", no talk of labs racing.
 - Buttons and links say what they do: "Report an error".
+- Links to other sites open in a new tab, and links within the site do not (the owner,
+  2026-12-27). `src/middleware.ts` does this for every page and tells screen readers, so
+  write a plain link.
 - American spelling. Dates read "Dec 19, 2026".
 
 ## Plain-language explanations
