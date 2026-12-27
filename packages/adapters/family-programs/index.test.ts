@@ -29,7 +29,7 @@ describeAdapterContract(adapter, {
 it('tells a program that helps from one that did not', () => {
   expect(factsOf("Does “'Ohana Conferencing” help children and their families?")).toMatchObject({
     page: { subfields: ['own:families'] },
-    positions: [{ value: 'not_replicated', original_word: 'Does Not Currently Meet Criteria' }],
+    positions: [{ value: 'inconclusive', original_word: 'Does Not Currently Meet Criteria' }],
   });
   expect(
     factsOf('Does “Mindfulness-Based Cognitive Therapy” help children and their families?'),

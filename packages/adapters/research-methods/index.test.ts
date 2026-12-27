@@ -64,7 +64,7 @@ it('calls no effect mixed when the experiments differ considerably', () => {
   for (const { native_id, fields } of records.filter(({ url }) => url.includes('MR000008'))) {
     const { result, spread = 0, word } = Object(fields);
     if (word !== 'no evidence for an effect') expect(result, native_id).toBe('confirmed');
-    else expect(result, native_id).toBe(spread >= 75 ? 'mixed' : 'not_replicated');
+    else expect(result, native_id).toBe(spread >= 75 ? 'mixed' : 'inconclusive');
   }
 });
 

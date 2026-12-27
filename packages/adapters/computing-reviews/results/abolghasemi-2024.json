@@ -8,7 +8,7 @@
       "title": "Do language models forecast shop sales better than people?",
       "topic": "Forecasting",
       "subfield": "own:forecasting",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "do not consistently outperform humans",
       "finding": "The findings indicate that LLMs do not consistently outperform humans in forecasting accuracy and that advanced statistical forecasting models do not uniformly enhance the performance of either human forecasters or LLMs.",
       "participants": 123

@@ -6,7 +6,7 @@ import { manifest } from './manifest.ts';
  * of 2026. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'looted-art',
   tier: 'by subject',
   speaks: false,

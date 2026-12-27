@@ -1464,7 +1464,7 @@ Allowed values live in `packages/core/src/vocab/<tier>.ts`.
 | --- | --- | --- |
 | `formal` | As in 3.3 | The nine in 3.3 |
 | `computational` | `reported`, `reproduced`, `not_reproduced`, `superseded`, `solved_unspecified`, `stated_open` | All but `formalized` and `machine_checked`, plus `reproduced` and `retracted` |
-| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `stated_open`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
+| `empirical` | `candidate`, `reported`, `confirmed`, `mixed`, `not_replicated`, `unlikely`, `inconclusive`, `disputed`, `refuted`, `retracted`, `solved_unspecified`, `stated_open`, `discarded`, `assessed_high`, `assessed_medium`, `assessed_low` | Same |
 | `interpretive` | `argued`, and `solved_unspecified` or `stated_open` for a puzzle such as an unread script | None yet |
 | `security` | `broken`, `partly_broken`, `attack_reported`, `quantum_broken`, `flaws_reported`, `no_attack_listed`, `approved`, `approved_with_limits`, `being_retired`, `not_approved` | None yet |
 
@@ -1522,16 +1522,23 @@ These rules come first when a source with a list of its own takes a position:
 | E8 | Listed as `confirmed` | Listed as confirmed by {source}. |
 | E2 | Listed as `refuted` | Listed as refuted by {source}. |
 | E16 | Listed as `retracted` | Listed as retracted by {source}. |
+| E46 | `not_replicated` by organizations that answer questions only | No, according to {source}. |
 | E15 | Listed as `not_replicated` | Tested and not found, according to {source}. |
+| E44 | Listed as `unlikely` | Considered unlikely, according to {source}. A second sentence names a source that sees some evidence, or too little. |
 | E14 | Listed as `disputed` or `mixed` | Listed as disputed by {source}, or Listed with mixed results by {source}. |
 | E18 | Rated by an assessment | Stated with high confidence by {source}. |
 | E42 | `candidate` by panels that give advice only, and nothing above | Weakly recommended by {source}. |
 | E27 | `candidate` by reviews of the evidence only, and nothing above | Some evidence supports it, according to {source}. That is not enough to be sure. |
 | E12 | Listed as `candidate`, and nothing above | Listed as a candidate by {source}. Not confirmed yet. |
+| E45 | `inconclusive`, and nothing above | No clear answer, according to {source}. |
 | E25 | Only listed as `stated_open` | Listed as open by {source}. We have not checked whether it still is. |
 | E32 | Only listed as `stated_open`, by reviews or panels | Too little evidence to say, according to {source}. |
 
-What a source's word rests on is in `packages/core/src/verdict-kinds.ts`, since 2026-12-26, after an outside review: a review of the evidence, the advice of a panel, or the decision of a regulator. A source without a line there keeps a list. The positions stay the same, so the rings, the disagreements and the API do not depend on it. The consensus of experts who rate how sure they are is E18, and early approvals of drugs are E19 to E21.
+**When a test counts as "not found"** (since 2026-12-27, after an outside review): only when the source itself says that the effect is absent, next to nothing or the opposite, or gives a range too narrow for one that matters. "No significant effect" or "no clear evidence" alone is `inconclusive`, and "unlikely" is `unlikely`. Neither counts as settled.
+
+**Quotation marks** stand only around what a source says word for word. Sources that give a mark, a number or a place on a list are in `packages/core/src/source-words.ts`, and the page prints our description of them without marks. The same file names the sources whose sentences we wrote, which are never "quoted from" them.
+
+What a source's word rests on is in `packages/core/src/verdict-kinds.ts`, since 2026-12-26, after an outside review: a review of the evidence, the answer of an organization to a common question, the advice of a panel, or the decision of a regulator. A source without a line there keeps a list. The positions stay the same, so the rings, the disagreements and the API do not depend on it. The consensus of experts who rate how sure they are is E18, and early approvals of drugs are E19 to E21.
 
 A source that only says `reported` leaves the page to the rules about papers above. A source can pass on the verdict of somebody else, such as an expert group. The position then names that party in `said_by`, and two parties in one source can disagree.
 
@@ -2131,7 +2138,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
-5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label. Then **words used here**
+5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label where a source names a use. Without one the last part is "Why people study it". Then **words used here**
 6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that they do not count as evidence
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
@@ -2263,7 +2270,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 - *Direct:* a documented use exists. Cite it.
 - *Indirect:* the subject is used, but this answer would not change that use. Say both halves.
-- *None known:* "There is no known practical use. Mathematicians study it because {reason}."
+- *None known:* no source that we read names a use. Say why people study it. The page prints no label, because that a use is missing from our sources does not show that there is none.
 
 #### Uncertainty wording
 

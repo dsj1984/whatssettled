@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * Attribution. A study finds a role, finds none, or cannot tell. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'weather-attribution',
   guards: { minRecords: 120, maxChangePct: 10, maxGonePct: 5 },
 });

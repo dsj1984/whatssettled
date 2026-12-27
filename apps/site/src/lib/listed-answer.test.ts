@@ -9,7 +9,16 @@ function page(facts: Record<string, string>, word = 'Solved', status = 'settled'
     says: null,
     isQuestion: false,
     lines: [
-      { who: 'A', through: null, url: '', mark: 'listed', says: 'Solved', word, when: '2014' },
+      {
+        who: 'A',
+        through: null,
+        url: '',
+        mark: 'listed',
+        says: 'Solved',
+        word,
+        isQuote: true,
+        when: '2014',
+      },
     ],
     answers: [],
     facts: Object.entries(facts).map(([name, value]) => ({ name, value })),

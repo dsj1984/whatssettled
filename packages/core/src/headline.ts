@@ -8,6 +8,7 @@ import { dissentSentence, listNames } from './names.ts';
 import { currentPositions, speakerOf, type Verdict, verdictOf } from './positions.ts';
 import type { Paper, Position, StatementStatus, StatusVector } from './records.ts';
 import { securityHeadline } from './security-headline.ts';
+import { isQuoted } from './source-words.ts';
 import { claimsOnStatements, type StatementClaim } from './statement-claims.ts';
 import type { Dataset } from './tables.ts';
 import { type VerdictKind, verdictKindOf } from './verdict-kinds.ts';
@@ -75,6 +76,8 @@ export interface Listed {
   readonly value: string;
   /** The word the source uses itself. */
   readonly word: string;
+  /** Set when the word is our description, which never stands in quotation marks. */
+  readonly described?: boolean;
   /** The list says it in its own name, and not in the name of somebody else. */
   readonly by_list: boolean;
   /** Set when its word rests on more than a list. */
@@ -338,6 +341,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
       name: nameOf(position),
       value: position.value,
       word: position.original_word,
+      described: !isQuoted(position.source_id),
       by_list: position.said_by === null,
       kind: verdictKindOf(position.source_id),
     };

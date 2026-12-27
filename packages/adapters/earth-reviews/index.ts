@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * support or reject a claim. A single study of a debated question is mostly a candidate. */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
   keyPrefix: 'earth-review',
   // Each result names its own.
   subfield: null,

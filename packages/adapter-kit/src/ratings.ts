@@ -54,7 +54,10 @@ export interface RatingSource extends Pick<Adapter, 'guards' | 'parserVersion'> 
   readonly subfield: string;
   /** What each word of the source says about "does it work?". */
   readonly ratings: Readonly<
-    Record<string, 'confirmed' | 'candidate' | 'mixed' | 'not_replicated'>
+    Record<
+      string,
+      'confirmed' | 'candidate' | 'mixed' | 'not_replicated' | 'unlikely' | 'inconclusive'
+    >
   >;
 }
 

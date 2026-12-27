@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * that watch them. Questions about maps, products and safety advice are left out. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
   keyPrefix: 'earth-answer',
   guards: { minRecords: 103, maxChangePct: 10, maxGonePct: 5 },
 });

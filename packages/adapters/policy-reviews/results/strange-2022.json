@@ -8,7 +8,7 @@
       "title": "Does treating opioid addiction with medication keep people out of prison?",
       "topic": "Prison and probation",
       "subfield": "own:crime",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "nonsignificant",
       "finding": "Mean effects were nonsignificant for reincarceration",
       "effect": "odds ratio 0.93"
@@ -17,7 +17,7 @@
       "title": "Does treating opioid addiction with medication prevent new arrests?",
       "topic": "Prison and probation",
       "subfield": "own:crime",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "rearrest",
       "finding": "Mean effects were nonsignificant for reincarceration (odds ratio [OR] = 0.93 [0.68, 1.26], SE = .16), rearrest",
       "effect": "odds ratio 1.47"

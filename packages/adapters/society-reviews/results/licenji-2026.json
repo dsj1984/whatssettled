@@ -8,7 +8,7 @@
       "title": "Do people trust news less when it is labeled as written by AI?",
       "topic": "News",
       "subfield": "3315",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "not associated with a consistent \"AI penalty\"",
       "finding": "Across heterogeneous designs, AI provenance cues were not associated with a consistent \"AI penalty\": most extractable results indicated no difference between AI-attributed and human-attributed news, and observed effects were typically conditional on topic, baseline trust, outlet/source cues, and whether human oversight was signalled"
     }

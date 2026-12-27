@@ -7,14 +7,15 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineRatingAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'job-program',
   subfield: 'own:jobs',
   ratings: {
     'Well-supported': 'confirmed',
     Supported: 'candidate',
     'Mixed support': 'mixed',
-    'Not supported': 'not_replicated',
+    // Its own words: "the program is unlikely to improve a given outcome".
+    'Not supported': 'unlikely',
   },
   guards: { minRecords: 360, maxChangePct: 10, maxGonePct: 5 },
 });

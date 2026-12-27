@@ -1,6 +1,9 @@
 import {
   answersOf,
   factsOf,
+  isPrediction,
+  isQuoted,
+  isStatedByUs,
   type Problem,
   type StatementAnswer,
   type StatementFact,
@@ -25,6 +28,8 @@ export interface ListedLine {
   mark: StatusMark;
   says: string;
   word: string;
+  /** Whether the source says exactly this, so that it may stand in quotation marks. */
+  isQuote: boolean;
   when: string;
 }
 
@@ -147,6 +152,8 @@ const MARKS: Readonly<Record<string, StatusMark>> = {
   refuted: 'problem',
   retracted: 'problem',
   not_replicated: 'problem',
+  unlikely: 'none',
+  inconclusive: 'none',
   disputed: 'problem',
   mixed: 'problem',
   proved: 'listed',
@@ -201,29 +208,44 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const wording = (index.versionsByStatement.get(statement.id) ?? []).at(-1);
   const record = index.recordVersions.get(wording?.source_record_version_id ?? '');
   const source = index.sources.get(record?.source_record_id.split(':')[0] ?? '');
-  const { url, our_words: isOurs } = wording?.context_json ?? {};
+  const { url, our_words } = wording?.context_json ?? {};
   const isQuestion = tier === 'formal';
   const status = statusOfRule(headline_rule).slug;
   const topic = wording ? topicOf(wording.context_json) : null;
   const answers = wording ? answersOf(wording.context_json) : [];
   const positions = currentPositions(index, statement.id);
-  const text = wording && wording.body !== problem.title ? wording.body : null;
+  const isStated = isStatedByUs(source?.id ?? '');
+  const isOurs = our_words || isStated;
+  const body = wording && wording.body !== problem.title ? wording.body : null;
+  // A sentence that says yes would read like the answer under a question, so the title stands alone.
+  const isRepeat = isStated && problem.title.endsWith('?');
+  const text = isRepeat
+    ? null
+    : body && isPrediction(source?.id ?? '')
+      ? `The prediction: ${body}`
+      : body;
   // A paper stands behind it, and the title is our question about its sentence.
   const isAskedByTitle = problem.title.endsWith('?') && positions.some((each) => each.said_by);
+  const usual: Reading = topic
+    ? TOPIC_READING
+    : answers.length > 0
+      ? DISEASE_READING
+      : status === 'settled' && !isQuestion
+        ? SETTLED_READING
+        : status === 'open' && !isQuestion
+          ? OPEN_READING
+          : tier === 'interpretive' && !positions.every(givesDates)
+            ? VIEW_READING
+            : tier && tier in READING
+              ? READING[tier as keyof typeof READING]
+              : READING.empirical;
+  const quoted = positions.filter(({ source_id }) => isQuoted(source_id)).length;
+  const reading =
+    usual.isQuote && quoted < positions.length
+      ? { ...usual, words: 'In detail', isQuote: quoted > 0 }
+      : usual;
   return {
-    reading: topic
-      ? TOPIC_READING
-      : answers.length > 0
-        ? DISEASE_READING
-        : status === 'settled' && !isQuestion
-          ? SETTLED_READING
-          : status === 'open' && !isQuestion
-            ? OPEN_READING
-            : tier === 'interpretive' && !positions.every(givesDates)
-              ? VIEW_READING
-              : tier && tier in READING
-                ? READING[tier as keyof typeof READING]
-                : READING.empirical,
+    reading,
     status,
     headline: headlineText(index, statement),
     says:
@@ -243,6 +265,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
       mark: MARKS[position.value] ?? 'none',
       says: capitalize(positionWord(position)),
       word: position.original_word,
+      isQuote: usual.isQuote && isQuoted(position.source_id),
       when: position.asserted_at
         ? formatDate(position.asserted_at)
         : `Seen on ${formatDate(position.observed_at)}`,

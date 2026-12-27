@@ -35,10 +35,12 @@ it('says whether a work went back, and when', () => {
   expect(factsOf('wikipedia-grawi-marc-foxes')).toMatchObject({
     page: {
       key: 'looted-art:wikipedia-grawi-marc-foxes',
-      title: 'Should “The Foxes” by Franz Marc go back to the heirs of Kurt Grawi?',
+      title: 'Was “The Foxes” by Franz Marc returned to the heirs of Kurt Grawi?',
       subfields: ['own:provenance'],
     },
-    positions: [{ value: 'solved_unspecified', original_word: 'returned', asserted_at: '2021' }],
+    positions: [
+      { value: 'solved_unspecified', original_word: 'return agreed', asserted_at: '2021' },
+    ],
   });
 });
 

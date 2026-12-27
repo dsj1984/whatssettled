@@ -102,6 +102,8 @@ const UNSETTLED = new Set([
   'disputed',
   'argued',
   'reported',
+  'unlikely',
+  'inconclusive',
   'mixed',
   'partly_settled',
   'approved_early',

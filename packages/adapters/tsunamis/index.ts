@@ -1,6 +1,6 @@
 import { defineAdapter, listedFacts, type RawItem, readStatus } from '@whatssettled/adapter-kit';
 import { z } from 'zod';
-import { manifest, TSUNAMIS } from './manifest.ts';
+import { manifest } from './manifest.ts';
 
 const eventSchema = z.strictObject({
   id: z.int().positive(),
@@ -38,8 +38,8 @@ const VALUES = {
   'probable tsunami': 'candidate',
   'questionable tsunami': 'stated_open',
   'very doubtful tsunami': 'stated_open',
-  'event that only caused a seiche or disturbance in an inland river': 'discarded',
-  'erroneous entry': 'discarded',
+  'event that only caused a seiche or disturbance in an inland river': 'refuted',
+  'erroneous entry': 'refuted',
 } as const;
 
 type When = Pick<z.infer<typeof eventSchema>, 'year' | 'month' | 'day'>;
@@ -61,13 +61,16 @@ function whereOf(place: string, country: string | null): string {
   return !country || ofUs || place.includes(country) ? near : `${near} (${country})`;
 }
 
+/** The page of an event, by its number. */
+const EVENTS = 'https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/';
+
 const listOf = (item: RawItem) => listSchema.parse(JSON.parse(item.body)).events;
 const keyOf = (event: z.infer<typeof eventSchema>) => `${event.place}, ${dateOf(event)}`;
 
 /** Every wave in the world's historical record that somebody has called a tsunami, true or not. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const events = listOf(item);
@@ -77,7 +80,7 @@ export const adapter = defineAdapter({
       const { id, place, ...fields } = event;
       return {
         native_id: String(id),
-        url: TSUNAMIS,
+        url: `${EVENTS}${id}`,
         title: place,
         fields: { ...fields, namesake: (seen.get(keyOf(event)) ?? 0) > 1 },
       };

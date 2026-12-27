@@ -7,14 +7,14 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineRatingAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'family-program',
   subfield: 'own:families',
   ratings: {
     'Well-supported': 'confirmed',
     Supported: 'candidate',
     Promising: 'candidate',
-    'Does Not Currently Meet Criteria': 'not_replicated',
+    'Does Not Currently Meet Criteria': 'inconclusive',
   },
   guards: { minRecords: 115, maxChangePct: 10, maxGonePct: 5 },
 });

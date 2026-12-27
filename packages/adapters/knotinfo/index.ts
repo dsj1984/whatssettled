@@ -45,15 +45,19 @@ const symbolOf = (name: string) =>
 /** "[2,3]" is "2 or 3". */
 const inWords = (range: string) => range.replace(/[[\]]/g, '').split(',').join(' or ');
 
+/** The page of a knot, by its name. */
+const KNOT =
+  'https://knotinfo.org/results.php?searchmode=singleknot&submittype=singleknot&singleknot=';
+
 /** Closed loops of string. To undo one, the string has to pass through itself some number of times. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     rowsIn(item).map(({ name, alternating, ...row }) => ({
       native_id: name,
-      url: manifest.homeUrl,
+      url: `${KNOT}${name}`,
       title: symbolOf(name),
       fields: { ...row, is_alternating: alternating === 'Y' },
     })),

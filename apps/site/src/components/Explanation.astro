@@ -14,17 +14,16 @@ interface Props {
 const { body, note, citations } = Astro.props;
 type Cited = ExplanationBody['one_line'];
 
-const USE = {
-  direct: 'Directly useful.',
-  indirect: 'Indirectly useful.',
-  none_known: 'No known practical use.',
-} as const;
+// "None known" only means that the sources we read name no use, so the page claims nothing.
+const USE = { direct: 'Directly useful.', indirect: 'Indirectly useful.' } as const;
+const { kind } = body.real_world;
 const parts: { title: string; lead?: string; paragraphs: Cited[] }[] = [
   { title: 'What is being asked', paragraphs: body.what_is_asked },
   { title: 'Why it matters', paragraphs: body.why_it_matters },
   {
-    title: 'What it changes in the real world',
-    lead: USE[body.real_world.kind],
+    ...(kind === 'none_known'
+      ? { title: 'Why people study it' }
+      : { title: 'What it changes in the real world', lead: USE[kind] }),
     paragraphs: body.real_world.text,
   },
 ];

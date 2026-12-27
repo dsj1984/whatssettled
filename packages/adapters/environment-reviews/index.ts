@@ -7,7 +7,7 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
   keyPrefix: 'environment-review',
   // Each result names its own.
   subfield: null,

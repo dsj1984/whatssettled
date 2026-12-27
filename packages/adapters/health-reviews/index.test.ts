@@ -32,7 +32,9 @@ it('gives a clear answer only where the review is highly certain', () => {
       records.find((each) => each.native_id === native_id) as (typeof records)[number],
     ).positions;
     const isClear = ['confirmed', 'not_replicated'].includes(position?.value ?? '');
-    expect(isClear, native_id).toBe(fields.certainty === 'high');
+    // A review can be highly certain of its numbers, and they can still point neither way.
+    const isOpen = position?.value === 'inconclusive';
+    expect(isClear || isOpen, native_id).toBe(fields.certainty === 'high');
   }
 });
 

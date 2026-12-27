@@ -40,11 +40,14 @@
       "decided": "2025"
     },
     "europe": {
-      "title": "Was it 48.8 °C in Sicily in 2021, a record for mainland Europe?",
+      "title": "Did Sicily set the heat record of continental Europe in 2021?",
       "verdict": "settled",
       "word": "has officially confirmed a new record temperature",
       "url": "https://wmo.int/media/press-release/wmo-confirms-verification-of-new-continental-european-temperature-record",
-      "decided": "2024"
+      "decided": "2024",
+      "details": {
+        "The answer": "Yes. The World Meteorological Organization confirmed 48.8 °C on 11 August 2021 as the record for continental Europe"
+      }
     },
     "arctic": {
       "title": "Did it reach 38 °C north of the Arctic Circle in 2020?",

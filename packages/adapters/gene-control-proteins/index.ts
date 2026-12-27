@@ -27,7 +27,7 @@ const ASSESSMENTS = {
   // Worked out from a close relative, and not measured.
   'Inferred motif': 'candidate',
   'Likely to be sequence specific TF': 'stated_open',
-  'Unlikely to be sequence specific TF': 'not_replicated',
+  'Unlikely to be sequence specific TF': 'unlikely',
 } as const;
 
 const HOW_KNOWN = {
@@ -47,7 +47,7 @@ const rowsIn = (item: RawItem) => z.array(rowSchema).parse(parseCsv(item.body));
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     rowsIn(item).map(({ ensembl, symbol, ...fields }) => ({

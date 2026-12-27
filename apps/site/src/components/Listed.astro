@@ -84,7 +84,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
               {line.through && <span class="block small dim font-normal">Listed by {line.through}</span>}
             </th>
             <td role="cell" data-l="It says"><span class="cell"><Mark mark={line.mark} /><span>{line.says}</span></span></td>
-            <td role="cell" data-l={reading.words}>{reading.isQuote ? `“${line.word}”` : line.word}</td>
+            <td role="cell" data-l={reading.words}>{line.isQuote ? `“${line.word}”` : line.word}</td>
             <td role="cell" data-l="When">{line.when}</td>
           </tr>
         ))

@@ -26,7 +26,8 @@ const RATINGS = {
   'Positive Effects': 'confirmed',
   'Potentially Positive Effects': 'candidate',
   'Mixed Effects': 'mixed',
-  'No Discernible Effects': 'not_replicated',
+  // No study found a clear effect, good or bad.
+  'No Discernible Effects': 'inconclusive',
   'Potentially Negative Effects': 'not_replicated',
   'Negative Effects': 'not_replicated',
 } as const;
@@ -34,7 +35,7 @@ const RATINGS = {
 /** What a program for schools or colleges does for its students, as the Clearinghouse rates it. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: (item) =>
     listSchema.parse(JSON.parse(item.body)).map(({ id, title, ...fields }) => ({

@@ -11,7 +11,7 @@
   "answers": {
     "12484": {
       "title": "Did climate change make the heavy rain in coastal Southern California in December 2026 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "no clear increase or decrease in extreme 2-day rainfall due to climate change",
       "entry": "No clear climate change signal in El Niño-driven extreme rainfall in coastal Southern California, despite strong ocean warming",
       "url": "https://www.worldweatherattribution.org/no-clear-climate-change-signal-in-el-nino-driven-extreme-rainfall-in-coastal-southern-california-despite-strong-ocean-warming/",
@@ -542,7 +542,7 @@
     },
     "2735": {
       "title": "Did climate change cause the drought that lowered the Panama Canal in 2023?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "cannot conclude that the observed drying is attributable to human-caused climate change",
       "entry": "Low water levels in Panama Canal due to increasing demand exacerbated by El Niño event",
       "url": "https://www.worldweatherattribution.org/low-water-levels-in-panama-canal-due-to-increasing-demand-exacerbated-by-el-nino-event/",
@@ -569,7 +569,7 @@
     },
     "2673": {
       "title": "Did climate change make the drought in southern Africa in early 2024 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "climate change did not emerge as the significant driver",
       "entry": "El Niño key driver of drought in highly vulnerable Southern African countries",
       "url": "https://www.worldweatherattribution.org/el-nino-key-driver-of-drought-in-highly-vulnerable-southern-african-countries/",
@@ -713,7 +713,7 @@
     },
     "1990": {
       "title": "Did climate change make the rain behind the Emilia-Romagna floods of May 2023 in Italy more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "there is no significant trend in the 21-day spring rainfall",
       "entry": "Limited net role for climate change in heavy spring rainfall in Emilia-Romagna",
       "url": "https://www.worldweatherattribution.org/limited-net-role-for-climate-change-in-heavy-spring-rainfall-in-emilia-romagna/",
@@ -758,7 +758,7 @@
     },
     "1757": {
       "title": "Did climate change reduce the rain in Argentina and Uruguay in late 2022?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "does not lead to a significant climate change signal",
       "entry": "Vulnerability and high temperatures exacerbate impacts of ongoing drought in Central South America",
       "url": "https://www.worldweatherattribution.org/vulnerability-and-high-temperatures-exacerbate-impacts-of-ongoing-drought-in-central-south-america/",
@@ -866,7 +866,7 @@
     },
     "1558": {
       "title": "Did climate change make the rain behind the Vietnam floods of October 2020 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "no significant evidence that human-caused climate change has changed the probability or intensity",
       "entry": "Limited role of climate change in October 2020 Vietnam flooding",
       "url": "https://www.worldweatherattribution.org/limited-role-of-climate-change-in-october-2020-vietnam-flooding/",
@@ -875,7 +875,7 @@
     },
     "1540": {
       "title": "Did climate change make the drought in southern Madagascar of 2019 to 2021 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "has not significantly increased due to human-caused climate change",
       "entry": "Factors other than climate change are the main drivers of recent food insecurity in Southern Madagascar",
       "url": "https://www.worldweatherattribution.org/factors-other-than-climate-change-are-the-main-drivers-of-recent-food-insecurity-in-southern-madagascar/",
@@ -983,7 +983,7 @@
     },
     "857": {
       "title": "Did climate change make the storms Friederike and Eleanor of January 2018 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "no significant influence on storms like the two studied",
       "entry": "Stormy January over western Europe, 2018",
       "url": "https://www.worldweatherattribution.org/the-stormy-month-of-january-2018-over-western-europe/",
@@ -1046,7 +1046,7 @@
     },
     "836": {
       "title": "Did climate change reduce the rain in Kenya in the drought of 2016 to 2017?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "no detectable trend in rainfall",
       "entry": "Severe drought in Kenya, 2016–17",
       "url": "https://www.worldweatherattribution.org/kenya-drought-2016/",
@@ -1118,7 +1118,7 @@
     },
     "766": {
       "title": "Did climate change make the rain behind the Chennai floods of December 2015 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "No effect of human-induced climate change was detected",
       "entry": "Chennai floods, December 2015",
       "url": "https://www.worldweatherattribution.org/chennai-floods-december-2015/",
@@ -1127,7 +1127,7 @@
     },
     "854": {
       "title": "Did climate change make the drought in southeastern Brazil of 2014 to 2015 more likely?",
-      "verdict": "not_found",
+      "verdict": "unlikely",
       "word": "likely not increased due to human-induced greenhouse gas emissions",
       "entry": "Main drivers of drought in south east Brazil, 2014–15",
       "url": "https://www.worldweatherattribution.org/southeast-brazil-drought-2014-2015/",
@@ -1136,7 +1136,7 @@
     },
     "691": {
       "title": "Did climate change make the drought in Ethiopia in 2015 more likely?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "No influence of climate change could be found",
       "entry": "Ethiopia drought, 2015 – a livelihood crisis",
       "url": "https://www.worldweatherattribution.org/ethiopia-drought-2015/",

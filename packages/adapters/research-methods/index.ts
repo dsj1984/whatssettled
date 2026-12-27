@@ -8,7 +8,7 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
   keyPrefix: 'research-method',
   subfield: 'own:research-on-research',
   guards: { minRecords: 40, maxChangePct: 10, maxGonePct: 5 },

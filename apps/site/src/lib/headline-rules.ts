@@ -332,7 +332,17 @@ export const LISTED_HEADLINE_TABLE = [
   {
     rule: 'E15',
     say: 'Tested and not found, according to (source).',
-    when: 'The source knows of attempts that failed',
+    when: 'The source knows of attempts that failed, or a review says that there is no effect or next to none',
+  },
+  {
+    rule: 'E46',
+    say: 'No, according to (source).',
+    when: 'An organization answers the question with a no',
+  },
+  {
+    rule: 'E44',
+    say: 'Considered unlikely, according to (source).',
+    when: 'The source doubts it, and nobody has ruled it out',
   },
   {
     rule: 'E14',
@@ -353,6 +363,11 @@ export const LISTED_HEADLINE_TABLE = [
     rule: 'E12',
     say: 'Listed as a candidate by (source). Not confirmed yet.',
     when: 'No list has confirmed it',
+  },
+  {
+    rule: 'E45',
+    say: 'No clear answer, according to (source).',
+    when: 'A review weighed the studies and found no clear effect, which does not rule one out',
   },
   {
     rule: 'E32',

@@ -8,7 +8,7 @@
       "title": "Do reviewers judge a change differently when they know that AI wrote it?",
       "topic": "Writing software",
       "subfield": "own:software-engineering",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no statistically supported effect",
       "finding": "In contrast, provenance labels had no statistically supported effect on review outcomes."
     }
