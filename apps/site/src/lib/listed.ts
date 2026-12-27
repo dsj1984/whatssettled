@@ -9,7 +9,7 @@ import {
   topicOf,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
-import { currentPositions, positionWord, speakerName } from './disagreements.ts';
+import { currentPositions, givesDates, positionWord, speakerName } from './disagreements.ts';
 import { type Finding, noticeOf } from './finding.ts';
 import { headlineText } from './settled-answer.ts';
 import { headlineOf, partyOf } from './status.ts';
@@ -71,6 +71,15 @@ const READING = {
 /** For a question outside mathematics that a reference work calls settled. */
 const SETTLED_READING: Reading = {
   text: 'We pass on what a reference work says. “Settled” means that it lists the question as answered, or the theory as given up. Science can still come back to it.',
+  anchor: 'lists',
+  link: 'How we read lists',
+  words: 'In its words',
+  isQuote: true,
+};
+
+/** For a question on which a source argues for an answer other than dates. */
+const VIEW_READING: Reading = {
+  text: 'We pass on what each source argues, and none is marked as right. Other scholars can read the same evidence differently.',
   anchor: 'lists',
   link: 'How we read lists',
   words: 'In its words',
@@ -197,6 +206,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const status = statusOfRule(headline_rule).slug;
   const topic = wording ? topicOf(wording.context_json) : null;
   const answers = wording ? answersOf(wording.context_json) : [];
+  const positions = currentPositions(index, statement.id);
   const text = wording && wording.body !== problem.title ? wording.body : null;
   return {
     reading: topic
@@ -207,9 +217,11 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
           ? SETTLED_READING
           : status === 'open' && !isQuestion
             ? OPEN_READING
-            : tier && tier in READING
-              ? READING[tier as keyof typeof READING]
-              : READING.empirical,
+            : tier === 'interpretive' && !positions.every(givesDates)
+              ? VIEW_READING
+              : tier && tier in READING
+                ? READING[tier as keyof typeof READING]
+                : READING.empirical,
     status,
     headline: headlineText(index, statement),
     says:
@@ -222,7 +234,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
           }
         : null,
     isQuestion,
-    lines: currentPositions(index, statement.id).map((position) => ({
+    lines: positions.map((position) => ({
       who: speakerName(index, position),
       through: position.said_by ? must(index.sources, position.source_id).name : null,
       url: position.source_url,
