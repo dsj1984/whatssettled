@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/bioadv/vbad008",
+  "published": "2023-01-30",
+  "title": "SCAMPP+FastTree: improving scalability for likelihood-based phylogenetic placement",
+  "authors": "Chu and Warnow (2023)",
+  "results": {
+    "likelihood": {
+      "title": "Is finding the most likely family tree of a set of species an NP-hard problem?",
+      "topic": "Family trees of species",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "are NP-hard",
+      "finding": "[Both problems, the maximum likelihood tree and the maximum parsimony tree,] are NP-hard (Foulds and Graham, 1982; Roch, 2006) and the most accurate heuristics are computationally intensive or even infeasible on large trees (Park et al., 2021)."
+    },
+    "parsimony": {
+      "title": "Is finding the family tree of species that needs the fewest changes an NP-hard problem?",
+      "topic": "Family trees of species",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "are NP-hard",
+      "finding": "[Both problems, the maximum likelihood tree and the maximum parsimony tree,] are NP-hard (Foulds and Graham, 1982; Roch, 2006) and the most accurate heuristics are computationally intensive or even infeasible on large trees (Park et al., 2021)."
+    }
+  }
+}

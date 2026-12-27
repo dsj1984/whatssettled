@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/biomimetics10110763",
+  "published": "2025-11-12",
+  "title": "ACGA a Novel Biomimetic Hybrid Optimisation Algorithm Based on a HP Protein Visualizer: An Interpretable Web-Based Tool for 3D Protein Folding Based on the Hydrophobic-Polar Model",
+  "authors": "Sima et al. (2025)",
+  "results": {
+    "hp-model": {
+      "title": "Is finding the best fold of a protein on a grid, in the simple HP model, an NP-complete problem?",
+      "topic": "Folding of proteins",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "have been proved to be NP-complete",
+      "finding": "For the basic HP model, PSP problems on square lattices have been proved to be NP-complete problems by Crescenzi [42] and Berger [26]."
+    }
+  }
+}

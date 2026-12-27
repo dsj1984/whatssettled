@@ -245,7 +245,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `earth-answers` | 101 answers of the US Geological Survey, NOAA and the World Meteorological Organization, in this repository | Copied once | Pages for common beliefs about earthquakes, volcanoes, the ocean and storms, and for weather records, positions | Root |
 | `earth-reviews` | The conclusions of 129 papers, in this repository | Copied once | Pages for water, oceans, weather, natural hazards, maps and fossils, positions | Root |
 | `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
-| `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
+| `settled-debates` | Sentences of 63 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology, planets and the mathematics of biology, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `looted-art`, `spoliation-panel` | Claims for looted and disputed objects from Wikipedia, and 21 reports of a UK panel, in this repository | Copied once | Pages for works that went back, or did not, positions | Root |
 | `uk-wrecks` | 542 records of the UK Hydrographic Office, through EMODnet, in this repository | Copied once | Pages for ships whose wreck was seen, positions | Root |
@@ -266,6 +266,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `termination-competition` | The results of 2025, from Zenodo, in this repository | Copied once | Pages for collections of rewriting systems, with the answer for each system listed on them, positions | Root |
 | `network-verification` | The results of VNN-COMP 2026, counted in this repository | Copied once | Pages for sets of checks on neural networks, positions | Root |
 | `hol-light` | Six named theorems on Fourier series, in this repository | Copied once | Pages for theorems, positions | Root |
+| `math-comp` | 26 named theorems of a Rocq library, in this repository | Copied once | Four pages for theorems, positions | Root |
 | `scheduling-theory` | The tables of Osnabrück University, in this repository | Copied once | Pages for which schedules a computer can always plan quickly, positions | Root |
 | `rust-verification` | One page of the Verify Rust Standard Library effort | Once a week | Pages for parts of Rust's library, proved safe or not, positions | Root |
 | `verified-programs` | 78 entries of the Archive of Formal Proofs and one page of seL4, in this repository | Copied once | Pages for programs proved correct, positions | Root |

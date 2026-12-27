@@ -13,6 +13,7 @@ const items = readdirSync(folder).map((name) => ({
   body: readFileSync(path.join(folder, name), 'utf8'),
   context: {},
 }));
+const isPlace = (code: string) => /^msc:\d{2}$/.test(code) || placeOfCode(code) !== undefined;
 const records = items.flatMap((item) => readItem(adapter, item));
 const factsOf = (id: string) => {
   const record = records.find(({ native_id }) => native_id === id);
@@ -31,6 +32,14 @@ it('says how a debate ended, in the words of the paper', () => {
   expect(factsOf('boukouvala-2022-spongy-moth').page).toMatchObject({ subfields: ['own:animals'] });
 });
 
+it('says that a question of mathematics was proved or disproved, and by whose word', () => {
+  expect(factsOf('boury-2025-rna-design')).toMatchObject({
+    page: { subfields: ['msc:92'] },
+    positions: [{ value: 'proved', tier: 'formal' }],
+  });
+  expect(factsOf('shutters-2013-r-states').positions).toMatchObject([{ value: 'disproved' }]);
+});
+
 it('leaves out what a paper says it has settled itself', () => {
   for (const { native_id, fields } of records)
     expect(String(fields.finding), native_id).not.toMatch(
@@ -46,5 +55,5 @@ it('takes the deciding words from the finding', () => {
 it('asks nothing twice, and puts each question under a subject we have', () => {
   expect(new Set(records.map(({ title }) => title)).size).toBe(records.length);
   for (const { native_id, fields } of records)
-    expect(placeOfCode(String(fields.subfield)), native_id).toBeTruthy();
+    expect(isPlace(String(fields.subfield)), native_id).toBe(true);
 });

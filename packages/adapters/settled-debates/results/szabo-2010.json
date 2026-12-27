@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/1471-2105-11-570",
+  "published": "2010-11-23",
+  "title": "Reticular alignment: A progressive corner-cutting method for multiple sequence alignment",
+  "authors": "Szabó et al. (2010)",
+  "results": {
+    "alignment": {
+      "title": "Is lining up many DNA or protein sequences with the best total score an NP-hard problem?",
+      "topic": "Comparing sequences",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "is NP-hard",
+      "finding": "It has been proven that finding the best scoring multiple alignment under the sum-of-pairs scoring scheme is NP-hard [4], therefore it is very unlikely that any fast algorithm exists for the exact multiple sequence alignment problem."
+    }
+  }
+}

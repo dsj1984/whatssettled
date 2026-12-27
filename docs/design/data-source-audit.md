@@ -715,7 +715,7 @@ On that day 47 of 91 subjects in mathematics and computing were well covered. Mo
 
 **Not covered, and why:**
 
-- **Mathematics of biology** (class 92) has open questions and almost no settled ones. Its named theorems stand under other classes, and what is settled about living things is in the life sciences.
+- **Mathematics of biology** (class 92) had open questions and almost no settled ones, because its named theorems stand under other classes. Nine settled ones came a day later, see [the review of 2026-12-27](#mathematics-and-computing-from-the-review-of-2026-12-27).
 - **Cryptography** had no open questions, because its sources list broken and unbroken schemes, and "no attack is known" is not an open question. Six came later that day from the [Olympiad in Cryptography](https://arxiv.org/abs/2310.05641), whose papers of 2021 to 2023 are under CC BY and say which of its problems stay unsolved. Those that were solved in part are left out. Its older papers do not allow copies.
 
 ### Computing sources from the list of 2026-12-26
@@ -740,6 +740,26 @@ A second reviewer sent 23 sources that day. Six are on computing and proofs. The
 - **SV-COMP** stays out, as in three reviews before. The authors of a task state the right answer before the contest, so its results measure the programs.
 - **ARC-AGI-2** is a set of puzzles with known answers. Nothing about them is unknown. How well AI solves them belongs to the scores of AI models, and each score is one maker's or one outside run.
 - **MLPerf** lists how fast the products of vendors train and run models. The vendors send in the numbers, and each round replaces the last.
+
+### Mathematics and computing, from the review of 2026-12-27
+
+A reviewer named 18 papers and two collections for these subjects. We read every paper, and looked up each in Crossref for corrections and retractions.
+
+**Added:**
+
+| Source | Adapter | Terms | What we take |
+| --- | --- | --- | --- |
+| 7 papers | `settled-debates` | CC BY | Nine questions of mathematical biology, such as whether designing RNA is NP-hard. A later paper by other authors says how each was settled, and the page shows its sentence |
+| [Mathematical Components](https://github.com/math-comp/math-comp) and its [odd order proof](https://github.com/math-comp/odd-order) | `math-comp` | CeCILL-B, names and links only | 26 named theorems proved in Rocq. 22 have a page already and get one more proof. Four of those had no computer-checked proof on record: Burnside's theorem, Feit–Thompson, Frobenius reciprocity and Hilbert's theorem 90 |
+
+**Not used:**
+
+- **The rest of Mathematical Components.** The three files that the review names hold 518 lemmas and no named theorem. They are basic rules of rings and lattices, such as "x · (−y) = −(x · y)", and we list Mathlib, which covers the same ground, by topic. The library has about 15,400 lemmas in all.
+- **[Lichess puzzles](https://database.lichess.org/#puzzles)** (CC0). A program finds the answer first, and the puzzle is made from it. Nobody asks whether White has a mate in one in a given position, so 915,293 such pages would settle nothing. This is the reason that SV-COMP is out.
+- **Five papers on models of biology** (PMC12011307, PMC12739142, PMC13408888, PMC10814816, PMC11245555). Each builds a model and works out when it is stable. The question and the answer come from the same paper, and hold for that model only.
+- **[A sharp Trudinger type inequality](https://doi.org/10.1186/s13660-017-1522-9)** (PMC5630660). Retracted by the journal in 2019.
+- **Five other papers on mathematics** (PMC12397156, PMC12953273, PMC11543730, PMC8985966, PMC6294183). Three prove a result that no other source reports, the one on K-theory gives a bound and not the size, and the one on differential equations presents a method.
+- **Seven papers on computing** (PMC13898700, PMC12888700, PMC13120500, PMC13475784, PMC13581499, PMC11649951, PMC11996211). Three present or model a method of the authors or rank programs on one set of plants. The others are one experiment each: six genes in three antibody models, 200 people and screenshots, 100 patients and a walking robot, 20 questions to ChatGPT. One finding does not settle a question.
 
 ### Planning, software and forecasts, from the fourth review of 2026-12-26
 
