@@ -21,6 +21,7 @@ import { draftRequest, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
 import { questionState } from './questions/state.ts';
+import { pickRecent, recentProblems } from './recent.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import { type ExplainState, explainState } from './state.ts';
@@ -28,8 +29,8 @@ import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 
 const USAGE = `Usage:
-  pnpm explain run [--data dir] [--limit n] [--wait minutes]
-  pnpm explain plan [--data dir] [--limit n]       what would be written next. Costs nothing
+  pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent]
+  pnpm explain plan [--data dir] [--limit n] [--recent]   what would be written next. Costs nothing
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
   pnpm explain review <explanation> --by <actor>   a named person has read it
@@ -41,7 +42,8 @@ ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
-$${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
+$${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
+--recent also starts on notable new problems and newly settled ones, with money of their own.`;
 
 const POLL_MS = 60_000;
 /** Wikimedia asks unregistered tools to go slowly and one at a time. */
@@ -64,6 +66,7 @@ const { values, positionals } = parseArgs({
     wait: { type: 'string', default: '0' },
     by: { type: 'string' },
     writers: { type: 'string' },
+    recent: { type: 'boolean', default: false },
   },
 });
 const [command, subject, third] = positionals;
@@ -212,7 +215,13 @@ async function main(): Promise<void> {
 
   const state = await explainState.read(values.data);
   const { file, fields, long } = await readCuration();
-  const extra = new ExtraReading([...file, ...fields, ...long], data);
+  const versions = new CurrentVersions(data);
+  const found = recentProblems(data, versions);
+  const recent = {
+    all: new Set(found.map((each) => each.problem_id)),
+    start: values.recent ? pickRecent(data, state, found) : new Set<string>(),
+  };
+  const extra = new ExtraReading([...file, ...fields, ...long], data, found);
   const mathematics = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
   const longNames = long.map((each) => each.problem);
   const names = [...mathematics, ...fields.map((each) => each.problem), ...longNames];
@@ -222,7 +231,6 @@ async function main(): Promise<void> {
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
 
   if (command === 'plan') {
-    const versions = new CurrentVersions(data);
     const chosen = selectProblems(
       data,
       state,
@@ -232,6 +240,7 @@ async function main(): Promise<void> {
       limit,
       wellKnown.ids,
       more,
+      recent,
     );
     for (const each of chosen) {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
@@ -245,7 +254,7 @@ async function main(): Promise<void> {
   if (command === 'pack' && subject) {
     const problem = data.problems.find((row) => row.id === subject);
     if (!problem) throw new Error(`There is no problem ${subject}`);
-    const pack = await buildPack(problem, data, new CurrentVersions(data), extra, reader);
+    const pack = await buildPack(problem, data, versions, extra, reader);
     const user = draftRequest(pack);
     const prompt = PROMPTS[pack.wording].draft;
     console.log(`${prompt}\n-----\n${user}`);
@@ -263,7 +272,8 @@ async function main(): Promise<void> {
     limit,
     wellKnown: wellKnown.ids,
     more,
-    rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts' },
+    recent,
+    rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts', recent: 'recent' },
     otherCharges: () => [
       ...questions.batches,
       ...checkable.batches,

@@ -26,7 +26,7 @@ import {
 import type { OutcomeItem, OutcomeState } from './state.ts';
 
 const MAX_ATTEMPTS = 3;
-const ROUND = 'outcomes';
+const ROUND = 'recent';
 const WRITER: ModelSettings = { model: 'claude-opus-5-6', effort: 'low', maxOutputTokens: 6_000 };
 /** The answer often stands far down in an article, under the history of the question. */
 const ROOM: PackRoom = { firstText: 40_000, otherText: 6_000, sourceFile: 6_000 };

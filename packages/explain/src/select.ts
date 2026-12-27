@@ -17,20 +17,25 @@ import type { CurrentVersions } from './versions.ts';
  * approved on 2026-12-26, and the rest on 2026-12-27. Raise a number in a pull request, once the latest texts have been read
  * and the cost of more is approved.
  */
-const MAX_BY_GROUP: Readonly<Record<Group, number>> = { formal: 126, words: 150, more: 2_150 };
+const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent'>, number>> = {
+  formal: 126,
+  words: 150,
+  more: 2_150,
+};
 export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => sum + each);
 
 /**
  * What a text counts toward, and which money pays for it. `more` is the long list of
- * curation/well-known-more.yaml, whatever the wording. The others go by the wording.
+ * curation/well-known-more.yaml, whatever the wording. `recent` is what `recentProblems` finds,
+ * and only its money limits it. The others go by the wording.
  */
-export type Group = Wording | 'more';
+export type Group = Wording | 'more' | 'recent';
 
 export interface Candidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
   readonly wording: Wording;
-  readonly reason: 'out of date' | 'featured' | 'well known' | 'disagreement' | 'prize' | 'article';
+  readonly reason: (typeof REASONS)[number];
 }
 
 const REASONS = [
@@ -40,7 +45,17 @@ const REASONS = [
   'disagreement',
   'prize',
   'article',
+  'recent',
 ] as const;
+
+export interface RecentWork {
+  /** All that `recentProblems` finds. */
+  readonly all: ReadonlySet<string>;
+  /** Those to start on now. */
+  readonly start: ReadonlySet<string>;
+}
+
+const NO_RECENT: RecentWork = { all: new Set(), start: new Set() };
 
 /** What to write next, most wanted first. SPEC 4.6, stage 1. */
 export function selectProblems(
@@ -54,6 +69,7 @@ export function selectProblems(
   wellKnown: readonly string[] = [],
   /** Those of `wellKnown` that belong to the long list. */
   more: ReadonlySet<string> = new Set(),
+  recent: RecentWork = NO_RECENT,
 ): Candidate[] {
   const newest = new Map<string, Dataset['explanations'][number]>();
   for (const row of data.explanations) {
@@ -102,22 +118,26 @@ export function selectProblems(
 
     const wording = wordingOf(parts);
     // The lists of other fields are long, so only what was chosen by hand gets a text.
-    if (wording === 'words' && !written && !fame.has(problem.id)) continue;
+    const isRecent = recent.all.has(problem.id) && !fame.has(problem.id);
+    if (isRecent && !written && !recent.start.has(problem.id)) continue;
+    if (wording === 'words' && !written && !fame.has(problem.id) && !isRecent) continue;
 
     const links = [...extra.linksFor(problem.id), ...linksOf(problem.title, parts, versions)];
     const reason = written
       ? 'out of date'
-      : problem.featured_rank !== null
-        ? 'featured'
-        : fame.has(problem.id)
-          ? 'well known'
-          : disputed.has(problem.id)
-            ? 'disagreement'
-            : prized.has(problem.id)
-              ? 'prize'
-              : links.some(isArticle)
-                ? 'article'
-                : null;
+      : isRecent
+        ? 'recent'
+        : problem.featured_rank !== null
+          ? 'featured'
+          : fame.has(problem.id)
+            ? 'well known'
+            : disputed.has(problem.id)
+              ? 'disagreement'
+              : prized.has(problem.id)
+                ? 'prize'
+                : links.some(isArticle)
+                  ? 'article'
+                  : null;
     if (reason === null) continue;
     found.push({
       problem_id: problem.id,
@@ -136,15 +156,16 @@ export function selectProblems(
       compareText(a.problem_id, b.problem_id),
   );
 
-  const taken = [...new Set([...newest.keys(), ...busy])];
+  const isApart = (id: string) => recent.all.has(id) && !fame.has(id);
+  const taken = [...new Set([...newest.keys(), ...busy])].filter((id) => !isApart(id));
   let room = limit - taken.length;
   const roomFor = { ...MAX_BY_GROUP };
-  const groupOf = (id: string, wording: Wording): Group => (more.has(id) ? 'more' : wording);
+  const groupOf = (id: string, wording: Wording) => (more.has(id) ? 'more' : wording);
   for (const id of taken) roomFor[groupOf(id, wordingOf(partsFor(id)))] -= 1;
   return found
     .filter(({ problem_id, reason, wording }) => {
       const group = groupOf(problem_id, wording);
-      if (reason === 'out of date') return true;
+      if (reason === 'out of date' || reason === 'recent') return true;
       if (room <= 0 || roomFor[group] <= 0) return false;
       room -= 1;
       roomFor[group] -= 1;

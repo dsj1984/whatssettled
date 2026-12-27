@@ -9,7 +9,7 @@ import { buildPack, type Pack, type Wording } from './pack.ts';
 import { checkRequest, draftRequest, PROMPTS, redraftRequest } from './prompts.ts';
 import { type ReferenceReader, ReferenceUnavailable } from './references.ts';
 import { checkSchema, draftSchema, isBlocking } from './schema.ts';
-import { type Group, MAX_EXPLAINED, selectProblems } from './select.ts';
+import { type Group, MAX_EXPLAINED, type RecentWork, selectProblems } from './select.ts';
 import type { ExplainState, Item } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 
@@ -31,6 +31,8 @@ export interface Work {
   readonly wellKnown?: readonly string[];
   /** Those of `wellKnown` that belong to the long list, which has money of its own. */
   readonly more?: ReadonlySet<string>;
+  /** What the runs of every two weeks explain, also with money of its own. */
+  readonly recent?: RecentWork;
   /** Approved money to use up before the monthly cap is touched. */
   readonly rounds?: Partial<Readonly<Record<Group, Round>>>;
   readonly capUsd?: number;
@@ -202,7 +204,7 @@ export class Explainer {
   }
 
   #addNewItems(): void {
-    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown, more } = this.#work;
+    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown, more, recent } = this.#work;
     const chosen = selectProblems(
       data,
       state,
@@ -212,6 +214,7 @@ export class Explainer {
       limit,
       wellKnown,
       more,
+      recent,
     );
     for (const { problem_id, based_on, wording, reason } of chosen) {
       state.items.push({
@@ -270,6 +273,7 @@ export class Explainer {
     await this.#submitFor('formal');
     await this.#submitFor('words');
     await this.#submitFor('more');
+    await this.#submitFor('recent');
   }
 
   #hasText(problemId: string): boolean {
@@ -278,8 +282,11 @@ export class Explainer {
 
   /** A new version of a text that was paid for once goes by its wording, like any other. */
   #groupOf(item: Item): Group {
-    const isFirst = this.#work.more?.has(item.problem_id) && !this.#hasText(item.problem_id);
-    return isFirst ? 'more' : this.#wordingOf(item);
+    const { more, recent, wellKnown } = this.#work;
+    const id = item.problem_id;
+    if (this.#hasText(id)) return this.#wordingOf(item);
+    if (more?.has(id)) return 'more';
+    return recent?.all.has(id) && !wellKnown?.includes(id) ? 'recent' : this.#wordingOf(item);
   }
 
   /** Other approvals were one sum each, so only a text they already paid for may cost more. */
