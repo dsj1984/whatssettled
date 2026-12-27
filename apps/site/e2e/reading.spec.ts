@@ -259,6 +259,23 @@ test('giving opens Stripe in a new page, after saying that it cannot be refunded
   await expect(give).toBeInViewport({ ratio: 1 });
 });
 
+test('only links to other sites open in a new tab, and they say so', async ({ page }) => {
+  const [asFile, byWorker] = [PAGES.problem, PAGES.listed];
+  for (const path of [asFile, byWorker, PAGES.about, PAGES.sources, PAGES.changes]) {
+    await page.goto(path);
+    const wrong = await page.locator('a[href]').evaluateAll((links) =>
+      links.flatMap((link) => {
+        if (!(link instanceof HTMLAnchorElement) || link.protocol === 'mailto:') return [];
+        const leaves = link.origin !== location.origin;
+        return leaves === (link.target === '_blank') ? [] : link.outerHTML;
+      }),
+    );
+    expect(wrong).toEqual([]);
+    const source = page.locator('a[target="_blank"]').first();
+    await expect(source).toHaveAccessibleDescription('Opens in a new tab');
+  }
+});
+
 test('a reader can report an error with or without a GitHub account', async ({ page }) => {
   await page.goto(PAGES.sources);
   const report = page.getByRole('link', { name: 'Report an error' });
