@@ -37,3 +37,4 @@ Scores are 1 (poor) to 5 (good).
 - Data changes are reviewable as diffs.
 - No live writes. The first feature that accepts user writes forces the move to D1.
 - The data repository grows. At more than 1 GB, or a build over 10 minutes, move the assertion history to D1 and keep yearly archives in R2.
+- **Amended 2026-12-27.** The files are close to 1 GB and the site builds in about 8 minutes, with no trouble from either, so size alone is no reason to move. What stops first is GitHub's limit of 100 MB for one file (the largest has 20), the 16 GB of memory of a runner (matching takes 3.3) and a data update that no longer fits in the six hours between two. Move when one of these is half used up.

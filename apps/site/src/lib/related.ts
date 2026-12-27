@@ -284,11 +284,24 @@ interface Candidate {
   score: number;
   /** The strongest thing the two share. */
   best: { key: string; score: number };
-  words: { term: string; shown: string; score: number }[];
 }
 
-const fieldIds = (index: SiteIndex, problem: Problem) =>
-  (index.fieldsByProblem.get(problem.id) ?? []).map((field) => field.field_id);
+interface SharedWord {
+  term: string;
+  shown: string;
+  score: number;
+}
+
+/** Kept, because a page compares its fields with those of thousands of others. */
+const fieldsOf = perIndex(
+  (index) =>
+    new Map(
+      [...index.fieldsByProblem].map(([id, fields]) => [id, fields.map((field) => field.field_id)]),
+    ),
+);
+
+const fieldIds = (index: SiteIndex, problem: Problem): readonly string[] =>
+  fieldsOf(index).get(problem.id) ?? [];
 
 const isFormal = (index: SiteIndex, problem: Problem) =>
   must(index.fields, fieldIds(index, problem)[0] ?? '').tier === 'formal';
@@ -306,40 +319,42 @@ function candidatesFor(index: SiteIndex, problem: Problem): Map<Problem, Candida
   const add = (other: Problem, key: string, score: number) => {
     const known = found.get(other);
     if (!known) {
-      const candidate = { score, best: { key, score }, words: [] };
-      found.set(other, candidate);
-      return candidate;
+      found.set(other, { score, best: { key, score } });
+      return;
     }
     known.score += score;
     if (score > known.best.score) known.best = { key, score };
-    return known;
   };
 
-  const alike = new Map<Problem, { score: number; words: Candidate['words'] }>();
-  const own: Words = vectors.get(problem) ?? new Map();
-  for (const [term, { weight, shown }] of own) {
+  // This loop is most of the work of a page, so it only counts. The few that are shown get
+  // their words from `sharedWords`.
+  const alike = new Map<Problem, { score: number; singles: number; hasPlainWord: boolean }>();
+  for (const [term, { weight }] of vectors.get(problem) ?? []) {
+    const single = term.includes(' ') ? 0 : 1;
+    const isPlain = lowerCase.has(term);
     for (const other of holders.get(term) ?? []) {
       if (other === problem) continue;
-      const theirs = vectors.get(other)?.get(term)?.weight ?? 0;
-      const entry = alike.get(other) ?? { score: 0, words: [] };
-      entry.score += weight * theirs;
-      entry.words.push({ term, shown, score: weight * theirs });
-      alike.set(other, entry);
+      let entry = alike.get(other);
+      if (!entry) {
+        entry = { score: 0, singles: 0, hasPlainWord: false };
+        alike.set(other, entry);
+      }
+      entry.score += weight * (vectors.get(other)?.get(term)?.weight ?? 0);
+      entry.singles += single;
+      entry.hasPlainWord ||= isPlain;
     }
   }
-  for (const [other, { score, words }] of alike) {
+  for (const [other, { score, singles, hasPlainWord }] of alike) {
     let near = nearness(index, problem, other);
     // "Linear B" and the linear speedup theorem.
-    if (near === OTHER_SCIENCE && words.filter(({ term }) => !term.includes(' ')).length < 2) {
-      continue;
-    }
-    if (words.every(({ term }) => !lowerCase.has(term)) && isFormal(index, problem)) {
+    if (near === OTHER_SCIENCE && singles < 2) continue;
+    if (!hasPlainWord && isFormal(index, problem)) {
       // Two theorems of Gauss are about one thing only when they are in one field.
       if (near < 1) continue;
       near = 0.6;
     }
     if (score * near < ALIKE) continue;
-    add(other, SAME_WORDS, Math.min(score * near, MOST_FOR_WORDS)).words = words;
+    add(other, SAME_WORDS, Math.min(score * near, MOST_FOR_WORDS));
   }
 
   for (const key of connections.get(problem) ?? []) {
@@ -368,11 +383,20 @@ function candidatesFor(index: SiteIndex, problem: Problem): Map<Problem, Candida
   return found;
 }
 
+function sharedWords(index: SiteIndex, a: Problem, b: Problem): SharedWord[] {
+  const { vectors } = collected(index);
+  const theirs = vectors.get(b);
+  return [...(vectors.get(a) ?? [])].flatMap(([term, { weight, shown }]) => {
+    const other = theirs?.get(term);
+    return other ? [{ term, shown, score: weight * other.weight }] : [];
+  });
+}
+
 /** "Perrault syndrome" also covers "Perrault" and "syndrome 3". */
-function bothMention(words: Candidate['words']): string | null {
+function bothMention(words: readonly SharedWord[]): string | null {
   const used = new Set<string>();
   const shown: string[] = [];
-  const longFirst = (a: Candidate['words'][number], b: Candidate['words'][number]) =>
+  const longFirst = (a: SharedWord, b: SharedWord) =>
     b.score * (b.term.includes(' ') ? 2 : 1) - a.score * (a.term.includes(' ') ? 2 : 1);
   for (const word of words.toSorted(longFirst)) {
     if (shown.length === SHARED_WORDS) break;
@@ -384,7 +408,7 @@ function bothMention(words: Candidate['words']): string | null {
   return shown.length > 0 ? `Both mention ${joinList(shown)}` : null;
 }
 
-function linkTo(index: SiteIndex, problem: Problem, words: Candidate['words']): RelatedLink {
+function linkTo(index: SiteIndex, problem: Problem, words: readonly SharedWord[]): RelatedLink {
   const [lead] = leadStatements(index, problem.id);
   if (!lead) throw new Error(`${problem.id} has no statement.`);
   const { slug, name } = statusOfRule(headlineOf(index, lead).headline_rule);
@@ -399,10 +423,14 @@ function linkTo(index: SiteIndex, problem: Problem, words: Candidate['words']): 
 
 /** For each field, the problems that a reader can follow, or all of them if there are none. */
 const readable = perIndex((index) => {
-  const pools = new Map<string, Problem[]>();
+  const pools = new Map<string, { pool: Problem[]; place: Map<Problem, number> }>();
   for (const { filter, problems } of fieldGroups(index)) {
     const good = problems.filter((problem) => questionOf(index, problem.id) !== null);
-    pools.set(filter.field ?? '', good.length > TOO_FEW ? good : problems);
+    const pool = good.length > TOO_FEW ? good : problems;
+    pools.set(filter.field ?? '', {
+      pool,
+      place: new Map(pool.map((problem, i) => [problem, i])),
+    });
   }
   return pools;
 });
@@ -412,11 +440,20 @@ function fromField(index: SiteIndex, problem: Problem, have: readonly Problem[])
   const [field] = fieldIds(index, problem);
   const wanted = TOO_FEW - have.length;
   if (!field || wanted <= 0) return [];
-  const pool = (readable(index).get(field) ?? []).filter(
-    (other) => other !== problem && !have.includes(other),
-  );
-  const start = Number(problem.id.slice(1)) % Math.max(1, pool.length);
-  const picked = [...pool.slice(start), ...pool.slice(0, start)].slice(0, wanted);
+  const { pool, place } = readable(index).get(field) ?? { pool: [], place: new Map() };
+  // Counted as if these were not in the pool. A copy without them for every page is slow.
+  const skipped = [problem, ...have]
+    .flatMap((other) => place.get(other) ?? [])
+    .sort((a, b) => a - b);
+  const left = pool.length - skipped.length;
+  let start = Number(problem.id.slice(1)) % Math.max(1, left);
+  for (const at of skipped) if (at <= start) start += 1;
+  const picked: Problem[] = [];
+  for (let i = 0; i < pool.length && picked.length < wanted; i++) {
+    const at = (start + i) % pool.length;
+    const other = pool[at];
+    if (other && !skipped.includes(at)) picked.push(other);
+  }
   if (picked.length === 0) return [];
   return [
     {
@@ -430,13 +467,14 @@ function fromField(index: SiteIndex, problem: Problem, have: readonly Problem[])
 export function relatedProblems(index: SiteIndex, problem: Problem): RelatedGroup[] {
   const { shares } = collected(index);
   const ranked = [...candidatesFor(index, problem)].sort(([, a], [, b]) => b.score - a.score);
-  const groups = new Map<string, { other: Problem; words: Candidate['words'] }[]>();
+  const groups = new Map<string, { other: Problem; words: SharedWord[] }[]>();
   let links = 0;
-  for (const [other, { best, words }] of ranked) {
+  for (const [other, { best }] of ranked) {
     if (links === MOST_LINKS) break;
     const group = groups.get(best.key);
     if (group ? group.length === MOST_PER_GROUP : groups.size === MOST_GROUPS) continue;
-    const picked = { other, words: best.key === SAME_WORDS ? words : [] };
+    const words = best.key === SAME_WORDS ? sharedWords(index, problem, other) : [];
+    const picked = { other, words };
     if (group) group.push(picked);
     else groups.set(best.key, [picked]);
     links += 1;

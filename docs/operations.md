@@ -12,7 +12,7 @@ When one fails:
 | Job | What happens |
 | --- | --- |
 | [Run](https://github.com/dsj1984/whatssettled-data/actions/workflows/run.yml) | The last good data stays up. The next run tries again |
-| [Explain](https://github.com/dsj1984/whatssettled-data/actions/workflows/explain.yml) and [Explain new problems](https://github.com/dsj1984/whatssettled-data/actions/workflows/explain-new.yml) | What is not finished is picked up by the next run |
+| [Explain](https://github.com/dsj1984/whatssettled-data/actions/workflows/explain.yml) and [Explain new problems](https://github.com/dsj1984/whatssettled-data/actions/workflows/explain-new.yml) | What is not finished is picked up by the next run. If the message names a branch `rescue/…`, paid work is on it: see [Credentials and backups](runbooks/credentials-and-backups.md#save-rescued-work) |
 | [Deploy](https://github.com/dsj1984/whatssettled/actions/workflows/deploy.yml), after every merge and every run | It puts the previous version back by itself |
 | [Monitor](https://github.com/dsj1984/whatssettled/actions/workflows/monitor.yml) | It opens an issue |
 | Dependency updates, by Renovate | They wait as pull requests |
@@ -36,6 +36,7 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 | The source is `arxiv`, a website or `paper-reader` | The search for new papers and posts, or the model that reads them, failed. A website has to fail four times in a row | [New papers](runbooks/new-papers.md) |
 | The source is `source-scout` | The monthly search for new sources failed. It tries again in the next run | Look at the message. The key and the limit are the same as for `paper-reader` |
 | Spending limit reached, or a key refused. The label is `spending-limit` | A job stopped at a limit, or a key no longer works | [Scheduled jobs](scheduled-jobs.md#when-a-limit-is-reached) |
+| The data update fails | A whole run failed, so nothing of it was published. The next run tries again | The link in the issue. If it fails each time, the message there says which step |
 | A source failed or was held | One source could not be read, or its result looked wrong | [A source needs attention](runbooks/source-needs-attention.md) |
 
 A failed workflow is also emailed by GitHub. Errors in the Worker are in the

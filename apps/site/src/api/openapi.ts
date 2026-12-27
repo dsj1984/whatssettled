@@ -1,5 +1,5 @@
+import { HEADLINE_RULES } from '@whatssettled/core';
 import { z } from 'zod';
-import { HEADLINE_RULES } from './advice.ts';
 import * as contract from './contract.ts';
 
 // The published description of the API, made from the same schemas that check it.

@@ -78,4 +78,24 @@ gh api --silent -X "$method" "$endpoint" --input - <<'JSON'
 }
 JSON
 
+# The scheduled jobs push to main there, so changes stay free. What this forbids is losing the
+# history, which is the only backup of the record.
+data=dsj1984/whatssettled-data
+echo "$data main: no force-push or deletion"
+ruleset=$(gh api "repos/$data/rulesets" --jq '.[] | select(.name == "Keep the history") | .id')
+if [ -n "$ruleset" ]; then
+  method=PUT endpoint="repos/$data/rulesets/$ruleset"
+else
+  method=POST endpoint="repos/$data/rulesets"
+fi
+gh api --silent -X "$method" "$endpoint" --input - <<'JSON'
+{
+  "name": "Keep the history",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": { "ref_name": { "include": ["~DEFAULT_BRANCH"], "exclude": [] } },
+  "rules": [{ "type": "deletion" }, { "type": "non_fast_forward" }]
+}
+JSON
+
 echo "Done: https://github.com/$repo/settings"

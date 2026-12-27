@@ -12,7 +12,8 @@ contains a secret value.
 | Production | The Worker `whatssettled`, at `whatssettled.com`. Its `workers.dev` address shows the same, hidden from search engines | `deploy.yml`, on every merge to `main` and after each data run |
 
 Previews and production both show the head of the public data repository.
-The downloads on a preview are those of production, which it can only read.
+A preview has no downloads: the binding to their bucket could also write to it, and a
+preview runs code that is not merged yet.
 Pull requests from forks get no preview, because they get no secrets.
 
 ## Variables and secrets
@@ -23,6 +24,7 @@ Pull requests from forks get no preview, because they get no secrets.
 | `CLOUDFLARE_ACCOUNT_ID` | Names the account | Same |
 | `ANTHROPIC_API_KEY_DAN_ORG` | Pays first for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Actions secret, in the data repository only |
 | `ANTHROPIC_API_KEY` | A key of another account, which pays when the first one cannot, also up to $200 a month | Same |
+| `ALERTS_TOKEN` | The token that GitHub gives each job, for opening and closing `alert` issues | Set by the jobs in the data repository |
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |

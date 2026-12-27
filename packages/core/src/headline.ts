@@ -15,8 +15,113 @@ import { type VerdictKind, verdictKindOf } from './verdict-kinds.ts';
 import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
+/**
+ * Every headline rule. SPEC 3.3 and 4.11 have the tables. The site needs a line of advice, a
+ * status group and a row in its tables for each, and does not compile or fails its tests without.
+ */
+export const HEADLINE_RULES = [
+  'H1',
+  'H2',
+  'H3',
+  'H4',
+  'H5',
+  'H6',
+  'H7',
+  'H8',
+  'H9',
+  'H10',
+  'H11',
+  'H12',
+  'H13',
+  'H14',
+  'H15',
+  'H16',
+  'H17',
+  'H18',
+  'H19',
+  'E1',
+  'E2',
+  'E3',
+  'E4',
+  'E5',
+  'E6',
+  'E7',
+  'E8',
+  'E9',
+  'E10',
+  'E11',
+  'E12',
+  'E13',
+  'E14',
+  'E15',
+  'E16',
+  'E18',
+  'E19',
+  'E20',
+  'E21',
+  'E22',
+  'E23',
+  'E24',
+  'E25',
+  'E26',
+  'E27',
+  'E28',
+  'E29',
+  'E30',
+  'E31',
+  'E32',
+  'E33',
+  'E34',
+  'E35',
+  'E36',
+  'E37',
+  'E38',
+  'E39',
+  'E40',
+  'E41',
+  'E42',
+  'E43',
+  'E44',
+  'E45',
+  'E46',
+  'C1',
+  'C2',
+  'C3',
+  'C4',
+  'C5',
+  'C6',
+  'C7',
+  'C8',
+  'C9',
+  'C10',
+  'K1',
+  'K2',
+  'K3',
+  'K4',
+  'K5',
+  'K6',
+  'K7',
+  'K8',
+  'K9',
+  'I1',
+  'I2',
+  'I3',
+  'I4',
+  'I5',
+  'I6',
+] as const;
+export type HeadlineRule = (typeof HEADLINE_RULES)[number];
+
 /** Headline rules that mean no live claim covers the whole statement. See SPEC 3.3. */
-const OPEN_RULES: ReadonlySet<string> = new Set(['H11', 'H12', 'H13', 'H14', 'H15', 'H17', 'H19']);
+const OPEN_RULES: ReadonlySet<string> = new Set<HeadlineRule>([
+  'H11',
+  'H12',
+  'H13',
+  'H14',
+  'H15',
+  'H17',
+  'H19',
+]);
 
 export function isOpenRule(rule: string): boolean {
   return OPEN_RULES.has(rule);
@@ -26,7 +131,14 @@ export function isOpenRule(rule: string): boolean {
  * Headline rules that mean a list or a prize names the question as answered, or the theory as
  * given up, and no source that we read differs.
  */
-const ANSWERED_RULES: ReadonlySet<string> = new Set(['H16', 'E22', 'E23', 'E24', 'C9', 'I5']);
+const ANSWERED_RULES: ReadonlySet<string> = new Set<HeadlineRule>([
+  'H16',
+  'E22',
+  'E23',
+  'E24',
+  'C9',
+  'I5',
+]);
 
 /** Problems whose main statements all count as answered. Only these can have an `outcome`. */
 export function answeredProblems(
@@ -85,7 +197,7 @@ export interface Listed {
 }
 
 export interface Headline {
-  readonly rule: `H${number}` | `E${number}` | `C${number}` | `I${number}` | `K${number}`;
+  readonly rule: HeadlineRule;
   readonly text: string;
   readonly best_claim: StatementClaim | null;
 }

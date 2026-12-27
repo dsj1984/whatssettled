@@ -24,7 +24,8 @@ How they fit together:
 - Everything weekly is on Monday. "Explain new problems" comes after the data update of
   11:17, which takes about half an hour, so it sees that morning's problems.
 - Daily writing and "Explain new problems" never run side by side. The later one waits.
-- Data updates can run beside them, because they save different files.
+- Data updates can run beside them, because they save different files. A job that still
+  cannot save puts its work on a branch named `rescue/` in the data repository, and fails.
 - A merge to the code, and every job that changes a page, also publishes the site.
 
 Three more jobs run only when somebody starts them, in the data repository: "Good for AI",

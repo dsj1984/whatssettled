@@ -6,13 +6,11 @@ system as it is built.
 | Document | Owns | State |
 | --- | --- | --- |
 | [`design/`](design/SPEC.md) | The specification, decision records, source audit and mockups | Approved |
-| [`architecture.md`](architecture.md) | How the system is structured | Ready for the built parts |
+| [`architecture.md`](architecture.md) | How the system is structured | Ready |
 | [`tech-stack.md`](tech-stack.md) | What it is built with | Ready |
 | [`decisions.md`](decisions.md) | The index of decision records | Ready |
 | [`data-dictionary.md`](data-dictionary.md) | What every entity and field means | Ready |
-| [`dependency-map.md`](dependency-map.md) | What happens when a source or vendor fails | Placeholder |
-| [`patterns.md`](patterns.md) | Code conventions to match | Placeholder |
-| [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Site ready, ingestion to come |
+| [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Ready |
 | [`style-guide.md`](style-guide.md) | How the product looks and reads | Ready |
 | [`web-routes.md`](web-routes.md) | Public URLs and the API | Ready |
 | [`security.md`](security.md) | Security controls in force | Ready |
