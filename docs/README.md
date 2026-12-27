@@ -17,6 +17,7 @@ system as it is built.
 | [`web-routes.md`](web-routes.md) | Public URLs and the API | Ready |
 | [`security.md`](security.md) | Security controls in force | Ready |
 | [`environments.md`](environments.md) | Environments, variables and domains | Ready |
+| [`scheduled-jobs.md`](scheduled-jobs.md) | What runs by itself, when, and what it may cost | Ready |
 | [`operations.md`](operations.md) | How the live system is run | Ready |
 | [`runbooks/`](runbooks/README.md) | Step-by-step procedures | Started |
 | [`personas.md`](personas.md) | Who the product is for | Draft |

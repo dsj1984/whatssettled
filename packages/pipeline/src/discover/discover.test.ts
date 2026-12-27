@@ -1,12 +1,12 @@
 import { readFileSync } from 'node:fs';
 import type { HttpClient } from '@whatssettled/adapter-kit';
 import { type Dataset, deriveChanges, deriveStatuses, emptyDataset } from '@whatssettled/core';
-import { type BatchModel, BatchRejected, NO_USAGE } from '@whatssettled/explain';
+import { type BatchModel, BatchRejected, NO_USAGE, READING_CAP_USD } from '@whatssettled/explain';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { discover, FEEDS, forgetUnlinkedPapers } from './index.ts';
 import { erdosNumbersIn, Matcher, namesIn } from './match.ts';
 import { parseOaiPage } from './oai.ts';
-import { PaperReader, READING_CAP_USD } from './reader.ts';
+import { PaperReader } from './reader.ts';
 import { findQuote, type Reading, type ReadRequest, toBatchRequest, weaker } from './reading.ts';
 import type { DiscoverState } from './state.ts';
 

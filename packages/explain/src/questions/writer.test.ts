@@ -1,7 +1,7 @@
 import type { Dataset } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
-import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from '../model.ts';
-import { spentInMonth } from '../money.ts';
+import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
+import { spentInMonth, WRITING_CAP_USD } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { addVersion, fakeReader, sampleData } from '../testing.ts';
 import arxivPapers from './arxiv-papers.json' with { type: 'json' };
@@ -328,7 +328,7 @@ describe('QuestionWriter', () => {
     ]);
   });
 
-  it('reads what MathOverflow asks, and pays with the extra key alone', async () => {
+  it('reads what MathOverflow asks, once', async () => {
     const data = sampleData(1);
     for (const row of data.statement_versions) {
       const source_record_version_id = `mathoverflow:${row.statement_id.slice(1)}@1`;
@@ -339,66 +339,11 @@ describe('QuestionWriter', () => {
       read.push(id);
       return 'Is it true?';
     };
-    const run = async (more: Partial<Parameters<typeof setup>[0]['more']>, has = true) => {
-      const model = Object.assign(new FakeModel(), {
-        has: (key: string) => key === 'usual' || has,
-      });
-      const { state, writer } = setup({
-        data: structuredClone(data),
-        model,
-        more: { reader: fakeReader({ readAsked }), ...more },
-      });
-      await finish(writer);
-      return { state, model };
-    };
-    // The usual key has nothing left under its ceiling, which must not matter.
-    const charge = { submitted_at: '2026-12-25T20:00:00Z', reserved_usd: 0 };
-    const usual = { ...charge, settled: { usd: 110 }, round: 'texts' as const };
-    const { state, model } = await run({ otherCharges: () => [usual] });
+    const { state, model, writer } = setup({ data, more: { reader: fakeReader({ readAsked }) } });
+    await finish(writer);
     expect(model.batches.flat()[0]?.user).toContain('<asked>\nIs it true?');
     expect(new Set(read).size).toBe(1);
     expect(state.batches.map((batch) => batch.round)).toEqual(['mathoverflow', 'mathoverflow']);
-
-    expect((await run({}, false)).model.batches).toEqual([]);
-    const extra = { ...charge, settled: { usd: 549.99 }, round: 'mathoverflow' as const };
-    expect((await run({ otherCharges: () => [extra] })).model.batches).toEqual([]);
-  });
-
-  it('goes on with the usual key when the extra one is refused', async () => {
-    const data = sampleData(2);
-    for (const row of data.statement_versions.filter((each) => each.statement_id < 'S2')) {
-      const source_record_version_id = `mathoverflow:${row.statement_id.slice(1)}@1`;
-      Object.assign(row, { kind: 'natural', language: 'en', body: null, source_record_version_id });
-    }
-    const model = new FakeModel();
-    const submit = model.submit.bind(model);
-    model.submit = async (requests, key?: string) => {
-      if (key === 'extra') throw new BatchRejected('no credit');
-      return submit(requests);
-    };
-    const { state, writer } = setup({ data, model });
-    await finish(writer);
-    expect(data.questions.map((row) => row.problem_id)).toEqual(['P2']);
-    expect(state.batches.every((batch) => batch.round === undefined)).toBe(true);
-  });
-
-  it('stays under the ceiling over all spending until it ends', async () => {
-    const sentOn = async (day: string) => {
-      const now = new Date(day);
-      const others = [
-        {
-          submitted_at: '2026-12-26T00:00:00Z',
-          reserved_usd: 110,
-          settled: { usd: 109.99 },
-          round: 'texts' as const,
-        },
-      ];
-      const { model, writer } = setup({ more: { now: () => now, otherCharges: () => others } });
-      await finish(writer);
-      return model.batches.length;
-    };
-    expect(await sentOn('2027-01-10T00:00:00Z')).toBe(0);
-    expect(await sentOn('2027-01-20T00:00:00Z')).toBeGreaterThan(0);
   });
 
   it('stops when the round is spent, and goes on with other problems', async () => {
@@ -487,8 +432,8 @@ describe('QuestionWriter', () => {
     const now = new Date('2027-01-10T00:00:00Z');
     const spent = {
       submitted_at: '2027-01-01T00:00:00Z',
-      reserved_usd: 9.7,
-      settled: { usd: 9.7 },
+      reserved_usd: WRITING_CAP_USD - 0.3,
+      settled: { usd: WRITING_CAP_USD - 0.3 },
     };
     const { state, model, writer } = setup({
       data: sampleData(9),
@@ -497,7 +442,7 @@ describe('QuestionWriter', () => {
     await writer.advance();
     expect(model.ids.length).toBeGreaterThan(0);
     expect(model.ids.length).toBeLessThan(9);
-    expect(9.7 + spentInMonth(state.batches, now)).toBeLessThanOrEqual(10);
+    expect(spentInMonth(state.batches, now)).toBeLessThanOrEqual(0.3);
   });
 });
 

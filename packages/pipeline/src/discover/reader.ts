@@ -7,8 +7,11 @@ import {
   describeProblem,
   MISSING,
   type ModelReply,
+  type Notice,
+  READING_CAP_USD,
   type ReferenceReader,
   ReferenceUnavailable,
+  TYPICAL_USD,
   type Wording,
   wordingsByProblem,
   worstCost,
@@ -26,12 +29,6 @@ import {
 } from './reading.ts';
 import type { DiscoverState, Lead } from './state.ts';
 
-/**
- * The most a calendar month (UTC) may cost, the search for new sources included.
- * Dan's limit of 2026-12-24, apart from explanations.
- */
-export const READING_CAP_USD = 5;
-
 /** A batch that is lost with its run costs no more than this many readings. */
 const MAX_PER_BATCH = 40;
 
@@ -44,6 +41,8 @@ export interface PaperReaderOptions {
   readonly save: () => Promise<void>;
   /** What the search for new sources spent. Both stay under one limit. */
   readonly otherCharges?: () => readonly Charge[];
+  /** What the writing jobs spent. The keys pay for both. */
+  readonly writing?: () => readonly Charge[];
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
 }
@@ -66,6 +65,11 @@ export class PaperReader {
       capUsd: READING_CAP_USD,
     });
     this.#wordings = wordingsByProblem(options.data, new CurrentVersions(options.data));
+  }
+
+  /** Limits that hold work back, and keys that failed. */
+  get notices(): Notice[] {
+    return this.#batches.notices;
   }
 
   /** Takes in the answers of finished batches. Returns how many leads were decided. */
@@ -104,7 +108,10 @@ export class PaperReader {
       if (user === null) continue;
       const prompt = READER_PROMPTS[lead.stage] + user;
       const cost = worstCost(prompt, READER_MODEL, READER_MAX_OUTPUT);
-      if (!this.#batches.hasRoomFor(reserved + cost)) break;
+      if (!this.#batches.hasRoomFor(reserved + cost)) {
+        this.#batches.hold(waiting.length - requests.length, TYPICAL_USD.paper);
+        break;
+      }
       reserved += cost;
       requests.push({ id: requestId(lead), stage: lead.stage, user });
       sent.push(lead);

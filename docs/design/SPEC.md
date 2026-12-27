@@ -1148,7 +1148,7 @@ Response text is untrusted input. The repair agent has no secrets and no network
 2. A model reads the description, the file names and the start of the README of at most 20 new ones, and fills in the scorecard. Each repository is judged once a year at most.
 3. The next run writes the best five into one issue labeled `new-source` in the data repository, which closes the issue of the month before. A repository is proposed when it covers many problems and scores 7 or more. A month without one opens no issue.
 
-It costs about 20 cents a month, inside the $5 for reading in 4.12. It never adds a source, writes code or contacts anyone, and the issue needs no answer. Websites outside GitHub, reader reports and data portals such as Zenodo are not searched yet.
+It costs about 20 cents a month, inside the limit for reading in 4.12. It never adds a source, writes code or contacts anyone, and the issue needs no answer. Websites outside GitHub, reader reports and data portals such as Zenodo are not searched yet.
 
 #### Running them
 
@@ -1318,13 +1318,13 @@ There is **no field for status**. "What is still open" on the page is rendered f
 | Redraft allowance, 10% | | | $0.015 |
 | **Total** | | | **about $0.17** |
 
-So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. The round of 100 has $15 outside that cap, and the round of about 150 in other fields has $23. The long list of about 1,000 more, in every field but medicine, had $133 on the extra key, and got more on 2026-12-27: `curation/well-known-more.yaml`. Twice a month a run explains new problems that have a Wikipedia article of their own, and newly settled ones, for at most $20 a month on that key. A hard cap of **$10 a month** is set in the provider console and in code. The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
+So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. The round of 100 has $15 outside that cap, and the round of about 150 in other fields has $23. The long list of about 1,000 more, in every field but medicine, had $133 on the extra key, and got more on 2026-12-27: `curation/well-known-more.yaml`. Every week a run explains new problems that have a Wikipedia article of their own, and newly settled ones, for at most $20 a week. Hard limits for each job and each key are in code: [Scheduled jobs](../scheduled-jobs.md). The code reserves the most a batch can cost before sending it, and replaces that with the real cost afterwards.
 
 **One-line questions.** Most problems have a number for a name, and will not have an explanation soon. Each of them gets one plain question, which lists, search and the top of its page show. A model writes it from the formal wording and the file around it, or from a source's own English wording in fields without formal ones. The prompt asks for 25 words at most, and code turns down more than 30. Code checks the other rules too, and a second request checks the question against the statement. The third failure drops it. It never says anything about status, and is written again when the statement changes. "Yes" always means that the statement holds, because the page may say "proved" or "disproved" next to it. A leading `¬` is left out where it only records an answer, which is where a source counts as saying "disproved". An explanation's `one_line` replaces it. Only mathematics gets them, without the pages that lists asked for (rule A9), until the cost of others is approved. Three lists have that approval: `qiqcop`, `open-quantum` and `topp` share $12, once, outside the monthly cap. Settled problems that a list knows only by name have $50, once: those of `thousand-theorems`, `solved-conjectures`, `solved-physics` and `discarded-theories`. For these the model reads the Wikipedia article instead of a statement, and only the address of the article is on record. A change of the article does not cause a new question. There is one row per problem, in `questions`, and new problems get theirs in the next daily run. Any other problem whose wording no source lets us show gets none, and neither does one known only by the title of a paper: we do not write from memory.
 
 **Problems a computer could settle.** The list "Good for AI" also needs open problems of mathematics that nobody wrote in Lean. A model finds them, with $25 of its own, once. A cheap reader turns away the plain cases. The rest are read twice by a better model, separately, and both must name either a finite calculation that gives the full answer, or one finite object that would settle the problem and that a program could check completely. One in 25 of those turned away is read all the same, to measure what the cheap reader misses. The result is one row per problem in `computer_checks`. No page shows its text. It goes out of date with the statement. Lists of test cases (`miplib`, `minlplib`, `salesman-tours`, `scheduling-benchmarks`) are on the list by rule, without a model.
 
-**The answer to a settled question.** An explanation never says how a question came out. On a page whose main statements all count as settled, a separate text under the status does, in 80 words at most. A model writes it from the same texts as the explanation and quotes the passages it rests on. Code looks for each quote in the text, word for word. A second request then checks the answer against the text around the quotes. The third failure drops it, and so does a pack that does not give the answer. It is one row per problem in `outcomes`. The page shows it only while the statements still count as settled, and only beside the version of the explanation whose question it answers. The first thousand cost $36, and new ones share the $20 a month of new problems. Medicine gets none.
+**The answer to a settled question.** An explanation never says how a question came out. On a page whose main statements all count as settled, a separate text under the status does, in 80 words at most. A model writes it from the same texts as the explanation and quotes the passages it rests on. Code looks for each quote in the text, word for word. A second request then checks the answer against the text around the quotes. The third failure drops it, and so does a pack that does not give the answer. It is one row per problem in `outcomes`. The page shows it only while the statements still count as settled, and only beside the version of the explanation whose question it answers. The first thousand cost $36, and new ones share the $20 a week of new problems. Medicine gets none.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 
@@ -1424,7 +1424,7 @@ interface ReviewRequest {
 | --- | --- |
 | Run log | One JSON line per step in the Actions log, and a row in `runs` |
 | Alerts | A GitHub issue labeled `alert`, one per cause, closed automatically on recovery. GitHub emails the owner |
-| Alert when | No successful run for 36 hours. A run is held. A source is past `stale_after_h`. Site or API check fails. Monthly model spend passes $8 |
+| Alert when | No successful run for 36 hours. A run is held. A source is past `stale_after_h`. Site or API check fails. A spending limit is reached |
 | Site errors | Workers Logs. No Sentry in the MVP. Add it with the first write path |
 | Uptime | A scheduled workflow every six hours requests the home page, one problem page and one API call |
 
@@ -1839,7 +1839,7 @@ Only titles and aliases that contain a real name are used, about 300 of them. A 
 
 **What it can change.** The page lists the paper with its own words, and says that it does not count as evidence. An open statement gets headline H15, which shows up in the list of recent changes. Nothing else moves: a paper found here is no claim, has no level, takes no part in disagreements, and never moves a statement out of "Still open". That takes a source that records it, as in 3.6. A paper that a claim already rests on is not repeated.
 
-**Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$5 a month** in code. That limit was set by the owner on 2026-12-24 and is separate from the $10 for explanations. Requests of one run are answered in the next.
+**Cost.** Matching is free. Reading runs in the Batch API, at most 40 requests a run, and stops at **$15 a month** in code, apart from the limits on writing: [Scheduled jobs](../scheduled-jobs.md). Requests of one run are answered in the next.
 
 **What it misses.** Papers that describe a problem without naming it, results announced only on a website or in a repository we do not read, and other servers. The monthly look for new sources in 4.2 is there to shorten that list.
 
@@ -1964,16 +1964,16 @@ Prices checked on 2026-12-23. Domains are already owned and are left out.
 | Database | $0, none | $0, none | $0, none. The Worker reads packs of files |
 | R2 | $0, under 10 GB | About $1 | About $5 |
 | GitHub Actions, public repository | $0 | $0 | $0, or a paid runner |
-| Explanations | $30 once, then under $2 | Up to $10, capped | Up to $50, by choice |
-| Reading new papers | About $3, capped at $5 | $5, capped | $5, capped |
-| **Monthly total** | **$3 to $7** | **$6 to $21** | **$15 to $65** |
+| Explanations | $30 once, then under $2 | Up to $127, capped | Up to $127, capped |
+| Reading new papers | About $3 | $15, capped | $15, capped |
+| **Monthly total** | **$3 to $7** | **Up to $150** | **Up to $155** |
 
 #### What more fields cost
 
 Fields add records, not much traffic, so the columns above still apply. As an *estimate*, all phases in 4.11 fit the "10 times" column, because a page needs a check on record and very large sources are read by lookup. Two things change:
 
-- **Explanations** cost about $0.15 each, the same as in mathematics. Two hundred per field is about $30, once, and the $10 monthly cap spreads it over four months.
-- **Repairs drafted by an agent** have not been measured. They share the same $10 cap, so they can delay explanations but cannot raise the bill.
+- **Explanations** cost about $0.15 each, the same as in mathematics. Two hundred per field is about $30, once.
+- **Repairs drafted by an agent** have not been measured. They share the monthly cap, so they can delay explanations but cannot raise the bill.
 
 #### Where the cliffs are
 

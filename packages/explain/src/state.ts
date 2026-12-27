@@ -2,7 +2,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { canonicalJson } from '@whatssettled/core';
 import { z } from 'zod';
-import { ROUNDS } from './money.ts';
+import { KEYS, type Key, ROUNDS } from './money.ts';
 import { draftSchema } from './schema.ts';
 
 const usd = z.number().nonnegative();
@@ -24,6 +24,8 @@ export const batchSchema = z.strictObject({
   settled: z
     .strictObject({ usd, input_tokens: z.int(), output_tokens: z.int(), at: z.iso.datetime() })
     .nullable(),
+  /** The key that sent it, which alone can read it. Left out for the usual one before 2026-12-27. */
+  key: z.enum(Object.keys(KEYS) as Key[]).optional(),
   /** Left out for a batch that the monthly cap covers. */
   round: z.enum(ROUNDS).optional(),
 });

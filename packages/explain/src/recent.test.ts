@@ -1,7 +1,7 @@
 import type { Dataset } from '@whatssettled/core';
 import { expect, it } from 'vitest';
 import { ExtraReading } from './extra-reading.ts';
-import { leftForRecent } from './money.ts';
+import { leftInRound, type Round } from './money.ts';
 import { pickRecent, recentProblems } from './recent.ts';
 import { selectProblems } from './select.ts';
 import { emptyState } from './state.ts';
@@ -109,16 +109,15 @@ it('starts on them only when asked, outside every other limit', () => {
   ]);
 });
 
-it('allows $20 in a calendar month, and never more than what was left', () => {
-  const charge = (submitted_at: string, usd: number) => ({
+it('has $20 a week, which begins on Monday', () => {
+  const charge = (submitted_at: string, usd: number, round: Round | undefined = 'recent') => ({
     submitted_at,
     reserved_usd: usd,
     settled: { usd },
-    round: 'recent' as const,
+    round,
   });
-  const now = new Date('2027-01-15T09:00:00Z');
-  const spent = [charge('2026-12-28T00:00:00Z', 15), charge('2027-01-01T09:00:00Z', 12)];
-  expect(leftForRecent(spent, now)).toBe(8);
-  expect(leftForRecent([charge('2026-12-28T00:00:00Z', 250), ...spent.slice(1)], now)).toBe(-7);
-  expect(leftForRecent([{ ...charge('2027-01-01T00:00:00Z', 9), round: undefined }], now)).toBe(20);
+  const spent = [charge('2026-12-27T23:59:00Z', 15), charge('2026-12-28T00:00:00Z', 12)];
+  expect(leftInRound(spent, 'recent', new Date('2026-12-27T23:59:59Z'))).toBe(-7);
+  expect(leftInRound(spent.slice(1), 'recent', new Date('2027-01-03T23:00:00Z'))).toBe(8);
+  expect(leftInRound(spent, 'recent', new Date('2027-01-04T00:00:00Z'))).toBe(20);
 });

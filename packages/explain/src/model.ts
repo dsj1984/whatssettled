@@ -133,6 +133,11 @@ function clients(given?: Anthropic): (key: Key) => Anthropic {
   };
 }
 
+/** Whether any key is set. */
+export function holdsKey(): boolean {
+  return Object.values(KEYS).some((name) => Boolean(process.env[name]));
+}
+
 /** For another kind of request. `toRequest` sets the `custom_id` that its answer comes back under. */
 export function createBatchModel<R>(
   toRequest: (request: R) => Anthropic.Messages.BatchCreateParams.Request,

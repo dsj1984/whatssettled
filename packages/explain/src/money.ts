@@ -17,33 +17,35 @@ export function pricedAs(name: string | undefined): ModelName {
   return names.find((each) => name?.startsWith(each)) ?? MODEL;
 }
 
-/** The most a calendar month (UTC) may cost. The provider console has the same limit. */
-export const MONTHLY_CAP_USD = 10;
+/** The environment variables that hold the keys. Every key is billed to its own account. */
+export const KEYS = { extra: 'ANTHROPIC_API_KEY_DAN_ORG', usual: 'ANTHROPIC_API_KEY' } as const;
+export type Key = keyof typeof KEYS;
+
+/** Both keys are one pool. The first pays until its limit is reached, and then the second. */
+export const POOL: readonly Key[] = ['extra', 'usual'];
+
+/** The most that each key may cost in a calendar month (UTC), set by the owner on 2026-12-27. */
+export const KEY_CAP_USD = 200;
+
+/** Every monthly limit began again when the pool did, so what was spent before is left out. */
+const POOL_START = '2026-12-27T12:13:00Z';
+
+/** The most that explanations and one-line questions may cost in a calendar month (UTC). */
+export const WRITING_CAP_USD = 40;
+
+/** The most that reading new papers and judging new sources may cost in a calendar month (UTC). */
+export const READING_CAP_USD = 15;
+
+/** The most that `recent` may cost in a week, which begins on Monday, 00:00 UTC. */
+export const RECENT_CAP_USD = 20;
+
+/** What one text or reading has cost on average, checks and second tries included. */
+export const TYPICAL_USD = { explanation: 0.1, question: 0.025, outcome: 0.036, paper: 0.015 };
 
 /**
- * A sum the owner approved for one group of problems, outside every monthly cap. `lists`
- * is $12, once, approved on 2026-12-24 for the problems that three lists brought: quantum
- * information, mathematical physics and computing theory. `texts` is $15, once, approved
- * the same day for full explanations of another 100 well-known problems. `settled` is $50,
- * once, approved the same day for settled problems that a list knows only by name. `arxiv`
- * is $42, once, approved on 2026-12-25 for 1,500 open problems from arXiv papers, and
- * `arxiv-rest` is $37, once, for all others from there: $32 approved the same day, and $5
- * more later that day for the last 185. `field-texts` is $23, once, approved the same day
- * for full explanations of about 150 well-known problems outside mathematics.
- *
- * `mathoverflow` and the rounds after it belong to a key of its own, on which the
- * owner approved $200 on 2026-12-26. Two of them can run at the same time without seeing each
- * other's costs, so together they must not come to more than `EXTRA_KEY_USD`. `mathoverflow`
- * is for plain questions, and `checkable` for finding problems that a computer could settle.
- * `more-texts` is for the explanations of about 1,000 more well-known problems, and `answers`
- * for a trial that looks for published answers to 100 open questions. On 2026-12-27 the owner
- * added $350 to that key and left the use of what was on it to our judgment. `more-texts` got
- * $250 of it, and `outcomes` $65, for texts that say what the answer to a settled question is.
- *
- * That work ended the same day with $256 left. Then the owner approved a run that goes on by
- * itself: `recent` explains notable new problems and newly settled ones, and says what the
- * answers are. It has what was left, at most `RECENT_MONTHLY_USD` of it in a calendar month,
- * and the finished rounds were cut to what they had used.
+ * A sum the owner approved once for one group of problems, outside the monthly limit on writing.
+ * What is left of a finished one is for rewrites. When and why each was approved is in
+ * docs/scheduled-jobs.md.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -52,97 +54,69 @@ const ROUNDS_USD = {
   arxiv: 42,
   'arxiv-rest': 37,
   'field-texts': 23,
-  mathoverflow: 43.5,
-  checkable: 13.5,
+  mathoverflow: 45,
+  checkable: 15,
   'more-texts': 200,
   answers: 1,
   outcomes: 37,
-  recent: 255,
+  'held-back': 45,
 } as const;
-export type Round = keyof typeof ROUNDS_USD;
 
-export const ROUNDS = Object.keys(ROUNDS_USD) as [Round, ...Round[]];
+/**
+ * `recent` is no single sum. It explains notable new problems and newly settled ones, and says
+ * what the answers are, for at most `RECENT_CAP_USD` a week.
+ */
+export type Round = keyof typeof ROUNDS_USD | 'recent';
 
-/** The environment variables that hold the keys. Every key is billed to its own account. */
-export const KEYS = { usual: 'ANTHROPIC_API_KEY', extra: 'ANTHROPIC_API_KEY_DAN_ORG' } as const;
-export type Key = keyof typeof KEYS;
-
-const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set([
-  'mathoverflow',
-  'checkable',
-  'more-texts',
-  'answers',
-  'outcomes',
+export const ROUNDS: readonly Round[] = [
+  ...(Object.keys(ROUNDS_USD) as (keyof typeof ROUNDS_USD)[]),
   'recent',
-] as const);
-
-/** The most that `recent` may cost in a calendar month (UTC), on all kinds of work together. */
-const RECENT_MONTHLY_USD = 20;
-
-/** What `recent` may still cost this month. `charges` must hold those of every kind of work. */
-export function leftForRecent(charges: readonly Charge[], now: Date): number {
-  const ofRound = charges.filter((charge) => charge.round === 'recent');
-  const ofMonth = ofRound.filter((charge) => charge.submitted_at.startsWith(monthOf(now)));
-  return Math.min(leftInRound(ofRound, 'recent'), RECENT_MONTHLY_USD - totalOf(ofMonth));
-}
+];
 
 function totalOf(charges: readonly Charge[]): number {
   return charges.reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);
 }
 
-/** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
-export function keyOf(round: Round | undefined): Key {
-  return EXTRA_KEY_ROUNDS.has(round) ? 'extra' : 'usual';
+/** The first moment of the month of `now`, or the start of the pool if that came later. */
+function monthStart(now: Date): number {
+  const month = Date.UTC(now.getUTCFullYear(), now.getUTCMonth());
+  const pool = Date.parse(POOL_START);
+  return now.getTime() >= pool ? Math.max(month, pool) : month;
 }
 
-/** All that the extra key may ever cost. Nothing on it renews. */
-const EXTRA_KEY_USD = 550;
-
-/** What is left on the extra key. `charges` must hold those of every kind of work. */
-export function leftOnExtraKey(charges: readonly Charge[]): number {
-  return charges
-    .filter((charge) => keyOf(charge.round) === 'extra')
-    .reduce(
-      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
-      EXTRA_KEY_USD as number,
-    );
+/** Monday, 00:00 UTC. */
+export function weekStart(now: Date): Date {
+  const daysSinceMonday = (now.getUTCDay() + 6) % 7;
+  return new Date(
+    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - daysSinceMonday),
+  );
 }
 
-/** What is left of a round's money, counting what running batches can still cost. */
-export function leftInRound(charges: readonly Charge[], round: Round): number {
-  return charges
-    .filter((charge) => charge.round === round)
-    .reduce(
-      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
-      ROUNDS_USD[round] as number,
-    );
+function since(charges: readonly Charge[], start: number): Charge[] {
+  return charges.filter((charge) => Date.parse(charge.submitted_at) >= start);
 }
 
 /**
- * On 2026-12-25 the owner set a ceiling of $120 for everything on the usual key until
- * January 17: every round, every monthly cap, and the reader of new papers. That reader keeps its own books
- * and can use up to $10 of it in the two months, so this is what is left for this package.
+ * What a key may still cost this month. The jobs that read run beside those that write, and
+ * neither sees what the other is spending. So the writers leave the whole reading limit alone,
+ * and `charges` needs those of the reading jobs only when a reading job asks.
  */
-const CEILING = {
-  from: '2026-12-25T16:13:00Z',
-  until: '2027-01-18T00:00:00Z',
-  usd: 110,
-} as const;
-
-/** What the ceiling still allows. `charges` must hold those of explanations and questions. */
-export function leftUnderCeiling(charges: readonly Charge[], now: Date): number {
-  const from = Date.parse(CEILING.from);
-  if (now.getTime() >= Date.parse(CEILING.until)) return Number.POSITIVE_INFINITY;
-  return charges
-    .filter((charge) => keyOf(charge.round) === 'usual' && Date.parse(charge.submitted_at) >= from)
-    .reduce(
-      (left, charge) => left - (charge.settled?.usd ?? charge.reserved_usd),
-      CEILING.usd as number,
-    );
+export function leftOnKey(
+  key: Key,
+  charges: readonly Charge[],
+  now: Date,
+  job: 'writing' | 'reading' = 'writing',
+): number {
+  const spent = since(charges, monthStart(now)).filter((each) => (each.key ?? 'usual') === key);
+  return KEY_CAP_USD - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
 }
 
-function monthOf(now: Date): string {
-  return now.toISOString().slice(0, 7);
+/** What is left of a round's money, counting what running batches can still cost. */
+export function leftInRound(charges: readonly Charge[], round: Round, now = new Date()): number {
+  const ofRound = charges.filter((charge) => charge.round === round);
+  return round === 'recent'
+    ? RECENT_CAP_USD - totalOf(since(ofRound, weekStart(now).getTime()))
+    : ROUNDS_USD[round] - totalOf(ofRound);
 }
 
 /** Room for thinking and the text. A normal draft uses about a third of it. */
@@ -199,6 +173,8 @@ export interface Charge {
   readonly submitted_at: string;
   readonly reserved_usd: number;
   readonly settled: { readonly usd: number } | null;
+  /** The key that paid. Left out for the usual key, in the time before both were one pool. */
+  readonly key?: Key | undefined;
   /** Set when a round of its own paid for it, and no monthly cap. */
   readonly round?: Round | undefined;
 }
@@ -208,8 +184,5 @@ export interface Charge {
  * money of their own. A batch counts in the month it was sent.
  */
 export function spentInMonth(charges: readonly Charge[], now: Date): number {
-  const month = monthOf(now);
-  return charges
-    .filter((charge) => !charge.round && charge.submitted_at.startsWith(month))
-    .reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);
+  return totalOf(since(charges, monthStart(now)).filter((charge) => !charge.round));
 }

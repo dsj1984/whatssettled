@@ -1,5 +1,5 @@
+import { GitHubIssues, type IssuesOptions } from '@whatssettled/adapter-kit';
 import type { SourceReport } from './ingest.ts';
-import { GitHubIssues, type IssuesOptions } from './issues.ts';
 
 /** One open issue per cause. GitHub emails the owner, so this is the whole alarm. */
 const LABEL = 'alert';

@@ -8,9 +8,10 @@ import {
 } from '@whatssettled/core';
 import { Batches, MISSING } from '../batches.ts';
 import type { ExtraReading } from '../extra-reading.ts';
+import type { Notice } from '../limits.ts';
 import { lintOutcome } from '../lint.ts';
 import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../model.ts';
-import { type Charge, worstCost } from '../money.ts';
+import { type Charge, TYPICAL_USD, worstCost } from '../money.ts';
 import { buildPack, type Pack, type PackRoom } from '../pack.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
@@ -112,6 +113,11 @@ export class OutcomeWriter {
 
   #isCurrent(row: Pick<Outcome, 'problem_id' | 'explanation_id'>): boolean {
     return this.#explanations.get(row.problem_id)?.id === row.explanation_id;
+  }
+
+  /** Limits that hold work back, and keys that failed. */
+  get notices(): Notice[] {
+    return this.#batches.notices;
   }
 
   /** Returns true while a batch is running, so that calling again later will help. */
@@ -312,7 +318,10 @@ export class OutcomeWriter {
       const request = await this.#requestFor(item);
       if (!request) continue;
       const cost = worstCost(request.system + request.user, WRITER.model, WRITER.maxOutputTokens);
-      if (!this.#batches.hasRoomFor(reserved + cost, ROUND)) break;
+      if (!this.#batches.hasRoomFor(reserved + cost, ROUND)) {
+        this.#batches.hold(waiting.length - requests.length, TYPICAL_USD.outcome);
+        break;
+      }
       reserved += cost;
       requests.push(request);
       sent.push(item);
