@@ -75,6 +75,21 @@ describe('a page that rests on lists', () => {
     });
   });
 
+  it('tells a source that gives dates from one that argues for another view', () => {
+    const page = (name: string) => {
+      const problem = states.data.problems.find(({ title }) => title.endsWith(name));
+      return problem && buildListed(states, problem);
+    };
+    expect(page('that one source dates')).toMatchObject({
+      lines: [{ says: 'Gives dates' }],
+      reading: { words: 'Dates', isQuote: false },
+    });
+    expect(page('with a view and no dates')).toMatchObject({
+      lines: [{ says: 'Argues for this', word: 'trade and not conquest' }],
+      reading: { words: 'In its words', isQuote: true },
+    });
+  });
+
   it('does not send readers elsewhere for a question that is our own title', () => {
     const problem = problemOf('P1241');
     const asked = { ...problem, title: 'Is this hard to compute?' };

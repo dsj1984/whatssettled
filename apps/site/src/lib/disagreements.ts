@@ -2,6 +2,7 @@ import {
   type Claim,
   type Discrepancy,
   type Position,
+  parseSpan,
   type Source,
   type Statement,
   statementPath,
@@ -106,10 +107,16 @@ export const POSITION_WORDS: Record<string, string> = {
   approved_with_limits: 'approved for some uses',
   being_retired: 'being phased out',
   not_approved: 'not approved',
-  argued: 'gives dates',
+  argued: 'argues for this',
 };
 
+/** Whether a source answers with dates, and not with another view. */
+export function givesDates({ value, original_word }: Position): boolean {
+  return value === 'argued' && parseSpan(original_word) !== null;
+}
+
 export function positionWord(position: Position): string {
+  if (givesDates(position)) return 'gives dates';
   const kind = verdictKindOf(position.source_id);
   return (
     (kind && VERDICT_WORDS[kind][position.value]) ??
