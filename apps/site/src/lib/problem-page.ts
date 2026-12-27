@@ -32,6 +32,7 @@ import { type ListedAnswer, tellAnswer } from './listed-answer.ts';
 import { mainPart, opensWithOpen } from './main-part.ts';
 import { type PageDates, pageDates } from './page-dates.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
+import { plainName } from './part-name.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
 import { answerOf, headlineText } from './settled-answer.ts';
 import {
@@ -47,7 +48,7 @@ import {
   partyOf,
 } from './status.ts';
 import { statusOfRule } from './status-kinds.ts';
-import { capitalize, formatDate, joinList, type Rich } from './text.ts';
+import { capitalize, formatDate, inlineToText, joinList, type Rich } from './text.ts';
 
 export interface FormalText {
   versionId: string;
@@ -97,6 +98,8 @@ export interface StatementDetail {
   label: string;
   /** What this part asks, in plain words. */
   plain: string | null;
+  /** The label comes from code, and the plain words say more. */
+  isCodeName: boolean;
   headline: string;
   /** Slug of the status group, which names its icon. */
   status: string;
@@ -114,6 +117,8 @@ export interface TimelineEvent {
 
 export interface OverviewRow {
   label: string | null;
+  /** What the part says, in place of a label that comes from code. */
+  says: string | null;
   /** Slug of the status group, which names its icon. */
   status: string;
   text: Rich;
@@ -519,16 +524,19 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
   );
 
+  const saysOf = (s: Statement) => (labelled ? plainName(problem, s, main, plain) : null);
   const groupOf = (s: Statement) => statusOfRule(headlineOf(index, s).headline_rule).slug;
   const column = (open: boolean) =>
     lead
       .filter((s) => isOpen(headlineOf(index, s).headline_rule) === open)
       .map((s) => ({
         label: labelled ? s.label : null,
+        says: saysOf(s),
         status: groupOf(s),
         text: overviewSentence(index, s),
       }));
 
+  const partName = (s: Statement) => inlineToText(saysOf(s) ?? s.label).replace(/\.$/, '');
   const shown = lead.find((s) => {
     const status = headlineOf(index, s);
     return status.best_claim_id !== null && !isOpen(status.headline_rule);
@@ -547,6 +555,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       id: s.id,
       label: s.label,
       plain: plain.get(s.id) ?? null,
+      isCodeName: saysOf(s) !== null,
       headline: headlineText(index, s),
       status: groupOf(s),
       formal: formalTexts(index, s),
@@ -607,7 +616,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     glance:
       shown && shownClaim
         ? {
-            title: `The claimed ${resultWord(index, shownClaim.id, shown.id)}${labelled ? `, for “${shown.label}”` : ''}.`,
+            title: `The claimed ${resultWord(index, shownClaim.id, shown.id)}${labelled ? `, for “${partName(shown)}”` : ''}.`,
             items: buildGlance(index, shownClaim),
           }
         : null,

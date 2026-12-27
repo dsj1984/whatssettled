@@ -160,7 +160,9 @@ const ENOUGH_TO_JUMP = 4;
                   <li>
                     <StatusIcon slug={row.status} />
                     <span>
-                      {row.label && <b class="block">{row.label}</b>}
+                      {row.says
+                        ? <span class="says"><Inline text={row.says} /></span>
+                        : row.label && <b class="block">{row.label}</b>}
                       <RichText parts={row.text} />
                     </span>
                   </li>
@@ -236,9 +238,10 @@ const ENOUGH_TO_JUMP = 4;
                   <summary>
                     <StatusIcon slug={s.status} />
                     <span class="grow">
-                      <b>{s.label}</b>
+                      {!s.isCodeName && <b>{s.label}</b>}
                       {s.plain && <span class="block"><Inline text={s.plain} /></span>}
                       <span class="block small dim">{s.headline}</span>
+                      {s.isCodeName && <span class="block small dim">Listed as “{s.label}”</span>}
                     </span>
                   </summary>
                   <div><StatementDetail statement={s} asOf={info.asOf} /></div>
