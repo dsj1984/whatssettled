@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/feart.2020.533498",
+  "title": "A Review of the Technical and Socio-Organizational Components of Earthquake Early Warning Systems",
+  "authors": "Velazquez and others",
+  "year": "2020",
+  "published": "2020-10-21",
+  "license": "CC-BY-4.0",
+  "topic": "Earthquake warnings",
+  "subfield": "own:disaster-prevention",
+  "questions": {
+    "1": "What should an earthquake alert say to help people most?",
+    "2": "Should power grids and other vital systems get earthquake alerts first?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "This leads to open questions such as: What type of information is necessary to be communicated in EEW alert messages, to maximize their effectiveness?",
+      "word": "open questions such as"
+    },
+    "2": {
+      "quote": "In conclusion, further research is needed to understand if critical infrastructure should really be a priority target for EEW?",
+      "word": "further research is needed"
+    }
+  }
+}

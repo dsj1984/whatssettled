@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijerph20053876",
+  "title": "Factors Influencing Gaseous Emissions in Constructed Wetlands: A Meta-Analysis and Systematic Review",
+  "authors": "Hu and others",
+  "year": "2023",
+  "published": "2023-02-22",
+  "license": "CC-BY-4.0",
+  "topic": "Built wetlands",
+  "subfield": "2305",
+  "questions": {
+    "1": "Do built wetlands with more kinds of plants give off less nitrous oxide?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Although there is no consensus from previous studies regarding the effectiveness of plant species richness on N2O production, most of the available studies concur that specific plant species in the CWs, regardless of monoculture or polyculture, significantly impact N2O emission, resulting in a lower or higher flux of N2O.",
+      "word": "no consensus from previous studies"
+    }
+  }
+}

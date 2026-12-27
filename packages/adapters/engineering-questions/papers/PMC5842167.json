@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s40729-018-0119-5",
+  "title": "Finite element analysis of dental implants with validation: to what extent can we expect the model to predict biological phenomena? A literature review and proposal for classification of a validation process",
+  "authors": "Chang and others",
+  "year": "2018",
+  "published": "2018-03-08",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of bone",
+  "subfield": "2206",
+  "questions": {
+    "1": "Can a computer model of the jaw treat muscles as simple strings?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, how well the modeling of skeletal muscles as one-dimensional strings represents the behavior of the full three-dimensional muscles remains unknown.",
+      "word": "remains unknown"
+    }
+  }
+}

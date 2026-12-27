@@ -1,0 +1,1831 @@
+{
+  "list": "Safer Chemical Ingredients List of the US Environmental Protection Agency",
+  "url": "https://www.epa.gov/saferchoice/safer-ingredients",
+  "subfield": "1504",
+  "heading": "The ingredients, by how the agency judged them",
+  "note": "The agency compares each ingredient with others that do the same job. Low concern holds for that use in cleaning products. It does not mean that a chemical is safe in every amount or for every use.",
+  "details": {
+    "Who decided": "The Safer Choice program, a US government office",
+    "Copied on": "2026-12-27"
+  },
+  "pages": {
+    "solvents": {
+      "title": "Which solvents does the US EPA list as safer for cleaning products?",
+      "word": "117 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["1,1'-Dimethyldiethylene glycol", "CAS number 110-98-5"],
+            ["1,2-Butanediol", "CAS number 584-03-2"],
+            ["1,2-Hexanediol", "CAS number 6920-22-5"],
+            ["1,3-Butanediol", "CAS number 107-88-0"],
+            ["1,3-Propanediol", "CAS number 504-63-2"],
+            ["1,6-Hexanediol", "CAS number 629-11-8"],
+            ["1-(2-Methoxy-1-methylethoxy)-2-propanol", "CAS number 20324-32-7"],
+            ["1-Dodecanol", "CAS number 112-53-8"],
+            ["2,3-Butanediol", "CAS number 513-85-9"],
+            ["3-Methoxybutyl acetate", "CAS number 4435-53-4"],
+            ["9-Methyl decenoate", "CAS number 25601-41-6"],
+            ["Alcohols, C10-16", "CAS number 67762-41-8"],
+            ["Amyl propionate", "CAS number 624-54-4"],
+            ["Butyl-3-hydroxybutanoate", "CAS number 53605-94-0"],
+            ["Caprylyl glycol", "CAS number 1117-86-8"],
+            ["cis-Oleyl alcohol", "CAS number 143-28-2"],
+            ["Coconut alcohol", "CAS number 68425-37-6"],
+            [
+              "Decanoic acid, mixed diesters with octanoic acid and propylene glycol",
+              "CAS number 68583-51-7"
+            ],
+            ["Di-n-butyl adipate", "CAS number 105-99-7"],
+            ["Dibutyl sebacate", "CAS number 109-43-3"],
+            ["Diethyl sebacate", "CAS number 110-40-7"],
+            ["Diethyl succinate", "CAS number 123-25-1"],
+            ["Diethylene glycol monophenyl ether", "CAS number 104-68-7"],
+            ["Diisopropyl sebacate", "CAS number 7491-02-3"],
+            ["Dimethyl adipate", "CAS number 627-93-0"],
+            ["Dimethyl glutarate", "CAS number 1119-40-0"],
+            ["Dimethyl succinate", "CAS number 106-65-0"],
+            ["Dipropylene glycol", "CAS number 25265-71-8"],
+            ["Dipropylene glycol methyl ether", "CAS number 34590-94-8"],
+            ["Ethanol", "CAS number 64-17-5"],
+            ["Ethyl acetoacetate", "CAS number 141-97-9"],
+            ["Fatty acids, C14-18 and C16-18-unsatd., Me esters", "CAS number 67762-26-9"],
+            ["Fatty acids, C16-18 and C18-unsatd., methyl esters", "CAS number 67762-38-3"],
+            ["Fatty acids, vegetable-oil, Me esters", "CAS number 68990-52-3"],
+            ["Glycerides, C14-22 and C16-22-unsatd.", "CAS number 68424-59-9"],
+            ["Glycerides, mixed decanoyl and octanoyl", "CAS number 73398-61-5"],
+            ["Glycerol", "CAS number 56-81-5"],
+            ["Glycerol octanoate decanoate", "CAS number 65381-09-1"],
+            ["Glycerol triacetate", "CAS number 102-76-1"],
+            ["Glycerol tristearatate", "CAS number 555-43-1"],
+            ["Glyceryl trioleate", "CAS number 122-32-7"],
+            ["Isopropanol", "CAS number 67-63-0"],
+            ["Isopropyl 3-hydroxybutyrate", "CAS number 54074-94-1"],
+            ["Methyl laurate", "CAS number 111-82-0"],
+            ["Neopentyl glycol", "CAS number 126-30-7"],
+            ["Pentylene glycol", "CAS number 5343-92-0"],
+            ["Polyethylene glycol monomethyl ether", "CAS number 9004-74-4"],
+            ["Propanol 1 (or 2)-2-methoxymethyl ethoxy, acetate", "CAS number 88917-22-0"],
+            ["Propylene carbonate", "CAS number 108-32-7"],
+            ["(R)-(-)-1,3-Butanediol", "CAS number 6290-03-5"],
+            ["Triethylene glycol", "CAS number 112-27-6"],
+            ["Trimethylopropane diallyl ether", "CAS number 682-09-7"],
+            ["Tripropylene glycol", "CAS number 24800-44-0"],
+            ["Tripropylene glycol n-butyl ether", "CAS number 55934-93-5"],
+            ["Water", "CAS number 7732-18-5"],
+            ["White mineral oil, petroleum", "CAS number 8042-47-5"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["1,2-Propanediol", "CAS number 57-55-6"],
+            ["1,2-Propanediol, diacetate", "CAS number 623-84-7"],
+            ["1,3-Dioxolan-2-one, 4-ethyl-", "CAS number 4437-85-8"],
+            ["1-Methoxy-2-propanol", "CAS number 107-98-2"],
+            ["1-Propoxy-2-propanol", "CAS number 1569-01-3"],
+            ["1-Undecanol", "CAS number 112-42-5"],
+            ["2,2-dimethyl-1,3-Dioxolane-4-methanol", "CAS number 100-79-8"],
+            ["2-Methyl-2,4-pentanediol", "CAS number 107-41-5"],
+            ["3-Methyl-3-methoxybutanol", "CAS number 56539-66-3"],
+            ["4-Hydroxymethyl-1,3-dioxolan-2-one", "CAS number 931-40-8"],
+            ["9-Dodecenoic acid, methyl ester", "CAS number 39202-17-0"],
+            ["Alcohols, C9-11", "CAS number 66455-17-2"],
+            ["Butanoic acid, 3-hydroxy-, ethyl ester", "CAS number 5405-41-4"],
+            ["Butyl levulinate", "CAS number 2052-15-5"],
+            ["Butyl stearate", "CAS number 123-95-5"],
+            ["Butyl-3-hydroxy-2-methylbuyrate", "CAS number 92011-00-2"],
+            ["Castor oil", "CAS number 8001-79-4"],
+            ["Coco fatty acids methyl esters", "CAS number 61788-59-8"],
+            ["Dibutyl succinate", "CAS number 141-03-7"],
+            ["Diisobutyl adipate", "CAS number 141-04-8"],
+            ["Diisobutyl glutarate", "CAS number 71195-64-7"],
+            ["Diisobutyl succinate", "CAS number 925-06-4"],
+            ["Diisopropyl adipate", "CAS number 6938-94-9"],
+            ["Diisopropyl succinate", "CAS number 924-88-9"],
+            ["Dimethyl ethylsuccinate", "CAS number 14035-95-1"],
+            ["Dodecanoic acid, ester with 1,2-propanediol", "CAS number 37321-62-3"],
+            ["Ethyl acetate", "CAS number 141-78-6"],
+            ["Ethyl glycerin acetal levulinate", "CAS number 902272-78-0"],
+            ["Ethyl levulinate", "CAS number 539-88-8"],
+            ["Ethyl levulinate propyleneglycol ketal", "CAS number 5413-49-0"],
+            ["Ethyl-3-ethoxy propionate", "CAS number 763-69-9"],
+            ["Fatty acids, C12-18, methyl esters", "CAS number 68937-84-8"],
+            [
+              "Fatty acids, C16-18 and C18-unsatd., branched and linear, Bu esters",
+              "CAS number 163961-32-8"
+            ],
+            ["Fatty acids, C16-18 and C18-unsatd., iso-Bu esters", "CAS number 84988-79-4"],
+            [
+              "Fatty acids, C18-unsatd., dimers, hydrogenated, di-iso-Pr esters",
+              "CAS number 103213-20-3"
+            ],
+            ["Fatty acids, soya, Me esters", "CAS number 68919-53-9"],
+            ["Isopropyl myristate", "CAS number 110-27-0"],
+            ["Methyl myristate", "CAS number 124-10-7"],
+            ["Methyl oleate", "CAS number 112-62-9"],
+            ["Methyl propanediol", "CAS number 2163-42-0"],
+            ["Pentaerythritol monooleate", "CAS number 10332-32-8"],
+            ["Pentanedioic acid, 2-methyl-, 1,5-dimethyl ester", "CAS number 14035-94-0"],
+            ["Propyl alcohol", "CAS number 71-23-8"],
+            ["Propylene glycol dinonanoate", "CAS number 41395-83-9"],
+            ["Propylene glycol methyl ether acetate", "CAS number 108-65-6"],
+            ["Propylene glycol n-butyl ether", "CAS number 5131-66-8"],
+            ["Soybean oil, methyl esters", "CAS number 67784-80-9"],
+            ["Tetraethylene glycol", "CAS number 112-60-7"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            ["2,2,4-Trimethyl-1,3-pentanediol", "CAS number 144-19-4"],
+            ["(d)-Limonene", "CAS number 5989-27-5. Known sensitizer"],
+            ["Diethylene glycol hexyl ether", "CAS number 112-59-4"],
+            [
+              "Diethylene glycol mono-N-butyl ether",
+              "CAS number 112-34-5. Yellow due in part to its status as a hazardous air pollutant under the Clean Air Act"
+            ],
+            ["Dipropylene glycol monobutyl ether", "CAS number 29911-28-2"],
+            ["Dipropylene glycol propyl ether", "CAS number 29911-27-1"],
+            ["Methyl acetate", "CAS number 79-20-9"],
+            [
+              "Phenoxyethanol",
+              "CAS number 122-99-6. Yellow due in part to its status as a hazardous air pollutant under the Clean Air Act"
+            ],
+            ["Polypropylene glycol", "CAS number 25322-69-4"],
+            ["Propanol, [2-(2-methoxymethylethoxy)methylethoxy]-", "CAS number 25498-49-1"],
+            ["Propyl acetate", "CAS number 109-60-4"],
+            ["Triethyl citrate", "CAS number 77-93-0"],
+            ["Trimethyl hydroxypentyl isobutyrate", "CAS number 25265-77-4"]
+          ]
+        }
+      ]
+    },
+    "surfactants": {
+      "title": "Which surfactants, which lift dirt, does the US EPA list as safer for cleaning products?",
+      "word": "355 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["1-Dodecanesulfonic acid, hydroxy-, sodium salt", "CAS number 128824-30-6"],
+            [
+              "1-Hexadecanaminium, N-(carboxymethyl)-N,N-dimethyl-, inner salt",
+              "CAS number 693-33-4"
+            ],
+            [
+              "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-(C8-18 and C18-unsatd. acyl) derivs., inner salts",
+              "CAS number 147170-44-3"
+            ],
+            [
+              "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-C8-18 acyl derivs., inner salts",
+              "CAS number 97862-59-4"
+            ],
+            [
+              "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-coco acyl derivs., chlorides, sodium salts",
+              "CAS number 61789-39-7"
+            ],
+            [
+              "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-coco acyl derivs., inner salts",
+              "CAS number 61789-40-0"
+            ],
+            [
+              "1-Propanaminium, N-(carboxymethyl)-N,N-dimethyl-3-[(1-oxodecyl)amino]-, inner salt",
+              "CAS number 73772-45-9"
+            ],
+            [
+              "1-Propanaminium, N-(carboxymethyl)-N,N-dimethyl-3-[(1-oxohexadecyl)amino]-, inner salt",
+              "CAS number 32954-43-1"
+            ],
+            [
+              "1-Propanaminium, N-(carboxymethyl)-N,N-dimethyl-3-[(1-oxooctyl)amino]-, inner salt",
+              "CAS number 73772-46-0"
+            ],
+            [
+              "1H-Imidazole-1-propanoic acid, 2-heptyl-2,3-dihydro-3-(2-hydroxyethyl)-, monosodium salt",
+              "CAS number 68630-95-5"
+            ],
+            ["2-Ethylhexyl-alpha-D-glucoside", "CAS number 125590-73-0"],
+            ["2-Ethylhexyl-poly-D-glucosides", "CAS number 161074-93-7"],
+            [
+              "2-O-Rhamnopyranosyl-rhamnopyranosyl-3-hydroxyldecanoyl-3-hydroxydecanoate",
+              "CAS number 4348-76-9"
+            ],
+            ["9-Eicosenoic acid", "CAS number 506-31-0"],
+            [
+              "Acetic acid, chloro-, sodium salt, reaction products with 4,5-dihydro-2-undecyl-1H-imidazole-1-ethanol and sodium hydroxide",
+              "CAS number 68608-66-2"
+            ],
+            ["Alcohols, C10-12, ethoxylated propoxylated", "CAS number 68154-97-2"],
+            ["Alcohols, C10-14, ethoxylated", "CAS number 66455-15-0"],
+            ["Alcohols, C10-16, ethoxylated", "CAS number 68002-97-1"],
+            ["Alcohols, C10-16, ethoxylated propoxylated", "CAS number 69227-22-1"],
+            ["Alcohols, C11-14-iso-, C13-rich, ethoxylated", "CAS number 78330-21-9"],
+            ["Alcohols, C11-15-secondary, ethoxylated", "CAS number 68131-40-8"],
+            ["Alcohols, C12-13, ethoxylated", "CAS number 66455-14-9"],
+            ["Alcohols, C12-14, ethoxylated", "CAS number 68439-50-9"],
+            ["Alcohols, C12-14, ethoxylated propoxylated", "CAS number 68439-51-0"],
+            ["Alcohols, C12-14-secondary, ethoxylated", "CAS number 84133-50-6"],
+            ["Alcohols, C12-15", "CAS number 63393-82-8"],
+            ["Alcohols, C12-15, ethoxylated", "CAS number 68131-39-5"],
+            ["Alcohols, C12-15, ethoxylated propoxylated", "CAS number 68551-13-3"],
+            [
+              "Alcohols, C12-15-branched and linear, ethoxylated propoxylated",
+              "CAS number 120313-48-6"
+            ],
+            ["Alcohols, C12-16, ethoxylated", "CAS number 68551-12-2"],
+            ["Alcohols, C12-16, ethoxylated propoxylated", "CAS number 68213-24-1"],
+            ["Alcohols, C12-18", "CAS number 67762-25-8"],
+            [
+              "Alcohols, C12-18, ethers with polyethylene glycol mono-Bu ether",
+              "CAS number 146340-16-1"
+            ],
+            ["Alcohols, C12-18, ethoxylated", "CAS number 68213-23-0"],
+            ["Alcohols, C14-15, ethoxylated", "CAS number 68951-67-7"],
+            ["Alcohols, C16-18, ethoxylated", "CAS number 68439-49-6"],
+            ["Alcohols, C6-10, ethoxylated", "CAS number 70879-83-3"],
+            ["Alcohols, C6-10, ethoxylated propoxylated", "CAS number 68987-81-5"],
+            ["Alcohols, C6-12, ethoxylated", "CAS number 68439-45-2"],
+            ["Alcohols, C6-12, ethoxylated and propoxylated", "CAS number 68937-66-6"],
+            ["Alcohols, C8-10, ethoxylated", "CAS number 71060-57-6"],
+            ["Alcohols, C8-10, ethoxylated propoxylated", "CAS number 68603-25-8"],
+            ["Alcohols, C8-18, ethoxylated propoxylated", "CAS number 69013-18-9"],
+            ["Alcohols, C9-11, ethoxylated", "CAS number 68439-46-3"],
+            ["Alcohols, C9-11-iso-, C10-rich, ethoxylated", "CAS number 78330-20-8"],
+            ["Alkyl(C12-C16)alcohol sulfate sodium salt", "CAS number 73296-89-6"],
+            [
+              "Amides, coco, N-[3-(dimethylamino)propyl], alkylation products with chloroacetic acid, sodium salts",
+              "CAS number 70851-07-9"
+            ],
+            ["Amines, C10-16-alkyldimethyl, N-oxides", "CAS number 70592-80-2"],
+            ["Amines, C12-18-alkyldimethyl, N-oxides", "CAS number 68955-55-5"],
+            ["Amines, coco alkyl dihydroxyethyl, oxides", "CAS number 61791-47-7"],
+            ["Ammonium C12-15 Alkyl Sulfate", "CAS number 68815-61-2"],
+            ["Ammonium cumene sulfonate", "CAS number 37475-88-0"],
+            ["Ammonium Laureth Sulfate", "CAS number 32612-48-9"],
+            ["Ammonium lauryl sulfate", "CAS number 2235-54-3"],
+            ["Ammonium xylenesulfonate", "CAS number 26447-10-9"],
+            [
+              "Benzene, (1-methylethyl)-, monosulfo deriv., sodium salt (1:1)",
+              "CAS number 32073-22-6"
+            ],
+            ["Benzenesulfonic acid, 4-C10-13-sec-alkyl derivs.", "CAS number 85536-14-7"],
+            [
+              "Benzenesulfonic acid, 4-C10-13-sec-alkyl derivs., sodium salts",
+              "CAS number 127184-52-5"
+            ],
+            ["Benzenesulfonic acid, C10-14-alkyl derivs., sodium salts", "CAS number 69669-44-9"],
+            ["Benzenesulfonic acid, C10-16-alkyl derivs.", "CAS number 68584-22-5"],
+            [
+              "Benzenesulfonic acid, C10-16-alkyl derivs., magnesium salts",
+              "CAS number 68584-26-9"
+            ],
+            [
+              "Benzenesulfonic acid, mono-C10-16-alkyl derivs., sodium salts",
+              "CAS number 68081-81-2"
+            ],
+            [
+              "beta-Alanine, N-(2-carboxyethyl)-N-(2-ethylhexyl)-, sodium salt (1:1)",
+              "CAS number 94441-92-6"
+            ],
+            ["Betaines, C10-16-alkyl(2-hydroxy-3-sulfopropyl)dimethyl", "CAS number 72869-77-3"],
+            ["Betaines, coco alkyldimethyl", "CAS number 68424-94-2"],
+            [
+              "Butanedioic acid, sulfo-, mono(C10-C16)alkyl ethoxylated ester, disodium salt",
+              "CAS number 68815-56-5"
+            ],
+            ["Butyl D-glucoside", "CAS number 31387-97-0"],
+            ["Butyl poly-D-glucosides", "CAS number 510758-10-8"],
+            ["C10-13 Alkyl benzenesulfonic acid, sodium salts", "CAS number 90194-45-9"],
+            ["C10-16 Alkyl-poly-D-glucosides", "CAS number 110615-47-9"],
+            ["C12-14 Alkyl-poly-D-glucosides", "CAS number 157707-88-5"],
+            ["C12-16 Alkyl-poly-D-glucosides", "CAS number 510759-65-6"],
+            ["C6-12 Alkyl-poly-D-glucosides", "CAS number 113976-90-2"],
+            ["C8-10 Alkyl-poly-D-glucosides", "CAS number 161074-97-1"],
+            ["C8-16 Alkyl-poly-D-glucosides", "CAS number 141464-42-8"],
+            ["C9-11 Alkyl-poly-D-glucosides", "CAS number 132778-08-6"],
+            ["Calcium stearate", "CAS number 1592-23-0"],
+            ["Calcium xylene sulfonate", "CAS number 28088-63-3"],
+            ["Capric dimethyl amine oxide", "CAS number 2605-79-0"],
+            ["Castor oil, ethoxylated", "CAS number 61791-12-6"],
+            ["Castor oil, hydrogenated, ethoxylated", "CAS number 61788-85-0"],
+            ["Castor oil, sulfated, sodium salt", "CAS number 68187-76-8"],
+            ["Cetamine oxide", "CAS number 7128-91-8"],
+            ["Cetearyl glucoside", "CAS number 246159-33-1"],
+            ["Cocamidopropyl hydroxysultaine", "CAS number 68139-30-0"],
+            ["Cocamidopropyl hydroxysultaine", "CAS number 70851-08-0"],
+            ["Cocamidopropylamine oxide", "CAS number 68155-09-9"],
+            ["Cocamine oxide", "CAS number 61788-90-7"],
+            ["Coconut fatty acids, ethoxylated", "CAS number 61791-29-5"],
+            ["Coconut oil, ethoxylated", "CAS number 67762-35-0"],
+            ["Coconut oil, sodium salt", "CAS number 68814-96-0"],
+            ["Cyclocarboxypropyloleic acid", "CAS number 53980-88-4"],
+            [
+              "D-Glucitol, 1-deoxy-1-(methylamino)-, N-(C16-18 and C18-unsatd. acyl) derivs.",
+              "CAS number 1591782-99-8"
+            ],
+            [
+              "D-Glucitol, 1-deoxy-1-(methylamino)-, N-C8-10 acyl derivs.",
+              "CAS number 1591782-62-5"
+            ],
+            [
+              "D-Glucitol, 1-deoxy-1-(methylamino)-, N-coco acyl derivs.",
+              "CAS number 1591783-13-9"
+            ],
+            [
+              "D-Glucopyranose, oligomeric, 6-(dihydrogen 2-hydroxy-1,2,3-propanetricarboxylate), 1-(coco alkyl) ethers, sodium salts",
+              "CAS number 151911-51-2"
+            ],
+            [
+              "D-Glucopyranose, oligomeric, C10-16-alkyl glycosides, 2-hydroxy-3-sulfopropyl ethers, sodium salts",
+              "CAS number 742087-49-6"
+            ],
+            ["D-Glucopyranose, oligomeric, heptyl glycosides", "CAS number 1627851-18-6"],
+            ["Decanoic acid", "CAS number 334-48-5"],
+            ["Decanoic acid, potassium salt (1:1)", "CAS number 13040-18-1"],
+            ["Decyl glucoside", "CAS number 54549-25-6"],
+            ["Decyl glucoside", "CAS number 58846-77-8"],
+            ["Decyl, octyl-poly-D-glucosides", "CAS number 68515-73-1"],
+            ["Decyl-poly-D-glucosides", "CAS number 161074-85-7"],
+            ["Decylbenzenesulfonic acid", "CAS number 1322-98-1"],
+            ["Diethylene glycol momolauryl ether sodium sulfate", "CAS number 3088-31-1"],
+            ["Disodium cocoyl glutamate", "CAS number 68187-30-4"],
+            ["Distearoylethyl hydroxyethylmonium methosulfate", "CAS number 32208-04-1"],
+            ["Docosanoic acid", "CAS number 112-85-6"],
+            ["Dodecanoic acid", "CAS number 143-07-7"],
+            ["Dodecanoic acid, sodium salt", "CAS number 629-25-4"],
+            ["Dodecene-1-sulfonic acid, sodium salt", "CAS number 30965-85-6"],
+            ["Dodecyl alcohol, ethoxylated", "CAS number 9002-92-0"],
+            ["Dodecyl triethylene glycol ether", "CAS number 3055-94-5"],
+            ["Dodecyl-beta-D-glucoside", "CAS number 59122-55-3"],
+            ["Dodecylbenzene sulfonic acid", "CAS number 27176-87-0"],
+            ["Eicosanoic acid", "CAS number 506-30-9"],
+            [
+              "Ethanaminium, 2-hydroxy-N,N-bis(2-hydroxyethyl)-N-methyl-, esters with C16-18 and C18-unsatd. fatty acids, methyl sulfates (salts)",
+              "CAS number 157905-74-3"
+            ],
+            [
+              "Ethanaminium, 2-hydroxy-N-(2-hydroxyethyl)-N,N-dimethyl-, diesters with C16-18 and C18-unsatd. fatty acids, Me sulfates",
+              "CAS number 193635-82-4"
+            ],
+            [
+              "Ethanaminium, 2-hydroxy-N-(2-hydroxyethyl)-N,N-dimethyl-, esters with C16-18 and C18-unsatd. fatty acids, chlorides",
+              "CAS number 1079184-43-2"
+            ],
+            [
+              "Ethanaminium, N,N-dimethyl-2-[(1-oxohexadecyl)oxy]-N-[2-[(1-oxohexadecyl)oxy]ethyl]-, chloride (1:1)",
+              "CAS number 97158-31-1"
+            ],
+            [
+              "Ethanaminium, N,N-dimethyl-2-[(1-oxooctadecyl)oxy]-N-[2-[(1-oxooctadecyl)oxy]ethyl]-, chloride",
+              "CAS number 67846-68-8"
+            ],
+            ["Ethoxylated tall oil fatty acids", "CAS number 61791-00-2"],
+            ["Ethylene glycol monopalmitate", "CAS number 4219-49-2"],
+            ["Ethylene glycol monostearate", "CAS number 111-60-4"],
+            ["Fatty acids, C10-16", "CAS number 68002-90-4"],
+            [
+              "Fatty acids, C10-20 and C16-18-unsatd., reaction products with triethanolamine, di-Me sulfate-quaternized",
+              "CAS number 91995-81-2"
+            ],
+            ["Fatty acids, C12-18", "CAS number 67701-01-3"],
+            [
+              "Fatty acids, C12-18, methyl esters, sulfonated, sodium salts",
+              "CAS number 149458-07-1"
+            ],
+            [
+              "Fatty acids, C12-20, reaction products with triethanolamine, di- mesulfate-quaternized",
+              "CAS number 91032-11-0"
+            ],
+            ["Fatty acids, C14-18 and C16-18-unsatd.", "CAS number 67701-06-8"],
+            ["Fatty acids, C14-18 and C16-18-unsatd., sodium salts", "CAS number 67701-11-5"],
+            ["Fatty acids, C14-22 and C16-22-unsatd.", "CAS number 68002-85-7"],
+            [
+              "Fatty acids, C16 - C18 and C18 unsaturated, branched and linear",
+              "CAS number 68955-98-6"
+            ],
+            ["Fatty acids, C16-18", "CAS number 67701-03-5"],
+            ["Fatty acids, C16-18 and C18-unsatd.", "CAS number 67701-08-0"],
+            [
+              "Fatty acids, C16-18 and C18-unsatd., esters with polyethylene glycol mono-Me ether",
+              "CAS number 518299-31-5"
+            ],
+            ["Fatty acids, C18 and C18-unsatd.", "CAS number 68002-84-6"],
+            ["Fatty acids, C6-12", "CAS number 67762-36-1"],
+            ["Fatty acids, C8-10", "CAS number 68937-75-7"],
+            ["Fatty acids, C8-18 and C18-unsatd.", "CAS number 67701-05-7"],
+            ["Fatty acids, C8-18 and C18-unsatd., sodium salts", "CAS number 67701-10-4"],
+            ["Fatty acids, coco", "CAS number 61788-47-4"],
+            ["Fatty acids, coco, heavy fractions", "CAS number 68937-85-9"],
+            ["Fatty acids, coco, sodium salts", "CAS number 61789-31-9"],
+            ["Fatty acids, coconut oil, potassium salts", "CAS number 61789-30-8"],
+            ["Fatty acids, coconut oil, sulfoethyl esters, sodium salts", "CAS number 61789-32-0"],
+            ["Fatty acids, olive-oil, potassium salts", "CAS number 68154-77-8"],
+            ["Fatty acids, olive-oil, sodium salts", "CAS number 61789-88-6"],
+            [
+              "Fatty acids, palm kernel-oil, methyl esters, sulfonated, sodium salts",
+              "CAS number 68440-13-1"
+            ],
+            ["Fatty acids, palm kernel-oil, sodium salts", "CAS number 61789-89-7"],
+            ["Fatty acids, palm-oil", "CAS number 68440-15-3"],
+            ["Fatty acids, palm-oil, sodium salts", "CAS number 61790-79-2"],
+            ["Fatty acids, safflower-oil, sodium salts", "CAS number 68440-19-7"],
+            ["Fatty acids, tall oil, sodium salt", "CAS number 61790-45-2"],
+            ["Fatty acids, tall-oil", "CAS number 61790-12-3"],
+            ["Fatty acids, tall-oil, potassium salts", "CAS number 61790-44-1"],
+            ["Fatty acids, tallow", "CAS number 61790-37-2"],
+            [
+              "Fatty acids, tallow, hydrogenated, compds. with triethanolamine",
+              "CAS number 68605-97-0"
+            ],
+            ["Fatty acids, tallow, sodium salts", "CAS number 8052-48-0"],
+            ["Gardol", "CAS number 137-16-6"],
+            ["Glycerides, C14-18 mono- and di-", "CAS number 67701-33-1"],
+            ["Glycerides, C16-18 and C18-unsatd. mono- and di-", "CAS number 68424-61-3"],
+            ["Glycerides, C16-18 mono- and di-", "CAS number 85251-77-0"],
+            ["Glycerides, C8-10 mono-, di- and tri-", "CAS number 91744-32-0"],
+            ["Glycerides, C8-18 and C18-unsatd. mono- and di-, acetates", "CAS number 91052-13-0"],
+            ["Glycerides, castor-oil mono-, hydrogenated, acetates", "CAS number 736150-63-3"],
+            ["Glycerine oleate", "CAS number 37220-82-9"],
+            ["Glyceryl monooleate", "CAS number 111-03-5"],
+            ["Glyceryl monooleate [NF]", "CAS number 25496-72-4"],
+            ["Glyceryl monostearate", "CAS number 31566-31-1"],
+            ["Glyceryl monostearate", "CAS number 123-94-4"],
+            ["Glyceryl stearates", "CAS number 11099-07-3"],
+            [
+              "Glycine, N-[2-(carboxymethoxy)ethyl]-N-[2-[(1-oxododecyl)amino]ethyl]-, disodium salt",
+              "CAS number 68298-20-4"
+            ],
+            ["Glycine, N-methyl-, N-coco acyl derivs.", "CAS number 68411-97-2"],
+            ["Glycol distearate", "CAS number 627-83-8"],
+            [
+              "Glycolipids, sophorose-contg., Candida bombicola-fermented, from D-glucose and mahua Madhuca longifolia fats and glyceridic oils",
+              "CAS number 1573124-58-9"
+            ],
+            ["Heptadecanoic acid", "CAS number 506-12-7"],
+            ["Hexanoic acid", "CAS number 142-62-1"],
+            ["Hexyl D-glucoside", "CAS number 54549-24-5"],
+            ["Hexyl poly(oxyethylene) ether", "CAS number 31726-34-8"],
+            [
+              "Imidazolium compounds, 1-[2-(2-carboxyethoxy)ethyl]-1(or 3)-(2-carboxyethyl)-4,5-dihydro-2-norcoco alkyl, hydroxides, disodium salts",
+              "CAS number 68604-71-7"
+            ],
+            [
+              "Imidazolium compounds, 1-[2-(carboxymethoxy)ethyl]-1-(carboxymethyl)-4,5-dihydro-2-norcoco alkyl, inner salts, disodium salts",
+              "CAS number 68650-39-5"
+            ],
+            ["Lauramidopropyl betaine", "CAS number 4292-10-8"],
+            ["Lauramidopropylamine oxide", "CAS number 61792-31-2"],
+            ["Laureth-11 carboxylic acid, sodium salt", "CAS number 33939-64-9"],
+            ["Lauryl glucoside", "CAS number 27836-64-2"],
+            ["Lauryl hydroxysultaine", "CAS number 13197-76-7"],
+            ["Lauryldimethylbetaine", "CAS number 683-10-3"],
+            ["Lecithins", "CAS number 8002-43-5"],
+            ["Lignoceric acid", "CAS number 557-59-5"],
+            ["Linoleic acid", "CAS number 60-33-3"],
+            ["Linolenic acid", "CAS number 463-40-1"],
+            ["Magnesium lauryl sulfate", "CAS number 3097-08-3"],
+            ["Myristamido propylamine oxide", "CAS number 67806-10-4"],
+            ["Myristamidopropyl betaine", "CAS number 59272-84-3"],
+            ["Myristoleic acid", "CAS number 544-64-9"],
+            ["Myristyl alcohol, ethoxylated", "CAS number 27306-79-2"],
+            ["Myristyl betaine", "CAS number 2601-33-4"],
+            ["N,N-Dimethyl-1-tetradecanamine-N-oxide", "CAS number 3332-27-2"],
+            ["N,N-Dimethyldodecylamine oxide", "CAS number 1643-20-5"],
+            ["n-Octylpolyoxyethylene", "CAS number 27252-75-1"],
+            ["N-Octylpyrrolidone", "CAS number 2687-94-7"],
+            ["Nonanoic acid, sulfophenyl ester, sodium salt (1:1)", "CAS number 91125-43-8"],
+            ["Octadecanoic acid, 12-hydroxy-", "CAS number 106-14-9"],
+            ["Octadecanoic acid, 2-ethylhexyl ester", "CAS number 22047-49-0"],
+            ["Octanoic acid", "CAS number 124-07-2"],
+            ["Octanoic acid, potassium salt", "CAS number 764-71-6"],
+            [
+              "Octanoic acid, reaction products with 2-[(2-aminoethyl)amino]ethanol, acrylic acid alkylated (1:2), disodium salts",
+              "CAS number 68815-55-4"
+            ],
+            ["Octyl-beta-D-glucoside", "CAS number 29836-26-8"],
+            ["Octyldimethylamine oxide", "CAS number 2605-78-9"],
+            ["Octyldimethylbetaine", "CAS number 27593-14-2"],
+            ["Oleic acid", "CAS number 112-80-1"],
+            ["Oleic acid, sodium salt", "CAS number 143-19-1"],
+            [
+              "Oxirane, methyl-, polymer with oxirane, mono(2-ethylhexyl) ether",
+              "CAS number 64366-70-7"
+            ],
+            ["Palmitic acid", "CAS number 57-10-3"],
+            ["Palmitoleic acid", "CAS number 2091-29-4"],
+            ["Poloxalene", "CAS number 9003-11-6"],
+            [
+              "Poly(oxy-1,2-ethanediyl), .alpha.-(3-carboxy-1-oxo-3-sulfopropyl)-.omega.-(dodecyloxy)-, disodium salt",
+              "CAS number 39354-45-5"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), .alpha.-(carboxymethyl)-.omega.-(octyloxy)-",
+              "CAS number 53563-70-5"
+            ],
+            ["Poly(oxy-1,2-ethanediyl), .alpha.-decyl-.omega.-hydroxy-", "CAS number 26183-52-8"],
+            [
+              "Poly(oxy-1,2-ethanediyl), .alpha.-nonyl-.omega.-hydroxy-, branched and linear",
+              "CAS number 2242406-13-7"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), .alpha.-sulfo-.omega.-hydroxy-, C10-16-alkyl ethers, ammonium salts",
+              "CAS number 67762-19-0"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), .alpha.-sulfo-.omega.-hydroxy-, C6-10-alkyl ethers, ammonium salts",
+              "CAS number 68037-05-8"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-(2-propylheptyl)-omega-hydroxy-",
+              "CAS number 160875-66-1"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-(3-carboxy-1-oxosulfopropyl)-omega-hydroxy-, C10-12-alkyl ethers, disodium salts",
+              "CAS number 68954-91-6"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-(carboxymethyl)-omega-hydroxy-, C12-13-alkyl ethers",
+              "CAS number 70750-17-3"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-(carboxymethyl)-omega-hydroxy-,C12-14-alkyl ethers",
+              "CAS number 220622-96-8"
+            ],
+            ["Poly(oxy-1,2-ethanediyl), alpha-butyl-omega-(octyloxy)-", "CAS number 109075-72-1"],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-hydro-omega-hydroxy-, mono-C8-10- alkyl ethers, ethers with 1,2-dodecanediol (1:1)",
+              "CAS number 501019-91-6"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-tridecyl-omega-hydroxy-, branched",
+              "CAS number 69011-36-5"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-undecyl-omega-hydroxy-, branched and linear",
+              "CAS number 127036-24-2"
+            ],
+            ["Polyethylene glycol carboxymethyl hexyl ether", "CAS number 105391-15-9"],
+            ["Polyethylene glycol distearate", "CAS number 9005-08-7"],
+            ["Polyethylene glycol mono(tridecyl) ether", "CAS number 24938-91-8"],
+            [
+              "Polyethylene glycol mono-C10-16-alkyl ether sulfate sodium salt",
+              "CAS number 68585-34-2"
+            ],
+            [
+              "Polyethylene glycol mono-C12-14-alkyl ether sulfate sodium salt",
+              "CAS number 68891-38-3"
+            ],
+            ["Polyethylene glycol monocetyl ether", "CAS number 9004-95-9"],
+            ["Polyethylene glycol monoisotridecyl ether", "CAS number 9043-30-5"],
+            ["Polyethylene glycol monoleyl ether", "CAS number 9004-98-2"],
+            ["Polyethylene glycol stearate", "CAS number 9004-99-3"],
+            ["Polyglyceryl-4 Caprate", "CAS number 160391-93-5"],
+            ["Polyoxyethylene monoleate", "CAS number 9004-96-0"],
+            ["Polyoxyethylene monooctadecyl ether", "CAS number 9005-00-9"],
+            ["Polyoxyethylene monoundecyl ether", "CAS number 34398-01-1"],
+            ["Polyoxyethylene sorbitan trioleate", "CAS number 9005-70-3"],
+            ["Polysorbate 80", "CAS number 9005-65-6"],
+            ["Potassium acrylinoleate", "CAS number 68127-33-3"],
+            ["Potassium babassuate", "CAS number 226993-76-6"],
+            ["Potassium cocoyl glycinate", "CAS number 301341-58-2"],
+            ["Potassium dodecanoate", "CAS number 10124-65-9"],
+            ["Potassium dodecylbenzene sulfonate", "CAS number 27177-77-1"],
+            ["Potassium linoleate", "CAS number 3414-89-9"],
+            ["Potassium myristate", "CAS number 13429-27-1"],
+            ["Potassium oleate", "CAS number 143-18-0"],
+            ["Potassium palmitate", "CAS number 2624-31-9"],
+            ["Potassium palmitoleate", "CAS number 593-29-3"],
+            ["Potassium toluenesulfonate", "CAS number 16106-44-8"],
+            ["Potassium xylene sulfonate", "CAS number 30346-73-7"],
+            [
+              "Propanoic acid, 2-hydroxy-, 2-(C10-16-alkyloxy)-1-methyl-2-oxoethyl ester",
+              "CAS number 910661-93-7"
+            ],
+            [
+              "Propanoic acid, 3-[2-(2-heptyl-4,5-dihydro-1H-imidazol-1-yl)ethoxy]-, sodium salt",
+              "CAS number 68877-55-4"
+            ],
+            [
+              "Quaternary ammonium compounds, bis(hydroxyethyl)methyltallow alkyl, ethoxylated, methyl sulfates (salts)",
+              "CAS number 73138-81-5"
+            ],
+            [
+              "Quaternary ammonium compounds, coco alkylbis(hydroxyethyl)methyl, ethoxylated, chlorides",
+              "CAS number 61791-10-4"
+            ],
+            ["Rhamnopyranosyl-3-hydroxydecanoyl-3-hydroxydecanoate", "CAS number 37134-61-5"],
+            ["Sodium (Z)-hexadec-9-enoate", "CAS number 6610-24-8"],
+            ["Sodium 1-methoxy-1-oxohexadecane-2-sulphonate", "CAS number 4016-24-4"],
+            ["Sodium 1-octanesulfonate", "CAS number 5324-84-5"],
+            ["Sodium C12-18 Alkyl Ether Sulfate", "CAS number 68081-91-4"],
+            ["Sodium cocoyl glutamate", "CAS number 68187-32-6"],
+            ["Sodium cumene sulfonate", "CAS number 28348-53-0"],
+            ["Sodium decanoate", "CAS number 1002-62-6"],
+            ["Sodium dodecylpoly(oxyethylene) sulfate", "CAS number 9004-82-4"],
+            ["Sodium ethasulfate", "CAS number 126-92-1"],
+            ["Sodium hexadecyl sulfate", "CAS number 1120-01-0"],
+            ["Sodium lauroyl glutamate", "CAS number 29923-31-7"],
+            ["Sodium lauroyl lactylate", "CAS number 13557-75-0"],
+            ["Sodium lauroyl methyl isethionate", "CAS number 928663-45-0"],
+            ["Sodium lauryl benzene sulfonate", "CAS number 25155-30-0"],
+            ["Sodium lauryl sulfate", "CAS number 151-21-3"],
+            ["Sodium lauryl sulfoacetate", "CAS number 1847-58-1"],
+            ["Sodium lauryl trioxyethylene sulfate", "CAS number 13150-00-0"],
+            ["Sodium linoleate", "CAS number 822-17-3"],
+            ["Sodium methyl cocoyl taurate", "CAS number 61791-42-2"],
+            ["Sodium myristate", "CAS number 822-12-8"],
+            ["Sodium myristol sarcosinate", "CAS number 30364-51-3"],
+            ["Sodium N-methyl-N-oleoyltaurate", "CAS number 137-20-2"],
+            ["Sodium octanoate", "CAS number 1984-06-1"],
+            ["Sodium octyl sulfate", "CAS number 142-31-4"],
+            ["Sodium palmitate", "CAS number 408-35-5"],
+            ["Sodium polyoxyethylene tridecyl sulfate", "CAS number 25446-78-0"],
+            ["Sodium stearate", "CAS number 822-16-2"],
+            ["Sodium stearyl sulfate", "CAS number 1120-04-3"],
+            ["Sodium toluenesulfonate", "CAS number 12068-03-0"],
+            ["Sodium tridecylbenzene sulfonate", "CAS number 26248-24-8"],
+            ["Sodium undecylbenzene sulfonate", "CAS number 27636-75-5"],
+            ["Sodium xylene sulfonate", "CAS number 1300-72-7"],
+            ["Sorbitan cocoate", "CAS number 68154-36-9"],
+            ["Sorbitan monolaurate", "CAS number 1338-39-2"],
+            ["Sorbitan monooleate", "CAS number 1338-43-8"],
+            ["Sorbitan monopalmitate", "CAS number 26266-57-9"],
+            ["Sorbitan monostearate", "CAS number 1338-41-6"],
+            ["Sorbitan oleate decylglucoside crosspolymer", "CAS number 1443994-56-6"],
+            ["Sorbitan sesquioleate", "CAS number 8007-43-0"],
+            ["Sorbitan trioleate", "CAS number 26266-58-0"],
+            ["Sorbitan tristearate", "CAS number 26658-19-5"],
+            ["Sorbitan, monododecanoate, poly(oxy-1,2-ethanediyl) derivs.", "CAS number 9005-64-5"],
+            [
+              "Sorbitan, monooctadecanoate, poly(oxy-1,2-ethanediyl) derivs.",
+              "CAS number 9005-67-8"
+            ],
+            ["Soybean oil fatty acids", "CAS number 68308-53-2"],
+            ["Soybean oil, sulfated, sodium salt", "CAS number 61790-16-7"],
+            ["Stearic acid", "CAS number 57-11-4"],
+            ["Sulfonic acids, C10-18-alkane, sodium salts", "CAS number 68037-49-0"],
+            [
+              "Sulfonic acids, C14-16-alkane hydroxy and C14-16-alkene, sodium salts",
+              "CAS number 68439-57-6"
+            ],
+            ["Sulfonic acids, petroleum, sodium salts", "CAS number 68608-26-4"],
+            ["Sulfuric acid, mono-C10-16-alkyl esters, ammonium salts", "CAS number 68081-96-9"],
+            ["Sulfuric acid, mono-C10-16-alkyl esters, sodium salts", "CAS number 68585-47-7"],
+            ["Sulfuric acid, mono-C12-14 alkyl esters, sodium salts", "CAS number 85586-07-8"],
+            ["Sulfuric acid, mono-C12-15-alkyl esters, sodium salts", "CAS number 68890-70-0"],
+            ["Sulfuric acid, mono-C12-18-alkyl esters, sodium salts", "CAS number 68955-19-1"],
+            ["Sulfuric acid, mono-C14-18-alkyl esters, sodium salts", "CAS number 68081-98-1"],
+            ["Sulfuric acid, mono-C16-18-alkyl esters, sodium salts", "CAS number 68955-20-4"],
+            ["Sulfuric acid, monococo alkyl esters, sodium salts", "CAS number 97375-27-4"],
+            ["Sulfuric acid, monodecyl ester, sodium salt (1:1)", "CAS number 142-87-0"],
+            ["Sunflower oil, potassium salt", "CAS number 69669-39-2"],
+            ["Tetradecanoic acid", "CAS number 544-63-8"],
+            ["Undecyl-D-glucoside", "CAS number 98283-67-1"],
+            ["(Z)-7-Hexadecenoic acid", "CAS number 2416-19-5"],
+            ["(Z)-9-Hexadecenoic acid", "CAS number 373-49-9"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            [
+              "Acetic acid, 2-chloro-, reaction products with 2-heptyl-4,5-dihydro-1H-imidazole-1-ethanol and sodium hydroxide",
+              "CAS number 68608-64-0"
+            ],
+            ["Alcohols, C8-16, ethoxylated", "CAS number 71243-46-4"],
+            [
+              "Alcohols, C9-11, ethers with polyethylene glycol mono-Me ether",
+              "CAS number 366009-01-0"
+            ],
+            [
+              "beta-Alanine, N-(2-carboxyethyl)-, N-coco alkyl derivs., disodium salts",
+              "CAS number 90170-43-7"
+            ],
+            [
+              "beta-Alanine, N-(2-carboxyethyl)-N-[3-(octyloxy)propyl]-, sodium salt (1:1)",
+              "CAS number 64972-18-5"
+            ],
+            [
+              ".beta.-Alanine, N-(2-carboxyethyl)-N-[3-(decyloxy)propyl]-, sodium salt (1:1)",
+              "CAS number 64972-19-6"
+            ],
+            ["Disodium 2-sulfolaurate", "CAS number 38841-48-4"],
+            ["Disodium 2-sulfomyristate", "CAS number 5802-92-6"],
+            ["Disodium lauriminodipropionate", "CAS number 3655-00-3"],
+            ["Fatty acids, C16-18, ethoxylated", "CAS number 68989-61-7"],
+            ["Glyceryl monolaurate", "CAS number 142-18-7"],
+            ["L-Alanine, N-coco acyl derivs., sodium salts", "CAS number 90170-45-9"],
+            ["L-Glutamic acid, N-(1-oxooctadecyl)-, monosodium salt", "CAS number 38517-23-6"],
+            ["Laureth-4", "CAS number 5274-68-0"],
+            ["Laureth-7", "CAS number 3055-97-8"],
+            ["Magnesium stearate", "CAS number 557-04-0"],
+            [
+              "N-(3-Alkyl(C12-C15)oxypropyl)-3-iminodipropionic acid, monosodium salt",
+              "CAS number 68608-69-5"
+            ],
+            [
+              "Octadecanoic acid, 2-sulfo-, 1-methyl ester, sodium salt (1:1)",
+              "CAS number 4062-78-6"
+            ],
+            ["Octanoic acid, monoester with 1,2,3-propanetriol", "CAS number 26402-26-6"],
+            [
+              "Oxirane, 2-methyl-, polymer with oxirane, mono(2-propylheptyl) ether",
+              "CAS number 166736-08-9"
+            ],
+            [
+              "Poly(oxy-1,2-ethanediyl), alpha-(2-ethylhexyl)-omega-hydroxy-",
+              "CAS number 26468-86-0"
+            ],
+            ["Polyoxyethylene dioleate", "CAS number 9005-07-6"],
+            ["Potassium heptadecanoate", "CAS number 17378-36-8"],
+            ["Sodium decylglucosides hydroxypropylsulfonate", "CAS number 742087-48-5"],
+            ["Sodium laurimino dipropionate", "CAS number 14960-06-6"],
+            ["Sodium myristyl sulfate", "CAS number 1191-50-0"],
+            [
+              "Sorbitan, monohexadecanoate, poly(oxy-1,2-ethanediyl) derivs.",
+              "CAS number 9005-66-7"
+            ],
+            ["Sorbitan, trioctadecanoate, poly(oxy-1,2-ethanediyl) derivs.", "CAS number 9005-71-4"]
+          ]
+        }
+      ]
+    },
+    "preservatives": {
+      "title": "Which preservatives and antioxidants does the US EPA list as safer for cleaning products?",
+      "word": "47 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["alpha-Tocopherol", "CAS number 59-02-9"],
+            ["Benzoic acid", "CAS number 65-85-0"],
+            ["Benzoic acid, potassium salt", "CAS number 582-25-2"],
+            ["Benzoic acid, sodium Salt", "CAS number 532-32-1"],
+            ["beta-Tocopherol", "CAS number 16698-35-4"],
+            ["Calcium sorbate", "CAS number 7492-55-9"],
+            ["Caprylyl glycol", "CAS number 1117-86-8"],
+            ["Chitosan", "CAS number 9012-76-4"],
+            ["D-gamma-Tocopherol", "CAS number 54-28-4"],
+            ["delta-Tocopherol", "CAS number 119-13-1"],
+            ["DL-alpha-Tocopherol", "CAS number 10191-41-0"],
+            ["DL-Lactic acid", "CAS number 50-21-5"],
+            ["Ethyl lauroyl arginate hydrochloride", "CAS number 60372-77-2"],
+            ["Formic acid", "CAS number 64-18-6"],
+            ["Gluconolactone", "CAS number 90-80-2"],
+            ["L-Lactic acid", "CAS number 79-33-4"],
+            [
+              "Pentaerythritol, tetrakis(3,5-di-tert-butyl-4-hydroxyhydrocinnamate)",
+              "CAS number 6683-19-8"
+            ],
+            ["Potassium (E,E)-sorbate", "CAS number 24634-61-5"],
+            ["Potassium sorbate", "CAS number 590-00-1"],
+            ["Sodium citrate", "CAS number 994-36-5"],
+            ["Sodium citrate, anhydrous", "CAS number 68-04-2"],
+            ["Sodium citrate, dihydrate", "CAS number 6132-04-3"],
+            ["Sodium levulinate", "CAS number 19856-23-6"],
+            ["Sodium propionate", "CAS number 137-40-6"],
+            ["Sorbic acid", "CAS number 110-44-1"],
+            ["Tocopherol acetate", "CAS number 7695-91-2"],
+            ["Tocopherols", "CAS number 1406-66-2"],
+            ["Vitamin E", "CAS number 1406-18-4"],
+            ["Vitamin E acetate", "CAS number 58-95-7"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["Ascorbyl palmitate", "CAS number 137-66-6"],
+            [
+              "Glycerides, palm-oil mono-, di- and tri-, hydrogenated, citrates",
+              "CAS number 91744-68-2"
+            ],
+            ["Palm oil glycerides citrate", "CAS number 91052-16-3"],
+            ["Sorbitan caprylate", "CAS number 60177-36-8"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            ["1,2-Benzisothiazol-3(2H)-one", "CAS number 2634-33-5"],
+            ["3(2H)-Isothiazolone, 2-octyl-", "CAS number 26530-20-1"],
+            ["4-Hydroxyacetophenone", "CAS number 99-93-4"],
+            ["Benzeneethanol", "CAS number 60-12-8"],
+            ["Benzyl alcohol", "CAS number 100-51-6"],
+            ["Dehydroacetic acid", "CAS number 520-45-6"],
+            ["Disulfurous acid, disodium salt", "CAS number 7681-57-4"],
+            [
+              "Magnesium (II) nitrate, hexahydrate",
+              "CAS number 13446-18-9. Only allowed as a preservative stabilizer"
+            ],
+            [
+              "Magnesium nitrate",
+              "CAS number 10377-60-3. Only allowed as a preservative stabilizer"
+            ],
+            ["Methyl chloro isothiazolinone", "CAS number 26172-55-4"],
+            ["Methyl isothiazolinone", "CAS number 2682-20-4"],
+            [
+              "Phenoxyethanol",
+              "CAS number 122-99-6. Yellow due in part to its status as a hazardous air pollutant under the Clean Air Act"
+            ],
+            [
+              "Sodium nitrate",
+              "CAS number 7631-99-4. Only allowed as an oxidant and preservative stabilizer"
+            ],
+            ["Undecylenic acid", "CAS number 112-38-9"]
+          ]
+        }
+      ]
+    },
+    "enzymes": {
+      "title": "Which enzymes and enzyme stabilizers does the US EPA list as safer for cleaning products?",
+      "word": "34 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["1,3-Propanediol", "CAS number 504-63-2"],
+            ["Calcium chloride hexahydrate", "CAS number 7774-34-7"],
+            ["Calcium chloride hydrate (unspecified)", "CAS number 22691-02-7"],
+            ["Calcium chloride, anhydrous", "CAS number 10043-52-4"],
+            ["Calcium chloride, dihydrate", "CAS number 10035-04-8"],
+            ["Calcium formate", "CAS number 544-17-2"],
+            ["DL-Methionine", "CAS number 59-51-8"],
+            ["Sodium formate", "CAS number 141-53-7"],
+            ["Syrups, hydrolyzed starch, hydrogenated", "CAS number 68425-17-2"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [["1,2-Propanediol", "CAS number 57-55-6"]]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            ["Alpha-amylase", "CAS number 9000-90-2"],
+            ["Amylase", "CAS number 9000-92-4"],
+            ["Amylase bacterial", "CAS number 9000-85-5"],
+            ["Bacillolysin Bacillus metalloprotease", "CAS number 9080-56-2"],
+            ["Borax", "CAS number 1303-96-4. Only allowed as a protease stabilizer"],
+            [
+              "Boric acid, sodium salt",
+              "CAS number 1333-73-9. Only allowed as a protease stabilizer"
+            ],
+            [
+              "Boric acid, sodium salt pentahydrate",
+              "CAS number 11130-12-4. Only allowed as a protease stabilizer"
+            ],
+            ["Boron sodium oxide", "CAS number 1330-43-4. Only allowed as a protease stabilizer"],
+            ["Boron trioxide", "CAS number 1303-86-2. Only allowed as a protease stabilizer"],
+            ["Catalase", "CAS number 9001-05-2"],
+            ["Cellulase", "CAS number 9012-54-8"],
+            [
+              "Deoxyribonuclease",
+              "CAS number 9003-98-9. Only in liquid formulations without spray nozzle or when formulated as a low dust enzyme in pressed tablet formulations"
+            ],
+            [
+              "Disodium octaborate tetrahydrate",
+              "CAS number 12280-03-4. Only allowed as a protease stabilizer"
+            ],
+            ["Hydratase, phosphoenolpyruvate", "CAS number 9014-08-8"],
+            ["Kernite", "CAS number 12045-87-3. Only allowed as a protease stabilizer"],
+            ["Mannanase, endo-1,4-beta-", "CAS number 37288-54-3"],
+            ["Orthoboric acid", "CAS number 10043-35-3. Only allowed as a protease stabilizer"],
+            ["Pectate lyase", "CAS number 9015-75-2"],
+            ["Polygalacturonase", "CAS number 9032-75-1"],
+            ["Proteinase", "CAS number 9001-92-7"],
+            ["Rizolipase", "CAS number 9001-62-1"],
+            [
+              "Sodium tetraborate pentahydrate",
+              "CAS number 12179-04-3. Only allowed as a protease stabilizer"
+            ],
+            ["Subtilisins", "CAS number 9014-01-1"],
+            ["Tincalconite", "CAS number 12045-88-4. Only allowed as a protease stabilizer"]
+          ]
+        }
+      ]
+    },
+    "polymers": {
+      "title": "Which polymers does the US EPA list as safer for cleaning products?",
+      "word": "79 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["2,5-Furandione, polymer with 1-propene", "CAS number 25722-45-6"],
+            [
+              "2,5-Furandione, polymer with 2,4,4-trimethylpentene, sodium salt",
+              "CAS number 37199-81-8"
+            ],
+            ["2,5-Furandione, polymer with ethenylbenzene, ammonium salt", "CAS number 26022-09-3"],
+            [
+              "2,5-Furandione, telomer with ethenylbenzene and (1-methylethyl)benzene, ammonium salt",
+              "CAS number 52720-34-0"
+            ],
+            [
+              "2,5-Furandione, telomer with ethenylbenzene and (1-methylethyl)benzene, sodium salt",
+              "CAS number 52500-92-2"
+            ],
+            ["2-Butenedioic acid (2Z)-, polymer with 2-propenoic acid", "CAS number 29132-58-9"],
+            [
+              "2-Propenoic acid, 2-methyl-, butyl ester, polymer with butyl 2-propenoate and methyl 2-methyl-2-propenoate",
+              "CAS number 25322-99-0"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, butyl ester, polymer with ethenylbenzene",
+              "CAS number 25213-39-2"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, butyl ester, polymer with methyl 2-methyl-2-propenoate",
+              "CAS number 25608-33-7"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, dodecyl ester, polymer with hexadecyl 2-methyl-2-propenoate, octadecyl 2-methyl-2-propenoate and tetradecyl 2-methyl-2-propenoate",
+              "CAS number 65405-40-5"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, methyl ester, polymer with ethenylbenzene and 2-propenoic acid",
+              "CAS number 25767-39-9"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with 2-propenoic acid, sodium salt",
+              "CAS number 28205-96-1"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-methyl-2-propenoate, butyl 2-propenoate, ethenylbenzene and methyl 2-methyl-2-propenoate",
+              "CAS number 25950-40-7"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate",
+              "CAS number 25035-82-9"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate and ethenylbenzene",
+              "CAS number 25036-16-2"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate and methyl 2-methyl-2-propenoate",
+              "CAS number 25035-69-2"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, (1-methylethenyl)benzene and methyl 2-methyl-2-propenoate",
+              "CAS number 94031-39-7"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, ethene, ethenylbenzene, ethyl 2-propenoate and methyl 2-methyl-2-propenoate",
+              "CAS number 67892-91-5"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, ethenylbenzene and methyl 2-methyl-2-propenoate",
+              "CAS number 25987-66-0"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, ethenylbenzene and methyl 2-methyl-2-propenoate, calcium salt",
+              "CAS number 137899-00-4"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, ethenylbenzene, ethyl 2-propenoate and methyl 2-methyl-2-propenoate",
+              "CAS number 63744-68-3"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with butyl 2-propenoate, ethenylbenzene, methyl 2-methyl-2-propenoate and 2-propenenitrile",
+              "CAS number 31392-42-4"
+            ],
+            ["2-Propenoic acid, 2-methyl-, polymer with ethenylbenzene", "CAS number 9010-92-8"],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with ethenylbenzene and methyl 2-methyl-2-propenoate",
+              "CAS number 25035-81-8"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with ethenylbenzene, ethyl 2-propenoate, methyl 2-methyl-2-propenoate and 1,2-propanediol mono(2-methyl-2-propenoate)",
+              "CAS number 65405-63-2"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with ethyl 2-propenoate",
+              "CAS number 25212-88-8"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymer with methyl 2-methyl-2-propenoate",
+              "CAS number 25086-15-1"
+            ],
+            [
+              "2-Propenoic acid, 2-methyl-, polymers with Et acrylate and polyethylene glycol methacrylate C16-18-alkyl ethers methacrylic acid polymer",
+              "CAS number 70879-60-6"
+            ],
+            ["2-Propenoic acid, homopolymer", "CAS number 9003-01-4"],
+            ["2-Propenoic acid, homopolymer, sodium salt", "CAS number 9003-04-7"],
+            ["2-Propenoic acid, polymer with 2,5-furandione, sodium salt", "CAS number 52255-49-9"],
+            [
+              "2-Propenoic acid, potassium salt (1:1), polymer with 2-propenamide",
+              "CAS number 31212-13-2"
+            ],
+            [
+              "2-Propenoic acid, telomer with ethyl 2-propenoate and sodium sulfite (1:1), sodium salt",
+              "CAS number 90066-14-1"
+            ],
+            [
+              "2-Propenoic acid, telomer with sodium hydrogen sulfite, sodium salt",
+              "CAS number 68479-09-4"
+            ],
+            ["2-Propenoic acid, telomer with sodium sulfite (1:1)", "CAS number 66019-18-9"],
+            [
+              "2-Propenoic acid, telomer with sodium sulfite (1:1), potassium salt",
+              "CAS number 91144-30-8"
+            ],
+            ["Ammonium lignosulfonate", "CAS number 8061-53-8"],
+            ["Aspartic acid, homopolymer, sodium salt", "CAS number 94525-01-6"],
+            [
+              "Benzenesulfonic acid, hydroxy-, sodium salt (1:1), polymer with formaldehyde and 4,4'-sulfonylbis[phenol]",
+              "CAS number 71832-81-0"
+            ],
+            ["Butanedioic acid, 2-methylene-, homopolymer, sodium salt", "CAS number 26099-89-8"],
+            [
+              "Butanedioic acid, 2-methylene-, polymer with 2-methyl-2-[(1-oxo-2-propen-1-yl)amino]-1-propanesulfonic acid, sodium salt",
+              "CAS number 1052620-22-0"
+            ],
+            [
+              "Butanedioic acid, 2-methylene-, polymer with 2-propenoic acid, sodium salt",
+              "CAS number 26099-88-7"
+            ],
+            [
+              "Butanoic acid, 3-oxo-, 2-[(2-methyl-1-oxo-2-propen-1-yl)oxy]ethyl ester, polymer with butyl 2-propenoate, 2-ethylhexyl 2-propenoate, methyl 2-methyl-2-propenoate, 2-methyl-2-propenoic acid and 2-propen-1-yl 2-methyl-2-propenoate",
+              "CAS number 156042-41-0"
+            ],
+            ["Butyl acrylate vinyl acetate polymer", "CAS number 25067-01-0"],
+            ["Calcium lignosulfonate", "CAS number 8061-52-7"],
+            ["Ethene, homopolymer, oxidized", "CAS number 68441-17-8"],
+            ["Ethylene/acrylic acid copolymer", "CAS number 9010-77-9"],
+            ["Glycerol poly(oxyethylene) ether", "CAS number 31694-55-0"],
+            ["Guar gum, 2-hydroxypropyl ether", "CAS number 39421-75-5"],
+            ["Lignin, alkali", "CAS number 8068-05-1"],
+            ["Magnesium lignosulfonate", "CAS number 8061-54-9"],
+            ["Methyl methacrylate butyl acrylate polymer", "CAS number 25852-37-3"],
+            [
+              "Octadecanoic acid, 12-hydroxy-, polymer with alpha-hydro-omega-hydroxypoly(oxy-1,2-ethanediyl)",
+              "CAS number 70142-34-6"
+            ],
+            ["Polybutene", "CAS number 9003-29-6"],
+            ["Polymaleic acid", "CAS number 26099-09-2"],
+            ["Polymethacrylic acid", "CAS number 25087-26-7"],
+            ["Polypropylene", "CAS number 9003-07-0"],
+            ["Polyvinyl alcohol", "CAS number 9002-89-5"],
+            ["Polyvinylpyrrolidone", "CAS number 9003-39-8"],
+            [
+              "Propenoic acid, telomer with sodium 2-methyl-2-[(1-oxo-2-propen-1-yl)amino]-1-propanesulfonate (1:1) and sodium sulfite (1:1), sodium salt",
+              "CAS number 97953-25-8"
+            ],
+            ["Sodium hyaluronate", "CAS number 9067-32-7"],
+            ["Sodium ligninsulfonate", "CAS number 8061-51-6"],
+            ["Sodium polyaspartate", "CAS number 34345-47-6"],
+            ["Sodium polymethacrylate", "CAS number 54193-36-1"],
+            ["Sodium polymethacrylate", "CAS number 25086-62-8"],
+            ["Sorbitan oleate decylglucoside crosspolymer", "CAS number 1443994-56-6"],
+            ["Starch, 2-hydroxyethyl ether", "CAS number 9005-27-0"],
+            [
+              "Sulfuric acid, dimethyl ester, compd. with .alpha.,.alpha.',.alpha.'',.alpha.'''-[1,6-hexanediylbis(nitrilodi-2,1-ethanediyl)]tetrakis[.omega.-hydroxypoly(oxy-1,2-ethanediyl)]",
+              "CAS number 247074-09-5"
+            ],
+            [
+              "Syrups, hydrolyzed starch, polymers with acrylic acid and maleic anhydride, sodium salt, hydrogen peroxide- and peroxydisulfuric acid ([(HO)S(O)2]2O2) sodium salt (1:2)-initiated",
+              "CAS number 1354427-59-0"
+            ],
+            ["Vinyl acetate vinyl alcohol polymer", "CAS number 25213-24-5"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            [
+              "1,4-Benzenedicarboxylic acid, 1,4-dimethyl ester, polymer with 1,2-ethanediol, .alpha.-hydro-.omega.-hydroxypoly(oxy-1,2-ethanediyl) and 1,2-propanediol, ester with .alpha.-methyl-.omega.-hydroxypoly(oxy-1,2-ethanediyl)",
+              "CAS number 152442-40-5"
+            ],
+            [
+              "1,4-Benzenedicarboxylic acid, 1,4-dimethyl ester, polymer with 1,2-propanediol, diester with .alpha.-methyl-.omega.-hydroxypoly(oxy-1,2-ethanediyl)",
+              "CAS number 139755-78-5"
+            ],
+            [
+              "2-Propenoic acid, sodium salt (1:1), polymer with sodium 2-methyl-2-((1-oxo-2-propen-1-yl)amino)-1-propanesulfonate (1:1)",
+              "CAS number 37350-42-8"
+            ],
+            [
+              "D-Glucopyranose, oligomeric, C10-16-alkyl glycosides, 2-hydroxy-3-sulfopropyl ethers, sodium salts, polymers with 1,3-dichloro-2-propanol",
+              "CAS number 949116-14-7"
+            ],
+            [
+              "Hexanedioic acid, polymer with 1,4-butanediol and 2,2-dimethyl-1,3-propanediol, isononyl ester",
+              "CAS number 208945-12-4"
+            ],
+            [
+              "Hexanedioic acid, polymer with 2,2-dimethyl-1,3-propanediol and 1,2-propanediol, isononyl ester",
+              "CAS number 208945-13-5"
+            ],
+            [
+              "Oxirane, 2-methyl-, polymer with oxirane, ether with 1,2-propanediol (2:1)",
+              "CAS number 53637-25-5"
+            ],
+            ["Polyethylene glycol", "CAS number 25322-68-3"],
+            [
+              "Starch, 2-carboxyethyl 2-methyl-3-oxo-3-[[3-(trimethylammonio)propyl]amino]propyl ether, chloride",
+              "CAS number 1117804-71-3"
+            ]
+          ]
+        }
+      ]
+    },
+    "emollients": {
+      "title": "Which emollients, which soften skin, does the US EPA list as safer for cleaning products?",
+      "word": "34 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["1-Docosanol", "CAS number 661-19-8"],
+            ["1-Eicosanol", "CAS number 629-96-9"],
+            ["1-Octadecanol", "CAS number 112-92-5"],
+            ["Astrocaryum murumuru seed butter", "CAS number 356065-49-1"],
+            ["Borago officinalis seed oil", "CAS number 225234-12-8"],
+            ["Camellia kissi seed oil", "CAS number 94333-92-3"],
+            ["Caprylyl glycol", "CAS number 1117-86-8"],
+            ["Cetearyl alcohol", "CAS number 67762-27-0"],
+            ["Cetyl acetate", "CAS number 629-70-9"],
+            ["Cocoa butter", "CAS number 8002-31-1"],
+            ["Cuburbita pepo seed oil", "CAS number 8016-49-7"],
+            ["Dibutyl sebacate", "CAS number 109-43-3"],
+            ["Dipropylene glycol dibenzoate", "CAS number 27138-31-4"],
+            ["Fats and Glyceridic oils, sesame", "CAS number 8008-74-0"],
+            ["Fats and Glyceridic oils, vegetable, hydrogenated", "CAS number 68334-28-1"],
+            ["Glycerides, C16-18 and C18-unsatd.", "CAS number 67701-30-8"],
+            ["Glycerides, C16-18 and C18-unsatd. mono-", "CAS number 91744-09-1"],
+            ["Glycerides, C8-18 and C18-unsatd.", "CAS number 67701-28-4"],
+            ["Glyceryl dioleate", "CAS number 25637-84-7"],
+            ["Hydrogenated palm oil", "CAS number 68514-74-9"],
+            ["Isoamyl laurate", "CAS number 6309-51-9"],
+            ["Isopropyl palmitate", "CAS number 142-91-6"],
+            ["Lauryl laurate", "CAS number 13945-76-1"],
+            ["Methyl laurate", "CAS number 111-82-0"],
+            ["Oenothera biennis (evening primrose) oil", "CAS number 90028-66-3"],
+            ["Oils, palm kernel", "CAS number 8023-79-8"],
+            ["Oils, palm, stearins, hydrogenated", "CAS number 93334-37-3"],
+            ["Oils, wheat", "CAS number 68917-73-7"],
+            ["Orbignya oleifera seed oil", "CAS number 91078-92-1"],
+            ["Squalane", "CAS number 111-01-3"],
+            ["Sunflower oil", "CAS number 8001-21-6"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["2-Ethylhexyl palmitate", "CAS number 29806-73-3"],
+            ["Glycerides, coco mono- and di-, ethoxylated", "CAS number 68201-46-7"],
+            ["Glycerides, coco mono- and di-, ethoxylated propoxylated", "CAS number 72245-11-5"]
+          ]
+        }
+      ]
+    },
+    "industrial": {
+      "title": "Which specialized industrial chemicals does the US EPA list as safer for cleaning products?",
+      "word": "11 are on the list",
+      "lists": [
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            ["1H-Imidazole-1-ethanol, 2-(heptadecenyl)-4,5-dihydro-", "CAS number 27136-73-8"],
+            ["Acetone", "CAS number 67-64-1"],
+            ["Ammonium bicarbonate", "CAS number 1066-33-7"],
+            ["Ammonium carbonate", "CAS number 506-87-6"],
+            ["Ammonium hydroxide", "CAS number 1336-21-6"],
+            ["Benzyl alcohol", "CAS number 100-51-6"],
+            ["Ethanolamine", "CAS number 141-43-5"],
+            ["Methyl ethyl ketone", "CAS number 78-93-3"],
+            ["Propylene glycol phenyl ether", "CAS number 770-35-4"],
+            ["Tri-2-Butoxyethyl phosphate", "CAS number 78-51-3"],
+            ["Triethanolamine", "CAS number 102-71-6"]
+          ]
+        }
+      ]
+    },
+    "colorants": {
+      "title": "Which colorants does the US EPA list as safer for cleaning products?",
+      "word": "50 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["C.I. Acid Red 18, trisodium salt", "CAS number 2611-82-7"],
+            ["C.I. Acid Red 52", "CAS number 3520-42-1"],
+            ["C.I. Fluorescent Brightener 220", "CAS number 16470-24-9"],
+            ["C.I. Fluorescent Brightener 28, sodium salt", "CAS number 4193-55-9"],
+            ["C.I. Fluorescent Brightening Agent 28", "CAS number 4404-43-7"],
+            ["C.I. Pigment Blue 15", "CAS number 147-14-8"],
+            ["C.I. Pigment Blue 29", "CAS number 57455-37-5"],
+            ["C.I. Pigment Green 7", "CAS number 1328-53-6"],
+            ["C.I. Solvent Blue 104", "CAS number 116-75-6"],
+            ["FD&C Blue No.1", "CAS number 3844-45-9"],
+            ["FD&C Red 40", "CAS number 25956-17-6"],
+            ["FD&C Yellow No. 5", "CAS number 1934-21-0"],
+            ["FWA-1", "CAS number 16090-02-1"],
+            [
+              "Titanium (IV) oxide",
+              "CAS number 13463-67-7. Only allowed when particle sizes and shapes are non-carcinogenic"
+            ]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["Acid Red 82", "CAS number 2611-80-5"],
+            ["C.I. 75810", "CAS number 11006-34-1"],
+            ["C.I. Acid Green 1", "CAS number 19381-50-1"],
+            ["C.I. Acid Red 289", "CAS number 12220-28-9"],
+            ["C.I. Acid Violet 34", "CAS number 6408-63-5"],
+            ["C.I. Acid Violet 54", "CAS number 70210-05-8"],
+            ["C.I. Direct Blue 199", "CAS number 63950-02-7"],
+            ["C.I. Direct Blue 86", "CAS number 1330-38-7"],
+            ["C.I. Natural Brown 10", "CAS number 8028-89-5"],
+            [
+              "Copper phthalocyanine, sulfamoyl sulfo derivs., sodium salts",
+              "CAS number 90295-11-7"
+            ],
+            ["Disperse Violet 26", "CAS number 6408-72-6"],
+            ["FD&C Blue No.1, PEG Derivative", "CAS number 9079-33-8"],
+            ["Fluorescent Brightener 230", "CAS number 27344-06-5"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            [
+              "2-Anthracenesulfonic acid, 1-amino-9,10-dihydro-4-[(4-methoxyphenyl)amino]-9,10-dioxo-, sodium salt (1:1)",
+              "CAS number 63589-10-6"
+            ],
+            ["C.I. Acid Blue 145", "CAS number 6408-80-6"],
+            ["C.I. Acid Blue 25", "CAS number 6408-78-2"],
+            ["C.I. Acid Blue 40", "CAS number 6424-85-7"],
+            ["C.I. Acid Blue 7, sodium salt", "CAS number 3486-30-4"],
+            ["C.I. Acid Blue 80", "CAS number 4474-24-2"],
+            ["C.I. Acid Blue 93", "CAS number 28983-56-4"],
+            ["C.I. Acid Brown 14, disodium salt", "CAS number 5850-16-8"],
+            ["C.I. Acid Orange 24, monosodium salt", "CAS number 1320-07-6"],
+            ["C.I. Acid Red 14", "CAS number 3567-69-9"],
+            ["C.I. Acid Violet 43", "CAS number 4430-18-6"],
+            ["C.I. Acid Violet 48", "CAS number 72243-90-4"],
+            ["C.I. Acid Yellow 17", "CAS number 6359-98-4"],
+            ["C.I. Direct Orange 26", "CAS number 3626-36-6"],
+            ["C.I. Food Red 1", "CAS number 4548-53-2"],
+            ["C.I. Pigment Yellow 100", "CAS number 12225-21-7"],
+            ["C.I. Solvent Green 7", "CAS number 6358-69-6"],
+            ["D&C Green No. 5", "CAS number 4403-90-1"],
+            ["D&C Red No. 33", "CAS number 3567-66-6"],
+            ["FD&C Blue No. 1 aluminum lake", "CAS number 68921-42-6"],
+            ["FD&C Green No. 3", "CAS number 2353-45-9"],
+            ["FD&C Yellow No. 6", "CAS number 2783-94-0"],
+            ["FD&C Yellow No. 6-aluminum lake", "CAS number 15790-07-5"]
+          ]
+        }
+      ]
+    },
+    "chelating-agents": {
+      "title": "Which chelating agents, which bind metals, does the US EPA list as safer for cleaning products?",
+      "word": "23 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Alanine, N,N-bis(carboxymethyl)-, sodium salt (1:3)", "CAS number 164462-16-2"],
+            [
+              "Butanedioic acid, 2-methylene-, polymer with 2-propenoic acid and sodium 2-methyl-2-[(1-oxo-2-propen-1-yl)amino]-1-propanesulfonate",
+              "CAS number 1456772-91-0"
+            ],
+            ["Cellulose, carboxymethyl ether, sodium salt", "CAS number 9004-32-4"],
+            ["Citric acid, anhydrous", "CAS number 77-92-9"],
+            ["D-Gluconic acid", "CAS number 526-95-4"],
+            ["D-glycero-D-gulo-Heptonic acid, calcium salt (2:1)", "CAS number 17140-60-2"],
+            ["D-glycero-D-gulo-Heptonic acid, monosodium salt", "CAS number 13007-85-7"],
+            ["Dipotassium hydrogen citrate", "CAS number 3609-96-9"],
+            ["L-Lactic acid", "CAS number 79-33-4"],
+            ["Monosodium D-glucoheptonate", "CAS number 31138-65-5"],
+            ["Potassium citrate, anhydrous", "CAS number 866-84-2"],
+            ["Potassium citrate, monohydrate", "CAS number 6100-05-6"],
+            ["Sodium citrate", "CAS number 994-36-5"],
+            ["Sodium citrate, anhydrous", "CAS number 68-04-2"],
+            ["Sodium citrate, dihydrate", "CAS number 6132-04-3"],
+            ["Sodium glucarate", "CAS number 1362053-75-5"],
+            ["Sodium gluconate", "CAS number 527-07-1"],
+            ["Starch, carboxymethyl ether", "CAS number 9057-06-1"],
+            ["Tetrasodium N,N-bis(carboxylatomethyl)-L-glutamate", "CAS number 51981-21-6"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            [
+              "2-Butenedioic acid (2Z)-, ammonium salt (1:?), homopolymer, hydrolyzed, sodium salts",
+              "CAS number 181828-06-8"
+            ],
+            ["N,N'-Ethylenediamine disuccinic acid", "CAS number 20846-91-7"],
+            ["Sodium ethylene diamine disuccinate", "CAS number 178949-82-1"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            ["Aspartic acid, N-(1,2-dicarboxyethyl)-, tetrasodium salt", "CAS number 144538-83-0"]
+          ]
+        }
+      ]
+    },
+    "skin-conditioning": {
+      "title": "Which skin conditioning agents does the US EPA list as safer for cleaning products?",
+      "word": "48 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Argania spinosa kernel oil", "CAS number 223747-87-3"],
+            ["Astrocaryum murumuru seed butter", "CAS number 356065-49-1"],
+            ["Borago officinalis seed oil", "CAS number 225234-12-8"],
+            ["Butyrospermum parkii (shea) butter", "CAS number 194043-92-0"],
+            ["Butyrospermum parkii (shea) oil", "CAS number 91080-23-8"],
+            ["Calcium gluconate", "CAS number 299-28-5"],
+            ["Camellia kissi seed oil", "CAS number 94333-92-3"],
+            ["Carya illinoensis (pecan) seed oil", "CAS number 129893-27-2"],
+            ["Cetyl acetate", "CAS number 629-70-9"],
+            ["Cocoa butter", "CAS number 8002-31-1"],
+            ["Corylus avellana (hazel) seed oil", "CAS number 185630-72-2"],
+            ["Cottonseed oil", "CAS number 8001-29-4"],
+            ["Cuburbita pepo seed oil", "CAS number 8016-49-7"],
+            ["Dibutyl sebacate", "CAS number 109-43-3"],
+            ["Dipropylene glycol dibenzoate", "CAS number 27138-31-4"],
+            ["Fats and Glyceridic oils, avocado", "CAS number 8024-32-6"],
+            ["Fats and Glyceridic oils, rice bran", "CAS number 68553-81-1"],
+            ["Fats and Glyceridic oils, sesame", "CAS number 8008-74-0"],
+            ["Glucoheptanoic acid", "CAS number 23351-51-1"],
+            ["Glycerides, C8-18 and C18-unsatd.", "CAS number 67701-28-4"],
+            ["Grape seed oil", "CAS number 85594-37-2"],
+            ["Lauryl laurate", "CAS number 13945-76-1"],
+            ["Limnanthes alba (meadowfoam) seed oil", "CAS number 153065-40-8"],
+            ["Macadamia integrifolia seed oil", "CAS number 129811-19-4"],
+            ["Methyl laurate", "CAS number 111-82-0"],
+            ["Oenothera biennis (evening primrose) oil", "CAS number 90028-66-3"],
+            ["Oils, oat", "CAS number 106457-91-4"],
+            ["Oils, wheat", "CAS number 68917-73-7"],
+            ["Peanut oil", "CAS number 8002-03-7"],
+            ["Pistacia vera seed oil", "CAS number 90082-81-8"],
+            ["Potassium gluconate", "CAS number 299-27-4"],
+            ["Prunus amerniaca (apricot) kernel oil", "CAS number 72869-69-3"],
+            ["Prunus amygdalus dulcis (sweet almond) oil", "CAS number 8007-69-0"],
+            ["Prunus armeniaca (apricot) kernel oil", "CAS number 68650-44-2"],
+            ["Safflower oil", "CAS number 8001-23-8"],
+            ["Squalane", "CAS number 111-01-3"],
+            ["Sunflower oil", "CAS number 8001-21-6"],
+            ["Theobroma grandiflorum seed butter", "CAS number 394236-97-6"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["2-Ethylhexyl palmitate", "CAS number 29806-73-3"],
+            ["Calcium pantothenate", "CAS number 137-08-6"],
+            ["D-Panthenol", "CAS number 81-13-0"],
+            ["DL-Panthenol", "CAS number 16485-10-2"],
+            ["L-Methionine", "CAS number 63-68-3"],
+            ["Linseed oil", "CAS number 8001-26-1"],
+            ["Panthothenic acid", "CAS number 79-83-4"],
+            ["Polyglycerol", "CAS number 25618-55-7"],
+            ["Triglycerol", "CAS number 56090-54-1"],
+            ["Waxes and Waxy substances, jojoba", "CAS number 61789-91-1"]
+          ]
+        }
+      ]
+    },
+    "defoamers": {
+      "title": "Which defoamers, which keep foam down, does the US EPA list as safer for cleaning products?",
+      "word": "14 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["2-Methyloctanoic acid", "CAS number 3004-93-1"],
+            ["3-Phenylpropanol", "CAS number 122-97-4"],
+            ["Alcohols, C10-12, ethoxylated propoxylated", "CAS number 68154-97-2"],
+            ["Bentonite", "CAS number 1302-78-9"],
+            ["Poloxalene", "CAS number 9003-11-6"],
+            ["Polyethylene glycol stearate", "CAS number 9004-99-3"],
+            [
+              "Propylene oxide ethylene oxide polymer, ether with glycerol (3:1)",
+              "CAS number 9082-00-2"
+            ],
+            [
+              "Siloxanes and Silicones, di-Me, di-Ph, polymers with Ph silsesquioxanes",
+              "CAS number 68648-59-9"
+            ]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["Dimethyl silicone polymer with silica", "CAS number 67762-90-7"],
+            ["Polydimethylsiloxane, hydroxy-terminated", "CAS number 70131-67-8"],
+            [
+              "Siloxanes and Silicones, di-methyl, hydroxy-terminated, reaction products with chlorotrimethylsilane, hydrochloric acid, iso-Pr alc. and sodium silicate",
+              "CAS number 68440-70-0"
+            ],
+            ["Siloxanes and Silicones, Et Me, Me 2-phenylpropyl", "CAS number 68037-77-4"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            [
+              "Polydimethylsiloxanes",
+              "CAS number 63148-62-9. Yellow based on some concern for aquatic toxicity. Allowed to provide functionality"
+            ],
+            [
+              "Siloxanes and Silicones, di-Me, 3-hydroxypropyl Me, ethoxylated propoxylated",
+              "CAS number 68937-55-3. Yellow based on some concern for aquatic toxicity. Allowed to provide functionality"
+            ]
+          ]
+        }
+      ]
+    },
+    "processing-aids": {
+      "title": "Which processing aids and additives does the US EPA list as safer for cleaning products?",
+      "word": "186 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Acetic acid", "CAS number 64-19-7"],
+            ["Adipic acid", "CAS number 124-04-9"],
+            ["alpha-Methylglucoside", "CAS number 97-30-3"],
+            ["Amylopectin, hydrogen 2-(1-octen-1-yl)butanedioate", "CAS number 125109-81-1"],
+            ["Ascorbic acid", "CAS number 50-81-7"],
+            ["Azelaic acid", "CAS number 123-99-9"],
+            ["Bentonite", "CAS number 1302-78-9"],
+            ["Calcium acetate", "CAS number 62-54-4"],
+            ["Calcium carbonate", "CAS number 471-34-1"],
+            ["Calcium carbonate hexahydrate", "CAS number 15634-14-7"],
+            ["Calcium chloride hexahydrate", "CAS number 7774-34-7"],
+            ["Calcium chloride hydrate (unspecified)", "CAS number 22691-02-7"],
+            ["Calcium chloride, anhydrous", "CAS number 10043-52-4"],
+            ["Calcium chloride, dihydrate", "CAS number 10035-04-8"],
+            ["Calcium citrate", "CAS number 813-94-5"],
+            ["Calcium citrate tetrahydrate", "CAS number 5785-44-4"],
+            ["Calcium formate", "CAS number 544-17-2"],
+            ["Calcium hydroxide", "CAS number 1305-62-0"],
+            ["Calcium hydroxide hydrate", "CAS number 1332-69-0"],
+            ["Calcium magnesium acetate", "CAS number 76123-46-1"],
+            ["Calcium silicate", "CAS number 1344-95-2"],
+            ["Calcium silicate hydrate", "CAS number 1344-96-3"],
+            ["Calcium stearate", "CAS number 1592-23-0"],
+            ["Canola oil", "CAS number 120962-03-0"],
+            ["Carrageenan", "CAS number 9000-07-1"],
+            ["Cellulose", "CAS number 9004-34-6"],
+            ["Cellulose, 2-hydroxypropyl methyl ether", "CAS number 9004-65-3"],
+            ["Cellulose, carboxymethyl ether, sodium salt", "CAS number 9004-32-4"],
+            ["Cellulose, regenerated", "CAS number 68442-85-3"],
+            ["Cetearyl alcohol", "CAS number 67762-27-0"],
+            ["Chitosan acetate", "CAS number 87582-10-3"],
+            ["cis-Oleyl alcohol", "CAS number 143-28-2"],
+            ["Citric acid, anhydrous", "CAS number 77-92-9"],
+            ["Citric acid, monohydrate", "CAS number 5949-29-1"],
+            ["Clinoptilolite", "CAS number 12173-10-3"],
+            ["Coconut oil", "CAS number 8001-31-8"],
+            ["Corn gluten protein", "CAS number 66071-96-3"],
+            ["Corn oil", "CAS number 8001-30-7"],
+            ["Corn sugar syrup", "CAS number 8029-43-4"],
+            ["D-arabino-2-Hexulosonic acid", "CAS number 669-90-9"],
+            ["D-arabino-2-hexulosonic acid, calcium salt", "CAS number 28098-92-2"],
+            ["D-Glucaric acid", "CAS number 87-73-0"],
+            ["D-Gluconic acid", "CAS number 526-95-4"],
+            ["D-Glucose", "CAS number 50-99-7"],
+            ["D-Glucuronic acid", "CAS number 6556-12-3"],
+            [
+              "D-Glucurono-D-gluco-6-deoxy-L-mannan, acetate, calcium magnesium potassium sodium salt",
+              "CAS number 595585-15-2"
+            ],
+            ["Decanoic acid", "CAS number 334-48-5"],
+            ["Dextrin", "CAS number 9004-53-9"],
+            ["Dipotassium hydrogen citrate", "CAS number 3609-96-9"],
+            ["Disodium disilicate", "CAS number 13870-28-5"],
+            ["DL-Lactic acid", "CAS number 50-21-5"],
+            ["Fatty acids, coco, heavy fractions", "CAS number 68937-85-9"],
+            ["Formic acid", "CAS number 64-18-6"],
+            ["Fumaric acid", "CAS number 110-17-8"],
+            ["Galactaric acid", "CAS number 526-99-8"],
+            ["Glass fibers", "CAS number 65997-17-3"],
+            ["Gluconolactone", "CAS number 90-80-2"],
+            ["Glutaric acid", "CAS number 110-94-1"],
+            ["Glycine", "CAS number 56-40-6"],
+            ["Guar gum", "CAS number 9000-30-0"],
+            ["Gum arabic", "CAS number 9000-01-5"],
+            ["Hydroxyethyl cellulose", "CAS number 9004-62-0"],
+            ["Hydroxypropyl cellulose", "CAS number 9004-64-2"],
+            ["Inulin, carboxymethyl ether, sodium salt", "CAS number 430439-54-6"],
+            ["Kaolin", "CAS number 1332-58-7"],
+            ["L-Lactic acid", "CAS number 79-33-4"],
+            ["L-Leucine", "CAS number 61-90-5"],
+            ["Limestone", "CAS number 1317-65-3"],
+            ["Magnesium acetate", "CAS number 142-72-3"],
+            ["Magnesium acetate tetrahydrate", "CAS number 16674-78-5"],
+            ["Magnesium carbonate", "CAS number 546-93-0"],
+            ["Magnesium carbonate hydrate", "CAS number 23389-33-5"],
+            ["Magnesium chloride, anhydrous", "CAS number 7786-30-3"],
+            ["Magnesium chloride, hexahydrate", "CAS number 7791-18-6"],
+            ["Magnesium hydroxide", "CAS number 1309-42-8"],
+            ["Magnesium hydroxide carbonate", "CAS number 39409-82-0"],
+            ["Magnesium oxide", "CAS number 1309-48-4"],
+            ["Magnesium sulfate monohydrate", "CAS number 14168-73-1"],
+            ["Magnesium sulfate, anhydrous", "CAS number 7487-88-9"],
+            ["Magnesium sulfate, heptahydrate", "CAS number 10034-99-8"],
+            ["Malic acid", "CAS number 6915-15-7"],
+            ["Maltodextrin", "CAS number 9050-36-6"],
+            ["Methanesulfonic acid", "CAS number 75-75-2"],
+            ["Methyl cellulose", "CAS number 9004-67-5"],
+            ["Molasses", "CAS number 68476-78-8"],
+            ["Molasses, blackstrap", "CAS number 8052-35-5"],
+            ["N,N'-Ethylenebis(stearamide)", "CAS number 110-30-5"],
+            ["Nepheline syenite", "CAS number 37244-96-5"],
+            ["Olive oil", "CAS number 8001-25-0"],
+            ["Palm oil", "CAS number 8002-75-3"],
+            ["Pentaric acid", "CAS number 488-31-3"],
+            ["Perlite", "CAS number 93763-70-3"],
+            ["Potassium (S)-lactate", "CAS number 85895-78-9"],
+            ["Potassium acetate", "CAS number 127-08-2"],
+            ["Potassium acetate hydrate", "CAS number 254966-93-3"],
+            ["Potassium bicarbonate", "CAS number 298-14-6"],
+            ["Potassium carbonate sesquihydrate", "CAS number 6381-79-9"],
+            ["Potassium carbonate, anhydrous", "CAS number 584-08-7"],
+            ["Potassium chloride", "CAS number 7447-40-7"],
+            ["Potassium citrate, anhydrous", "CAS number 866-84-2"],
+            ["Potassium citrate, monohydrate", "CAS number 6100-05-6"],
+            ["Potassium hydroxide", "CAS number 1310-58-3"],
+            ["Potassium hydroxide monohydrate", "CAS number 26288-25-5"],
+            ["Potassium lactate", "CAS number 996-31-6"],
+            ["Potassium silicate", "CAS number 1312-76-1"],
+            ["Potassium sulfate", "CAS number 7778-80-5"],
+            ["Propanoic acid, 2,3-dihydroxy-", "CAS number 473-81-4"],
+            ["Pumice", "CAS number 1332-09-8"],
+            [
+              "Silanamine, 1,1,1-trimethyl-N-(trimethylsilyl)-, hydrolysis products with silica",
+              "CAS number 68909-20-6"
+            ],
+            [
+              "Silica",
+              "CAS number 7631-86-9. Only allowed as an abrasive, in non-carcinogenic particle sizes and shapes"
+            ],
+            ["Silica gel", "CAS number 63231-67-4"],
+            ["Silicic acid, disodium salt, pentahydrate", "CAS number 10213-79-3"],
+            [
+              "Silicon carbide",
+              "CAS number 409-21-2. Only allowed as an abrasive, in non-carcinogenic particle sizes and shapes"
+            ],
+            ["Smectite-group minerals", "CAS number 12199-37-0"],
+            ["Sodium acetate", "CAS number 127-09-3"],
+            ["Sodium acetate hydrate", "CAS number 41484-91-7"],
+            ["Sodium acetate trihydrate", "CAS number 6131-90-4"],
+            ["Sodium alginate", "CAS number 9005-38-3"],
+            ["Sodium arachidate", "CAS number 13257-34-6"],
+            ["Sodium bicarbonate", "CAS number 144-55-8"],
+            ["Sodium bisulfate", "CAS number 7681-38-1"],
+            ["Sodium bisulfate monohydrate", "CAS number 10034-88-5"],
+            ["Sodium carbonate, anhydrous", "CAS number 497-19-8"],
+            ["Sodium carbonate, monohydrate", "CAS number 5968-11-6"],
+            ["Sodium chloride", "CAS number 7647-14-5"],
+            ["Sodium citrate", "CAS number 994-36-5"],
+            ["Sodium citrate, anhydrous", "CAS number 68-04-2"],
+            ["Sodium citrate, dihydrate", "CAS number 6132-04-3"],
+            ["Sodium dihydrogen citrate", "CAS number 18996-35-5"],
+            ["Sodium formate", "CAS number 141-53-7"],
+            ["Sodium gluconate", "CAS number 527-07-1"],
+            ["Sodium hydroxide", "CAS number 1310-73-2"],
+            ["Sodium lactate", "CAS number 867-56-1"],
+            ["Sodium lactate", "CAS number 72-17-3"],
+            ["Sodium magnesium silicate", "CAS number 53320-86-8"],
+            ["Sodium metasilicate", "CAS number 6834-92-0"],
+            ["Sodium propionate", "CAS number 137-40-6"],
+            ["Sodium sesquicarbonate", "CAS number 533-96-0"],
+            ["Sodium silicate", "CAS number 1344-09-8"],
+            ["Sodium starch glycolate", "CAS number 9063-38-1"],
+            ["Sodium sulfate", "CAS number 7757-82-6"],
+            ["Sodium sulfite", "CAS number 7757-83-7"],
+            ["Sorbitol", "CAS number 50-70-4"],
+            ["Soybean oil", "CAS number 8001-22-7"],
+            ["Starch", "CAS number 9005-25-8"],
+            ["Starch, 2-hydroxypropyl ether", "CAS number 9049-76-7"],
+            ["Starch, carboxymethyl ether", "CAS number 9057-06-1"],
+            ["Sucrose", "CAS number 57-50-1"],
+            ["Sulfamic acid", "CAS number 5329-14-6"],
+            ["Sulfurous acid, monosodium salt", "CAS number 7631-90-5"],
+            [
+              "Titanium (IV) oxide",
+              "CAS number 13463-67-7. Only allowed when particle sizes and shapes are non-carcinogenic"
+            ],
+            ["Urea, methanesulfonate (1:1)", "CAS number 207308-34-7"],
+            ["Vinegar", "CAS number 8028-52-2"],
+            ["Xanthan gum", "CAS number 11138-66-2"],
+            ["Zeolites", "CAS number 1318-02-1"],
+            ["Zeolites, NaA", "CAS number 68989-22-0"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["Betaine", "CAS number 107-43-7"],
+            ["Castor oil, hydrogenated", "CAS number 8001-78-3"],
+            ["Ceramic materials and wares, chemicals", "CAS number 66402-68-4"],
+            ["Decaethylene glycol", "CAS number 5579-66-8"],
+            ["Diglycerin", "CAS number 59113-36-9"],
+            ["Dodecaethylene glycol", "CAS number 6790-09-6"],
+            ["Hectorite", "CAS number 12173-47-6"],
+            ["Heptaethylene glycol", "CAS number 5617-32-3"],
+            ["Hexaethylene glycol", "CAS number 2615-15-8"],
+            ["Kaolin, calcined", "CAS number 92704-41-1"],
+            ["Lanolin oil", "CAS number 70321-63-0"],
+            ["N,N-Dimethylglucamine", "CAS number 76326-99-3"],
+            ["Nonaethylene glycol", "CAS number 3386-18-3"],
+            ["Octaethylene glycol", "CAS number 5117-19-1"],
+            ["PEG-120 methyl glucose trioleate", "CAS number 1338929-66-0"],
+            ["Pentaethylene glycol", "CAS number 4792-15-8"],
+            ["Polyglycerol", "CAS number 25618-55-7"],
+            ["Potassium tartrate", "CAS number 868-14-4"],
+            ["Sodium thiosulfate", "CAS number 7772-98-7"],
+            ["Sodium thiosulfate, pentahydrate", "CAS number 10102-17-7"],
+            ["Starch, oxidized", "CAS number 65996-62-5"],
+            ["Tartaric acid", "CAS number 87-69-4"],
+            ["Taurine", "CAS number 107-35-7"],
+            ["Triglycerol", "CAS number 56090-54-1"],
+            ["Undecaethylene glycol", "CAS number 6809-70-7"],
+            ["Waxes and Waxy substances, jojoba", "CAS number 61789-91-1"],
+            ["Yeast extract", "CAS number 8013-01-2"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            [
+              "Hydrochloric acid (aqueous)",
+              "CAS number 7647-01-0. Yellow due to its status as a hazardous air pollutant under the Clean Air Act"
+            ],
+            [
+              "Nitric acid (aqueous)",
+              "CAS number 7697-37-2. Yellow due in part to an IARC designation for strong inorganic acid mists. Meets criteria for Simple Acids and Bases sub-group"
+            ],
+            [
+              "Sulfuric acid (aqueous)",
+              "CAS number 7664-93-9. Yellow due in part to IARC designation for strong inorganic acid mists. Not allowed in mist form. Meets criteria for Simple Acids and Bases sub-group"
+            ]
+          ]
+        }
+      ]
+    },
+    "oxidants": {
+      "title": "Which oxidants, such as bleaches, does the US EPA list as safer for cleaning products?",
+      "word": "25 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Hydrogen peroxide", "CAS number 7722-84-1"],
+            ["Sodium percarbonate", "CAS number 15630-89-4"],
+            ["Sodium peroxydisulfate", "CAS number 7775-27-1"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            [
+              "Aminotrimethylene phosphonic acid",
+              "CAS number 6419-19-8. Only allowed as an oxidant stabilizer"
+            ],
+            ["Ammonium nitrate", "CAS number 6484-52-2. Only allowed as an oxidant stabilizer"],
+            [
+              "Diethylenetriaminepenta(methylenephosphonic acid), sodium salt",
+              "CAS number 22042-96-2. Only allowed as an oxidant stabilizer"
+            ],
+            [
+              "Disodium tin hexahydroxide",
+              "CAS number 12027-70-2. Only allowed as an oxidant stabilizer"
+            ],
+            ["Etidronic acid", "CAS number 2809-21-4. Only allowed as an oxidant stabilizer"],
+            [
+              "Heptasodium diethylenetriaminepentamethylenephosphonate",
+              "CAS number 68155-78-2. Only allowed as an oxidant stabilizer"
+            ],
+            ["Phosphonic acid", "CAS number 13598-36-2. Only allowed as an oxidant stabilizer"],
+            [
+              "Phosphonic acid, P,P',P'',P'''-[[(phosphonomethyl)imino]bis[2,1-ethanediylnitrilobis(methylene)]]tetrakis-",
+              "CAS number 15827-60-8. Only allowed as an oxidant stabilizer"
+            ],
+            ["Phosphoric acid", "CAS number 7664-38-2. Only allowed as an oxidant stabilizer"],
+            ["Phosphorous acid", "CAS number 10294-56-1. Only allowed as an oxidant stabilizer"],
+            ["Potassium stannate", "CAS number 12142-33-5. Only allowed as an oxidant stabilizer"],
+            [
+              "Potassium stannate hexahydroxide",
+              "CAS number 12027-61-1. Only allowed as an oxidant stabilizer"
+            ],
+            [
+              "Potassium stannate trihydrate",
+              "CAS number 12125-03-0. Only allowed as an oxidant stabilizer"
+            ],
+            [
+              "Sodium acid pyrophosphate",
+              "CAS number 7758-16-9. Only allowed as an oxidant stabilizer"
+            ],
+            [
+              "Sodium nitrate",
+              "CAS number 7631-99-4. Only allowed as an oxidant and preservative stabilizer"
+            ],
+            [
+              "Sodium polyphosphates",
+              "CAS number 68915-31-1. Only allowed as an oxidant stabilizer"
+            ],
+            ["Sodium pyrophosphate", "CAS number 7722-88-5. Only allowed as an oxidant stabilizer"],
+            ["Sodium stannate", "CAS number 12058-66-1. Only allowed as an oxidant stabilizer"],
+            [
+              "Sodium tripolyphosphate",
+              "CAS number 7758-29-4. Only allowed as an oxidant stabilizer"
+            ],
+            ["Tetraacetyl ethylene diamine", "CAS number 10543-57-4"],
+            [
+              "Tetrapotassium pyrophosphate",
+              "CAS number 7320-34-5. Only allowed as an oxidant stabilizer"
+            ],
+            ["Trisodium phosphate", "CAS number 7601-54-9. Only allowed as an oxidant stabilizer"]
+          ]
+        }
+      ]
+    },
+    "antimicrobials": {
+      "title": "Which germ-killing ingredients does the US EPA list as safer for cleaning products?",
+      "word": "8 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Chitosan", "CAS number 9012-76-4"],
+            ["Citric acid, anhydrous", "CAS number 77-92-9"],
+            ["Ethanol", "CAS number 64-17-5"],
+            ["Hydrogen peroxide", "CAS number 7722-84-1"],
+            ["Isopropanol", "CAS number 67-63-0"],
+            ["L-Lactic acid", "CAS number 79-33-4"],
+            ["Peracetic acid", "CAS number 79-21-0"],
+            ["Sodium bisulfate", "CAS number 7681-38-1"]
+          ]
+        }
+      ]
+    },
+    "other": {
+      "title": "Which ingredients without a named use does the US EPA list as safer for cleaning products?",
+      "word": "27 are on the list",
+      "lists": [
+        {
+          "name": "Verified to be of low concern (green circle)",
+          "entries": [
+            ["Aloe barbadensis extract", "CAS number 85507-69-3"],
+            ["Aloe barbadensis mill., extract", "CAS number 94349-62-9"],
+            ["Aloe, pharmaceutical", "CAS number 8001-97-6"],
+            ["Avena sativa kernel flour", "CAS number 134134-86-4"],
+            ["Beeswax", "CAS number 8012-89-3"],
+            ["Carnauba wax", "CAS number 8015-86-9"],
+            ["Cellulose, regenerated", "CAS number 68442-85-3"],
+            ["Cyclodextrin", "CAS number 7585-39-9"],
+            ["Epoxidized soybean oil (ESBO)", "CAS number 8013-07-8"],
+            ["Ethylene glycol dipalmitate", "CAS number 624-03-3"],
+            [
+              "Fatty acids, C8-10, diesters with 1,4:3,6-dianhydro-D-glucitol",
+              "CAS number 1215036-04-6"
+            ],
+            ["Gelatins, hydrolyzates", "CAS number 68410-45-7"],
+            ["Hemicellulose", "CAS number 9034-32-6"],
+            ["Hydroxypropyl-a-cyclodextrin", "CAS number 128446-33-3"],
+            ["Lignin", "CAS number 9005-53-2"],
+            ["Nitrogen", "CAS number 7727-37-9"],
+            ["Paraffin waxes, petroleum, clay-treated", "CAS number 64742-43-4"],
+            ["Paraffin waxes, petroleum, hydrotreated", "CAS number 64742-51-4"],
+            ["Pulp, cellulose", "CAS number 65996-61-4"],
+            ["Soy protein isolate, sodium salt", "CAS number 77098-13-6"],
+            ["Urea", "CAS number 57-13-6"],
+            ["Urea, monohydrochloride", "CAS number 506-89-8"]
+          ]
+        },
+        {
+          "name": "Expected to be of low concern, more data would help (green half circle)",
+          "entries": [
+            ["Heptanoic acid", "CAS number 111-14-8"],
+            ["Nonanoic acid", "CAS number 112-05-0"]
+          ]
+        },
+        {
+          "name": "Among the safest for its use, with some hazards (yellow triangle)",
+          "entries": [
+            [".beta.-Cyclodextrin, 2-hydroxypropyl ethers", "CAS number 128446-35-5"],
+            ["Denatonium benzoate", "CAS number 3734-33-6. Only allowed as a bittering agent"],
+            ["Zinc ricinoleate", "CAS number 13040-19-2"]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41370-025-00743-9",
+  "published": "2025-01-11",
+  "title": "Classroom air quality in a randomized crossover trial with portable HEPA air cleaners",
+  "authors": "Simona et al. (2025)",
+  "results": {
+    "classrooms": {
+      "title": "Do portable air filters lower fine dust in classrooms?",
+      "topic": "Air filters",
+      "subfield": "1506",
+      "result": "confirmed",
+      "word": "39.9% lower",
+      "finding": "RESULTS: In HEPA classrooms, average school-year PM2.5 was 39.9% lower (0.581 µg/m³; p < 0.001) and infiltration of outdoor PM2.5 into classrooms was 13.8-82.4% lower than non-HEPA classrooms, depending on the school."
+    }
+  }
+}

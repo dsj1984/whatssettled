@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym17192600",
+  "title": "Strength in Adhesion: A Multi-Mechanics Review Covering Tensile, Shear, Fracture, Fatigue, Creep, and Impact Behavior of Polymer Bonding in Composites",
+  "authors": "Demiral",
+  "year": "2025",
+  "published": "2025-09-25",
+  "license": "CC-BY-4.0",
+  "topic": "Glues",
+  "subfield": "2500",
+  "questions": {
+    "1": {
+      "title": "Do glues that heal themselves keep working for years in real use?",
+      "quote": "These systems have shown high healing efficiencies in controlled studies, but their long-term performance under realistic service conditions remains an open question.",
+      "word": "remains an open question"
+    }
+  }
+}

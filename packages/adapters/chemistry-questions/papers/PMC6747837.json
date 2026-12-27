@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/ma12172778",
+  "title": "Mechanochemistry of Metal Hydrides: Recent Advances",
+  "authors": "Huot and others",
+  "year": "2019",
+  "published": "2019-08-29",
+  "license": "CC-BY-4.0",
+  "topic": "Reactions by grinding",
+  "subfield": "1508",
+  "questions": {
+    "1": {
+      "title": "Which steps does a metal hydride go through when it is made by grinding?",
+      "quote": "Therefore, the intermediate reaction steps in mechanochemical synthesis remain poorly understood by traditional ex-situ characterization of the reaction mixture.",
+      "word": "remain poorly understood"
+    }
+  }
+}

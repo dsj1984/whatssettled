@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s11914-018-0438-8",
+  "published": "2018-04-14",
+  "title": "Are CT-Based Finite Element Model Predictions of Femoral Bone Strengthening Clinically Useful?",
+  "authors": "Viceconti et al. (2018)",
+  "results": {
+    "thigh-bone": {
+      "title": "Does a computer model built from a CT scan judge the strength of a thigh bone better than a bone density scan?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "mixed",
+      "word": "always preferable",
+      "finding": "If these improvements are adopted, QCT-SSFE is always preferable over DXA-aBMD in clinical studies with femoral strength as the endpoint, while it is not yet cost-effective as a hip fracture risk predictor, although pathways that combine both QCT-SSFE and DXA-aBMD are promising."
+    }
+  }
+}

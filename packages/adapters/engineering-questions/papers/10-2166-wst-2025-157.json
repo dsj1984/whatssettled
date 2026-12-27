@@ -1,0 +1,19 @@
+{
+  "doi": "10.2166/wst.2025.157",
+  "title": "A review on low-temperature denitrification technologies: evolution, mechanisms and prospects for sustainable wastewater treatment",
+  "authors": "Miao and others",
+  "year": "2025",
+  "published": "2025-10-30",
+  "license": "CC-BY-4.0",
+  "topic": "Wastewater treatment",
+  "subfield": "2305",
+  "questions": {
+    "1": "How do microbes that remove nitrogen from wastewater cope with the cold?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The cold tolerance mechanisms of existing technologies remain unclear, limiting their engineering stability and widespread adoption.",
+      "word": "remain unclear"
+    }
+  }
+}

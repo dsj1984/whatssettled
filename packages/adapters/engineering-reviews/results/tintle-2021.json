@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s41182-020-00291-y",
+  "published": "2021-01-04",
+  "title": "Diarrhea prevalence in a randomized, controlled prospective trial of point-of-use water filters in homes and schools in the Dominican Republic",
+  "authors": "Tintle et al. (2021)",
+  "results": {
+    "hollow-fiber": {
+      "title": "Do hollow fiber filters at home reduce diarrhea?",
+      "topic": "Water filters",
+      "subfield": "1506",
+      "result": "confirmed",
+      "word": "strong evidence of the effectiveness",
+      "finding": "CONCLUSIONS: This controlled trial provides strong evidence of the effectiveness of point-of-use, hollow fiber membrane filters at reducing diarrhea from bacterial sources up to 200 days post-installation when installed in homes."
+    }
+  }
+}

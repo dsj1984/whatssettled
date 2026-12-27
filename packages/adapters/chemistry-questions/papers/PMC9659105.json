@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/polym14214558",
+  "title": "Mode I Fatigue of Fibre Reinforced Polymeric Composites: A Review",
+  "authors": "Gao and others",
+  "year": "2022",
+  "published": "2022-10-27",
+  "license": "CC-BY-4.0",
+  "topic": "Fatigue of composites",
+  "subfield": "2500",
+  "questions": {
+    "1": {
+      "title": "How many nanoparticles make a fiber composite last longest under repeated load?",
+      "quote": "Many studies in the literature reported the improvement in fatigue resistance of composites by incorporation of nano-clays, CNTs and CNFs; however, there is no consensus on the effect of content/amount of these external particles on fatigue resistance.",
+      "word": "no consensus on the effect"
+    }
+  }
+}

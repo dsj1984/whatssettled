@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/jdb10040049",
+  "title": "Organophosphate Insecticide Toxicity in Neural Development, Cognition, Behaviour and Degeneration: Insights from Zebrafish",
+  "authors": "Neylon and others",
+  "year": "2022",
+  "published": "2022-11-21",
+  "license": "CC-BY-4.0",
+  "topic": "Pesticides",
+  "subfield": "1504",
+  "questions": {
+    "1": {
+      "title": "How much do organophosphate insecticides harm the development of the brain?",
+      "quote": "While our understanding of the relationship between OP exposure and poor health outcomes is growing, it remains unclear the extent to which AChE inhibition and OP exposure lead to developmental abnormalities.",
+      "word": "remains unclear"
+    }
+  }
+}

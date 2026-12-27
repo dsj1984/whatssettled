@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s10450-018-9958-x",
+  "published": "2018-07-26",
+  "title": "A reference high-pressure CO2 adsorption isotherm for ammonium ZSM-5 zeolite: results of an interlaboratory study",
+  "authors": "Nguyen et al. (2018)",
+  "results": {
+    "zeolite-co2": {
+      "title": "How much carbon dioxide does the reference zeolite ZSM-5 take up at high pressure?",
+      "topic": "Tests by many laboratories",
+      "subfield": "2500",
+      "result": "confirmed",
+      "word": "reference data are reported",
+      "finding": "Eleven laboratories participated in this exercise and, for the first time, high-pressure adsorption reference data are reported using a reference material."
+    }
+  }
+}

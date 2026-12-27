@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/life11080829",
+  "title": "Space Radiation Protection Countermeasures in Microgravity and Planetary Exploration",
+  "authors": "Montesinos and others",
+  "year": "2021",
+  "published": "2021-08-14",
+  "license": "CC-BY-4.0",
+  "topic": "Radiation in space",
+  "subfield": "3108",
+  "questions": {
+    "1": "How strongly does the radiation in space change the immune system?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Radiation-mediated immune modulation currently remains unquantified and poorly understood.",
+      "word": "unquantified and poorly understood"
+    }
+  }
+}

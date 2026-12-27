@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/feart.2020.00263",
+  "title": "Conceptual Framework of Energy Dissipation During Disintegration in Rock Avalanches",
+  "authors": "Knapp and Krautblatter",
+  "year": "2020",
+  "published": "2020-07-03",
+  "license": "CC-BY-4.0",
+  "topic": "Rock avalanches",
+  "subfield": "own:landslides",
+  "questions": {
+    "1": "How does a falling mountainside break up into a rock avalanche?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While significant advances have been achieved in modeling Rock Avalanche Phase 1 (Detachment) and Phase 3 (Flow), the crucial link between both during Phase 2 (Disintegration) is still poorly understood.",
+      "word": "still poorly understood"
+    }
+  }
+}

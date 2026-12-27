@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.envint.2020.106212",
+  "title": "Low dose ionizing radiation effects on the immune system",
+  "authors": "Lumniczky and others",
+  "year": "2020",
+  "published": "2020-12-05",
+  "license": "CC-BY-4.0",
+  "topic": "Low doses",
+  "subfield": "3108",
+  "questions": {
+    "1": "Why does the immune system not respond in step with the dose when radiation is low?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The molecular mechanisms responsible for these non-linear dose response relationships, however, remain elusive and may be associated with a connexion of multiple pathways initiated at different threshold doses and following different kinetics.",
+      "word": "remain elusive"
+    }
+  }
+}

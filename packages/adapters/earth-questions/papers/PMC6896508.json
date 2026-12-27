@@ -1,0 +1,19 @@
+{
+  "doi": "10.1186/s13643-019-1211-5",
+  "title": "Early warning system models and components in emergency and disaster: a systematic literature review protocol",
+  "authors": "Khankeh and others",
+  "year": "2019",
+  "published": "2019-12-06",
+  "license": "CC-BY-4.0",
+  "topic": "Early warning",
+  "subfield": "own:disaster-prevention",
+  "questions": {
+    "1": "Which parts must a system that warns of disasters have?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, each of these models has strengths and weaknesses and there is no consensus on the models and their essential elements.",
+      "word": "no consensus on the models"
+    }
+  }
+}

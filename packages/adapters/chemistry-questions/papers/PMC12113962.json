@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano15100757",
+  "title": "Mathematical and Physical Description of Transport Phenomena in Heat Pipes Based on Nanofluids: A Review",
+  "authors": "Astanina and others",
+  "year": "2025",
+  "published": "2025-05-18",
+  "license": "CC-BY-4.0",
+  "topic": "Nanofluids",
+  "subfield": "1507",
+  "questions": {
+    "1": {
+      "title": "How do nanofluids change when they run in a heat pipe for years?",
+      "quote": "Experimental correlations for viscosity (21)–(25) are valid for short experiments, but particles sedimentation and degradation of properties during long-term operation are poorly understood.",
+      "word": "poorly understood"
+    }
+  }
+}

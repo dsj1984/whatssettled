@@ -1201,7 +1201,7 @@ Checked 2026-12-26. A subject counts as well covered with five open problems, fi
 
 **Problems we already had were filed too narrowly.** Twelve rules in `parts-by-title.ts` add a second subject by the words of a title, such as tsunamis for a problem that sat only under oceanography.
 
-**Subjects without a good open source:** chemical health and safety, filtration, process chemistry, bioengineering, computational mechanics, radiation, media technology and general energy. Their papers either promise results or repeat advice, and few say that a question is open.
+**Subjects without a good open source:** chemical health and safety, filtration, process chemistry, bioengineering, computational mechanics, radiation, media technology and general energy. Their papers either promise results or repeat advice, and few say that a question is open. A search of the full text of open reviews filled most of these the next day, as the section after the next one tells.
 
 ### Nine physical and engineering sources from an outside list
 
@@ -1221,6 +1221,35 @@ Checked 2026-12-26. An outside reviewer sent 23 sources, matched to subjects wit
 - **[Extremely variable quasars](https://zenodo.org/records/10421060), 14,012.** CC BY. The paper picked them by a limit that it set itself, so a page could only say that a quasar is in the paper.
 - **[Beyond GWTC-3](https://zenodo.org/records/14537407), 57 files on gravitational waves.** It works out the masses again for events that `gwosc` lists or that other groups claim. It does not say which are real.
 - **[Quarry blasts](https://earthquake.usgs.gov/earthquakes/search/) of the US Geological Survey, about 134.** Public domain. Nine in ten are at one place in Utah, and the list does not say that the origin of any was ever in question.
+
+### Physical and engineering gaps from an outside list of papers
+
+Checked 2026-12-27. An outside reviewer sent 88 papers and one table for 24 subjects in the physical world and engineering. The reviewer had checked the license of each paper and not what it settles. All 88 are CC BY and none is retracted, by Europe PMC.
+
+| Source | Adapter | Terms | What it gives | How it is read |
+| --- | --- | --- | --- | --- |
+| [Safer Chemical Ingredients List](https://www.epa.gov/saferchoice/safer-ingredients), US Environmental Protection Agency | `safer-chemicals` | Work of the US government | 984 ingredients of cleaning products, on 15 pages by use | A decision of an office about one use. Each page keeps the agency's three grades apart and says that low concern does not mean safe in every amount or for every use |
+| 9 of the 88 papers | `physical-reviews`, `earth-reviews`, `engineering-reviews` | CC BY | A crystal structure, a proof that confirms an old theory of buckling, control of a fusion plasma, and six claims from one study each | The six stand as claims that wait for a check, and not as settled |
+| 20 other papers, found in OpenAlex | The same three | CC BY | Trials, reviews and tests by many laboratories or teams on filters, computer models, materials, heat, drag and landslides | As the other findings in these sources |
+| 54 open reviews, searched in full text at Europe PMC | `engineering-questions`, `chemistry-questions`, `earth-questions` | CC BY | 56 open questions, each with the sentence that calls it open | As the other questions in these sources |
+
+Three rules in `parts-by-title.ts` add radiation, fluid flow and computational mechanics to problems that name them in their title.
+
+**Not used, 79 of the 88 papers.** Each reports one experiment, one computer model or one method from a single group, such as the strength of one new composite or how well one plant cleaned its water. No other group has checked them, and none asks a question that others share. They are listed here by their number in PubMed Central, so that nobody reads them again.
+
+| Subject | Papers |
+| --- | --- |
+| Bioengineering | PMC13512510, PMC11819881, PMC11722070, PMC11354056, PMC11121971 |
+| Filtration | PMC13805480, PMC13805283, PMC13805265, PMC13609314, PMC13414083 |
+| Fluid flow | PMC13208439, PMC13139520, PMC13028134, PMC12899416, PMC12678795, PMC12298057, PMC12214782, PMC11990277, PMC11254937, PMC11039767 |
+| Process chemistry | PMC12575668, PMC11344822, PMC11246507, PMC11015025, PMC9879947 |
+| Computational mechanics | PMC13706294, PMC13558554, PMC12394653, PMC11820550, PMC10603053, PMC9228970, PMC9229667, PMC9085891, PMC7725813, PMC6263644 |
+| Environmental engineering | PMC13392420, PMC13529713, PMC13190684, PMC13365516, PMC13087116 |
+| General materials | PMC13860434, PMC13861179, PMC13860205, PMC13363433, PMC13049075, PMC12897950, PMC12820062, PMC12891499, PMC12569191, PMC12540795 |
+| Disaster prevention | PMC13161302, PMC9209464, PMC6553725, PMC6013199 |
+| Landslides | PMC13843901, PMC13750616, PMC13381970, PMC13342258, PMC13132196, PMC13123955, PMC12885304, PMC11772778, PMC10796747 |
+| Radiation | PMC13609726, PMC13566933, PMC13499806, PMC13516572, PMC13414378, PMC13645620, PMC13287789, PMC13303724, PMC12630641, PMC12508465 |
+| Six other subjects (signals, fuels, alloys, soft matter, strength of materials, soils) | PMC13885496, PMC13865540, PMC13860444, PMC13742911, PMC13630788, PMC12764991 |
 
 ### Computing, AI, robotics and applied mathematics
 

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1115/1.4070823",
+  "published": "2026-02-05",
+  "title": "Deciphering the “Art” in Modeling and Simulation of the Knee Joint: Model Benchmarking",
+  "authors": "Nazem et al. (2026)",
+  "results": {
+    "knee": {
+      "title": "Can computer models of a knee predict movements they were not tuned for?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "mixed",
+      "word": "may not fully reproduce",
+      "finding": "While calibrated models were tuned to a similar set of conditions (albeit with different decisions), the optimized stiffness and reference length/strain of ligament structures may not fully reproduce the contributions of these structures to joint kinematics that were measured experimentally in the benchmark scenarios."
+    }
+  }
+}

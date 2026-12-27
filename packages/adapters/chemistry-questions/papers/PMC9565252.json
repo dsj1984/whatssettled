@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/nano12193375",
+  "title": "Toxicological Assessment of Cellulose Nanomaterials: Oral Exposure",
+  "authors": "Vital and others",
+  "year": "2022",
+  "published": "2022-09-27",
+  "license": "CC-BY-4.0",
+  "topic": "Nanomaterials",
+  "subfield": "1504",
+  "questions": {
+    "1": {
+      "title": "Is it safe to swallow nanocellulose?",
+      "quote": "From this literature review, it is evident that the safety of ingested CNMs is still an open question, due to the lack of physiologically relevant toxicological data, and the effects of CNMs in the GIT remain unclear.",
+      "word": "still an open question"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/s26154667",
+  "title": "InSAR Techniques for Landslide Study: A Review of Methods, Challenges, and Emerging Trends",
+  "authors": "Zhang and others",
+  "year": "2026",
+  "published": "2026-07-23",
+  "license": "CC-BY-4.0",
+  "topic": "Watching slopes from space",
+  "subfield": "own:landslides",
+  "questions": {
+    "1": "Can a computer that learned to read radar images of mountains also read those of flat land?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "For example, whether a phase unwrapping model trained in mountainous regions can be effectively applied to plain areas remains an open question requiring systematic investigation.",
+      "word": "remains an open question"
+    }
+  }
+}

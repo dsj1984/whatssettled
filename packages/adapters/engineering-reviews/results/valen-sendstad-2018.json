@@ -1,0 +1,16 @@
+{
+  "doi": "10.1007/s13239-018-00374-2",
+  "published": "2018-09-10",
+  "title": "Real-World Variability in the Prediction of Intracranial Aneurysm Wall Shear Stress: The 2015 International Aneurysm CFD Challenge",
+  "authors": "Valen-Sendstad et al. (2018)",
+  "results": {
+    "teams": {
+      "title": "Do teams that model blood flow in the same brain aneurysm get the same stress on its wall?",
+      "topic": "Tests of computer models",
+      "subfield": "2206",
+      "result": "not_replicated",
+      "word": "Wide variability exists",
+      "finding": "CONCLUSIONS: Wide variability exists in the prediction of intracranial aneurysm WSS."
+    }
+  }
+}

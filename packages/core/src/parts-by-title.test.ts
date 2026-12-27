@@ -118,6 +118,22 @@ it.each([
   expect(addedTo(code, title)).toEqual(ids);
 });
 
+it.each([
+  ['own:chemical-hazards', 'Can radon cause cancer in people?', ['physics/radiation']],
+  [
+    '2210',
+    'How do jets of fluid that hit a wall carry heat away?',
+    ['chemical-engineering/fluid-flow-and-transfer-processes'],
+  ],
+  [
+    'own:measurement',
+    'Can computer models predict how a metal part will tear?',
+    ['computer-science/computational-science', 'engineering/computational-mechanics'],
+  ],
+])('adds radiation, moving fluids or computer models, to %s: "%s"', (code, title, ids) => {
+  expect(addedTo(code, title)).toEqual(ids);
+});
+
 it('leaves other meanings of AI alone, and pages on what a program computed', () => {
   expect(addedTo('1204', 'Where was the city of Ai?')).toEqual([]);
   expect(addedTo('own:games', 'Does ChatGPT play chess well?')).toEqual([]);

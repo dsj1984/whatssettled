@@ -1,0 +1,19 @@
+{
+  "doi": "10.1007/s11517-025-03294-1",
+  "title": "Finite element modeling of clavicle fracture fixations: a systematic scoping review",
+  "authors": "Zheng and others",
+  "year": "2025",
+  "published": "2025-01-28",
+  "license": "CC-BY-4.0",
+  "topic": "Computer models of bone",
+  "subfield": "2206",
+  "questions": {
+    "1": "Which number best tells in a computer model whether a mended collarbone is stable?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Meanwhile, there is currently no consensus on the parameter to quantify the stability of the fracture site.",
+      "word": "no consensus on the parameter"
+    }
+  }
+}

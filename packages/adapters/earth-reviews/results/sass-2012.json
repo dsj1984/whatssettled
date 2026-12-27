@@ -1,0 +1,16 @@
+{
+  "doi": "10.5194/nhess-12-3209-2012",
+  "published": "2012-11-01",
+  "title": "Is climate change causing increased rockfall frequency in Austria?",
+  "authors": "Sass and Oberlechner (2012)",
+  "results": {
+    "austria": {
+      "title": "Did rockfalls in Austria become more frequent in warmer periods?",
+      "topic": "Landslides",
+      "subfield": "own:landslides",
+      "result": "not_replicated",
+      "word": "no increase of rockfall frequency",
+      "finding": "The correlation of events with temperatures is very weak and no increase of rockfall frequency during warmer periods was observed."
+    }
+  }
+}
