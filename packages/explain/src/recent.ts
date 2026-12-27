@@ -11,8 +11,6 @@ import type { CurrentVersions } from './versions.ts';
 
 /** On this day everything well known that we had was explained. What came later is recent. */
 const SINCE = '2026-12-27T00:00:00Z';
-/** So that one large new list cannot use up the money of a month at once. */
-const MAX_PER_RUN = 75;
 
 /** Rules by which a claimed proof counts as settled on the site, next to what lists say. */
 const PROVED_RULES: ReadonlySet<string> = new Set(['H3', 'H4', 'H6']);
@@ -26,7 +24,7 @@ export interface RecentProblem {
 }
 
 /**
- * Problems that the runs of every two weeks explain, most wanted first: questions that were
+ * Problems that the weekly run explains, most wanted first: questions that were
  * settled since `SINCE`, then new ones that have a Wikipedia article of their own, which is
  * how we tell that people look them up. Those of long lists come last. A problem stays here
  * after it has a text, because its answer is written from the same articles.
@@ -91,8 +89,7 @@ export function pickRecent(
   const done = new Set(
     [...data.explanations, ...state.items, ...state.dropped].map((row) => row.problem_id),
   );
-  const waiting = recent.map((each) => each.problem_id).filter((id) => !done.has(id));
-  return new Set(waiting.slice(0, MAX_PER_RUN));
+  return new Set(recent.map((each) => each.problem_id).filter((id) => !done.has(id)));
 }
 
 /** Leaves out a problem that had a text before it was settled: that one was paid for already. */

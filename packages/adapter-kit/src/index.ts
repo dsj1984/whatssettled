@@ -13,6 +13,7 @@ export * from './guards.ts';
 export * from './gwosc.ts';
 export * from './html.ts';
 export * from './http.ts';
+export * from './issues.ts';
 export * from './json-api.ts';
 export * from './lean.ts';
 export * from './lean-library.ts';

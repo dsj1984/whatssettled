@@ -1,6 +1,12 @@
 import { type Dataset, shortHash } from '@whatssettled/core';
-import { Batches, type BatchModel, type Charge, MISSING, worstCost } from '@whatssettled/explain';
-import { READING_CAP_USD } from '../discover/reader.ts';
+import {
+  Batches,
+  type BatchModel,
+  type Charge,
+  MISSING,
+  READING_CAP_USD,
+  worstCost,
+} from '@whatssettled/explain';
 import type { GitHub, Repository } from './github.ts';
 import {
   JUDGE_MAX_OUTPUT,
@@ -44,6 +50,8 @@ export interface ScoutOptions {
   readonly save: () => Promise<void>;
   /** What the paper reader spent. Both stay under one limit. */
   readonly otherCharges: () => readonly Charge[];
+  /** What the writing jobs spent. The keys pay for both. */
+  readonly writing: () => readonly Charge[];
   readonly log?: (line: string) => void;
   readonly now?: () => Date;
 }

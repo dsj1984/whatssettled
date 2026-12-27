@@ -1,13 +1,9 @@
 import { type Dataset, parseId } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
+import { describeMoney } from '../books.ts';
+import { tellOwner } from '../limits.ts';
 import { createAnthropicModel } from '../model.ts';
-import {
-  type Charge,
-  leftInRound,
-  leftOnExtraKey,
-  MONTHLY_CAP_USD,
-  spentInMonth,
-} from '../money.ts';
+import type { Charge } from '../money.ts';
 import { QUESTION_PROMPT, writeRequest } from './prompts.ts';
 import { type QuestionState, questionState } from './state.ts';
 import { parseWriters, spread, Trial } from './trial.ts';
@@ -60,18 +56,9 @@ export function readOnce(reader: QuestionReader): QuestionReader {
   };
 }
 
-function describeStatus(data: Dataset, state: QuestionState, others: readonly Charge[]): string {
-  const now = new Date();
+function describeStatus(data: Dataset, state: QuestionState): string {
   const mine = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
-  const spent = spentInMonth([...state.batches, ...others], now);
   return [
-    `This month, explanations included: $${spent.toFixed(3)} of $${MONTHLY_CAP_USD}`,
-    `Left of the money for problems that lists brought: $${leftInRound(state.batches, 'lists').toFixed(3)}`,
-    `Left of the money for settled problems: $${leftInRound(state.batches, 'settled').toFixed(3)}`,
-    `Left of the money for problems from arXiv: $${leftInRound(state.batches, 'arxiv').toFixed(3)}`,
-    `Left of the money for the rest of them: $${leftInRound(state.batches, 'arxiv-rest').toFixed(3)}`,
-    `Left of the money for MathOverflow: $${leftInRound(state.batches, 'mathoverflow').toFixed(3)}`,
-    `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
     `Questions written: ${data.questions.length}, for $${mine.toFixed(3)} since the start`,
     `In progress: ${state.items.length}`,
     `Given up on: ${state.dropped.length}`,
@@ -95,7 +82,7 @@ export async function questionsCommand(
   };
 
   if (command === 'status') {
-    console.log(describeStatus(data, state, otherCharges()));
+    console.log(describeStatus(data, state));
     return;
   }
   if ((command === 'rewrite' || command === 'withdraw') && subject) {
@@ -171,5 +158,7 @@ export async function questionsCommand(
     ...(limit === null ? {} : { only: free.candidates().slice(0, limit) }),
   });
   await keepGoing(() => writer.advance());
-  console.log(describeStatus(data, state, otherCharges()));
+  console.log(describeStatus(data, state));
+  console.log(await describeMoney(root));
+  await tellOwner(writer.notices);
 }

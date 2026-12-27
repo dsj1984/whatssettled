@@ -1,9 +1,10 @@
 import type { Dataset, Question, StatementVersion } from '@whatssettled/core';
 import type { ArticleReader } from '../article.ts';
 import { Batches, MISSING } from '../batches.ts';
+import type { Notice } from '../limits.ts';
 import { lintQuestion } from '../lint.ts';
 import type { BatchModel, ModelReply, ModelRequest, ModelSettings } from '../model.ts';
-import { type Charge, type Round, worstCost } from '../money.ts';
+import { type Charge, type Round, TYPICAL_USD, worstCost } from '../money.ts';
 import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
 import { type AskedReader, askedByProblem, describeAsked } from './asked.ts';
@@ -92,6 +93,11 @@ export class QuestionWriter {
 
   #log(line: string): void {
     this.#work.log?.(line);
+  }
+
+  /** Limits that hold work back, and keys that failed. */
+  get notices(): Notice[] {
+    return this.#batches.notices;
   }
 
   /** Returns true while a batch is running, so that calling again later will help. */
@@ -347,7 +353,10 @@ export class QuestionWriter {
       if (!request) continue;
       const { model, maxOutputTokens } = request.settings ?? WRITER;
       const cost = worstCost(request.system + request.user, model, maxOutputTokens);
-      if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
+      if (!this.#batches.hasRoomFor(reserved + cost, round)) {
+        this.#batches.hold(waiting.length - requests.length, TYPICAL_USD.question);
+        break;
+      }
       reserved += cost;
       requests.push(request);
       sent.push(item);

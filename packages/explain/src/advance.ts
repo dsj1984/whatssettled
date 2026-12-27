@@ -2,9 +2,10 @@ import { type Dataset, type Explanation, explanationBody } from '@whatssettled/c
 import { Batches, MISSING } from './batches.ts';
 import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
+import type { Notice } from './limits.ts';
 import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
-import { type Charge, MODEL, type Round, worstCost } from './money.ts';
+import { type Charge, MODEL, type Round, TYPICAL_USD, worstCost } from './money.ts';
 import { buildPack, type Pack, type Wording } from './pack.ts';
 import { checkRequest, draftRequest, PROMPTS, redraftRequest } from './prompts.ts';
 import { type ReferenceReader, ReferenceUnavailable } from './references.ts';
@@ -31,7 +32,7 @@ export interface Work {
   readonly wellKnown?: readonly string[];
   /** Those of `wellKnown` that belong to the long list, which has money of its own. */
   readonly more?: ReadonlySet<string>;
-  /** What the runs of every two weeks explain, also with money of its own. */
+  /** What the weekly run explains, also with money of its own. */
   readonly recent?: RecentWork;
   /** Approved money to use up before the monthly cap is touched. */
   readonly rounds?: Partial<Readonly<Record<Group, Round>>>;
@@ -66,6 +67,11 @@ export class Explainer {
 
   #log(line: string): void {
     this.#work.log?.(line);
+  }
+
+  /** Limits that hold work back, and keys that failed. */
+  get notices(): Notice[] {
+    return this.#batches.notices;
   }
 
   /** Returns true while a batch is running, so that calling again later will help. */
@@ -295,15 +301,18 @@ export class Explainer {
   }
 
   async #submitFor(group: Group): Promise<void> {
+    // A recent problem that waited since last week comes after a more wanted one of today.
+    const places = new Map([...(this.#work.recent?.all ?? [])].map((id, place) => [id, place]));
+    const wanted = (item: Item) => (group === 'recent' ? (places.get(item.problem_id) ?? 0) : 0);
     // Finish what is started before starting more.
     const waiting = this.#work.state.items
       .filter((item) => item.batch_id === null && this.#groupOf(item) === group)
-      .sort((a, b) => progressOf(b) - progressOf(a));
+      .sort((a, b) => progressOf(b) - progressOf(a) || wanted(a) - wanted(b));
     const requests: ModelRequest[] = [];
     const sent: Item[] = [];
     let reserved = 0;
     let round = this.#work.rounds?.[group];
-    for (const item of waiting) {
+    for (const [place, item] of waiting.entries()) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
       const request = this.#requestFor(item, pack);
@@ -312,8 +321,17 @@ export class Explainer {
       if (round && requests.length === 0 && !this.#batches.running) {
         if (!this.#batches.hasRoomFor(cost, round)) round = undefined;
       }
-      if (!round && !this.#mayUseMonthlyMoney(item, group)) continue;
-      if (!this.#batches.hasRoomFor(reserved + cost, round)) break;
+      if (!round && !this.#mayUseMonthlyMoney(item, group)) {
+        // Everything new in these two groups needs the money that is gone.
+        const all = group === 'recent' || group === 'more';
+        this.#batches.hold(all ? waiting.length - place : 1, TYPICAL_USD.explanation);
+        if (all) break;
+        continue;
+      }
+      if (!this.#batches.hasRoomFor(reserved + cost, round)) {
+        this.#batches.hold(waiting.length - requests.length, TYPICAL_USD.explanation);
+        break;
+      }
       if (item.stage === 'draft') {
         item.pack_sha256 = pack.sha256;
         item.entries = pack.entries.map(({ text: _text, ...entry }) => entry);

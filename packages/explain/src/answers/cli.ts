@@ -1,7 +1,7 @@
 import type { Dataset } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, leftInRound, leftOnExtraKey } from '../money.ts';
+import { type Charge, leftInRound } from '../money.ts';
 import { AnswerFinder } from './finder.ts';
 import type { PaperSearch } from './papers.ts';
 import { type AnswerState, answerState } from './state.ts';
@@ -18,7 +18,7 @@ interface Context {
   readonly keepGoing: (advance: () => Promise<boolean>) => Promise<void>;
 }
 
-function report(state: AnswerState, data: Dataset, others: readonly Charge[]): string {
+function report(state: AnswerState, data: Dataset): string {
   const titles = new Map(data.problems.map((row) => [row.id, row.title]));
   const count = (verdict: string) =>
     state.results.filter((each) => each.verdict === verdict).length;
@@ -30,7 +30,6 @@ function report(state: AnswerState, data: Dataset, others: readonly Charge[]): s
       (verdict) => `  ${verdict}: ${count(verdict)}`,
     ),
     `Spent: $${spent.toFixed(3)}. Left of its money: $${leftInRound(state.batches, 'answers').toFixed(3)}`,
-    `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
     ...found.flatMap((each) => [
       '',
       `${each.problem_id} ${each.verdict}: ${titles.get(each.problem_id)}`,
@@ -61,5 +60,5 @@ export async function answersCommand(command: string | undefined, context: Conte
     });
     await keepGoing(() => finder.advance());
   } else if (command !== 'report') throw new Error(`Usage:\n${ANSWERS_USAGE}`);
-  console.log(report(state, data, otherCharges()));
+  console.log(report(state, data));
 }

@@ -1,4 +1,4 @@
-import type { GitHubIssues } from '../issues.ts';
+import type { GitHubIssues } from '@whatssettled/adapter-kit';
 import { isWorthAdding, scoreOf } from './judge.ts';
 import type { JudgedCandidate } from './state.ts';
 

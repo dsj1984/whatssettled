@@ -1,8 +1,7 @@
 import { type HttpClient, HttpError } from '@whatssettled/adapter-kit';
 import { emptyDataset, shortHash } from '@whatssettled/core';
-import { type BatchModel, NO_USAGE } from '@whatssettled/explain';
+import { type BatchModel, NO_USAGE, READING_CAP_USD } from '@whatssettled/explain';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { READING_CAP_USD } from '../discover/reader.ts';
 import { GitHub, type Repository } from './github.ts';
 import { linkedRepositories, Scout } from './index.ts';
 import {
@@ -95,6 +94,7 @@ describe('the search for new sources', () => {
           settled: null,
         },
       ],
+      writing: () => [],
       now: () => new Date(time),
     });
 

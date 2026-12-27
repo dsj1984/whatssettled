@@ -10,7 +10,7 @@ export interface IssuesOptions {
   readonly fetch?: typeof fetch;
 }
 
-/** Issues are how the pipeline reaches a person: GitHub emails the owner about each. */
+/** Issues are how the scheduled jobs reach a person: GitHub emails the owner about each. */
 export class GitHubIssues {
   readonly #options: IssuesOptions;
 
@@ -40,6 +40,14 @@ export class GitHubIssues {
     return issuesSchema.parse(
       await this.#call('GET', `/issues?labels=${label}&state=open&per_page=100`),
     );
+  }
+
+  /** Also finds one that was closed. */
+  async exists(title: string, label: string): Promise<boolean> {
+    const issues = issuesSchema.parse(
+      await this.#call('GET', `/issues?labels=${label}&state=all&per_page=100`),
+    );
+    return issues.some((issue) => issue.title === title);
   }
 
   async create(title: string, label: string, body: string): Promise<void> {

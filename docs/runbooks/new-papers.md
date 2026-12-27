@@ -50,9 +50,8 @@ the usual causes are an expired key and the limit of the workspace in the
 Anthropic console. Papers wait in `state/discover.json` until it works again, and
 those that give an Erdős number are listed meanwhile as not read yet.
 
-"The monthly limit is reached" in the log is not a fault. Reading goes on next
-month. The limit is `READING_CAP_USD` in `packages/pipeline/src/discover/reader.ts`.
-Raising it is the owner's decision.
+"Spending limit reached" in the log is not a fault. The owner is asked whether to raise it,
+and otherwise reading goes on next month. See [Scheduled jobs](../scheduled-jobs.md).
 
 ## Add a website
 

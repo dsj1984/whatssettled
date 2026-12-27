@@ -4,7 +4,7 @@ Use this when a plain-language text is wrong, when a person has read one, or
 when a problem that should have one does not.
 
 `explain.yml` in the data repository writes them every day. It stops by itself
-when every chosen problem has a text or the month's $10 is spent. The commands
+when every chosen problem has a text or the money of the month is spent. The commands
 below run from a checkout of this repository, with the data repository beside
 it. Commit what they change in the data repository, then run its deploy.
 
@@ -45,28 +45,24 @@ anything.
   first, then those in `curation/well-known.yaml`, in that order. Outside mathematics,
   only those in `curation/well-known-fields.yaml` get one, each with what to read,
   and those in the long list `curation/well-known-more.yaml`.
-- **"The monthly limit is reached":** it goes on next month. The limit is
-  `MONTHLY_CAP_USD` in `packages/explain/src/money.ts`, and the same limit is set
-  on the workspace in the Anthropic console. The 100 well-known problems of
-  2026-12-24 have $15 of their own, once: `texts` in `ROUNDS_USD`. Those of other fields
-  have $23, once, as `field-texts`. When that is spent, the rest get no text, because
-  the monthly money does not pay for them. The long list had $200, once, as
-  `more-texts`, on the key of its own that `docs/environments.md` describes.
+- **"Spending limit reached":** the rest waits, and the owner is asked. The limits, and the
+  sums that some groups of problems had once, are in [Scheduled jobs](../scheduled-jobs.md).
+  Outside mathematics, and on the long list, the monthly money pays only for new versions of
+  texts that exist.
 
-## New problems, every two weeks
+## New problems, every week
 
-The workflow "Explain new problems" in the data repository runs on the 1st and the 15th. It
-explains notable new problems and newly settled ones, and then says what the answers are. It
-has at most $20 a calendar month, `RECENT_MONTHLY_USD` in `packages/explain/src/money.ts`, from
-the $255 that were left on the key of its own. When that is gone, it stops by itself.
+The workflow "Explain new problems" in the data repository runs every Monday. It explains
+notable new problems and newly settled ones, and then says what the answers are, for at most
+$20 a week.
 
 - **What counts as notable:** a problem that came in since December 27, 2026 and has a Wikipedia
   article of its own that its source names, or one that a source settled since then. The rule is
   in `packages/explain/src/recent.ts`. Medicine, genes and neuroscience are left out.
 - **What comes next:** `pnpm explain plan --recent --data ../whatssettled-data`. Often nothing,
-  and then the run costs nothing. One run starts on 75 problems at most.
-- **To explain another problem:** add it to `curation/well-known-more.yaml`, and give the round
-  `more-texts` money.
+  and then the run costs nothing.
+- **To explain another problem:** add it to `curation/well-known-more.yaml`, raise its number in
+  `MAX_BY_GROUP`, and give the round `more-texts` money.
 
 ## One-line questions
 
@@ -75,21 +71,13 @@ of the page show. The daily run writes them after the explanations, from the sam
 monthly money. A problem is included as soon as we hold a formal wording or an
 English one that we may show, if its field is in `FIELDS` in
 `packages/explain/src/questions/select.ts`. That is mathematics only,
-without the problems that lists of open questions brought (rule A9). Those of
-`qiqcop`, `open-quantum` and `topp` have $12 of their own, once, in `ROUNDS_USD` in
-`packages/explain/src/money.ts`. When it is spent, the rest get none. Settled problems that
-`NAME_LISTS` in `questions/named.ts` brought have $50, once, as `settled`. We hold only
-their names, so the model reads their Wikipedia article. Of the open problems from arXiv,
-the 1,500 whose papers are cited most have $42, once, as `arxiv`, and the rest from there
-have $37, once, as `arxiv-rest`. They are fixed in `questions/arxiv-papers.json`, and the model reads the abstract too. Until
-January 17, 2027 a ceiling (`CEILING` in `money.ts`) holds for all rounds and months
-together. The
-questions from MathOverflow have $43.50, once, as `mathoverflow`, on a key of their own
-(`ANTHROPIC_API_KEY_DAN_ORG`), which stops at $550 for all its rounds and does not count
-toward the ceiling. We keep only the title of such a question, so the model reads its
-text on MathOverflow, and we never store that. A question
-costs about $0.03, so count a field's problems, and have the cost approved,
-before you add it.
+without the problems that lists of open questions brought (rule A9). Some lists had money of
+their own, once: see [Scheduled jobs](../scheduled-jobs.md#sums-approved-once). For settled
+problems that `NAME_LISTS` in `questions/named.ts` brought, we hold only the name, so the model
+reads their Wikipedia article. Those from arXiv are fixed in `questions/arxiv-papers.json`, and
+the model reads the abstract too. Of a question from MathOverflow we keep only the title, so
+the model reads its text there, and we never store that. A question costs about $0.03, so count
+a field's problems, and have the cost approved, before you add it.
 
 - **A question is wrong:** `pnpm explain questions withdraw P1000 --data
   ../whatssettled-data` takes it off the site for good.
@@ -107,8 +95,7 @@ before you add it.
 ## Problems a computer could settle
 
 The list "Good for AI" takes in open problems of mathematics that a model found to
-have an answer a program can check. The work has $13.50, once, as `checkable`, on
-the key of its own. It runs only when somebody starts the workflow "Good for AI"
+have an answer a program can check. Its money was approved once, as `checkable`. It runs only when somebody starts the workflow "Good for AI"
 in the data repository, so new problems are not sorted by themselves.
 
 - **How many are left, and what it cost:** `pnpm explain checkable plan` and
@@ -120,8 +107,8 @@ in the data repository, so new problems are not sorted by themselves.
 ## Answers to settled questions
 
 An explanation never says how a question came out. For settled problems that have one, a
-second text says it, under the status. The first round had $37, as `outcomes`. Since then the
-workflow "Explain new problems" writes them, from its $20 a month.
+second text says it, under the status. The workflow "Explain new problems" writes them, from its
+$20 a week.
 
 - **How many are left, and what it cost:** `pnpm explain outcomes plan` and
   `pnpm explain outcomes status`, with `--data ../whatssettled-data`. The second also says
@@ -135,8 +122,7 @@ workflow "Explain new problems" writes them, from its $20 a month.
 
 Most open questions outside mathematics were copied once from a published list. A
 trial looks for later papers that answer them. It searches OpenAlex, a model reads the
-abstracts, and a second reading has to agree. It has $10, once, as `answers`, on the key
-of its own, and runs only when somebody starts the workflow "Look for answers" in the
+abstracts, and a second reading has to agree. Its money was approved once, as `answers`. It runs only when somebody starts the workflow "Look for answers" in the
 data repository. Medicine is left out.
 
 No page shows what it finds. `pnpm explain answers report --data ../whatssettled-data`

@@ -1,6 +1,6 @@
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, leftInRound, leftOnExtraKey } from '../money.ts';
+import { type Charge, leftInRound } from '../money.ts';
 import type { QuestionReader } from '../questions/writer.ts';
 import { CheckableSorter } from './sorter.ts';
 import { type CheckableState, checkableState } from './state.ts';
@@ -18,7 +18,7 @@ interface Context {
   readonly keepGoing: (advance: () => Promise<boolean>) => Promise<void>;
 }
 
-function describeStatus(found: number, state: CheckableState, others: readonly Charge[]): string {
+function describeStatus(found: number, state: CheckableState): string {
   const by = new Map<string, number>();
   for (const entry of state.no) by.set(entry.by, (by.get(entry.by) ?? 0) + 1);
   const spent = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
@@ -29,7 +29,6 @@ function describeStatus(found: number, state: CheckableState, others: readonly C
     `Turned away by the first reader, and tested again: ${state.no.filter((entry) => entry.audit).length} stayed out`,
     `In progress: ${state.items.length}`,
     `Spent: $${spent.toFixed(3)}. Left of its money: $${leftInRound(state.batches, 'checkable').toFixed(3)}`,
-    `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
   ].join('\n');
 }
 
@@ -37,7 +36,7 @@ export async function checkableCommand(command: string | undefined, context: Con
   const { store, root, reader, limit, otherCharges, keepGoing } = context;
   const data = await store.readAll();
   const state = await checkableState.read(root);
-  const status = () => describeStatus(data.computer_checks.length, state, otherCharges());
+  const status = () => describeStatus(data.computer_checks.length, state);
   if (command === 'status') {
     console.log(status());
     return;

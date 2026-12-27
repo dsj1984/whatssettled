@@ -1,7 +1,9 @@
 import type { RecordStore } from '@whatssettled/core/record-store';
+import { describeMoney } from '../books.ts';
 import { ExtraReading, type ExtraReadingFile } from '../extra-reading.ts';
+import { tellOwner } from '../limits.ts';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, leftForRecent, leftOnExtraKey } from '../money.ts';
+import type { Charge } from '../money.ts';
 import { recentProblems } from '../recent.ts';
 import type { ReferenceReader } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
@@ -23,12 +25,11 @@ interface Context {
   readonly keepGoing: (advance: () => Promise<boolean>) => Promise<void>;
 }
 
-function describeStatus(written: number, state: OutcomeState, others: readonly Charge[]): string {
+function describeStatus(written: number, state: OutcomeState): string {
   const spent = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
   return [
     `Answers on pages: ${written}. In progress: ${state.items.length}`,
-    `Spent: $${spent.toFixed(3)}. Left for recent problems: $${leftForRecent([...state.batches, ...others], new Date()).toFixed(3)} this month`,
-    `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
+    `Spent: $${spent.toFixed(3)}`,
     `Given up on: ${state.dropped.length}`,
     ...state.dropped.map((each) => `  ${each.problem_id}: ${each.reasons.join(' | ')}`),
   ].join('\n');
@@ -44,7 +45,7 @@ export async function outcomesCommand(
   const state = await outcomeState.read(root);
   const status = () => {
     const written = data.outcomes.filter((row) => row.state === 'ai_checked').length;
-    return describeStatus(written, state, otherCharges());
+    return describeStatus(written, state);
   };
   if (command === 'status') {
     console.log(status());
@@ -83,4 +84,6 @@ export async function outcomesCommand(
   }
   await keepGoing(() => writer.advance());
   console.log(status());
+  console.log(await describeMoney(root));
+  await tellOwner(writer.notices);
 }

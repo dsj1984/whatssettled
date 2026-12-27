@@ -1,0 +1,87 @@
+# Scheduled jobs
+
+This document owns what runs by itself in both repositories, when, and what it may
+cost. Change it in the same pull request as a schedule or a limit. What to do when a
+job fails is in [operations](operations.md#monitoring).
+
+## When each job runs
+
+GitHub counts in UTC and has no daylight saving time, so from March to November the
+Eastern times are one hour later than shown. GitHub can start a job late, and
+sometimes skips one. Minutes are odd on purpose, because full hours are busy.
+
+| Job | UTC | Eastern, in winter | Where | Costs money |
+| --- | --- | --- | --- | --- |
+| **Update the data** ([`run.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/run.yml)): reads the sources that are due, looks for new papers and posts, computes statuses, publishes the site. Every 30 days it also looks for new sources | 05:17, 11:17, 17:17, 23:17 | 12:17 and 6:17, AM and PM | Data | Reading papers |
+| **Daily writing** ([`explain.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain.yml)): one-line questions that are missing, and new versions of texts whose statement changed | 07:43 | 2:43 AM | Data | Yes, if there is work |
+| **Check that the site is up** ([`monitor.yml`](../.github/workflows/monitor.yml)), and that its data is fresh | 00:41, 06:41, 12:41, 18:41 | 1:41 and 7:41, AM and PM | Code | No |
+| **Security scan** ([`codeql.yml`](../.github/workflows/codeql.yml)), also on every pull request | Mondays, 09:23 | Mondays, 4:23 AM | Code | No |
+| **Explain new problems** ([`explain-new.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain-new.yml)): explains notable new problems and newly settled ones, then says what the answers are | Mondays, 12:47 | Mondays, 7:47 AM | Data | Yes, if there is work |
+| **Update dependencies**, by Renovate ([`renovate.json`](../renovate.json)) | Mondays, Eastern time | Mondays, any hour | Code | No |
+
+How they fit together:
+
+- Everything weekly is on Monday. "Explain new problems" comes after the data update of
+  11:17, which takes about half an hour, so it sees that morning's problems.
+- Daily writing and "Explain new problems" never run side by side. The later one waits.
+- Data updates can run beside them, because they save different files.
+- A merge to the code, and every job that changes a page, also publishes the site.
+
+Two more jobs run only when somebody starts them: "Good for AI" and "Look for answers",
+in the data repository.
+
+## What they may cost
+
+Two keys pay, as one pool. `ANTHROPIC_API_KEY_DAN_ORG` pays first. When it reaches its
+limit or is refused, `ANTHROPIC_API_KEY` pays. When both are used up, work waits.
+
+| Limit | Amount | In the code |
+| --- | --- | --- |
+| Each key | $200 a calendar month | `KEY_CAP_USD` |
+| Explain new problems, answers included | $20 a week, from Monday, 00:00 UTC | `RECENT_CAP_USD` |
+| Daily writing | $40 a calendar month | `WRITING_CAP_USD` |
+| Reading papers and judging new sources | $15 a calendar month | `READING_CAP_USD` |
+
+They are in [`money.ts`](../packages/explain/src/money.ts). All months are counted in UTC,
+and began again when the pool did, on 2026-12-27. The jobs together can cost about $142 in
+a month with four weeks and a bit, so the first key covers them. What the pool has beyond
+that is for larger jobs, and each of those needs the owner's yes.
+
+- **The books:** every request is recorded in `state/` of the data repository, with the key
+  that paid. `pnpm explain money --data ../whatssettled-data` adds it all up.
+- **Before a request is sent**, the most it can cost is set aside. The real cost replaces
+  that afterwards, so a limit is never passed.
+- **Jobs that write leave $15 of each key alone**, the whole reading limit, because a data
+  update can run beside them and neither sees what the other is spending.
+- **The code counts only this project.** A limit in the Anthropic console protects whatever
+  else a key pays for.
+
+## When a limit is reached
+
+The rest of the work waits, and nothing is lost. The job opens an issue in the data
+repository with the label `spending-limit`: one for each limit and period, with how much
+is waiting and what it would cost. The owner decides whether to raise the limit once or
+for good. A key that the provider refuses gets an issue of the same kind.
+
+- **For good:** change the number in `money.ts` and in the table above.
+- **Once:** add a sum to `ROUNDS_USD`, or raise the number and put it back later.
+- Then close the issue. It does not come back in the same period.
+
+## Sums approved once
+
+Large jobs had money of their own, outside the monthly limits, as `ROUNDS_USD`. All are
+finished. What is left of a sum is for rewriting its own texts.
+
+| Name | Sum | For | Approved |
+| --- | --- | --- | --- |
+| `lists` | $12 | Questions on problems from three lists: quantum information, mathematical physics, computing theory | 2026-12-24 |
+| `texts` | $15 | Explanations of 100 well-known problems of mathematics | 2026-12-24 |
+| `settled` | $50 | Questions on settled problems that a list knows only by name | 2026-12-24 |
+| `arxiv` | $42 | Questions on 1,500 open problems from arXiv papers | 2026-12-25 |
+| `arxiv-rest` | $37 | Questions on the others from there | 2026-12-25 |
+| `field-texts` | $23 | Explanations of about 150 well-known problems outside mathematics | 2026-12-25 |
+| `mathoverflow` | $45 | Questions on problems from MathOverflow | 2026-12-26 |
+| `checkable` | $15 | Finding problems that a computer could settle | 2026-12-26 |
+| `answers` | $1 | A trial that looked for published answers to open questions | 2026-12-26 |
+| `more-texts` | $200 | Explanations of about 2,150 more well-known problems | 2026-12-26 and 2026-12-27 |
+| `outcomes` | $37 | The answers on about 1,000 settled pages | 2026-12-27 |

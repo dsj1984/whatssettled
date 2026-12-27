@@ -8,12 +8,14 @@ import { ANSWERS_USAGE, answersCommand } from './answers/cli.ts';
 import { createPaperSearch } from './answers/papers.ts';
 import { answerState } from './answers/state.ts';
 import { createArticleReader } from './article.ts';
+import { describeMoney } from './books.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
 import { checkableState } from './checkable/state.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
+import { tellOwner } from './limits.ts';
 import { createAnthropicModel } from './model.ts';
-import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
+import { RECENT_CAP_USD, WRITING_CAP_USD, worstCost } from './money.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
 import { outcomeState } from './outcomes/state.ts';
 import { buildPack } from './pack.ts';
@@ -33,6 +35,7 @@ const USAGE = `Usage:
   pnpm explain plan [--data dir] [--limit n] [--recent]   what would be written next. Costs nothing
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
+  pnpm explain money [--data dir]                  what every job and both keys have spent
   pnpm explain review <explanation> --by <actor>   a named person has read it
   pnpm explain rewrite <explanation>               asks for a better version in the next run
   pnpm explain withdraw <explanation>              takes it off its page
@@ -41,9 +44,10 @@ ${CHECKABLE_USAGE}
 ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
 
---data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
-$${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
---recent also starts on notable new problems and newly settled ones, with money of their own.`;
+--data defaults to ./data. "run" needs one of the two API keys and spends money, up to
+$${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
+--recent also starts on notable new problems and newly settled ones, for
+at most $${RECENT_CAP_USD} a week.`;
 
 const POLL_MS = 60_000;
 /** Wikimedia asks unregistered tools to go slowly and one at a time. */
@@ -86,10 +90,6 @@ function describeStatus(state: ExplainState): string {
   const tokens = (key: 'input_tokens' | 'output_tokens') =>
     state.batches.reduce((sum, batch) => sum + (batch.settled?.[key] ?? 0), 0);
   return [
-    `This month: ${dollars(spentInMonth(state.batches, new Date()))} of $${MONTHLY_CAP_USD}`,
-    `Left for the 100 well-known problems: ${dollars(leftInRound(state.batches, 'texts'))}`,
-    `Left for the long list of well-known problems: ${dollars(leftInRound(state.batches, 'more-texts'))}`,
-    `Left for well-known problems outside mathematics: ${dollars(leftInRound(state.batches, 'field-texts'))}`,
     `Published: ${costs.length}${average}`,
     `Tokens so far: ${tokens('input_tokens')} in, ${tokens('output_tokens')} out`,
     `In progress: ${active.join(', ') || 'none'}`,
@@ -188,6 +188,10 @@ async function main(): Promise<void> {
       ...outcomes.batches,
     ];
     await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
+    return;
+  }
+  if (command === 'money') {
+    console.log(await describeMoney(values.data));
     return;
   }
   if (command === 'status') {
@@ -289,6 +293,8 @@ async function main(): Promise<void> {
   });
   await keepGoing(() => explainer.advance());
   console.log(describeStatus(state));
+  console.log(await describeMoney(values.data));
+  await tellOwner(explainer.notices);
 }
 
 try {

@@ -2,20 +2,26 @@ import { mkdtemp, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { createHttpClient } from '@whatssettled/adapter-kit';
+import { createHttpClient, GitHubIssues } from '@whatssettled/adapter-kit';
 import { RecordStore } from '@whatssettled/core/record-store';
-import { createReferenceReader, spentInMonth } from '@whatssettled/explain';
+import {
+  createReferenceReader,
+  holdsKey,
+  READING_CAP_USD,
+  readWritingCharges,
+  spentInMonth,
+  tellOwner,
+} from '@whatssettled/explain';
 import { loadAdapters, pickAdapters } from './adapters.ts';
 import { syncAlerts } from './alerts.ts';
 import { readClaimCuration } from './claims/curation.ts';
 import { linkClaims } from './claims/index.ts';
 import { derive } from './derive.ts';
 import { discover, FEEDS, forgetUnlinkedPapers } from './discover/index.ts';
-import { PaperReader, READING_CAP_USD } from './discover/reader.ts';
+import { PaperReader } from './discover/reader.ts';
 import { createPaperReader } from './discover/reading.ts';
 import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
-import { GitHubIssues } from './issues.ts';
 import { preview } from './preview.ts';
 import { replay } from './replay.ts';
 import {
@@ -239,13 +245,15 @@ async function runDiscover(args: string[]): Promise<void> {
     reports.push(...(await discover({ data, state })));
     await save();
   }
-  if (process.env.ANTHROPIC_API_KEY) {
+  if (holdsKey()) {
+    const writing = await readWritingCharges(store.root);
     const reader = new PaperReader({
       data,
       state,
       save,
       model: createPaperReader(),
       otherCharges: () => scouted.batches,
+      writing: () => writing,
       files: createReferenceReader(createHttpClient({ minIntervalMs: 100 })),
       log: console.log,
     });
@@ -254,7 +262,8 @@ async function runDiscover(args: string[]): Promise<void> {
         ? await attempt('paper-reader', 'sent', () => reader.send())
         : await attempt('paper-reader', 'read', () => reader.collect()),
     );
-  } else console.log('ANTHROPIC_API_KEY is not set, so no paper is read.');
+    await tellOwner(reader.notices);
+  } else console.log('No API key is set, so no paper is read.');
   console.log(formatReport(reports));
   const spent = spentInMonth([...state.batches, ...scouted.batches], new Date());
   console.log(
@@ -265,13 +274,14 @@ async function runDiscover(args: string[]): Promise<void> {
 
 async function runScout(args: string[]): Promise<void> {
   const { store } = readDataArgs(args);
-  const { ALERTS_TOKEN: token, ANTHROPIC_API_KEY, GITHUB_REPOSITORY: repository } = process.env;
-  if (!ANTHROPIC_API_KEY) {
-    console.log('ANTHROPIC_API_KEY is not set, so nothing is searched.');
+  const { ALERTS_TOKEN: token, GITHUB_REPOSITORY: repository } = process.env;
+  if (!holdsKey()) {
+    console.log('No API key is set, so nothing is searched.');
     return;
   }
   const state = await scoutState.read(store.root);
   const papers = await discoverState.read(store.root);
+  const writing = await readWritingCharges(store.root);
   const save = () => scoutState.write(store.root, state);
   const scout = new Scout({
     data: await store.readAll(),
@@ -280,6 +290,7 @@ async function runScout(args: string[]): Promise<void> {
     github: new GitHub(createHttpClient({ minIntervalMs: 1000 }), token),
     model: createJudge(),
     otherCharges: () => papers.batches,
+    writing: () => writing,
     log: console.log,
   });
   const report = await attempt('source-scout', 'proposed', async () => {
