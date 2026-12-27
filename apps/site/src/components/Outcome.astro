@@ -1,0 +1,23 @@
+---
+import type { Citation, Outcome } from '@whatssettled/core';
+import { numberSources } from '../lib/number-sources.ts';
+import Inline from './Inline.astro';
+import Refs from './Refs.astro';
+import Section from './Section.astro';
+import Sources from './Sources.astro';
+
+interface Props {
+  body: Outcome['body_json'];
+  citations: readonly Citation[];
+}
+const { body, citations } = Astro.props;
+const { used, refsOf } = numberSources(body, citations);
+---
+<Section title="The answer" id="outcome">
+  <div class="story">
+    <div>
+      {body.map((paragraph) => <p><Inline text={paragraph.text} />{' '}<Refs refs={refsOf(paragraph)} /></p>)}
+    </div>
+  </div>
+  <Sources sources={used} />
+</Section>

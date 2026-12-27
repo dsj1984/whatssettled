@@ -188,6 +188,21 @@ CREATE TABLE `match_decisions` (
 	CONSTRAINT "match_decisions_state" CHECK("match_decisions"."state" IN ('queued', 'same', 'variant', 'different', 'expired'))
 );
 
+CREATE TABLE `outcomes` (
+	`problem_id` text PRIMARY KEY NOT NULL,
+	`explanation_id` text NOT NULL,
+	`body_json` text NOT NULL,
+	`citations_json` text NOT NULL,
+	`based_on_json` text NOT NULL,
+	`state` text NOT NULL,
+	`model` text NOT NULL,
+	`prompt_version` text NOT NULL,
+	`created_at` text NOT NULL,
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action,
+	FOREIGN KEY (`explanation_id`) REFERENCES `explanations`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "outcomes_state" CHECK("outcomes"."state" IN ('ai_checked', 'out_of_date', 'withdrawn'))
+);
+
 CREATE TABLE `paper_problems` (
 	`paper_id` text NOT NULL,
 	`problem_id` text NOT NULL,

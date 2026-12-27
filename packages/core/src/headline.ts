@@ -14,7 +14,6 @@ import { type VerdictKind, verdictKindOf } from './verdict-kinds.ts';
 import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
-/** Raise this when a rule or its wording changes. It is stored with every headline. */
 /** Headline rules that mean no live claim covers the whole statement. See SPEC 3.3. */
 const OPEN_RULES: ReadonlySet<string> = new Set(['H11', 'H12', 'H13', 'H14', 'H15', 'H17']);
 
@@ -22,6 +21,27 @@ export function isOpenRule(rule: string): boolean {
   return OPEN_RULES.has(rule);
 }
 
+/**
+ * Headline rules that mean a list or a prize names the question as answered, or the theory as
+ * given up, and no source that we read differs.
+ */
+const ANSWERED_RULES: ReadonlySet<string> = new Set(['H16', 'E22', 'E23', 'E24', 'C9', 'I5']);
+
+/** Problems whose main statements all count as answered. Only these can have an `outcome`. */
+export function answeredProblems(
+  data: Pick<Dataset, 'statements' | 'statement_status'>,
+): ReadonlySet<string> {
+  const rules = new Map(data.statement_status.map((row) => [row.statement_id, row.headline_rule]));
+  const answered = new Set<string>();
+  const rest = new Set<string>();
+  for (const { id, problem_id, role, lifecycle } of data.statements) {
+    if (role !== 'main' || lifecycle !== 'active') continue;
+    (ANSWERED_RULES.has(rules.get(id) ?? '') ? answered : rest).add(problem_id);
+  }
+  return new Set([...answered].filter((id) => !rest.has(id)));
+}
+
+/** Raise this when a rule or its wording changes. It is stored with every headline. */
 export const HEADLINE_RULE_VERSION = 13;
 
 /** Everything the rules look at for one statement. */

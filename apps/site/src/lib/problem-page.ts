@@ -6,6 +6,7 @@ import {
   type Explanation,
   type ExplanationBody,
   NOT_MEDICAL_ADVICE,
+  type Outcome,
   type Problem,
   problemPath,
   type Question,
@@ -143,6 +144,8 @@ export interface ProblemPage {
     body: ExplanationBody;
     citations: readonly Citation[];
   } | null;
+  /** What the answer to a settled question is. */
+  outcome: { body: Outcome['body_json']; citations: readonly Citation[] } | null;
   statements: StatementDetail[];
   /** Found by a computer and checked by nobody. */
   papers: PaperLine[];
@@ -174,6 +177,13 @@ function currentExplanation(index: SiteIndex, problemId: string): Explanation | 
 
 export function explanationOf(index: SiteIndex, problemId: string): ExplanationBody | null {
   return currentExplanation(index, problemId)?.body_json ?? null;
+}
+
+/** Only while every source agrees that it is settled, and beside the text whose question it answers. */
+function currentOutcome(index: SiteIndex, problemId: string): Outcome | null {
+  const row = index.outcomeByProblem.get(problemId);
+  const fits = row?.explanation_id === currentExplanation(index, problemId)?.id;
+  return row && fits && index.answered.has(problemId) ? row : null;
 }
 
 function writtenQuestion(index: SiteIndex, problemId: string): Question | null {
@@ -456,6 +466,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   const tier = fields[0]?.tier ?? 'formal';
   const labelled = statements.length > 1;
   const explanation = currentExplanation(index, problem.id);
+  const outcome = currentOutcome(index, problem.id);
   const plain = new Map(
     explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
   );
@@ -510,10 +521,12 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       credits.add(actorName(index, a.actor_id));
     }
   }
-  for (const c of explanation?.citations_json ?? []) credits.add(c.title);
+  for (const c of [...(explanation?.citations_json ?? []), ...(outcome?.citations_json ?? [])]) {
+    credits.add(c.title);
+  }
 
   const papers = papersOf(index, problem.id);
-  const written = [explanation ?? writtenQuestion(index, problem.id)].flatMap(
+  const written = [explanation ?? writtenQuestion(index, problem.id), outcome].flatMap(
     (row) => row?.created_at ?? [],
   );
   const listed = buildListed(index, problem);
@@ -558,6 +571,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           citations: explanation.citations_json,
         }
       : null,
+    outcome: outcome ? { body: outcome.body_json, citations: outcome.citations_json } : null,
     statements: details,
     papers: papers.map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),

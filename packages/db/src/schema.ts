@@ -30,7 +30,7 @@ function oneOf(name: string, column: AnySQLiteColumn, values: readonly string[])
 
 const { source, run, problem, alias, statement, statementVersion, actor, claim } = core;
 const { claimActor, evidence: evidenceRow, relation, matchDecision } = core;
-const { explanation, question, computerCheck } = core;
+const { explanation, question, computerCheck, outcome } = core;
 
 export const sources = sqliteTable(
   'sources',
@@ -536,6 +536,26 @@ export const computer_checks = sqliteTable(
   ],
 );
 
+export const outcomes = sqliteTable(
+  'outcomes',
+  {
+    problem_id: text()
+      .primaryKey()
+      .references(() => problems.id),
+    explanation_id: text()
+      .notNull()
+      .references(() => explanations.id),
+    body_json: text({ mode: 'json' }).$type<core.Outcome['body_json']>().notNull(),
+    citations_json: text({ mode: 'json' }).$type<core.Citation[]>().notNull(),
+    based_on_json: text({ mode: 'json' }).$type<string[]>().notNull(),
+    state: words(outcome.shape.state.options).notNull(),
+    model: text().notNull(),
+    prompt_version: text().notNull(),
+    created_at: text().notNull(),
+  },
+  (t) => [oneOf('outcomes_state', t.state, outcome.shape.state.options)],
+);
+
 export const corrections = sqliteTable('corrections', {
   id: text().primaryKey(),
   subject_ref: text().notNull(),
@@ -618,6 +638,7 @@ export const tables = {
   explanations,
   questions,
   computer_checks,
+  outcomes,
   corrections,
   discrepancies,
   statement_status,

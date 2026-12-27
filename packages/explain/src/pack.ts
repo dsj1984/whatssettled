@@ -18,9 +18,14 @@ import type { CurrentVersions } from './versions.ts';
 export const MAX_PARTS = 8;
 const MAX_REFERENCES = 5;
 /** The first text is normally about the problem itself. The others add one point each. */
-const FIRST_TEXT_CHARS = 18_000;
-const OTHER_TEXT_CHARS = 7_000;
-const SOURCE_FILE_CHARS = 20_000;
+const EXPLANATION_ROOM: PackRoom = { firstText: 18_000, otherText: 7_000, sourceFile: 20_000 };
+
+/** The most characters that a pack takes from each kind of text. */
+export interface PackRoom {
+  readonly firstText: number;
+  readonly otherText: number;
+  readonly sourceFile: number;
+}
 
 /** Whether a problem is stated formally, or only in the words of a source. */
 export type Wording = 'formal' | 'words';
@@ -158,6 +163,7 @@ async function statementEntries(
   data: Pick<Dataset, 'sources' | 'source_records' | 'positions'>,
   versions: CurrentVersions,
   reader: ReferenceReader,
+  room: PackRoom,
 ): Promise<(PackEntry & { text: string })[]> {
   const records = new Map(data.source_records.map((row) => [row.id, row]));
   const sources = new Map(data.sources.map((row) => [row.id, row]));
@@ -183,7 +189,7 @@ async function statementEntries(
     const file = kind === 'formal' ? await reader.readSourceFile(url, group.commit) : null;
     const text = [
       group.parts.map((part) => textOf(part, refuted)).join('\n\n'),
-      ...(file ? [`The whole file:\n${shorten(file, SOURCE_FILE_CHARS)}`] : []),
+      ...(file ? [`The whole file:\n${shorten(file, room.sourceFile)}`] : []),
     ].join('\n\n');
     entries.push({
       id: numbered(kind, entries.length),
@@ -205,6 +211,7 @@ function numbered(name: string, before: number): string {
 async function referenceEntries(
   links: readonly string[],
   reader: ReferenceReader,
+  room: PackRoom,
 ): Promise<(PackEntry & { text: string })[]> {
   const entries: (PackEntry & { text: string })[] = [];
   for (const link of links) {
@@ -212,10 +219,7 @@ async function referenceEntries(
     const reference = await reader.read(link);
     // Two links can lead to one page, through redirects or different sections.
     if (!reference || entries.some((entry) => entry.url === reference.url)) continue;
-    const text = shorten(
-      reference.text,
-      entries.length === 0 ? FIRST_TEXT_CHARS : OTHER_TEXT_CHARS,
-    );
+    const text = shorten(reference.text, entries.length === 0 ? room.firstText : room.otherText);
     const before = entries.filter((entry) => entry.id.startsWith(reference.origin)).length;
     entries.push({
       id: numbered(reference.origin, before),
@@ -236,6 +240,7 @@ export async function buildPack(
   versions: CurrentVersions,
   extra: ExtraReading,
   reader: ReferenceReader,
+  room: PackRoom = EXPLANATION_ROOM,
 ): Promise<Pack> {
   const parts = partsOf(problem.id, data, versions);
   if (parts.length === 0) throw new Error(`${problem.id} has no statement to explain`);
@@ -249,8 +254,8 @@ export async function buildPack(
     ...linksOf(problem.title, parts, versions),
   ]);
   const entries = [
-    ...(await statementEntries(parts, data, versions, reader)),
-    ...(await referenceEntries([...links], reader)),
+    ...(await statementEntries(parts, data, versions, reader, room)),
+    ...(await referenceEntries([...links], reader, room)),
   ];
   return {
     problem,

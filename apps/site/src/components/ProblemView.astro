@@ -20,6 +20,7 @@ import Listed from './Listed.astro';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
 import NewPapers from './NewPapers.astro';
+import Outcome from './Outcome.astro';
 import Related from './Related.astro';
 import RichText from './RichText.astro';
 import Section from './Section.astro';
@@ -81,6 +82,7 @@ const filled = groups.filter(({ rows }) => rows.length > 0);
 const jumps = [
   { id: 'checks', text: 'Checks', on: isProof && page.glance },
   { id: 'differ', text: 'Disagreements', on: page.differ.length > 0 },
+  { id: 'outcome', text: 'The answer', on: page.outcome },
   { id: 'explained', text: 'In plain words', on: page.explanation },
   { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
   { id: 'expert', text: 'Every detail', on: isProof },
@@ -166,6 +168,7 @@ const ENOUGH_TO_JUMP = 4;
         {groups.filter(({ rows }) => rows.length === 0).map(({ empty }) => <p class="foot">{empty}</p>)}
       </Answer>
     )}
+    {page.outcome && <Outcome {...page.outcome} />}
     {
       page.unreachable.map((note) => (
         <p class="bar mt-4">{note}</p>

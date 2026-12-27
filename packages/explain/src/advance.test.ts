@@ -359,8 +359,8 @@ describe('the spending cap', () => {
     poor.batches.push({
       id: 'batch_old',
       submitted_at: '2026-12-24T00:00:00Z',
-      reserved_usd: 133,
-      settled: { input_tokens: 1, output_tokens: 1, at: '2026-12-24T00:00:00Z', usd: 133 },
+      reserved_usd: 346,
+      settled: { input_tokens: 1, output_tokens: 1, at: '2026-12-24T00:00:00Z', usd: 346 },
       round: 'more-texts',
     });
     const other = setup({ data: sampleData(2), state: poor, model, options });

@@ -108,6 +108,12 @@ export const TABLES = {
     kind: 'record',
     partition: 'single',
   },
+  outcomes: {
+    schema: records.outcome,
+    key: ['problem_id'],
+    kind: 'record',
+    partition: 'single',
+  },
   corrections: { schema: records.correction, key: ['id'], kind: 'record', partition: 'single' },
   discrepancies: {
     schema: records.discrepancy,

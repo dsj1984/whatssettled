@@ -1,4 +1,5 @@
 import {
+  answeredProblems,
   currentPositions,
   type Dataset,
   evaluateClaims,
@@ -90,6 +91,10 @@ export function indexDataset(data: Dataset, info: DataInfo) {
         .filter((q) => q.language === 'en' && q.state !== 'withdrawn')
         .map((q) => [q.problem_id, q]),
     ),
+    outcomeByProblem: new Map(
+      data.outcomes.filter((row) => row.state === 'ai_checked').map((row) => [row.problem_id, row]),
+    ),
+    answered: answeredProblems(data),
     computerCheckByProblem: new Map(
       data.computer_checks
         .filter((row) => row.state === 'ai_checked')
