@@ -28,10 +28,11 @@ import {
 import { buildFinding, evidenceNotice, type Finding, type Notice } from './finding.ts';
 import { buildListed, type Listed } from './listed.ts';
 import { type ListedAnswer, tellAnswer } from './listed-answer.ts';
+import { mainPart, opensWithOpen } from './main-part.ts';
 import { type PageDates, pageDates } from './page-dates.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
-import { headlineText } from './settled-answer.ts';
+import { answerOf, headlineText } from './settled-answer.ts';
 import {
   actorName,
   buildCell,
@@ -137,6 +138,10 @@ export interface ProblemPage {
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
+  /** The group with the main part comes first. */
+  openFirst: boolean;
+  /** The guess was wrong, which leaves room for the question of what is true instead. */
+  disproved: boolean;
   /** A variant or part that the first screen leaves out is open. */
   openElsewhere: boolean;
   /** The same, for one that somebody claims or a source lists as settled. */
@@ -483,8 +488,11 @@ function withAnswer(
 }
 
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
-  const statements = index.statementsByProblem.get(problem.id) ?? [];
-  const lead = leadStatements(index, problem.id);
+  const main = mainPart(index, problem);
+  const mainFirst = (parts: readonly Statement[]) =>
+    parts.toSorted((a, b) => Number(b === main) - Number(a === main));
+  const statements = mainFirst(index.statementsByProblem.get(problem.id) ?? []);
+  const lead = mainFirst(leadStatements(index, problem.id));
   const fields = (index.fieldsByProblem.get(problem.id) ?? []).map((f) =>
     must(index.fields, f.field_id),
   );
@@ -572,6 +580,8 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     ),
     claimed: column(false),
     open: column(true),
+    openFirst: opensWithOpen(index, problem),
+    disproved: main !== null && answerOf(index, main) === 'disproved',
     openElsewhere: statements.some(
       (s) => !lead.includes(s) && isOpen(headlineOf(index, s).headline_rule),
     ),

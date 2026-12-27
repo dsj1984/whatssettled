@@ -2135,7 +2135,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 One page, two depths. A layperson never has to open anything. An expert never has to leave.
 
 1. **Title and the question** in one line
-2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column
+2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The group with the part that the page is about comes first, and that part leads it (`lib/main-part.ts`, 2026-12-27, after an outside review of famous problems). No source says which part that is, and the first one can be a side result. It is the first part where a person ordered them (`curation/featured.yaml`), or else the only part with the name of the page. If neither helps, "Still open" comes first. The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
 5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label where a source names a use. Without one the last part is "Why people study it". Then **words used here**
