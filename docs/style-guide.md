@@ -77,17 +77,19 @@ Figtree Bold.
 Every page about something is built the same way, whatever its field.
 
 1. The band: area and field, any caution, the title, the question in one line, and the
-   `DateLine`: when its sources were last checked and when the page last changed.
+   `DateLine`: when its sources were last read and when the page last changed. It says "read",
+   not "checked", because nobody weighed the evidence that day.
 2. `Answer`: "Where it stands", on glass. A reader who stops here has the answer. When a
    source answers a question on an entry page, its answer comes first and who says so
    below it. `lib/listed-answer.ts` knows where each source keeps its answer: give a new
-   source a fact named "The answer", or a line there.
+   source a fact named "The answer", or a line there. The last line can be news: a date, one
+   or two sentences and a source ([how](runbooks/news.md)).
 3. Links to the sections, only on a page with four or more of them.
 4. One `Section` for each thing the page has. Its name and a short note are on the left
    and stay in view, and what it holds is on the right. On a phone the name is on top.
 5. `Related`: up to six other problems, each under the reason that it is there.
 6. "About this page", always last: how to cite it, where its facts are from, when each of
-   its sources was last checked, and how to report an error.
+   its sources was last read, and how to report an error.
 
 A note says something that the name of the section does not. Leave it out otherwise. When
 the whole site was last checked is in the footer and on Sources, and not on other pages.
@@ -165,7 +167,7 @@ These are in `apps/site/src/components/`.
 | `FieldsMenu` | The menu of every field in the header |
 | `Picks` | A row of links to choose from |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |
-| `DateLine` | When a page was last checked. On a problem page, the source that was checked longest ago counts. On a list, the last run of the site does |
+| `DateLine` | When the sources of a page were last read. On a problem page, the one read longest ago counts. On a list, the last run of the site does |
 | `WaitList` | Lines from the year a question was asked to the year it was answered |
 | `WaitBars` | How many waits lasted each number of years |
 | `MonthBars` | How many answers came in each month, in up to three parts |

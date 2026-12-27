@@ -556,6 +556,17 @@ export const outcomes = sqliteTable(
   (t) => [oneOf('outcomes_state', t.state, outcome.shape.state.options)],
 );
 
+export const news = sqliteTable('news', {
+  problem_id: text()
+    .primaryKey()
+    .references(() => problems.id),
+  dated: text().notNull(),
+  text: text().notNull(),
+  source_title: text().notNull(),
+  source_url: text().notNull(),
+  created_at: text().notNull(),
+});
+
 export const corrections = sqliteTable('corrections', {
   id: text().primaryKey(),
   subject_ref: text().notNull(),
@@ -639,6 +650,7 @@ export const tables = {
   questions,
   computer_checks,
   outcomes,
+  news,
   corrections,
   discrepancies,
   statement_status,

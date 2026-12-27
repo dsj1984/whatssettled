@@ -1,5 +1,7 @@
 ---
 import type { ListedAnswer } from '../lib/listed-answer.ts';
+import type { NewsLine } from '../lib/problem-page.ts';
+import { formatDate } from '../lib/text.ts';
 import StatusIcon from './StatusIcon.astro';
 
 interface Props {
@@ -9,8 +11,9 @@ interface Props {
   verdict?: { status: string; text: string };
   /** What the source answers, above who says so. */
   answer?: ListedAnswer | null;
+  news?: NewsLine | null;
 }
-const { id, verdict, answer } = Astro.props;
+const { id, verdict, answer, news } = Astro.props;
 /** A longer answer is set smaller. */
 const LONG = 140;
 ---
@@ -23,4 +26,10 @@ const LONG = 140;
   )}
   {verdict && <p class:list={['verdict', { after: answer }]}><StatusIcon slug={verdict.status} /><span>{verdict.text}</span></p>}
   <slot />
+  {news && (
+    <p class="news">
+      <time datetime={news.at}>{formatDate(news.at)}</time>
+      <span>{news.text} <a href={news.url}>{news.source}</a></span>
+    </p>
+  )}
 </div>

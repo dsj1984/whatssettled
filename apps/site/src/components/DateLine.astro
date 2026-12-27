@@ -12,6 +12,6 @@ const { checks, lastChanged } = Astro.props;
 const oldest = checks[0]?.at;
 ---
 <p class="dates">
-  {oldest && <span><a href="#checked">Checked</a> <time datetime={oldest}>{formatDate(oldest)}</time></span>}
+  {oldest && <span><a href="#checked">Sources read</a> <time datetime={oldest}>{formatDate(oldest)}</time></span>}
   {lastChanged && <span>Changed <time datetime={lastChanged}>{formatDate(lastChanged)}</time></span>}
 </p>

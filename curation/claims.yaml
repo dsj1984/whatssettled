@@ -46,6 +46,14 @@
     - { lean_name: WeierstrassCurve.Affine.NumberField.strongBSD, effect: partial }
 - claim: openai-math:387#paper:The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026
   same_as: openai-math:387#lean:NumberFieldBSD
+# The listed statement also takes in dimension one, where a segment is enough. The formal
+# proof has no date of its own, so the manuscript with the general result leads.
+- claim: openai-math:079#paper:Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026
+  title: OpenAI's proof of the Kakeya set conjecture in every dimension
+  about:
+    - { lean_name: Kakeya.kakeya_set_conjecture, effect: proves }
+- claim: openai-math:079#lean:LocalSmoothing
+  same_as: openai-math:079#paper:Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026
 - claim: openai-math:383#lean:ClassicalABC
   title: OpenAI's proof of the abc conjecture for integers
 - claim: openai-math:385#lean:Beal
