@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w3130272573",
+    "name": "Dietrich and List"
+  },
+  "list": "Dynamically rational judgment aggregation",
+  "url": "https://doi.org/10.1007/s00355-024-01516-3",
+  "topic": "Philosophy",
+  "decided": "2024",
+  "subfield": "1211",
+  "answers": {
+    "group-mind": {
+      "title": "Can a group always change its view on linked questions just as its members change theirs?",
+      "verdict": "settled",
+      "word": "no judgment aggregation rule with standard properties is dynamically rational",
+      "quote": "if the propositions on the agenda are non-trivially connected, no judgment aggregation rule with standard properties is dynamically rational with respect to any revision operator satisfying some basic conditions",
+      "details": {
+        "What the paper says": "No, not with any rule for forming the view of the group that has the usual properties. Rules that vote on premises only can, for one way of changing one’s mind.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Dietrich and List"
+      }
+    }
+  }
+}

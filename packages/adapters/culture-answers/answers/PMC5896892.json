@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "pmc5896892",
+    "name": "Colombo and others"
+  },
+  "list": "Statistical reporting inconsistencies in experimental philosophy",
+  "url": "https://doi.org/10.1371/journal.pone.0194360",
+  "topic": "History and philosophy of science",
+  "decided": "2018",
+  "subfield": "1207",
+  "answers": {
+    "xphi-errors": {
+      "title": "Do papers in experimental philosophy hold more slips in their statistics than those in psychology?",
+      "verdict": "settled",
+      "word": "rates of inconsistencies in x-phi are lower than in the psychological and behavioral sciences",
+      "quote": "We found that rates of inconsistencies in x-phi are lower than in the psychological and behavioral sciences.",
+      "details": {
+        "What the paper says": "No, somewhat fewer: about 6 in 100 reported results, against about 10 in psychology.",
+        "Rests on": "A count by computer over 173 articles",
+        "Authors": "Colombo and others"
+      }
+    }
+  }
+}

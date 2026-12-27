@@ -1,0 +1,17 @@
+{
+  "doi": "10.1111/jocd.70431",
+  "published": "2025-08-28",
+  "title": "Evaluation of Facial Artery Course Variations, Diameters, and Depth Using Doppler Ultrasonography: A Systematic Review and Meta‐Analysis",
+  "authors": "Pourani et al. (2025)",
+  "results": {
+    "facial-artery": {
+      "title": "Does the main artery of the face usually end beside the nose, near the eye?",
+      "topic": "Blood vessels",
+      "subfield": "2702",
+      "result": "confirmed",
+      "word": "was 71.8%",
+      "finding": "Therefore, the total prevalence of angular, lateral nasal, and superior labial artery as the final branch of the FA [facial artery] in our study was 71.8%, 27.9%, and 5.7%, respectively.",
+      "studies": 10
+    }
+  }
+}

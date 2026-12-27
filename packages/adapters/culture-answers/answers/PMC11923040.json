@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "pmc11923040",
+    "name": "Duijf"
+  },
+  "list": "A Logical Study of Moral Responsibility",
+  "url": "https://doi.org/10.1007/s10670-023-00730-2",
+  "topic": "Ethics",
+  "decided": "2023",
+  "subfield": "own:ethics",
+  "answers": {
+    "seven-criteria": {
+      "title": "Do seven common tests for moral responsibility come down to the same thing?",
+      "verdict": "settled",
+      "word": "all seven criteria are logically distinct",
+      "quote": "Although all seven criteria are logically distinct, I also identify circumstances where the seven criteria locally reduce to only three.",
+      "details": {
+        "What the paper says": "No. No two of them always agree, though in some situations only three are left.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Duijf"
+      }
+    }
+  }
+}

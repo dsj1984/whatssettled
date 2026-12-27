@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w7213926697",
+    "name": "Asheim and Cato"
+  },
+  "list": "The dilemma between repugnancy and sadism extends beyond critical-level utilitarianism",
+  "url": "https://doi.org/10.1017/s0266267126100807",
+  "topic": "Ethics",
+  "decided": "2026",
+  "subfield": "own:ethics",
+  "answers": {
+    "anonymity": {
+      "title": "Do the paradoxes of population ethics go away if some people may count for more than others?",
+      "verdict": "settled",
+      "word": "this dilemma persists even without imposing the axiom of Anonymity",
+      "quote": "Our analysis reveals that this dilemma persists even without imposing the axiom of Anonymity.",
+      "details": {
+        "What the paper says": "No. The choice between the repugnant and the very sadistic conclusion stays, even if it matters when or where people live.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Asheim and Cato"
+      }
+    }
+  }
+}

@@ -610,6 +610,22 @@ A fourth outside review found that lists of species make up most of ecology, and
 
 **Not used:** the results of trials at [ClinicalTrials.gov](https://clinicaltrials.gov/robots.txt), which an outside reviewer proposed the same day. Its `robots.txt` still keeps programs out of `/api/`. And a p-value below 0.05 for the main outcome says neither in which direction the result points nor whether the treatment helps, so a page about it would settle nothing.
 
+### Life and health, from the review of 2026-12-27
+
+An outside reviewer proposed the FDA's food recalls and nine papers under CC BY. Each paper is one study, and one study does not settle a question here. So for each we looked for a review that pools the studies on the same question.
+
+**Added, all CC BY and copied once:** a [review on where the artery of the face ends](https://doi.org/10.1111/jocd.70431) in `body-reviews`, and in `health-reviews` one on [breastfeeding and high blood pressure](https://doi.org/10.1001/jamanetworkopen.2019.13401) and one on [electroconvulsive therapy and memory](https://doi.org/10.1192/bjp.2025.2). The last two do not grade their certainty, so they give "some evidence".
+
+**Not used:**
+
+- **[FDA food recalls](https://open.fda.gov/apis/food/enforcement/)** (CC0). Of 8,014 recalls, 7,550 are closed. Closed means that the firm has finished the recall, and not that somebody found out something. The reason is what was known on the first day: 35% of the closed recalls say "may", "possible" or the like, and about 44% are about a label, such as an allergen that it left out. Closed investigations of vehicles, in `recall-investigations`, differ, because there an office looked for a defect and found one. Grouping by cause would give a list of recalls and no question with an answer.
+- **[Iodine for tomatoes](https://doi.org/10.1038/s41598-022-18301-w)**, **[a protein with two knots](https://doi.org/10.7554/elife.108823)**, **[fatty acids in mouse embryos](https://doi.org/10.3389/fcell.2025.1683028)** and **[microbes in bokashi compost](https://doi.org/10.1093/femsmc/xtag018)**, a pilot in six households. One study each, and no review under CC BY found.
+- **[Arteries of the lip](https://doi.org/10.1016/j.jpra.2026.02.028)**, 30 halves of faces. A [review](https://doi.org/10.1007/s00266-026-06037-1) pools four studies, and no position of the artery is clearly the usual one.
+- **[Software for reading age from DNA](https://doi.org/10.1093/bioinformatics/btag582)**. Which tool is best is a question for the laboratory. Whether marks on DNA show a person's age has a page.
+- **[Electric shocks and memory in mice](https://doi.org/10.1002/hipo.70142)**. One study. The review on patients took its place.
+- **[Breastfeeding and diabetes in China](https://doi.org/10.1136/bmjopen-2025-109377)**. This study of 280,000 women found no link. The review above pools four studies and found one. The review is older and does not count this study, so a page with its verdict alone would mislead.
+- **[Training for cashiers](https://doi.org/10.1007/s00420-025-02132-z)**, one trial that 60 people finished. Whether ergonomic changes at work reduce pain has a page.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.
@@ -699,7 +715,7 @@ On that day 47 of 91 subjects in mathematics and computing were well covered. Mo
 
 **Not covered, and why:**
 
-- **Mathematics of biology** (class 92) has open questions and almost no settled ones. Its named theorems stand under other classes, and what is settled about living things is in the life sciences.
+- **Mathematics of biology** (class 92) had open questions and almost no settled ones, because its named theorems stand under other classes. Nine settled ones came a day later, see [the review of 2026-12-27](#mathematics-and-computing-from-the-review-of-2026-12-27).
 - **Cryptography** had no open questions, because its sources list broken and unbroken schemes, and "no attack is known" is not an open question. Six came later that day from the [Olympiad in Cryptography](https://arxiv.org/abs/2310.05641), whose papers of 2021 to 2023 are under CC BY and say which of its problems stay unsolved. Those that were solved in part are left out. Its older papers do not allow copies.
 
 ### Computing sources from the list of 2026-12-26
@@ -724,6 +740,26 @@ A second reviewer sent 23 sources that day. Six are on computing and proofs. The
 - **SV-COMP** stays out, as in three reviews before. The authors of a task state the right answer before the contest, so its results measure the programs.
 - **ARC-AGI-2** is a set of puzzles with known answers. Nothing about them is unknown. How well AI solves them belongs to the scores of AI models, and each score is one maker's or one outside run.
 - **MLPerf** lists how fast the products of vendors train and run models. The vendors send in the numbers, and each round replaces the last.
+
+### Mathematics and computing, from the review of 2026-12-27
+
+A reviewer named 18 papers and two collections for these subjects. We read every paper, and looked up each in Crossref for corrections and retractions.
+
+**Added:**
+
+| Source | Adapter | Terms | What we take |
+| --- | --- | --- | --- |
+| 7 papers | `settled-debates` | CC BY | Nine questions of mathematical biology, such as whether designing RNA is NP-hard. A later paper by other authors says how each was settled, and the page shows its sentence |
+| [Mathematical Components](https://github.com/math-comp/math-comp) and its [odd order proof](https://github.com/math-comp/odd-order) | `math-comp` | CeCILL-B, names and links only | 26 named theorems proved in Rocq. 22 have a page already and get one more proof. Four of those had no computer-checked proof on record: Burnside's theorem, Feit–Thompson, Frobenius reciprocity and Hilbert's theorem 90 |
+
+**Not used:**
+
+- **The rest of Mathematical Components.** The three files that the review names hold 518 lemmas and no named theorem. They are basic rules of rings and lattices, such as "x · (−y) = −(x · y)", and we list Mathlib, which covers the same ground, by topic. The library has about 15,400 lemmas in all.
+- **[Lichess puzzles](https://database.lichess.org/#puzzles)** (CC0). A program finds the answer first, and the puzzle is made from it. Nobody asks whether White has a mate in one in a given position, so 915,293 such pages would settle nothing. This is the reason that SV-COMP is out.
+- **Five papers on models of biology** (PMC12011307, PMC12739142, PMC13408888, PMC10814816, PMC11245555). Each builds a model and works out when it is stable. The question and the answer come from the same paper, and hold for that model only.
+- **[A sharp Trudinger type inequality](https://doi.org/10.1186/s13660-017-1522-9)** (PMC5630660). Retracted by the journal in 2019.
+- **Five other papers on mathematics** (PMC12397156, PMC12953273, PMC11543730, PMC8985966, PMC6294183). Three prove a result that no other source reports, the one on K-theory gives a bound and not the size, and the one on differential equations presents a method.
+- **Seven papers on computing** (PMC13898700, PMC12888700, PMC13120500, PMC13475784, PMC13581499, PMC11649951, PMC11996211). Three present or model a method of the authors or rank programs on one set of plants. The others are one experiment each: six genes in three antibody models, 200 people and screenshots, 100 patients and a walking robot, 20 questions to ChatGPT. One finding does not settle a question.
 
 ### Planning, software and forecasts, from the fourth review of 2026-12-26
 
@@ -1394,10 +1430,16 @@ Checked 2026-12-26. The review found crime and policing to be 81% of law and pol
 
 | Source | Adapter | Terms | What it gives | Trap |
 | --- | --- | --- | --- | --- |
-| 320 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 350 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
+| 334 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 364 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
 | 151 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 171 open questions | Many papers call a question open and then answer it. Those were left out |
 
-**Second round, 2026-12-26.** 96 papers and 20 reviews were added for subjects of mind and society that lacked open questions or settled answers. Each open question was read in its paper first. Two subjects stay short: tutoring and cultural studies have too few reviews under CC BY that answer a question a stranger would ask, and no weak ones were added to reach a number.
+**Second round, 2026-12-26.** 96 papers and 20 reviews were added for subjects of mind and society that lacked open questions or settled answers. Each open question was read in its paper first.
+
+**Third round, 2026-12-27, from an outside review.** A wider search, by the words "tutoring" and "culture" in titles of every subject, found 6 reviews on tutoring and 8 on how people differ between cultures. The last are filed under cultural studies, because culture is what they ask about. The review also suggested the sources below, which are not used:
+
+- **Fourteen single papers** on tutoring ([1](https://doi.org/10.3389/frai.2026.1936771), [2](https://doi.org/10.3389/fpsyg.2025.1710453), [3](https://doi.org/10.3389/fpsyg.2020.01610), [4](https://doi.org/10.3389/fpsyg.2026.1745043), [5](https://doi.org/10.3389/fpsyg.2022.833327)), culture ([1](https://doi.org/10.1371/journal.pone.0362889), [2](https://doi.org/10.1371/journal.pone.0358135), [3](https://doi.org/10.1371/journal.pone.0341433), [4](https://doi.org/10.1371/journal.pone.0282776), [5](https://doi.org/10.1371/journal.pone.0247973)), [health records in one Ethiopian town](https://doi.org/10.1371/journal.pone.0357022), [software for ambulance crews](https://doi.org/10.5811/westjem.61934), [unions in the pandemic](https://doi.org/10.1136/bmjph-2024-001756) and [open access in one journal](https://doi.org/10.1007/s00330-019-06389-0). All are CC BY, but each reports one study, one place or one model, and that does not settle a question. The last asks what a review here already answers.
+- **[Union elections of the US National Labor Relations Board](https://www.nlrb.gov/reports/graphs-data/recent-election-results),** 35,762 records in the public domain. Each decides about one workplace. In four pages of 100 records, half had 22 voters or fewer, a quarter had fewer than 10, and none had 1,000. Without the name of the employer a page says nothing, as with planning appeals.
+- **Two reviews of tutoring** ([1](https://doi.org/10.1080/19345747.2026.2736856), [2](https://doi.org/10.1177/0741932519855079)), because only a preprint or a data file is under CC BY.
 
 **How `society-reviews` was made.** Claude read the summaries of about 500 reviews and chose the questions a stranger might ask. The question is in our words, and the page shows the sentence that answers it.
 
@@ -1466,10 +1508,27 @@ Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of
 
 **Looked at and not used:**
 
-- **Settled questions of philosophy and ethics.** No open source records any. Philosophers do not close questions by a paper, and experiments on moral judgment show what people think, not what is right. Both subjects stay short of the rule.
+- **Settled questions of philosophy and ethics.** Not used at first. See the next section for what a proof can settle.
 - **The "Most Wanted" list of lost films of the British Film Institute.** Its page is gone.
 - **The ship histories of the US Navy.** They could not be reached.
 - **The year each script entered Unicode.** When a standard added a script is a fact about the standard. Nobody ever had to settle it, and it says nothing about how old the script is or whether it can be read.
+
+### Ethics and philosophy: what a proof settles
+
+Checked 2026-12-27, from a list of papers that another reviewer gave. The reviewer offered 15 studies for the two subjects. Most ask people what they think.
+
+**The rule.** An experiment on moral judgment, or a survey of what people mean by free will, tells us about people. It does not answer a question of ethics or philosophy, so it is not filed under either. A proof is different. "Can a theory of this kind avoid both conclusions?" has an answer that follows from the conditions, and nobody needs to share a moral view to check it. So `culture-answers` has 16 questions from 15 papers under CC BY that a proof settles: 7 in ethics and 9 in philosophy. A test keeps answers of other kinds out. Each page says that it rests on a proof, and that the paper does not say which condition to give up.
+
+**Open questions of ethics.** The site had more than the four it counted. Eight open questions of philosophy ask what to do or whom to help, such as "May you cause one death to save five people?". A rule in `parts-by-title.ts` files them under ethics too.
+
+**Also added from the list:** a Roman road near Trieste (argued), slips in the statistics of experimental philosophy (a count over 173 papers), the ape bones of Piltdown Man (argued), and more evidence for a page that we had, on who wrote the plays of Molière. The page on who forged Piltdown Man already rests on the study that the list named.
+
+**Looked at and not used:**
+
+- **Ten experiments on moral judgment** (PMC10295682, PMC12561232, PMC11939223, PMC12024003, PMC11200531, PMC12219380, PMC12000318, PMC9925786, PMC11252160, PMC10079665). They describe how money, stress, sadness, status or a chatbot sway what people call right. They are single studies, most with one or a few hundred people, and do not touch the moral question.
+- **Three studies of what people believe about free will and moral dilemmas** (PMC12423183, PMC10457219, PMC9336125). The same reason. The first is about how to measure, and says that a verdict would be premature.
+- **How experimental philosophers report their statistics** (PMC8550012). A description of 134 papers with advice, not a question that was open.
+- **What viewers think of women in Bollywood films** (PMC12935684). One survey of 300 young people who were not drawn at random.
 
 ### Wars, World Bank projects and UK competition cases
 

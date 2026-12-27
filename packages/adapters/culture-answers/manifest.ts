@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'culture-answers',
-  name: 'Research papers on history, museums and conservation',
+  name: 'Research papers on history, culture and philosophy',
   homeUrl: 'https://doi.org',
   role: 'reference',
   kind: 'file',

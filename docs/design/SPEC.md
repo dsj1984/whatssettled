@@ -160,14 +160,14 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `anonymous-masters` | Wikipedia's list of anonymous masters, one page | Once a week | Pages for artists whose names are not known, positions | Root |
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
 | `humanities-questions` | The open questions of 133 papers, in this repository | Copied once | Pages for open questions of philosophy, religion, literature, music, art, museums, dates, accounting, development and geography, positions | Root |
-| `culture-answers` | What 72 papers found, in this repository | Copied once | Pages for Roman roads, wrecks, scripts, manuscripts, films, historical events, museums and conservation, positions | Root |
+| `culture-answers` | What 91 papers found or proved, in this repository | Copied once | Pages for Roman roads, wrecks, scripts, manuscripts, films, historical events, museums, conservation, ethics and philosophy, positions | Root |
 | `society-questions` | The open questions of 151 papers, in this repository | Copied once | Pages for open questions on learning, work, families, business, media, politics, migration and cities, positions | Root |
 | `chemistry-questions` | Open questions from 258 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
-| `society-reviews` | The conclusions of 320 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
+| `society-reviews` | The conclusions of 334 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
@@ -184,7 +184,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
 | `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
 | `life-reviews` | The conclusions of 139 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
-| `body-reviews` | The conclusions of 24 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
+| `body-reviews` | The conclusions of 25 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
 | `esa-delistings` | The US Fish and Wildlife Service's list of species taken off the endangered list | Once a month | Pages for species that recovered or died out, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
 | `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
@@ -246,7 +246,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `earth-answers` | 101 answers of the US Geological Survey, NOAA and the World Meteorological Organization, in this repository | Copied once | Pages for common beliefs about earthquakes, volcanoes, the ocean and storms, and for weather records, positions | Root |
 | `earth-reviews` | The conclusions of 160 papers, in this repository | Copied once | Pages for water, oceans, weather, natural hazards, maps and fossils, positions | Root |
 | `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
-| `settled-debates` | Sentences of 56 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology and planets, positions | Root |
+| `settled-debates` | Sentences of 63 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology, planets and the mathematics of biology, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `looted-art`, `spoliation-panel` | Claims for looted and disputed objects from Wikipedia, and 21 reports of a UK panel, in this repository | Copied once | Pages for works that went back, or did not, positions | Root |
 | `uk-wrecks` | 542 records of the UK Hydrographic Office, through EMODnet, in this repository | Copied once | Pages for ships whose wreck was seen, positions | Root |
@@ -267,6 +267,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `termination-competition` | The results of 2025, from Zenodo, in this repository | Copied once | Pages for collections of rewriting systems, with the answer for each system listed on them, positions | Root |
 | `network-verification` | The results of VNN-COMP 2026, counted in this repository | Copied once | Pages for sets of checks on neural networks, positions | Root |
 | `hol-light` | Six named theorems on Fourier series, in this repository | Copied once | Pages for theorems, positions | Root |
+| `math-comp` | 26 named theorems of a Rocq library, in this repository | Copied once | Four pages for theorems, positions | Root |
 | `scheduling-theory` | The tables of Osnabrück University, in this repository | Copied once | Pages for which schedules a computer can always plan quickly, positions | Root |
 | `rust-verification` | One page of the Verify Rust Standard Library effort | Once a week | Pages for parts of Rust's library, proved safe or not, positions | Root |
 | `verified-programs` | 78 entries of the Archive of Formal Proofs and one page of seL4, in this repository | Copied once | Pages for programs proved correct, positions | Root |

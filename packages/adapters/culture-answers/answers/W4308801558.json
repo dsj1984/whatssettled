@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w4308801558",
+    "name": "Bossert and others"
+  },
+  "list": "Revisiting variable-value population principles",
+  "url": "https://doi.org/10.1017/s0266267122000268",
+  "topic": "Ethics",
+  "decided": "2022",
+  "subfield": "own:ethics",
+  "answers": {
+    "repugnant-sadistic": {
+      "title": "If each added life counts for less than the last, can ethics avoid both the repugnant and the sadistic conclusion?",
+      "verdict": "settled",
+      "word": "avoidance of the repugnant conclusion implies the sadistic conclusion",
+      "quote": "We show that if a mild limit property is imposed, avoidance of the repugnant conclusion implies the sadistic conclusion.",
+      "details": {
+        "What the paper says": "No. The repugnant conclusion prefers a huge population with lives barely worth living. The sadistic one would rather add a few bad lives than many that are barely good. A theory of this kind that avoids the first runs into the second.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Bossert and others"
+      }
+    }
+  }
+}

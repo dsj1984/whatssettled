@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/1472-6920-14-115",
+  "published": "2014-06-09",
+  "title": "Medical students as peer tutors: a systematic review",
+  "authors": "Burgess et al. (2014)",
+  "results": {
+    "own-exams": {
+      "title": "Do medical students who tutor others do better in their own exams?",
+      "topic": "Peer tutoring",
+      "subfield": "own:tutoring",
+      "result": "stated_open",
+      "word": "no substantial evidence to conclude",
+      "finding": "[T]here were mixed results regarding the accuracy of peer assessment and feedback, and no substantial evidence to conclude that participation as a peer tutor improves one's own examination performance"
+    }
+  }
+}

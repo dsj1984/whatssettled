@@ -57,9 +57,22 @@ it('takes the words of each verdict from the sentence beside it', () => {
     expect(String(fields.quote), native_id).toContain(String(fields.word));
 });
 
+it('settles ethics and philosophy by proof only, never by a survey or an experiment', () => {
+  const proved = records.filter(({ fields }) =>
+    ['1211', 'own:ethics'].includes(String(fields.subfield)),
+  );
+  for (const { native_id, fields } of proved)
+    expect(fields, native_id).toMatchObject({
+      verdict: 'settled',
+      details: { 'Rests on': expect.stringMatching(/^A proof/) },
+    });
+});
+
 it.each([
   ['1205', 'classics'],
+  ['1211', 'philosophy'],
   ['own:doubtful-finds', 'doubtful finds'],
+  ['own:ethics', 'ethics'],
   ['own:film', 'film'],
   ['own:heritage', 'conservation'],
   ['own:historical-events', 'historical events'],

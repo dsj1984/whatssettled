@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "pmc13241421",
+    "name": "Koutsoukou-Argyraki and Wapniarski"
+  },
+  "list": "A Formalisation of Aristotle’s Assertoric Syllogistic in Isabelle/HOL",
+  "url": "https://doi.org/10.1007/s11245-025-10184-6",
+  "topic": "Philosophy",
+  "decided": "2025",
+  "subfield": "1211",
+  "answers": {
+    "syllogisms": {
+      "title": "Do all 24 classic forms of the syllogism hold when a computer checks them?",
+      "verdict": "settled",
+      "word": "a complete formalisation of all 24 classically recognized valid syllogistic Moods",
+      "quote": "With the subalternation principles and the Fourth Figure added, we obtain a complete formalisation of all 24 classically recognized valid syllogistic Moods.",
+      "details": {
+        "What the paper says": "Yes. Some need the assumption that the things they speak of exist.",
+        "Rests on": "A proof checked by computer",
+        "Authors": "Koutsoukou-Argyraki and Wapniarski"
+      }
+    }
+  }
+}

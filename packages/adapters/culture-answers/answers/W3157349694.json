@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w3157349694",
+    "name": "Arrhenius and Stefánsson"
+  },
+  "list": "Population ethics under risk",
+  "url": "https://doi.org/10.1007/s00355-023-01452-8",
+  "topic": "Ethics",
+  "decided": "2023",
+  "subfield": "own:ethics",
+  "answers": {
+    "under-risk": {
+      "title": "Do the paradoxes of population ethics go away when we do not know who will live?",
+      "verdict": "settled",
+      "word": "extend any impossibility theorem in population axiology to impossibility theorems for non-trivial population prospects",
+      "quote": "we show how the axiom of State-Wise Dominance allow us to extend any impossibility theorem in population axiology to impossibility theorems for non-trivial population prospects",
+      "details": {
+        "What the paper says": "No. Each known paradox comes back for choices whose outcome is uncertain, such as those on climate.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Arrhenius and Stefánsson"
+      }
+    }
+  }
+}

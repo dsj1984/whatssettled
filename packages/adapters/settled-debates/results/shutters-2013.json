@@ -1,0 +1,24 @@
+{
+  "doi": "10.1186/1748-7188-8-11",
+  "published": "2013-04-01",
+  "title": "Incompatible quartets, triplets, and characters",
+  "authors": "Shutters et al. (2013)",
+  "results": {
+    "three-states": {
+      "title": "Do traits with three forms fit one family tree whenever every three of the traits do?",
+      "topic": "Family trees of species",
+      "subfield": "msc:92",
+      "result": "proved",
+      "word": "recently established that f(3)=3",
+      "finding": "For the case of r=3, Lam, Gusfield, and Sridhar [9] recently established that f(3)=3. [A set of traits with r forms fits one tree exactly when every f(r) of them do.]"
+    },
+    "r-states": {
+      "title": "Do traits with r forms fit one family tree whenever every r of the traits do?",
+      "topic": "Family trees of species",
+      "subfield": "msc:92",
+      "result": "disproved",
+      "word": "recently disproved this possibility",
+      "finding": "While the previous results could lead one to conjecture that f(r)=r for all r, Habib and To [18] recently disproved this possibility by exhibiting a set C of five 4-state characters such that C is incompatible, but every proper subset of the characters in C are compatible, showing that f(4)≥5."
+    }
+  }
+}

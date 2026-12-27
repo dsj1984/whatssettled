@@ -1,0 +1,16 @@
+{
+  "doi": "10.12973/ejmste/79805",
+  "published": "2017-11-06",
+  "title": "Peer Tutoring and Academic Achievement in Mathematics: A Meta-Analysis",
+  "authors": "Alegre et al. (2017)",
+  "results": {
+    "math": {
+      "title": "Do students get better at math when they tutor each other?",
+      "topic": "Peer tutoring",
+      "subfield": "own:tutoring",
+      "result": "confirmed",
+      "word": "positive effects on the academic performance",
+      "finding": "A meta-analysis of findings from 50 independent studies of peer tutoring programs in Mathematics at multiple educational stages showed that 88% of these programs have positive effects on the academic performance of the participants (Hedge’s g = 0.333)"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "pmc8550276",
+    "name": "Rich and others"
+  },
+  "list": "Naturalism, tractability and the adaptive toolbox",
+  "url": "https://doi.org/10.1007/s11229-019-02431-2",
+  "topic": "Philosophy",
+  "decided": "2019",
+  "subfield": "1211",
+  "answers": {
+    "toolbox": {
+      "title": "Is it easy to compute which rules of thumb fit the world we live in?",
+      "verdict": "settled",
+      "word": "evolving even an adequate adaptive toolbox is an intractable problem",
+      "quote": "Quite the opposite, in fact: evolving even an adequate adaptive toolbox is an intractable problem.",
+      "details": {
+        "What the paper says": "No. To use a rule of thumb is easy, but to find a good set takes more steps than any mind or evolution could take in the worst case.",
+        "Rests on": "A proof that the task is NP-hard. It rests on the common belief that such tasks have no fast method",
+        "Authors": "Rich and others"
+      }
+    }
+  }
+}

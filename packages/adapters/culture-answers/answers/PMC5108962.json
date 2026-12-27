@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "pmc5108962",
+    "name": "De Groote and others"
+  },
+  "list": "New genetic and morphological evidence suggests a single hoaxer created ‘Piltdown man’",
+  "url": "https://doi.org/10.1098/rsos.160328",
+  "topic": "Doubtful finds",
+  "decided": "2016",
+  "subfield": "own:doubtful-finds",
+  "answers": {
+    "one-orangutan": {
+      "title": "Did the ape bones of Piltdown Man come from a single orangutan?",
+      "verdict": "argued",
+      "word": "highly likely that a single orang-utan specimen",
+      "quote": "it is highly likely that a single orang-utan specimen and at least two human specimens were used to create the fake fossils",
+      "details": {
+        "What the paper says": "Very likely. Its DNA and the shape of the teeth fit one animal, used for both finds.",
+        "Authors": "De Groote and others"
+      }
+    }
+  }
+}
