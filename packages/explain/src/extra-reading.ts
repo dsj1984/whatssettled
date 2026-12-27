@@ -57,7 +57,13 @@ export class ExtraReading {
   /** Names that fit no problem, or more than one. */
   readonly unmatched: readonly string[];
 
-  constructor(file: ExtraReadingFile, data: NamedData) {
+  constructor(
+    file: ExtraReadingFile,
+    data: NamedData,
+    /** Links found by a rule. What was chosen by hand goes first. */
+    found: readonly { readonly problem_id: string; readonly links: readonly string[] }[] = [],
+  ) {
+    for (const { problem_id, links } of found) this.#byProblem.set(problem_id, links);
     const names = new ProblemNames(data);
     const unmatched: string[] = [];
     for (const { problem, read } of file) {

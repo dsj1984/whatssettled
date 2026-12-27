@@ -1,8 +1,10 @@
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { ExtraReading, type ExtraReadingFile } from '../extra-reading.ts';
 import { createAnthropicModel } from '../model.ts';
-import { type Charge, leftInRound, leftOnExtraKey } from '../money.ts';
+import { type Charge, leftForRecent, leftOnExtraKey } from '../money.ts';
+import { recentProblems } from '../recent.ts';
 import type { ReferenceReader } from '../references.ts';
+import { CurrentVersions } from '../versions.ts';
 import { type OutcomeState, outcomeState } from './state.ts';
 import { OutcomeWriter } from './writer.ts';
 
@@ -25,7 +27,7 @@ function describeStatus(written: number, state: OutcomeState, others: readonly C
   const spent = state.batches.reduce((sum, batch) => sum + (batch.settled?.usd ?? 0), 0);
   return [
     `Answers on pages: ${written}. In progress: ${state.items.length}`,
-    `Spent: $${spent.toFixed(3)}. Left of its money: $${leftInRound(state.batches, 'outcomes').toFixed(3)}`,
+    `Spent: $${spent.toFixed(3)}. Left for recent problems: $${leftForRecent([...state.batches, ...others], new Date()).toFixed(3)} this month`,
     `Left on the extra key: $${leftOnExtraKey([...state.batches, ...others]).toFixed(3)}`,
     `Given up on: ${state.dropped.length}`,
     ...state.dropped.map((each) => `  ${each.problem_id}: ${each.reasons.join(' | ')}`),
@@ -59,7 +61,7 @@ export async function outcomesCommand(
   const writer = new OutcomeWriter({
     data,
     state,
-    extra: new ExtraReading(reading, data),
+    extra: new ExtraReading(reading, data, recentProblems(data, new CurrentVersions(data))),
     reader,
     otherCharges,
     model: createAnthropicModel(),

@@ -39,6 +39,11 @@ export const MONTHLY_CAP_USD = 10;
  * for a trial that looks for published answers to 100 open questions. On 2026-12-27 the owner
  * added $350 to that key and left the use of what was on it to our judgment. `more-texts` got
  * $250 of it, and `outcomes` $65, for texts that say what the answer to a settled question is.
+ *
+ * That work ended the same day with $256 left. Then the owner approved a run that goes on by
+ * itself: `recent` explains notable new problems and newly settled ones, and says what the
+ * answers are. It has what was left, at most `RECENT_MONTHLY_USD` of it in a calendar month,
+ * and the finished rounds were cut to what they had used.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -49,9 +54,10 @@ const ROUNDS_USD = {
   'field-texts': 23,
   mathoverflow: 43.5,
   checkable: 13.5,
-  'more-texts': 346,
-  answers: 10,
-  outcomes: 65,
+  'more-texts': 200,
+  answers: 1,
+  outcomes: 37,
+  recent: 255,
 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
@@ -67,7 +73,22 @@ const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set([
   'more-texts',
   'answers',
   'outcomes',
+  'recent',
 ] as const);
+
+/** The most that `recent` may cost in a calendar month (UTC), on all kinds of work together. */
+const RECENT_MONTHLY_USD = 20;
+
+/** What `recent` may still cost this month. `charges` must hold those of every kind of work. */
+export function leftForRecent(charges: readonly Charge[], now: Date): number {
+  const ofRound = charges.filter((charge) => charge.round === 'recent');
+  const ofMonth = ofRound.filter((charge) => charge.submitted_at.startsWith(monthOf(now)));
+  return Math.min(leftInRound(ofRound, 'recent'), RECENT_MONTHLY_USD - totalOf(ofMonth));
+}
+
+function totalOf(charges: readonly Charge[]): number {
+  return charges.reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);
+}
 
 /** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
 export function keyOf(round: Round | undefined): Key {

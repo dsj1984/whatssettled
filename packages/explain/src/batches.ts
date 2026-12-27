@@ -4,6 +4,7 @@ import {
   type Charge,
   type Key,
   keyOf,
+  leftForRecent,
   leftInRound,
   leftOnExtraKey,
   leftUnderCeiling,
@@ -119,6 +120,11 @@ export class Batches<R = ModelRequest> {
       }
     } else if (usd > leftUnderCeiling(everything, this.#now)) {
       this.#log('The ceiling over all spending is reached. The rest waits.');
+      return false;
+    }
+    if (round === 'recent') {
+      if (usd <= leftForRecent(everything, this.#now)) return true;
+      this.#log("This month's money for recent problems does not cover more. The rest waits.");
       return false;
     }
     if (round) {

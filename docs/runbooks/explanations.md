@@ -50,8 +50,23 @@ anything.
   on the workspace in the Anthropic console. The 100 well-known problems of
   2026-12-24 have $15 of their own, once: `texts` in `ROUNDS_USD`. Those of other fields
   have $23, once, as `field-texts`. When that is spent, the rest get no text, because
-  the monthly money does not pay for them. The long list has $346, once, as
+  the monthly money does not pay for them. The long list had $200, once, as
   `more-texts`, on the key of its own that `docs/environments.md` describes.
+
+## New problems, every two weeks
+
+The workflow "Explain new problems" in the data repository runs on the 1st and the 15th. It
+explains notable new problems and newly settled ones, and then says what the answers are. It
+has at most $20 a calendar month, `RECENT_MONTHLY_USD` in `packages/explain/src/money.ts`, from
+the $255 that were left on the key of its own. When that is gone, it stops by itself.
+
+- **What counts as notable:** a problem that came in since December 27, 2026 and has a Wikipedia
+  article of its own that its source names, or one that a source settled since then. The rule is
+  in `packages/explain/src/recent.ts`. Medicine, genes and neuroscience are left out.
+- **What comes next:** `pnpm explain plan --recent --data ../whatssettled-data`. Often nothing,
+  and then the run costs nothing. One run starts on 75 problems at most.
+- **To explain another problem:** add it to `curation/well-known-more.yaml`, and give the round
+  `more-texts` money.
 
 ## One-line questions
 
@@ -105,9 +120,8 @@ in the data repository, so new problems are not sorted by themselves.
 ## Answers to settled questions
 
 An explanation never says how a question came out. For settled problems that have one, a
-second text says it, under the status. The work has $65, once, as `outcomes`, on the key of
-its own, and runs only when somebody starts the workflow "Settled answers" in the data
-repository.
+second text says it, under the status. The first round had $37, as `outcomes`. Since then the
+workflow "Explain new problems" writes them, from its $20 a month.
 
 - **How many are left, and what it cost:** `pnpm explain outcomes plan` and
   `pnpm explain outcomes status`, with `--data ../whatssettled-data`. The second also says
