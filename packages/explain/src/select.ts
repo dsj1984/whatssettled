@@ -13,11 +13,12 @@ import type { CurrentVersions } from './versions.ts';
 /**
  * How many problems may have an explanation. In mathematics, the first 26 and the 100
  * well-known ones that the owner approved on 2026-12-24. In other fields, the 150 well-known
- * ones approved on 2026-12-25. Of the long list that covers every field, 1,000, approved on
- * 2026-12-26. Raise a number in a pull request, once the latest texts
- * have been read and the cost of more is approved.
+ * ones approved on 2026-12-25. Of the long list that covers every field, 1,300: 1,000
+ * approved on 2026-12-26, and the first 300 of the more than 1,000 that the money of
+ * 2026-12-27 allows. Raise a number in a pull request, once the latest texts have been read
+ * and the cost of more is approved.
  */
-const MAX_BY_GROUP: Readonly<Record<Group, number>> = { formal: 126, words: 150, more: 1_000 };
+const MAX_BY_GROUP: Readonly<Record<Group, number>> = { formal: 126, words: 150, more: 1_300 };
 export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => sum + each);
 
 /**
