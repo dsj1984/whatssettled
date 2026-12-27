@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12909-022-03183-3",
+  "published": "2022-03-05",
+  "title": "A meta-analysis of peer-assisted learning on examination performance in clinical knowledge and skills education",
+  "authors": "Zhang and Maconochie (2022)",
+  "results": {
+    "exams": {
+      "title": "Do medical students score higher when other students teach them?",
+      "topic": "Peer tutoring",
+      "subfield": "own:tutoring",
+      "result": "mixed",
+      "word": "no longer statistically significant",
+      "finding": "One study was found likely to be a source of significant heterogeneity, and when this was removed from the meta-analysis, the pooled effect was no longer statistically significant"
+    }
+  }
+}

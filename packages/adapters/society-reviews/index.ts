@@ -8,9 +8,9 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
   keyPrefix: 'society-review',
   // Each result names its own.
   subfield: null,
-  guards: { minRecords: 320, maxChangePct: 10, maxGonePct: 5 },
+  guards: { minRecords: 334, maxChangePct: 10, maxGonePct: 5 },
 });
