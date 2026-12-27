@@ -25,5 +25,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-24',
   },
   attribution: 'FORRT Replication Database (FReD), doi.org/10.5281/zenodo.24461606',
-  stores: ['title', 'descriptions'],
+  stores: ['title', 'descriptions', 'more'],
 });

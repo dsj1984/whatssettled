@@ -9,10 +9,17 @@ import {
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
 
-const fieldsSchema = z.object({ descriptions: z.array(z.string().min(1)).min(1) });
+const fieldsSchema = z.object({
+  descriptions: z.array(z.string().min(1)).min(1),
+  /** How many the source lists beyond those. */
+  more: z.number().int().positive().optional(),
+});
 
-/** A paper tested on many measures has one line for each. The first few say what it is about. */
-const MOST_DESCRIPTIONS = 3;
+/**
+ * A paper tested on many measures has one line for each. The first few say what it is about, and
+ * the page says how many are left out, because the one that was found again may be among them.
+ */
+const MOST_DESCRIPTIONS = 4;
 /** Shorter ones are labels such as "interaction". */
 const SHORTEST = 25;
 
@@ -44,7 +51,7 @@ function sentence(text: string): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   ...zenodoFile('24461606', 'fred.csv'),
 
   parse(item) {
@@ -61,13 +68,19 @@ export const adapter = defineAdapter({
       native_id: doi,
       url: doiUrl(doi),
       title: stripTags(title) || null,
-      fields: { descriptions: [...descriptions].slice(0, MOST_DESCRIPTIONS) },
+      fields: {
+        descriptions: [...descriptions].slice(0, MOST_DESCRIPTIONS),
+        ...(descriptions.size > MOST_DESCRIPTIONS
+          ? { more: descriptions.size - MOST_DESCRIPTIONS }
+          : {}),
+      },
       locator: { version: item.context.commit ?? null },
     }));
   },
 
   emit(record) {
-    const body = fieldsSchema.parse(record.fields).descriptions.join(' ');
+    const { descriptions, more } = fieldsSchema.parse(record.fields);
+    const body = [...descriptions, ...(more ? [`The database lists ${more} more.`] : [])].join(' ');
     return {
       statements: [
         {

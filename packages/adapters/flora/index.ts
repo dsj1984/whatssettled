@@ -69,6 +69,15 @@ const COMPUTATION = {
 /** The same data analyzed in other sensible ways. */
 const ROBUSTNESS = { robust: 'passed', 'robustness challenges': 'partial', 'not checked': null };
 
+/**
+ * Which part a study found, in our words, where a reader could take it for another part. By the
+ * number of the study in the library. The words of the papers themselves belong to their authors.
+ */
+const FOUND: Readonly<Record<string, string>> = {
+  'FLORA-002252':
+    'It found the effect on how powerful people felt, and none on hormones or on taking risks.',
+};
+
 function known(value: string | undefined): string | null {
   const text = value?.trim() ?? '';
   return text === '' || text === 'NA' ? null : text;
@@ -186,7 +195,7 @@ const withYear = (authors: string, year: string | null) =>
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
   ...zenodoFile('24461022', 'flora.csv'),
   parse: parsePapers,
 
@@ -249,6 +258,7 @@ export const adapter = defineAdapter({
           words: wordsOf(repeat),
           shares_authors: repeat.shares_authors,
           ...(repeat.doi ? { doi: repeat.doi } : {}),
+          ...(FOUND[repeat.id] ? { got: FOUND[repeat.id] } : {}),
         },
         stance: value === 'failed' ? 'attacks' : 'supports',
       });
