@@ -63,6 +63,20 @@ describe('flora', () => {
     expect(checksOf('10.31234/osf.io/e3kcw')).toEqual([]);
   });
 
+  it('says which part a study found where that could mislead', () => {
+    const body = [
+      'id,type,title_o,doi_o,title_r,doi_r,outcome',
+      'FLORA-002252,replication,Power Posing,10.1/a,Assessing the Robustness,10.1/b,mixed',
+    ].join('\n');
+    const [record] = readItem(adapter, { ...item, body });
+    if (!record) throw new Error('There is no record');
+    const [, repeat] = emitFacts(adapter, record).evidence;
+    expect(repeat?.details_json).toMatchObject({
+      result: 'partial',
+      got: expect.stringMatching(/how powerful people felt, and none on hormones/),
+    });
+  });
+
   it('says whether a repeat shares an author with the paper, and when that is not known', () => {
     const shares = (id: string) => factsOf(id).evidence[1]?.details_json.shares_authors;
     expect(shares('10.1073/pnas.1209746109')).toBe(true);

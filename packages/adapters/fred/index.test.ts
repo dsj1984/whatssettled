@@ -36,6 +36,21 @@ describe('fred', () => {
     expect(read('SCORE component 895g; individual completed report')).toEqual([]);
   });
 
+  it('says how many findings it leaves out', () => {
+    const rows = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'].map(
+      (nth) => `10.1/A,A title,The ${nth} measure went up in the test`,
+    );
+    const bodies = (count: number) =>
+      readItem(adapter, {
+        ...item,
+        body: ['doi_o,title_o,description', ...rows.slice(0, count)].join('\n'),
+      }).map((record) => emitFacts(adapter, record).statements[0]?.body);
+    expect(bodies(4)[0]).toMatch(/The fourth measure went up in the test\.$/);
+    expect(bodies(6)[0]).toMatch(
+      /The fourth measure went up in the test\. The database lists 2 more\.$/,
+    );
+  });
+
   it('leaves out a label, and a title that says nothing new', () => {
     expect(read('interaction')).toEqual([]);
     expect(read('Syntax-induced pattern deafness', 'Syntax-induced pattern deafness')).toEqual([]);
