@@ -15,8 +15,8 @@ import {
 import { batchSchema, StateFile } from './state.ts';
 
 /** Every kind of work keeps its own books, in the state folder of the data repository. */
-const WRITING = ['explanations', 'questions', 'checkable', 'answers', 'outcomes', 'news'];
-const READING = ['discover', 'scout'];
+const WRITING = ['explanations', 'questions', 'checkable', 'answers', 'outcomes', 'news'] as const;
+const READING = ['discover', 'scout'] as const;
 
 const book = z.object({ batches: z.array(batchSchema) });
 
@@ -30,6 +30,21 @@ async function readCharges(root: string, names: readonly string[]): Promise<read
 /** What the jobs that write have spent, for those that read. */
 export function readWritingCharges(root: string): Promise<readonly Charge[]> {
   return readCharges(root, WRITING);
+}
+
+/**
+ * What the other jobs that write have spent. A job adds up its own book itself, because that one
+ * changes while it runs.
+ */
+export async function readOtherCharges(
+  root: string,
+  own: (typeof WRITING)[number],
+): Promise<() => readonly Charge[]> {
+  const charges = await readCharges(
+    root,
+    WRITING.filter((name) => name !== own),
+  );
+  return () => charges;
 }
 
 /** What every job and both keys have spent, and what is left. */

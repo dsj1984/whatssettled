@@ -10,6 +10,7 @@ gates is in [SPEC 5.7](design/SPEC.md#57-testing).
 | --- | --- | --- |
 | Unit | Rules, wording and view models: anything that can be wrong without a browser | `*.test.ts` beside the code |
 | Build | Internal links, inline scripts, file count | `apps/site/scripts/check-dist.ts` |
+| Real data | That published records stay readable after a change to an adapter or a table | The job "The real data" in `ci.yml` |
 | Browser | What only a browser shows: search, keyboard, no JavaScript, headers, page weight | `apps/site/e2e/` |
 
 Browser tests run on the built site in Cloudflare's own runtime, at 390 by 844
@@ -60,7 +61,9 @@ the answers stay easy to find. It does not say how well search does on a questio
 
 ## Ingestion fixtures
 
-_To fill in: how recorded source data is stored and refreshed._
+Each adapter keeps a few recorded responses in its own `fixtures/` folder, and its test parses
+them without a network. Refresh one by replacing it with a new response when a source changes its
+format. What an older parser saved is tested on the real data, in CI.
 
 ## Identity-resolution regressions
 

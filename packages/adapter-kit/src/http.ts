@@ -50,6 +50,8 @@ export interface HttpClientOptions {
   readonly fetch?: typeof fetch;
   readonly sleep?: (ms: number) => Promise<unknown>;
   readonly now?: () => number;
+  /** How long the client may be used, waits included. No limit when not given. */
+  readonly budgetMs?: number;
 }
 
 /**
@@ -61,10 +63,19 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
   const wait = options.sleep ?? sleep;
   const now = options.now ?? Date.now;
   let nextAllowed = 0;
+  const { budgetMs = Number.POSITIVE_INFINITY } = options;
+  const deadline = now() + budgetMs;
+
+  /** Fails at once when the wait would end too late, and not after it. */
+  async function pause(ms: number): Promise<void> {
+    if (now() + ms > deadline) {
+      throw new Error(`The source needs more than ${Math.round(budgetMs / 60_000)} minutes`);
+    }
+    if (ms > 0) await wait(ms);
+  }
 
   async function attempt(url: string, headers: Record<string, string>): Promise<Response> {
-    const delay = nextAllowed - now();
-    if (delay > 0) await wait(delay);
+    await pause(Math.max(0, nextAllowed - now()));
     try {
       return await doFetch(url, {
         headers: { 'user-agent': USER_AGENT, accept: 'application/json, */*;q=0.5', ...headers },
@@ -106,7 +117,7 @@ export function createHttpClient(options: HttpClientOptions): HttpClient {
           failure = error;
         }
         if (backoff === undefined || (retryAfter ?? 0) > LONGEST_RETRY_AFTER_MS) throw failure;
-        await wait(Math.max(backoff, retryAfter ?? 0));
+        await pause(Math.max(backoff, retryAfter ?? 0));
       }
     },
   };

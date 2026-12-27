@@ -1175,7 +1175,7 @@ It costs about 20 cents a month, inside the limit for reading in 4.12. It never 
 
 - Sources run separately. If one fails, the others publish, and the failed one keeps its last data with a visible "last checked" date.
 - Retry network errors three times, waiting 5, 30 and 120 seconds. Obey `Retry-After`. HTTP 409 from Palomar restarts the walk, twice at most.
-- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (default 5%), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses. Ten changes are always allowed, so a small source is not held for one. When a person has looked and the change is real, `pnpm ingest --accept <id>` publishes it.
+- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (default 5%), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses. Ten changes are always allowed, so a small source is not held for one. When a person has looked and the change is real, `pnpm ingest --accept <id>` publishes it. Until then a held source is read once a day at most. A source that needs more than 30 minutes fails, so the others get their turn.
 - A record missing from a full sweep is marked `gone_at` after two sweeps in a row. Its history stays.
 - The client identifies itself as `whatssettled-bot` with the site address, and sends no personal contact details.
 

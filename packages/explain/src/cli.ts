@@ -6,25 +6,20 @@ import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
 import { ANSWERS_USAGE, answersCommand } from './answers/cli.ts';
 import { createPaperSearch } from './answers/papers.ts';
-import { answerState } from './answers/state.ts';
 import { createArticleReader } from './article.ts';
-import { describeMoney } from './books.ts';
+import { describeMoney, readOtherCharges } from './books.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
-import { checkableState } from './checkable/state.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { tellOwner } from './limits.ts';
 import { createAnthropicModel } from './model.ts';
 import { RECENT_CAP_USD, WRITING_CAP_USD, worstCost } from './money.ts';
 import { NEWS_USAGE, newsCommand } from './news/cli.ts';
-import { newsState } from './news/state.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
-import { outcomeState } from './outcomes/state.ts';
 import { buildPack } from './pack.ts';
 import { draftRequest, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
-import { questionState } from './questions/state.ts';
 import { pickRecent, recentProblems } from './recent.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
@@ -120,26 +115,13 @@ async function readCuration() {
 
 async function main(): Promise<void> {
   const store = new RecordStore(values.data);
-  // Every kind of work keeps its own books, and all of them share the limits.
-  const texts = await explainState.read(values.data);
-  const questions = await questionState.read(values.data);
-  const checkable = await checkableState.read(values.data);
-  const answers = await answerState.read(values.data);
-  const outcomes = await outcomeState.read(values.data);
-  const news = await newsState.read(values.data);
   if (command === 'answers') {
     await answersCommand(subject, {
       store,
       root: values.data,
       papers: createPaperSearch(createHttpClient({ minIntervalMs: SEARCH_INTERVAL_MS })),
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
-      otherCharges: () => [
-        ...texts.batches,
-        ...questions.batches,
-        ...checkable.batches,
-        ...outcomes.batches,
-        ...news.batches,
-      ],
+      otherCharges: await readOtherCharges(values.data, 'answers'),
       keepGoing,
     });
     return;
@@ -150,13 +132,7 @@ async function main(): Promise<void> {
       root: values.data,
       problems: values.problems,
       since: values.since,
-      otherCharges: () => [
-        ...texts.batches,
-        ...questions.batches,
-        ...checkable.batches,
-        ...answers.batches,
-        ...outcomes.batches,
-      ],
+      otherCharges: await readOtherCharges(values.data, 'news'),
       keepGoing,
     });
     return;
@@ -169,13 +145,7 @@ async function main(): Promise<void> {
       reading: [...file, ...fields, ...long],
       reader: createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS })),
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
-      otherCharges: () => [
-        ...texts.batches,
-        ...questions.batches,
-        ...checkable.batches,
-        ...answers.batches,
-        ...news.batches,
-      ],
+      otherCharges: await readOtherCharges(values.data, 'outcomes'),
       keepGoing,
     });
     return;
@@ -197,23 +167,11 @@ async function main(): Promise<void> {
       keepGoing,
     };
     if (command === 'checkable') {
-      const otherCharges = () => [
-        ...texts.batches,
-        ...questions.batches,
-        ...answers.batches,
-        ...outcomes.batches,
-        ...news.batches,
-      ];
+      const otherCharges = await readOtherCharges(values.data, 'checkable');
       await checkableCommand(subject, { ...common, reader: readOnce(common.reader), otherCharges });
       return;
     }
-    const otherCharges = () => [
-      ...texts.batches,
-      ...checkable.batches,
-      ...answers.batches,
-      ...outcomes.batches,
-      ...news.batches,
-    ];
+    const otherCharges = await readOtherCharges(values.data, 'questions');
     await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
     return;
   }
@@ -305,13 +263,7 @@ async function main(): Promise<void> {
     more,
     recent,
     rounds: { formal: 'held-back', words: 'field-texts', more: 'held-back', recent: 'recent' },
-    otherCharges: () => [
-      ...questions.batches,
-      ...checkable.batches,
-      ...answers.batches,
-      ...outcomes.batches,
-      ...news.batches,
-    ],
+    otherCharges: await readOtherCharges(values.data, 'explanations'),
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
     save: async () => {

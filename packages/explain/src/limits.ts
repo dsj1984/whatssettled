@@ -98,5 +98,21 @@ export async function announce(
 export async function tellOwner(notices: readonly Notice[]): Promise<void> {
   for (const { title, waiting } of notices) console.log(`${title}. Waiting: ${waiting}.`);
   const { ALERTS_TOKEN: token, GITHUB_REPOSITORY: repository } = process.env;
-  if (token && repository) await announce(notices, new GitHubIssues({ repository, token }));
+  if (!token || !repository) return;
+  await orWarn(
+    'The owner was not told',
+    announce(notices, new GitHubIssues({ repository, token })),
+  );
+}
+
+/**
+ * For messages to GitHub at the end of a job. What was read and paid for by then is worth more
+ * than the message, and the next run sends it again.
+ */
+export async function orWarn(what: string, work: Promise<void>): Promise<void> {
+  try {
+    await work;
+  } catch (error) {
+    console.log(`::warning::${what}: ${error instanceof Error ? error.message : String(error)}`);
+  }
 }
