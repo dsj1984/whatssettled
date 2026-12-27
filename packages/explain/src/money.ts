@@ -64,6 +64,7 @@ const ROUNDS_USD = {
   outcomes: 37,
   'held-back': 45,
   'news-trial': 5,
+  'news-round': 45,
 } as const;
 
 /**

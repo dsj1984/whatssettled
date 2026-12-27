@@ -88,3 +88,4 @@ of a finished one is for rewriting its texts.
 | `outcomes` | $37 | The answers on about 1,000 settled pages | 2026-12-27 |
 | `held-back` | $45 | Explanations of 416 problems that qualified but were past the count in `MAX_BY_GROUP` | 2026-12-27 |
 | `news-trial` | $5 | A trial that looks for major news on 30 well-known questions. No page shows what it finds | 2026-12-27 |
+| `news-round` | $45 | The same for 300 well-known questions, once. Confirmed lines go on the pages | 2026-12-27 |

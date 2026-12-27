@@ -15,6 +15,8 @@ export const newsReplySchema = z.discriminatedUnion('news', [
 export const newsCheckSchema = z.object({
   verdict: z.enum(['confirmed', 'minor', 'wrong', 'unread']),
   reason: z.string(),
+  /** The line with the corrections of the second reader. */
+  line: foundNewsSchema.nullish(),
 });
 
 function load(name: string): string {

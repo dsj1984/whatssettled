@@ -13,7 +13,7 @@ import {
 } from './schema.ts';
 import type { NewsItem, NewsResult, NewsState } from './state.ts';
 
-const ROUND = 'news-trial';
+export const NEWS_ROUND = 'news-round';
 const MAX_OUTPUT_TOKENS = 6_000;
 /** Enough of a statement to know which question it is. */
 const STATEMENT_LENGTH = 600;
@@ -43,11 +43,12 @@ const STAGES: Record<NewsItem['stage'], Stage> = {
       {
         type: 'web_fetch_20260318',
         name: 'web_fetch',
-        max_uses: 2,
+        max_uses: 3,
         max_content_tokens: 12_000,
       },
+      { type: 'web_search_20260318', name: 'web_search', max_uses: 1 },
     ],
-    reservedUsd: 0.2,
+    reservedUsd: 0.25,
   },
 };
 
@@ -80,7 +81,10 @@ export interface NewsWork {
   /** Writes the state to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
   readonly otherCharges?: () => readonly Charge[];
-  /** The problems to look at. Those that have a result are left out. */
+  /**
+   * The problems to look at. Those that have a result are left out, unless an earlier second
+   * reader, with other rules, turned the news down.
+   */
   readonly problems: readonly string[];
   /** The first day that counts, as 2026-12-27. */
   readonly since: string;
@@ -148,6 +152,11 @@ export class NewsFinder {
         this.#receive(item, replies.get(requestId(item)) ?? MISSING);
       }
     });
+    const again = (result: NewsResult) =>
+      problems.includes(result.problem_id) &&
+      result.prompt_version !== NEWS_PROMPT_VERSION &&
+      ['wrong', 'unread', 'failed'].includes(result.verdict);
+    state.results = state.results.filter((each) => !again(each));
     const seen = new Set([...state.items, ...state.results].map((each) => each.problem_id));
     for (const problem_id of new Set(problems)) {
       if (seen.has(problem_id)) continue;
@@ -171,8 +180,12 @@ export class NewsFinder {
     item.usd += reply.usd;
     if (item.stage === 'news-check') {
       const check = newsCheckSchema.safeParse(reply.json);
-      if (check.success) this.#finish(item, check.data.verdict, check.data.reason);
-      else this.#noAnswer(item, reply);
+      if (!check.success) this.#noAnswer(item, reply);
+      else {
+        const { verdict, reason, line } = check.data;
+        if (verdict === 'confirmed' && line) item.found = line;
+        this.#finish(item, verdict, reason);
+      }
       return;
     }
     const answer = newsReplySchema.safeParse(reply.json);
@@ -203,7 +216,7 @@ export class NewsFinder {
     let reserved = 0;
     for (const item of this.#work.state.items.filter((each) => each.batch_id === null)) {
       const cost = STAGES[item.stage].reservedUsd;
-      if (!this.#batches.hasRoomFor(reserved + cost, ROUND)) break;
+      if (!this.#batches.hasRoomFor(reserved + cost, NEWS_ROUND)) break;
       reserved += cost;
       sent.push(item);
     }
@@ -215,7 +228,7 @@ export class NewsFinder {
     const onSent = (batchId: string) => {
       for (const item of sent) item.batch_id = batchId;
     };
-    await this.#batches.send(requests, reserved, onSent, ROUND);
+    await this.#batches.send(requests, reserved, onSent, NEWS_ROUND);
   }
 
   #userText({ problem_id, since, found }: NewsItem): string {
