@@ -90,6 +90,23 @@ describe('a page that rests on lists', () => {
     });
   });
 
+  it('does not send readers elsewhere for a question that is our own title', () => {
+    const problem = problemOf('P1241');
+    const asked = { ...problem, title: 'Is this hard to compute?' };
+    const [statement] = states.statementsByProblem.get('P1241') ?? [];
+    const id = statement?.id ?? '';
+    const said = (states.positionsByStatement.get(id) ?? []).map((position) => ({
+      ...position,
+      said_by: [...states.actors.keys()][0] ?? null,
+    }));
+    const index = {
+      ...states,
+      positionsByStatement: new Map(states.positionsByStatement).set(id, said),
+    };
+    expect(buildListed(index, asked)).toMatchObject({ isQuestion: true, says: null });
+    expect(buildListed(index, problem)).toMatchObject({ says: { text: null } });
+  });
+
   it('says beside a paper what its publisher said about it later', () => {
     expect(buildListed(states, problemOf('P1203'))).toMatchObject({
       headline: 'Listed as retracted by Example list one.',

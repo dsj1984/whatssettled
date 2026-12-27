@@ -208,6 +208,8 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
   const answers = wording ? answersOf(wording.context_json) : [];
   const positions = currentPositions(index, statement.id);
   const text = wording && wording.body !== problem.title ? wording.body : null;
+  // A paper stands behind it, and the title is our question about its sentence.
+  const isAskedByTitle = problem.title.endsWith('?') && positions.some((each) => each.said_by);
   return {
     reading: topic
       ? TOPIC_READING
@@ -225,7 +227,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
     status,
     headline: headlineText(index, statement),
     says:
-      text !== null || isQuestion
+      text !== null || (isQuestion && !isAskedByTitle)
         ? {
             text,
             url: typeof url === 'string' ? url : null,
