@@ -63,11 +63,13 @@ const groups = [
   {
     title: page.claimedTitle,
     rows: page.claimed,
-    empty: page.claimedElsewhere
-      ? 'We know of no claim for the main part. Some other versions are claimed or settled, and they are listed below.'
-      : info.hasClaims
-        ? 'We have no claim on record.'
-        : 'We have not read the sources that record claims yet.',
+    empty: page.news
+      ? null
+      : page.claimedElsewhere
+        ? 'We know of no claim for the main part. Some other versions are claimed or settled, and they are listed below.'
+        : info.hasClaims
+          ? 'We have no claim on record.'
+          : 'We have not read the sources that record claims yet.',
   },
   {
     title: 'Still open',
@@ -174,7 +176,7 @@ const ENOUGH_TO_JUMP = 4;
             </div>
           ))}
         </div>
-        {groups.filter(({ rows }) => rows.length === 0).map(({ empty }) => <p class="foot">{empty}</p>)}
+        {groups.filter(({ rows, empty }) => rows.length === 0 && empty).map(({ empty }) => <p class="foot">{empty}</p>)}
       </Answer>
     )}
     {page.outcome && !listed && <Outcome {...page.outcome} />}

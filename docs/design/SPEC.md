@@ -468,7 +468,7 @@ Then take the first matching rule, using the claim with the highest level:
 | H14 | A source has the position `claimed`, and we hold no claim | {source} notes a claim. We hold no record of it. |
 | H17 | A source has the position `stated_open`, and none has `open` | Listed as open by {source}. We have not checked whether it still is. |
 | H19 | None of the above, and a paper that names the problem has not been read, or could not be, see 4.12 | Open. A paper names this problem, and we have not read it yet. |
-| H13 | Otherwise | Open. We know of no claimed proof. |
+| H13 | Otherwise | Open. We know of no claimed proof. On a page with news, "Listed as open." |
 
 If a discrepancy is open, append: "{N} source(s) still say {value}." For `claimed`, the value reads "open, with a proof claimed".
 
