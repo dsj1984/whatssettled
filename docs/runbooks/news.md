@@ -11,6 +11,8 @@ problem. Nothing writes them by itself. The page shows it after the next publish
   and end with what it leaves open if that is easy to miss.
 - **`dated`** is the day it was announced or published. `source_title` is who says it.
 - **Newer news** replaces the row. The old one stays in the history of the file.
-- **A claimed proof** of a listed statement is a claim, not news. Use
-  [Matches](matches.md#attach-a-claim-to-a-problem), so that its checks show too.
+- **A claimed proof** of a listed statement is a claim, not news, if a source we read lists
+  it. Use [Matches](matches.md#attach-a-claim-to-a-problem), so that its checks show too.
+  Otherwise add it as news, and say that it is a claim. A page with news says "Listed as
+  open", not "We know of no claimed proof".
 - Pages about medicine never show news, because they show no text of ours.

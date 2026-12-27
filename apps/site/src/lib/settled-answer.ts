@@ -28,7 +28,11 @@ export function answerOf(index: SiteIndex, statement: Statement): Answer | null 
 
 /** A headline of ours that says "Settled", with the direction where a source gives it. */
 export function headlineText(index: SiteIndex, statement: Statement): string {
-  const { headline_text } = headlineOf(index, statement);
+  const { headline_rule, headline_text } = headlineOf(index, statement);
+  // The news below it may be a claimed proof, so we cannot say that we know of none.
+  if (headline_rule === 'H13' && index.newsByProblem.has(statement.problem_id)) {
+    return 'Listed as open.';
+  }
   const answer = answerOf(index, statement);
   return answer ? headline_text.replace(/^Settled, /, `Settled: ${answer}, `) : headline_text;
 }

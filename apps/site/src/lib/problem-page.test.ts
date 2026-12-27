@@ -358,6 +358,21 @@ describe('the last news on a question', () => {
     expect(pageOf('P905').news).toBeNull();
   });
 
+  it('may be a claimed proof, so the page does not say that we know of none', () => {
+    const NONE = 'Open. We know of no claimed proof.';
+    const headlines = (shown: ReturnType<typeof pageOf>) =>
+      shown.statements.map(({ headline }) => headline);
+    const ids = states.data.problems
+      .filter(({ lifecycle }) => lifecycle === 'active')
+      .map(({ id }) => id)
+      .filter((id) => headlines(pageOf(id)).includes(NONE));
+    expect(ids).not.toEqual([]);
+    for (const id of ids) {
+      expect(headlines(page(id))).toContain('Listed as open.');
+      expect(headlines(page(id))).not.toContain(NONE);
+    }
+  });
+
   it('stays off pages about medicine', () => {
     expect(page('P949').news).toBeNull();
   });
