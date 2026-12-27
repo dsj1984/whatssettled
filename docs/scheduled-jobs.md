@@ -27,8 +27,8 @@ How they fit together:
 - Data updates can run beside them, because they save different files.
 - A merge to the code, and every job that changes a page, also publishes the site.
 
-Two more jobs run only when somebody starts them: "Good for AI" and "Look for answers",
-in the data repository.
+Three more jobs run only when somebody starts them, in the data repository: "Good for AI",
+"Look for answers" and "Look for news".
 
 ## What they may cost
 
@@ -87,3 +87,4 @@ of a finished one is for rewriting its texts.
 | `more-texts` | $200 | Explanations of about 2,150 more well-known problems | 2026-12-26 and 2026-12-27 |
 | `outcomes` | $37 | The answers on about 1,000 settled pages | 2026-12-27 |
 | `held-back` | $45 | Explanations of 416 problems that qualified but were past the count in `MAX_BY_GROUP` | 2026-12-27 |
+| `news-trial` | $5 | A trial that looks for major news on 30 well-known questions. No page shows what it finds | 2026-12-27 |

@@ -50,6 +50,21 @@ describe('readMessage', () => {
     },
   );
 
+  it('finds the answer after a search, in pieces and after a remark, and counts the search', () => {
+    const text = (part: string) => ({ type: 'text', text: part, citations: null });
+    const content = [
+      text('I will search {first}.'),
+      { type: 'web_search_tool_result', tool_use_id: 'a', content: [] },
+      text('Here it is: {"news":'),
+      text('false}'),
+    ] as unknown as Anthropic.ContentBlock[];
+    const server_tool_use = { web_search_requests: 2, web_fetch_requests: 0 };
+    const usage = { input_tokens: 10, output_tokens: 20, server_tool_use } as Anthropic.Usage;
+    const reply = readMessage(message({ content, usage }));
+    expect(reply.json).toEqual({ news: false });
+    expect(reply.usd).toBeCloseTo(0.02022);
+  });
+
   it('uses the price of the model that answered', () => {
     const usd = (model: string) => readMessage(message({ model })).usd;
     expect(usd('claude-haiku-5-5')).toBeCloseTo(0.0000055);

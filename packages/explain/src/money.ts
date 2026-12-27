@@ -9,6 +9,9 @@ export const PRICES = {
   'claude-sonnet-5-6': { input: 1, output: 5 },
   'claude-haiku-5-5': { input: 0.05, output: 0.25 },
 } as const;
+/** What one web search costs, beside the tokens. Same page, checked 2026-12-27. */
+export const SEARCH_USD = 0.01;
+
 export type ModelName = keyof typeof PRICES;
 
 /** The price list entry for the model a reply names. An unknown one counts as the dearest. */
@@ -60,6 +63,7 @@ const ROUNDS_USD = {
   answers: 1,
   outcomes: 37,
   'held-back': 45,
+  'news-trial': 5,
 } as const;
 
 /**
