@@ -78,6 +78,19 @@ describe('the first screen of a problem page', () => {
     expect(page().statements[0]?.id).toBe(open?.id);
   });
 
+  it('says what a part is about where its name comes from code', () => {
+    const data = structuredClone(states.data);
+    const bsd = data.problems.find((p) => p.id === 'P7');
+    const page = () => pageOf('P7', indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true }));
+    // A person named the parts of a featured problem.
+    expect(page().claimed[0]?.says).toBeNull();
+    if (bsd) bsd.featured_rank = null;
+    const says = 'Counting remainders reveals how many independent solutions a curve has.';
+    expect(page().claimed[0]?.says).toBe(says);
+    expect(page().statements.find((s) => s.isCodeName)?.plain).toBe(says);
+    expect(page().glance?.title).toContain(`for “${says.slice(0, -1)}”`);
+  });
+
   it('links every sentence to a source', () => {
     for (const problem of states.data.problems.filter((p) => p.lifecycle === 'active')) {
       const page = pageOf(problem.id);
