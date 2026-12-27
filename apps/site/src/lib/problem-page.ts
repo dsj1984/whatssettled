@@ -457,6 +457,12 @@ function claimedTitle(rules: string[]): string {
   return rules.some(isListed) ? 'Claimed or listed as settled' : 'Claimed';
 }
 
+/** The page tells the answer once. Our own text says more than the line of a list. */
+function withoutAnswer(listed: Listed | null, isTold: boolean): Listed | null {
+  if (!listed || !isTold) return listed;
+  return { ...listed, facts: listed.facts.filter(({ name }) => name !== 'The answer') };
+}
+
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
   const statements = index.statementsByProblem.get(problem.id) ?? [];
   const lead = leadStatements(index, problem.id);
@@ -529,7 +535,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   const written = [explanation ?? writtenQuestion(index, problem.id), outcome].flatMap(
     (row) => row?.created_at ?? [],
   );
-  const listed = buildListed(index, problem);
+  const listed = withoutAnswer(buildListed(index, problem), outcome !== null);
   if (listed?.says?.source) credits.add(listed.says.source);
   return {
     id: problem.id,

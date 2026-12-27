@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { must } from './dataset.ts';
+import { SAMPLE_AS_OF } from '../fixtures/sample.ts';
+import { buildStates } from '../fixtures/states.ts';
+import { indexDataset, must } from './dataset.ts';
 import { buildProblemPage } from './problem-page.ts';
 import { buildCell } from './status.ts';
 import { pageOf, states } from './testing.ts';
@@ -249,6 +251,43 @@ describe('the answer to a settled question', () => {
       outcome: { body: [{ text: 'Yes.' }] },
       credits: expect.stringContaining('Wikipedia: Heat'),
     });
+  });
+
+  it('takes the place of the short answer of a list', () => {
+    const data = buildStates();
+    const listed = [...states.answered].find((id) => pageOf(id).listed) ?? '';
+    const statement = data.statements.find((row) => row.problem_id === listed);
+    for (const row of data.statement_versions) {
+      if (row.statement_id === statement?.id) {
+        row.context_json = {
+          ...row.context_json,
+          facts: [
+            { name: 'The answer', value: 'No' },
+            { name: 'Year', value: '1539' },
+          ],
+        };
+      }
+    }
+    const explanation = must(states.explanationsByProblem, 'P7')[0];
+    if (!explanation) throw new Error('There is no explanation');
+    data.explanations.push({ ...explanation, id: `${listed}.en.v1`, problem_id: listed });
+    const names = () => {
+      const index = indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true });
+      return pageOf(listed, index).listed?.facts.map(({ name }) => name);
+    };
+    expect(names()).toEqual(['The answer', 'Year']);
+    data.outcomes.push({
+      problem_id: listed,
+      explanation_id: `${listed}.en.v1`,
+      body_json: [{ text: 'No.', cites: [] }],
+      citations_json: [],
+      based_on_json: [],
+      state: 'ai_checked',
+      model: 'm',
+      prompt_version: 'p',
+      created_at: '2026-12-27T00:00:00Z',
+    });
+    expect(names()).toEqual(['Year']);
   });
 
   it('goes when a source stops agreeing, or the text it belongs to is replaced', () => {

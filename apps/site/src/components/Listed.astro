@@ -16,6 +16,8 @@ const { says, lines, facts, papers, reading, isQuestion, topic, answers } = list
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
 <Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
+{/* The answer in our own words, for a settled question. */}
+<slot />
 {
   says && (topic ? says.text !== null : isQuestion) && (
     <Section title={topic ? 'About this topic' : 'The question'} prose>
