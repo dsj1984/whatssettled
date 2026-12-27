@@ -940,6 +940,14 @@ CREATE TABLE outcomes (                           -- the answer to a settled que
   prompt_version  TEXT NOT NULL,
   created_at      TEXT NOT NULL
 );
+CREATE TABLE news (                               -- the last news on a well-known question, see 6.5
+  problem_id      TEXT PRIMARY KEY REFERENCES problems(id),
+  dated           TEXT NOT NULL,
+  text            TEXT NOT NULL,
+  source_title    TEXT NOT NULL,
+  source_url      TEXT NOT NULL,
+  created_at      TEXT NOT NULL
+);
 CREATE TABLE corrections (
   id              TEXT PRIMARY KEY,
   subject_ref     TEXT NOT NULL,
@@ -2135,7 +2143,7 @@ Every page has a mockup. The mockups show the first design. On 2026-12-24 the ow
 One page, two depths. A layperson never has to open anything. An expert never has to leave.
 
 1. **Title and the question** in one line
-2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column
+2. **Where it stands:** one sentence per main statement with its source, under "Claimed and checked" and "Still open". The titles describe evidence, because "settled" would be a verdict. The first says "checked" only when every part under it was checked. Otherwise it is "Claimed", "Listed as settled" or "Claimed or listed as settled". A side with nothing in it is one line, not an empty column. Below that, on some well-known questions, the last important news in one or two sentences, with its date and source. It comes from the table `news`, never changes a status, and medicine gets none
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
 5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label where a source names a use. Without one the last part is "Why people study it". Then **words used here**
@@ -2143,7 +2151,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 8. **Timeline**, newest first, with older events folded
 9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
-10. **About this page:** citation, where the facts are from, when each source was last checked, report an error
+10. **About this page:** citation, where the facts are from, when each source was last read, report an error
 
 Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, related, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
 

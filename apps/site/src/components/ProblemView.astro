@@ -140,14 +140,14 @@ const ENOUGH_TO_JUMP = 4;
     <DateLine checks={checks} lastChanged={page.dates.lastChanged} />
     </div>
 
-    {finding && <Finding finding={finding} id={page.statements[0]?.id} />}
+    {finding && <Finding finding={finding} news={page.news} id={page.statements[0]?.id} />}
     {listed && (
-      <Listed listed={listed} answer={page.answer} id={page.statements[0]?.id}>
+      <Listed listed={listed} answer={page.answer} news={page.news} id={page.statements[0]?.id}>
         {page.outcome && <Outcome {...page.outcome} />}
       </Listed>
     )}
     {isProof && (
-      <Answer>
+      <Answer news={page.news}>
         <div class:list={['groups', { split: filled.length > 1 }]}>
           {filled.map(({ title, rows }) => (
             <div>
@@ -275,7 +275,7 @@ const ENOUGH_TO_JUMP = 4;
         {
           checks.length > 0 && (
             <div id="checked">
-              <dt>Last checked for updates</dt>
+              <dt>Sources last read</dt>
               {checks.map(({ name, at }) => (
                 <dd>{name}: <time datetime={at}>{formatDateTime(at)}</time></dd>
               ))}

@@ -299,6 +299,41 @@ describe('the answer to a settled question', () => {
   });
 });
 
+describe('the last news on a question', () => {
+  const page = (id: string) => {
+    const data = structuredClone(states.data);
+    data.news.push({
+      problem_id: id,
+      dated: '2026-12-16',
+      text: 'Somebody found a sign of it.',
+      source_title: 'Nature',
+      source_url: 'https://example.org/news',
+      created_at: '2099-01-01T00:00:00Z',
+    });
+    return pageOf(id, indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true }));
+  };
+
+  it('shows with its date and source, and changes no status', () => {
+    const { news, dates, claimed, open } = page('P905');
+    expect(news).toEqual({
+      at: '2026-12-16',
+      text: 'Somebody found a sign of it.',
+      source: 'Nature',
+      url: 'https://example.org/news',
+    });
+    expect(dates.lastChanged).toBe('2099-01-01T00:00:00.000Z');
+    expect({ claimed, open }).toEqual({
+      claimed: pageOf('P905').claimed,
+      open: pageOf('P905').open,
+    });
+    expect(pageOf('P905').news).toBeNull();
+  });
+
+  it('stays off pages about medicine', () => {
+    expect(page('P949').news).toBeNull();
+  });
+});
+
 describe('a page about medicine', () => {
   it('says that it is not medical advice, and shows no text by AI', () => {
     expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);

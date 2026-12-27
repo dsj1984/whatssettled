@@ -94,6 +94,7 @@ export function indexDataset(data: Dataset, info: DataInfo) {
     outcomeByProblem: new Map(
       data.outcomes.filter((row) => row.state === 'ai_checked').map((row) => [row.problem_id, row]),
     ),
+    newsByProblem: new Map(data.news.map((row) => [row.problem_id, row])),
     answered: answeredProblems(data),
     computerCheckByProblem: new Map(
       data.computer_checks

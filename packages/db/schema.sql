@@ -188,6 +188,16 @@ CREATE TABLE `match_decisions` (
 	CONSTRAINT "match_decisions_state" CHECK("match_decisions"."state" IN ('queued', 'same', 'variant', 'different', 'expired'))
 );
 
+CREATE TABLE `news` (
+	`problem_id` text PRIMARY KEY NOT NULL,
+	`dated` text NOT NULL,
+	`text` text NOT NULL,
+	`source_title` text NOT NULL,
+	`source_url` text NOT NULL,
+	`created_at` text NOT NULL,
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action
+);
+
 CREATE TABLE `outcomes` (
 	`problem_id` text PRIMARY KEY NOT NULL,
 	`explanation_id` text NOT NULL,

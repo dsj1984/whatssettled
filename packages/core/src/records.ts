@@ -421,6 +421,20 @@ export const outcome = z.strictObject({
   created_at: timestamp,
 });
 
+/**
+ * The last thing that happened to a well-known question, from a page that somebody read.
+ * It changes no status. A newer one takes its place.
+ */
+export const news = z.strictObject({
+  problem_id: problemId,
+  /** The day it was announced or published. */
+  dated: z.iso.date(),
+  text,
+  source_title: text,
+  source_url: webUrl,
+  created_at: timestamp,
+});
+
 export const correction = z.strictObject({
   id: text,
   subject_ref: text,
@@ -520,6 +534,7 @@ export type Prize = z.infer<typeof prize>;
 export type Paper = z.infer<typeof paper>;
 export type ComputerCheck = z.infer<typeof computerCheck>;
 export type Outcome = z.infer<typeof outcome>;
+export type News = z.infer<typeof news>;
 export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;

@@ -475,7 +475,7 @@ test('a ring, its parts and its key open the problems they count', async ({ page
 test('a page says when its sources were checked and when it last changed', async ({ page }) => {
   await page.goto(PAGES.problem);
   const dates = page.locator('.dates');
-  await expect(dates).toContainText(/Checked \w{3} \d+, \d{4}/);
+  await expect(dates).toContainText(/Sources read \w{3} \d+, \d{4}/);
   await expect(dates).toContainText(/Changed \w{3} \d+, \d{4}/);
   await dates.getByRole('link').click();
   await expect(page.locator('#checked')).toContainText('Formal Conjectures: ');
@@ -483,7 +483,7 @@ test('a page says when its sources were checked and when it last changed', async
   // The date for the whole site is in the footer alone.
   await page.goto(PAGES.field);
   await expect(page.locator('.dates')).toHaveCount(0);
-  await expect(page.getByRole('contentinfo')).toContainText('Last checked');
+  await expect(page.getByRole('contentinfo')).toContainText('Sources last read');
 });
 
 test('a reader copies the BibTeX entry of a problem', async ({ page, context }) => {

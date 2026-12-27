@@ -6,6 +6,7 @@ import {
   type Explanation,
   type ExplanationBody,
   isQuoted,
+  type News,
   NOT_MEDICAL_ADVICE,
   type Outcome,
   type Problem,
@@ -117,6 +118,13 @@ export interface OverviewRow {
   text: Rich;
 }
 
+export interface NewsLine {
+  at: string;
+  text: string;
+  source: string;
+  url: string;
+}
+
 /** Saved as JSON for the Worker to render, so it holds no Map, Set or Date. */
 export interface ProblemPage {
   id: string;
@@ -151,6 +159,8 @@ export interface ProblemPage {
   } | null;
   /** What the answer to a settled question is. */
   outcome: { body: Outcome['body_json']; citations: readonly Citation[] } | null;
+  /** The last important news about the question. */
+  news: NewsLine | null;
   statements: StatementDetail[];
   /** Found by a computer and checked by nobody. */
   papers: PaperLine[];
@@ -189,6 +199,11 @@ function currentOutcome(index: SiteIndex, problemId: string): Outcome | null {
   const row = index.outcomeByProblem.get(problemId);
   const fits = row?.explanation_id === currentExplanation(index, problemId)?.id;
   return row && fits && index.answered.has(problemId) ? row : null;
+}
+
+function newsOf(index: SiteIndex, problemId: string): News | null {
+  if (index.medical.has(problemId)) return null;
+  return index.newsByProblem.get(problemId) ?? null;
 }
 
 function writtenQuestion(index: SiteIndex, problemId: string): Question | null {
@@ -551,7 +566,8 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   }
 
   const papers = papersOf(index, problem.id);
-  const written = [explanation ?? writtenQuestion(index, problem.id), outcome].flatMap(
+  const news = newsOf(index, problem.id);
+  const written = [explanation ?? writtenQuestion(index, problem.id), outcome, news].flatMap(
     (row) => row?.created_at ?? [],
   );
   const { listed, answer } = withAnswer(index, problem, outcome !== null);
@@ -598,6 +614,9 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
         }
       : null,
     outcome: outcome ? { body: outcome.body_json, citations: outcome.citations_json } : null,
+    news: news
+      ? { at: news.dated, text: news.text, source: news.source_title, url: news.source_url }
+      : null,
     statements: details,
     papers: papers.map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),

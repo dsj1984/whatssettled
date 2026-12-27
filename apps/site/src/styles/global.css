@@ -1023,6 +1023,18 @@ body[data-area="all"] {
     margin: 0;
     max-width: none;
   }
+  .answer > .news {
+    display: grid;
+    gap: 0.125rem;
+    max-width: 75ch;
+    margin-top: 1.125rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+  .news time {
+    font-size: 0.9375rem;
+    color: var(--ink-2);
+  }
   .foot {
     max-width: none;
     font-size: 0.9375rem;

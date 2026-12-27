@@ -1,5 +1,6 @@
 ---
 import type { Finding } from '../lib/finding.ts';
+import type { NewsLine } from '../lib/problem-page.ts';
 import Answer from './Answer.astro';
 import Mark from './Mark.astro';
 import MarkKey from './MarkKey.astro';
@@ -7,13 +8,14 @@ import Section from './Section.astro';
 
 interface Props {
   finding: Finding;
+  news: NewsLine | null;
   /** What links to the statement lead to. */
   id: string | undefined;
 }
-const { finding, id } = Astro.props;
+const { finding, news, id } = Astro.props;
 const { words, notice, says, repeats } = finding;
 ---
-<Answer id={id} verdict={{ status: finding.status, text: finding.headline }}>
+<Answer id={id} news={news} verdict={{ status: finding.status, text: finding.headline }}>
   {notice && <p>{notice.text} <a href={notice.url}>Read the notice</a></p>}
 </Answer>
 {
