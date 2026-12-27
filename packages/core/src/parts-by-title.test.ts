@@ -128,7 +128,7 @@ it.each([
   [
     'own:measurement',
     'Can computer models predict how a metal part will tear?',
-    ['engineering/computational-mechanics'],
+    ['computer-science/computational-science', 'engineering/computational-mechanics'],
   ],
 ])('adds radiation, moving fluids or computer models, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
