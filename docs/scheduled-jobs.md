@@ -61,7 +61,8 @@ that is for larger jobs, and each of those needs the owner's yes.
 The rest of the work waits, and nothing is lost. The job opens an issue in the data
 repository with the label `spending-limit`: one for each limit and period, with how much
 is waiting and what it would cost. The owner decides whether to raise the limit once or
-for good. A key that the provider refuses gets an issue of the same kind.
+for good. A key that the provider refuses gets an issue of the same kind. Claude looks for
+these issues every day at 12:52 PM Eastern time and asks the owner about each new one.
 
 - **For good:** change the number in `money.ts` and in the table above.
 - **Once:** add a sum to `ROUNDS_USD`, or raise the number and put it back later.
