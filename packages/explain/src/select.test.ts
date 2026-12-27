@@ -109,20 +109,20 @@ describe('selectProblems outside mathematics', () => {
   });
 
   it('has a number of its own, which mathematics can neither use nor lose', () => {
-    const data = sampleData(300);
+    const data = sampleData(700);
     const ids = data.problems.map((problem) => problem.id);
     for (const problem of data.problems) problem.featured_rank = null;
-    for (const id of ids.slice(0, 150)) putInWords(data, id);
+    for (const id of ids.slice(0, 160)) putInWords(data, id);
     const chosen = select(data, MAX_EXPLAINED, ids).map(([id]) => Number(id?.slice(1)));
-    expect(chosen.filter((n) => n > 150)).toHaveLength(126);
-    expect(chosen).toHaveLength(276);
+    expect(chosen.filter((n) => n > 160)).toHaveLength(502);
+    expect(chosen).toHaveLength(502 + 152);
   });
 
   it('gives the long list a number of its own, whatever the wording', () => {
-    const data = sampleData(300);
+    const data = sampleData(700);
     const ids = data.problems.map((problem) => problem.id);
     for (const problem of data.problems) problem.featured_rank = null;
-    for (const id of ids.slice(0, 150)) putInWords(data, id);
+    for (const id of ids.slice(0, 160)) putInWords(data, id);
     const chosen = select(data, MAX_EXPLAINED, ids, new Set(ids.slice(140))).map(([id]) => id);
     expect(chosen).toEqual(ids);
   });

@@ -277,7 +277,7 @@ async function main(): Promise<void> {
     wellKnown: wellKnown.ids,
     more,
     recent,
-    rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts', recent: 'recent' },
+    rounds: { formal: 'held-back', words: 'field-texts', more: 'held-back', recent: 'recent' },
     otherCharges: () => [
       ...questions.batches,
       ...checkable.batches,

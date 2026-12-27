@@ -62,7 +62,7 @@ $20 a week.
 - **What comes next:** `pnpm explain plan --recent --data ../whatssettled-data`. Often nothing,
   and then the run costs nothing.
 - **To explain another problem:** add it to `curation/well-known-more.yaml`, raise its number in
-  `MAX_BY_GROUP`, and give the round `more-texts` money.
+  `MAX_BY_GROUP`, and give the round `held-back` money.
 
 ## One-line questions
 

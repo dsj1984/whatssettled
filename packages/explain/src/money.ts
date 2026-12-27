@@ -44,8 +44,8 @@ export const TYPICAL_USD = { explanation: 0.1, question: 0.025, outcome: 0.036, 
 
 /**
  * A sum the owner approved once for one group of problems, outside the monthly limit on writing.
- * All of these rounds are finished, and what is left of them is for rewrites. When and why each
- * was approved is in docs/scheduled-jobs.md.
+ * What is left of a finished one is for rewrites. When and why each was approved is in
+ * docs/scheduled-jobs.md.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -59,6 +59,7 @@ const ROUNDS_USD = {
   'more-texts': 200,
   answers: 1,
   outcomes: 37,
+  'held-back': 45,
 } as const;
 
 /**

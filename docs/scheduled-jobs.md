@@ -70,8 +70,8 @@ these issues every day at 12:52 PM Eastern time and asks the owner about each ne
 
 ## Sums approved once
 
-Large jobs had money of their own, outside the monthly limits, as `ROUNDS_USD`. All are
-finished. What is left of a sum is for rewriting its own texts.
+Large jobs had money of their own, outside the monthly limits, as `ROUNDS_USD`. What is left
+of a finished one is for rewriting its texts.
 
 | Name | Sum | For | Approved |
 | --- | --- | --- | --- |
@@ -86,3 +86,4 @@ finished. What is left of a sum is for rewriting its own texts.
 | `answers` | $1 | A trial that looked for published answers to open questions | 2026-12-26 |
 | `more-texts` | $200 | Explanations of about 2,150 more well-known problems | 2026-12-26 and 2026-12-27 |
 | `outcomes` | $37 | The answers on about 1,000 settled pages | 2026-12-27 |
+| `held-back` | $45 | Explanations of 416 problems that qualified but were past the count in `MAX_BY_GROUP` | 2026-12-27 |

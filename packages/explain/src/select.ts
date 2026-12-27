@@ -14,13 +14,15 @@ import type { CurrentVersions } from './versions.ts';
  * How many problems may have an explanation. In mathematics, the first 26 and the 100
  * well-known ones that the owner approved on 2026-12-24. In other fields, the 150 well-known
  * ones approved on 2026-12-25. Of the long list that covers every field, 2,150: 1,000
- * approved on 2026-12-26, and the rest on 2026-12-27. Raise a number in a pull request, once the latest texts have been read
- * and the cost of more is approved.
+ * approved on 2026-12-26, and the rest on 2026-12-27. That day the owner also approved the 416
+ * that qualified but were past these numbers: 376 in mathematics, 2 in other fields and 38 on
+ * the long list. Raise a number in a pull request, once the latest texts have been read and the
+ * cost of more is approved.
  */
 const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent'>, number>> = {
-  formal: 126,
-  words: 150,
-  more: 2_150,
+  formal: 502,
+  words: 152,
+  more: 2_188,
 };
 export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => sum + each);
 
