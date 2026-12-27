@@ -38,7 +38,7 @@ it('tells measured, worked out, unknown and unlikely apart', () => {
     (record) => emitFacts(adapter, record).positions?.[0]?.value,
   );
   const count = (value: string) => values.filter((v) => v === value).length;
-  expect(['confirmed', 'candidate', 'stated_open', 'not_replicated'].map(count)).toEqual([
+  expect(['confirmed', 'candidate', 'stated_open', 'unlikely'].map(count)).toEqual([
     1317, 104, 135, 83,
   ]);
 });

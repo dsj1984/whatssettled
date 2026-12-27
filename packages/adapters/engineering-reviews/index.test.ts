@@ -33,7 +33,7 @@ it('says what a paper found, in its own words', () => {
       title: 'Does driver education prevent crashes?',
       subfields: ['own:road-safety'],
     },
-    positions: [{ value: 'not_replicated' }],
+    positions: [{ value: 'inconclusive' }],
   });
 });
 

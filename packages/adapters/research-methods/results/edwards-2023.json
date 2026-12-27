@@ -84,7 +84,7 @@
     "15.3": {
       "title": "Do more people return a questionnaire when it comes with a brochure about the study?",
       "topic": "Answering a questionnaire",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of including a study brochure",
       "effect": "Odds ratio 0.97; 95% CI 0.83 to 1.13",
@@ -127,7 +127,7 @@
     "27.2": {
       "title": "Does it change how many people return a questionnaire if it carries their name or number?",
       "topic": "Answering a questionnaire",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of using an identifying feature",
       "effect": "Odds ratio 1.03; 95% CI 0.81 to 1.32",
@@ -138,7 +138,7 @@
     "29.2": {
       "title": "Do more people return a questionnaire when it is printed on colored paper?",
       "topic": "Answering a questionnaire",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response of using a coloured questionnaire",
       "effect": "Odds ratio 1.03; 95% CI 0.98 to 1.09",
@@ -236,7 +236,7 @@
     "147.2": {
       "title": "Do more people return a questionnaire when a senior or well-known person signs it?",
       "topic": "Answering a questionnaire",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no evidence for an effect",
       "finding": "There was no evidence for an effect on response when a more senior or well-known person sent or signed the questionnaire",
       "effect": "Odds ratio 1.05; 95% CI 0.90 to 1.23",

@@ -8,6 +8,7 @@ import {
   statementPath,
   VERDICT_WORDS,
   verdictKindOf,
+  wordsOf,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import { perIndex } from './per-index.ts';
@@ -86,6 +87,8 @@ export const POSITION_WORDS: Record<string, string> = {
   discarded: 'discarded',
   awarded: 'awarded',
   not_replicated: 'not found',
+  unlikely: 'considered unlikely',
+  inconclusive: 'no clear answer',
   mixed: 'mixed results',
   disputed: 'disputed',
   reproduced: 'reproduced',
@@ -348,11 +351,11 @@ export function buildDifferNote(index: SiteIndex, rows: readonly Discrepancy[]):
   for (const left of lefts) {
     const copies = copiesOf(index, left);
     const original = sourceOf(index, left).name;
-    body.push(sourceLink(index, left), ` says “${left.original_word}”. `);
+    body.push(sourceLink(index, left), ` says ${wordsOf(left.source_id, left.original_word)}. `);
     for (const copy of copies) {
       body.push(
         sourceLink(index, copy),
-        ` says “${copy.original_word}” too, but it copies ${original}. `,
+        ` says ${wordsOf(copy.source_id, copy.original_word)} too, but it copies ${original}. `,
       );
     }
     if (copies.length > 0) {

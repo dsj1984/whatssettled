@@ -80,7 +80,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   'not-found-again': {
     mark: 'problem',
     note: 'Other people tried it and did not get the same result',
-    rules: ['E4', 'E15', 'C3'],
+    rules: ['E4', 'E15', 'E46', 'C3'],
     finding: true,
   },
   'found-again': {
@@ -159,6 +159,18 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
     mark: 'none',
     note: 'A review of the studies found support for it, but not enough to be sure',
     rules: ['E27'],
+    finding: true,
+  },
+  unlikely: {
+    mark: 'none',
+    note: 'A source doubts it, and nobody has ruled it out',
+    rules: ['E44'],
+    finding: true,
+  },
+  'no-clear-answer': {
+    mark: 'none',
+    note: 'A review of the studies found no clear effect, which does not rule one out',
+    rules: ['E45'],
     finding: true,
   },
   candidate: {

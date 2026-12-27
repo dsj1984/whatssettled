@@ -9,6 +9,7 @@ const SAYS = {
   refuted: 'refuted',
   retracted: 'retracted',
   not_replicated: 'not found',
+  unlikely: 'unlikely',
   disputed: 'disputed',
   mixed: 'mixed results',
 } as const;
@@ -62,6 +63,7 @@ const OF_KIND: Readonly<
     disputed: ['E43', 'Weakly advised against by'],
     not_replicated: ['E29', 'Advised against by'],
   },
+  answer: { not_replicated: ['E46', 'No, according to'] },
   regulator: { confirmed: ['E30', 'Approved by'], refuted: ['E31', 'Rejected by'] },
 };
 
@@ -84,6 +86,10 @@ const differsFrom =
 /** Longer words of a source would make the sentence hard to read. */
 const LONGEST_QUOTE = 60;
 
+/** A capital inside a sentence would look like a quote. A name such as DNA keeps its own. */
+const uncapitalize = (text: string): string =>
+  text.replace(/^[A-Z](?=[a-z ])/, (letter) => letter.toLowerCase());
+
 /**
  * Two sources, each in its own words. Ours can mislead: a list of animals does not
  * refute one, it calls it a subspecies. Null when it takes more than two short quotes.
@@ -92,8 +98,20 @@ function inOwnWords(listed: readonly Listed[], order: readonly string[]): string
   if (listed.length !== 2 || listed.some(({ word }) => word.length > LONGEST_QUOTE)) return null;
   const quotes = listed
     .toSorted((a, b) => order.indexOf(a.value) - order.indexOf(b.value))
-    .map(({ name, word }) => `${name} says “${word}”`);
+    .map(
+      ({ name, word, described }) => `${name} says ${described ? uncapitalize(word) : `“${word}”`}`,
+    );
   return `Sources disagree. ${quotes.join(', and ')}.`;
+}
+
+/** What the rest say beside a source that calls it unlikely, which nobody has ruled out. */
+function othersOn(listed: readonly Listed[]): string {
+  const some = namesFor(listed, 'candidate');
+  const open = namesFor(listed, 'stated_open');
+  return [
+    some.length > 0 ? ` There is some evidence for it, according to ${listNames(some)}.` : '',
+    open.length > 0 ? ` Too little evidence to say, according to ${listNames(open)}.` : '',
+  ].join('');
 }
 
 /** Null when no reference work says that the question is settled. */
@@ -107,7 +125,8 @@ export function settledByLists(listed: readonly Listed[], rule: Headline['rule']
 export function openByLists(listed: readonly Listed[], rule: Headline['rule']): Headline | null {
   const names = namesFor(listed, 'stated_open');
   if (names.length === 0) return null;
-  if (kindBehind(listed, 'stated_open') !== null) {
+  const kind = kindBehind(listed, 'stated_open');
+  if (kind !== null && kind !== 'answer') {
     const text = `Too little evidence to say, according to ${listNames(names)}.`;
     return { rule: 'E32', text, best_claim: null };
   }
@@ -191,6 +210,8 @@ export function listedHeadline({
         return headline('E16', `Listed as retracted by ${names}.`);
       case 'not_replicated':
         return headline('E15', `Tested and not found, according to ${names}.`);
+      case 'unlikely':
+        return headline('E44', `Considered unlikely, according to ${names}.${othersOn(listed)}`);
       case 'disputed':
         return headline('E14', `Listed as disputed by ${names}.`);
       default:
@@ -215,6 +236,10 @@ export function listedHeadline({
   if (by('candidate').length > 0) {
     const text = `Listed as a candidate by ${listNames(by('candidate'))}. Not confirmed yet.`;
     return { rule: 'E12', text, best_claim: null };
+  }
+  // A review looked for an effect and could not say. That is not a no.
+  if (by('inconclusive').length > 0) {
+    return headline('E45', `No clear answer, according to ${listNames(by('inconclusive'))}.`);
   }
   // They only report it, and the paper itself may have more to say.
   if (said.length > 0) return null;

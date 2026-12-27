@@ -53,6 +53,9 @@ const NAMES: Readonly<Record<string, string>> = {
   'st-matthew-island': 'Saint Matthew Island off Africa',
 };
 
+/** Islands that share the name of an older report, whose year the list gives. */
+const OTHER_YEAR: ReadonlySet<string> = new Set(['sandy-island']);
+
 const fieldsSchema = z.object({ year: z.string().nullable() });
 
 /** "Is Bermeja really there", but "Are the Nimrod Islands really there". */
@@ -65,7 +68,7 @@ export const askWhether = (name: string, year: string | null) => {
 /** Islands that sailors reported and maps showed, and that nobody could find again. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     return wikiRows(item.body).flatMap(([cell = '', date]) => {
@@ -83,7 +86,8 @@ export const adapter = defineAdapter({
   },
 
   emit(record) {
-    const { year } = fieldsSchema.parse(record.fields);
+    const listed = fieldsSchema.parse(record.fields);
+    const year = OTHER_YEAR.has(record.native_id) ? null : listed.year;
     const name = record.title ?? record.native_id;
     return listedFacts({
       key: `phantom-island:${record.native_id}`,

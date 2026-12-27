@@ -29,6 +29,6 @@ it('weighs what an approach does by how good the evidence is', () => {
   expect(verdictOf('mentoring-2')).toBe('candidate');
   expect(verdictOf('nutrition-programmes')).toBe('stated_open');
   expect(verdictOf('boot-camps')).toBe('not_replicated');
-  expect(verdictOf('street-lighting')).toBe('not_replicated');
+  expect(verdictOf('street-lighting')).toBe('unlikely');
   expect(verdictOf('knife-surrender-schemes')).toBe('stated_open');
 });

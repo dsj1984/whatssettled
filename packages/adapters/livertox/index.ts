@@ -10,12 +10,17 @@ const drugSchema = z.strictObject({
   /** The part of medicine and what it is for, such as "Antimicrobial" and "Antifungal". */
   group: z.string(),
   use: z.string(),
+  /** Its chapter. Some drugs share one with their class, and link to the book. */
+  chapter: z
+    .string()
+    .regex(/^NBK\d+$/)
+    .optional(),
 });
 const listSchema = z.strictObject({
   published: z.iso.date(),
   drugs: z.record(z.string(), drugSchema),
 });
-const fieldsSchema = drugSchema.omit({ title: true }).extend({
+const fieldsSchema = drugSchema.omit({ title: true, chapter: true }).extend({
   published: z.iso.date(),
   // Records of the first version do not have these.
   group: z.string().default(''),
@@ -27,7 +32,8 @@ const CATEGORIES = {
   B: 'confirmed',
   C: 'candidate',
   D: 'candidate',
-  E: 'not_replicated',
+  // Unlikely is not ruled out.
+  E: 'unlikely',
   'E*': 'stated_open',
   X: 'stated_open',
 } as const;
@@ -51,13 +57,13 @@ const listOf = (item: RawItem) => listSchema.parse(JSON.parse(item.body));
  */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const { published, drugs } = listOf(item);
-    return Object.entries(drugs).map(([id, { title, ...drug }]) => ({
+    return Object.entries(drugs).map(([id, { title, chapter, ...drug }]) => ({
       native_id: id,
-      url: manifest.homeUrl,
+      url: chapter ? `https://www.ncbi.nlm.nih.gov/books/${chapter}/` : manifest.homeUrl,
       title,
       fields: { ...drug, published },
     }));
@@ -74,8 +80,11 @@ export const adapter = defineAdapter({
       value: readStatus(CATEGORIES, letter),
       word,
       url: record.url,
-      on: published,
-      facts: [{ name: 'Category in LiverTox', value: `${letter}: ${word}` }],
+      facts: [
+        { name: 'Category in LiverTox', value: `${letter}: ${word}` },
+        // The day of the list. A chapter has a date of its own.
+        { name: 'Category as of', value: published },
+      ],
     });
   },
 

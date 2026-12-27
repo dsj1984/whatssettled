@@ -41,8 +41,12 @@ const GLYPHS = {
   hourglass:
     '<path d="M7.8 6.2h8.4M7.8 17.8h8.4M8.9 6.2c0 3.6 6.2 4.7 6.2 11.6M15.1 6.2c0 3.6-6.2 4.7-6.2 11.6"/>',
   lens: '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.9 10.9h4"/>',
+  lensAsk:
+    '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.3 11.6c.9-1.5 1.7-1.5 2.6-.7s1.7.8 2.6-.7"/>',
   lensCheck:
     '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M8.8 11l1.5 1.5 2.7-3.1"/>',
+  lensCross:
+    '<circle cx="10.9" cy="10.9" r="4.9"/><path d="M14.6 14.6l3.6 3.6M9.3 9.3l3.2 3.2M12.5 9.3l-3.2 3.2"/>',
   list: '<path d="M6.5 8h11M6.5 12h4.3M6.5 16h3M12.3 15l2.2 2.2 3.9-4.5"/>',
   lock: '<rect x="7" y="11" width="10" height="7" rx="2"/><path d="M9.1 11V8.9a2.9 2.9 0 0 1 5.8 0V11"/>',
   paper:
@@ -161,6 +165,8 @@ const ABOUT: Record<string, Glyph> = {
   'listed-as-confirmed': 'list',
   'evidence-supports': 'lensCheck',
   'some-evidence': 'lens',
+  unlikely: 'lensCross',
+  'no-clear-answer': 'lensAsk',
   recommended: 'thumbUp',
   'advised-against': 'thumbDown',
   'weakly-recommended': 'thumbUp',

@@ -31,6 +31,39 @@ describe('a page that rests on lists', () => {
     });
   });
 
+  it('quotes a source only where it says exactly that', () => {
+    const problem = problemOf('P1201');
+    const [statement] = states.statementsByProblem.get(problem.id) ?? [];
+    const id = statement?.id ?? '';
+    const [position] = states.positionsByStatement.get(id) ?? [];
+    if (!position) throw new Error('P1201 has no position');
+    const withSources = (...sources: string[]) => {
+      const said = sources.map((source_id) => ({ ...position, id: source_id, source_id }));
+      const source = states.sources.get(position.source_id);
+      if (!source) throw new Error('The source is missing');
+      return buildListed(
+        {
+          ...states,
+          sources: new Map([...states.sources, ...sources.map((name) => [name, source] as const)]),
+          positionsByStatement: new Map(states.positionsByStatement).set(id, said),
+        },
+        problem,
+      );
+    };
+    expect(withSources('list-one')).toMatchObject({
+      reading: { words: 'In its words', isQuote: true },
+      lines: [{ isQuote: true }],
+    });
+    expect(withSources('itis')).toMatchObject({
+      reading: { words: 'In detail', isQuote: false },
+      lines: [{ isQuote: false }],
+    });
+    expect(withSources('list-one', 'itis')).toMatchObject({
+      reading: { words: 'In detail', isQuote: true },
+      lines: [{ isQuote: true }, { isQuote: false }],
+    });
+  });
+
   it('has no second box about the disagreement, and still counts as one', () => {
     const page = buildProblemPage(states, problemOf('P1200'));
     expect(page).toMatchObject({ finding: null, differ: [] });

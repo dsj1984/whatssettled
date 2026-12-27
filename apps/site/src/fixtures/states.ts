@@ -786,6 +786,7 @@ function addVerdicts(b: DatasetBuilder): void {
     ['policy-reviews', 'Example review'],
     ['community-guide', 'Example panel'],
     ['crypto-status', 'Example office'],
+    ['earth-answers', 'Example survey'],
   ] as const) {
     b.source({ id, name, home_url: `${EXAMPLE}/${id}`, kind: 'registry' });
   }
@@ -799,6 +800,9 @@ function addVerdicts(b: DatasetBuilder): void {
     ['that an office rejected', 'crypto-status', 'refuted', 'non-authorised'],
     ['that a panel weakly recommends', 'community-guide', 'candidate', 'Weak for'],
     ['that a panel weakly advises against', 'community-guide', 'disputed', 'Weak against'],
+    ['that a review doubts', 'policy-reviews', 'unlikely', 'unlikely to help'],
+    ['without a clear effect', 'policy-reviews', 'inconclusive', 'no significant effect'],
+    ['that a survey denies', 'earth-answers', 'not_replicated', 'No'],
   ] as const;
   verdicts.forEach(([name, source, value, word], i) => {
     const id = `S${1280 + i}`;

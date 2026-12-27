@@ -7,7 +7,7 @@
     "training": {
       "title": "Do reviewers write better reviews after training?",
       "topic": "Peer review",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no impact",
       "finding": "Training had no impact on the quality of the peer review report, but the heterogeneity across studies was high (66.2 %) and the 95 % confidence interval (95 % CI) relatively large",
       "trials": 4,
@@ -26,7 +26,7 @@
     "checklist": {
       "title": "Do papers get better when reviewers use a checklist?",
       "topic": "Peer review",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "no effect",
       "finding": "[U]se of a checklist had no effect on the quality of the final manuscript as compared with the usual process",
       "effect": "Standardized mean difference 0.19; 95 % CI, –0.22 to 0.61",
@@ -54,7 +54,7 @@
     "blind-quality": {
       "title": "Do reviewers write better reviews when they do not know who wrote the paper?",
       "topic": "Peer review",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "did not affect",
       "finding": "Blinded peer review did not affect the quality of the peer review report",
       "effect": "Standardized mean difference 0.12; 95 % CI, –0.12 to 0.36",
@@ -64,7 +64,7 @@
     "blind-rejection": {
       "title": "Are fewer or more papers rejected when reviewers do not know who wrote them?",
       "topic": "Peer review",
-      "result": "not_replicated",
+      "result": "inconclusive",
       "word": "did not affect the rate of rejection",
       "finding": "Blinded peer review i.e. peer reviewers are blinded to author names and affiliation did not affect the rate of rejection",
       "effect": "Odds ratio 0.77; 95 % CI, 0.39 to 1.50",

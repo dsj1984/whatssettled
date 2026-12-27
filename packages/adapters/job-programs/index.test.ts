@@ -28,7 +28,7 @@ it('gives each outcome of a program its own rating', () => {
     factsOf("Does “Connecticut's Jobs First Program” get people off benefits in the long term?"),
   ).toMatchObject({
     page: { subfields: ['own:jobs'] },
-    positions: [{ value: 'not_replicated', original_word: 'Not supported' }],
+    positions: [{ value: 'unlikely', original_word: 'Not supported' }],
   });
   expect(
     factsOf(

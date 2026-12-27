@@ -5,7 +5,7 @@ import { manifest } from './manifest.ts';
  * advises the government. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'spoliation-panel',
   tier: 'by subject',
   guards: { minRecords: 20, maxChangePct: 10, maxGonePct: 5 },

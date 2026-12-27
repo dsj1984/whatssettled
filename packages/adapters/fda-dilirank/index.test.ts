@@ -28,7 +28,7 @@ it('takes less severe harm as harm, and an open cause as open', () => {
   expect(Object.fromEntries(said)).toEqual({
     Most: 'confirmed',
     Less: 'confirmed',
-    No: 'not_replicated',
+    No: 'unlikely',
     Ambiguous: 'stated_open',
   });
 });

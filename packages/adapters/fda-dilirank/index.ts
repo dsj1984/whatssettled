@@ -20,7 +20,8 @@ const fieldsSchema = drugSchema.omit({ title: true }).extend({ published: z.iso.
 const CONCERNS = {
   Most: 'confirmed',
   Less: 'confirmed',
-  No: 'not_replicated',
+  // The FDA saw no sign of it. That does not rule it out.
+  No: 'unlikely',
   Ambiguous: 'stated_open',
 } as const;
 
@@ -36,7 +37,7 @@ const listOf = (item: RawItem) => listSchema.parse(JSON.parse(item.body));
 /** Which approved drugs harm the liver, by their labels and by the studies. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const { published, drugs } = listOf(item);

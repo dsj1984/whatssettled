@@ -8,7 +8,7 @@ import type { Dataset } from './tables.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Raise this when a rule changes. It is stored with every disagreement. */
-export const DISCREPANCY_RULE_VERSION = 3;
+export const DISCREPANCY_RULE_VERSION = 4;
 
 type DiscrepancyType = Discrepancy['type'];
 
@@ -28,7 +28,7 @@ const CHECKED_LEVEL = 4;
 const NUMBER_RULE = 'A4';
 
 /** What stands against "confirmed" in a list of findings. */
-const DOUBTS = ['refuted', 'retracted', 'not_replicated', 'disputed', 'mixed'];
+const DOUBTS = ['refuted', 'retracted', 'not_replicated', 'unlikely', 'disputed', 'mixed'];
 
 /**
  * Whether one says yes and the other no. "Proved" and "disproved" depend on how

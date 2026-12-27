@@ -26,7 +26,11 @@ const resultSchema = z.strictObject({
     'confirmed',
     'candidate',
     'mixed',
+    // The review itself says that there is no effect, or next to none.
     'not_replicated',
+    'unlikely',
+    // It only found no clear effect, which does not rule one out.
+    'inconclusive',
     'stated_open',
     'assessed_medium',
   ]),

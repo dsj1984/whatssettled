@@ -66,6 +66,8 @@ const VERDICTS = {
   likely: 'candidate',
   mixed: 'mixed',
   not_found: 'not_replicated',
+  unlikely: 'unlikely',
+  inconclusive: 'inconclusive',
   open: 'stated_open',
   settled: 'solved_unspecified',
 } as const;

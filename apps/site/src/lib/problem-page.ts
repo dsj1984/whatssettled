@@ -5,6 +5,7 @@ import {
   dimensionsFor,
   type Explanation,
   type ExplanationBody,
+  isQuoted,
   NOT_MEDICAL_ADVICE,
   type Outcome,
   type Problem,
@@ -13,6 +14,7 @@ import {
   type Statement,
   statementPath,
   type Tier,
+  wordsOf,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
 import {
@@ -295,7 +297,9 @@ function positionLines(index: SiteIndex, statementId: string): PositionLine[] {
       source: speakerName(index, p),
       url: p.source_url,
       says: capitalize(positionWord(p)),
-      original: p.original_word,
+      original: isQuoted(p.source_id)
+        ? `In its words: “${p.original_word}”`
+        : `In detail: ${p.original_word}`,
       when: p.asserted_at ? formatDate(p.asserted_at) : `Seen on ${formatDate(p.observed_at)}`,
       notes: `${origin}. ${p.asserted_at ? '' : 'The source gives no date. '}Matched by ${p.match_rule === 'curated' ? 'a person' : `rule ${p.match_rule}`}.`,
     };
@@ -438,7 +442,7 @@ function unreachableSources(index: SiteIndex, statements: readonly Statement[]):
     const since = formatDate(lastGood?.started_at ?? p.observed_at);
     notes.set(
       source.id,
-      `${source.name} has not answered since ${since}. Its last known answer was “${p.original_word}”.`,
+      `${source.name} has not answered since ${since}. Its last known answer was ${wordsOf(p.source_id, p.original_word)}.`,
     );
   }
   return [...notes.values()];

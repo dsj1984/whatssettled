@@ -152,6 +152,16 @@ export const STATUS_GROUPS: readonly StatusGroup[] = [
     short: 'Some evidence',
   },
   {
+    slug: 'unlikely',
+    name: 'Considered unlikely',
+    short: 'Considered unlikely',
+  },
+  {
+    slug: 'no-clear-answer',
+    name: 'Studied, with no clear answer',
+    short: 'No clear answer',
+  },
+  {
     slug: 'candidate',
     name: 'Listed as a candidate',
     short: 'Candidate',
@@ -281,6 +291,7 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
     name: 'Open',
     groups: [
       'open',
+      'no-clear-answer',
       'partly-settled',
       'no-cure-yet',
       'cured-in-some-cases',
@@ -299,6 +310,7 @@ export const STATUS_FAMILIES: readonly StatusFamily[] = [
       'not-public',
       'candidate',
       'some-evidence',
+      'unlikely',
       'weakly-recommended',
       'weakly-advised-against',
       'approved-early',

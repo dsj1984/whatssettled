@@ -6,6 +6,8 @@
 export type VerdictKind =
   /** Somebody weighed the studies together and says how strong they are. */
   | 'evidence'
+  /** An organization answers a question that people ask, from what its field knows. */
+  | 'answer'
   /** A panel of experts tells people what to do. */
   | 'advice'
   /** An office allows something, or refuses it. */
@@ -21,10 +23,12 @@ const KINDS: Readonly<Record<string, VerdictKind>> = {
   'body-reviews': 'evidence',
   civic: 'evidence',
   'clingen-variants': 'evidence',
+  'climate-answers': 'answer',
   'community-guide': 'advice',
   'crime-solutions': 'evidence',
   'crypto-status': 'regulator',
   'dietary-guidelines': 'evidence',
+  'earth-answers': 'answer',
   'earth-reviews': 'evidence',
   'ema-decisions': 'regulator',
   'engineering-reviews': 'evidence',
@@ -67,6 +71,7 @@ export const VERDICT_WORDS: Readonly<Record<VerdictKind, Readonly<Record<string,
     candidate: 'supported by some evidence',
     stated_open: 'too little evidence to say',
   },
+  answer: { not_replicated: 'no' },
   advice: {
     confirmed: 'recommended',
     candidate: 'weakly recommended',

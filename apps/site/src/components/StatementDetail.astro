@@ -45,7 +45,7 @@ const { statement: s, asOf } = Astro.props;
             {s.positions.map((p) => (
               <tr role="row">
                 <th role="rowheader" scope="row"><a href={p.url}>{p.source}</a></th>
-                <td role="cell" data-l="It says">{p.says}. In its words: “{p.original}”</td>
+                <td role="cell" data-l="It says">{p.says}. {p.original}</td>
                 <td role="cell" data-l="When">{p.when}</td>
                 <td role="cell" data-l="Notes">{p.notes}</td>
               </tr>

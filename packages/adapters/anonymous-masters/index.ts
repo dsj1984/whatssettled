@@ -22,7 +22,7 @@ export const askWho = (name: string) => {
 /** Artists known only by their work, whom historians named after it. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     const pieces = wikiPieces(item.body);
@@ -46,8 +46,10 @@ export const adapter = defineAdapter({
       key: `anonymous-master:${record.native_id}`,
       title: askWho(name),
       names: [name],
-      label: 'The artist',
-      question: 'Historians gave this name to an artist whose own name is not known. Who was it?',
+      label: /\bMasters\b/.test(name) ? 'The artists' : 'The artist',
+      question: /\bMasters\b/.test(name)
+        ? 'Historians gave this name to a group of artists whose own names are not known. Who belonged to it?'
+        : 'Historians gave this name to an artist whose own name is not known. Who was it?',
       subfield: '1213',
       tier: 'interpretive',
       value: 'stated_open',

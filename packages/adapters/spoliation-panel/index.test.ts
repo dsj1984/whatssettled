@@ -36,7 +36,7 @@ it('gives the advice of the panel, and its year', () => {
     page: {
       key: 'spoliation-panel:uk-spoliation-panel-glaser-courtauld',
       title:
-        'Should eight drawings of Curt Glaser, in the Courtauld, go back to the heirs of Curt Glaser?',
+        'Did Britain’s panel on looted art advise returning eight drawings of Curt Glaser, in the Courtauld, to the heirs of Curt Glaser?',
       subfields: ['own:provenance'],
     },
     positions: [

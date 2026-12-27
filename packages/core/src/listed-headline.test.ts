@@ -148,6 +148,15 @@ describe('a word that rests on more than a list', () => {
     ],
     ['stated_open', 'evidence', 'E32', 'Too little evidence to say, according to Registry A.'],
     ['not_replicated', 'evidence', 'E15', 'Tested and not found, according to Registry A.'],
+    ['unlikely', 'evidence', 'E44', 'Considered unlikely, according to Registry A.'],
+    ['inconclusive', 'evidence', 'E45', 'No clear answer, according to Registry A.'],
+    ['not_replicated', 'answer', 'E46', 'No, according to Registry A.'],
+    [
+      'stated_open',
+      'answer',
+      'E25',
+      'Listed as open by Registry A. We have not checked whether it still is.',
+    ],
     ['confirmed', 'advice', 'E28', 'Recommended by Registry A.'],
     ['not_replicated', 'advice', 'E29', 'Advised against by Registry A.'],
     ['candidate', 'advice', 'E42', 'Weakly recommended by Registry A.'],
@@ -178,6 +187,30 @@ describe('a word that rests on more than a list', () => {
       text,
       best_claim: null,
     });
+  });
+
+  it('shows what the others say beside a source that calls it unlikely', () => {
+    const doubted = said('unlikely', 'evidence');
+    const headline = (value: string) =>
+      listedHeadline({ listed: [doubted, said(value, 'evidence', 'Registry B')], dissent: [] })
+        ?.text;
+    expect(headline('stated_open')).toBe(
+      'Considered unlikely, according to Registry A. Too little evidence to say, according to Registry B.',
+    );
+    expect(headline('candidate')).toBe(
+      'Considered unlikely, according to Registry A. There is some evidence for it, according to Registry B.',
+    );
+    expect(headline('confirmed')).toMatch(/^Sources disagree\./);
+  });
+
+  it('puts our own description of a source in no quotation marks', () => {
+    const listed = [
+      { ...said('confirmed', 'evidence'), word: 'less concern, verified', described: true },
+      { ...said('unlikely', 'evidence', 'Registry B'), word: 'Unlikely' },
+    ];
+    expect(listedHeadline({ listed, dissent: [] })?.text).toBe(
+      'Sources disagree. Registry A says less concern, verified, and Registry B says “Unlikely”.',
+    );
   });
 
   it('keeps the plain word when the sources rest on different things', () => {

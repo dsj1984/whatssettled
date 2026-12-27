@@ -10,28 +10,37 @@
   "subfield": "2202",
   "answers": {
     "power-beaming": {
-      "title": "Can a climbing robot be powered by a beam from the ground?",
+      "title": "Can a laser on the ground power a robot that climbs a cable?",
       "verdict": "settled",
       "word": "1st Place: LaserMotive, LLC",
       "entry": "Power Beaming (2005 – 2009)",
       "quote": "The goal of this space elevator challenge was to build mechanical climbers that could propel wirelessly powered ribbon-climbing robots up a vertical cable with the assistance of a ground-based power supply.",
-      "decided": "2009"
+      "decided": "2009",
+      "details": {
+        "The answer": "Yes. In 2009 a laser drove a robot up a cable of 900 meters that hung from a helicopter, at about 13 km an hour"
+      }
     },
     "lunar-lander": {
-      "title": "Can a small company build a rocket that takes off, hovers and lands as a moon lander must?",
+      "title": "Can a small company build a rocket that takes off, hovers and lands on Earth as a moon lander would?",
       "verdict": "settled",
       "word": "1st Place: Masten Space Systems",
       "entry": "Lunar Lander (2006 – 2010)",
       "quote": "[A rocket] that can achieve the altitudes and launch energies that are equivalent to what would be needed for a lunar lander.",
-      "decided": "2009"
+      "decided": "2009",
+      "details": {
+        "The answer": "Yes. Two small companies did it in tests on Earth, in 2008 and 2009"
+      }
     },
     "regolith-excavation": {
-      "title": "Can a robot dig up moon soil without a person on site?",
+      "title": "Can a remote-controlled robot dig up half a ton of simulated moon soil in half an hour?",
       "verdict": "settled",
       "word": "1st Place: Paul’s Robotics",
       "entry": "Regolith Excavation (2007 – 2009)",
       "quote": "The goal of the Regolith Excavation Challenge was to encourage the development of innovative robotic technologies for excavating lunar soil, known as regolith, autonomously or through teleoperation.",
-      "decided": "2009"
+      "decided": "2009",
+      "details": {
+        "The answer": "Yes. In a contest on Earth in 2009 the winner moved 1,103 pounds (500 kg) of simulated moon soil in 30 minutes"
+      }
     },
     "green-flight": {
       "title": "Can an aircraft fly 200 miles in two hours on less than a gallon of fuel per passenger?",
@@ -42,20 +51,26 @@
       "decided": "2011"
     },
     "sample-return-robot": {
-      "title": "Can a robot find and fetch samples on its own, without GPS?",
+      "title": "Can a robot find and fetch samples in a park on its own, without GPS?",
       "verdict": "settled",
       "word": "1st Place: West Virginia University",
       "entry": "Sample Return Robot (2012 – 2016)",
       "quote": "The goal of the Sample Return Robot Challenge was to demonstrate autonomous rover technologies that can be used to locate and retrieve specific samples without the use of Global Positioning Systems (GPS) or human intervention.",
-      "decided": "2016"
+      "decided": "2016",
+      "details": {
+        "The answer": "Yes. A robot did it in a park in Massachusetts in 2016"
+      }
     },
     "printed-habitat": {
-      "title": "Can a shelter for Mars be 3D printed from materials found there?",
+      "title": "Can a small model of a Mars shelter be 3D printed by robots on Earth?",
       "verdict": "settled",
       "word": "1st Place: AI. SpaceFactory",
       "entry": "3D Printed Habitat (2015 – 2019)",
       "quote": "The goal of the 3D Printed Habitat Challenge was to build a habitat-like structure using 3D printing technology and materials found on the surface of Mars in order to advance the technologies available for future long duration missions.",
-      "decided": "2019"
+      "decided": "2019",
+      "details": {
+        "The answer": "Yes. In 2019 teams in Illinois printed shelters at a third of the planned size, with materials like those on Mars. Nobody has printed one on Mars"
+      }
     },
     "vascular-tissue": {
       "title": "Can a centimeter of lab-grown organ tissue be kept alive for 30 days?",
@@ -64,15 +79,21 @@
       "entry": "Vascular Tissue (2016 – 2021)",
       "quote": "The goal of the Vascular Tissue Challenge was to generate artificial heart, lung, kidney, liver, muscle, or pancreas tissue in a 1cm x 1cm square, which is sufficiently vascularized to keep the tissue alive for at least 30 consecutive days.",
       "decided": "2021",
-      "subfield": "2204"
+      "subfield": "2204",
+      "details": {
+        "The answer": "Yes. Two teams printed cubes of human liver tissue about a centimeter thick that worked for 30 days in the lab"
+      }
     },
     "break-the-ice": {
-      "title": "Can robots dig and haul large amounts of icy moon soil?",
+      "title": "Can robots dig and haul large loads in a test on Earth of mining ice on the Moon?",
       "verdict": "settled",
       "word": "1st Place: Terra Engineering",
       "entry": "Break the Ice (2020 – 2024)",
       "quote": "The goal of the Break the Ice Challenge was to develop robots that can excavate and transport large amounts of icy lunar regolith on the Moon to support in-situ resource utilization, such as extracting water for life support and fuel.",
-      "decided": "2024"
+      "decided": "2024",
+      "details": {
+        "The answer": "Yes. Robots did it in Alabama in 2024, with concrete in place of frozen moon soil. None has done it on the Moon"
+      }
     }
   }
 }

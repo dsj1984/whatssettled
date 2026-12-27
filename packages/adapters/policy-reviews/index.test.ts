@@ -68,9 +68,9 @@ it('names a subject we have for each result, and none of medicine', () => {
   }
 });
 
-it('keeps apart a small effect, none and a match that is not worth it', () => {
+it('keeps apart a small effect, no clear one and a match that is not worth it', () => {
   const value = (id: string) => factsOf(id).positions[0]?.value;
   expect(value('filges-2018-class-size-reading')).toBe('confirmed');
-  expect(value('filges-2018-class-size-mathematics')).toBe('not_replicated');
+  expect(value('filges-2018-class-size-mathematics')).toBe('inconclusive');
   expect(value('clinton-lisell-2024-matching')).toBe('mixed');
 });

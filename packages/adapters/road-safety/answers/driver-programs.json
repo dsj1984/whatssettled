@@ -507,7 +507,7 @@
     },
     "violator-school": {
       "title": "Does sending drivers to traffic school instead of punishing them make roads safer?",
-      "verdict": "not_found",
+      "verdict": "unlikely",
       "word": "unlikely to be effective for improving safety",
       "entry": "Diversion and Plea Agreements /Traffic Violator School",
       "topic": "Speed"
@@ -611,7 +611,7 @@
     },
     "helmet-promotion": {
       "title": "Do campaigns make more motorcyclists wear a helmet where no law does?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "there is little evidence that these efforts to educate and promote helmet use among motorcyclists in the absence of universal helmet laws are effective",
       "entry": "Motorcycle Helmet Use Promotion Programs",
       "topic": "Motorcycles"
@@ -719,7 +719,7 @@
     },
     "teen-phone-bans": {
       "title": "Do phone bans for young drivers make them use their phones less?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "Cell phone restrictions do not seem to reduce young drivers’ phone use",
       "entry": "GDL Cell Phone Restrictions",
       "topic": "Young drivers"
@@ -814,7 +814,7 @@
     },
     "older-classroom": {
       "title": "Do classroom courses reduce crashes of older drivers?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "none of the courses have been shown to reduce crashes",
       "entry": "Formal Courses for Older Drivers (Classroom Only)",
       "topic": "Older drivers"
@@ -926,7 +926,7 @@
     },
     "driver-training-walkers": {
       "title": "Does training drivers about pedestrians reduce crashes?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "Driver training alone has not been shown to reduce overall crash rates",
       "entry": "Driver Training",
       "topic": "Pedestrians"
@@ -1044,21 +1044,21 @@
     },
     "bright-clothing-laws": {
       "title": "Do laws that make cyclists wear bright clothing prevent crashes?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "found no evidence of a relationship between the legislation and a change in crashes",
       "entry": "Rider Conspicuity Laws",
       "topic": "Cyclists"
     },
     "driver-training-cyclists": {
       "title": "Does training drivers about cyclists reduce crashes?",
-      "verdict": "not_found",
+      "verdict": "inconclusive",
       "word": "There is no evidence indicating that this countermeasure is effective",
       "entry": "Driver Training",
       "topic": "Cyclists"
     },
     "adult-bike-education": {
       "title": "Do cycling courses for adults prevent crashes?",
-      "verdict": "not_found",
+      "verdict": "unlikely",
       "word": "This measure is unlikely to be effective in reducing crashes",
       "entry": "Bicycle Safety Education for Adult Cyclists",
       "topic": "Cyclists"

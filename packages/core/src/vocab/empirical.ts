@@ -7,6 +7,10 @@ export const empirical = {
     'confirmed',
     'mixed',
     'not_replicated',
+    // It is thought not to be so, and nobody has ruled it out.
+    'unlikely',
+    // The studies were weighed together and point neither way.
+    'inconclusive',
     'disputed',
     'refuted',
     'retracted',

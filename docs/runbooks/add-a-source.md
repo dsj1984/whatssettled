@@ -67,7 +67,9 @@ page: {
   in `topic`, as in `packages/core/src/statement-topic.ts`, and the page lists them. Its
   position is `partly_settled` while the source doubts one of them.
 - Set `our_words: true` beside `facts` when the source has no such sentence and
-  the adapter words it. `original_word` must always be the source's own.
+  the adapter words it. `original_word` is the source's own word.
+  Where a source has only a mark, a number or a place on a list, describe it and add the
+  source to `packages/core/src/source-words.ts`, so that no page puts it in quotation marks.
 - Give a position a `said_by` when the source passes on the verdict of somebody
   else. It is the ID of an actor in the same record.
 - A claim in the record is about that page. To be about another page, use

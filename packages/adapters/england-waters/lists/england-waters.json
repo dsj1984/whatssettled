@@ -80,7 +80,8 @@
             ["Tributary of River Uck north of Uckfield", "", "GB107041012700"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3000"
     },
     "aire-and-calder": {
       "title": "How healthy are the rivers and lakes of the Aire and Calder catchment?",
@@ -228,7 +229,8 @@
             ["Red Beck, Source to Calder and Hebble Navigation", "", "GB104027062720"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3001"
     },
     "alt-and-crossens": {
       "title": "How healthy are the rivers and lakes of the Alt and Crossens catchment?",
@@ -255,7 +257,8 @@
           "name": "Poor",
           "entries": [["Downholland (Lydiate/Cheshires Lines) Brook", "", "GB112069060640"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3002"
     },
     "anglian-awb": {
       "title": "How healthy are the canals and other built waters of the Anglian region?",
@@ -274,7 +277,8 @@
             ["Grantham Canal, upper section", "Canal", "GB70510522"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2000"
     },
     "anglian-gw": {
       "title": "How healthy is the groundwater of the Anglian region?",
@@ -332,7 +336,8 @@
             ["Witham Limestone Unit", "Poor amount and poor chemistry", "GB40501G444800"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1000"
     },
     "anglian-trac": {
       "title": "How healthy are the estuaries and coasts of the Anglian region?",
@@ -389,7 +394,8 @@
             ["WITHAM", "Estuary", "GB530503000100"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3003"
     },
     "arun-and-western-streams": {
       "title": "How healthy are the rivers and lakes of the Arun and Western Streams catchment?",
@@ -455,7 +461,8 @@
             ["Pagham Rife", "", "GB107041012880"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3004"
     },
     "avon-bristol-and-somerset-north-streams": {
       "title": "How healthy are the rivers and lakes of the Avon Bristol and Somerset North Streams catchment?",
@@ -584,7 +591,8 @@
             ["Worton Str - source to conf Semington Bk", "", "GB109053022210"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3005"
     },
     "avon-hampshire": {
       "title": "How healthy are the rivers and lakes of the Avon Hampshire catchment?",
@@ -658,7 +666,8 @@
             ["Wylye (Headwaters)", "", "GB108043022520"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3006"
     },
     "avon-warwickshire": {
       "title": "How healthy are the rivers and lakes of the Avon Warwickshire catchment?",
@@ -764,7 +773,8 @@
             ["Tach Bk - source to conf R Avon", "", "GB109054043740"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3007"
     },
     "broadland-rivers": {
       "title": "How healthy are the rivers and lakes of the Broadland Rivers catchment?",
@@ -873,7 +883,8 @@
             ["Waveney (Frenze Beck to Dove)", "", "GB105034045780"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3008"
     },
     "cam-and-ely-ouse": {
       "title": "How healthy are the rivers and lakes of the Cam and Ely Ouse catchment?",
@@ -972,7 +983,8 @@
           "name": "Bad",
           "entries": [["Hawstead Tributary", "", "GB105033042930"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3009"
     },
     "cherwell-and-ray": {
       "title": "How healthy are the rivers and lakes of the Cherwell and Ray catchment?",
@@ -1035,7 +1047,8 @@
             ["Summerstown Ditch and Launton and Cutters Brook", "", "GB106039030120"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3012"
     },
     "colne": {
       "title": "How healthy are the rivers and lakes of the Colne catchment?",
@@ -1089,7 +1102,8 @@
           "name": "Bad",
           "entries": [["Colne (upper east arm including Mimshall Brook)", "", "GB106039029850"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3017"
     },
     "cornwall-west-and-the-fal": {
       "title": "How healthy are the rivers and lakes of the Cornwall West and the Fal catchment?",
@@ -1165,7 +1179,8 @@
             ["Upper River Cober", "", "GB108048001171"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3113"
     },
     "cotswolds": {
       "title": "How healthy are the rivers and lakes of the Cotswolds catchment?",
@@ -1228,7 +1243,8 @@
             ["Wadley Stream (Source to Thames at Duxford)", "", "GB106039023770"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3021"
     },
     "cuckmere-and-pevensey-levels": {
       "title": "How healthy are the rivers and lakes of the Cuckmere and Pevensey Levels catchment?",
@@ -1267,7 +1283,8 @@
             ["Langney Sewer at Eastbourne", "", "GB107041006650"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3022"
     },
     "darent-and-cray": {
       "title": "How healthy are the rivers and lakes of the Darent and Cray catchment?",
@@ -1288,7 +1305,8 @@
             ["Upper Darent", "", "GB106040024221"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3023"
     },
     "dee": {
       "title": "How healthy are the rivers and lakes of the Dee catchment?",
@@ -1400,7 +1418,8 @@
             ["Wye from Monk's Dale to Derwent", "", "GB104028057820"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3026"
     },
     "derwent-humber": {
       "title": "How healthy are the rivers and lakes of the Derwent Humber catchment?",
@@ -1499,7 +1518,8 @@
             ["Ruston Beck catchment (trib of Derwent)", "", "GB104027067900"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3027"
     },
     "derwent-north-west": {
       "title": "How healthy are the rivers and lakes of the Derwent North West catchment?",
@@ -1569,7 +1589,8 @@
             ["Stonethwaite Beck", "", "GB112075070340"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3028"
     },
     "devon-east": {
       "title": "How healthy are the rivers and lakes of the Devon East catchment?",
@@ -1680,7 +1701,8 @@
             ["Weaver", "", "GB108045009110"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3033"
     },
     "devon-south": {
       "title": "How healthy are the rivers and lakes of the Devon South catchment?",
@@ -1769,7 +1791,8 @@
             ["Wash", "", "GB108046005080"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3081"
     },
     "don-and-rother": {
       "title": "How healthy are the rivers and lakes of the Don and Rother catchment?",
@@ -1885,7 +1908,8 @@
           "name": "Bad",
           "entries": [["Winscar Reservoir", "Lake", "GB30431876"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3029"
     },
     "dorset": {
       "title": "How healthy are the rivers and lakes of the Dorset catchment?",
@@ -1981,7 +2005,8 @@
             ["Wareham Forest Stream", "", "GB108044010050"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3030"
     },
     "douglas": {
       "title": "How healthy are the rivers and lakes of the Douglas catchment?",
@@ -2017,7 +2042,8 @@
             ["Yarrow US Big Lodge Water", "", "GB112070064951"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3031"
     },
     "dove": {
       "title": "How healthy are the rivers and lakes of the Dove catchment?",
@@ -2074,7 +2100,8 @@
           "name": "Bad",
           "entries": [["Alders Bk", "", "GB104028052470"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3032"
     },
     "east-hampshire": {
       "title": "How healthy are the rivers and lakes of the East Hampshire catchment?",
@@ -2108,7 +2135,8 @@
           "name": "Bad",
           "entries": [["Alver", "", "GB107042011370"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3034"
     },
     "eden-and-esk": {
       "title": "How healthy are the rivers and lakes of the Eden and Esk catchment?",
@@ -2242,7 +2270,8 @@
             ["Pow Beck (Eden and Esk)", "", "GB102076073780"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3036"
     },
     "esk-and-coast": {
       "title": "How healthy are the rivers and lakes of the Esk and Coast catchment?",
@@ -2287,7 +2316,8 @@
             ["Rigg Mill Bk/Long Mill Bk catch (trib of Esk)", "", "GB104027068140"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3037"
     },
     "essex-combined": {
       "title": "How healthy are the rivers and lakes of the Essex Combined catchment?",
@@ -2383,7 +2413,8 @@
           "name": "Bad",
           "entries": [["Chelmer (u/s Gt. Easton)", "", "GB105037041220"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3018"
     },
     "essex-south": {
       "title": "How healthy are the rivers and lakes of the Essex South catchment?",
@@ -2399,7 +2430,8 @@
             ["Mardyke (West Tributary)", "", "GB106037028080"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3084"
     },
     "gloucestershire-and-the-vale": {
       "title": "How healthy are the rivers and lakes of the Gloucestershire and the Vale catchment?",
@@ -2473,7 +2505,8 @@
           "name": "Bad",
           "entries": [["Derry Brook", "", "GB106039023620"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3038"
     },
     "hull-and-east-riding": {
       "title": "How healthy are the rivers and lakes of the Hull and East Riding catchment?",
@@ -2549,7 +2582,8 @@
             ["Lowthorpe/Kelk/Foston Bks from Source to Frodingham Beck", "", "GB104026067101"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3039"
     },
     "humber-awb": {
       "title": "How healthy are the canals and other built waters of the Humber region?",
@@ -2647,7 +2681,8 @@
             ["Wyreley and Essington, Daw End and Rushall Canals", "Canal", "GB70410541"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2001"
     },
     "humber-gw": {
       "title": "How healthy is the groundwater of the Humber region?",
@@ -2746,7 +2781,8 @@
             ["Wharfe & Lower Ouse Sherwood Sandstone", "Poor chemistry", "GB40401G702400"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1006"
     },
     "humber-trac": {
       "title": "How healthy are the estuaries and coasts of the Humber region?",
@@ -2771,7 +2807,8 @@
             ["Yorkshire South", "Coastal water", "GB640402491000"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3040"
     },
     "idle-and-torne": {
       "title": "How healthy are the rivers and lakes of the Idle and Torne catchment?",
@@ -2840,7 +2877,8 @@
           "name": "Bad",
           "entries": [["Anston Brook from Source to Ryton", "", "GB104028058210"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3041"
     },
     "irwell": {
       "title": "How healthy are the rivers and lakes of the Irwell catchment?",
@@ -2918,7 +2956,8 @@
           "name": "Bad",
           "entries": [["Wince Brook", "", "GB112069061120"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3042"
     },
     "isle-of-wight": {
       "title": "How healthy are the rivers and lakes of the Isle of Wight catchment?",
@@ -2944,7 +2983,8 @@
           "name": "Poor",
           "entries": [["Wroxall Stream", "", "GB107101006210"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3043"
     },
     "kennet-and-trib": {
       "title": "How healthy are the rivers and lakes of the Kennet and Tributaries catchment?",
@@ -3000,7 +3040,8 @@
             ["West End Brook (tributary of Foudry Brook)", "", "GB106039017300"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3044"
     },
     "kent-north": {
       "title": "How healthy are the rivers and lakes of the Kent North catchment?",
@@ -3016,7 +3057,8 @@
           "name": "Poor",
           "entries": [["White Drain", "", "GB106040018560"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3063"
     },
     "kent-and-leven": {
       "title": "How healthy are the rivers and lakes of the Kent and Leven catchment?",
@@ -3100,7 +3142,8 @@
           "name": "Bad",
           "entries": [["Leighton Beck", "", "GB112073071040"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3045"
     },
     "lee-upper": {
       "title": "How healthy are the rivers and lakes of the Lee Upper catchment?",
@@ -3146,7 +3189,8 @@
             ["Little Hallingbury Brook", "", "GB106038033250"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3105"
     },
     "loddon-and-trib": {
       "title": "How healthy are the rivers and lakes of the Loddon and Tributaries catchment?",
@@ -3197,7 +3241,8 @@
           "name": "Bad",
           "entries": [["Twyford Brook", "", "GB106039023190"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3048"
     },
     "london": {
       "title": "How healthy are the rivers and lakes of the London catchment?",
@@ -3271,7 +3316,8 @@
             ["Wandle (Carshalton Branch at Carshalton)", "", "GB106039017640"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3049"
     },
     "louth-grimsby-and-ancholme": {
       "title": "How healthy are the rivers and lakes of the Louth Grimsby and Ancholme catchment?",
@@ -3334,7 +3380,8 @@
             ["Skitter Beck / East Halton Beck", "", "GB104029067655"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3050"
     },
     "lune": {
       "title": "How healthy are the rivers and lakes of the Lune catchment?",
@@ -3400,7 +3447,8 @@
           "name": "Bad",
           "entries": [["Fen Beck", "", "GB112072066090"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3053"
     },
     "maidenhead-and-sunbury": {
       "title": "How healthy are the rivers and lakes of the Maidenhead and Sunbury catchment?",
@@ -3439,7 +3487,8 @@
             ["Wraysbury Lake", "Lake", "GB30642430"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3054"
     },
     "medway": {
       "title": "How healthy are the rivers and lakes of the Medway catchment?",
@@ -3526,7 +3575,8 @@
             ["Upper Eridge Stream", "", "GB106040013370"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3055"
     },
     "mersey-lower": {
       "title": "How healthy are the rivers and lakes of the Mersey Lower catchment?",
@@ -3573,7 +3623,8 @@
             ["Glaze", "", "GB112069061420"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3051"
     },
     "mersey-upper": {
       "title": "How healthy are the rivers and lakes of the Mersey Upper catchment?",
@@ -3687,7 +3738,8 @@
             ["Sinderland Brook", "", "GB112069060980"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3106"
     },
     "mole": {
       "title": "How healthy are the rivers and lakes of the Mole catchment?",
@@ -3734,7 +3786,8 @@
             ["Mole - Horley to Dorking", "", "GB106039017625"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3058"
     },
     "nene": {
       "title": "How healthy are the rivers and lakes of the Nene catchment?",
@@ -3825,7 +3878,8 @@
             ["Harrowden Brook (Nene)", "", "GB105032045080"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3059"
     },
     "new-forest": {
       "title": "How healthy are the rivers and lakes of the New Forest catchment?",
@@ -3866,7 +3920,8 @@
             ["Sowley Pond", "Lake", "GB30745790"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3060"
     },
     "north-cornwall-seaton-looe-and-fowey": {
       "title": "How healthy are the rivers and lakes of the North Cornwall Seaton Looe and Fowey catchment?",
@@ -3940,7 +3995,8 @@
             ["Valency", "", "GB108049007170"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3061"
     },
     "north-devon": {
       "title": "How healthy are the rivers and lakes of the North Devon catchment?",
@@ -4062,7 +4118,8 @@
           "name": "Bad",
           "entries": [["Lower East Lyn River", "", "GB108051020611"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3062"
     },
     "north-norfolk-rivers": {
       "title": "How healthy are the rivers and lakes of the North Norfolk Rivers catchment?",
@@ -4090,7 +4147,8 @@
           "name": "Bad",
           "entries": [["Binham Tributary", "", "GB105034055830"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3064"
     },
     "north-west-awb": {
       "title": "How healthy are the canals and other built waters of the North West region?",
@@ -4136,7 +4194,8 @@
             ]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2002"
     },
     "north-west-gw": {
       "title": "How healthy is the groundwater of the North West region?",
@@ -4200,7 +4259,8 @@
             ]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1009"
     },
     "north-west-norfolk": {
       "title": "How healthy are the rivers and lakes of the North West Norfolk catchment?",
@@ -4231,7 +4291,8 @@
             ["Relief Channel", "", "GB205033047665"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3065"
     },
     "north-west-trac": {
       "title": "How healthy are the estuaries and coasts of the North West region?",
@@ -4273,7 +4334,8 @@
             ["RIBBLE", "Estuary", "GB531207112400"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3066"
     },
     "northumberland-rivers": {
       "title": "How healthy are the rivers and lakes of the Northumberland Rivers catchment?",
@@ -4384,7 +4446,8 @@
           "name": "Bad",
           "entries": [["Lyne from Source to Tidal Limit", "", "GB103022076820"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3067"
     },
     "northumbria-awb": {
       "title": "How healthy are the canals and other built waters of the Northumbria region?",
@@ -4399,7 +4462,8 @@
             ["Hunstanworth Moor", "Channel that moves water", "GB803100075"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2003"
     },
     "northumbria-gw": {
       "title": "How healthy is the groundwater of the Northumbria region?",
@@ -4431,7 +4495,8 @@
             ["Wear Carboniferous Limestone and Coal Measures", "Poor chemistry", "GB40302G701600"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1010"
     },
     "northumbria-trac": {
       "title": "How healthy are the estuaries and coasts of the Northumbria region?",
@@ -4463,7 +4528,8 @@
             ["WEAR", "Estuary", "GB510302402900"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3068"
     },
     "old-bedford-and-middle-level": {
       "title": "How healthy are the rivers and lakes of the Old Bedford and Middle Level catchment?",
@@ -4482,7 +4548,8 @@
             ["Old Bedford River / River Delph (inc The Hundred Foot Washes)", "", "GB205033000060"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3069"
     },
     "ouse-upper-and-bedford": {
       "title": "How healthy are the rivers and lakes of the Ouse Upper and Bedford catchment?",
@@ -4601,7 +4668,8 @@
           "name": "Bad",
           "entries": [["Harrowden Brook", "", "GB105033038010"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3104"
     },
     "ribble": {
       "title": "How healthy are the rivers and lakes of the Ribble catchment?",
@@ -4712,7 +4780,8 @@
             ["Trawden Brook", "", "GB112071065160"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3070"
     },
     "roding-beam-and-ingrebourne": {
       "title": "How healthy are the rivers and lakes of the Roding Beam and Ingrebourne catchment?",
@@ -4743,7 +4812,8 @@
             ["Ingrebourne", "", "GB106037028130"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3071"
     },
     "rother": {
       "title": "How healthy are the rivers and lakes of the Rother catchment?",
@@ -4808,7 +4878,8 @@
             ["Upper Newmill Channel", "", "GB107040019690"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3072"
     },
     "severn-england-awb": {
       "title": "How healthy are the canals and other built waters of the Severn England region?",
@@ -4869,7 +4940,8 @@
             ]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2004"
     },
     "severn-england-gw": {
       "title": "How healthy is the groundwater of the Severn England region?",
@@ -4943,7 +5015,8 @@
             ["Wye Secondary Devonian ORS", "Poor chemistry", "GB40902G205200"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1011"
     },
     "severn-england-trac": {
       "title": "How healthy are the estuaries and coasts of the Severn England region?",
@@ -4959,7 +5032,8 @@
             ["SEVERN UPPER", "Estuary", "GB530905415403"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3073"
     },
     "severn-middle-shropshire": {
       "title": "How healthy are the rivers and lakes of the Severn Middle Shropshire catchment?",
@@ -5023,7 +5097,8 @@
             ["Tributary - source to conf R Roden", "", "GB109054054980"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3074"
     },
     "severn-middle-worcestershire": {
       "title": "How healthy are the rivers and lakes of the Severn Middle Worcestershire catchment?",
@@ -5098,7 +5173,8 @@
           "name": "Bad",
           "entries": [["Burlington Bk - source to conf Neachley Bk", "", "GB109054050080"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3075"
     },
     "severn-uplands": {
       "title": "How healthy are the rivers and lakes of the Severn Uplands catchment?",
@@ -5148,7 +5224,8 @@
           "name": "Bad",
           "entries": [["Rea Bk - conf Pontesford Bk to conf R Severn", "", "GB109054049630"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3076"
     },
     "severn-vale": {
       "title": "How healthy are the rivers and lakes of the Severn Vale catchment?",
@@ -5219,7 +5296,8 @@
             ["Westbury Bk - source to mouth", "", "GB109054032770"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3077"
     },
     "soar": {
       "title": "How healthy are the rivers and lakes of the Soar catchment?",
@@ -5294,7 +5372,8 @@
           "name": "Bad",
           "entries": [["Hemington Brook Catchment (trib of the Soar)", "", "GB104028047410"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3078"
     },
     "solway-tweed-gw": {
       "title": "How healthy is the groundwater of the Solway Tweed region?",
@@ -5321,7 +5400,8 @@
             ["Till Fell Sandstone", "Poor amount and poor chemistry", "GB40302G703700"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1013"
     },
     "solway-tweed-trac": {
       "title": "How healthy are the estuaries and coasts of the Solway Tweed region?",
@@ -5337,7 +5417,8 @@
           "name": "Poor",
           "entries": [["SOLWAY", "Estuary", "GB530207614700"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3079"
     },
     "somerset-south-and-west": {
       "title": "How healthy are the rivers and lakes of the Somerset South and West catchment?",
@@ -5471,7 +5552,8 @@
             ["Wriggle River", "", "GB108052015540"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3080"
     },
     "south-east-awb": {
       "title": "How healthy are the canals and other built waters of the South East region?",
@@ -5490,7 +5572,8 @@
             ["Wey and Arun Canal (Pallingham Section)", "Canal", "GB70710020"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2006"
     },
     "south-east-gw": {
       "title": "How healthy is the groundwater of the South East region?",
@@ -5545,7 +5628,8 @@
             ["Worthing chalk", "Poor amount and poor chemistry", "GB40701G505300"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1014"
     },
     "south-east-trac": {
       "title": "How healthy are the estuaries and coasts of the South East region?",
@@ -5597,7 +5681,8 @@
             ["Whitstable Bay", "Estuary", "GB640604290000"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3082"
     },
     "south-west-awb": {
       "title": "How healthy are the canals and other built waters of the South West region?",
@@ -5619,7 +5704,8 @@
             ["Wheal Jewel Leat", "Channel that moves water", "GB808100107"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2008"
     },
     "south-west-gw": {
       "title": "How healthy is the groundwater of the South West region?",
@@ -5687,7 +5773,8 @@
             ["Yeovil Bridport Sands / Inferior Oolite", "Poor chemistry", "GB40801G804000"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1016"
     },
     "south-west-lakes": {
       "title": "How healthy are the rivers and lakes of the South West Lakes catchment?",
@@ -5746,7 +5833,8 @@
           "name": "Poor",
           "entries": [["Duddon - Upper", "", "GB112074069940"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3085"
     },
     "south-west-trac": {
       "title": "How healthy are the estuaries and coasts of the South West region?",
@@ -5813,7 +5901,8 @@
           "name": "Poor",
           "entries": [["KINGSBRIDGE", "Estuary", "GB520804609000"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3086"
     },
     "stour": {
       "title": "How healthy are the rivers and lakes of the Stour catchment?",
@@ -5859,7 +5948,8 @@
           "name": "Bad",
           "entries": [["Upper Dour", "", "GB107040019490"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3087"
     },
     "suffolk-east": {
       "title": "How healthy are the rivers and lakes of the Suffolk East catchment?",
@@ -5928,7 +6018,8 @@
           "name": "Bad",
           "entries": [["Hundred River", "", "GB105035046260"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3035"
     },
     "swale-ure-nidd-and-ouse-upper": {
       "title": "How healthy are the rivers and lakes of the Swale Ure Nidd and Ouse Upper catchment?",
@@ -6089,7 +6180,8 @@
             ["The Foss", "", "GB104027063730"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3088"
     },
     "tamar": {
       "title": "How healthy are the rivers and lakes of the Tamar catchment?",
@@ -6171,7 +6263,8 @@
           "name": "Bad",
           "entries": [["Derril Water", "", "GB108047008070"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3089"
     },
     "tame-anker-and-mease": {
       "title": "How healthy are the rivers and lakes of the Tame Anker and Mease catchment?",
@@ -6248,7 +6341,8 @@
             ["Sneyd Brook from Source to Tame (W/hampton Arm)", "", "GB104028046950"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3090"
     },
     "tees": {
       "title": "How healthy are the rivers and lakes of the Tees catchment?",
@@ -6363,7 +6457,8 @@
             ["Stainsby Beck Catchment (trib of Tidal Tees)", "", "GB103025072180"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3093"
     },
     "teme": {
       "title": "How healthy are the rivers and lakes of the Teme catchment?",
@@ -6432,7 +6527,8 @@
             ["Suckley Bk - source to conf Leigh Bk", "", "GB109054039940"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3096"
     },
     "test-and-itchen": {
       "title": "How healthy are the rivers and lakes of the Test and Itchen catchment?",
@@ -6488,7 +6584,8 @@
           "name": "Bad",
           "entries": [["Bow Lake", "", "GB107042016650"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3097"
     },
     "thames-awb": {
       "title": "How healthy are the canals and other built waters of the Thames region?",
@@ -6534,7 +6631,8 @@
             ["Upper Duke of Northumberland's River", "Channel that moves water", "GB806100108"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/2010"
     },
     "thames-gw": {
       "title": "How healthy is the groundwater of the Thames region?",
@@ -6600,7 +6698,8 @@
             ["West Kent Tertiaries", "Poor chemistry", "GB40602G501900"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/1019"
     },
     "thames-trac": {
       "title": "How healthy are the estuaries and coasts of the Thames region?",
@@ -6627,7 +6726,8 @@
             ["West Thurrock Lagoon", "Estuary", "GB560604017900"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3099"
     },
     "thames-and-chilterns-south": {
       "title": "How healthy are the rivers and lakes of the Thames and Chilterns South catchment?",
@@ -6681,7 +6781,8 @@
           "name": "Bad",
           "entries": [["Holton Brook and tributaries", "", "GB106039030360"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3098"
     },
     "till": {
       "title": "How healthy are the rivers and lakes of the Till catchment?",
@@ -6722,7 +6823,8 @@
             ["Wooler Water from Source to Harthope Burn", "", "GB102021072910"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3100"
     },
     "trent-lower-and-erewash": {
       "title": "How healthy are the rivers and lakes of the Trent Lower and Erewash catchment?",
@@ -6832,7 +6934,8 @@
             ["The Fleet Upper Catchment (trib of Trent)", "", "GB104028053430"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3052"
     },
     "trent-valley-staffordshire": {
       "title": "How healthy are the rivers and lakes of the Trent Valley Staffordshire catchment?",
@@ -6899,7 +7002,8 @@
             ["Trent from Source to Ford Green Brook", "", "GB104028053400"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3101"
     },
     "tweed": {
       "title": "How healthy are the rivers and lakes of the Tweed catchment?",
@@ -6918,7 +7022,8 @@
           "name": "Moderate",
           "entries": [["Willow Burn Catchment (Trib of Tweed)", "", "GB102021073010"]]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3102"
     },
     "tyne": {
       "title": "How healthy are the rivers and lakes of the Tyne catchment?",
@@ -7063,7 +7168,8 @@
             ["Tipalt Burn from Source to South Tyne", "", "GB103023075580"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3103"
     },
     "waver-and-wampool": {
       "title": "How healthy are the rivers and lakes of the Waver and Wampool catchment?",
@@ -7096,7 +7202,8 @@
             ["Crummock Beck u/s Holme Dub", "", "GB102075073480"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3109"
     },
     "wear": {
       "title": "How healthy are the rivers and lakes of the Wear catchment?",
@@ -7188,7 +7295,8 @@
             ["Pittington Beck from Coalford to Old Durham Beck", "", "GB103024077540"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3110"
     },
     "weaver-gowy": {
       "title": "How healthy are the rivers and lakes of the Weaver Gowy catchment?",
@@ -7296,7 +7404,8 @@
             ["Wistaston Brook", "", "GB112068055280"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3111"
     },
     "welland": {
       "title": "How healthy are the rivers and lakes of the Welland catchment?",
@@ -7362,7 +7471,8 @@
             ["Uppingham Brook", "", "GB105031050530"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3112"
     },
     "wey-and-trib": {
       "title": "How healthy are the rivers and lakes of the Wey and Tributaries catchment?",
@@ -7440,7 +7550,8 @@
             ["Virginia Water", "Lake", "GB30642691"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3114"
     },
     "wharfe-and-ouse-lower": {
       "title": "How healthy are the rivers and lakes of the Wharfe and Ouse Lower catchment?",
@@ -7521,7 +7632,8 @@
             ["Thorner Beck Catchment (trib of Wharfe)", "", "GB104027063950"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3115"
     },
     "witham": {
       "title": "How healthy are the rivers and lakes of the Witham catchment?",
@@ -7628,7 +7740,8 @@
             ["Waring", "", "GB105030062200"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3116"
     },
     "wye-mc": {
       "title": "How healthy are the rivers and lakes of the Wye MC catchment?",
@@ -7744,7 +7857,8 @@
             ["Woodplumpton Brook", "", "GB112072065760"]
           ]
         }
-      ]
+      ],
+      "url": "https://environment.data.gov.uk/catchment-planning/ManagementCatchment/3119"
     }
   }
 }

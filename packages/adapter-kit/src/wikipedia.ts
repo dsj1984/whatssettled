@@ -114,6 +114,8 @@ export interface ListedQuestion {
     | 'mixed'
     | 'partly_settled'
     | 'not_replicated'
+    | 'unlikely'
+    | 'inconclusive'
     | 'refuted'
     | 'disputed'
     | 'candidate'

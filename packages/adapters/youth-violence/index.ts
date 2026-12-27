@@ -28,7 +28,7 @@ const EFFECTS = {
   'likely to result in large reductions in': true,
   'likely to result in moderate reduction in': true,
   'likely to result in small reductions in': true,
-  'unlikely to have an effect on': false,
+  'unlikely to have an effect on': 'unlikely',
   'likely to increase': false,
   'not enough evidence': null,
 } as const;
@@ -67,13 +67,14 @@ function verdictOf({ effect, quality }: z.infer<typeof fieldsSchema>) {
   // The Toolkit has "very low confidence" in a rating of one.
   if (works === null || quality <= 1) return 'stated_open';
   if (!works) return 'not_replicated';
+  if (works === 'unlikely') return works;
   return quality >= HIGH_QUALITY ? 'confirmed' : 'candidate';
 }
 
 /** What keeps young people from violence, as the Youth Endowment Fund rates it. */
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse: approachesIn,
 

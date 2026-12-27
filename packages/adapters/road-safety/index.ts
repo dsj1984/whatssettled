@@ -6,7 +6,7 @@ import { manifest } from './manifest.ts';
  * studies or more agree, likely when only one does, and open when none is clear. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'road-safety',
   guards: { minRecords: 210, maxChangePct: 10, maxGonePct: 5 },
 });
