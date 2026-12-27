@@ -98,6 +98,15 @@ test('the menu leads to every field, and the page takes the color of its area', 
   await expect(page.locator('body')).not.toHaveAttribute('data-area');
 });
 
+test('About is in sight as soon as the menu opens', async ({ page }) => {
+  await page.goto(PAGES.home);
+  const about = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'About' });
+  if (!(await about.isVisible())) await page.locator('#menu summary').click();
+  await expect(about).toBeInViewport({ ratio: 1 });
+  await about.click();
+  await expect(page).toHaveURL(PAGES.about);
+});
+
 test('typing on a list searches inside it', async ({ page }) => {
   await page.goto('/browse/field/mathematics/number-theory');
   await page.getByRole('searchbox').fill('riemann');
