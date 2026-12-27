@@ -5,14 +5,17 @@ import type { AreaMenu } from '../lib/site-info.ts';
 interface Props {
   areas: readonly AreaMenu[];
   current: boolean;
-  /** The rest of the menu, which has no room of its own on a phone. */
+  /** The rest of the menu, which has no room of its own on a phone. It comes first there. */
   others: readonly { id: string; text: string }[];
 }
 const { areas, current, others } = Astro.props;
 ---
 <details class="menu" id="menu">
-  <summary class:list={{ on: current }}>Fields</summary>
+  <summary class:list={{ on: current }}><span class="wide">Fields</span><span class="narrow">Menu</span></summary>
   <div class="mega">
+    <ul class="mega-top narrow">
+      {others.map(({ id, text }) => <li><a href={`/${id}`}>{text}</a></li>)}
+    </ul>
     {
       areas.map((area) => (
         <div data-area={area.slug}>
@@ -33,7 +36,6 @@ const { areas, current, others } = Astro.props;
     <ul class="mega-end">
       <li><a href="/browse">All problems</a></li>
       <li class="small dim">Some problems are in more than one field.</li>
-      {others.map(({ id, text }) => <li class="narrow"><a href={`/${id}`}>{text}</a></li>)}
     </ul>
   </div>
 </details>
