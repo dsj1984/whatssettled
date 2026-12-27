@@ -78,7 +78,10 @@ Every page about something is built the same way, whatever its field.
 
 1. The band: area and field, any caution, the title, the question in one line, and the
    `DateLine`: when its sources were last checked and when the page last changed.
-2. `Answer`: "Where it stands", on glass. A reader who stops here has the answer.
+2. `Answer`: "Where it stands", on glass. A reader who stops here has the answer. When a
+   source answers a question on an entry page, its answer comes first and who says so
+   below it. `lib/listed-answer.ts` knows where each source keeps its answer: give a new
+   source a fact named "The answer", or a line there.
 3. Links to the sections, only on a page with four or more of them.
 4. One `Section` for each thing the page has. Its name and a short note are on the left
    and stay in view, and what it holds is on the right. On a phone the name is on top.

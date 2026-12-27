@@ -271,11 +271,10 @@ describe('the answer to a settled question', () => {
     const explanation = must(states.explanationsByProblem, 'P7')[0];
     if (!explanation) throw new Error('There is no explanation');
     data.explanations.push({ ...explanation, id: `${listed}.en.v1`, problem_id: listed });
-    const names = () => {
-      const index = indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true });
-      return pageOf(listed, index).listed?.facts.map(({ name }) => name);
-    };
-    expect(names()).toEqual(['The answer', 'Year']);
+    const built = () => pageOf(listed, indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true }));
+    const names = () => built().listed?.facts.map(({ name }) => name);
+    expect(built().answer?.text).toBe('No');
+    expect(names()).toEqual(['Year']);
     data.outcomes.push({
       problem_id: listed,
       explanation_id: `${listed}.en.v1`,
@@ -287,6 +286,7 @@ describe('the answer to a settled question', () => {
       prompt_version: 'p',
       created_at: '2026-12-27T00:00:00Z',
     });
+    expect(built().answer).toBeNull();
     expect(names()).toEqual(['Year']);
   });
 

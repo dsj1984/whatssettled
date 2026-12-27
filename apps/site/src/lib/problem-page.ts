@@ -25,6 +25,7 @@ import {
 } from './disagreements.ts';
 import { buildFinding, evidenceNotice, type Finding, type Notice } from './finding.ts';
 import { buildListed, type Listed } from './listed.ts';
+import { type ListedAnswer, tellAnswer } from './listed-answer.ts';
 import { type PageDates, pageDates } from './page-dates.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
@@ -129,6 +130,8 @@ export interface ProblemPage {
   finding: Finding | null;
   /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
   listed: Listed | null;
+  /** What the source of a listed page answers. Null when our own text says it. */
+  answer: ListedAnswer | null;
   claimedTitle: string;
   claimed: OverviewRow[];
   open: OverviewRow[];
@@ -458,9 +461,21 @@ function claimedTitle(rules: string[]): string {
 }
 
 /** The page tells the answer once. Our own text says more than the line of a list. */
-function withoutAnswer(listed: Listed | null, isTold: boolean): Listed | null {
-  if (!listed || !isTold) return listed;
-  return { ...listed, facts: listed.facts.filter(({ name }) => name !== 'The answer') };
+function withAnswer(
+  index: SiteIndex,
+  problem: Problem,
+  isTold: boolean,
+): Pick<ProblemPage, 'listed' | 'answer'> {
+  const listed = buildListed(index, problem);
+  if (!listed) return { listed, answer: null };
+  if (isTold) {
+    const facts = listed.facts.filter(({ name }) => name !== 'The answer');
+    return { listed: { ...listed, facts }, answer: null };
+  }
+  const [statement] = index.statementsByProblem.get(problem.id) ?? [];
+  const [position] = index.positionsByStatement.get(statement?.id ?? '') ?? [];
+  const { answer, facts } = tellAnswer(listed, position?.source_id);
+  return { listed: { ...listed, facts }, answer };
 }
 
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
@@ -535,7 +550,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   const written = [explanation ?? writtenQuestion(index, problem.id), outcome].flatMap(
     (row) => row?.created_at ?? [],
   );
-  const listed = withoutAnswer(buildListed(index, problem), outcome !== null);
+  const { listed, answer } = withAnswer(index, problem, outcome !== null);
   if (listed?.says?.source) credits.add(listed.says.source);
   return {
     id: problem.id,
@@ -547,6 +562,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     questionNote: questionNote(index, problem.id),
     finding: listed ? null : buildFinding(index, problem),
     listed,
+    answer,
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),
     ),

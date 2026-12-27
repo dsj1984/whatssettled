@@ -1,5 +1,6 @@
 ---
 import type { Listed } from '../lib/listed.ts';
+import type { ListedAnswer } from '../lib/listed-answer.ts';
 import { statementToHtml } from '../lib/text.ts';
 import Answer from './Answer.astro';
 import Mark from './Mark.astro';
@@ -8,14 +9,15 @@ import TopicLists from './TopicLists.astro';
 
 interface Props {
   listed: Listed;
+  answer: ListedAnswer | null;
   /** What links to the statement lead to. */
   id: string | undefined;
 }
-const { listed, id } = Astro.props;
+const { listed, answer, id } = Astro.props;
 const { says, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
-<Answer id={id} verdict={{ status: listed.status, text: listed.headline }} />
+<Answer id={id} answer={answer} verdict={{ status: listed.status, text: listed.headline }} />
 {/* The answer in our own words, for a settled question. */}
 <slot />
 {
