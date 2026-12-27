@@ -1725,6 +1725,29 @@ All figures [measured] on 2026-12-23 from the repository snapshots above.
 
 Limits: the 165 figure compares the two repositories, and Left to Solve's live site applies overrides on top, so some of these are already corrected there. The 77 figure includes problems where the formal main theorem covers only part of the question.
 
+### Famous questions that had no page, from the review of 2026-12-27
+
+Checked 2026-12-27. A sixth outside review tried 100 famous questions and found no page for 21. Each has one now, by a source that is read already and mostly from a paper under CC BY, copied once. The answers and links of the review were leads only. The Hodge conjecture had no page of its own either, because nothing but the Clay Institute's page lists it by name, so `clay` opens one.
+
+| Adapter | What it gained |
+| --- | --- |
+| `settled-debates` | The Monty Hall problem, BICEP2, LK-99, perpetual motion, the common ancestor of humans and chimpanzees, the 10 percent of the brain, MMR and autism, the injection against HIV twice a year, malaria vaccines, gene editing for one baby |
+| `health-reviews` | Ivermectin against COVID-19, how COVID-19 began, social media and depression in teenagers |
+| `physical-reviews` | Life on K2-18 b, arsenic in the DNA of GFAJ-1, where Earth's water came from |
+| `society-reviews` | The minimum wage and jobs, the death penalty and murder |
+| `culture-answers` | How language began, why the Western Roman Empire fell |
+| `solved-games` | Chess and Go, which its list names under "Partially solved games" |
+
+**Looked at and not used:**
+
+- **Pages of the World Health Organization.** Their license (CC BY-NC-SA 3.0 IGO) forbids commercial reuse. Its Bulletin is under CC BY 3.0 IGO, and gives the finding of its advisory group on the origin of COVID-19.
+- **Cochrane on ivermectin and on MMR.** Neither review is under CC BY. The guideline that is used for ivermectin grades its evidence as moderate, so its page says "considered unlikely" and not "tested and not found".
+- **A meta-analysis of ivermectin and mebendazole ([2025](https://doi.org/10.3390/antibiotics14050459)).** It calls both promising, although its pooled trials show no clear benefit.
+- **The National Academies on the death penalty.** All rights reserved. A paper under CC BY quotes its conclusion.
+- **NBER papers on the minimum wage.** All rights reserved. The review that is used covers the meta-analyses up to 2022.
+- **Single trials**, such as those of lenacapavir and of the R21 vaccine. Reviews that report them are used instead.
+- **The growth rate of unit distances**, on [a list of constants](https://teorth.github.io/optimizationproblems/constants/84a.html) that nothing here reads yet. It could be a source of its own.
+
 ## Seed cases
 
 Positions as of 2026-12-23.

@@ -84,6 +84,54 @@ jobs:
       - name: Browser and accessibility tests
         run: pnpm run e2e
 
+  search:
+    name: Famous questions in search
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      NODE_OPTIONS: --max-old-space-size=13000
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # It needs all problems, which takes minutes to load, so it runs when search changed.
+      # New data can bury an answer too, and monitor.yml looks for that on the live site.
+      - name: Did search change
+        id: change
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- apps/site/src/explore apps/site/src/lib/lists.ts \
+            apps/site/src/lib/search-names.ts apps/site/scripts/check-search.ts \
+            packages/core/src/text.ts .github/workflows/ci.yml; then
+            echo "Search did not change" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "search=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.change.outputs.search
+        with:
+          repository: dsj1984/whatssettled-data
+          ref: main
+          path: .data/records
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        if: steps.change.outputs.search
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.change.outputs.search
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - if: steps.change.outputs.search
+        run: pnpm install --frozen-lockfile
+      - name: Build the database
+        if: steps.change.outputs.search
+        run: pnpm run build:db .data/records .data/site.sqlite
+      - name: Ask the famous questions
+        if: steps.change.outputs.search
+        env:
+          SITE_DATABASE: ${{ github.workspace }}/.data/site.sqlite
+        run: node apps/site/scripts/check-search.ts
+
   security:
     name: Secrets and workflows
     runs-on: ubuntu-24.04
@@ -111,7 +159,7 @@ jobs:
 
   ci-required:
     name: ci-required
-    needs: [checks, site, security]
+    needs: [checks, site, search, security]
     if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 5

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/encyclopedia2040130",
+  "published": "2022-11-30",
+  "title": "Employment Effect of Minimum Wages",
+  "authors": "Giotis and Mylonas (2022)",
+  "results": {
+    "minimum-wage-jobs": {
+      "title": "Does raising the minimum wage cost jobs?",
+      "topic": "Minimum wages",
+      "subfield": "own:jobs",
+      "result": "inconclusive",
+      "word": "does not provide a clear and definite sign",
+      "finding": "In light of the latest developments and meta-regressions, the literature does not provide a clear and definite sign of the relationship, but the trend seems to be driven towards a negative direction of the impact for the more sensitive groups."
+    }
+  }
+}

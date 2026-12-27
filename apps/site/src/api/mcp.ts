@@ -78,12 +78,11 @@ async function search(c: McpContext, args: JsonObject): Promise<string> {
   const limit = limitOf(args, 25);
   // Opened for each question: a kept one would hold every file of words it ever read.
   const catalog = await Catalog.open((path) => readAsset(c.env.ASSETS, path));
-  const exact = await catalog.search(query);
-  const found = exact.length > 0 ? exact : (await catalog.closest(query)).rows;
+  const { rows: found, isNear } = await catalog.search(query);
   const rows = await catalog.rows(found.subarray(0, limit));
   return JSON.stringify({
-    total: exact.length,
-    ...(exact.length === 0 && {
+    total: isNear ? 0 : found.length,
+    ...(isNear && {
       note: 'Nothing matches every word. That does not mean that it is open or unknown. These share its rarest words, and may be about something else.',
     }),
     problems: rows.map(({ id, title, question, fields, state, disagreement, path }) => ({

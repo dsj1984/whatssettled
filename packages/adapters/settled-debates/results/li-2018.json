@@ -1,0 +1,16 @@
+{
+  "doi": "10.1093/nsr/nwy019",
+  "published": "2018-02-05",
+  "title": "Probing primordial gravitational waves: Ali CMB Polarization Telescope",
+  "authors": "Li et al. (2018)",
+  "results": {
+    "bicep2": {
+      "title": "Did the BICEP2 telescope find gravitational waves from the Big Bang?",
+      "topic": "Primordial gravitational waves",
+      "subfield": "own:cosmology",
+      "result": "not_replicated",
+      "word": "turned out to be dominated by dust emissions",
+      "finding": "in 2014, the BICEP2 Collaboration announced the detection of the B-mode, which, however, turned out to be dominated by dust emissions, not the signal of PGWs [primordial gravitational waves]"
+    }
+  }
+}

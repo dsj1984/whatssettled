@@ -1,5 +1,6 @@
 # Checks the live site every six hours. If it is down or its data is old, opens an issue, which
-# GitHub emails to the owner, and closes it when the site is back.
+# GitHub emails to the owner, and closes it when the site is back. Also asks search the famous
+# questions, because new data can bury their answers.
 name: Monitor
 
 on:
@@ -44,6 +45,40 @@ jobs:
         run: >-
           scripts/ci/alert.sh raise "$TITLE"
           "$SITE failed its checks. [What failed]($RUN). To go back a version, see docs/runbooks/deploy-and-roll-back.md. If the data is old, look at the runs of the data repository. This issue closes itself when the site is back."
+      - name: Clear the alert
+        if: success()
+        run: scripts/ci/alert.sh clear "$TITLE"
+
+  search:
+    name: Ask the famous questions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    env:
+      SITE: https://whatssettled.com
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: Search does not find famous problems
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Ask the live site
+        run: node apps/site/scripts/check-search.ts "$SITE"
+      - name: Raise an alert
+        if: failure()
+        run: >-
+          scripts/ci/alert.sh raise "$TITLE"
+          "Too few famous questions lead to their page in the first five results. [Which ones]($RUN). See docs/testing-strategy.md, Search. This issue closes itself when they do again."
       - name: Clear the alert
         if: success()
         run: scripts/ci/alert.sh clear "$TITLE"

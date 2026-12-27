@@ -9,17 +9,18 @@ import {
   type EvidenceFile,
   type ExactFile,
   exactFile,
+  isSkipped,
   RING_PARTS,
   type RingFile,
   ROWS_PER_FILE,
   STATUS_WORDS,
   statusBits,
+  TITLES,
   unpackColumns,
   type WordFile,
   wordFile,
-  wordsOf,
 } from './files.ts';
-import type { Folded } from './searching.ts';
+import type { Folded, Ranked } from './searching.ts';
 import { SERIES } from './series.ts';
 import { type ExploreState, hrefOf, PAGE_SIZE } from './state.ts';
 import { type FieldCount, type Row, resultsFor } from './view.ts';
@@ -68,8 +69,19 @@ function headingOf(state: ExploreState, { fields, notes }: CatalogMeta) {
   return { name: names[0] ?? 'All problems', text: text ? `${text}.` : '' };
 }
 
-/** Only searches need it, so lists do not load it. */
+/** Only searches need these, so lists do not load them. */
 const searching = () => import('./searching.ts');
+const language = () => import('./language.ts');
+
+/** Another form of a word, such as "recovery" for "recovering". */
+const SAME_STEM = 0.9;
+/** A word that only starts like the one being typed. */
+const SAME_START = 0.8;
+
+function unzipped(response: Response): Promise<ArrayBuffer> {
+  const stream = response.body?.pipeThrough(new DecompressionStream('gzip'));
+  return new Response(stream).arrayBuffer();
+}
 
 type Fetch = (path: string) => Promise<Response>;
 
@@ -112,34 +124,50 @@ export class Catalog {
 
   #columns(): Promise<Columns> {
     return this.#keep(COLUMNS, async (response) => {
-      const stream = response.body?.pipeThrough(new DecompressionStream('gzip'));
-      return unpackColumns(await new Response(stream).arrayBuffer(), this.meta.total);
+      return unpackColumns(await unzipped(response), this.meta.total);
     });
   }
 
-  /** 2 where the title has the word, 1 where something else has it. */
-  async #withWord(word: string, last: boolean): Promise<Uint8Array> {
-    const found = new Uint8Array(this.meta.total);
-    // "primes" also finds "prime".
-    const stem = /^\D{4,}s$/.test(word) ? word.slice(0, -1) : word;
-    const files = await this.#wordFiles(wordFile(stem, this.#split), last && [...stem].length < 3);
+  /** A byte about the title of each problem. */
+  #titles(): Promise<Uint8Array> {
+    return this.#keep(TITLES, async (response) => new Uint8Array(await unzipped(response)));
+  }
+
+  /** How well each problem matches the word: best in the title, and as it was typed. */
+  async #withWord(word: string, isTyping: boolean): Promise<Float32Array> {
+    const { PLACES } = await searching();
+    const { stemOf } = await language();
+    const best = new Float32Array(this.meta.total);
+    const stem = stemOf(word);
+    const files = await Promise.all(
+      // British and American spellings can lie in two files.
+      [...new Set([word, stem].map((part) => wordFile(part, this.#split)))].map((name) =>
+        this.#wordFiles(name, isTyping && [...word].length < 3),
+      ),
+    );
     // While the last word is being typed, its start is enough. A number is meant exactly.
-    const fits = (token: string) =>
-      token === word ||
-      token === stem ||
-      token === `${stem}s` ||
-      (last && !/^\d+$/.test(stem) && token.startsWith(stem));
-    for (const [token, lists] of files.flatMap((file) => Object.entries(file))) {
-      if (!fits(token)) continue;
-      lists.forEach((gaps, i) => {
+    const starts = isTyping && !/^\d+$/.test(word);
+    const fit = (token: string) => {
+      if (token === word) return 1;
+      if (stemOf(token) === stem) return SAME_STEM;
+      return starts && token.startsWith(word) ? SAME_START : 0;
+    };
+    const tokens = files.flat().flatMap((file) => Object.entries(file));
+    // Once the word is whole, others that start like it mean something else.
+    const isWhole = tokens.some(([token]) => fit(token) >= SAME_STEM);
+    for (const [token, lists] of tokens) {
+      const fits = fit(token);
+      const value = fits === SAME_START && isWhole ? SAME_START / 4 : fits;
+      if (value === 0) continue;
+      lists.forEach((gaps, place) => {
         let row = 0;
         for (const gap of gaps) {
           row += gap;
-          found[row] = Math.max(found[row] ?? 0, 2 - i);
+          best[row] = Math.max(best[row] ?? 0, value * (PLACES[place] ?? 0));
         }
       });
     }
-    return found;
+    return best;
   }
 
   /**
@@ -152,37 +180,36 @@ export class Catalog {
     return Promise.all(wanted.map((other) => this.#json<WordFile>(`words/${other}.json`)));
   }
 
-  /** Matching problems, best first: a whole name, then all words in the title, then the rest. */
-  async search(query: string): Promise<Int32Array> {
-    const found = await this.#withAll(query, wordsOf(normalizeAlias(query)));
-    if (found.length > 0) return found;
-    // "Why do we sleep" is about sleep, but a name that has those words comes first.
-    const telling = (await searching()).tellingWords(query);
-    return telling.length > 0 ? this.#withAll(query, telling, false) : found;
-  }
-
-  async #withAll(query: string, wanted: readonly string[], typing = true): Promise<Int32Array> {
+  /**
+   * Matching problems, best first: a whole name, then by how much of the search each one has and
+   * where. When nothing has all of it, the closest ones.
+   */
+  async search(query: string): Promise<Ranked> {
     const name = normalizeAlias(query);
-    if (!name) return new Int32Array();
-    const words = [...new Set(wanted)];
-    const [exact, ...found] = await Promise.all([
-      this.#json<ExactFile>(`exact/${exactFile(name, this.meta.exactFiles)}.json`),
-      ...words.map((word, i) => this.#withWord(word, typing && i === words.length - 1)),
+    if (!name) return { rows: new Int32Array(), isNear: false, words: [] };
+    const { rank } = await searching();
+    const { subjectOf } = await language();
+    const subject = subjectOf(name.split(' '), isSkipped);
+    const [named, about, ranked] = await Promise.all([
+      this.#named(name),
+      subject === name ? [] : this.#named(subject),
+      rank(query, {
+        total: this.meta.total,
+        withWord: (word, isTyping) => this.#withWord(word, isTyping),
+        titles: () => this.#titles(),
+      }),
     ]);
-    const tiers: number[][] = [Object.hasOwn(exact, name) ? (exact[name] ?? []) : [], [], []];
-    const first = new Set(tiers[0]);
-    for (let row = 0; row < this.meta.total; row++) {
-      let worst = 2;
-      for (const matches of found) worst = Math.min(worst, matches[row] ?? 0);
-      if (worst > 0 && !first.has(row)) tiers[3 - worst]?.push(row);
-    }
-    return Int32Array.from(tiers.flat());
+    const first = new Set([...named, ...about]);
+    if (first.size === 0) return ranked;
+    const others = ranked.isNear ? [] : [...ranked.rows].filter((row) => !first.has(row));
+    return { rows: Int32Array.from([...first, ...others]), isNear: false, words: [] };
   }
 
-  /** For a search without a match: what shares its most telling words, best first. */
-  async closest(query: string) {
-    const { closest } = await searching();
-    return closest(query, this.meta.total, (word) => this.#withWord(word, false));
+  /** The problems with exactly this name. */
+  async #named(name: string): Promise<readonly number[]> {
+    if (!name) return [];
+    const file = await this.#json<ExactFile>(`exact/${exactFile(name, this.meta.exactFiles)}.json`);
+    return Object.hasOwn(file, name) ? (file[name] ?? []) : [];
   }
 
   /** The rows of these problems, in the same order. */
@@ -255,15 +282,15 @@ export class Catalog {
 
   async explore(state: ExploreState): Promise<ExploreResult> {
     const { total, fields } = this.meta;
-    const [columns, ring, evidence, matches] = await Promise.all([
+    const [columns, ring, evidence, found] = await Promise.all([
       this.#columns(),
       this.#ring(state),
       this.#evidence(state),
-      state.q ? this.search(state.q) : Int32Array.from({ length: total }, (_, i) => i),
+      state.q ? this.search(state.q) : null,
     ]);
     const search = state.q ? await searching() : null;
-    const near = search && matches.length === 0 ? await this.closest(state.q) : null;
-    const candidates = near ? near.rows : matches;
+    const near = found?.isNear ? found : null;
+    const candidates = found?.rows ?? Int32Array.from({ length: total }, (_, i) => i);
     const kind = SERIES.findIndex(({ slug }) => slug === state.kind) + 1;
     const kindName = SERIES[kind - 1]?.name;
     const { statuses, having, series, changed, byName, fieldStart } = columns;

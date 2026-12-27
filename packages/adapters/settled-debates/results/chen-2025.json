@@ -1,0 +1,17 @@
+{
+  "doi": "10.3390/vaccines13050542",
+  "published": "2025-05-19",
+  "title": "Malaria Vaccines: Current Achievements and Path Forward",
+  "authors": "Chen et al. (2025)",
+  "results": {
+    "malaria-vaccines": {
+      "title": "Do malaria vaccines protect children?",
+      "topic": "Malaria",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "demonstrated efficacy in reducing mortality among children",
+      "finding": "This review highlights the successful development of RTS, S/AS01 and R21/Matrix-M, two recently approved malaria vaccines that have demonstrated efficacy in reducing mortality among children in endemic regions.",
+      "effect": "13% fewer deaths from all causes and 22% less severe malaria where vaccines were rolled out. The review calls this partial protection"
+    }
+  }
+}

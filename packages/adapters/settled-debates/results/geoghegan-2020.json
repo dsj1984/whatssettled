@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmicb.2020.00372",
+  "published": "2020-03-17",
+  "title": "Vaccine Safety: Myths and Misinformation",
+  "authors": "Geoghegan et al. (2020)",
+  "results": {
+    "mmr-autism": {
+      "title": "Does the MMR vaccine cause autism?",
+      "topic": "Vaccine safety",
+      "subfield": "2735",
+      "result": "not_replicated",
+      "word": "clearly refuted the postulated link",
+      "finding": "Large epidemiological studies, in particular the two referenced herein, have since clearly refuted the postulated link, and have substantively affirmed that vaccination, and the MMR vaccine in particular, have neither a correlative nor causative link to autism spectrum disorders."
+    }
+  }
+}

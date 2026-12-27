@@ -45,6 +45,19 @@ describe('clay', () => {
     ]);
   });
 
+  it('opens a page only for the problem that has none elsewhere', () => {
+    const pages = readItem(adapter, item).flatMap(
+      (record) => emitFacts(adapter, record).page ?? [],
+    );
+    expect(pages).toMatchObject([
+      {
+        key: 'clay:hodge-conjecture',
+        subfields: ['msc:14'],
+        replaces: ['arxiv-problem:2105.04695'],
+      },
+    ]);
+  });
+
   it('lists the prize with each one', () => {
     for (const record of readItem(adapter, item)) {
       expect(emitFacts(adapter, record).prizes).toMatchObject([

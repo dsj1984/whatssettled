@@ -1,0 +1,16 @@
+{
+  "doi": "10.2471/blt.25.010725",
+  "published": "2025-07-01",
+  "title": "Public health round-up",
+  "authors": "Bulletin of the World Health Organization (2025)",
+  "results": {
+    "covid-origin": {
+      "title": "How did the COVID-19 pandemic start?",
+      "topic": "The origin of COVID-19",
+      "subfield": "2713",
+      "result": "stated_open",
+      "word": "cannot yet be ruled out",
+      "finding": "The report concludes that the weight of available evidence suggests zoonotic spillover, possibly from bats directly or through an intermediate host. However, it acknowledges that other hypotheses, including a laboratory-related incident, cannot yet be ruled out due to significant gaps in the information available to evaluate the various hypotheses."
+    }
+  }
+}

@@ -33,9 +33,19 @@ it('says how a game was solved, and when', () => {
   );
 });
 
-it('leaves out games that are partly solved, or whose solution is in doubt', () => {
-  expect(item.body).toContain('Chess');
-  for (const name of ['Chess', 'Go', 'Othello (Reversi)']) expect(titles).not.toContain(name);
+it('says that nobody has solved chess or Go', () => {
+  for (const name of ['Chess', 'Go'])
+    expect(factsOf(name)).toMatchObject({
+      page: { title: `${name}: who wins with perfect play` },
+      positions: [{ value: 'stated_open', original_word: 'partially solved' }],
+    });
+});
+
+it('leaves out other games that are partly solved, or whose solution is in doubt', () => {
+  for (const name of ['Hex', 'Morabaraba', 'Othello (Reversi)']) {
+    expect(item.body).toContain(name.split(' ')[0]);
+    expect(titles).not.toContain(name);
+  }
 });
 
 it('stops when the section is gone', () => {
