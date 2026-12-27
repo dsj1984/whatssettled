@@ -125,7 +125,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `palomar` | `/api/v1/results`, then entries | Once a day, full walk of about 165 pages | Claims, evidence, assertions | Root |
 | `openai-math` | Blobless git clone, five kinds of file | Every run | Claims, evidence, withdrawals | Root, and is a claimant |
 | `crescent` | `claim-index.json` with ETag | Every run | Claims, assertions | Root |
-| `clay` | The Millennium Prize page | Once a day | Positions, prizes | Root, and is a prize body |
+| `clay` | The Millennium Prize page | Once a day | Positions, prizes, and a page for the Hodge conjecture | Root, and is a prize body |
 | `sutherland` | Pages linked from the news on Andrew Sutherland's home page | Once a day, about 14 pages | Independent checks | Root |
 | `curated` | Files in `curation/evidence/` of the code repository | On change | Claims, evidence and independent checks | Root |
 | `arxiv` | OAI-PMH, titles and abstracts of new mathematics papers | Every run | Leads only: papers that name a listed problem, see 4.12 | Root |
@@ -148,7 +148,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `solved-physics` | Wikipedia's list of unsolved problems in physics, the section on solved ones | Once a week | Pages for puzzles of physics and astronomy that were solved, positions | Root |
 | `discarded-theories` | Wikipedia's list of superseded theories, one page | Once a week | Pages for theories that science gave up, in eight subjects, positions | Root |
 | `deciphered-scripts` | Wikipedia's article on decipherment, one table | Once a week | Pages for ancient scripts that can be read again, positions | Root |
-| `solved-games` | Wikipedia's article on solved games, two sections | Once a week | Pages for games whose best play is known, positions | Root |
+| `solved-games` | Wikipedia's article on solved games, three sections | Once a week | Pages for games whose best play is known, and for chess and Go, where it is not, positions | Root |
 | `glottolog` | Git, one table of Glottolog | Once a week | Pages for language families, languages without a known relative and languages too little known to classify, positions | Root |
 | `proposed-language-families` | Wikipedia's list of proposed language families, one page | Once a week | Pages for larger families that somebody proposed, positions | Root |
 | `grammar-universals` | The results of one study, Verkerk et al. (2025), in this repository | Copied once | Pages for proposed rules of grammar that were tested, positions | Root |
@@ -167,7 +167,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `roman-roads` | The names and certainty of roads in Itiner-e (2025), in this repository | Copied once | Pages for Roman roads whose course is not known, or is certain, positions | Root |
 | `research-methods` | The results of three reviews of experiments, in this repository | Copied once | Pages for ways of doing research that were tested, such as how papers are reviewed, positions | Root |
 | `policy-reviews` | The conclusions of 105 reviews of studies, in this repository | Copied once | Pages for what works on energy, nature, farming, schools, safety, crime, homelessness and poverty, positions | Root |
-| `society-reviews` | The conclusions of 334 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
+| `society-reviews` | The conclusions of 336 reviews of studies, in this repository | Copied once | Pages for what studies show on work, money, homes, cities, migration, media, politics and cooperation, positions | Root |
 | `community-guide` | The findings of the US Community Preventive Services Task Force, in this repository | Copied once | Pages for what improves the health of a community, positions | Root |
 | `wwc-guides` | The practice guides of the US What Works Clearinghouse, about 30 requests | Once a month | Pages for advice to teachers and schools, positions | Root |
 | `wwc-programs` | The program ratings of the US What Works Clearinghouse, in this repository | Copied once | Pages for what a school program improves, positions | Root |
@@ -179,7 +179,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `museum-paintings` | The open data of the Met and the National Gallery of Art, in this repository | Copied once | Pages for works of art whose maker is in doubt or has changed, positions | Root |
 | `replication-reports` | The reports of the Institute for Replication, in this repository | Copied once | Findings, repeats as evidence and assertions | Root |
 | `uspstf` | The pages of the US Preventive Services Task Force, about 115 requests | Once a month | Pages for preventive care, by group of people, positions | Root |
-| `health-reviews` | The conclusions of 243 reviews of studies, in this repository | Copied once | Pages for what works in health, positions | Root |
+| `health-reviews` | The conclusions of 249 reviews and guidelines, in this repository | Copied once | Pages for what works in health, positions | Root |
 | `va-dod-guidelines` | 727 recommendations of 28 treatment guidelines of the US Departments of Veterans Affairs and Defense, in this repository | Copied once | Pages for whether a treatment helps, positions | Root |
 | `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
 | `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
@@ -237,7 +237,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `solar-cells` | The efficiency tables of two papers, in this repository | Copied once | Pages for the best measured solar cell of each kind, positions | Root |
 | `medical-reversals` | A table in one review of more than 3,000 trials, [Herrera-Perez et al. (2019)](https://doi.org/10.7554/eLife.45183), in this repository | Copied once | Pages for 300 medical practices that a trial overturned, positions | Root |
 | `particle-measurements` | The database of the [Review of Particle Physics](https://pdg.lbl.gov/2026/api/index.html), in this repository | Copied once | Pages for 54 properties of particles on which experiments do not agree, positions | Root |
-| `physical-reviews` | The conclusions of 151 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
+| `physical-reviews` | The conclusions of 153 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
 | `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
 | `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
 | `engineering-reviews` | The conclusions of 131 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
@@ -246,7 +246,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `earth-answers` | 101 answers of the US Geological Survey, NOAA and the World Meteorological Organization, in this repository | Copied once | Pages for common beliefs about earthquakes, volcanoes, the ocean and storms, and for weather records, positions | Root |
 | `earth-reviews` | The conclusions of 160 papers, in this repository | Copied once | Pages for water, oceans, weather, natural hazards, maps and fossils, positions | Root |
 | `climate-science-report` | 28 rated findings of the Fourth US National Climate Assessment, Volume I (2017), in this repository | Copied once | Pages for droughts, floods, storms, sea level and wind patterns, positions | Root |
-| `settled-debates` | Sentences of 63 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology, planets and the mathematics of biology, positions | Root |
+| `settled-debates` | Sentences of 73 papers that call an older debate settled, in this repository | Copied once | Pages for settled questions of chemistry, materials, biology, planets and the mathematics of biology, positions | Root |
 | `solid-reactions` | The Precursor Genome of the A-Lab, in this repository | Copied once | Pages for pairs of solids that react when heated together, or do not, positions | Root |
 | `looted-art`, `spoliation-panel` | Claims for looted and disputed objects from Wikipedia, and 21 reports of a UK panel, in this repository | Copied once | Pages for works that went back, or did not, positions | Root |
 | `uk-wrecks` | 542 records of the UK Hydrographic Office, through EMODnet, in this repository | Copied once | Pages for ships whose wreck was seen, positions | Root |

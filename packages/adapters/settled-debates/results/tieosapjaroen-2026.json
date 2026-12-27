@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pmed.1005030",
+  "published": "2026-04-16",
+  "title": "Rapid diagnostic tests, laboratory-based immunoassay and nucleic acid testing strategies for long-acting injectable pre-exposure prophylaxis: A systematic review and meta-analysis",
+  "authors": "Tieosapjaroen et al. (2026)",
+  "results": {
+    "twice-yearly-hiv": {
+      "title": "Can an injection twice a year (lenacapavir) prevent HIV infection?",
+      "topic": "HIV prevention",
+      "subfield": "2725",
+      "result": "confirmed",
+      "word": "demonstrated superior efficacy over oral PrEP",
+      "finding": "Currently, there are two LAI-PrEP [long-acting injectable prevention] agents—cabotegravir (CAB-LA), administered every two months, and lenacapavir (LEN), given every six months—that have demonstrated superior efficacy over oral PrEP in randomised controlled trials"
+    }
+  }
+}

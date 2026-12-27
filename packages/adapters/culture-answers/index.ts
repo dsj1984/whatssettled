@@ -3,11 +3,11 @@ import { manifest } from './manifest.ts';
 
 /**
  * What papers found about old roads, wrecks, scripts, manuscripts, films, museums and the care of
- * old things, and what is proved in ethics and philosophy. One file for each paper.
+ * old things, what nobody has explained yet, and what is proved in ethics and philosophy. One file for each paper.
  */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
   keyPrefix: 'culture-answer',
   tier: 'by subject',
   speaks: false,

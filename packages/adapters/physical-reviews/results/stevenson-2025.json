@@ -1,0 +1,16 @@
+{
+  "doi": "10.3847/1538-3881/ae0338",
+  "published": "2025-10-07",
+  "title": "K2-18b Does Not Meet the Standards of Evidence for Life",
+  "authors": "Stevenson et al. (2025)",
+  "results": {
+    "life-k2-18b": {
+      "title": "Has life been detected on the planet K2-18 b?",
+      "topic": "Planets of other stars",
+      "subfield": "own:life-beyond-earth",
+      "result": "inconclusive",
+      "word": "no statistically significant evidence for biosignatures",
+      "finding": "We conclude that red noise—rather than an astrophysical signal—plagues the mid-IR data, and there is, as yet, no statistically significant evidence for biosignatures in the atmosphere of K2-18b."
+    }
+  }
+}

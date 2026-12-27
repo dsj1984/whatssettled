@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2900899424",
+    "name": "Marx and others"
+  },
+  "list": "Climate and the Decline and Fall of the Western Roman Empire",
+  "url": "https://doi.org/10.3390/cli6040090",
+  "topic": "The Roman Empire",
+  "decided": "2018",
+  "subfield": "own:historical-events",
+  "answers": {
+    "fall-of-rome": {
+      "title": "Why did the Western Roman Empire fall?",
+      "verdict": "open",
+      "word": "no convincing answer has emerged",
+      "quote": "more than 200 different causes for the end of Rome have been proposed, but until now no convincing answer has emerged from the historical discourse",
+      "details": {
+        "What the paper says": "Historians do not agree. Many causes may have worked together, such as civil wars, invasions, a changing climate and disease.",
+        "Authors": "Marx and others"
+      }
+    }
+  }
+}

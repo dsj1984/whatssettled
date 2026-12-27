@@ -11,6 +11,14 @@
       "result": "confirmed",
       "word": "attributable to the cooccurrence of these two unusual arsenic detoxification mechanisms",
       "finding": "This study concludes that the survival of GFAJ-1 in high arsenic concentrations is attributable to the cooccurrence of these two unusual arsenic detoxification mechanisms."
+    },
+    "arsenic-dna": {
+      "title": "Can the bacterium GFAJ-1 build arsenic into its DNA in place of phosphorus?",
+      "topic": "Life as we do not know it",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "found to contain no arsenic in its DNA",
+      "finding": "Following the original announcement of possible replacement of phosphorus by arsenic in strain GFAJ-1, scientists sought to confirm this finding by multiple approaches, and eventually, GFAJ-1 was found to contain no arsenic in its DNA following the reported conditions."
     }
   }
 }
