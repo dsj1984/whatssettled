@@ -1,7 +1,7 @@
 import {
   answeredProblems,
   type Dataset,
-  MINOR_SOURCES,
+  isMinorSource,
   medicalProblems,
   type Statement,
 } from '@whatssettled/core';
@@ -67,7 +67,7 @@ export function recentProblems(data: Dataset, versions: CurrentVersions): Recent
     // A text needs more to go by than the one sentence that a list gives.
     const canExplain = hasArticle || references.length > 0 || wordingOf(parts) === 'formal';
     if (settled.has(id) ? !canExplain : !hasArticle) continue;
-    const isMinor = [...sources].every((source) => MINOR_SOURCES.has(source));
+    const isMinor = [...sources].every((source) => isMinorSource(source));
     found.push({
       problem_id: id,
       links: [...links],

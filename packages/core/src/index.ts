@@ -21,6 +21,7 @@ export * from './parts-by-title.ts';
 export * from './positions.ts';
 export * from './records.ts';
 export * from './security-headline.ts';
+export * from './source-traits.ts';
 export * from './source-words.ts';
 export * from './statement-answers.ts';
 export * from './statement-claims.ts';

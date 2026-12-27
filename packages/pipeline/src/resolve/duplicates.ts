@@ -1,7 +1,7 @@
 import {
   compareText,
   type IdLedger,
-  MINOR_SOURCES,
+  isMinorSource,
   normalizeAlias,
   verdictOf,
 } from '@whatssettled/core';
@@ -120,7 +120,7 @@ export function withoutDuplicates(
     return opener !== undefined && group.some(({ facts }) => facts.positions.length > 0);
   };
   const age = new Map(groups.map((group) => [group, numberOf(group) ?? Number.MAX_SAFE_INTEGER]));
-  const isMinor = (group: Group) => MINOR_SOURCES.has(openerOf(group)?.sourceId ?? '');
+  const isMinor = (group: Group) => isMinorSource(openerOf(group)?.sourceId ?? '');
   // A question that few people know can give way to another problem, and must not take a
   // well-known one with it.
   const isTopic = (group: Group) => libraryOf(group) !== undefined;

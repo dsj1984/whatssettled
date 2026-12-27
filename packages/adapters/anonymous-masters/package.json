@@ -9,6 +9,6 @@
   },
   "dependencies": {
     "@whatssettled/adapter-kit": "workspace:*",
-    "zod": "4.6.7"
+    "@whatssettled/core": "workspace:*"
   }
 }

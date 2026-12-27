@@ -1,7 +1,7 @@
 import {
   alsoByTitle,
   type IdLedger,
-  MINOR_SOURCES,
+  isMinorSource,
   narrowedByTitle,
   normalizeAlias,
   type Row,
@@ -111,7 +111,7 @@ export function pagesOfLists(
   const pages: Page[] = [];
   const members = new Map<string, readonly Entry[]>();
   const openerOf = (group: readonly Entry[]) => group.find((entry) => entry.facts.page?.opens);
-  const isMinor = (group: readonly Entry[]) => MINOR_SOURCES.has(openerOf(group)?.sourceId ?? '');
+  const isMinor = (group: readonly Entry[]) => isMinorSource(openerOf(group)?.sourceId ?? '');
   // Little known questions come last, when every other page has its names.
   const inOrder = groups.toSorted((a, b) => Number(isMinor(a)) - Number(isMinor(b)));
   let mentions: ReturnType<typeof mentionsAny> | null = null;
