@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s12909-026-09606-9",
+  "published": "2026-06-10",
+  "title": "Artificial intelligence augmented tutoring vs expert instruction on learning simulated general surgical skills: a systematic review and meta-analysis",
+  "authors": "Hanna et al. (2026)",
+  "results": {
+    "surgery": {
+      "title": "Can an AI tutor teach the basics of surgery as well as an expert?",
+      "topic": "Computer tutors",
+      "subfield": "own:tutoring",
+      "result": "candidate",
+      "word": "comparable effectiveness",
+      "finding": "AI tutoring systems demonstrated comparable effectiveness to expert instructors in simulated surgical skill acquisition"
+    }
+  }
+}

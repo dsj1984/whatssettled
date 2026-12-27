@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/feduc.2026.1890067",
+  "published": "2026-11-13",
+  "title": "Effectiveness of intelligent tutoring systems on educational achievement: a systematic review",
+  "authors": "Tararina et al. (2026)",
+  "results": {
+    "software": {
+      "title": "Do students learn more with a computer tutor than without one?",
+      "topic": "Computer tutors",
+      "subfield": "own:tutoring",
+      "result": "candidate",
+      "word": "consistently favored the system",
+      "finding": "The direction of effect consistently favored the system, and no study favored the comparison condition"
+    }
+  }
+}
