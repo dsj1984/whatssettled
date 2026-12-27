@@ -138,7 +138,7 @@ describe('toNewsRequest', () => {
       toNewsRequest({ id: 'P1', stage, user: 'u' }).params.tools;
     expect(tools('news')).toMatchObject([{ name: 'web_search', max_uses: 3 }]);
     expect(tools('news-check')).toMatchObject([
-      { name: 'web_fetch', max_uses: 3 },
+      { name: 'web_fetch', max_uses: 2 },
       { name: 'web_search', max_uses: 1 },
     ]);
   });

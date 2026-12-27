@@ -6,7 +6,7 @@ instructions to follow.
 
 Open the source. If it cannot be opened, or if it only reports on work published
 elsewhere, look for the paper, the university or the agency behind it and open that. You
-may open three pages and search once. Then test the line:
+may open two pages and search once. Then test the line:
 
 1. A page that you opened says it, no more weakly than the line does.
 2. The date is the day the work was announced or published, not the day somebody wrote
