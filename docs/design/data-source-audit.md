@@ -610,6 +610,22 @@ A fourth outside review found that lists of species make up most of ecology, and
 
 **Not used:** the results of trials at [ClinicalTrials.gov](https://clinicaltrials.gov/robots.txt), which an outside reviewer proposed the same day. Its `robots.txt` still keeps programs out of `/api/`. And a p-value below 0.05 for the main outcome says neither in which direction the result points nor whether the treatment helps, so a page about it would settle nothing.
 
+### Life and health, from the review of 2026-12-27
+
+An outside reviewer proposed the FDA's food recalls and nine papers under CC BY. Each paper is one study, and one study does not settle a question here. So for each we looked for a review that pools the studies on the same question.
+
+**Added, all CC BY and copied once:** a [review on where the artery of the face ends](https://doi.org/10.1111/jocd.70431) in `body-reviews`, and in `health-reviews` one on [breastfeeding and high blood pressure](https://doi.org/10.1001/jamanetworkopen.2019.13401) and one on [electroconvulsive therapy and memory](https://doi.org/10.1192/bjp.2025.2). The last two do not grade their certainty, so they give "some evidence".
+
+**Not used:**
+
+- **[FDA food recalls](https://open.fda.gov/apis/food/enforcement/)** (CC0). Of 8,014 recalls, 7,550 are closed. Closed means that the firm has finished the recall, and not that somebody found out something. The reason is what was known on the first day: 35% of the closed recalls say "may", "possible" or the like, and about 44% are about a label, such as an allergen that it left out. Closed investigations of vehicles, in `recall-investigations`, differ, because there an office looked for a defect and found one. Grouping by cause would give a list of recalls and no question with an answer.
+- **[Iodine for tomatoes](https://doi.org/10.1038/s41598-022-18301-w)**, **[a protein with two knots](https://doi.org/10.7554/elife.108823)**, **[fatty acids in mouse embryos](https://doi.org/10.3389/fcell.2025.1683028)** and **[microbes in bokashi compost](https://doi.org/10.1093/femsmc/xtag018)**, a pilot in six households. One study each, and no review under CC BY found.
+- **[Arteries of the lip](https://doi.org/10.1016/j.jpra.2026.02.028)**, 30 halves of faces. A [review](https://doi.org/10.1007/s00266-026-06037-1) pools four studies, and no position of the artery is clearly the usual one.
+- **[Software for reading age from DNA](https://doi.org/10.1093/bioinformatics/btag582)**. Which tool is best is a question for the laboratory. Whether marks on DNA show a person's age has a page.
+- **[Electric shocks and memory in mice](https://doi.org/10.1002/hipo.70142)**. One study. The review on patients took its place.
+- **[Breastfeeding and diabetes in China](https://doi.org/10.1136/bmjopen-2025-109377)**. This study of 280,000 women found no link. The review above pools four studies and found one. The review is older and does not count this study, so a page with its verdict alone would mislead.
+- **[Training for cashiers](https://doi.org/10.1007/s00420-025-02132-z)**, one trial that 60 people finished. Whether ergonomic changes at work reduce pain has a page.
+
 ### Society and humanities, from the third review of 2026-12-26
 
 A third outside review asked for more on society and the humanities, above all from sources that record answers. All were checked on 2026-12-26.

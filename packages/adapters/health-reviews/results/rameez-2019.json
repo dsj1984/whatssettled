@@ -1,0 +1,19 @@
+{
+  "doi": "10.1001/jamanetworkopen.2019.13401",
+  "published": "2019-10-16",
+  "title": "Association of Maternal Lactation With Diabetes and Hypertension: A Systematic Review and Meta-analysis",
+  "authors": "Rameez et al. (2019)",
+  "results": {
+    "blood-pressure": {
+      "title": "Do women who breastfed for more than a year get high blood pressure less often?",
+      "topic": "Health after pregnancy",
+      "subfield": "2713",
+      "result": "candidate",
+      "word": "a relative risk reduction of 13% for hypertension",
+      "finding": "Breastfeeding for more than 12 months was associated with a relative risk reduction of 30% for diabetes (pooled odds ratio, 0.70 [95% CI, 0.62-0.78]; P < .001) and a relative risk reduction of 13% for hypertension (pooled odds ratio, 0.87 [95% CI, 0.78-0.97]; P = .01).",
+      "effect": "Odds ratio 0.87 (95% CI 0.78-0.97)",
+      "studies": 5,
+      "participants": 255271
+    }
+  }
+}

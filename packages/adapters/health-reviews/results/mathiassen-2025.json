@@ -1,0 +1,18 @@
+{
+  "doi": "10.1192/bjp.2025.2",
+  "published": "2025-05-13",
+  "title": "Autobiographical memory after electroconvulsive therapy: systematic review and meta-analysis",
+  "authors": "Mathiassen et al. (2025)",
+  "results": {
+    "own-life": {
+      "title": "Does electroconvulsive therapy erase memories of one’s own life?",
+      "topic": "Electroconvulsive therapy",
+      "subfield": "2738",
+      "result": "candidate",
+      "word": "larger autobiographical memory loss than controls",
+      "finding": "At post-ECT, we found that ECT [electroconvulsive therapy] patients had larger autobiographical memory loss than controls (standardised mean difference (SMD) = 0.55; 95% CI = 0.35-0.75).",
+      "effect": "Standardized mean difference 0.55 (95% CI 0.35-0.75)",
+      "studies": 9
+    }
+  }
+}

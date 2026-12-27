@@ -184,7 +184,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
 | `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
 | `life-reviews` | The conclusions of 139 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
-| `body-reviews` | The conclusions of 24 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
+| `body-reviews` | The conclusions of 25 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
 | `esa-delistings` | The US Fish and Wildlife Service's list of species taken off the endangered list | Once a month | Pages for species that recovered or died out, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
 | `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
