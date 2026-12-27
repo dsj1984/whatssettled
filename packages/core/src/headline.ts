@@ -15,7 +15,7 @@ import type { Tier } from './vocab/index.ts';
 import { problemTiers } from './vocabulary-check.ts';
 
 /** Headline rules that mean no live claim covers the whole statement. See SPEC 3.3. */
-const OPEN_RULES: ReadonlySet<string> = new Set(['H11', 'H12', 'H13', 'H14', 'H15', 'H17']);
+const OPEN_RULES: ReadonlySet<string> = new Set(['H11', 'H12', 'H13', 'H14', 'H15', 'H17', 'H19']);
 
 export function isOpenRule(rule: string): boolean {
   return OPEN_RULES.has(rule);
@@ -42,7 +42,7 @@ export function answeredProblems(
 }
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 13;
+export const HEADLINE_RULE_VERSION = 14;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -62,6 +62,8 @@ export interface HeadlineInput {
   readonly listed_open: boolean;
   /** What says that the statement is settled, when only an automatic reader has looked at it. */
   readonly found: Paper['kind'] | null;
+  /** Whether a paper that names the problem waits to be read, or could not be read. */
+  readonly unread: boolean;
   /** What each independent source says, by its name, for tiers whose rules read lists. */
   readonly listed: readonly Listed[];
   /** For each open disagreement, the word of a source that is behind. One per source. */
@@ -211,6 +213,10 @@ export function formalHeadline(input: HeadlineInput): Headline {
     const text = `Listed as open by ${listNames(input.stated_open_by)}. We have not checked whether it still is.`;
     return { rule: 'H17', text, best_claim: null };
   }
+  if (input.unread) {
+    const text = 'Open. A paper names this problem, and we have not read it yet.';
+    return { rule: 'H19', text, best_claim: null };
+  }
   return { rule: 'H13', text: 'Open. We know of no claimed proof.', best_claim: null };
 }
 
@@ -220,13 +226,47 @@ export interface FoundSettled {
   readonly kind: Paper['kind'];
 }
 
+type PapersAndClaims = Pick<
+  Dataset,
+  'papers' | 'paper_problems' | 'evidence' | 'claim_statements' | 'statement_versions'
+>;
+
+/**
+ * For each address that a claim gives as evidence, the statements the claim is about. What
+ * is on record about the two says more than an automatic reading, for example that the
+ * paper covers only a part.
+ */
+function statementsByEvidence(dataset: PapersAndClaims): Map<string, Set<string>> {
+  const papers = new Set(dataset.papers.map((paper) => paper.url));
+  const urls = new Map<string, string[]>();
+  for (const { claim_id, url } of dataset.evidence) {
+    if (papers.has(url)) urls.set(claim_id, [...(urls.get(claim_id) ?? []), url]);
+  }
+  const linked = dataset.claim_statements.filter((row) => urls.has(row.claim_id));
+  const versions = new Set(linked.map((row) => row.statement_version_id));
+  const statementOf = new Map(
+    dataset.statement_versions
+      .filter((row) => versions.has(row.id))
+      .map((row) => [row.id, row.statement_id]),
+  );
+  const found = new Map<string, Set<string>>();
+  for (const { claim_id, statement_version_id } of linked) {
+    const statement = statementOf.get(statement_version_id);
+    if (statement === undefined) continue;
+    for (const url of urls.get(claim_id) ?? []) {
+      found.set(url, (found.get(url) ?? new Set()).add(statement));
+    }
+  }
+  return found;
+}
+
 /**
  * Statements that a paper or post on record says are settled, without an unproved
- * assumption. A paper counts before a post, and then the newest.
+ * assumption. A paper counts before a post, and then the newest. A paper that a claim
+ * about the statement rests on is left to the claim.
  */
-export function settledInPapers(
-  dataset: Pick<Dataset, 'papers' | 'paper_problems'>,
-): Map<string, FoundSettled> {
+export function settledInPapers(dataset: PapersAndClaims): Map<string, FoundSettled> {
+  const claimed = statementsByEvidence(dataset);
   const papers = new Map(dataset.papers.map((paper) => [paper.id, paper]));
   const found = new Map<string, FoundSettled>();
   for (const {
@@ -239,6 +279,7 @@ export function settledInPapers(
     const paper = papers.get(paper_id);
     if (says !== 'settles' || conditional || !paper || paper.withdrawn || !read_at) continue;
     for (const id of statement_ids_json) {
+      if (claimed.get(paper.url)?.has(id)) continue;
       const known = found.get(id);
       const better =
         !known ||
@@ -317,6 +358,12 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
   const claimedBy = namesFor('claimed');
 
   const inPapers = settledInPapers(dataset);
+  const withdrawn = new Set(dataset.papers.filter((row) => row.withdrawn).map((row) => row.id));
+  const unread = new Set(
+    dataset.paper_problems
+      .filter((row) => row.says === null && !withdrawn.has(row.paper_id))
+      .map((row) => row.problem_id),
+  );
 
   const behind = new Map<string, Map<string, string>>();
   for (const discrepancy of dataset.discrepancies) {
@@ -342,6 +389,7 @@ export function deriveStatuses(dataset: Dataset): StatementStatus[] {
         stated_open_by: [...(statedOpenBy.get(statement.id) ?? [])].sort(compareText),
         listed_open: statedOpenBy.get(statement.id) === null,
         found: inPapers.get(statement.id)?.kind ?? null,
+        unread: unread.has(statement.problem_id),
         listed: listed.get(statement.id) ?? [],
         dissent: [...(behind.get(statement.id)?.values() ?? [])],
       });

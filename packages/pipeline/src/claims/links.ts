@@ -16,7 +16,9 @@ import type { ClaimGroup } from './groups.ts';
 export interface Link {
   readonly statementId: string;
   readonly effect: ClaimEffect;
-  readonly rule: 'A5' | 'A8' | 'A9' | 'curated';
+  readonly rule: 'A5' | 'A8' | 'A9' | 'A10' | 'curated';
+  /** The wordings the claim itself gives. Without them it is about the newest. */
+  readonly versionIds?: readonly string[];
 }
 
 export interface FoundLinks {
@@ -159,14 +161,45 @@ function effectOf(entry: Entry): ClaimEffect {
   return value === 'disproved' ? 'disproves' : value === 'independent' ? 'independent' : 'proves';
 }
 
+type VersionRow = Row<'statement_versions'>;
+
+const inOneLine = (text: string) => text.replace(/\s+/g, ' ').trim();
+
+/**
+ * The listed statements that a claim's own Lean theorems share the name and the wording
+ * with. A lab can put its own namespace in front of the name. The same words can rest on
+ * other definitions, which is for whoever checks the proof to find.
+ */
+function sameTheorems(
+  { members }: ClaimGroup,
+  statementOf: ReadonlyMap<string, string>,
+  versionsOf: ReadonlyMap<string, readonly VersionRow[]>,
+): { statementId: string; versionIds: string[] }[] {
+  return members
+    .flatMap(({ claim }) => claim.theorems)
+    .flatMap(({ name, statement }) => {
+      const parts = name.split('.');
+      // A name without a namespace, such as `main`, can stand for anything.
+      const names = parts.slice(0, -1).map((_, from) => parts.slice(from).join('.'));
+      const statementId = names.flatMap((each) => statementOf.get(each) ?? [])[0];
+      if (statementId === undefined) return [];
+      const versionIds = (versionsOf.get(statementId) ?? [])
+        .filter(({ body }) => body !== null && inOneLine(body) === inOneLine(statement))
+        .map(({ id }) => id);
+      return versionIds.length > 0 ? [{ statementId, versionIds }] : [];
+    });
+}
+
 /**
  * Finds the statements each claim is about: first what a person or the source
- * itself wrote down, then the proof links in Formal Conjectures (rule A5).
+ * itself wrote down, then the proof links in Formal Conjectures (rule A5), then the
+ * claim's own Lean theorems (rule A10).
  */
 export function findLinks(
   groups: readonly ClaimGroup[],
   entries: readonly Entry[],
   statementOf: ReadonlyMap<string, string>,
+  versionsOf: ReadonlyMap<string, readonly VersionRow[]>,
 ): FoundLinks {
   const links = new Map<ClaimGroup, Map<string, Link>>(groups.map((group) => [group, new Map()]));
   const unknown: string[] = [];
@@ -192,11 +225,13 @@ export function findLinks(
     for (const key of keysOfClaim(group)) byKey.set(key, [...(byKey.get(key) ?? []), group]);
   }
   const ambiguous: string[] = [];
+  const effects = new Map<string, ClaimEffect>();
   for (const entry of entries) {
     if (entry.sourceId !== FORMAL_ANCHOR || entry.gone) continue;
     const statementId = statementOf.get(entry.record.native_id);
     if (statementId === undefined) continue;
     const effect = reading.get(statementId) ?? effectOf(entry);
+    effects.set(statementId, effect);
     for (const ref of entry.facts.refs) {
       if (ref.relation !== 'formal_proof') continue;
       const key = ref.scheme === 'url' ? githubFile(ref.value) : `${ref.scheme}:${ref.value}`;
@@ -214,14 +249,19 @@ export function findLinks(
       }
     }
   }
+  for (const [group, known] of links) {
+    for (const { statementId, versionIds } of sameTheorems(group, statementOf, versionsOf)) {
+      if (known.has(statementId)) continue;
+      const effect = effects.get(statementId) ?? 'proves';
+      known.set(statementId, { statementId, effect, rule: 'A10', versionIds });
+    }
+  }
   return {
     links: new Map([...links].map(([group, found]) => [group, [...found.values()]])),
     unknown,
     ambiguous,
   };
 }
-
-type VersionRow = Row<'statement_versions'>;
 
 /**
  * The wordings a claim is attached to. It stays with the wording it was made about,

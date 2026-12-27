@@ -11,6 +11,7 @@ const headline = (...positions: [by: string, value: string][]) => {
     stated_open_by: [],
     listed_open: false,
     found: null,
+    unread: false,
     dissent: [],
     listed: positions.map(([name, value]) => ({ name, value, word: value, by_list: true })),
   };

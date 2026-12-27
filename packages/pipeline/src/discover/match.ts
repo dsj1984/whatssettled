@@ -10,7 +10,7 @@ const KIND = 'conjectures?|hypothes[ie]s|problems?|questions?';
 /** Words that, alone before "problem" or "conjecture", name nothing. */
 const GENERIC = new Set(
   `a additional an and basic certain class classical covering density equation few first five four
-  fundamental further gap general generalized main many mean more new old one open other our related
+  fundamental further gap general generalized main many mean more new number of old one open other our related
   second selection seven several similar six some strong ten that the these this three twenty two
   various weak`.split(/\s+/),
 );

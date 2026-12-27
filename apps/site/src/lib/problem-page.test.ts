@@ -34,8 +34,11 @@ describe('new papers', () => {
       'Open. A paper says this is settled. We know of no check of it.',
     ]);
     expect(page.open[0]?.text[1]).toMatchObject({ href: 'https://arxiv.org/abs/2612.90002' });
-    // Neither a withdrawn paper nor a conditional one changes a headline.
-    expect(page.statements[1]?.headline).toBe('Open. We know of no claimed proof.');
+    // Neither a withdrawn paper nor a conditional one changes a headline,
+    // but the page does not say "no claimed proof" while one waits to be read.
+    expect(page.statements[1]?.headline).toBe(
+      'Open. A paper names this problem, and we have not read it yet.',
+    );
     expect(page.statements[2]?.headline).toBe(
       'Open. A post says this is settled. We know of no check of it.',
     );

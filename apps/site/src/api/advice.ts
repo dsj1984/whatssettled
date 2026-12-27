@@ -52,6 +52,7 @@ const BY_RULE: Readonly<Record<Rule, keyof typeof ADVICE>> = {
   H16: 'settled',
   H18: 'listed',
   H17: 'open',
+  H19: 'open',
   E1: 'retracted',
   E3: 'reported',
   E4: 'reported',

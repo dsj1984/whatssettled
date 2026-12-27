@@ -193,6 +193,8 @@ export class PaperReader {
     // The number in a paper leaves no doubt. In a post it can be a passing remark.
     const kind = data.papers.find((row) => row.id === lead.paper_id)?.kind ?? 'paper';
     const listed = lead.rule === 'number' && kind === 'paper';
+    // Nobody can tell what it says, so the page goes on saying that it was not read.
+    if (!reading && lead.rule === 'name' && data.paper_problems.some(isRow)) return;
     // A name that belongs to something else, or is only mentioned, was a false lead.
     const off = !reading || reading.verdict === 'different' || reading.verdict === 'mentions';
     if (!listed && off) {
@@ -205,7 +207,7 @@ export class PaperReader {
       {
         paper_id: lead.paper_id,
         problem_id: lead.problem_id,
-        match_rule: lead.rule,
+        match_rule: lead.rule === 'number' ? 'number' : 'name',
         says,
         conditional: reading?.conditional ?? false,
         statement_ids_json: reading?.statement_ids ?? [],

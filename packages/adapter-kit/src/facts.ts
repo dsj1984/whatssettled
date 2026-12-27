@@ -162,6 +162,11 @@ export const claimInput = z.strictObject({
   /** Set when this is another record's claim, as `{record ID}#{key}`. What follows is added to it. */
   same_as: text.nullable().default(null),
   about: z.array(claimSubject).default([]),
+  /**
+   * The Lean theorems that state the result, with the text after the name, up to the proof.
+   * One with the name and the wording of a listed statement attaches the claim to it.
+   */
+  theorems: z.array(z.strictObject({ name: text, statement: text })).default([]),
 });
 
 export const evidenceInput = z.strictObject({
@@ -201,6 +206,23 @@ export const reviewInput = z.strictObject({
   reviewed_at: sourceDate.nullable(),
 });
 
+/**
+ * A paper that the record's own people released, for the search that looks for our problems
+ * in new papers. It needs no claim here, and most of them are about nothing we list.
+ */
+export const paperInput = z.strictObject({
+  /** Stays the same when a new edition comes out. */
+  key: text,
+  title: text,
+  /** The authors' own words. What a reader quotes from the paper has to stand here. */
+  abstract: z.string(),
+  /** What it was released with, such as the title of a series. */
+  part_of: text.nullable(),
+  url: webUrl,
+  authors: z.array(text).min(1),
+  dated: z.iso.date(),
+});
+
 export const factsSchema = z
   .strictObject({
     page: pageInput.nullable().default(null),
@@ -213,6 +235,7 @@ export const factsSchema = z
     assertions: z.array(assertionInput).default([]),
     reviews: z.array(reviewInput).default([]),
     refs: z.array(externalRef).default([]),
+    papers: z.array(paperInput).default([]),
   })
   .superRefine((facts, context) => {
     const statements = new Set(facts.statements.map((statement) => statement.key));
@@ -261,4 +284,5 @@ export type ReviewInput = z.output<typeof reviewInput>;
 export type PageInput = z.output<typeof pageInput>;
 export type ClaimInput = z.output<typeof claimInput>;
 export type EvidenceInput = z.output<typeof evidenceInput>;
+export type PaperInput = z.output<typeof paperInput>;
 export type AssertionInput = z.output<typeof assertionInput>;

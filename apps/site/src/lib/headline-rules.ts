@@ -77,6 +77,11 @@ export const HEADLINE_TABLE = [
     say: 'Listed as open by (source). We have not checked whether it still is.',
     when: 'A source repeats that it was open when it was asked, and nothing else is on record',
   },
+  {
+    rule: 'H19',
+    say: 'Open. A paper names this problem, and we have not read it yet.',
+    when: 'An automatic reader has not looked at the paper, or could not tell what it says',
+  },
   { rule: 'H13', say: 'Open. We know of no claimed proof.', when: 'Nothing found' },
 ] as const;
 

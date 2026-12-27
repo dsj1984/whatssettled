@@ -26,12 +26,26 @@
     - { lean_name: Erdos20.erdos_20, effect: proves }
 
 # What to call OpenAI's proofs, which have only file names. Which statements they are
-# about comes from the adapter `sutherland`, except for the first.
+# about comes from the adapter `sutherland`, or from the wording of the proof itself.
 - claim: openai-math:386#lean:BSD
   title: OpenAI's proof of the rank part of the Birch and Swinnerton-Dyer conjecture
-  not_shown: The leading coefficient, which is the other half of the full conjecture, is left open by the authors' own account.
+  not_shown: The leading coefficient, which is the other half of the full conjecture. The authors claim it in a later release.
   about:
     - { lean_name: WeierstrassCurve.Affine.Rat.weakBSD, effect: proves }
+- claim: openai-math:387#lean:FCStrongBSD
+  title: OpenAI's proof of the full Birch and Swinnerton-Dyer formula over ℚ
+- claim: openai-math:387#paper:The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
+  same_as: openai-math:387#lean:FCStrongBSD
+# The listed statements also ask that the L-function extends to the whole plane. The proof
+# extends it to a disk about 1, and the manuscript's own page says that the rest is open.
+- claim: openai-math:387#lean:NumberFieldBSD
+  title: OpenAI's proof of the Birch and Swinnerton-Dyer formula over number fields
+  not_shown: That the L-function extends to the whole complex plane, which the listed statements ask for too. The authors say that this is still open in general.
+  about:
+    - { lean_name: WeierstrassCurve.Affine.NumberField.weakBSD, effect: partial }
+    - { lean_name: WeierstrassCurve.Affine.NumberField.strongBSD, effect: partial }
+- claim: openai-math:387#paper:The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026
+  same_as: openai-math:387#lean:NumberFieldBSD
 - claim: openai-math:383#lean:ClassicalABC
   title: OpenAI's proof of the abc conjecture for integers
 - claim: openai-math:385#lean:Beal

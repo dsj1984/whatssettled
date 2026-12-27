@@ -29,6 +29,11 @@ Do not change the data while a run is in progress.
 - **It is a name match that was not read yet.** The newest papers are read first,
   up to the monthly limit.
 
+- **It is a manuscript of OpenAI.** Those come from the source `openai-math`. If the page
+  says "we have not read it yet" for more than a day or two, look for the paper in `leads`
+  of `state/discover.json`. If it is not there, the reader could not tell what it says.
+  Then join the claim by hand, as in [Matches](matches.md#attach-a-claim-to-a-problem).
+
 ## The alert names `arxiv`
 
 arXiv did not answer, or its format changed. The next run goes on from the last

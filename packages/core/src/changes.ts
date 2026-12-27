@@ -5,11 +5,14 @@ import { currentPositions } from './positions.ts';
 import type { Change, StatementStatus } from './records.ts';
 import type { Dataset } from './tables.ts';
 
+/** No claim is on record, whether or not a paper waits to be read. */
+const isNothingFound = (rule: string) => rule === 'H13' || rule === 'H19';
+
 /**
  * What to tell a reader who comes back: the headlines that differ from the last
  * run. A statement seen for the first time is not news, and neither is a new
- * wording of our own rules, unless a paper that settles the statement came in with
- * it. `dataset` holds the last run's statuses and changes.
+ * wording of our own rules, unless a paper that settles the statement or a stronger
+ * claim came in with it. That a paper waits to be read is not news either. `dataset` holds the last run's statuses and changes.
  */
 export function deriveChanges(
   dataset: Dataset,
@@ -22,8 +25,10 @@ export function deriveChanges(
     return (
       known !== undefined &&
       (known.rule_version === status.rule_version ||
-        (status.headline_rule === 'H15' && known.headline_rule !== 'H15')) &&
-      known.headline_text !== status.headline_text
+        (status.headline_rule === 'H15' && known.headline_rule !== 'H15') ||
+        (status.best_claim_id !== null && known.best_claim_id === null)) &&
+      known.headline_text !== status.headline_text &&
+      !(isNothingFound(known.headline_rule) && isNothingFound(status.headline_rule))
     );
   });
   if (changed.length === 0) return dataset.changes;

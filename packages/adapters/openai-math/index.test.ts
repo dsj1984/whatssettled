@@ -3,6 +3,7 @@ import path from 'node:path';
 import { emitFacts, readItem } from '@whatssettled/adapter-kit';
 import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { describe, expect, it } from 'vitest';
+import { parseStatements } from './contents.ts';
 import { adapter } from './index.ts';
 
 const FIXTURES = path.join(import.meta.dirname, 'fixtures');
@@ -54,6 +55,24 @@ describe('openai-math', () => {
     ]);
   });
 
+  it('gives the wording of a formal result, which can attach it to a listed statement', () => {
+    const theorems = factsOf('386').claims.find((each) => each.key === 'lean:BSD')?.theorems;
+    expect(theorems).toEqual([
+      { name: 'WeierstrassCurve.Affine.Rat.weakBSD', statement: ': NumberField.WeakBSD E' },
+    ]);
+  });
+
+  it('lists each manuscript with its abstract, under a key that a new edition keeps', () => {
+    const { papers } = factsOf('386');
+    expect(papers).toHaveLength(4);
+    expect(papers[0]).toMatchObject({
+      key: 'On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q',
+      abstract:
+        'For every elliptic curve E over ℚ, the order of $L(E,s)$ at 1 is the rank of $E(\\mathbb{Q})$.',
+      dated: '2026-12-19',
+    });
+  });
+
   it('never says that the lab checked its own proofs, because the repository does not', () => {
     const dimensions = [...records.keys()].flatMap((id) =>
       factsOf(id).assertions.map((each) => each.dimension),
@@ -87,5 +106,27 @@ describe('openai-math', () => {
   it('stops at an entry it can not read', () => {
     const body = item.body.replaceAll('&emsp;[', '&emsp;');
     expect(() => readItem(adapter, { ...item, body })).toThrow('a new format');
+  });
+});
+
+describe('parseStatements', () => {
+  const lean = `/-- theorem fake : False := sorry -/
+theorem helper (n : ℕ) : n = n := by rfl
+theorem abc
+    (e : ℝ) : -- a remark
+    0 < e := by
+  sorry
+theorem Sub.two : True := sorry`;
+
+  it('reads the text between the name and the proof, without comments', () => {
+    expect(parseStatements(lean, ['Lab.abc', 'Lab.Sub.two'])).toEqual([
+      { name: 'Lab.abc', statement: '(e : ℝ) : 0 < e' },
+      { name: 'Lab.Sub.two', statement: ': True' },
+    ]);
+  });
+
+  it('leaves out what it can not find or tell apart', () => {
+    expect(parseStatements(lean, ['Lab.fake', 'Lab.helper'])).toEqual([]);
+    expect(parseStatements(`${lean}\ntheorem abc : True := sorry`, ['Lab.abc'])).toEqual([]);
   });
 });
