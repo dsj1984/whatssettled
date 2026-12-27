@@ -1,0 +1,11 @@
+---
+import type { Citation } from '@whatssettled/core';
+
+interface Props {
+  sources: readonly Citation[];
+}
+const { sources } = Astro.props;
+---
+<ol class="sources" aria-label="Sources of this text">
+  {sources.map((citation, i) => <li><span aria-hidden="true">{i + 1}</span><a href={citation.url}>{citation.title}</a></li>)}
+</ol>

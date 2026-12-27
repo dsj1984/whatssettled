@@ -1,0 +1,11 @@
+---
+import type { Ref } from '../lib/number-sources.ts';
+
+interface Props {
+  refs: readonly Ref[];
+}
+const { refs } = Astro.props;
+---
+<span class="refs">{refs.map(({ n, citation }) => (
+  <a href={citation.url} title={citation.title}><span class="vh">Source </span>{n}</a>
+))}</span>

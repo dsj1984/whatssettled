@@ -88,6 +88,13 @@ function wordProblems({ where, text }: Passage): string[] {
   return [
     ...banned.map((word) => `${where} uses the word "${word}", which is not allowed.`),
     ...status.map((words) => `${where} says something about status: "${words}".`),
+    ...sentenceProblems({ where, text }),
+  ];
+}
+
+function sentenceProblems({ where, text }: Pick<Passage, 'where' | 'text'>): string[] {
+  const plain = readable(text);
+  return [
     ...(OUR_WORDS.test(plain)
       ? [`${where} says "the pack", which readers do not know. Name the thing itself.`]
       : []),
@@ -149,6 +156,37 @@ function sizeProblems(draft: Draft): string[] {
   }
   if (draft.terms.length > 6) problems.push('terms has more than 6 entries.');
   return problems;
+}
+
+/** The page puts the answer above everything else, so a long one would hide the rest. */
+const MAX_OUTCOME_WORDS = 95;
+/** A short text about one subject repeats its names, which the measure takes for hard words. */
+const MAX_OUTCOME_GRADE = 12;
+
+/** The rules for the answer to a settled question. It may talk about status, which is its point. */
+export function lintOutcome(
+  paragraphs: Draft['what_is_asked'],
+  entries: readonly Pick<PackEntry, 'id'>[],
+): string[] {
+  const byId = new Map(entries.map((entry) => [entry.id, entry]));
+  const all = paragraphs.map((each) => readable(each.text)).join(' ');
+  const words = wordsOf(all).length;
+  const grade = readingGrade(all, []);
+  return [
+    ...(words > MAX_OUTCOME_WORDS ? [`It has ${words} words. Cut it to 80 or fewer.`] : []),
+    ...(paragraphs.length > 2 ? ['It has more than two paragraphs.'] : []),
+    ...(grade > MAX_OUTCOME_GRADE
+      ? [`It reads at school grade ${grade.toFixed(1)}. Use shorter sentences and words.`]
+      : []),
+    ...paragraphs.flatMap((each, index) => {
+      const passage = { where: `answer[${index}]`, ...each };
+      return [
+        ...citeProblems(passage, byId),
+        ...markupProblems(passage),
+        ...sentenceProblems(passage),
+      ];
+    }),
+  ];
 }
 
 /** The rules of SPEC 4.6 and 6.7 that code can check. Each problem is written for the writer. */

@@ -14,6 +14,8 @@ import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { createAnthropicModel } from './model.ts';
 import { leftInRound, MONTHLY_CAP_USD, spentInMonth, worstCost } from './money.ts';
+import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
+import { outcomeState } from './outcomes/state.ts';
 import { buildPack } from './pack.ts';
 import { draftRequest, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
@@ -36,6 +38,7 @@ const USAGE = `Usage:
 ${QUESTIONS_USAGE}
 ${CHECKABLE_USAGE}
 ${ANSWERS_USAGE}
+${OUTCOMES_USAGE}
 
 --data defaults to ./data. "run" needs ANTHROPIC_API_KEY and spends money, up to
 $${MONTHLY_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.`;
@@ -97,6 +100,16 @@ async function keepGoing(advance: () => Promise<boolean>): Promise<void> {
   while ((await advance()) && Date.now() + POLL_MS < deadline) await sleep(POLL_MS);
 }
 
+/** What to read about problems that were chosen by hand. */
+async function readCuration() {
+  const read = (name: string) => readExtraReading(path.join(repoRoot, 'curation', name));
+  return {
+    file: await read('references.yaml'),
+    fields: await read('well-known-fields.yaml'),
+    long: await read('well-known-more.yaml'),
+  };
+}
+
 async function main(): Promise<void> {
   const store = new RecordStore(values.data);
   // Every kind of work keeps its own books, and all of them share the limits.
@@ -104,13 +117,37 @@ async function main(): Promise<void> {
   const questions = await questionState.read(values.data);
   const checkable = await checkableState.read(values.data);
   const answers = await answerState.read(values.data);
+  const outcomes = await outcomeState.read(values.data);
   if (command === 'answers') {
     await answersCommand(subject, {
       store,
       root: values.data,
       papers: createPaperSearch(createHttpClient({ minIntervalMs: SEARCH_INTERVAL_MS })),
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
-      otherCharges: () => [...texts.batches, ...questions.batches, ...checkable.batches],
+      otherCharges: () => [
+        ...texts.batches,
+        ...questions.batches,
+        ...checkable.batches,
+        ...outcomes.batches,
+      ],
+      keepGoing,
+    });
+    return;
+  }
+  if (command === 'outcomes') {
+    const { file, fields, long } = await readCuration();
+    await outcomesCommand(subject, third, {
+      store,
+      root: values.data,
+      reading: [...file, ...fields, ...long],
+      reader: createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS })),
+      limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
+      otherCharges: () => [
+        ...texts.batches,
+        ...questions.batches,
+        ...checkable.batches,
+        ...answers.batches,
+      ],
       keepGoing,
     });
     return;
@@ -132,11 +169,21 @@ async function main(): Promise<void> {
       keepGoing,
     };
     if (command === 'checkable') {
-      const otherCharges = () => [...texts.batches, ...questions.batches, ...answers.batches];
+      const otherCharges = () => [
+        ...texts.batches,
+        ...questions.batches,
+        ...answers.batches,
+        ...outcomes.batches,
+      ];
       await checkableCommand(subject, { ...common, reader: readOnce(common.reader), otherCharges });
       return;
     }
-    const otherCharges = () => [...texts.batches, ...checkable.batches, ...answers.batches];
+    const otherCharges = () => [
+      ...texts.batches,
+      ...checkable.batches,
+      ...answers.batches,
+      ...outcomes.batches,
+    ];
     await questionsCommand(subject, third, { ...common, writers: values.writers, otherCharges });
     return;
   }
@@ -164,9 +211,7 @@ async function main(): Promise<void> {
   }
 
   const state = await explainState.read(values.data);
-  const file = await readExtraReading(path.join(repoRoot, 'curation/references.yaml'));
-  const fields = await readExtraReading(path.join(repoRoot, 'curation/well-known-fields.yaml'));
-  const long = await readExtraReading(path.join(repoRoot, 'curation/well-known-more.yaml'));
+  const { file, fields, long } = await readCuration();
   const extra = new ExtraReading([...file, ...fields, ...long], data);
   const mathematics = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
   const longNames = long.map((each) => each.problem);
@@ -219,7 +264,12 @@ async function main(): Promise<void> {
     wellKnown: wellKnown.ids,
     more,
     rounds: { formal: 'texts', words: 'field-texts', more: 'more-texts' },
-    otherCharges: () => [...questions.batches, ...checkable.batches, ...answers.batches],
+    otherCharges: () => [
+      ...questions.batches,
+      ...checkable.batches,
+      ...answers.batches,
+      ...outcomes.batches,
+    ],
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.
     save: async () => {

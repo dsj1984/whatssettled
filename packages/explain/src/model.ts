@@ -14,6 +14,7 @@ import {
   regionFactor,
   type Usage,
 } from './money.ts';
+import { outcomeCheckSchema, outcomeDraftSchema } from './outcomes/schema.ts';
 import { questionCheckSchema, questionDraftSchema } from './questions/schema.ts';
 import { checkSchema, draftSchema } from './schema.ts';
 
@@ -72,6 +73,8 @@ const FORMATS = {
   checkable: zodOutputFormat(checkableSchema),
   answers: zodOutputFormat(findingSchema),
   'answers-check': zodOutputFormat(findingCheckSchema),
+  outcome: zodOutputFormat(outcomeDraftSchema),
+  'outcome-check': zodOutputFormat(outcomeCheckSchema),
 };
 
 export function toBatchRequest(

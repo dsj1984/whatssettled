@@ -50,7 +50,7 @@ anything.
   on the workspace in the Anthropic console. The 100 well-known problems of
   2026-12-24 have $15 of their own, once: `texts` in `ROUNDS_USD`. Those of other fields
   have $23, once, as `field-texts`. When that is spent, the rest get no text, because
-  the monthly money does not pay for them. The long list has $133, once, as
+  the monthly money does not pay for them. The long list has $346, once, as
   `more-texts`, on the key of its own that `docs/environments.md` describes.
 
 ## One-line questions
@@ -70,7 +70,7 @@ have $37, once, as `arxiv-rest`. They are fixed in `questions/arxiv-papers.json`
 January 17, 2027 a ceiling (`CEILING` in `money.ts`) holds for all rounds and months
 together. The
 questions from MathOverflow have $43.50, once, as `mathoverflow`, on a key of their own
-(`ANTHROPIC_API_KEY_DAN_ORG`), which stops at $200 for all its rounds and does not count
+(`ANTHROPIC_API_KEY_DAN_ORG`), which stops at $550 for all its rounds and does not count
 toward the ceiling. We keep only the title of such a question, so the model reads its
 text on MathOverflow, and we never store that. A question
 costs about $0.03, so count a field's problems, and have the cost approved,
@@ -101,6 +101,21 @@ in the data repository, so new problems are not sorted by themselves.
 - **A problem does not belong on the list:** set the `state` of its row in
   `records/computer_checks/all.ndjson` to `withdrawn`. It stays off while its
   statement stays the same.
+
+## Answers to settled questions
+
+An explanation never says how a question came out. For settled problems that have one, a
+second text says it, under the status. The work has $65, once, as `outcomes`, on the key of
+its own, and runs only when somebody starts the workflow "Settled answers" in the data
+repository.
+
+- **How many are left, and what it cost:** `pnpm explain outcomes plan` and
+  `pnpm explain outcomes status`, with `--data ../whatssettled-data`. The second also says
+  what was given up on and why.
+- **An answer is wrong:** `pnpm explain outcomes withdraw P1000 --data
+  ../whatssettled-data` takes it off the page for good. Add a row to `corrections`.
+- **It disappeared:** a source no longer lists the problem as settled, or its explanation
+  was replaced. The next run writes a new one in the second case.
 
 ## Published answers to open questions
 

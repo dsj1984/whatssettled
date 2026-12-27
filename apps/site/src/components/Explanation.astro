@@ -1,15 +1,17 @@
 ---
 import type { Citation, ExplanationBody } from '@whatssettled/core';
+import { numberSources } from '../lib/number-sources.ts';
 import Inline from './Inline.astro';
+import Refs from './Refs.astro';
 import Section from './Section.astro';
+import Sources from './Sources.astro';
 
 interface Props {
   body: ExplanationBody;
   citations: readonly Citation[];
   note: string | null;
 }
-const { body, note } = Astro.props;
-const citations = new Map(Astro.props.citations.map((citation) => [citation.id, citation]));
+const { body, note, citations } = Astro.props;
 type Cited = ExplanationBody['one_line'];
 
 const USE = {
@@ -26,18 +28,10 @@ const parts: { title: string; lead?: string; paragraphs: Cited[] }[] = [
     paragraphs: body.real_world.text,
   },
 ];
-/** Numbered in the order a reader meets them. */
-const used = [
-  ...new Set(parts.flatMap((s) => s.paragraphs.flatMap((paragraph) => paragraph.cites))),
-].map((id) => {
-  const citation = citations.get(id);
-  if (!citation) throw new Error(`The explanation cites ${id}, which it does not list.`);
-  return citation;
-});
-const numbered = (paragraph: Cited) =>
-  paragraph.cites
-    .map((id) => ({ n: used.findIndex((c) => c.id === id) + 1, citation: citations.get(id) }))
-    .toSorted((a, b) => a.n - b.n);
+const { used, refsOf } = numberSources(
+  parts.flatMap(({ paragraphs }) => paragraphs),
+  citations,
+);
 ---
 <Section title="In plain words" note={note ?? undefined} id="explained">
   <div class="story">
@@ -49,18 +43,14 @@ const numbered = (paragraph: Cited) =>
             <p>
               {i === 0 && lead && <b>{lead} </b>}
               <Inline text={paragraph.text} />{' '}
-              <span class="refs">{numbered(paragraph).map(({ n, citation }) => (
-                <a href={citation?.url} title={citation?.title}><span class="vh">Source </span>{n}</a>
-              ))}</span>
+              <Refs refs={refsOf(paragraph)} />
             </p>
           ))}
         </div>
       ))
     }
   </div>
-  <ol class="sources" aria-label="Sources of this text">
-    {used.map((citation, i) => <li><span aria-hidden="true">{i + 1}</span><a href={citation.url}>{citation.title}</a></li>)}
-  </ol>
+  <Sources sources={used} />
 </Section>
 {
   body.terms.length > 0 && (

@@ -31,12 +31,14 @@ export const MONTHLY_CAP_USD = 10;
  * more later that day for the last 185. `field-texts` is $23, once, approved the same day
  * for full explanations of about 150 well-known problems outside mathematics.
  *
- * `mathoverflow` and the rounds after it belong to the $200 that the owner approved on
- * 2026-12-26 on a key of its own. Two of them can run at the same time without seeing each
+ * `mathoverflow` and the rounds after it belong to a key of its own, on which the
+ * owner approved $200 on 2026-12-26. Two of them can run at the same time without seeing each
  * other's costs, so together they must not come to more than `EXTRA_KEY_USD`. `mathoverflow`
  * is for plain questions, and `checkable` for finding problems that a computer could settle.
  * `more-texts` is for the explanations of about 1,000 more well-known problems, and `answers`
- * for a trial that looks for published answers to 100 open questions.
+ * for a trial that looks for published answers to 100 open questions. On 2026-12-27 the owner
+ * added $350 to that key and left the use of what was on it to our judgment. `more-texts` got
+ * $250 of it, and `outcomes` $65, for texts that say what the answer to a settled question is.
  */
 const ROUNDS_USD = {
   lists: 12,
@@ -47,8 +49,9 @@ const ROUNDS_USD = {
   'field-texts': 23,
   mathoverflow: 43.5,
   checkable: 13.5,
-  'more-texts': 133,
+  'more-texts': 346,
   answers: 10,
+  outcomes: 65,
 } as const;
 export type Round = keyof typeof ROUNDS_USD;
 
@@ -63,6 +66,7 @@ const EXTRA_KEY_ROUNDS: ReadonlySet<Round | undefined> = new Set([
   'checkable',
   'more-texts',
   'answers',
+  'outcomes',
 ] as const);
 
 /** The key that pays for a round. Without a round it is the monthly money, on the usual key. */
@@ -71,7 +75,7 @@ export function keyOf(round: Round | undefined): Key {
 }
 
 /** All that the extra key may ever cost. Nothing on it renews. */
-const EXTRA_KEY_USD = 200;
+const EXTRA_KEY_USD = 550;
 
 /** What is left on the extra key. `charges` must hold those of every kind of work. */
 export function leftOnExtraKey(charges: readonly Charge[]): number {

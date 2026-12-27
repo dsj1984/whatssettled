@@ -402,6 +402,22 @@ export const computerCheck = z.strictObject({
   created_at: timestamp,
 });
 
+/**
+ * The answer to a settled question, in one or two short paragraphs from the sources it cites.
+ * It answers the opening question of one explanation, and shows only beside that version.
+ */
+export const outcome = z.strictObject({
+  problem_id: problemId,
+  explanation_id: z.string().regex(ID_PATTERNS.explanation),
+  body_json: z.array(cited).min(1),
+  citations_json: z.array(citation),
+  based_on_json: z.array(statementVersionId),
+  state: z.enum(['ai_checked', 'out_of_date', 'withdrawn']),
+  model: text,
+  prompt_version: text,
+  created_at: timestamp,
+});
+
 export const correction = z.strictObject({
   id: text,
   subject_ref: text,
@@ -500,6 +516,7 @@ export type MatchDecision = z.infer<typeof matchDecision>;
 export type Prize = z.infer<typeof prize>;
 export type Paper = z.infer<typeof paper>;
 export type ComputerCheck = z.infer<typeof computerCheck>;
+export type Outcome = z.infer<typeof outcome>;
 export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;

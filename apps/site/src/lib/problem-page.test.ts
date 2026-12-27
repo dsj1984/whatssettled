@@ -220,6 +220,43 @@ describe('the rest of the page', () => {
   });
 });
 
+describe('the answer to a settled question', () => {
+  const page = (changes: { answered?: string[]; explanation_id?: string }) => {
+    const explanation = must(states.explanationsByProblem, 'P7')[0];
+    const row = {
+      problem_id: 'P7',
+      explanation_id: changes.explanation_id ?? explanation?.id ?? '',
+      body_json: [{ text: 'Yes.', cites: ['w'] }],
+      citations_json: [
+        { id: 'w', title: 'Wikipedia: Heat', url: 'https://en.wikipedia.org/wiki/Heat' },
+      ],
+      based_on_json: [],
+      state: 'ai_checked' as const,
+      model: 'm',
+      prompt_version: 'p',
+      created_at: '2026-12-27T00:00:00Z',
+    };
+    const index = {
+      ...states,
+      answered: new Set(changes.answered ?? ['P7']),
+      outcomeByProblem: new Map([['P7', row]]),
+    };
+    return buildProblemPage(index, must(index.problems, 'P7'));
+  };
+
+  it('shows with its sources', () => {
+    expect(page({})).toMatchObject({
+      outcome: { body: [{ text: 'Yes.' }] },
+      credits: expect.stringContaining('Wikipedia: Heat'),
+    });
+  });
+
+  it('goes when a source stops agreeing, or the text it belongs to is replaced', () => {
+    expect(page({ answered: [] }).outcome).toBeNull();
+    expect(page({ explanation_id: 'P7.en.v99' }).outcome).toBeNull();
+  });
+});
+
 describe('a page about medicine', () => {
   it('says that it is not medical advice, and shows no text by AI', () => {
     expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);

@@ -360,7 +360,7 @@ describe('QuestionWriter', () => {
     expect(state.batches.map((batch) => batch.round)).toEqual(['mathoverflow', 'mathoverflow']);
 
     expect((await run({}, false)).model.batches).toEqual([]);
-    const extra = { ...charge, settled: { usd: 199.99 }, round: 'mathoverflow' as const };
+    const extra = { ...charge, settled: { usd: 549.99 }, round: 'mathoverflow' as const };
     expect((await run({ otherCharges: () => [extra] })).model.batches).toEqual([]);
   });
 
