@@ -80,7 +80,7 @@ const SAYS: Readonly<Record<StatementAnswer['kind'], string>> = {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item: RawItem) {
     const { diseases } = bodySchema.parse(JSON.parse(item.body));
