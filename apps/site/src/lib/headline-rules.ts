@@ -319,7 +319,7 @@ export const LISTED_HEADLINE_TABLE = [
   },
   {
     rule: 'E41',
-    say: 'Can be treated, according to (source). We found no statement about a cure.',
+    say: 'Can be treated, according to (source). We found no clear statement about a cure.',
     when: 'The source describes a treatment and does not say whether it ends the disease',
   },
   {

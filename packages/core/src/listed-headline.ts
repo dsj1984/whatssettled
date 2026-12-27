@@ -153,7 +153,7 @@ export function listedHeadline({
   const ofDisease = first?.kind ? OF_DISEASE[first.kind]?.[first.value] : undefined;
   if (first && ofDisease && kindBehind(listed, first.value) && !listed.some(differsFrom(first))) {
     const [rule, says] = ofDisease;
-    const more = rule === 'E41' ? ' We found no statement about a cure.' : '';
+    const more = rule === 'E41' ? ' We found no clear statement about a cure.' : '';
     return headline(rule, `${says} ${listNames(by(first.value))}.${more}`);
   }
 

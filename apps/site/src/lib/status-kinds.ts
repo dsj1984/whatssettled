@@ -283,7 +283,7 @@ export const STATUS_KINDS: Readonly<Record<string, StatusKind>> = {
   },
   'can-be-treated': {
     mark: 'none',
-    note: 'A health agency describes a treatment, and we found no statement about a cure',
+    note: 'A health agency describes a treatment, and we found no clear statement about a cure',
     rules: ['E41'],
     finding: true,
   },

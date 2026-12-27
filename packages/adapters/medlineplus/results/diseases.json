@@ -1,5 +1,5 @@
 {
-  "read_at": "2026-12-26",
+  "read_at": "2026-12-27",
   "diseases": {
     "acne": {
       "title": "Acne",
@@ -213,9 +213,9 @@
       "orphanet": ["238616"],
       "verdict": "No cure yet",
       "cure": {
-        "quote": "No treatment can stop the disease.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/alzheimersdisease.html"
+        "quote": "There is no known cure for Alzheimer's disease at this time.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/alzheimers-dementia/about/alzheimers.html"
       },
       "cause": {
         "kind": "partly",
@@ -388,6 +388,10 @@
       "prevent": {
         "kind": "yes",
         "quote": "A vaccine to prevent anthrax is available for people in the military and others at high risk."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Antibiotics often cure anthrax if it is diagnosed early."
       }
     },
     "aplasticanemia": {
@@ -454,6 +458,12 @@
       "cause": {
         "kind": "no",
         "quote": "The exact cause of asthma is unknown."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "There is no cure for asthma, but treatment and an asthma action plan can help you manage the condition.",
+        "source": "National Heart, Lung, and Blood Institute",
+        "url": "https://www.nhlbi.nih.gov/health/asthma"
       }
     },
     "ataxiatelangiectasia": {
@@ -473,6 +483,10 @@
       "cause": {
         "kind": "yes",
         "quote": "Ataxia-telangiectasia (A-T) is a rare, inherited disease."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Treatments might improve some symptoms."
       }
     },
     "atherosclerosis": {
@@ -856,12 +870,7 @@
       "mondo": "MONDO:0004994",
       "mondo_name": "cardiomyopathy",
       "orphanet": ["167848"],
-      "verdict": "No cure yet",
-      "cure": {
-        "quote": "Treatment for cardiomyopathy might not cure the problem with your heart.",
-        "source": "National Heart, Lung, and Blood Institute",
-        "url": "https://www.nhlbi.nih.gov/health/cardiomyopathy/treatment"
-      },
+      "verdict": "Can be treated",
       "cause": {
         "kind": "partly",
         "quote": "In many people, however, the cause is unknown."
@@ -926,11 +935,11 @@
       "verdict": "Can be treated",
       "prevent": {
         "kind": "yes",
-        "quote": "There are steps you can take to try to prevent getting or spreading C."
+        "quote": "There are steps you can take to try to prevent getting or spreading C. diff."
       },
       "treat": {
         "kind": "yes",
-        "quote": "Certain antibiotics can treat C."
+        "quote": "Certain antibiotics can treat C. diff infections."
       }
     },
     "celiacdisease": {
@@ -1013,6 +1022,10 @@
       "prevent": {
         "kind": "yes",
         "quote": "Screening tests for cervical cancer can help find abnormal cells so you can get treatment to prevent cervical cancer."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Different treatments are available for cervical cancer."
       }
     },
     "chagasdisease": {
@@ -1104,9 +1117,9 @@
       "mondo": "MONDO:0017941",
       "mondo_name": "chikungunya",
       "orphanet": ["324625"],
-      "verdict": "No cure yet",
+      "verdict": "Most people get better",
       "cure": {
-        "quote": "There are no medicines to treat it.",
+        "quote": "Most people feel better within a week.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/chikungunya.html"
       },
@@ -1178,9 +1191,9 @@
       "orphanet": [],
       "verdict": "No cure yet",
       "cure": {
-        "quote": "There is no cure for COPD.",
+        "quote": "There is no cure for chronic bronchitis.",
         "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/copd.html"
+        "url": "https://medlineplus.gov/chronicbronchitis.html"
       },
       "cause": {
         "kind": "yes",
@@ -1218,7 +1231,7 @@
       "mondo": "MONDO:0004948",
       "mondo_name": "B-cell chronic lymphocytic leukemia",
       "orphanet": ["67038"],
-      "verdict": "No cure yet",
+      "verdict": "Can be cured in some cases",
       "cure": {
         "quote": "For patients with progressing CLL, treatment will not be curative in most cases.",
         "source": "National Cancer Institute",
@@ -1474,15 +1487,16 @@
       "mondo": "MONDO:0021661",
       "mondo_name": "coronary atherosclerosis",
       "orphanet": [],
-      "verdict": "No cure yet",
-      "cure": {
-        "quote": "Angioplasty does not cure coronary artery disease.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/angioplasty.html"
-      },
+      "verdict": "Can be treated",
       "prevent": {
         "kind": "partly",
         "quote": "You may be able to lower your risk of CAD or slow its progress by managing risk factors and making healthy lifestyle choices."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "If your healthcare provider diagnoses you with coronary heart disease, treatment may include heart-healthy lifestyle changes, medicines, or procedures to prevent a heart attack or other health problems.",
+        "source": "National Heart, Lung, and Blood Institute",
+        "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease/treatment"
       }
     },
     "covid19coronavirusdisease2019": {
@@ -1514,6 +1528,12 @@
       "orphanet": [],
       "verdict": "No cure yet",
       "cure": {
+        "quote": "There is no treatment or cure.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/creutzfeldt-jakob/about/index.html"
+      },
+      "treat": {
+        "kind": "no",
         "quote": "There is no treatment or cure.",
         "source": "US Centers for Disease Control and Prevention",
         "url": "https://www.cdc.gov/creutzfeldt-jakob/about/index.html"
@@ -1592,6 +1612,10 @@
         "quote": "Most people with Cushing syndrome get better with treatment, but recovery can take time.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/cushingsyndrome.html"
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "The treatment for Cushing syndrome depends on the cause."
       }
     },
     "cysticfibrosis": {
@@ -1657,7 +1681,7 @@
       "mondo": "MONDO:0001627",
       "mondo_name": "dementia",
       "orphanet": [],
-      "verdict": "No cure yet",
+      "verdict": "Can be cured in some cases",
       "cure": {
         "quote": "There is no cure for most types of dementia, including Alzheimer's disease and Lewy body dementia.",
         "source": "MedlinePlus",
@@ -1840,6 +1864,10 @@
       "cause": {
         "kind": "partly",
         "quote": "Researchers think that dystonia may be due to a problem in the part of the brain that handles messages about muscle contractions."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Doctors use medicines, Botox injections, surgery, physical therapy, and other treatments to reduce or eliminate muscle spasms and pain."
       }
     },
     "earinfections": {
@@ -1949,7 +1977,7 @@
       },
       "cause": {
         "kind": "yes",
-        "quote": "Ehlers-Danlos syndrome (EDS) is a group of inherited disorders that weaken"
+        "quote": "Ehlers-Danlos syndrome (EDS) is a group of inherited disorders that weaken connective tissues."
       },
       "treat": {
         "kind": "yes",
@@ -2035,6 +2063,10 @@
       "cause": {
         "kind": "no",
         "quote": "Researchers don't know what causes endometriosis."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "There is no cure for endometriosis, but there are treatments for the symptoms."
       }
     },
     "enlargedprostatebph": {
@@ -2045,12 +2077,7 @@
       "mondo": "MONDO:0010811",
       "mondo_name": "benign prostatic hyperplasia",
       "orphanet": [],
-      "verdict": "No cure yet",
-      "cure": {
-        "quote": "Removing some or all of your prostate can relieve symptoms but may not cure BPH.",
-        "source": "National Institute of Diabetes and Digestive and Kidney Diseases",
-        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
-      },
+      "verdict": "Can be treated",
       "prevent": {
         "kind": "no",
         "quote": "Researchers haven't found ways to prevent BPH."
@@ -2252,6 +2279,10 @@
         "quote": "There is no cure for food allergies.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/foodallergy.html"
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "There are medicines for people with food allergies."
       }
     },
     "fragilexsyndrome": {
@@ -2697,6 +2728,10 @@
       },
       "prevent": {
         "kind": "yes"
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "The treatment for head and neck cancer will depend on the specific type of cancer, the stage (how advanced the cancer is), your overall health, and other factors."
       }
     },
     "headlice": {
@@ -2791,7 +2826,7 @@
       "verdict": "Can be treated",
       "cause": {
         "kind": "yes",
-        "quote": "pylori) is a type of bacteria that causes infection in the stomach."
+        "quote": "Helicobacter pylori (H. pylori) is a type of bacteria that causes infection in the stomach."
       },
       "treat": {
         "kind": "yes",
@@ -2920,6 +2955,12 @@
       "prevent": {
         "kind": "yes",
         "quote": "The best way to prevent hepatitis B is to get the hepatitis B vaccine."
+      },
+      "treat": {
+        "kind": "partly",
+        "quote": "There are some medications for chronic hepatitis B; they aren't a cure and are only helpful for some people with chronic hepatitis B.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/hepatitis-b/about/index.html"
       }
     },
     "hepatitisc": {
@@ -2939,6 +2980,10 @@
       "cause": {
         "kind": "yes",
         "quote": "One type, hepatitis C, is caused by the hepatitis C virus (HCV)."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Treatment for hepatitis C is with antiviral medicines."
       }
     },
     "hernia": {
@@ -3343,7 +3388,7 @@
       },
       "treat": {
         "kind": "yes",
-        "quote": "Which treatment(s) you get will depend on"
+        "quote": "For people who have epidemic (HIV-associated) Kaposi sarcoma, taking HIV medicines may be enough to treat the Kaposi sarcoma."
       }
     },
     "kawasakidisease": {
@@ -3516,7 +3561,7 @@
       "orphanet": ["1648"],
       "verdict": "No cure yet",
       "cure": {
-        "quote": "There is no cure for LBD, but treatments can help with the symptoms:.",
+        "quote": "There is no cure for LBD, but treatments can help with the symptoms.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/lewybodydementia.html"
       },
@@ -3603,11 +3648,11 @@
       "mondo": "MONDO:0008903",
       "mondo_name": "lung cancer",
       "orphanet": [],
-      "verdict": "No cure yet",
+      "verdict": "Can be cured in some cases",
       "cure": {
-        "quote": "For most patients with lung cancer, current treatments do not cure the cancer.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/lungcancer.html"
+        "quote": "Patients with resectable disease may be cured by surgery or surgery followed by chemotherapy.",
+        "source": "National Cancer Institute",
+        "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
       },
       "cause": {
         "kind": "partly",
@@ -3854,6 +3899,10 @@
         "quote": "Most people recover from bacterial meningitis if managed properly.",
         "source": "US Centers for Disease Control and Prevention",
         "url": "https://www.cdc.gov/meningitis/about/bacterial-meningitis.html"
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Antibiotics can treat bacterial meningitis."
       }
     },
     "meningococcaldisease": {
@@ -3992,7 +4041,7 @@
       "mondo": "MONDO:0009693",
       "mondo_name": "plasma cell myeloma",
       "orphanet": ["29073"],
-      "verdict": "No cure yet",
+      "verdict": "Can be cured in some cases",
       "cure": {
         "quote": "Multiple myeloma is highly treatable but rarely curable.",
         "source": "National Cancer Institute",
@@ -4498,8 +4547,7 @@
         "quote": "The cause of panic disorder is unknown."
       },
       "treat": {
-        "kind": "yes",
-        "quote": "Treatment for panic disorder usually includes one or more of the following:."
+        "kind": "yes"
       }
     },
     "parkinsonsdisease": {
@@ -4576,7 +4624,7 @@
       },
       "treat": {
         "kind": "yes",
-        "quote": "Treatment may include medicines to reduce stomach acids or antibiotics to kill H."
+        "quote": "Treatment may include medicines to reduce stomach acids or antibiotics to kill H. pylori."
       }
     },
     "peripheralarterialdisease": {
@@ -4845,6 +4893,10 @@
       "cause": {
         "kind": "no",
         "quote": "The cause of polymyalgia rheumatica is unknown."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "With treatment, polymyalgia rheumatica usually disappears in a day or two."
       }
     },
     "porphyria": {
@@ -5064,15 +5116,19 @@
       "mondo": "MONDO:0005149",
       "mondo_name": "pulmonary hypertension",
       "orphanet": [],
-      "verdict": "No cure yet",
+      "verdict": "Can be cured in some cases",
       "cure": {
-        "quote": "Often there is no cure for pulmonary hypertension, but treatments can help manage your symptoms.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/pulmonaryhypertension.html"
+        "quote": "There is usually no cure for pulmonary hypertension, but there are ways to keep your symptoms from getting worse.",
+        "source": "National Heart, Lung, and Blood Institute",
+        "url": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension/treatment"
       },
       "cause": {
         "kind": "partly",
         "quote": "Sometimes the cause is unknown or is not clear."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Often there is no cure for pulmonary hypertension, but treatments can help manage your symptoms."
       }
     },
     "rabies": {
@@ -5202,6 +5258,10 @@
       "cause": {
         "kind": "no",
         "quote": "The cause of Reye syndrome is unknown."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Treatment focuses on preventing brain damage."
       }
     },
     "rheumatoidarthritis": {
@@ -5276,11 +5336,11 @@
       "mondo": "MONDO:0005194",
       "mondo_name": "Rotavirus infection",
       "orphanet": [],
-      "verdict": "No cure yet",
+      "verdict": "Most people get better",
       "cure": {
-        "quote": "There is no medicine to treat it.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/rotavirusinfections.html"
+        "quote": "For people with healthy immune systems, rotavirus disease is self-limited, lasting only a few days.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/rotavirus/hcp/clinical-overview/index.html"
       },
       "cause": {
         "kind": "yes",
@@ -5369,6 +5429,10 @@
         "quote": "There is no cure for sarcoidosis.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/sarcoidosis.html"
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "The goal of treatment for sarcoidosis is remission, which means you still have the condition, but it does not cause you problems."
       }
     },
     "scabies": {
@@ -5701,6 +5765,10 @@
       "cause": {
         "kind": "yes",
         "quote": "Spinal muscular atrophy (SMA) is a group of genetic diseases that damages and kills motor neurons."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Treatments can help manage symptoms and prevent complications."
       }
     },
     "spinalstenosis": {
@@ -6051,6 +6119,12 @@
       "cause": {
         "kind": "no",
         "quote": "The cause of Tourette syndrome is unknown."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Although there is no cure for TS, treatment can help manage the tics.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/tourette-syndrome/about/index.html"
       }
     },
     "toxoplasmosis": {
@@ -6173,13 +6247,17 @@
       "orphanet": ["881"],
       "verdict": "No cure yet",
       "cure": {
-        "quote": "There is no cure for Turner syndrome, but there are treatments for some of the symptoms:.",
+        "quote": "There is no cure for Turner syndrome, but there are treatments for some of the symptoms.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/turnersyndrome.html"
       },
       "cause": {
         "kind": "yes",
         "quote": "Turner syndrome is a genetic disorder that affects a girl's development and appearance."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "There is no cure for Turner syndrome, but there are treatments for some of the symptoms."
       }
     },
     "ulcerativecolitis": {
@@ -6248,6 +6326,10 @@
       "prevent": {
         "kind": "no",
         "quote": "There is no sure way to prevent uterine cancer."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "The most common treatment is having a hysterectomy, which is surgery to remove the uterus."
       }
     },
     "uterinefibroids": {
@@ -6302,7 +6384,7 @@
       "orphanet": ["228123"],
       "verdict": "Most people get better",
       "cure": {
-        "quote": "Many people with the acute infection get better without treatment.",
+        "quote": "Most people get better within several weeks or months.",
         "source": "MedlinePlus",
         "url": "https://medlineplus.gov/valleyfever.html"
       },
@@ -6417,15 +6499,14 @@
       "mondo": null,
       "mondo_name": null,
       "orphanet": [],
-      "verdict": "Most people get better",
-      "cure": {
-        "quote": "In children, warts often go away on their own.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/warts.html"
-      },
+      "verdict": "Can be treated",
       "cause": {
         "kind": "yes",
         "quote": "Warts are growths on your skin caused by an infection with humanpapilloma virus, or HPV."
+      },
+      "treat": {
+        "kind": "yes",
+        "quote": "Chemical skin treatments usually work."
       }
     },
     "westnilevirus": {
@@ -6538,11 +6619,11 @@
       "mondo": "MONDO:0018661",
       "mondo_name": "Zika virus infectious disease",
       "orphanet": ["448237"],
-      "verdict": "No cure yet",
+      "verdict": "Most people get better",
       "cure": {
-        "quote": "There are no vaccines or medicines to treat it.",
-        "source": "MedlinePlus",
-        "url": "https://medlineplus.gov/zikavirus.html"
+        "quote": "Zika symptoms usually last for several days to a week.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/zika/signs-symptoms/index.html"
       },
       "treat": {
         "kind": "no",
@@ -6559,6 +6640,12 @@
       "orphanet": [],
       "verdict": "No cure yet",
       "cure": {
+        "quote": "There is no cure for arthritis, but it can be treated and managed.",
+        "source": "US Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/arthritis/basics/index.html"
+      },
+      "treat": {
+        "kind": "yes",
         "quote": "There is no cure for arthritis, but it can be treated and managed.",
         "source": "US Centers for Disease Control and Prevention",
         "url": "https://www.cdc.gov/arthritis/basics/index.html"
@@ -6702,12 +6789,12 @@
       "mondo": "MONDO:0020502",
       "mondo_name": "yellow fever",
       "orphanet": ["99829"],
-      "verdict": "No cure yet",
+      "verdict": "Most people get better",
       "url": "https://www.cdc.gov/yellow-fever/about/index.html",
       "cure": {
-        "quote": "No medicines are available to treat yellow fever.",
+        "quote": "Most people who develop symptoms improve within one week.",
         "source": "US Centers for Disease Control and Prevention",
-        "url": "https://www.cdc.gov/yellow-fever/about/index.html"
+        "url": "https://www.cdc.gov/yellow-fever/signs-symptoms/index.html"
       },
       "cause": {
         "kind": "yes",
