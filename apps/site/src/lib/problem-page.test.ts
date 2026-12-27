@@ -62,6 +62,22 @@ describe('the first screen of a problem page', () => {
     ]);
   });
 
+  it('opens with the group of the part that the page is about', () => {
+    expect(pageOf('P7').openFirst).toBe(false);
+    const data = structuredClone(states.data);
+    const bsd = must(new Map(data.problems.map((p) => [p.id, p])), 'P7');
+    const parts = data.statements.filter((s) => s.problem_id === 'P7');
+    const page = () => pageOf('P7', indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true }));
+    // Nobody ordered the parts, and none has the name of the page.
+    bsd.featured_rank = null;
+    expect(page().openFirst).toBe(true);
+    const open = parts.find((s) => s.label === 'Counting part, for other number fields');
+    if (open) open.label = 'Birch swinnerton dyer';
+    bsd.title = 'Birch–Swinnerton-Dyer conjecture';
+    expect(page().open[0]?.label).toBe('Birch swinnerton dyer');
+    expect(page().statements[0]?.id).toBe(open?.id);
+  });
+
   it('links every sentence to a source', () => {
     for (const problem of states.data.problems.filter((p) => p.lifecycle === 'active')) {
       const page = pageOf(problem.id);

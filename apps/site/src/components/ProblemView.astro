@@ -74,9 +74,12 @@ const groups = [
     rows: page.open,
     empty: page.openElsewhere
       ? 'The main part is not open. Some other versions are, and they are listed below.'
-      : 'No part that we list is still open.',
+      : page.disproved
+        ? 'This settles the question as it was asked. What is true instead can still be open.'
+        : 'No part that we list is still open.',
   },
 ];
+if (page.openFirst) groups.reverse();
 const filled = groups.filter(({ rows }) => rows.length > 0);
 /** A long page says at the top what is further down. */
 const jumps = [

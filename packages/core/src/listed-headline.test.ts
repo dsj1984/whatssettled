@@ -168,7 +168,7 @@ describe('a word that rests on more than a list', () => {
       'reported',
       'cure',
       'E41',
-      'Can be treated, according to Registry A. We found no statement about a cure.',
+      'Can be treated, according to Registry A. We found no clear statement about a cure.',
     ],
     ['solved_unspecified', 'cure', 'E34', 'Wiped out, according to Registry A.'],
     ['confirmed', 'cure', 'E35', 'Can be cured, according to Registry A.'],
