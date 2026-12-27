@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { canonicalJson } from '@whatssettled/core';
 import { z } from 'zod';
@@ -51,5 +51,6 @@ export async function writeState(
 ): Promise<void> {
   const file = stateFile(root, sourceId);
   await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, `${canonicalJson(state)}\n`);
+  await writeFile(`${file}.new`, `${canonicalJson(state)}\n`);
+  await rename(`${file}.new`, file);
 }

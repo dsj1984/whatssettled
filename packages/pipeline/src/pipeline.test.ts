@@ -325,6 +325,42 @@ describe('ingest', () => {
     expect((await store.read('sources'))[0]?.state).toBe('live');
   });
 
+  it('reads a held source once a day, however often the pipeline runs', async () => {
+    const daily = { ...manifest, cadence: 'daily' as const };
+    const sweep = async (hours: number) => {
+      clock += hours * 3_600_000;
+      const now = () => new Date(clock);
+      const adapter = { ...withPages(demo), manifest: daily };
+      return (await ingest([adapter], { store, snapshots, repoRoot: REPO_ROOT, now }))[0]?.outcome;
+    };
+    expect(await sweep(0)).toBe('ok');
+    demo.set(
+      demo.entries((e) => ({ ...e, status: 'proved' })),
+      'v2',
+    );
+    expect(await sweep(24)).toBe('held');
+    expect(await sweep(6)).toBe('not-due');
+    expect(await sweep(18)).toBe('held');
+    expect(await sweep(6)).toBe('not-due');
+    // Waiting its turn does not make it healthy.
+    expect((await store.read('sources'))[0]?.state).toBe('degraded');
+  });
+
+  it('fails only the source that gives a row that cannot be saved', async () => {
+    const good = withPages(demo);
+    const bad: Adapter = {
+      ...good,
+      manifest: { ...manifest, id: 'bad' },
+      parse: (item) => good.parse(item).map((each) => ({ ...each, url: 'not an address' })),
+      emit: (each) => good.emit({ ...each, url: 'https://demo.example/n' }),
+    };
+    const now = () => new Date(clock);
+    const reports = await ingest([bad, good], { store, snapshots, repoRoot: REPO_ROOT, now });
+    expect(reports.map((report) => report.outcome)).toEqual(['failed', 'ok']);
+    expect(await store.read('source_records')).toHaveLength(40);
+    expect((await store.read('snapshots')).map((row) => row.source_id)).toEqual(['demo']);
+  });
+
   it('records a failure without touching the data, and lets other sources run', async () => {
     const broken: Adapter = {
       ...withPages(demo),

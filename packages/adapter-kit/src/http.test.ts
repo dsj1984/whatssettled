@@ -2,7 +2,7 @@ import { gzipSync } from 'node:zlib';
 import { describe, expect, it, vi } from 'vitest';
 import { createHttpClient, HttpError, parseRetryAfter, USER_AGENT } from './http.ts';
 
-function client(responses: (Response | Error)[], minIntervalMs = 0) {
+function client(responses: (Response | Error)[], minIntervalMs = 0, budgetMs = Infinity) {
   let clock = 0;
   const waits: number[] = [];
   const fetch = vi.fn(async () => {
@@ -13,6 +13,7 @@ function client(responses: (Response | Error)[], minIntervalMs = 0) {
   });
   const http = createHttpClient({
     minIntervalMs,
+    budgetMs,
     fetch: fetch as unknown as typeof globalThis.fetch,
     now: () => clock,
     sleep: async (ms) => {
@@ -38,6 +39,13 @@ describe('createHttpClient', () => {
     const { http, waits } = client([new TypeError('reset'), status(500), status(503), status(502)]);
     await expect(http.get(URL_A)).rejects.toThrow('HTTP 502');
     expect(waits).toEqual([5000, 30_000, 120_000]);
+  });
+
+  it('gives up at once on a wait that would use up its time', async () => {
+    const slow = () => status(429, { 'retry-after': '600' });
+    const { http, waits } = client([slow(), slow(), slow(), slow()], 0, 25 * 60_000);
+    await expect(http.get(URL_A)).rejects.toThrow('more than 25 minutes');
+    expect(waits).toEqual([600_000, 600_000]);
   });
 
   it('waits as long as the server asks, within reason', async () => {

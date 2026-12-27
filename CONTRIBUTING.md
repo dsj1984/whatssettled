@@ -63,6 +63,8 @@ Every pull request runs `.github/workflows/ci.yml`:
   dependency with a known high or critical advisory.
 - **Build and browser tests:** builds the site, then runs Playwright and axe on
   it at phone and desktop size.
+- **The real data:** when the pipeline, an adapter or search changed, runs the pipeline
+  on the published records, builds the database and asks search the famous questions.
 - **Secrets and workflows:** gitleaks over the full history, and actionlint and
   zizmor over the workflows.
 

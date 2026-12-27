@@ -10,7 +10,7 @@ import {
   type SourceManifest,
   type StoredRecord,
 } from '@whatssettled/adapter-kit';
-import { compareText, type Row, type TableName } from '@whatssettled/core';
+import { compareText, type Row, type TableName, toFiles } from '@whatssettled/core';
 import type { RecordStore } from '@whatssettled/core/record-store';
 import { type Changes, SourceHistory } from './history.ts';
 import { type ReadResult, readItems } from './read.ts';
@@ -36,6 +36,8 @@ const DUE_AFTER_MS: Record<SourceManifest['cadence'], number> = {
 const MAX_FAILED_SHARE = 0.01;
 
 const HOLDS_BEFORE_DEGRADED = 2;
+/** A slow source fails after this long, so that the others still get their turn. */
+const SOURCE_BUDGET_MS = 30 * 60_000;
 const MAX_ERROR_LENGTH = 2000;
 
 export interface IngestOptions {
@@ -116,18 +118,23 @@ function findStatusChanges(adapter: Adapter, changes: Changes): string[] {
   });
 }
 
-/** A changed parser is due at once, or its fix would wait up to a month to take effect. */
+/**
+ * A changed parser is due at once, or its fix would wait up to a month to take effect. A failed
+ * source is too. A held one was read in full and waits for a person, so once a day is enough.
+ */
 function isDue(adapter: Adapter, runs: readonly Row<'runs'>[], now: Date): boolean {
-  const last = runs
+  const own = runs
     .filter((run) => run.source_id === adapter.manifest.id)
-    .filter((run) => run.outcome !== 'failed' && run.outcome !== 'held')
-    .sort((a, b) => compareText(a.started_at, b.started_at))
-    .at(-1);
-  return (
-    last === undefined ||
-    last.parser_version !== adapter.parserVersion ||
-    now.getTime() - Date.parse(last.started_at) >= DUE_AFTER_MS[adapter.manifest.cadence]
-  );
+    .sort((a, b) => compareText(a.started_at, b.started_at));
+  const last = own.at(-1);
+  const good = own.findLast((run) => run.outcome !== 'failed' && run.outcome !== 'held');
+  const isOver = (run: Row<'runs'> | undefined, ms: number) =>
+    run === undefined ||
+    run.parser_version !== adapter.parserVersion ||
+    now.getTime() - Date.parse(run.started_at) >= ms;
+  const cadence = DUE_AFTER_MS[adapter.manifest.cadence];
+  if (last?.outcome === 'held') return isOver(last, Math.min(cadence, DUE_AFTER_MS.daily));
+  return isOver(good, cadence);
 }
 
 async function collect(items: AsyncIterable<RawItem>): Promise<RawItem[]> {
@@ -231,6 +238,7 @@ async function ingestSource(
     http: createHttpClient({
       minIntervalMs: manifest.minIntervalMs,
       timeoutMs: manifest.timeoutMs,
+      budgetMs: SOURCE_BUDGET_MS,
     }),
     repoRoot: options.repoRoot,
     known: (scheme, withEvidence = false) =>
@@ -349,10 +357,14 @@ async function ingestSource(
       0;
     if (writes) {
       const at = startedAt.toISOString();
-      let snapshotSha256: string | null = null;
-      if (options.snapshots && !options.dryRun) {
-        const bundle = packItems(items);
-        snapshotSha256 = bundle.sha256;
+      const bundle = options.snapshots && !options.dryRun ? packItems(items) : null;
+      history.apply(changes, gone, { runId, at, snapshotSha256: bundle?.sha256 ?? null });
+      const { records, versions } = history.rows;
+      // All sources are written together at the end. A row that cannot be written has to fail
+      // here, where it stops only its own source.
+      toFiles('source_records', records);
+      toFiles('source_record_versions', versions);
+      if (options.snapshots && bundle) {
         if (!tables.snapshots.some((row) => row.sha256 === bundle.sha256)) {
           const key = snapshotKey(manifest.id, runId, startedAt);
           await options.snapshots.put(key, bundle.compressed);
@@ -367,8 +379,6 @@ async function ingestSource(
           });
         }
       }
-      history.apply(changes, gone, { runId, at, snapshotSha256 });
-      const { records, versions } = history.rows;
       tables.source_records = [...tables.source_records.filter((row) => !isOurs(row)), ...records];
       tables.source_record_versions = [
         ...tables.source_record_versions.filter((row) => !row.source_record_id.startsWith(prefix)),
@@ -419,11 +429,12 @@ export async function ingest(
     const { id, state } = adapter.manifest;
     if (state === 'retired' || state === 'hidden') {
       tables.sources.set(id, sourceRow(adapter.manifest, false));
-    } else if (options.force || isDue(adapter, tables.runs, now())) {
+    } else if (options.force || options.accept?.has(id) || isDue(adapter, tables.runs, now())) {
       reports.push(await ingestSource(adapter, tables, { adapters, ...options }));
     } else {
-      // The manifest can change between two checks. Only a source whose last check was good waits.
-      tables.sources.set(id, sourceRow(adapter.manifest, false));
+      // The manifest can change between two checks.
+      const { holds } = await readState(store.root, id);
+      tables.sources.set(id, sourceRow(adapter.manifest, holds >= HOLDS_BEFORE_DEGRADED));
       reports.push({
         sourceId: id,
         outcome: 'not-due',

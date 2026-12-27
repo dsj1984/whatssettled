@@ -5,13 +5,14 @@ Nothing is urgent: the source's last good data stays published with its date.
 
 ## Failed
 
-The source could not be read. The next run tries again and closes the issue by
+The source could not be read, or needed more than 30 minutes. The next run tries again and closes the issue by
 itself if it works. If the issue is still open after a day, open the source's
 address in a browser. If it has moved, change the address in its manifest.
 
 ## Held
 
-The source was read, and the result looked wrong. The issue says why.
+The source was read, and the result looked wrong. The issue says why. It is read again once a
+day, and the issue closes by itself if the result is fine by then.
 
 | Reason | What it means | What to do |
 | --- | --- | --- |

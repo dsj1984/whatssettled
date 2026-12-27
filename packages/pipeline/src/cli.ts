@@ -7,6 +7,7 @@ import { RecordStore } from '@whatssettled/core/record-store';
 import {
   createReferenceReader,
   holdsKey,
+  orWarn,
   READING_CAP_USD,
   readWritingCharges,
   spentInMonth,
@@ -62,7 +63,8 @@ With --send it only sends what waits for the reader, which costs money.
 scout looks once a month for repositories that could become a source, which costs money.
 derive computes disagreements, headlines and changes from what is saved.
 preview writes a copy where sources in shadow and closed fields have their pages, to look
-at them before they are published. Build the site from it with DATA_DIR.
+at them before they are published. Then: pnpm build:db <dir> <file>, and build the site with
+SITE_DATABASE=<file>, as an absolute path.
 queue shows possible matches that need a person, or saves an answer.
 
 --data defaults to ./data, which is not committed here.
@@ -75,13 +77,14 @@ const repoRoot = path.resolve(import.meta.dirname, '../../..');
 async function alert(reports: readonly SourceReport[]): Promise<void> {
   const { GITHUB_REPOSITORY, GITHUB_RUN_ID, ALERTS_TOKEN } = process.env;
   if (!ALERTS_TOKEN || !GITHUB_REPOSITORY) return;
-  await syncAlerts(reports, {
+  const work = syncAlerts(reports, {
     repository: GITHUB_REPOSITORY,
     token: ALERTS_TOKEN,
     runUrl: GITHUB_RUN_ID
       ? `https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}`
       : null,
   });
+  await orWarn('The alerts were not updated', work);
 }
 
 async function runIngest(args: string[]): Promise<void> {

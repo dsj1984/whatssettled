@@ -1,4 +1,4 @@
-import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { NumberedEntity } from './ids.ts';
 import { compareText } from './json.ts';
@@ -26,10 +26,14 @@ async function readIfPresent(path: string): Promise<string | null> {
   }
 }
 
-/** Leaves an identical file alone, and says whether it wrote. */
+/**
+ * Leaves an identical file alone, and says whether it wrote. The new file is written beside
+ * the old one first, so a job that is stopped cannot leave half a file.
+ */
 async function writeIfChanged(path: string, content: string): Promise<boolean> {
   if ((await readIfPresent(path)) === content) return false;
-  await writeFile(path, content);
+  await writeFile(`${path}.new`, content);
+  await rename(`${path}.new`, path);
   return true;
 }
 

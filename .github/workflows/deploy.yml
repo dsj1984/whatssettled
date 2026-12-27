@@ -27,9 +27,38 @@ jobs:
     permissions:
       contents: read
 
+  # The data repository deploys too, and GitHub queues only the deploys of one repository. One that
+  # built before a merge can finish after the deploy of that merge, and would put the old code back.
+  newest:
+    name: Is the live code older
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      publish: ${{ steps.compare.outputs.publish }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dsj1984/whatssettled
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - id: compare
+        env:
+          COMMIT: ${{ needs.build.outputs.code_commit }}
+        run: |
+          # When the site does not answer, a deploy may be what it needs.
+          live="$(curl --silent --fail --max-time 20 https://whatssettled.com/data/build.json | jq -r .code_commit || true)"
+          if [ "$live" != "$COMMIT" ] && git merge-base --is-ancestor "$COMMIT" "$live" 2>/dev/null; then
+            echo "::notice::Not published, because the site already has newer code: $live"
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
   deploy:
     name: Deploy
-    needs: build
+    needs: [build, newest]
+    if: needs.newest.outputs.publish
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     environment:

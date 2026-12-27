@@ -24,6 +24,7 @@ export class GitHubIssues {
       `https://api.github.com/repos/${repository}${path}`,
       {
         method,
+        signal: AbortSignal.timeout(30_000),
         headers: {
           accept: 'application/vnd.github+json',
           authorization: `Bearer ${token}`,
