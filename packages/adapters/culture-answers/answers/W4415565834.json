@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w4415565834",
+    "name": "Zhang"
+  },
+  "list": "Coherent combination of experts’ opinions: another impossibility result",
+  "url": "https://doi.org/10.1007/s11238-025-10092-6",
+  "topic": "Philosophy",
+  "decided": "2025",
+  "subfield": "1211",
+  "answers": {
+    "experts": {
+      "title": "Can you always settle strictly between the odds that experts give, and still learn as Bayes’ rule asks?",
+      "verdict": "settled",
+      "word": "a similar result holds for the much weaker norm of strict convexity",
+      "quote": "This paper shows that, for priors of finite domains, a similar result holds for the much weaker norm of strict convexity.",
+      "details": {
+        "What the paper says": "No, unless you are sure that the experts agree. This was known for averages of their odds, and the paper extends it to any value in between, where the possible cases are finite in number.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Zhang"
+      }
+    }
+  }
+}

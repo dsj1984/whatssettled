@@ -1,0 +1,24 @@
+{
+  "by": {
+    "id": "w3212099218",
+    "name": "Duijf and Van De Putte"
+  },
+  "list": "The problem of no hands: responsibility voids in collective decisions",
+  "url": "https://doi.org/10.1007/s00355-021-01364-5",
+  "topic": "Ethics",
+  "decided": "2021",
+  "subfield": "own:ethics",
+  "answers": {
+    "no-hands": {
+      "title": "Can a group decide something for which none of its members is responsible?",
+      "verdict": "settled",
+      "word": "such voids can still arise for other criteria-based procedures",
+      "quote": "the procedure used in the discursive dilemma is indeed immune to responsibility voids, yet such voids can still arise for other criteria-based procedures",
+      "details": {
+        "What the paper says": "Yes, with some ways of voting on reasons, and no with others. The paper proves which ones rule it out.",
+        "Rests on": "A proof. It holds under the conditions that the paper names, and does not say which of them to give up",
+        "Authors": "Duijf and Van De Putte"
+      }
+    }
+  }
+}

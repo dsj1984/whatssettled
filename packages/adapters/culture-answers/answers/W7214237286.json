@@ -1,0 +1,35 @@
+{
+  "by": {
+    "id": "w7214237286",
+    "name": "Benzmüller"
+  },
+  "list": "Gödel’s and Scott’s Variants of the Ontological Argument in Lean 4 and TPTP THF",
+  "url": "https://doi.org/10.48550/arXiv.2609.26806",
+  "topic": "Philosophy",
+  "decided": "2026",
+  "subfield": "1211",
+  "answers": {
+    "scott-valid": {
+      "title": "Does God’s existence follow from the assumptions of Gödel’s proof, as Dana Scott wrote them down?",
+      "verdict": "settled",
+      "word": "necessary existence and modal collapse need only a symmetric frame",
+      "quote": "Scott’s necessary existence and modal collapse need only a symmetric frame, confirming that KB suffices.",
+      "details": {
+        "What the paper says": "Yes, step by step. Whether the assumptions are true is another question. They also imply that whatever is true had to be true, which many take as a reason to doubt them.",
+        "Rests on": "A proof checked by computer, in two proof assistants",
+        "Authors": "Benzmüller"
+      }
+    },
+    "goedel-1970": {
+      "title": "Do the assumptions in Gödel’s own notes on the existence of God contradict each other?",
+      "verdict": "settled",
+      "word": "are inconsistent",
+      "quote": "Gödel’s axioms as stated in the 1970 manuscript [28] are inconsistent",
+      "details": {
+        "What the paper says": "Yes, as he wrote them in 1970. Dana Scott’s version does not have this fault.",
+        "Rests on": "A proof checked by computer, in two proof assistants",
+        "Authors": "Benzmüller"
+      }
+    }
+  }
+}

@@ -1482,10 +1482,27 @@ Checked 2026-12-26. Fifteen subjects of the humanities and history fell short of
 
 **Looked at and not used:**
 
-- **Settled questions of philosophy and ethics.** No open source records any. Philosophers do not close questions by a paper, and experiments on moral judgment show what people think, not what is right. Both subjects stay short of the rule.
+- **Settled questions of philosophy and ethics.** Not used at first. See the next section for what a proof can settle.
 - **The "Most Wanted" list of lost films of the British Film Institute.** Its page is gone.
 - **The ship histories of the US Navy.** They could not be reached.
 - **The year each script entered Unicode.** When a standard added a script is a fact about the standard. Nobody ever had to settle it, and it says nothing about how old the script is or whether it can be read.
+
+### Ethics and philosophy: what a proof settles
+
+Checked 2026-12-27, from a list of papers that another reviewer gave. The reviewer offered 15 studies for the two subjects. Most ask people what they think.
+
+**The rule.** An experiment on moral judgment, or a survey of what people mean by free will, tells us about people. It does not answer a question of ethics or philosophy, so it is not filed under either. A proof is different. "Can a theory of this kind avoid both conclusions?" has an answer that follows from the conditions, and nobody needs to share a moral view to check it. So `culture-answers` has 16 questions from 15 papers under CC BY that a proof settles: 7 in ethics and 9 in philosophy. A test keeps answers of other kinds out. Each page says that it rests on a proof, and that the paper does not say which condition to give up.
+
+**Open questions of ethics.** The site had more than the four it counted. Eight open questions of philosophy ask what to do or whom to help, such as "May you cause one death to save five people?". A rule in `parts-by-title.ts` files them under ethics too.
+
+**Also added from the list:** a Roman road near Trieste (argued), slips in the statistics of experimental philosophy (a count over 173 papers), the ape bones of Piltdown Man (argued), and more evidence for a page that we had, on who wrote the plays of Molière. The page on who forged Piltdown Man already rests on the study that the list named.
+
+**Looked at and not used:**
+
+- **Ten experiments on moral judgment** (PMC10295682, PMC12561232, PMC11939223, PMC12024003, PMC11200531, PMC12219380, PMC12000318, PMC9925786, PMC11252160, PMC10079665). They describe how money, stress, sadness, status or a chatbot sway what people call right. They are single studies, most with one or a few hundred people, and do not touch the moral question.
+- **Three studies of what people believe about free will and moral dilemmas** (PMC12423183, PMC10457219, PMC9336125). The same reason. The first is about how to measure, and says that a verdict would be premature.
+- **How experimental philosophers report their statistics** (PMC8550012). A description of 134 papers with advice, not a question that was open.
+- **What viewers think of women in Bollywood films** (PMC12935684). One survey of 300 young people who were not drawn at random.
 
 ### Wars, World Bank projects and UK competition cases
 

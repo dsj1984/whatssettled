@@ -160,7 +160,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `anonymous-masters` | Wikipedia's list of anonymous masters, one page | Once a week | Pages for artists whose names are not known, positions | Root |
 | `phantom-islands` | Wikipedia's list of phantom islands, one page | Once a week | Pages for reported islands that are not there, positions | Root |
 | `humanities-questions` | The open questions of 133 papers, in this repository | Copied once | Pages for open questions of philosophy, religion, literature, music, art, museums, dates, accounting, development and geography, positions | Root |
-| `culture-answers` | What 72 papers found, in this repository | Copied once | Pages for Roman roads, wrecks, scripts, manuscripts, films, historical events, museums and conservation, positions | Root |
+| `culture-answers` | What 91 papers found or proved, in this repository | Copied once | Pages for Roman roads, wrecks, scripts, manuscripts, films, historical events, museums, conservation, ethics and philosophy, positions | Root |
 | `society-questions` | The open questions of 151 papers, in this repository | Copied once | Pages for open questions on learning, work, families, business, media, politics, migration and cities, positions | Root |
 | `chemistry-questions` | Open questions from 229 papers on chemistry and materials, in this repository | Copied once | Pages for open questions of chemistry, chemical engineering and materials, positions | Root |
 | `chemistry-lists` | Wikipedia's lists of misidentified elements and of molecules in space, two pages | Once a week | Pages for elements that were none and for molecules that may be in space, positions | Root |
