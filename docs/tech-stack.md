@@ -40,6 +40,6 @@ in December 2026, and nothing here needs it yet.
 
 | Vendor | Plan | What would force a change |
 | --- | --- | --- |
-| Cloudflare | Being confirmed. Everything here is built to fit the free plan | On the free plan, 100,000 Worker requests a day, or 20,000 files in a deployment. The build stops at 19,000 files |
+| Cloudflare | Free. An alert comes at 80,000 Worker requests a day | On the free plan, 100,000 Worker requests a day, or 20,000 files in a deployment. The build stops at 19,000 files |
 | Anthropic | Pay per use, inside the limits in [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | A new kind of job |
 | GitHub | Free, public repositories | None expected |

@@ -36,6 +36,8 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 | The source is `arxiv`, a website or `paper-reader` | The search for new papers and posts, or the model that reads them, failed. A website has to fail four times in a row | [New papers](runbooks/new-papers.md) |
 | The source is `source-scout` | The monthly search for new sources failed. It tries again in the next run | Look at the message. The key and the limit are the same as for `paper-reader` |
 | Spending limit reached, or a key refused. The label is `spending-limit` | A job stopped at a limit, or a key no longer works | [Scheduled jobs](scheduled-jobs.md#when-a-limit-is-reached) |
+| Worker requests are near the daily limit | All Workers of the Cloudflare account answered 80,000 requests since midnight UTC. The free plan stops at 100,000 | Wait for midnight UTC, or move to the plan for $5 a month, which works at once |
+| Worker requests cannot be counted | Cloudflare refused the count or did not answer | The link in the issue |
 | The data update fails | A whole run failed, so nothing of it was published. The next run tries again | The link in the issue. If it fails each time, the message there says which step |
 | A source failed or was held | One source could not be read, or its result looked wrong | [A source needs attention](runbooks/source-needs-attention.md) |
 
