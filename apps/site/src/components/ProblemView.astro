@@ -12,9 +12,9 @@ import Answer from './Answer.astro';
 import ContactEmail from './ContactEmail.astro';
 import DateLine from './DateLine.astro';
 import DifferNotes from './DifferNotes.astro';
+import ExactStatement from './ExactStatement.astro';
 import Explanation from './Explanation.astro';
 import Finding from './Finding.astro';
-import FormalStatement from './FormalStatement.astro';
 import Inline from './Inline.astro';
 import Listed from './Listed.astro';
 import Mark from './Mark.astro';
@@ -41,6 +41,10 @@ const { finding, listed } = page;
 const isProof = !finding && !listed;
 /** Longer titles, such as those of papers, are set smaller. */
 const LONG_TITLE = 60;
+/** The main part as its source states it. A page that explains nothing also says if we have none. */
+const exact = page.statements[0]?.formal[0] ?? null;
+const ours = page.explanation?.body.exact_statement;
+const hasStatement = ours !== undefined || (isProof && (exact !== null || !page.explanation));
 const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
 const summary = page.question
@@ -89,6 +93,7 @@ const jumps = [
   { id: 'differ', text: 'Disagreements', on: page.differ.length > 0 },
   { id: 'outcome', text: 'The answer', on: page.outcome },
   { id: 'explained', text: 'In plain words', on: page.explanation },
+  { id: 'statement', text: 'Exact statement', on: hasStatement },
   { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
   { id: 'expert', text: 'Every detail', on: isProof },
   { id: 'timeline', text: 'Timeline', on: isProof && page.timeline.length > 0 },
@@ -147,7 +152,13 @@ const ENOUGH_TO_JUMP = 4;
 
     {finding && <Finding finding={finding} news={page.news} id={page.statements[0]?.id} />}
     {listed && (
-      <Listed listed={listed} answer={page.answer} news={page.news} id={page.statements[0]?.id}>
+      <Listed
+        listed={listed}
+        answer={page.answer}
+        news={page.news}
+        id={page.statements[0]?.id}
+        hasStatement={ours !== undefined}
+      >
         {page.outcome && <Outcome {...page.outcome} />}
       </Listed>
     )}
@@ -211,18 +222,15 @@ const ENOUGH_TO_JUMP = 4;
     }
     {!page.contested && <DifferNotes notes={page.differ} />}
 
-    {
-      page.explanation ? (
-        <Explanation {...page.explanation} />
-      ) : !isProof ? null : (
-        <Section title="The exact statement" note="We have not written a plain-language explanation yet.">
-          {page.statements.slice(0, 1).flatMap((s) =>
-            s.formal.slice(0, 1).map((formal) => <FormalStatement formal={formal} lead />),
-          )}
-          {!page.statements[0]?.formal.length && <p>We hold no exact statement for this part yet.</p>}
-        </Section>
-      )
-    }
+    {page.explanation && <Explanation {...page.explanation} />}
+    {hasStatement && (
+      <ExactStatement
+        formal={exact}
+        open={!page.explanation}
+        ours={ours}
+        citations={page.explanation?.citations}
+      />
+    )}
 
     {page.papers.length > 0 && <NewPapers papers={page.papers} />}
 

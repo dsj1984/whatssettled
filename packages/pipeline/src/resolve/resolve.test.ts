@@ -99,7 +99,12 @@ class World {
   async formal(
     name: string,
     status: 'open' | 'solved',
-    { file = 'FormalConjectures/Wikipedia/Demo.lean', title = 'Demo conjecture', text = name } = {},
+    {
+      file = 'FormalConjectures/Wikipedia/Demo.lean',
+      title = 'Demo conjecture',
+      text = name,
+      words = '',
+    } = {},
   ): Promise<void> {
     await this.save('formal-conjectures', name, {
       title,
@@ -115,6 +120,7 @@ class World {
         statement: `: Holds "${text}"`,
         subjects: ['11'],
         variables: [],
+        ...(words ? { words } : {}),
       },
     });
   }
@@ -304,6 +310,23 @@ describe('IDs', () => {
     await world.run();
     const versions = await world.store.read('statement_versions');
     expect(versions.map((row) => row.id).sort()).toEqual(['S1.v1', 'S1.v2']);
+  });
+
+  it('takes over the words beside an unchanged statement', async () => {
+    const words = async () =>
+      (await world.store.read('statement_versions')).map((row) => [
+        row.id,
+        row.context_json.in_words,
+      ]);
+    await world.formal('Demo.demo', 'open');
+    await world.run();
+    expect(await words()).toEqual([['S1.v1', undefined]]);
+    for (const text of ['Is there one?', 'Is there $1$?']) {
+      world.later();
+      await world.formal('Demo.demo', 'open', { words: text });
+      await world.run();
+      expect(await words()).toEqual([['S1.v1', { text, license_spdx: 'CC-BY-4.0' }]]);
+    }
   });
 
   it('are retired and never reused when the last source drops a problem', async () => {

@@ -18,10 +18,23 @@ function promptsNamed(name: string, draft: string, check: string): Prompts {
   return { draft, check, version: `${name}-${shortHash(draft + check).slice(0, 8)}` };
 }
 
+const FIELDS = { draft: load('field-draft'), check: load('field-check') };
+
 /** Formal wordings are mathematics. Those in words are every other field. */
 export const PROMPTS: Readonly<Record<Wording, Prompts>> = {
   formal: promptsNamed('mathematics', load('draft'), load('check')),
-  words: promptsNamed('fields', load('field-draft'), load('field-check')),
+  words: promptsNamed('fields', FIELDS.draft, FIELDS.check),
+  posed: promptsNamed(
+    'posed',
+    `${FIELDS.draft}\n${load('posed-draft')}`,
+    `${FIELDS.check}\n${load('posed-check')}`,
+  ),
+};
+
+export const PROMPT_VERSIONS: Readonly<Record<Wording, string>> = {
+  formal: PROMPTS.formal.version,
+  words: PROMPTS.words.version,
+  posed: PROMPTS.posed.version,
 };
 
 function packText(pack: Pack): string {

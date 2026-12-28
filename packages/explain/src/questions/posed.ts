@@ -1,8 +1,8 @@
 import type { HttpClient } from '@whatssettled/adapter-kit';
 import type { Dataset, Problem, StatementVersion } from '@whatssettled/core';
+import { readPage, statementIn } from '../brief.ts';
 import { shorten } from '../pack.ts';
-import { ReferenceUnavailable } from '../references.ts';
-import type { CurrentVersions } from '../versions.ts';
+import { type CurrentVersions, isPosed } from '../versions.ts';
 import { headOf, type ProblemNames } from './wording.ts';
 
 /**
@@ -11,7 +11,6 @@ import { headOf, type ProblemNames } from './wording.ts';
  * reads it once and it is never stored.
  */
 
-const SOURCE = 'left-to-solve-science';
 const MAX_CHARS = 6_000;
 
 /** Health, genes and the brain get no text by a model until someone with that training reads it. */
@@ -23,28 +22,10 @@ export interface PosedReader {
   readPosed(url: string): Promise<string | null>;
 }
 
-/** A heading in capitals, which some lists underline. */
-const HEADING = /^[A-Z][A-Z ]{5,}$/;
-const FIRST_HEADING = new Set(['STATEMENT', 'THE PROBLEM']);
-
-/** What a page asks: the text from its first heading to the next one. */
-export function statementIn(page: string): string | null {
-  const lines = page.split('\n');
-  const start = lines.findIndex((line) => FIRST_HEADING.has(line.trim()));
-  if (start < 0) return null;
-  const rest = lines.slice(start + 1).filter((line) => !/^-{3,}$/.test(line));
-  const end = rest.findIndex((line) => HEADING.test(line.trim()));
-  return (end < 0 ? rest : rest.slice(0, end)).join('\n').trim() || null;
-}
-
 export function createPosedReader(http: Pick<HttpClient, 'get'>): PosedReader {
   return {
     async readPosed(url) {
-      try {
-        return statementIn((await http.get(`${url}/agent.txt`)).body);
-      } catch (cause) {
-        throw new ReferenceUnavailable('Could not read a problem of Left to Solve', { cause });
-      }
+      return statementIn(await readPage(http, url));
     },
   };
 }
@@ -61,8 +42,8 @@ export function posedByProblem(
     const version = versions.nameOnly(id);
     const record = versions.recordVersions.get(version?.source_record_version_id ?? '');
     const subjects = record?.fields_json.subjects;
-    const isPosed = version?.source_record_version_id?.startsWith(`${SOURCE}:`);
-    if (version && isPosed && !LEFT_OUT.test(String(subjects))) found.set(problem_id, version);
+    if (version && isPosed(version) && !LEFT_OUT.test(String(subjects)))
+      found.set(problem_id, version);
     else others.add(problem_id);
   }
   for (const id of others) found.delete(id);

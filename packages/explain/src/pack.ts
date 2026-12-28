@@ -9,10 +9,11 @@ import {
   sha256Hex,
 } from '@whatssettled/core';
 import { z } from 'zod';
+import type { BriefReader } from './brief.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import { ABOUT_NOT, meaningOfNot, refutedIn } from './negation.ts';
 import { isReadable, type ReferenceReader, wikipediaTitle } from './references.ts';
-import type { CurrentVersions } from './versions.ts';
+import { type CurrentVersions, isPosed } from './versions.ts';
 
 /** More parts than this would not fit on a page a person reads. */
 export const MAX_PARTS = 8;
@@ -27,13 +28,20 @@ export interface PackRoom {
   readonly sourceFile: number;
 }
 
-/** Whether a problem is stated formally, or only in the words of a source. */
-export type Wording = 'formal' | 'words';
+/**
+ * Whether a problem is stated formally, or only in the words of a source. `posed` ones have an
+ * exact wording that we may not copy, so their text also states the question in our own words.
+ */
+export type Wording = 'formal' | 'words' | 'posed';
+
+/** Without `readBrief`, a posed problem has only its title. */
+export type PackReader = ReferenceReader & Partial<BriefReader>;
 
 export interface PackEntry {
   /** What `cites` refers to. */
   readonly id: string;
-  readonly kind: 'formal' | 'question' | 'reference';
+  /** `brief`: the wording of a question, with what its source says about it. */
+  readonly kind: 'formal' | 'question' | 'brief' | 'reference';
   readonly title: string;
   readonly url: string;
   readonly revision: string | null;
@@ -88,7 +96,8 @@ export function partsOf(
 }
 
 export function wordingOf(parts: readonly PackPart[]): Wording {
-  return parts.some(({ version }) => version.kind === 'formal') ? 'formal' : 'words';
+  if (parts.some(({ version }) => version.kind === 'formal')) return 'formal';
+  return parts.length > 0 && parts.every(({ version }) => isPosed(version)) ? 'posed' : 'words';
 }
 
 /**
@@ -138,9 +147,13 @@ function textInWords({ statement, version }: PackPart): string {
   const facts = factsSchema.safeParse(version.context_json.facts).data ?? [];
   return [
     `Statement ${statement.id}: ${statement.label}`,
-    version.body ?? 'The list gives only the title above.',
+    ...(isPosed(version) ? [] : [version.body ?? 'The list gives only the title above.']),
     // Those with an address only say where to read more.
-    ...facts.filter(({ url }) => !url).map(({ name, value }) => `${name}: ${value}`),
+    ...facts
+      .filter(({ url }) => !url)
+      // The others count results and say how an answer is sent in.
+      .filter(({ name }) => !isPosed(version) || name === 'Subject')
+      .map(({ name, value }) => `${name}: ${value}`),
   ].join('\n');
 }
 
@@ -162,7 +175,7 @@ async function statementEntries(
   parts: readonly PackPart[],
   data: Pick<Dataset, 'sources' | 'source_records' | 'positions'>,
   versions: CurrentVersions,
-  reader: ReferenceReader,
+  reader: PackReader,
   room: PackRoom,
 ): Promise<(PackEntry & { text: string })[]> {
   const records = new Map(data.source_records.map((row) => [row.id, row]));
@@ -182,18 +195,21 @@ async function statementEntries(
     byUrl.set(record.url, group);
   }
   const refuted = refutedIn(data);
-  const kind = wordingOf(parts) === 'formal' ? 'formal' : 'question';
+  const wording = wordingOf(parts);
+  const kind = wording === 'formal' ? 'formal' : 'question';
   const entries: (PackEntry & { text: string })[] = [];
   for (const [url, group] of byUrl) {
     // The file holds the definitions, without which a line of Lean says little.
     const file = kind === 'formal' ? await reader.readSourceFile(url, group.commit) : null;
+    const brief = wording === 'posed' ? await reader.readBrief?.(url) : undefined;
     const text = [
       group.parts.map((part) => textOf(part, refuted)).join('\n\n'),
       ...(file ? [`The whole file:\n${shorten(file, room.sourceFile)}`] : []),
+      ...(brief ? [shorten(brief, room.sourceFile)] : []),
     ].join('\n\n');
     entries.push({
       id: numbered(kind, entries.length),
-      kind,
+      kind: brief ? 'brief' : kind,
       title: group.name,
       url,
       revision: group.commit,
@@ -239,7 +255,7 @@ export async function buildPack(
   data: Dataset,
   versions: CurrentVersions,
   extra: ExtraReading,
-  reader: ReferenceReader,
+  reader: PackReader,
   room: PackRoom = EXPLANATION_ROOM,
 ): Promise<Pack> {
   const parts = partsOf(problem.id, data, versions);

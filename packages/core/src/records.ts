@@ -345,6 +345,8 @@ const cited = z.strictObject({ text, cites: z.array(text) });
 /** There is deliberately no field for status: pages render it from data. See SPEC 4.6. */
 export const explanationBody = z.strictObject({
   one_line: cited,
+  /** The full question with its formulas, in our own words, where no source's may be shown. */
+  exact_statement: z.array(cited).min(1).optional(),
   what_is_asked: z.array(cited).min(1),
   why_it_matters: z.array(cited).min(1),
   real_world: z.strictObject({

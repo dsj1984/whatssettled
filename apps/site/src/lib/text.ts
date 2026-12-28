@@ -1,3 +1,4 @@
+import type { AbstractPiece } from '@whatssettled/core';
 import katex from 'katex';
 
 /** Text with links, built by code. Components escape it, so no HTML passes through. */
@@ -188,12 +189,60 @@ function withoutDelimiters(formula: string): string {
 const TEX =
   /(\\begin\{(equation|align|gather|multline)(\*?)\}[\s\S]*?\\end\{\2\3\}|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$\$[^$]+\$\$|\$[^$]+\$)/;
 
+/** The same, or a piece of code between backticks. */
+const TEX_OR_CODE = new RegExp(`${TEX.source.slice(0, -1)}|\`[^\`]+\`)`);
+
+/** Some abstracts come with the signs of HTML. They are escaped again when they are shown. */
+const decoded = (sign: string) => ({ '&lt;': '<', '&gt;': '>' })[sign] ?? '&';
+
 /**
  * A question as mathematicians wrote it: paragraphs, with formulas inside a line and on
  * lines of their own. A formula that KaTeX can not read is shown as they typed it.
  */
 export function statementToHtml(text: string): string {
+  return paragraphsOf(text.replace(/&(?:lt|gt|amp);/g, decoded), TEX)
+    .map((html) => `<p>${html}</p>`)
+    .join('');
+}
+
+/** Stands for a dollar sign that is money. */
+const DOLLAR = '\uE002';
+
+/** What stands beside a statement in code. Its authors also mark names, code and lists. */
+export function wordsToHtml(text: string): string {
+  // Links and citations keep only what a reader sees. A price is no start of a formula.
+  const plain = text
+    .replace(/(?<!!)\[([^\]]+)\]\(https?:[^)\s]+\)/g, '$1')
+    .replace(/\\cite\{([^{}]*)\}/g, '[$1]')
+    .replace(/\\\$/g, DOLLAR);
+  return paragraphsOf(plain, TEX_OR_CODE)
+    .map((html) =>
+      html
+        .replaceAll(DOLLAR, '$')
+        .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+        .replace(/(?<![\w/])_([^_<>]+)_(?![\w/])/g, '<i>$1</i>'),
+    )
+    .map((html) => {
+      const [lead = '', ...items] = `\n${html}`.split(/\n\s*[-*] +/);
+      const list = items.map((item) => `<li>${item.trim()}</li>`).join('');
+      return `${lead.trim() && `<p>${lead.trim()}</p>`}${list && `<ul>${list}</ul>`}`;
+    })
+    .join('');
+}
+
+const [ASKS_FROM, ASKS_TO] = ['\uE000', '\uE001'];
+
+/** An abstract as one paragraph, where the sentences that ask stand out. */
+export function abstractToHtml(pieces: readonly AbstractPiece[]): string {
+  const text = pieces
+    .map(({ text, asks }) => (asks ? `${ASKS_FROM}${text}${ASKS_TO}` : text))
+    .join(' ');
+  return statementToHtml(text).replaceAll(ASKS_FROM, '<b>').replaceAll(ASKS_TO, '</b>');
+}
+
+function paragraphsOf(text: string, marks: RegExp): string[] {
   const formula = (piece: string) => {
+    if (piece.startsWith('`')) return `<code>${escapeHtml(piece.slice(1, -1))}</code>`;
     const isInline = /^(?:\$[^$]|\\\()/.test(piece);
     const number = /\\tag\{([^}]*)\}/.exec(piece)?.[1];
     const source = withoutDelimiters(piece.replace(/\\tag\{[^}]*\}/, ''));
@@ -211,7 +260,7 @@ export function statementToHtml(text: string): string {
     paragraphs[paragraphs.length - 1] += html;
   };
   let rest = text.trim();
-  for (let found = TEX.exec(rest); found; found = TEX.exec(rest)) {
+  for (let found = marks.exec(rest); found; found = marks.exec(rest)) {
     const [whole] = found;
     addText(rest.slice(0, found.index));
     add(formula(whole));
@@ -223,10 +272,7 @@ export function statementToHtml(text: string): string {
     add(escapeHtml(first));
     paragraphs.push(...others.map(escapeHtml));
   }
-  return paragraphs
-    .filter((html) => html.trim() !== '')
-    .map((html) => `<p>${html.trim()}</p>`)
-    .join('');
+  return paragraphs.map((html) => html.trim()).filter((html) => html !== '');
 }
 
 const RAISED = characterMap('0123456789+-nkxyz', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿᵏˣʸᶻ');

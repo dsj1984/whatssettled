@@ -4,7 +4,7 @@ import { emitFacts, readItem } from '@whatssettled/adapter-kit';
 import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { expect, it } from 'vitest';
 import { adapter } from './index.ts';
-import { openProblemIn, tidyTex } from './says.ts';
+import { openProblemIn, piecesOf, tidyTex } from './says.ts';
 
 const item = {
   name: 'papers-00000.json',
@@ -84,4 +84,21 @@ it('asks for the papers that other sources list, a hundred at a time', async () 
   for await (const _ of adapter.fetch({ http, repoRoot: '', known: () => [], asked }));
   const sizes = urls.map((url) => url.searchParams.get('ids')?.split(',').length);
   expect(sizes).toEqual([100, 1]);
+});
+
+it('marks the sentences of the abstract that ask, and keeps formulas whole', () => {
+  const asks = 'We conjecture that this holds.';
+  expect(piecesOf(`Let $f. G$ be a map. It is fine. ${asks} Then we stop.`)).toEqual([
+    { text: 'Let $f. G$ be a map. It is fine.', asks: false },
+    { text: asks, asks: true },
+    { text: 'Then we stop.', asks: false },
+  ]);
+  for (const record of records) {
+    const abstract = String(record.fields.abstract);
+    const pieces = piecesOf(abstract);
+    expect(pieces.map(({ text }) => text).join(' ')).toBe(abstract);
+    expect(pieces.flatMap(({ text, asks }) => (asks ? [text] : [])).join(' ')).toBe(
+      record.fields.says,
+    );
+  }
 });
