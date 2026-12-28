@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ExtraReading } from './extra-reading.ts';
-import { buildPack, linksOf, partsOf } from './pack.ts';
+import { buildPack, linksOf, namedParts, partsOf } from './pack.ts';
 import type { Reference } from './references.ts';
 import { ARTICLE, fakeReader, putInWords, sampleData } from './testing.ts';
 import { CurrentVersions } from './versions.ts';
@@ -19,6 +19,14 @@ function build(data = sampleData(), links: string[] = [], text = 'Short.') {
   });
   return buildPack(problem, data, new CurrentVersions(data), extra, reader);
 }
+
+describe('namedParts', () => {
+  it('leaves out the one question of a list, because its page has no parts to tell apart', () => {
+    expect(namedParts(['S1'], 'posed')).toEqual([]);
+    expect(namedParts(['S1', 'S2'], 'posed')).toEqual(['S1', 'S2']);
+    expect(namedParts(['S1'], 'formal')).toEqual(['S1']);
+  });
+});
 
 describe('buildPack', () => {
   it('makes one entry of the statements on one page', async () => {

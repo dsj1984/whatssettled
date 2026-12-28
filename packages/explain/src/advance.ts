@@ -7,7 +7,7 @@ import type { Notice } from './limits.ts';
 import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
 import { type Charge, MODEL, type Round, TYPICAL_USD, worstCost } from './money.ts';
-import { buildPack, type Pack, type PackReader, type Wording } from './pack.ts';
+import { buildPack, namedParts, type Pack, type PackReader, type Wording } from './pack.ts';
 import { checkRequest, draftRequest, PROMPT_VERSIONS, PROMPTS, redraftRequest } from './prompts.ts';
 import { ReferenceUnavailable } from './references.ts';
 import { anyDraftSchema, checkSchema, isBlocking } from './schema.ts';
@@ -124,8 +124,10 @@ export class Explainer {
     }
     item.draft = draft.data;
     const statementIds = item.based_on.map((id) => id.slice(0, id.indexOf('.')));
-    const isPosed = this.#wordingOf(item) === 'posed';
-    const problems = lintDraft(draft.data, item.entries, statementIds, isPosed);
+    const wording = this.#wordingOf(item);
+    const named = namedParts(statementIds, wording);
+    if (named.length === 0) draft.data.parts = [];
+    const problems = lintDraft(draft.data, item.entries, named, wording === 'posed');
     // A draft that breaks a rule is sent back at once: checking it would cost as much as fixing it.
     if (problems.length > 0) this.#sendBack(item, problems);
     else Object.assign(item, { stage: 'check', retried: false, issues: [] });
