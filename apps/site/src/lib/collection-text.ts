@@ -10,10 +10,10 @@ export interface CollectionText {
 
 /**
  * Written once for a whole collection, so it must be true of every entry, settled or not. It
- * names no result and no record. Collections about health and genes are left out on purpose: see
- * `medicalProblems` in core.
+ * names no result and no record. The owner allowed these texts for health and genes too
+ * (2026-12-28), where all other text by AI waits for a medical reader.
  */
-export const COLLECTION_TEXTS: Readonly<Partial<Record<SeriesSlug, CollectionText>>> = {
+export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
   detections: {
     how: 'Lasers measure the length of arms that are kilometers long. A passing gravitational wave changes that length by far less than the width of an atom. So do small tremors in the instruments. Researchers compare detectors that are far apart and work out how often noise alone would look like this.',
     why: 'These waves come from black holes and neutron stars that collide, and most of those collisions give off no light that we can see. Each real signal adds to the count of such objects. Together they show how heavy stars end and test Einstein’s theory of gravity.',
@@ -245,5 +245,54 @@ export const COLLECTION_TEXTS: Readonly<Partial<Record<SeriesSlug, CollectionTex
   'competition-cases': {
     how: 'Most cases ask whether customers still have enough other companies to choose from. The authority looks at market shares, prices and what customers and rivals say. For a merger it has to judge a future that nobody can observe.',
     why: 'With too little competition, people may pay more and get less choice or worse service. A decision can stop a merger, change it or end a practice, and it guides what other companies do.',
+  },
+  // Health and genes: how the evidence is judged, never what a patient should do.
+  genes: {
+    how: 'Researchers look for people with the disease who carry changes in the gene, and check whether the changes follow the disease through families. Work with cells and animals can show how the gene could cause it. Everyone carries rare changes, so one or two patients prove little.',
+    why: 'Laboratories use such ratings to choose which genes to test. A firm link can give a family the cause of an illness after years of searching. A weak link that is taken for a firm one can lead to a wrong diagnosis.',
+  },
+  variants: {
+    how: 'Specialists weigh several kinds of evidence by fixed rules: how common the change is, whether it follows the disease in families, and what it does to the protein. The change can be rated as harmful, harmless or uncertain. A rating may change as more people are tested.',
+    why: 'The same gene can carry a change that causes disease and many that do nothing. The rating decides how a laboratory reports a test result. An uncertain one is hard for families, because it neither explains an illness nor rules out a cause.',
+  },
+  proteins: {
+    how: 'A gene shows only that the body could make a protein. Proof comes from finding pieces of the protein itself, often by breaking up a sample and weighing the parts. Some proteins are made only in a few cells, at one time in life or in tiny amounts.',
+    why: 'Proteins do most of the work in the body, and most medicines act on them. A full list of those that exist is a base for research on almost any disease. A false entry sends researchers after something that is not there.',
+  },
+  enhancers: {
+    how: 'Researchers place the stretch of DNA in a mouse embryo, next to a gene that makes a dye. Where color appears, the stretch has switched the gene on. The test looks at one stage of growth, so a switch that works at another time is missed.',
+    why: 'Such switches decide where and when a gene is used, which is how one set of genes can build a heart and a brain. Many of the small DNA differences linked to common diseases lie outside genes, and switches like these may explain some of them.',
+  },
+  motifs: {
+    how: 'In the laboratory, the protein meets a huge mix of short pieces of DNA. Researchers read which pieces it holds on to. For some proteins no test has worked, and the answer is taken from a similar protein.',
+    why: 'Proteins of this kind turn genes on and off. If we know the letters they look for, we can read more of the DNA that makes no protein. That helps to understand how cells differ, and how a small change in DNA can lead to disease.',
+  },
+  'cell-genes': {
+    how: 'Researchers switch the gene off and see whether the cell still grows. They also compare it with known genes of other living things. A gene can be essential and still look like nothing that has been studied before.',
+    why: 'This cell has close to the smallest set of genes that it can live with. If we knew what each one does, we could describe a whole living cell for the first time. That may help to build cells that make medicines or materials.',
+  },
+  approvals: {
+    how: 'An early approval rests on a sign that is likely to predict a benefit, such as a tumor that shrinks. The company then has to run further studies. They can confirm that patients live longer or better, or show that they do not.',
+    why: 'Early approval brings a medicine to seriously ill people years sooner. The price is that some of these medicines later prove not to help for that use. What the later studies show tells how well the shortcut works.',
+  },
+  'eu-drugs': {
+    how: 'The agency reads the company’s studies and weighs what the medicine does for patients against its harms. It can turn a medicine down because the harms are too great, or because the studies do not show enough.',
+    why: 'The decision affects patients in the whole European Union. A refusal protects people from a medicine whose benefit is not shown, but may also leave them without a treatment. The reasons show companies what better studies need.',
+  },
+  carcinogens: {
+    how: 'Experts combine studies of people who came into contact with the substance, tests on animals, and work on how it acts in cells. People meet many substances over many years, so it is hard to single one out. The rating says whether it can cause cancer, not how large the risk is.',
+    why: 'Such ratings are a base for limits at work, in water, in food and in air. How much a person takes in, and for how long, matters as well. A substance without a clear rating has not been shown to be safe.',
+  },
+  'health-claims': {
+    how: 'Scientists of the European Food Safety Authority look for studies in people that tested this food and this effect. The effect has to be a real benefit, and the food has to be described exactly. The European Commission then decides whether a label may say it.',
+    why: 'Shoppers pay more for food that promises health. In the European Union, a label may make only the claims that were allowed. A claim that was turned down is not proven false; the evidence did not show it.',
+  },
+  'rare-diseases': {
+    how: 'The register of rare diseases is compared with the lists of medicines that were approved for them. An approved medicine may ease the disease or slow it down without curing it. General care, such as surgery or medicines for pain, is not counted here.',
+    why: 'Each rare disease affects few people, but together they affect many millions. With so few patients, studies are hard to run and companies have little to gain. Knowing which diseases have no medicine shows where research is most needed.',
+  },
+  'liver-harm': {
+    how: 'Doctors report liver injury in people who took the drug, and experts judge whether the drug or something else caused it. The injury is often so rare that studies before approval do not find it. The more reports fit the same pattern, the surer the link.',
+    why: 'Harm to the liver is one of the main reasons why medicines are withdrawn or get a warning. A known link helps doctors to recognize an injury early. That a drug can harm the liver does not say how often it does, and it is no reason to stop a medicine without asking a doctor.',
   },
 };

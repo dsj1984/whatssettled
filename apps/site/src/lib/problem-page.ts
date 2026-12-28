@@ -21,7 +21,6 @@ import {
   wordsOf,
 } from '@whatssettled/core';
 import { SERIES, type SeriesSlug } from '../explore/series.ts';
-import { COLLECTION_TEXTS } from './collection-text.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import {
   buildDifferNote,
@@ -526,11 +525,8 @@ function withAnswer(
   return { listed: { ...listed, facts }, answer };
 }
 
-/** The collection of an entry, if there is a text for it that the page may show. */
 function collectionOf(index: SiteIndex, problem: Problem): SeriesSlug | null {
-  if (index.medical.has(problem.id)) return null;
-  const slug = SERIES[seriesOf(index, problem) - 1]?.slug;
-  return slug && COLLECTION_TEXTS[slug] ? slug : null;
+  return SERIES[seriesOf(index, problem) - 1]?.slug ?? null;
 }
 
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {

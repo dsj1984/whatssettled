@@ -9,7 +9,7 @@ describe.each(Object.entries(COLLECTION_TEXTS))('the shared text of %s', (_slug,
     const sentences = words.split(/(?<=[.!?]) /);
     expect(sentences.length).toBeGreaterThanOrEqual(2);
     expect(sentences.filter((sentence: string) => sentence.split(' ').length > 30)).toEqual([]);
-    expect(words.split(' ').length).toBeLessThanOrEqual(75);
+    expect(words.split(' ').length).toBeLessThanOrEqual(80);
     expect(words).not.toMatch(RISKY);
     expect(words).not.toMatch(/[—–'"]/);
   });

@@ -28,14 +28,10 @@ it('does not call a page complete whose text describes an earlier statement', ()
   expect(stateOf({ type: 'question', has, isOutdated: true })).toBe('partial');
 });
 
-it('counts the text that the entries of a collection share, but never in medicine', () => {
+it('counts the text that the entries of a collection share', () => {
   const entries = activeProblems(states).filter((problem) => seriesOf(states, problem) > 0);
-  const shared = entries.filter(({ id }) => pageOf(id).collection !== null);
-  expect(shared.length).toBeGreaterThan(0);
-  for (const { id } of shared) {
-    expect(healthOf(id).has).toContain('implications');
-    expect(healthOf(id).isHeld).toBe(false);
-  }
+  expect(entries.length).toBeGreaterThan(0);
+  for (const { id } of entries) expect(healthOf(id).has).toContain('implications');
 });
 
 it('says when a page waits for a medical reader, and what it is made from', () => {

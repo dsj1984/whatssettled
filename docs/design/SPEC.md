@@ -1829,7 +1829,7 @@ As built on 2026-12-24, in `packages/core/src/medical.ts`:
 
 - **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and eight subfields that OpenAlex files elsewhere, such as genetics, toxicology and clinical psychology. One such subject is enough.
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
-- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read.
+- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read. The one exception, which the owner allowed on 2026-12-28, is the text that all entries of a collection share (`apps/site/src/lib/collection-text.ts`). It says how such a question is decided and why it matters, and names no result and no advice.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
 - **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met.
 

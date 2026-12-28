@@ -207,7 +207,9 @@ three together. One-line questions follow the same rules, in
 
 The entries of a collection, such as planets, share one text in
 `apps/site/src/lib/collection-text.ts`. It has to be true of every entry, settled or
-not, so it names no result. Collections about health and genes have none.
+not, so it names no result. For health and
+genes it says how the evidence is judged, never what a patient should do. A new
+collection needs a text.
 
 ## Accessibility
 
