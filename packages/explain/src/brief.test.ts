@@ -1,3 +1,4 @@
+import { HttpError } from '@whatssettled/adapter-kit';
 import { expect, it } from 'vitest';
 import { briefIn, copiedFrom, createBriefReader } from './brief.ts';
 import { ReferenceUnavailable } from './references.ts';
@@ -31,6 +32,18 @@ it('keeps the question and its background, and no rules for sending in an answer
 it('waits when a page does not say what it asks', async () => {
   const reader = createBriefReader({ get: async () => ({ body: 'Not found' }) as never });
   await expect(reader.readBrief('https://x.example')).rejects.toThrow(ReferenceUnavailable);
+});
+
+it('adds the statement in Lean when there is one', async () => {
+  const reader = (lean: () => string) =>
+    createBriefReader({
+      get: async (url: string) => ({ body: url.endsWith('.lean') ? lean() : PAGE }) as never,
+    }).readBrief('https://lefttosolve.com/physics/p/two-electrons');
+  expect(await reader(() => 'theorem main : True')).toMatch(/IN LEAN\ntheorem main : True$/);
+  const missing = () => {
+    throw new HttpError(404, 'https://x.example');
+  };
+  expect(await reader(missing)).toMatch(/Lower bounds are hard\.$/);
 });
 
 it('finds a long run of the same words, whatever the formulas between them', () => {

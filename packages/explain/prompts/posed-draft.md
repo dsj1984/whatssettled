@@ -8,6 +8,9 @@ page may not copy that wording, so you also write it anew. Add one more field:
   able to work on the same question. So:
   - Define every symbol and every object before you use it. Give each condition,
     range, exception and unit. Leave nothing out and add nothing.
+  - An entry can also hold the question in Lean, often with its conventions. Use
+    those to define what the list leaves out. Where the two differ, follow the
+    list, and never mention Lean.
   - Use the terms and formulas of the field, with every formula between single
     dollar signs, also the long ones. Use LaTeX that KaTeX can read. Write
     $N \le 100$ and not N <= 100. Put words inside a formula in `\text{...}`.

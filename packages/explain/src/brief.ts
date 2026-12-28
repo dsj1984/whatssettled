@@ -1,4 +1,4 @@
-import type { HttpClient } from '@whatssettled/adapter-kit';
+import { type HttpClient, HttpError } from '@whatssettled/adapter-kit';
 import { ReferenceUnavailable } from './references.ts';
 
 // Left to Solve writes a page for programs about each problem of its science lists. We may
@@ -53,12 +53,27 @@ export async function readPage(http: Pick<HttpClient, 'get'>, url: string): Prom
   }
 }
 
+/** Its formal statements, most of which spell out the conventions that the page leaves out. */
+const LEAN_FILES =
+  'https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/statements';
+
+/** Null for a problem that nobody has stated in Lean yet. */
+async function readLean(http: Pick<HttpClient, 'get'>, url: string): Promise<string | null> {
+  try {
+    return (await http.get(`${LEAN_FILES}/${url.split('/').at(-1)}.lean`)).body;
+  } catch (cause) {
+    if (cause instanceof HttpError && cause.status === 404) return null;
+    throw new ReferenceUnavailable('Could not read a statement of Left to Solve', { cause });
+  }
+}
+
 export function createBriefReader(http: Pick<HttpClient, 'get'>): BriefReader {
   return {
     async readBrief(url) {
       const brief = briefIn(await readPage(http, url));
       if (brief === null) throw new ReferenceUnavailable(`${url} does not say what it asks`);
-      return brief;
+      const lean = await readLean(http, url);
+      return lean ? `${brief}\n\nTHE SAME QUESTION IN LEAN\n${lean}` : brief;
     },
   };
 }
