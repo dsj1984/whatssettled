@@ -48,7 +48,8 @@ const listSchema = z.object({
 const fieldsSchema = z.object({
   authors: z.array(z.string()),
   check: z.string(),
-  lean: z.string().nullable(),
+  /** Entries stored before 2026-12-29 have none until the next run reads them again. */
+  lean: z.string().nullable().default(null),
   references: z.array(z.string()),
   results: z.object({ count: z.number(), latest: z.string().nullable() }),
   status: z.string(),

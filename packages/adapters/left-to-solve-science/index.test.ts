@@ -116,6 +116,13 @@ it('keeps the statement in Lean beside the entry, and none where there is none',
     license_spdx: 'Apache-2.0',
   });
   expect(leanOf('bicyclic-graph-maximal-energy')).toBeUndefined();
+
+  // As an entry was stored before the statements were read.
+  const old = recordOf('median-comparisons');
+  const { lean: _, ...fields } = old.fields;
+  expect(
+    emitFacts(adapter, { ...old, fields }).statements[0]?.context_json.in_lean,
+  ).toBeUndefined();
 });
 
 it.each(['bb6-tape-1e64', 'lucys-moonlight-bb6', 'fractran-23-no47'])(
