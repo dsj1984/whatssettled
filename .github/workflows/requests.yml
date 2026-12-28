@@ -1,6 +1,6 @@
-# Counts the requests that Workers answered today. Cloudflare's free plan stops at 100,000 a day,
-# so this opens an issue at 80,000, which GitHub emails to the owner. It closes after midnight UTC,
-# when the count starts again.
+# Counts the requests that Workers answered today. The plan includes 10 million a
+# month, and more cost money, so a busy day opens an issue, which GitHub emails to the owner. It
+# closes after midnight UTC, when the count starts again.
 name: Worker requests
 
 on:
@@ -25,7 +25,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      MANY: Worker requests are near the daily limit
+      MANY: Many Worker requests today
       BLIND: Worker requests cannot be counted
       RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
@@ -58,7 +58,7 @@ jobs:
           TODAY: ${{ steps.count.outputs.today }}
         run: >-
           scripts/ci/alert.sh raise "$MANY"
-          "$TODAY requests so far today, and the free plan stops at 100,000. Then the API, /browse and most problem pages fail until midnight UTC. The plan for 5 dollars a month lifts the limit at once. [The last days]($RUN). This issue closes itself when the count starts again."
+          "$TODAY requests so far today. The site keeps working. The plan includes 10 million a month, and each million more costs 0.30 dollars. [The last days]($RUN). This issue closes itself when the count starts again."
       - name: Clear the alert
         if: steps.count.outputs.over == 'false'
         run: scripts/ci/alert.sh clear "$MANY"

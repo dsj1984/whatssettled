@@ -1,7 +1,7 @@
 import { appendFile } from 'node:fs/promises';
 
-// Counts the requests that Workers answered today, for alert.sh. The free plan stops all Workers
-// of an account at 100,000 a day, so this counts the whole account and not only this site. The
+// Counts the requests that Workers answered today, for alert.sh. The plan counts all Workers of
+// the account together, 10 million a month, so this counts the whole account and not only this site. The
 // output is public, so it names no other Worker.
 //
 // Needs CLOUDFLARE_API_TOKEN with "Account Analytics: Read", and CLOUDFLARE_ACCOUNT_ID.

@@ -2013,7 +2013,9 @@ Fields add records, not much traffic, so the columns above still apply. As an *e
 
 R2 storage prices rise on 2027-01-01. At this size the effect is cents.
 
-**Advice:** start on the free plan. Move to the $5 plan the first time daily Worker requests pass 70% of the limit.
+**Since 2026-12-28 we know that the account is on the $5 plan,** so the three limits above do not stop the site.
+
+**Advice given before that:** start on the free plan. Move to the $5 plan the first time daily Worker requests pass 70% of the limit.
 
 ## 6. Interface
 
