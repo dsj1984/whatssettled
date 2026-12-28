@@ -13,6 +13,7 @@ import {
   addVersion,
   fakeReader,
   goodDraft,
+  pose,
   putInWords,
   sampleData,
   WIKIPEDIA_URL,
@@ -366,6 +367,45 @@ describe('the spending cap', () => {
     const other = setup({ data: sampleData(2), state: poor, model, options });
     await finish(other.explainer);
     expect(poor.items.map((item) => item.problem_id)).toEqual(['P2']);
+  });
+
+  it('states a posed problem in our own words, and sends back a copy of its list', async () => {
+    const data = sampleData(2);
+    pose(data, 'P1');
+    pose(data, 'P2');
+    const brief =
+      'THE PROBLEM\nDecide whether each of the many curves that a list like this one names has got more points than its neighbor has.';
+    const exact = (text: string) => {
+      const draft = {
+        ...goodDraft(),
+        exact_statement: [{ text, cites: ['question'] }],
+      };
+      return answer(JSON.parse(JSON.stringify(draft).replaceAll('"formal"', '"question"')));
+    };
+    const own =
+      'Let $E$ be an elliptic curve over $\\mathbb{Q}$ and let $r$ be its rank. Is $r$ the order of vanishing of $L(E, s)$ at $s = 1$ for every $E$?';
+    const model = new FakeModel({
+      'P1-draft-1': [exact(brief.slice(12))],
+      'P1-draft-2': [exact(own)],
+    });
+    const { state, explainer } = setup({
+      data,
+      model,
+      options: {
+        rounds: { posed: 'posed-texts' },
+        posed: ['P1'],
+        reader: { ...fakeReader(), readBrief: async () => brief },
+      },
+    });
+    await finish(explainer);
+    // The copy is caught before a check is paid for. P2 was not asked for.
+    expect(model.ids).toEqual([['P1-draft-1'], ['P1-draft-2'], ['P1-check-2']]);
+    const [first, second] = model.batches.map(([request]) => request);
+    expect(first).toMatchObject({ stage: 'posed-draft', system: PROMPTS.posed.draft });
+    expect(first?.user).toContain(brief);
+    expect(second?.user).toContain('The draft copies these words');
+    expect(data.explanations.map((row) => row.body_json.exact_statement?.[0]?.text)).toEqual([own]);
+    expect(state.batches.every(({ round }) => round === 'posed-texts')).toBe(true);
   });
 
   it('does not touch the monthly cap while a batch of the round is running', async () => {

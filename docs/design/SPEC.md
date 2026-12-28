@@ -1311,6 +1311,7 @@ Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and
 ```ts
 type Explanation = {
   one_line: Cited;            // aim for 20 words, max 25, a question
+  exact_statement?: Cited[];  // 40 to 200 words with formulas, only for posed problems
   what_is_asked: Cited[];     // 80 to 150 words
   why_it_matters: Cited[];    // 60 to 120 words
   real_world: {
@@ -1322,6 +1323,8 @@ type Explanation = {
 };
 type Cited = { text: string; cites: string[] };      // cites are pack entry IDs
 ```
+
+**Exact statement in our own words** (2026-12-28, asked for by the owner). Some lists state a question exactly, and no license lets us copy that. For those the model also writes `exact_statement`: the full question with every definition, condition and formula, for a reader who knows the field. It starts with the science lists of Left to Solve, about 650 problems. The model reads the list's page once, and it is never stored. The check compares each formula and condition with that page. Code turns down a draft that repeats more than 14 words in a row, formulas aside. Reading level and sentence length do not count for this field, because the plain text above it covers the same question. Prompts: `posed-draft.md` and `posed-check.md`, added to those of other fields.
 
 There is **no field for status**. "What is still open" on the page is rendered from headlines, using `parts[].plain` as the wording.
 
@@ -2164,11 +2167,12 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
 5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label where a source names a use. Without one the last part is "Why people study it". Then **words used here**
-6. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that they do not count as evidence
-7. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
-8. **Timeline**, newest first, with older events folded
-9. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
-10. **About this page:** citation, where the facts are from, when each source was last read, report an error
+6. **The exact statement** of the main part, in words with formulas as the source writes them (2026-12-28, asked for by the owner), with the Lean code folded below. Without such words the code shows at once if the page has no explanation. Where the source's words may not be shown, the explanation can hold the full statement in our own words, on pages about an entry on a list too
+7. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that they do not count as evidence
+8. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
+9. **Timeline**, newest first, with older events folded
+10. **Related:** up to six other problems in up to three groups, each headed by its reason, with status and question. The rules are below
+11. **About this page:** citation, where the facts are from, when each source was last read, report an error
 
 Pages about a finding or an entry on a list follow the same order with their own sections: where it stands, what the paper or the sources say, details, papers, how to read this, related, about this page. The layout is in the [style guide](../style-guide.md#page-layout).
 
@@ -2178,7 +2182,7 @@ Pages about a finding or an entry on a list follow the same order with their own
 | --- | --- |
 | Contested | The disagreement note moves above the checks. H1 and H2 wording |
 | No claims | A line says "We have no claim on record." The checks are left out. When another version has a claim, the line says so |
-| No explanation | "We have not written a plain-language explanation yet." The formal statement moves up |
+| No explanation | The exact statement follows the checks |
 | AI-checked explanation | No note |
 | Out of date | Note: "The statement changed on {date}. This text describes the earlier version." |
 | Merged | Redirect to the other page at `#from-P90`, which shows a line: "You followed a link to P90, which is the same problem as this one." Other visitors do not see it |
@@ -2351,9 +2355,9 @@ What each source's terms allow us to do:
 
 | Source | Store | Display | Do not |
 | --- | --- | --- | --- |
-| Formal Conjectures | Facts, Lean text, docstrings under Apache-2.0 or CC BY | The same, with credit | Copy text marked CC BY-SA. Link to it |
+| Formal Conjectures | Facts, Lean text, docstrings under CC BY | The same, with credit. The docstring of the main statement is the readable text of "The exact statement" | Copy docstrings of its files from Wikipedia, MathOverflow, OEIS, arXiv or the Kourovka notebook |
 | Left to Solve | IDs, titles, status, hashes | Status and link | Republish descriptions, which stay with their authors |
-| arXiv | Titles, authors and abstracts (CC0) | The same, with a link to the paper | Copy the paper itself, or call `export.arxiv.org`, which is closed to robots |
+| arXiv | Titles, authors and abstracts (CC0) | The same, with a link to the paper. The sentences that ask stand out in the abstract | Copy the paper itself, or call `export.arxiv.org`, which is closed to robots |
 | MathOverflow | Titles, names, dates, votes, tags | Title, who asked and when, with a link to the question and to the asker | Copy the text of a question or an answer (CC BY-SA), or fetch the website |
 | Erdős database | All YAML facts | With credit to its contributors | Fetch or quote the website |
 | openai/math | Facts, theorem statements | With license notice | Mirror manuscripts |

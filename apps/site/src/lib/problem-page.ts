@@ -15,6 +15,7 @@ import {
   type Statement,
   statementPath,
   type Tier,
+  wordsBeside,
   wordsOf,
 } from '@whatssettled/core';
 import { must, type SiteIndex } from './dataset.ts';
@@ -58,6 +59,7 @@ export interface FormalText {
   sourceName: string | null;
   sourceUrl: string | null;
   recordedOn: string;
+  /** The same as its authors wrote it for a reader, with formulas. */
   inWords: string | null;
 }
 
@@ -275,7 +277,10 @@ function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
         sourceName: sourceId ? (index.sources.get(sourceId)?.name ?? null) : null,
         sourceUrl: typeof url === 'string' ? url : null,
         recordedOn: formatDate(v.created_at),
-        inWords: versions.find((w) => w.translates_id === v.id)?.body ?? null,
+        inWords:
+          wordsBeside(v.context_json)?.text ??
+          versions.find((w) => w.translates_id === v.id)?.body ??
+          null,
       };
     });
 }

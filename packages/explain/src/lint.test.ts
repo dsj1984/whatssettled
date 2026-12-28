@@ -17,6 +17,28 @@ function withSentence(text: string): Draft {
   return draft;
 }
 
+describe('the exact statement', () => {
+  const withExact = (text?: string) =>
+    lintDraft(
+      { ...goodDraft(), ...(text && { exact_statement: [{ text, cites: ['formal'] }] }) },
+      ENTRIES,
+      ['S11', 'S12'],
+      true,
+    );
+  const terms =
+    'Let $H$ be the nonrelativistic Hamiltonian of a two-electron ion with an infinitely heavy nucleus, acting on antisymmetrized square-integrable wavefunctions, and let its ionization threshold be the infimum of the one-electron spectrum in atomic units throughout';
+
+  it('may use the terms of its field in long sentences', () => {
+    expect(withExact(`${terms}.`)).toEqual([]);
+  });
+
+  it('must be there, with formulas that can be shown and nothing on status', () => {
+    expect(withExact()).toEqual(['exact_statement has 0 words. It needs 15 to 260.']);
+    expect(withExact(`${terms} $\\nonsense{x}$.`)[0]).toContain('KaTeX cannot read');
+    expect(withExact(`${terms}. This is still open.`)[0]).toContain('about status');
+  });
+});
+
 describe('lintDraft', () => {
   it('accepts the text of the approved mockup', () => {
     expect(lint(goodDraft())).toEqual([]);

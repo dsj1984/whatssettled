@@ -17,6 +17,9 @@ const WORD_LIMITS = {
   real_world: [25, 120],
 } as const;
 
+/** The full question with its conditions. Below this it is most likely only the short one. */
+const EXACT_WORDS = [15, 260] as const;
+
 const BANNED =
   /\b(?:simply|obviously|just|trivial(?:ly)?|(?:un)?solved|(?:un)?proven|breakthroughs?|revolutionary|finally)\b/giu;
 
@@ -81,13 +84,17 @@ function markupProblems({ where, text }: Passage): string[] {
   return problems;
 }
 
+function statusProblems({ where, text }: Passage): string[] {
+  const status = readable(text).match(STATUS) ?? [];
+  return status.map((words) => `${where} says something about status: "${words}".`);
+}
+
 function wordProblems({ where, text }: Passage): string[] {
   const plain = readable(text);
   const banned = [...new Set((plain.match(BANNED) ?? []).map((word) => word.toLowerCase()))];
-  const status = plain.match(STATUS) ?? [];
   return [
     ...banned.map((word) => `${where} uses the word "${word}", which is not allowed.`),
-    ...status.map((words) => `${where} says something about status: "${words}".`),
+    ...statusProblems({ where, text, cites: null }),
     ...sentenceProblems({ where, text }),
   ];
 }
@@ -203,16 +210,44 @@ export function lintOutcome(
   ];
 }
 
+/**
+ * The full statement keeps the terms of its field, because the text above it has the plain
+ * version. So neither the reading level nor the length of its sentences counts.
+ */
+function exactProblems(
+  exact: NonNullable<Draft['exact_statement']>,
+  entries: ReadonlyMap<string, unknown>,
+): string[] {
+  const words = wordsOf(exact.map(({ text }) => readable(text)).join(' ')).length;
+  const [min, max] = EXACT_WORDS;
+  return [
+    ...(words < min || words > max
+      ? [`exact_statement has ${words} words. It needs ${min} to ${max}.`]
+      : []),
+    ...exact.flatMap((each, index) => {
+      const passage = { where: `exact_statement[${index}]`, ...each };
+      return [
+        ...citeProblems(passage, entries),
+        ...markupProblems(passage),
+        ...statusProblems(passage),
+        ...(OUR_WORDS.test(each.text) ? [`${passage.where} says "the pack".`] : []),
+      ];
+    }),
+  ];
+}
+
 /** The rules of SPEC 4.6 and 6.7 that code can check. Each problem is written for the writer. */
 export function lintDraft(
   draft: Draft,
   entries: readonly Pick<PackEntry, 'id' | 'kind'>[],
   statementIds: readonly string[],
+  needsExact = false,
 ): string[] {
   const passages = passagesOf(draft);
   const byId = new Map(entries.map((entry) => [entry.id, entry]));
   const problems = [
     ...sizeProblems(draft),
+    ...(needsExact ? exactProblems(draft.exact_statement ?? [], byId) : []),
     ...passages.flatMap((passage) => [
       ...citeProblems(passage, byId),
       ...markupProblems(passage),
@@ -228,7 +263,7 @@ export function lintDraft(
 
   const { kind, text } = draft.real_world;
   const citesReference = text.some(({ cites }) =>
-    cites.some((id) => byId.get(id)?.kind === 'reference'),
+    cites.some((id) => ['reference', 'brief'].includes(byId.get(id)?.kind ?? '')),
   );
   if (kind !== 'none_known' && !citesReference) {
     problems.push(`real_world says "${kind}" but cites no reference text for it.`);

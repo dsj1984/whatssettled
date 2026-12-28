@@ -1,4 +1,6 @@
 import {
+  type AbstractPiece,
+  abstractOf,
   answersOf,
   factsOf,
   isPrediction,
@@ -130,6 +132,8 @@ export interface Listed {
     source: string | null;
     license: string | null;
   } | null;
+  /** The whole abstract that `says` quotes from. */
+  abstract: AbstractPiece[];
   /** A question of mathematics, whose wording holds formulas. */
   isQuestion: boolean;
   lines: ListedLine[];
@@ -257,6 +261,7 @@ export function buildListed(index: SiteIndex, problem: Problem): Listed | null {
             license: isQuestion ? (wording?.license_spdx ?? null) : null,
           }
         : null,
+    abstract: wording ? abstractOf(wording.context_json) : [],
     isQuestion,
     lines: positions.map((position) => ({
       who: speakerName(index, position),

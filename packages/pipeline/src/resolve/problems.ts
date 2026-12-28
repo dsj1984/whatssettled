@@ -226,16 +226,26 @@ class ProblemBuilder {
     }
   }
 
-  /** Adds the wording if the statement has not had it before. */
+  /**
+   * Adds the wording if the statement has not had it before. What a source writes beside an
+   * unchanged statement, to say it in words, is replaced in place.
+   */
   #addVersion(statementId: string, entry: Entry): void {
     const [input] = entry.facts.statements;
     if (!input) return;
     const versions = this.#versionsOf.get(statementId) ?? [];
     const norm_hash = wordingHash(entry);
-    const isKnown = versions.some(
+    const known = versions.findIndex(
       (version) => version.kind === input.kind && version.norm_hash === norm_hash,
     );
-    if (isKnown) return;
+    const same = versions[known];
+    if (same) {
+      const { in_words: _, ...context_json } = same.context_json;
+      const { in_words } = input.context_json;
+      if (in_words !== undefined) context_json.in_words = in_words;
+      this.#versionsOf.set(statementId, versions.with(known, { ...same, context_json }));
+      return;
+    }
     push(this.#versionsOf, statementId, {
       id: `${statementId}.v${versions.length + 1}`,
       statement_id: statementId,

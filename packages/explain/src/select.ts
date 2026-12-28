@@ -19,7 +19,7 @@ import type { CurrentVersions } from './versions.ts';
  * the long list. Raise a number in a pull request, once the latest texts have been read and the
  * cost of more is approved.
  */
-const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent'>, number>> = {
+const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent' | 'posed'>, number>> = {
   formal: 502,
   words: 152,
   more: 2_188,
@@ -29,7 +29,7 @@ export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => s
 /**
  * What a text counts toward, and which money pays for it. `more` is the long list of
  * curation/well-known-more.yaml, whatever the wording. `recent` is what `recentProblems` finds,
- * and only its money limits it. The others go by the wording.
+ * and only its money limits it, as for `posed`. The others go by the wording.
  */
 export type Group = Wording | 'more' | 'recent';
 
@@ -48,6 +48,7 @@ const REASONS = [
   'prize',
   'article',
   'recent',
+  'posed',
 ] as const;
 
 export interface RecentWork {
@@ -72,6 +73,8 @@ export function selectProblems(
   /** Those of `wellKnown` that belong to the long list. */
   more: ReadonlySet<string> = new Set(),
   recent: RecentWork = NO_RECENT,
+  /** Posed problems to start on now, most wanted first. */
+  posed: readonly string[] = [],
 ): Candidate[] {
   const newest = new Map<string, Dataset['explanations'][number]>();
   for (const row of data.explanations) {
@@ -95,6 +98,7 @@ export function selectProblems(
   const prized = new Set(data.prizes.map((row) => problemOf.get(row.statement_id)));
 
   const medical = medicalProblems(data);
+  const asked = new Map(posed.map((id, index) => [id, index]));
   const fame = new Map(wellKnown.map((id, index) => [id, index]));
 
   const statementsOf = new Map<string, Statement[]>();
@@ -120,33 +124,37 @@ export function selectProblems(
 
     const wording = wordingOf(parts);
     // The lists of other fields are long, so only what was chosen by hand gets a text.
+    const isAsked = wording === 'posed' && asked.has(problem.id);
     const isRecent = recent.all.has(problem.id) && !fame.has(problem.id);
-    if (isRecent && !written && !recent.start.has(problem.id)) continue;
-    if (wording === 'words' && !written && !fame.has(problem.id) && !isRecent) continue;
+    if (isRecent && !written && !isAsked && !recent.start.has(problem.id)) continue;
+    const isChosen = isAsked || isRecent || fame.has(problem.id);
+    if (wording !== 'formal' && !written && !isChosen) continue;
 
     const links = [...extra.linksFor(problem.id), ...linksOf(problem.title, parts, versions)];
     const reason = written
       ? 'out of date'
-      : isRecent
-        ? 'recent'
-        : problem.featured_rank !== null
-          ? 'featured'
-          : fame.has(problem.id)
-            ? 'well known'
-            : disputed.has(problem.id)
-              ? 'disagreement'
-              : prized.has(problem.id)
-                ? 'prize'
-                : links.some(isArticle)
-                  ? 'article'
-                  : null;
+      : isAsked
+        ? 'posed'
+        : isRecent
+          ? 'recent'
+          : problem.featured_rank !== null
+            ? 'featured'
+            : fame.has(problem.id)
+              ? 'well known'
+              : disputed.has(problem.id)
+                ? 'disagreement'
+                : prized.has(problem.id)
+                  ? 'prize'
+                  : links.some(isArticle)
+                    ? 'article'
+                    : null;
     if (reason === null) continue;
     found.push({
       problem_id: problem.id,
       based_on: basedOn,
       wording,
       reason,
-      rank: problem.featured_rank ?? fame.get(problem.id) ?? 0,
+      rank: problem.featured_rank ?? fame.get(problem.id) ?? asked.get(problem.id) ?? 0,
       number: parseId('problem', problem.id) ?? 0,
     });
   }
@@ -158,16 +166,20 @@ export function selectProblems(
       compareText(a.problem_id, b.problem_id),
   );
 
-  const isApart = (id: string) => recent.all.has(id) && !fame.has(id);
+  const isApart = (id: string) =>
+    (recent.all.has(id) && !fame.has(id)) || wordingOf(partsFor(id)) === 'posed';
   const taken = [...new Set([...newest.keys(), ...busy])].filter((id) => !isApart(id));
   let room = limit - taken.length;
   const roomFor = { ...MAX_BY_GROUP };
   const groupOf = (id: string, wording: Wording) => (more.has(id) ? 'more' : wording);
-  for (const id of taken) roomFor[groupOf(id, wordingOf(partsFor(id)))] -= 1;
+  for (const id of taken) {
+    const group = groupOf(id, wordingOf(partsFor(id)));
+    if (group !== 'posed') roomFor[group] -= 1;
+  }
   return found
     .filter(({ problem_id, reason, wording }) => {
       const group = groupOf(problem_id, wording);
-      if (reason === 'out of date' || reason === 'recent') return true;
+      if (reason === 'out of date' || reason === 'recent' || group === 'posed') return true;
       if (room <= 0 || roomFor[group] <= 0) return false;
       room -= 1;
       roomFor[group] -= 1;

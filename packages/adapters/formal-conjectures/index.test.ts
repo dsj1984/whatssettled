@@ -65,7 +65,26 @@ describe('formal-conjectures', () => {
   it('reads a solved question as independent when its docstring says so', () => {
     expect(positionOf('Erdos919.erdos_919')).toBe('independent');
     expect(positionOf('Erdos1119.erdos_1119')).toBe('independent');
-    expect(JSON.stringify(records.get('Erdos919.erdos_919'))).not.toContain('huge cardinal');
+  });
+
+  it('keeps the words beside a statement, unless they come from under another license', () => {
+    const wordsOf = (name: string) => factsOf(name).statements[0]?.context_json.in_words;
+    expect(wordsOf('Erdos919.erdos_919')).toMatchObject({
+      text: expect.stringMatching(/^Is there a graph \$G\$ with vertex set/),
+      license_spdx: 'CC-BY-4.0',
+    });
+    const others = [...records.values()].filter(({ fields }) =>
+      ['Wikipedia', 'OEIS', 'Arxiv', 'Mathoverflow', 'Kourovka'].includes(
+        String(fields.collection),
+      ),
+    );
+    expect(others.length).toBeGreaterThan(0);
+    expect(others.every(({ native_id }) => wordsOf(native_id) === undefined)).toBe(true);
+    expect(wordsOf('WeierstrassCurve.Affine.Rat.weakBSD')).toBeDefined();
+    // A file that links to Wikipedia can have its words from there.
+    const link = '/-!\nhttps://en.wikipedia.org/wiki/Conjecture\n-/\n';
+    const linked = readItem(adapter, { ...bsd, body: link + bsd.body });
+    expect(linked.some(({ fields }) => fields.words !== undefined)).toBe(false);
   });
 
   it('does not take a remark about independence for the answer', () => {

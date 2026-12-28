@@ -7,6 +7,7 @@ function page(facts: Record<string, string>, word = 'Solved', status = 'settled'
     status,
     headline: 'Settled, according to a list.',
     says: null,
+    abstract: [],
     isQuestion: false,
     lines: [
       {

@@ -49,9 +49,15 @@ export function problemView(index: SiteIndex, problem: Problem): ProblemView {
 
 /** Dollar signs mark formulas in every text that is written for readers. */
 function hasFormula({ page }: ProblemView): boolean {
-  const { explanation, question, statements } = page;
+  const { explanation, listed, question, statements } = page;
   const words = statements.map(({ plain, formal }) => [plain, formal.map((f) => f.inWords)]);
-  return JSON.stringify([explanation, question, words]).includes('$');
+  return JSON.stringify([
+    explanation,
+    question,
+    words,
+    listed?.says?.text,
+    listed?.abstract,
+  ]).includes('$');
 }
 
 /** What the pages made so far showed. */

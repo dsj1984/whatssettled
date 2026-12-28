@@ -73,6 +73,7 @@ const ROUNDS_USD = {
   'news-round': 45,
   'left-to-solve': 17,
   parts: 43,
+  'posed-texts': 80,
 } as const;
 
 /**

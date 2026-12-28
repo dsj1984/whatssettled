@@ -1,3 +1,5 @@
+import type { AbstractPiece } from '@whatssettled/core';
+
 /** Papers say more than a reader of a list needs. Whole sentences, up to about this length. */
 const MAX_LENGTH = 700;
 
@@ -51,19 +53,47 @@ export function tidyTex(text: string): string {
     .trim();
 }
 
+/** Which sentences of a tidied abstract say what is not known. */
+function chosenFrom(sentences: readonly string[]): boolean[] {
+  let count = 0;
+  let length = 0;
+  let isFull = false;
+  return sentences.map((sentence) => {
+    // A formula cut in two would spoil the rest of the text.
+    if (isFull || !isQuestion(sentence) || sentence.split('$').length % 2 === 0) return false;
+    if (count > 0 && length + sentence.length > MAX_LENGTH) {
+      isFull = true;
+      return false;
+    }
+    count += 1;
+    length += sentence.length;
+    return true;
+  });
+}
+
 /**
  * The sentences of an abstract that say what is not known, in the authors' words. Null when
  * there are none, because then nothing tells a reader what the problem is.
  */
 export function openProblemIn(abstract: string): string | null {
-  const chosen: string[] = [];
-  let length = 0;
-  for (const sentence of tidyTex(abstract).split(SENTENCE_END)) {
-    // A formula cut in two would spoil the rest of the text.
-    if (!isQuestion(sentence) || sentence.split('$').length % 2 === 0) continue;
-    if (chosen.length > 0 && length + sentence.length > MAX_LENGTH) break;
-    chosen.push(sentence);
-    length += sentence.length;
+  const sentences = tidyTex(abstract).split(SENTENCE_END);
+  const isChosen = chosenFrom(sentences);
+  return sentences.filter((_, i) => isChosen[i]).join(' ') || null;
+}
+
+/**
+ * A tidied abstract in as few pieces as possible, with those sentences apart. A formula that
+ * was cut in two is whole again, because neither half is ever chosen.
+ */
+export function piecesOf(abstract: string): AbstractPiece[] {
+  const sentences = abstract.split(SENTENCE_END);
+  const isChosen = chosenFrom(sentences);
+  const pieces: AbstractPiece[] = [];
+  for (const [i, text] of sentences.entries()) {
+    const asks = isChosen[i] ?? false;
+    const last = pieces.at(-1);
+    if (last?.asks === asks) last.text += ` ${text}`;
+    else pieces.push({ text, asks });
   }
-  return chosen.length > 0 ? chosen.join(' ') : null;
+  return pieces;
 }

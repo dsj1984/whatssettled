@@ -34,6 +34,8 @@ const fieldsSchema = z.object({
   statement: z.string(),
   subjects: z.array(z.string()),
   variables: z.array(z.string()),
+  /** The docstring, where its license lets us show it. */
+  words: z.string().min(1).optional(),
 });
 type Fields = z.infer<typeof fieldsSchema>;
 
@@ -47,7 +49,7 @@ function mathlibCommit(lakeManifest: string | undefined): string | null {
 
 /**
  * The repository has no tag for a question the usual axioms cannot settle. It
- * calls it solved and says so in the docstring, which we may not store, so this
+ * calls it solved and says so in the docstring, which we may not always store, so this
  * is read while parsing. Only a sentence about the tagged question itself
  * counts: a remark on a variant, or a theorem about independence, does not.
  */
@@ -71,6 +73,25 @@ function solvedPosition(
   if (fields.question === 'yes_no') return fields.negated ? 'disproved' : 'proved';
   const refuted = fields.negated && /:\s*\(*\s*¬\s*\(*\s*∀/u.test(fields.statement);
   return fields.question === null && refuted ? 'disproved' : 'solved_unspecified';
+}
+
+/** Lists whose files the repository puts under CC BY 4.0 itself, whatever else they link to. */
+const OWN_LISTS = new Set([
+  'ErdosProblems',
+  'GreensOpenProblems',
+  'OpenQuantumProblems',
+  'OptimizationConstants',
+  'WrittenOnTheWallII',
+]);
+/** Its README names these as kept under another license. The notebook has none that we know of. */
+const OTHER_LICENSE = new Set(['Arxiv', 'Kourovka', 'Mathoverflow', 'OEIS', 'Wikipedia']);
+const OTHER_LICENSE_LINK =
+  /^https?:\/\/(?:[\w-]+\.)*(?:arxiv|mathoverflow|oeis|stackexchange|wikipedia)\.(?:org|net|com)\b/i;
+
+/** A file outside the lists can have its text from a page that it links to. */
+function mayShowWords(collection: string, references: readonly string[]): boolean {
+  if (OWN_LISTS.has(collection)) return true;
+  return !OTHER_LICENSE.has(collection) && !references.some((url) => OTHER_LICENSE_LINK.test(url));
 }
 
 function roleOf(name: string): 'main' | 'part' | 'variant' {
@@ -104,10 +125,12 @@ function refsOf(record: StoredRecord, fields: Fields): ExternalRef[] {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
 
   parse(item) {
     const file = parseLeanFile(item.body);
+    const collection = item.name.split('/')[1] ?? '';
+    const showsWords = mayShowWords(collection, file.references);
     const url = `${REPOSITORY}/blob/main/${item.name.split('/').map(encodeURIComponent).join('/')}`;
     return file.declarations
       .filter(({ category, keyword }) => {
@@ -121,7 +144,7 @@ export const adapter = defineAdapter({
         title: file.title,
         fields: {
           category: declaration.category,
-          collection: item.name.split('/')[1] ?? '',
+          collection,
           file: item.name,
           // Left out when it does not apply, so other records keep their version.
           ...(declaration.question === 'yes_no' &&
@@ -135,6 +158,7 @@ export const adapter = defineAdapter({
           statement: declaration.statement,
           subjects: [...declaration.subjects],
           variables: [...declaration.variables],
+          ...(showsWords && declaration.doc ? { words: declaration.doc } : {}),
         },
         locator: {
           commit: item.context.commit ?? null,
@@ -167,6 +191,9 @@ export const adapter = defineAdapter({
             file: fields.file,
             negated: fields.negated,
             variables: fields.variables,
+            ...(fields.words
+              ? { in_words: { text: fields.words, license_spdx: 'CC-BY-4.0' } }
+              : {}),
           },
           license_spdx: 'Apache-2.0',
         },
