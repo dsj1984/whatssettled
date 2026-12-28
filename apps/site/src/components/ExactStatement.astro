@@ -1,0 +1,35 @@
+---
+import type { FormalText } from '../lib/problem-page.ts';
+import { wordsToHtml } from '../lib/text.ts';
+import FormalStatement from './FormalStatement.astro';
+import Section from './Section.astro';
+
+interface Props {
+  /** Null when we hold no wording. */
+  formal: FormalText | null;
+  /** Shows the code at once when nothing on the page says it in words. */
+  open: boolean;
+}
+const { formal, open } = Astro.props;
+---
+<Section title="The exact statement" id="statement" prose>
+  {!formal && <p>We hold no exact statement for this part yet.</p>}
+  {formal?.inWords && (
+    <>
+      <Fragment set:html={wordsToHtml(formal.inWords)} />
+      {formal.sourceName && (
+        <p class="small dim">
+          Quoted from {formal.sourceUrl ? <a href={formal.sourceUrl}>{formal.sourceName}</a> : formal.sourceName}, CC BY 4.0.
+        </p>
+      )}
+    </>
+  )}
+  {formal && (open && !formal.inWords ? (
+    <FormalStatement formal={formal} lead />
+  ) : (
+    <details>
+      <summary>For a computer, in Lean</summary>
+      <div><FormalStatement formal={formal} lead /></div>
+    </details>
+  ))}
+</Section>

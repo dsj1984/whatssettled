@@ -29,5 +29,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-24',
   },
   attribution: 'arXiv, through DataCite',
-  stores: ['title', 'authors', 'posted', 'area', 'says'],
+  stores: ['title', 'authors', 'posted', 'area', 'says', 'abstract'],
 });

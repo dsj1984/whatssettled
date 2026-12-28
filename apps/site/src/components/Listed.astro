@@ -2,7 +2,7 @@
 import type { Listed } from '../lib/listed.ts';
 import type { ListedAnswer } from '../lib/listed-answer.ts';
 import type { NewsLine } from '../lib/problem-page.ts';
-import { statementToHtml } from '../lib/text.ts';
+import { abstractToHtml, statementToHtml } from '../lib/text.ts';
 import Answer from './Answer.astro';
 import Mark from './Mark.astro';
 import Section from './Section.astro';
@@ -16,7 +16,7 @@ interface Props {
   id: string | undefined;
 }
 const { listed, answer, news, id } = Astro.props;
-const { says, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
+const { says, abstract, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
 <Answer id={id} answer={answer} news={news} verdict={{ status: listed.status, text: listed.headline }} />
@@ -27,7 +27,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
     <Section title={topic ? 'About this topic' : 'The question'} prose>
       {says.text ? (
         <>
-          <Fragment set:html={statementToHtml(says.text)} />
+          <Fragment set:html={abstract.length > 1 ? abstractToHtml(abstract) : statementToHtml(says.text)} />
           <p class="small dim">
             {says.source ? (
               <>

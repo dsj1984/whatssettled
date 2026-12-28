@@ -19,7 +19,7 @@ export const manifest = defineManifest({
   },
   license: {
     spdx: 'Apache-2.0',
-    note: 'Lean code is Apache-2.0. Docstrings are CC BY 4.0, some CC BY-SA 4.0, and are not stored',
+    note: 'Lean code is Apache-2.0. Docstrings are CC BY 4.0. Those from Wikipedia, MathOverflow, OEIS or arXiv have other licenses and are not stored',
     checkedAt: '2026-12-23',
   },
   access: {
@@ -42,5 +42,6 @@ export const manifest = defineManifest({
     'statement',
     'subjects',
     'variables',
+    'words',
   ],
 });

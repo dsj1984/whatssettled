@@ -7,7 +7,7 @@ import {
 import type { StatementFact } from '@whatssettled/core';
 import { z } from 'zod';
 import { manifest } from './manifest.ts';
-import { openProblemIn, tidyTex } from './says.ts';
+import { openProblemIn, piecesOf, tidyTex } from './says.ts';
 
 const PER_REQUEST = 100;
 /** arXiv registers one of these for each paper. */
@@ -22,6 +22,8 @@ const fieldsSchema = z.object({
   /** The main area, such as `math.CO`. */
   area: z.string(),
   says: z.string().min(1),
+  /** Missing in records saved before 2026-12-28. */
+  abstract: z.string().min(1).optional(),
 });
 
 const answerSchema = z.object({
@@ -94,7 +96,7 @@ async function* fetchPapers(http: HttpClient, papers: readonly string[]): AsyncI
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   probe: async () => null,
   fetch: ({ http, asked }) => fetchPapers(http, asked('arxiv-problem')),
@@ -125,6 +127,7 @@ export const adapter = defineAdapter({
             posted: posted.date.slice(0, 10),
             area,
             says,
+            abstract: tidyTex(abstract),
           },
         },
       ];
@@ -133,7 +136,7 @@ export const adapter = defineAdapter({
 
   /** What the paper asks. Whether it is still open is for a source that keeps track to say. */
   emit(record) {
-    const { authors, posted, area, says } = fieldsSchema.parse(record.fields);
+    const { authors, posted, area, says, abstract } = fieldsSchema.parse(record.fields);
     const key = `arxiv-problem:${record.native_id}`;
     const facts: StatementFact[] = [
       { name: 'Paper', value: `arXiv:${record.native_id}`, url: record.url },
@@ -160,6 +163,7 @@ export const adapter = defineAdapter({
           lean_name: null,
           context_json: {
             facts,
+            ...(abstract ? { abstract: piecesOf(abstract) } : {}),
           },
           license_spdx: 'CC0-1.0',
         },

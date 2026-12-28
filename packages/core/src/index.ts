@@ -28,6 +28,7 @@ export * from './statement-answers.ts';
 export * from './statement-claims.ts';
 export * from './statement-facts.ts';
 export * from './statement-topic.ts';
+export * from './statement-words.ts';
 export * from './tables.ts';
 export * from './text.ts';
 export * from './verdict-kinds.ts';

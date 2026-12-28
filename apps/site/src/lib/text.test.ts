@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  abstractToHtml,
   formatDateTime,
   formatSaid,
   inlineToHtml,
@@ -7,6 +8,7 @@ import {
   joinList,
   paperTextToHtml,
   statementToHtml,
+  wordsToHtml,
 } from './text.ts';
 
 describe('text from papers', () => {
@@ -88,6 +90,28 @@ it('joins names without a serial comma', () => {
   expect(joinList(['A', 'B', 'C'])).toBe('A, B and C');
 });
 
+describe('wordsToHtml', () => {
+  it('draws the marks that people use beside a statement in code', () => {
+    const text =
+      '**A name.** See `f$x` and [a page](https://example.org/a) \\cite{Ab12}.\n\nIt is worth \\$5:\n- one\n- two';
+    expect(wordsToHtml(text)).toBe(
+      '<p><b>A name.</b> See <code>f$x</code> and a page [Ab12].</p><p>It is worth $5:</p><ul><li>one</li><li>two</li></ul>',
+    );
+  });
+
+  it('lets no HTML through', () => {
+    expect(wordsToHtml('<script> **<b>** `<i>`')).not.toMatch(/<(?:script|i)>/);
+  });
+});
+
+it('makes the sentences of an abstract that ask stand out', () => {
+  const pieces = [
+    { text: 'We count.', asks: false },
+    { text: 'Is it $1$?', asks: true },
+  ];
+  expect(abstractToHtml(pieces)).toMatch(/^<p>We count\. <b>Is it <math.*<\/math>\?<\/b><\/p>$/);
+});
+
 describe('statementToHtml', () => {
   it('gives a formula a line and its number, and keeps the paragraph around it', () => {
     const html = statementToHtml(
@@ -107,6 +131,7 @@ describe('statementToHtml', () => {
 
   it('reads every way to write a formula, and shows what it can not read', () => {
     expect(statementToHtml('\\(a\\) and \\[b\\] and $$c$$').match(/<math/g)).toHaveLength(3);
+    expect(statementToHtml('$T &gt; 0$ &lt;b&gt;')).toMatch(/<mo>&gt;<\/mo>.*&lt;b&gt;<\/p>$/s);
     expect(statementToHtml('$\\nosuch{<x>}$')).toBe('<p><code>$\\nosuch{&lt;x&gt;}$</code></p>');
   });
 });
