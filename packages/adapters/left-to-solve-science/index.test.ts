@@ -6,7 +6,7 @@ import { expect, it } from 'vitest';
 import { adapter } from './index.ts';
 
 // Real entries of 2026-12-28. Descriptions and the names of contributors were removed.
-const items = ['physics', 'biology'].map((name) => ({
+const items = ['physics', 'biology', 'cs', 'chemistry'].map((name) => ({
   name,
   url: `https://lefttosolve.com/api/${name}`,
   body: readFileSync(path.join(import.meta.dirname, 'fixtures', `${name}.json`), 'utf8'),
@@ -91,4 +91,31 @@ it('goes to the page that asks the same', () => {
 
 it('never saves descriptions or who sent a result', () => {
   expect(JSON.stringify(records)).not.toMatch(/not ours to copy|someone/);
+});
+
+it('reads the lists that name one subject and give no references', () => {
+  const { page, positions, statements } = emitFacts(adapter, recordOf('median-comparisons'));
+  expect(page).toMatchObject({ subfields: ['own:theory'], opens: true, also: [] });
+  expect(positions).toMatchObject([{ value: 'claimed' }]);
+  expect(statements[0]?.context_json.facts).toEqual([
+    { name: 'Subject', value: 'Algorithms & data structures' },
+    { name: 'What counts as an answer', value: 'A proof that the program Lean accepts' },
+  ]);
+  expect(emitFacts(adapter, recordOf('bicyclic-graph-maximal-energy')).page?.subfields).toEqual([
+    'own:mathematical-chemistry',
+    'msc:05',
+  ]);
+});
+
+it.each(['bb6-tape-1e64', 'lucys-moonlight-bb6', 'fractran-23-no47'])(
+  'opens no page for the single machine %s',
+  (id) => {
+    expect(emitFacts(adapter, recordOf(id)).page).toBeNull();
+  },
+);
+
+it('writes a power in a title without braces', () => {
+  expect(emitFacts(adapter, recordOf('quadratic-uncertainty-principle')).page?.title).toBe(
+    'Quadratic uncertainty principle: AND needs 2^(Ω(n)) quadratic phases',
+  );
 });

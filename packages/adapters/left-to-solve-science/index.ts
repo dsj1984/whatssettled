@@ -5,20 +5,36 @@ import { manifest } from './manifest.ts';
 /** At most this many references are linked from a page. */
 const MOST_REFERENCES = 3;
 
+const entrySchema = z.object({
+  id: z.string().regex(/^[a-z\d-]+$/),
+  title: z.string().min(1),
+  status: z.string(),
+  url: z.url({ protocol: /^https$/ }),
+});
+
 const listSchema = z.object({
   problems: z.array(
-    z.object({
-      id: z.string().regex(/^[a-z\d-]+$/),
-      title: z.string().min(1),
-      status: z.string(),
-      fields: z.array(z.string()),
-      verify: z.string(),
-      references: z.array(z.url({ protocol: /^https?$/ })),
-      authors: z.array(z.string()).default([]),
-      year: z.number().int().nullish(),
-      results: z.array(z.object({ date: z.iso.date() })),
-      url: z.url({ protocol: /^https$/ }),
-    }),
+    z.union([
+      // Physics and biology.
+      entrySchema.extend({
+        fields: z.array(z.string()),
+        verify: z.string(),
+        references: z.array(z.url({ protocol: /^https?$/ })),
+        authors: z.array(z.string()).default([]),
+        year: z.number().int().nullish(),
+        results: z.array(z.object({ date: z.iso.date() })),
+      }),
+      // Computer science and chemistry, which name one subject and give no references.
+      entrySchema.extend({ field: z.string().min(1), check: z.string() }).transform((entry) => ({
+        ...entry,
+        fields: [entry.field],
+        verify: entry.check,
+        references: [],
+        authors: [],
+        year: null,
+        results: [],
+      })),
+    ]),
   ),
 });
 
@@ -49,9 +65,18 @@ const STATUS = {
 const CHECKS = {
   lean: 'A proof that the program Lean accepts',
   certified: 'A computation that proves a bound. It narrows the answer, and does not settle it',
+  file: 'An example that a program can check',
 } as const;
 
-/** What its physics belongs to in mathematics too. A subject that is not here adds nothing. */
+/** The part of our own that holds each list. */
+const PARTS: Readonly<Record<string, string>> = {
+  physics: 'own:mathematical-physics',
+  biology: 'own:mathematical-biology',
+  cs: 'own:theory',
+  chemistry: 'own:mathematical-chemistry',
+};
+
+/** What a subject belongs to in mathematics too. One that is not here adds nothing. */
 const CLASSES: Readonly<Record<string, string>> = {
   'Classical Mechanics': 'msc:70',
   'Condensed Matter': 'msc:82',
@@ -60,17 +85,71 @@ const CLASSES: Readonly<Record<string, string>> = {
   'Quantum Information': 'msc:81P',
   'Quantum Mechanics': 'msc:81',
   'Statistical Mechanics': 'msc:82',
+  'Automata, languages & words': 'msc:68',
+  'Codes, information & cryptography': 'msc:94',
+  Complexity: 'msc:68',
+  'Computability & small machines': 'msc:03',
+  'Computational geometry': 'msc:52',
+  'Graphs & combinatorics': 'msc:05',
+  'Logic, proofs & verification': 'msc:03',
+  'Quantum computing': 'msc:81P',
+  'Chemical graph theory': 'msc:05',
+  'Density functional theory': 'msc:81',
+  'Packings of atoms & particles': 'msc:52',
+  'Quantum chemistry': 'msc:81',
 };
 
 /**
+ * Single machines and programs of which nobody knows whether they stop. Each asks the same of
+ * another one, there are millions, and a page of the source `busy-beaver` counts them for each
+ * size. So they are stored and get no page.
+ */
+const ONE_MACHINE = /(?:^|-)bb\d|^bmo-|fractran|register-machine/;
+
+/**
  * Entries that ask what a page of another source asks. Claude read each pair side by side on
- * 2026-12-28. One that is missing here has a page of its own, which does no harm. The refined
- * BMV conjecture is in curation/matches.yaml, because Formal Conjectures states it.
+ * 2026-12-28. One that is missing here has a page of its own, which does no harm. Those that
+ * Formal Conjectures states are in curation/matches.yaml, and so is a second one for a page.
  */
 const SAME_AS: Readonly<Record<string, readonly string[]>> = {
   'lieb-oxford-inequality-optimal-constant': ['open-quantum:M19'],
-  // That entry may itself be on the page of the QIQCOP Zoo.
+  // That entry may itself be on the page of the QIQCOP Zoo, here and below.
   'maximum-seven-qubit-distance-two-code': ['open-quantum:A49', 'qiqcop:op_5ea7cb9abb281829'],
+  'one-rule-srs-nonlooping': ['rtaloop:95'],
+  'one-rule-srs-termination-decidable': ['computing-question:arXiv-2608-19397-a'],
+  'rta58-strongly-nonoverlapping-right-linear-confluence': ['rtaloop:58'],
+  's-combinator-word-problem': ['rtaloop:97'],
+  'one-relation-monoid-word-problem': ['computing-question:arXiv-2608-19397-d'],
+  'e-emst-3d': ['topp:5'],
+  'e-topp16-polygonizations': ['topp:16'],
+  'e-topp22-minlink': ['topp:22'],
+  'e-flip-3d': ['topp:28'],
+  'e-topp29-ham-tetra': ['topp:29'],
+  'e-topp38-compatible-tri': ['topp:38'],
+  'e-topp46-3d-orth-2bend': ['topp:46'],
+  'e-topp54-solid-grid-tsp': ['topp:54'],
+  'e-topp64-polycube-unfold': ['topp:64'],
+  'e-topp77-zipper': ['topp:77'],
+  'tcs500-0036-bpp-versus-bqp': ['open-quantum:A1'],
+  'tcs500-0037-np-outside-bqp': ['open-quantum:A2'],
+  'tcs500-6448-qma-versus-qcma': ['open-quantum:A3'],
+  'tcs500-2229-qma-versus-qma2': ['open-quantum:A5', 'qiqcop:op_61cc0e261b3889c6'],
+  'tcs500-6522-graph-isomorphism-in-bqp': ['open-quantum:A14', 'qiqcop:op_7249a79e1534f6ab'],
+  'tcs500-6580-information-theoretic-classical-verifica': [
+    'open-quantum:A19',
+    'qiqcop:op_3770ad932d54692f',
+  ],
+  'tcs500-6521-dihedral-hidden-subgroup-problem-in-bqp': [
+    'open-quantum:A21',
+    'qiqcop:op_90a05e57e44c086e',
+  ],
+  'tcs500-6449-quantum-versus-classical-nonuniform-advi': ['qiqcop:op_be6ef344bdef0646'],
+  'l-vs-nl': ['question:l-versus-nl'],
+  'ph-vs-pspace': ['question:ph-versus-pspace'],
+  'pit-derandomization': ['question:polynomial-identity-testing'],
+  'b2-tcs-7179': ['question:edit-distance'],
+  'e-dfs-nc': ['question:depth-first-search-in-nc'],
+  'yang-maximal-eigenvalue-k-electron-density-matrix': ['open-quantum:B26'],
 };
 
 /** The biology list asks for this constant too. Its entry adds to the page of the physics one. */
@@ -92,10 +171,15 @@ function resultsText({ count, latest }: z.infer<typeof fieldsSchema>['results'])
   return count === 1 ? `1, on ${last}` : `${count}, the latest on ${last}`;
 }
 
+/** "n^{1/4}" as "n^(1/4)". Outside of dollar signs, nothing later reads it as TeX. */
+const plainPowers = (title: string) =>
+  title.includes('$') ? title : title.replace(/([\^_])\{([^{}]*)\}/g, '$1($2)');
+
 function subfieldsOf(list: string, subjects: readonly string[]): string[] {
-  if (list === 'biology') return ['own:mathematical-biology', 'msc:92'];
-  const classes = subjects.flatMap((subject) => CLASSES[subject] ?? []);
-  return ['own:mathematical-physics', ...new Set(classes)];
+  const part = PARTS[list];
+  if (!part) throw new Error(`"${list}" is no list that we know`);
+  if (list === 'biology') return [part, 'msc:92'];
+  return [part, ...new Set(subjects.flatMap((subject) => CLASSES[subject] ?? []))];
 }
 
 /** One link for each paper, though a problem often names several places in it. */
@@ -115,7 +199,7 @@ function referencesOf(urls: readonly string[]): { name: string; value: string; u
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   parse(item) {
     return listSchema.parse(JSON.parse(item.body)).problems.map((entry) => ({
@@ -151,14 +235,16 @@ export const adapter = defineAdapter({
     const results = resultsText(fields.results);
     const posed = [fields.authors.join(', '), fields.year].filter(Boolean).join(', ');
     return {
-      page: {
-        key: `left-to-solve:${REPEATS[id] ?? id}`,
-        title: TITLES[id] ?? record.title ?? id,
-        label: 'The question',
-        subfields: subfieldsOf(list, fields.subjects),
-        ...(REPEATS[id] ? { opens: false } : {}),
-        ...(twins ? { opens: 'alone' as const, also: [...twins] } : {}),
-      },
+      page: ONE_MACHINE.test(id)
+        ? null
+        : {
+            key: `left-to-solve:${REPEATS[id] ?? id}`,
+            title: TITLES[id] ?? plainPowers(record.title ?? id),
+            label: 'The question',
+            subfields: subfieldsOf(list, fields.subjects),
+            ...(REPEATS[id] ? { opens: false } : {}),
+            ...(twins ? { opens: 'alone' as const, also: [...twins] } : {}),
+          },
       statements: [
         {
           key: id,
@@ -202,5 +288,5 @@ export const adapter = defineAdapter({
 
   shapeOf: (item) =>
     z.object({ problems: z.array(z.unknown()) }).parse(JSON.parse(item.body)).problems,
-  guards: { minRecords: 100, maxChangePct: 20, maxGonePct: 10 },
+  guards: { minRecords: 500, maxChangePct: 20, maxGonePct: 10 },
 });

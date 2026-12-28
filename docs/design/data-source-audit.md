@@ -65,9 +65,11 @@ Three findings shape the design:
 | --- | --- | --- |
 | [Physics](https://lefttosolve.com/api/physics) | 77: 69 open, 8 with a proof under review | Yes, by `left-to-solve-science` |
 | [Biology](https://lefttosolve.com/api/biology) | 49, all open, with 122 checked computations | Yes, by `left-to-solve-science` |
-| [Computer science](https://lefttosolve.com/api/cs) | 506: 362 open, 144 with a proof under review | Not yet. 94 are single machines that may never halt, and many ask what a page here asks already, so each needs comparing first |
-| [Chemistry](https://lefttosolve.com/api/chemistry) | 139: 89 open, 50 with a proof under review | Not yet, for the same comparison |
+| [Computer science](https://lefttosolve.com/api/cs) | 506: 362 open, 144 with a proof under review | Yes, by `left-to-solve-science`. 78 are single machines or programs that may never halt. They are stored without a page: each asks the same of another machine, and `busy-beaver` counts the undecided ones of each size |
+| [Chemistry](https://lefttosolve.com/api/chemistry) | 139: 89 open, 50 with a proof under review | Yes, by `left-to-solve-science` |
 | [Neurology](https://lefttosolve.com/neurology) | 63: 2 open | No. It has no data interface yet |
+
+Computer science and chemistry were compared with our pages by title, name and wording, and the likely pairs were read side by side. 39 ask what a page here asks and join it. Their `known` texts are not stored, because nothing licenses them.
 
 Only a Lean proof that a maintainer signed off settles a problem of physics or biology there. Computed bounds never do ([rules](https://lefttosolve.com/physics/verify)).
 

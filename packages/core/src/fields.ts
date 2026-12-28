@@ -616,6 +616,7 @@ const OWN_PARTS: Readonly<
   },
   // Questions that a proof or an exact computation can settle, where most of the field measures.
   'mathematical-physics': { name: 'Mathematical physics', field: '31', tier: 'formal' },
+  'mathematical-chemistry': { name: 'Mathematical chemistry', field: '16', tier: 'formal' },
   'mathematical-biology': { name: 'Mathematical biology', field: 'ecology', tier: 'formal' },
   'general-physics': { name: 'General physics', field: '31' },
   'gene-regulation': { name: 'Gene regulation', field: '13' },

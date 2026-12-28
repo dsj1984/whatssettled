@@ -74,6 +74,56 @@
   answer: same
   on: "2026-12-28"
 
+- record: "left-to-solve-science:costas-32"
+  statement: S3594
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:binary-q-fano-plane"
+  statement: S3815
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:g-linear-sample-compression"
+  statement: S5680
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:lieb-oxford-constant-equals-uniform-electron-gas"
+  statement: S11665
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:lieb-thirring-semiclassical-gamma-one-three-dimensions"
+  statement: S5547
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:pcp-three-pairs"
+  statement: S6250
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:ppt-squared-dim4"
+  statement: S5243
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:sylver-coinage-16"
+  statement: S6437
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:tau-conjecture"
+  statement: S6362
+  answer: same
+  on: "2026-12-28"
+
+- record: "left-to-solve-science:type-ii-code-72"
+  statement: S5682
+  answer: same
+  on: "2026-12-28"
+
 - record: "open-quantum:A36"
   statement: S3855
   answer: same
