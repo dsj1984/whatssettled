@@ -29,5 +29,5 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-23',
   },
   attribution: 'Left to Solve',
-  stores: ['title', 'claimed', 'collection', 'kind', 'prize', 'solved', 'subjects'],
+  stores: ['title', 'claimed', 'collection', 'kind', 'pending', 'prize', 'solved', 'subjects'],
 });

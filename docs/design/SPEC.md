@@ -283,6 +283,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
 | `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
+| `left-to-solve-science` | Two lists of Left to Solve, `/api/physics` and `/api/biology` | Once a day | Pages for about 125 exact questions from physics and biology, positions | Root |
 | `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
@@ -310,6 +311,7 @@ The other fields have no such list that a program can read. The [audit](data-sou
 - **No second page.** An entry gives way when it has the name of a problem we list, names one, or is the source of a Lean statement we list.
 - **They come last** in lists that sort by "Suggested", and among search results that match equally well. `isMinor` in `packages/core/src/source-traits.ts` says for which sources this holds.
 - **They cost nothing.** No model writes about them, and the paper search of 4.12 does not look for their names.
+- **Physics and biology.** Since 2026-12-28 its two short lists of exact questions from these sciences get pages too. A proof or an exact computation settles them, not an experiment, so they stand in parts of their own, Mathematical physics and Mathematical biology, in the tier of proofs. A computed bound narrows a question there and never settles it.
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 
@@ -408,6 +410,7 @@ A source's own verdict is stored as a position with one of these values: `open`,
 | Formal Conjectures `research solved`, tagged as a yes-or-no question | `disproved` when the statement is a negation, otherwise `proved`. The repository [negates the statement](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) when the answer is no |
 | Formal Conjectures `research solved`, anything else | `disproved` when it negates a `∀`, otherwise `solved_unspecified`. A negated `∃` can be the conjecture itself |
 | Left to Solve `open` with `claimed: true` | `claimed`. The site knows of a public claim and still lists the problem as open |
+| Left to Solve `open` or `unformalized`, with `pending: true` | `claimed`. Lean accepted a proof. The site counts the problem as solved only once reviewers confirm that the formal statement says what the problem says |
 | Left to Solve `open` or `unformalized` | `open` |
 | Left to Solve `open`, for a problem from arXiv or MathOverflow | `stated_open`. It was open when somebody asked, and nobody says that they looked again |
 | Left to Solve `solved: true`, for the same problems | `claimed`. It means that a proof was sent to the site |
@@ -1175,7 +1178,7 @@ It costs about 20 cents a month, inside the limit for reading in 4.12. It never 
 
 - Sources run separately. If one fails, the others publish, and the failed one keeps its last data with a visible "last checked" date.
 - Retry network errors three times, waiting 5, 30 and 120 seconds. Obey `Retry-After`. HTTP 409 from Palomar restarts the walk, twice at most.
-- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (default 5%), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses. Ten changes are always allowed, so a small source is not held for one. When a person has looked and the change is real, `pnpm ingest --accept <id>` publishes it. Until then a held source is read once a day at most. A source that needs more than 30 minutes fails, so the others get their turn.
+- **Guards.** If a source returns fewer records than `minRecords`, or more than `maxChangePct` of statuses change (5% to 20%, by source), the run is `held`: nothing publishes from it and an issue opens. This stops a format change from rewriting hundreds of statuses. Ten changes are always allowed, so a small source is not held for one. When a person has looked and the change is real, `pnpm ingest --accept <id>` publishes it. Until then a held source is read once a day at most. A source that needs more than 30 minutes fails, so the others get their turn.
 - A record missing from a full sweep is marked `gone_at` after two sweeps in a row. Its history stays.
 - The client identifies itself as `whatssettled-bot` with the site address, and sends no personal contact details.
 

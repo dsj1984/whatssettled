@@ -57,6 +57,20 @@ Three findings shape the design:
 - `kind: unformalized` is also what the site gives questions too vague to state formally. Of the 2,155 well-regarded MathOverflow questions it lists, 507 carry it, and many of those ask for a book or an opinion [measured, 2026-12-24].
 - For entries from arXiv and MathOverflow the site repeats that the problem was open when somebody wrote about it. It gives no date and no sign that anyone looked again.
 
+**Pending proofs, 2026-12-28.** `pending: true` means what the page of the entry prints: "Proof accepted · statement being verified". Lean accepted a proof, and the site says that the problem "counts as solved only once reviewers confirm that the statement matches it and that the result is new". 30,098 open entries had such a proof [measured]. Reports that call about 70% of the mathematics "settled in Lean" count these too. We store them as claims. `state: reported` (a link to a solution elsewhere, not confirmed) and `state: held` (the formal statement is wrong) say nothing about a verdict and are not read.
+
+**Other lists of the site, 2026-12-28.**
+
+| List | Entries | Read? |
+| --- | --- | --- |
+| [Physics](https://lefttosolve.com/api/physics) | 77: 69 open, 8 with a proof under review | Yes, by `left-to-solve-science` |
+| [Biology](https://lefttosolve.com/api/biology) | 49, all open, with 122 checked computations | Yes, by `left-to-solve-science` |
+| [Computer science](https://lefttosolve.com/api/cs) | 506: 362 open, 144 with a proof under review | Not yet. 94 are single machines that may never halt, and many ask what a page here asks already, so each needs comparing first |
+| [Chemistry](https://lefttosolve.com/api/chemistry) | 139: 89 open, 50 with a proof under review | Not yet, for the same comparison |
+| [Neurology](https://lefttosolve.com/neurology) | 63: 2 open | No. It has no data interface yet |
+
+Only a Lean proof that a maintainer signed off settles a problem of physics or biology there. Computed bounds never do ([rules](https://lefttosolve.com/physics/verify)).
+
 **Use:** full list sweep once a day (315 requests at one every three seconds, about 16 minutes). Fetch detail only for rows that changed and belong to a problem we publish. Store identifiers, titles, statuses and hashes. Do not republish descriptions.
 
 ## Formal Conjectures

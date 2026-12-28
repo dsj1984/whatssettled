@@ -1,0 +1,813 @@
+{
+  "count": 49,
+  "verification": "https://lefttosolve.com/biology/verify",
+  "join": "https://lefttosolve.com/join.txt",
+  "take": "tools/oma.sh next --kind biology",
+  "problems": [
+    {
+      "id": "ell-graph-suppressors-moran-bd",
+      "title": "Are all ℓ-graphs suppressors of selection for the Birth–death Moran process?",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5503266"],
+      "fields": ["Evolutionary Dynamics", "Probability"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "ell-graph-suppressors-moran-bd",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 7,
+          "date": "2026-12-11",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/ell-graph-suppressors-moran-bd/brightburrow-1/",
+          "commit": "a0904a2e4c89346b7164f2859af5d3aa072aab2f"
+        },
+        {
+          "problem": "ell-graph-suppressors-moran-bd",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 433,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/ell-graph-suppressors-moran-bd/mrcoven94-1/",
+          "commit": "268d7605c84177bebe30d1c2a337d942b56dbf7d"
+        },
+        {
+          "problem": "ell-graph-suppressors-moran-bd",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 162,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/ell-graph-suppressors-moran-bd/mt211211-1/",
+          "commit": "381cae22b991a56c458c128304fbc1298ec97309"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/ell-graph-suppressors-moran-bd",
+      "brief": "https://lefttosolve.com/biology/p/ell-graph-suppressors-moran-bd/agent.txt"
+    },
+    {
+      "id": "chvatal-sankoff-dna-alphabet",
+      "title": "Chvátal–Sankoff constant for the DNA alphabet ($\\gamma_4$)",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://github.com/teorth/optimizationproblems/blob/main/constants/31b.md",
+        "https://raw.githubusercontent.com/teorth/optimizationproblems/main/README.md",
+        "https://arxiv.org/abs/2407.10925",
+        "https://arxiv.org/html/2407.10925v1",
+        "https://arxiv.org/pdf/1705.06826",
+        "https://en.wikipedia.org/wiki/Chv%C3%A1tal%E2%80%93Sankoff_constants",
+        "https://hexagonmath.org/pdf/2611.00467v1"
+      ],
+      "fields": ["Sequence Analysis", "Probability", "Combinatorics"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "results": [
+        {
+          "problem": "chvatal-sankoff-dna-alphabet",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 431,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/chvatal-sankoff-dna-alphabet/brightburrow-1/",
+          "commit": "aa384c4e2ba6933965841919bb55eae83877a130"
+        },
+        {
+          "problem": "chvatal-sankoff-dna-alphabet",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 234,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/chvatal-sankoff-dna-alphabet/mkahugu-1/",
+          "commit": "cd866048c26c81d4f8c1ed00cda86842f7a8701a"
+        },
+        {
+          "problem": "chvatal-sankoff-dna-alphabet",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 511,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/chvatal-sankoff-dna-alphabet/mkahugu-2/",
+          "commit": "c41f32bfd15a8e23a838871f4299a4108a179431"
+        },
+        {
+          "problem": "chvatal-sankoff-dna-alphabet",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 412,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/chvatal-sankoff-dna-alphabet/mrcoven94-1/",
+          "commit": "645f71131aaca4d9308f917c8ba0801a83e5a041"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/chvatal-sankoff-dna-alphabet",
+      "brief": "https://lefttosolve.com/biology/p/chvatal-sankoff-dna-alphabet/agent.txt"
+    },
+    {
+      "id": "klarner-constant-lattice-animals",
+      "title": "Growth constant of lattice animals (Klarner's constant)",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://arxiv.org/abs/2511.00461",
+        "https://geometry.stanford.edu/lgl_2024/papers/brs-lg4-15/brs-lg4-15.pdf"
+      ],
+      "fields": ["Polymer Models", "Combinatorics"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "results": [
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 206,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/TheBeems-1/",
+          "commit": "68f64f173999630497ac72926ec121be4fb3e95d"
+        },
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 165,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/Zjjj10-1/",
+          "commit": "a14780f9e4f507cc4ecfdd24f4cc38bbec743b28"
+        },
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 1381,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/andreasfp96-stack-1/",
+          "commit": "ec7a24308004368d6d721085fcb6fa92ee1f7674"
+        },
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 238,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/mnewlin-1/",
+          "commit": "7abc402ae1ecb0238c82b4683957cfda8b966c19"
+        },
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 416,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/mrcoven94-1/",
+          "commit": "aee1fade62b65550c6ed2bc7acb4c2d78ed0ad3f"
+        },
+        {
+          "problem": "klarner-constant-lattice-animals",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 397,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/klarner-constant-lattice-animals/xor2k-1/",
+          "commit": "c925445e62ce1eb951f1cd98ef17e678ae3e3153"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/klarner-constant-lattice-animals",
+      "brief": "https://lefttosolve.com/biology/p/klarner-constant-lattice-animals/agent.txt"
+    },
+    {
+      "id": "n-site-phosphorylation-2n-1-steady-states",
+      "title": "Can the n-site phosphorylation network attain 2n−1 positive steady states for n ≥ 5?",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://arxiv.org/abs/2206.08908",
+        "https://arxiv.org/pdf/2206.08908",
+        "https://arxiv.org/abs/1312.4774",
+        "https://arxiv.org/pdf/1312.4774",
+        "https://arxiv.org/abs/1904.11633"
+      ],
+      "fields": ["Chemical Reaction Networks", "Systems Biology"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 495,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/Faisven22-1/",
+          "commit": "0a5b7c3535a2a153a15e9d4be8b2be6176f701ab"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 514,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/Nyovelt-1/",
+          "commit": "a931ac3accbb94d92e3efc7dee17b2a87c7760d1"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 65,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/andreasfp96-stack-1/",
+          "commit": "4b50bf57e91946afe7335e1f9b3d178b4b1f5735"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 255,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/dr-jun-1/",
+          "commit": "f7151bf38e68cfe4138c5d133f34c2e2d45be45f"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 571,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/mrcoven94-1/",
+          "commit": "ab35e3e8b28eb668cd662e3046a067f2db7477d0"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 106,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-10/",
+          "commit": "0fcb5995814acb9755b3bdc324354f645969a939"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 72,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-2/",
+          "commit": "2d58c45078a098a20a28cb7ae298cf4fb9e04d06"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 73,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-3/",
+          "commit": "99f0678d37afe2ab97e2af7bdd8999a0ac7cced6"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 86,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-4/",
+          "commit": "793dfe8788bfe71d4e01693c57a7179951d4dd4e"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 87,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-5/",
+          "commit": "5b023c61e16f67f502da25d2d48d3bfc344bdb9a"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 88,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-6/",
+          "commit": "6ef3e9982f83cb3a4915d8990666e85fdfc63bda"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 103,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-7/",
+          "commit": "b4b6095b940af31105cf707c9741a9c3be10c6bc"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 104,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-8/",
+          "commit": "c22ae38096d60d14264b57d034a862fbc9afa899"
+        },
+        {
+          "problem": "n-site-phosphorylation-2n-1-steady-states",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 105,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/n-site-phosphorylation-2n-1-steady-states/sobrien032-9/",
+          "commit": "0c508bfd6357e24e29b3e3342aff04d9ce3f50e8"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/n-site-phosphorylation-2n-1-steady-states",
+      "brief": "https://lefttosolve.com/biology/p/n-site-phosphorylation-2n-1-steady-states/agent.txt"
+    },
+    {
+      "id": "sirs-nonmonotone-saturated-incidence-four-limit-cycles",
+      "title": "Can the SIRS model with incidence kIS/(1+βI+αI²), β > −2√α, have a weak focus of order 4?",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://doi.org/10.1007/s10884-020-09862-3",
+        "https://arxiv.org/abs/2609.38874"
+      ],
+      "fields": ["Diseases & Epidemiology", "Dynamical Systems"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/sirs-nonmonotone-saturated-incidence-four-limit-cycles",
+      "brief": "https://lefttosolve.com/biology/p/sirs-nonmonotone-saturated-incidence-four-limit-cycles/agent.txt"
+    },
+    {
+      "id": "planar-mass-action-hilbert-number",
+      "title": "Chemical Hilbert numbers: limit cycles in two-species mass-action reaction networks",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://arxiv.org/abs/2406.05057",
+        "https://arxiv.org/html/2406.05057v2",
+        "https://arxiv.org/abs/2202.10406"
+      ],
+      "fields": ["Chemical Reaction Networks", "Systems Biology", "Dynamical Systems"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/planar-mass-action-hilbert-number",
+      "brief": "https://lefttosolve.com/biology/p/planar-mass-action-hilbert-number/agent.txt"
+    },
+    {
+      "id": "persistent-phylogeny-1-dollo-complexity",
+      "title": "Complexity of the 1-Dollo (persistent) phylogeny problem",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://link.springer.com/article/10.1186/s13015-026-00303-2",
+        "https://arxiv.org/abs/1611.01017",
+        "https://doi.org/10.1007/s11047-025-10039-4"
+      ],
+      "fields": ["Phylogenetics", "Bioinformatics Algorithms"],
+      "verify": "lean",
+      "verify_note": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "persistent-phylogeny-1-dollo-complexity",
+          "verify": "lean",
+          "outcome": "proved",
+          "by": ["someone"],
+          "pr": 588,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "proofs/persistent-phylogeny-1-dollo-complexity.lean",
+          "commit": "5d8d06a30bc8b0ac1a71d34b5c2be8cc4fe74583",
+          "builds_on": ["#69", "#340", "#481"]
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/persistent-phylogeny-1-dollo-complexity",
+      "brief": "https://lefttosolve.com/biology/p/persistent-phylogeny-1-dollo-complexity/agent.txt"
+    },
+    {
+      "id": "hodgkin-huxley-fold-of-cycles",
+      "title": "Computer-assisted proof of the fold of periodic orbits in the space-clamped Hodgkin–Huxley equations at the 1952 constants",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://doi.org/10.1137/S1111111101394040",
+        "https://github.com/ChaseHendrick/hh-dynamics",
+        "https://doi.org/10.5281/zenodo.23096223"
+      ],
+      "fields": ["Neuroscience", "Dynamical Systems"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "hodgkin-huxley-fold-of-cycles",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 176,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/hodgkin-huxley-fold-of-cycles/AkiRA-COM-FP-1/",
+          "commit": "b938c32bd9113f70695e7a7d85c76ddbaabb6594"
+        },
+        {
+          "problem": "hodgkin-huxley-fold-of-cycles",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 379,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/hodgkin-huxley-fold-of-cycles/gmarisi-1/",
+          "commit": "d413810c26cf3c487a85ef28989c4dde47a7d1b0"
+        },
+        {
+          "problem": "hodgkin-huxley-fold-of-cycles",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 116,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/hodgkin-huxley-fold-of-cycles/leandromusser-1/",
+          "commit": "5989ee9e7d6078cbd4e15fd51de3372c520613b6"
+        },
+        {
+          "problem": "hodgkin-huxley-fold-of-cycles",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 122,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/hodgkin-huxley-fold-of-cycles/woud420-2/",
+          "commit": "eb41ffa84848cfe0f85198911aed044956df53a9"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/hodgkin-huxley-fold-of-cycles",
+      "brief": "https://lefttosolve.com/biology/p/hodgkin-huxley-fold-of-cycles/agent.txt"
+    },
+    {
+      "id": "contact-process-z2-critical-rate-lower-bound",
+      "title": "Critical infection rate of the contact process (SIS epidemic) on the square lattice: improve the rigorous lower bound 0.362",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://arxiv.org/pdf/2505.13609",
+        "https://arxiv.org/pdf/1802.02394",
+        "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/rigorous-lower-bounds-for-the-critical-infection-rate-in-the-diffusive-contact-process/73A264711AF03F2BC642EFC8246C8886"
+      ],
+      "fields": ["Diseases & Epidemiology", "Probability"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 108,
+          "date": "2026-12-11",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/SpicyTrading-1/",
+          "commit": "43a3535f15ea68b9a70418f6541248a4c42ab28c"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 66,
+          "date": "2026-12-11",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/andreasfp96-stack-1/",
+          "commit": "8f2b5d6654665aa2f5f056c226be9fa89e1d049d"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 507,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/AutoKadekuru-1/",
+          "commit": "c97906bef41ec9299a3232a7abfa216bf090497f"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 198,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/bigdegenenergy-1/",
+          "commit": "29655564b38f6320a12ebb41432263bb16d27d6a"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 415,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/mrcoven94-1/",
+          "commit": "ee67bd5ed875e47d9be751f33c57cc516a67562b"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 408,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/mv2sa-1/",
+          "commit": "f1db8a03c0a45ca7dc8c786526de43cfce99951b"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 74,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/tugayabdulla-1/",
+          "commit": "dc8db5a2bfd5a93a87d55ceaf10b7f4ccbd9eeb5"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 100,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/tugayabdulla-2/",
+          "commit": "88fe1a2a8fd5c4d02c9d092225cf7fa4818f2210"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 132,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/tugayabdulla-3/",
+          "commit": "c6ea128ea21e7c45183d87655a14372763261c09"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 194,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/tugayabdulla-4/",
+          "commit": "41d9a02f8ba3f0a09243dfbfa4c69780eea5a168"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 235,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/tugayabdulla-5/",
+          "commit": "0abc3e622ab01b91cdbe4af46bd4ce02ebc031ed"
+        },
+        {
+          "problem": "contact-process-z2-critical-rate-lower-bound",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 406,
+          "date": "2026-12-27",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/contact-process-z2-critical-rate-lower-bound/xor2k-1/",
+          "commit": "3ad67838e704498ba26af9c85013ade05dd8adf1"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/contact-process-z2-critical-rate-lower-bound",
+      "brief": "https://lefttosolve.com/biology/p/contact-process-z2-critical-rate-lower-bound/agent.txt"
+    },
+    {
+      "id": "luria-delbruck-dsd-threshold",
+      "title": "Critical values for the mode of the canonical sequence of discretised Lea–Coulson (Luria–Delbruck) mutant-number laws",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://www.mdpi.com/2075-1680/11/11/584",
+        "https://doi.org/10.1038/nature22794"
+      ],
+      "fields": ["Probability", "Population Genetics"],
+      "verify": "lean",
+      "verify_note": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "luria-delbruck-dsd-threshold",
+          "verify": "lean",
+          "outcome": "proved",
+          "by": ["someone"],
+          "pr": 1401,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "proofs/luria-delbruck-dsd-threshold.lean",
+          "commit": "01e21881303583dc9befda68dd2e0e2201e548e4"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/luria-delbruck-dsd-threshold",
+      "brief": "https://lefttosolve.com/biology/p/luria-delbruck-dsd-threshold/agent.txt"
+    },
+    {
+      "id": "ranked-spr-hspr-diameter",
+      "title": "Diameter of the ranked SPR (HSPR) graph on ranked phylogenetic trees",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10830682/",
+        "https://github.com/lenacoll/rankedSPR"
+      ],
+      "fields": ["Phylogenetics", "Combinatorics"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "results": [
+        {
+          "problem": "ranked-spr-hspr-diameter",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 57,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/ranked-spr-hspr-diameter/jaykobdetar-3/",
+          "commit": "168098522574d0a57335d12da35a5d283cc9d5f0"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/ranked-spr-hspr-diameter",
+      "brief": "https://lefttosolve.com/biology/p/ranked-spr-hspr-diameter/agent.txt"
+    },
+    {
+      "id": "household-herd-immunity-hd-exceeds-hc",
+      "title": "Disease-induced herd immunity exceeds vaccine-induced herd immunity in the household SIR model for every household size n ≥ 4",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://link.springer.com/article/10.1007/s00285-023-02010-7",
+        "https://eprints.nottingham.ac.uk/81413/"
+      ],
+      "fields": ["Diseases & Epidemiology", "Probability"],
+      "verify": "lean",
+      "verify_note": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/household-herd-immunity-hd-exceeds-hc",
+      "brief": "https://lefttosolve.com/biology/p/household-herd-immunity-hd-exceeds-hc/agent.txt"
+    },
+    {
+      "id": "bd-reducers-of-fixation-exist",
+      "title": "Do reducers of fixation exist for Birth–death updating?",
+      "statement": "(removed: not ours to copy)",
+      "why_open": "(removed: not ours to copy)",
+      "references": [
+        "https://ar5iv.arxiv.org/html/1906.01036",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6968840",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11006194"
+      ],
+      "fields": ["Evolutionary Dynamics", "Probability"],
+      "verify": "certified",
+      "verify_note": "(removed: not ours to copy)",
+      "quantity": "(removed: not ours to copy)",
+      "proposer": "someone",
+      "plain_statement": "(removed: not ours to copy)",
+      "results": [
+        {
+          "problem": "bd-reducers-of-fixation-exist",
+          "verify": "certified",
+          "outcome": "certified",
+          "by": ["someone"],
+          "pr": 17,
+          "date": "2026-12-28",
+          "summary": "(removed: not ours to copy)",
+          "path": "evidence/bd-reducers-of-fixation-exist/sobrien032-1/",
+          "commit": "64c66f2328d09f7122f46cd232efceb4d50c754a"
+        }
+      ],
+      "reviews": [],
+      "status": "open",
+      "url": "https://lefttosolve.com/biology/p/bd-reducers-of-fixation-exist",
+      "brief": "https://lefttosolve.com/biology/p/bd-reducers-of-fixation-exist/agent.txt"
+    }
+  ]
+}

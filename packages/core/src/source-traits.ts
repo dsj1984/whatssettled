@@ -128,6 +128,7 @@ export const SOURCE_TRAITS = {
   knotinfo: { isMinor: true, words: 'ours' },
   kourovka: { isMinor: false, words: 'ours' },
   'left-to-solve': { isMinor: false, words: 'quoted' },
+  'left-to-solve-science': { isMinor: true, words: 'quoted' },
   'life-reviews': { isMinor: true, words: 'quoted', verdict: 'evidence' },
   livertox: { isMinor: true, words: 'ours', verdict: 'evidence' },
   'llm-stats': { isMinor: false, words: 'quoted', sentence: 'ours' },
