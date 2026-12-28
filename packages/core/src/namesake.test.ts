@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { namesake } from './main-part.ts';
+import { namesake } from './namesake.ts';
 
 const named = (title: string, ...labels: string[]) =>
   namesake(

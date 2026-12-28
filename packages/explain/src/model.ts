@@ -16,6 +16,7 @@ import {
   type Usage,
 } from './money.ts';
 import { outcomeCheckSchema, outcomeDraftSchema } from './outcomes/schema.ts';
+import { partCheckSchema, partDraftSchema } from './parts/schema.ts';
 import { questionCheckSchema, questionDraftSchema } from './questions/schema.ts';
 import { checkSchema, draftSchema } from './schema.ts';
 
@@ -76,6 +77,8 @@ const FORMATS = {
   'answers-check': zodOutputFormat(findingCheckSchema),
   outcome: zodOutputFormat(outcomeDraftSchema),
   'outcome-check': zodOutputFormat(outcomeCheckSchema),
+  part: zodOutputFormat(partDraftSchema),
+  'part-check': zodOutputFormat(partCheckSchema),
 };
 
 export function toBatchRequest(

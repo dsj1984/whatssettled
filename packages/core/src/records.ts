@@ -422,6 +422,20 @@ export const outcome = z.strictObject({
 });
 
 /**
+ * One sentence that says what a part of a problem claims, for a part whose name comes from
+ * code and that no explanation describes. One row per statement.
+ */
+export const partSentence = z.strictObject({
+  statement_id: statementId,
+  text,
+  based_on_json: z.array(statementVersionId),
+  state: z.enum(['ai_checked', 'out_of_date', 'withdrawn']),
+  model: text,
+  prompt_version: text,
+  created_at: timestamp,
+});
+
+/**
  * The last thing that happened to a well-known question, from a page that somebody read.
  * It changes no status. A newer one takes its place.
  */
@@ -534,6 +548,7 @@ export type Prize = z.infer<typeof prize>;
 export type Paper = z.infer<typeof paper>;
 export type ComputerCheck = z.infer<typeof computerCheck>;
 export type Outcome = z.infer<typeof outcome>;
+export type PartSentence = z.infer<typeof partSentence>;
 export type News = z.infer<typeof news>;
 export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;

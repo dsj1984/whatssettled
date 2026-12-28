@@ -91,3 +91,5 @@ of a finished one is for rewriting its texts.
 | `held-back` | $45 | Explanations of 416 problems that qualified but were past the count in `MAX_BY_GROUP` | 2026-12-27 |
 | `news-trial` | $5 | A trial that looks for major news on 30 well-known questions. No page shows what it finds | 2026-12-27 |
 | `news-round` | $45 | The same for 300 well-known questions, once. Confirmed lines go on the pages | 2026-12-27 |
+| `left-to-solve` | $17 | Questions on about 650 problems from the science lists of Left to Solve | 2026-12-28 |
+| `parts` | $43 | Sentences for the parts of problems that only had a name from code, best-known problems first | 2026-12-28 |

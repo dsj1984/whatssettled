@@ -58,7 +58,7 @@ export function wordingsByProblem(
   return found;
 }
 
-function textOf({ statement, version, not }: Wording): string {
+export function textOf({ statement, version, not }: Wording): string {
   const { variables } = version.context_json;
   return [
     `${statement.label} (${statement.role})`,

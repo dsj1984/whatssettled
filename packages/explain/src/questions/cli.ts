@@ -53,6 +53,7 @@ export function readOnce(reader: QuestionReader): QuestionReader {
     readArticle: (url) => once(url, () => reader.readArticle(url)),
     // It keeps what it has read, a hundred questions at a time.
     readAsked: (id) => reader.readAsked(id),
+    readPosed: (url) => once(url, () => reader.readPosed(url)),
   };
 }
 

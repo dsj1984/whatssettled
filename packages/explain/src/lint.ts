@@ -136,6 +136,20 @@ export function lintQuestion(text: string): string[] {
   ];
 }
 
+/** The same rules for a sentence that stands as the name of a part. */
+export function lintPart(text: string): string[] {
+  const passage = { where: 'the sentence', text, cites: null };
+  const plain = readable(text);
+  return [
+    ...(plain.trim().endsWith('.') ? [] : ['the sentence must end with a period.']),
+    // The page cuts a name off at one.
+    ...(plain.includes(';') ? ['the sentence has a semicolon.'] : []),
+    ...(sentencesOf(plain).length > 1 ? ['there is more than one sentence.'] : []),
+    ...markupProblems(passage),
+    ...wordProblems(passage),
+  ];
+}
+
 function sizeProblems(draft: Draft): string[] {
   const problems: string[] = [];
   if (wordsOf(readable(draft.one_line.text)).length > MAX_ONE_LINE_WORDS) {
