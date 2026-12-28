@@ -43,6 +43,6 @@ Error reports are public GitHub issues.
 - **A branch pushed to the code repository can read the token,** through a changed workflow.
   Only the owner and the tools they connect can push one. Forks can not.
 - **The API limit is approximate.** Requests spread over many connections can
-  pass it. On Cloudflare's free plan, reaching the daily limit of 100,000 Worker requests
-  would stop the API, `/browse` and most problem pages until midnight UTC. The first 1,000
-  problems and all lists are files and stay up.
+  pass it. Problem pages have no limit. On the plan we pay for a flood does not stop the
+  site, it costs $0.30 for each million requests past 10 million a month, and an alert says
+  when a day is busy.

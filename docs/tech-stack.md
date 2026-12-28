@@ -40,6 +40,6 @@ in December 2026, and nothing here needs it yet.
 
 | Vendor | Plan | What would force a change |
 | --- | --- | --- |
-| Cloudflare | Free. An alert comes at 80,000 Worker requests a day | On the free plan, 100,000 Worker requests a day, or 20,000 files in a deployment. The build stops at 19,000 files |
+| Cloudflare | Workers Paid, $5 a month, confirmed by the owner on 2026-12-28 | Nothing near. It includes 10 million Worker requests a month, and a deployment takes 100,000 files. The build stops at 19,000, so the free plan's limit for files still holds |
 | Anthropic | Pay per use, inside the limits in [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | A new kind of job |
 | GitHub | Free, public repositories | None expected |
