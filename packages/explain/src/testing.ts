@@ -1,7 +1,6 @@
 import { type Dataset, emptyDataset } from '@whatssettled/core';
-import type { ArticleReader } from './article.ts';
-import type { AskedReader } from './questions/asked.ts';
-import type { Reference, ReferenceReader } from './references.ts';
+import type { QuestionReader } from './questions/writer.ts';
+import type { Reference } from './references.ts';
 import type { Draft } from './schema.ts';
 
 // Shared by the tests. The draft is the text of the approved design mockup.
@@ -206,14 +205,13 @@ export const ARTICLE: Reference = {
   text: 'An article about elliptic curves.',
 };
 
-export function fakeReader(
-  changes: Partial<ReferenceReader & ArticleReader & AskedReader> = {},
-): ReferenceReader & ArticleReader & AskedReader {
+export function fakeReader(changes: Partial<QuestionReader> = {}): QuestionReader {
   return {
     read: async () => ARTICLE,
     readSourceFile: async () => 'def Claim1 := True',
     readArticle: async () => 'An article about elliptic curves.',
     readAsked: async () => 'Is every such curve modular?',
+    readPosed: async () => 'Is every such curve modular?',
     ...changes,
   };
 }

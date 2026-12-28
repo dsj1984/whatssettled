@@ -15,7 +15,15 @@ import {
 import { batchSchema, StateFile } from './state.ts';
 
 /** Every kind of work keeps its own books, in the state folder of the data repository. */
-const WRITING = ['explanations', 'questions', 'checkable', 'answers', 'outcomes', 'news'] as const;
+const WRITING = [
+  'explanations',
+  'questions',
+  'checkable',
+  'answers',
+  'outcomes',
+  'news',
+  'parts',
+] as const;
 const READING = ['discover', 'scout'] as const;
 
 const book = z.object({ batches: z.array(batchSchema) });

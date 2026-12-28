@@ -409,3 +409,35 @@ describe('what only a source tells us', () => {
     expect(page.claimedElsewhere).toBe(parts > page.claimed.length + page.open.length);
   });
 });
+
+describe('a sentence for a part that only has a name from code', () => {
+  const page = (sentences: Readonly<Record<string, string>>, id: string) => {
+    const data = structuredClone(states.data);
+    for (const [statement_id, text] of Object.entries(sentences)) {
+      data.part_sentences.push({
+        statement_id,
+        text,
+        based_on_json: [],
+        state: 'ai_checked',
+        model: 'm',
+        prompt_version: 'p',
+        created_at: '2026-12-28T00:00:00Z',
+      });
+    }
+    return pageOf(id, indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true }));
+  };
+
+  it('shows where no explanation describes the part, and never replaces one that does', () => {
+    const [described] = must(states.explanationsByProblem, 'P7')[0]?.body_json.parts ?? [];
+    if (!described) throw new Error('The explanation describes no part');
+    const plainOf = (id: string, texts: Readonly<Record<string, string>>) =>
+      page(texts, id).statements.map((each) => each.plain);
+    expect(plainOf('P7', { [described.statement_id]: 'Other.' })).toContain(described.plain.text);
+    const bare = [...states.statementsByProblem].find(
+      ([id]) => !states.explanationsByProblem.has(id),
+    );
+    const [id, [statement] = []] = bare ?? [];
+    if (!id || !statement) throw new Error('Every problem has an explanation');
+    expect(plainOf(id, { [statement.id]: 'It is finite.' })).toContain('It is finite.');
+  });
+});

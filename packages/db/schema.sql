@@ -244,6 +244,18 @@ CREATE TABLE `papers` (
 	FOREIGN KEY (`source_id`) REFERENCES `sources`(`id`) ON UPDATE no action ON DELETE no action
 );
 
+CREATE TABLE `part_sentences` (
+	`statement_id` text PRIMARY KEY NOT NULL,
+	`text` text NOT NULL,
+	`based_on_json` text NOT NULL,
+	`state` text NOT NULL,
+	`model` text NOT NULL,
+	`prompt_version` text NOT NULL,
+	`created_at` text NOT NULL,
+	FOREIGN KEY (`statement_id`) REFERENCES `statements`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "part_sentences_state" CHECK("part_sentences"."state" IN ('ai_checked', 'out_of_date', 'withdrawn'))
+);
+
 CREATE TABLE `positions` (
 	`id` text PRIMARY KEY NOT NULL,
 	`statement_id` text NOT NULL,

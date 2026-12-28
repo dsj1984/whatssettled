@@ -346,6 +346,33 @@ describe('QuestionWriter', () => {
     expect(state.batches.map((batch) => batch.round)).toEqual(['mathoverflow', 'mathoverflow']);
   });
 
+  it('reads what Left to Solve asks, and leaves out what is about health or genes', async () => {
+    const data = sampleData(2);
+    for (const row of data.statement_versions) {
+      const id = `left-to-solve-science:${row.statement_id}@1`;
+      const url = `https://lefttosolve.com/biology/p/${row.statement_id}`;
+      Object.assign(row, { kind: 'natural', body: null, source_record_version_id: id });
+      row.context_json = { url };
+      const first = row.statement_id.startsWith('S1');
+      data.source_record_versions.push({
+        id,
+        source_record_id: id.split('@')[0],
+        fields_json: { subjects: [first ? 'Combinatorics' : 'Genome Assembly'] },
+      } as never);
+    }
+    const read: string[] = [];
+    const readPosed = async (url: string) => {
+      read.push(url);
+      return 'Prove a better bound.';
+    };
+    const { state, model, writer } = setup({ data, more: { reader: fakeReader({ readPosed }) } });
+    await finish(writer);
+    expect(model.batches.flat()[0]?.user).toContain('<asked>\nProve a better bound.');
+    expect(read.length).toBeGreaterThan(0);
+    expect(read.every((url) => url.includes('/S1'))).toBe(true);
+    expect(state.batches.map((batch) => batch.round)).toEqual(['left-to-solve', 'left-to-solve']);
+  });
+
   it('stops when the round is spent, and goes on with other problems', async () => {
     const at = NOW.toISOString();
     const spent = {

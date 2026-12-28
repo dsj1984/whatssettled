@@ -16,6 +16,7 @@ export * from './listed-headline.ts';
 export * from './medical.ts';
 export * from './minor.ts';
 export * from './names.ts';
+export * from './namesake.ts';
 export * from './ndjson.ts';
 export * from './parts-by-title.ts';
 export * from './positions.ts';

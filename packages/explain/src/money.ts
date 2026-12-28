@@ -43,7 +43,13 @@ export const READING_CAP_USD = 15;
 export const RECENT_CAP_USD = 20;
 
 /** What one text or reading has cost on average, checks and second tries included. */
-export const TYPICAL_USD = { explanation: 0.1, question: 0.025, outcome: 0.036, paper: 0.015 };
+export const TYPICAL_USD = {
+  explanation: 0.1,
+  question: 0.025,
+  outcome: 0.036,
+  paper: 0.015,
+  parts: 0.06,
+};
 
 /**
  * A sum the owner approved once for one group of problems, outside the monthly limit on writing.
@@ -65,6 +71,8 @@ const ROUNDS_USD = {
   'held-back': 45,
   'news-trial': 5,
   'news-round': 45,
+  'left-to-solve': 17,
+  parts: 43,
 } as const;
 
 /**

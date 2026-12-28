@@ -5,7 +5,15 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { readOtherCharges, readWritingCharges } from './books.ts';
 import { orWarn } from './limits.ts';
 
-const WRITING = ['answers', 'checkable', 'explanations', 'news', 'outcomes', 'questions'] as const;
+const WRITING = [
+  'answers',
+  'checkable',
+  'explanations',
+  'news',
+  'outcomes',
+  'parts',
+  'questions',
+] as const;
 
 let root: string;
 beforeEach(async () => {
@@ -22,9 +30,9 @@ afterEach(() => rm(root, { recursive: true, force: true }));
 it('counts what every job that writes has spent, except its own', async () => {
   const total = (charges: readonly { reserved_usd: number }[]) =>
     charges.reduce((sum, each) => sum + each.reserved_usd, 0);
-  expect(total(await readWritingCharges(root))).toBe(21);
+  expect(total(await readWritingCharges(root))).toBe(28);
   for (const [i, name] of WRITING.entries()) {
-    expect(total((await readOtherCharges(root, name))())).toBe(21 - (i + 1));
+    expect(total((await readOtherCharges(root, name))())).toBe(28 - (i + 1));
   }
 });
 

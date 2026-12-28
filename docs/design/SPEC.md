@@ -943,6 +943,15 @@ CREATE TABLE outcomes (                           -- the answer to a settled que
   prompt_version  TEXT NOT NULL,
   created_at      TEXT NOT NULL
 );
+CREATE TABLE part_sentences (                     -- what a part with a name from code claims, see 4.6
+  statement_id    TEXT PRIMARY KEY REFERENCES statements(id),
+  text            TEXT NOT NULL,
+  based_on_json   TEXT NOT NULL,                  -- statement version IDs used
+  state           TEXT NOT NULL CHECK (state IN ('ai_checked','out_of_date','withdrawn')),
+  model           TEXT NOT NULL,
+  prompt_version  TEXT NOT NULL,
+  created_at      TEXT NOT NULL
+);
 CREATE TABLE news (                               -- the last news on a well-known question, see 6.5
   problem_id      TEXT PRIMARY KEY REFERENCES problems(id),
   dated           TEXT NOT NULL,
@@ -1340,6 +1349,8 @@ So 200 problems cost about **$30**, once. Redoing 10 a month costs about $1.50. 
 **Problems a computer could settle.** The list "Good for AI" also needs open problems of mathematics that nobody wrote in Lean. A model finds them, with $25 of its own, once. A cheap reader turns away the plain cases. The rest are read twice by a better model, separately, and both must name either a finite calculation that gives the full answer, or one finite object that would settle the problem and that a program could check completely. One in 25 of those turned away is read all the same, to measure what the cheap reader misses. The result is one row per problem in `computer_checks`. No page shows its text. It goes out of date with the statement. Lists of test cases (`miplib`, `minlplib`, `salesman-tours`, `scheduling-benchmarks`) are on the list by rule, without a model.
 
 **The answer to a settled question.** An explanation never says how a question came out. On a page whose main statements all count as settled, a separate text under the status does, in 80 words at most. A model writes it from the same texts as the explanation and quotes the passages it rests on. Code looks for each quote in the text, word for word. A second request then checks the answer against the text around the quotes. The third failure drops it, and so does a pack that does not give the answer. It is one row per problem in `outcomes`. The page shows it only while the statements still count as settled, and only beside the version of the explanation whose question it answers. The first thousand cost $36, and new ones share the $20 a week of new problems. Medicine gets none.
+
+**A sentence for a part.** Parts of a problem in Lean have names from code. Where no explanation describes a part, a model writes one sentence that says what it claims, for up to eight parts of a problem at a time, from their statements and the file around them. A second request checks each one against its statement. A part that fails is written again alone, and the third failure drops it. The page shows the sentence instead of the name. It is one row per statement in `part_sentences`, paid for once with $43.
 
 **When text becomes out of date.** If a statement version in `based_on_json` changes its hash, the text is marked `out_of_date`, labeled, and redrafted in the next batch.
 

@@ -17,9 +17,11 @@ import { RECENT_CAP_USD, WRITING_CAP_USD, worstCost } from './money.ts';
 import { NEWS_USAGE, newsCommand } from './news/cli.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
 import { buildPack } from './pack.ts';
+import { PARTS_USAGE, partsCommand } from './parts/cli.ts';
 import { draftRequest, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
+import { createPosedReader } from './questions/posed.ts';
 import { pickRecent, recentProblems } from './recent.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
@@ -40,6 +42,7 @@ ${QUESTIONS_USAGE}
 ${CHECKABLE_USAGE}
 ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
+${PARTS_USAGE}
 ${NEWS_USAGE}
 
 --data defaults to ./data. "run" needs one of the two API keys and spends money, up to
@@ -55,6 +58,8 @@ const FILE_INTERVAL_MS = 300;
 /** DataCite allows 500 requests in five minutes. */
 const PAPER_INTERVAL_MS = 700;
 const ARTICLE_INTERVAL_MS = 1_000;
+/** Left to Solve asks programs for one request every few seconds. */
+const POSED_INTERVAL_MS = 3_000;
 /** OpenAlex allows one search by meaning a second. */
 const SEARCH_INTERVAL_MS = 1_500;
 
@@ -150,6 +155,17 @@ async function main(): Promise<void> {
     });
     return;
   }
+  if (command === 'parts') {
+    await partsCommand(subject, third, {
+      store,
+      root: values.data,
+      reader: createReferenceReader(createHttpClient({ minIntervalMs: FILE_INTERVAL_MS })),
+      limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
+      otherCharges: await readOtherCharges(values.data, 'parts'),
+      keepGoing,
+    });
+    return;
+  }
   if (command === 'questions' || command === 'checkable') {
     const common = {
       store,
@@ -162,6 +178,7 @@ async function main(): Promise<void> {
           createHttpClient({ minIntervalMs: ARTICLE_INTERVAL_MS }),
           mathOverflowIds(await store.read('source_records')),
         ),
+        ...createPosedReader(createHttpClient({ minIntervalMs: POSED_INTERVAL_MS })),
       },
       limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
       keepGoing,

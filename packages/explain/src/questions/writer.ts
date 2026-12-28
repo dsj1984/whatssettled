@@ -9,6 +9,7 @@ import { type ReferenceReader, ReferenceUnavailable } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
 import { type AskedReader, askedByProblem, describeAsked } from './asked.ts';
 import { describeNamed, type NamedProblem, namedByProblem } from './named.ts';
+import { describePosed, type PosedReader, posedByProblem } from './posed.ts';
 import {
   checkRequest,
   QUESTION_CHECK_PROMPT,
@@ -39,7 +40,8 @@ export const CHECKER: ModelSettings = {
 /** What the writer and the checker read about a problem. */
 export type QuestionReader = Pick<ReferenceReader, 'read' | 'readSourceFile'> &
   ArticleReader &
-  AskedReader;
+  AskedReader &
+  PosedReader;
 
 export interface QuestionWork {
   readonly data: Dataset;
@@ -70,6 +72,8 @@ export class QuestionWriter {
   readonly #named: ReadonlyMap<string, NamedProblem>;
   /** Those that MathOverflow asks, whose text stays there. */
   readonly #asked: ReadonlyMap<string, StatementVersion>;
+  /** Those that Left to Solve poses, whose text stays there too. */
+  readonly #posed: ReadonlyMap<string, StatementVersion>;
   readonly #batches: Batches;
   readonly #listed: ReadonlyMap<string, Round | null>;
   readonly #names: (problemId: string) => { aliases: string[]; fields: string[] };
@@ -82,6 +86,7 @@ export class QuestionWriter {
     this.#wordings = wordingsByProblem(work.data, this.#versions);
     this.#named = namedByProblem(work.data, this.#versions);
     this.#asked = askedByProblem(work.data, this.#versions);
+    this.#posed = posedByProblem(work.data, this.#versions);
     this.#listed = listedProblems(work.data);
     this.#batches = new Batches({ ...work, batches: work.state.batches });
     this.#names = namesOf(work.data);
@@ -121,6 +126,7 @@ export class QuestionWriter {
     const basis = new Map<string, readonly string[]>();
     for (const [id, { version }] of this.#named) basis.set(id, [version.id]);
     for (const [id, version] of this.#asked) basis.set(id, [version.id]);
+    for (const [id, version] of this.#posed) basis.set(id, [version.id]);
     // Last, so that a wording comes before a name.
     for (const [id, list] of this.#wordings) {
       basis.set(
@@ -158,7 +164,8 @@ export class QuestionWriter {
         row.prompt_version !== QUESTION_PROMPT_VERSION &&
         (this.#wordings.has(row.problem_id) ||
           this.#named.has(row.problem_id) ||
-          this.#asked.has(row.problem_id)) &&
+          this.#asked.has(row.problem_id) ||
+          this.#posed.has(row.problem_id)) &&
         !busy.has(row.problem_id),
     );
     for (const row of old) {
@@ -183,11 +190,13 @@ export class QuestionWriter {
     const wordings = this.#wordings.get(problemId);
     const named = this.#named.get(problemId);
     const asked = this.#asked.get(problemId);
+    const posed = this.#posed.get(problemId);
     const names = this.#names(problemId);
     const { reader } = this.#work;
     if (problem && wordings) return describeProblem(problem, wordings, names, reader);
     if (problem && named) return describeNamed(problem, named, names, reader);
     if (problem && asked) return describeAsked(problem, asked, names, reader);
+    if (problem && posed) return describePosed(problem, posed, names, reader);
     throw new Error(`${problemId} has no wording to ask about`);
   }
 
@@ -336,6 +345,7 @@ export class QuestionWriter {
     await this.#submitFor('arxiv');
     await this.#submitFor('arxiv-rest');
     await this.#submitFor('mathoverflow');
+    await this.#submitFor('left-to-solve');
   }
 
   /** One batch for the problems that this round pays for, or that the monthly cap covers. */

@@ -520,9 +520,12 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   const labelled = statements.length > 1;
   const explanation = currentExplanation(index, problem.id);
   const outcome = currentOutcome(index, problem.id);
-  const plain = new Map(
-    explanation?.body_json.parts.map((p) => [p.statement_id, p.plain.text] as const),
-  );
+  const sentences = statements.flatMap((s) => index.sentenceByStatement.get(s.id) ?? []);
+  const plain = new Map([
+    ...sentences.map((row) => [row.statement_id, row.text] as const),
+    // Last, so that a sentence of the explanation comes before one that stands alone.
+    ...(explanation?.body_json.parts ?? []).map((p) => [p.statement_id, p.plain.text] as const),
+  ]);
 
   const saysOf = (s: Statement) => (labelled ? plainName(problem, s, main, plain) : null);
   const groupOf = (s: Statement) => statusOfRule(headlineOf(index, s).headline_rule).slug;
@@ -584,9 +587,12 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
 
   const papers = papersOf(index, problem.id);
   const news = newsOf(index, problem.id);
-  const written = [explanation ?? writtenQuestion(index, problem.id), outcome, news].flatMap(
-    (row) => row?.created_at ?? [],
-  );
+  const written = [
+    explanation ?? writtenQuestion(index, problem.id),
+    outcome,
+    news,
+    ...sentences,
+  ].flatMap((row) => row?.created_at ?? []);
   const { listed, answer } = withAnswer(index, problem, outcome !== null);
   if (listed?.says?.source) credits.add(listed.says.source);
   return {

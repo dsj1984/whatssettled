@@ -76,7 +76,8 @@ their own, once: see [Scheduled jobs](../scheduled-jobs.md#sums-approved-once). 
 problems that `NAME_LISTS` in `questions/named.ts` brought, we hold only the name, so the model
 reads their Wikipedia article. Those from arXiv are fixed in `questions/arxiv-papers.json`, and
 the model reads the abstract too. Of a question from MathOverflow we keep only the title, so
-the model reads its text there, and we never store that. A question costs about $0.03, so count
+the model reads its text there, and we never store that. The same goes for the science lists of
+Left to Solve, where `LEFT_OUT` in `questions/posed.ts` keeps out health, genes and the brain. A question costs about $0.03, so count
 a field's problems, and have the cost approved, before you add it.
 
 - **A question is wrong:** `pnpm explain questions withdraw P1000 --data
@@ -117,6 +118,19 @@ $20 a week.
   ../whatssettled-data` takes it off the page for good. Add a row to `corrections`.
 - **It disappeared:** a source no longer lists the problem as settled, or its explanation
   was replaced. The next run writes a new one in the second case.
+
+## Sentences for the parts of a problem
+
+A problem from Formal Conjectures can have many parts, and their names come from code, such as
+"Not is MCycle 101". Where no explanation describes a part, one sentence of its own takes the
+place of that name. The money was approved once, as `parts`. It runs only when somebody starts
+the workflow "Name the parts" in the data repository.
+
+- **How many are left, and what it cost:** `pnpm explain parts plan` and
+  `pnpm explain parts status`, with `--data ../whatssettled-data`.
+- **A sentence is wrong:** `pnpm explain parts withdraw S1000 --data ../whatssettled-data`
+  takes it off the page for good, and the name from code comes back.
+- **The statement changed:** the sentence goes out of date, and the next run writes a new one.
 
 ## Published answers to open questions
 

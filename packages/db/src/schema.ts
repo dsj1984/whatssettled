@@ -30,7 +30,7 @@ function oneOf(name: string, column: AnySQLiteColumn, values: readonly string[])
 
 const { source, run, problem, alias, statement, statementVersion, actor, claim } = core;
 const { claimActor, evidence: evidenceRow, relation, matchDecision } = core;
-const { explanation, question, computerCheck, outcome } = core;
+const { explanation, question, computerCheck, outcome, partSentence } = core;
 
 export const sources = sqliteTable(
   'sources',
@@ -556,6 +556,22 @@ export const outcomes = sqliteTable(
   (t) => [oneOf('outcomes_state', t.state, outcome.shape.state.options)],
 );
 
+export const part_sentences = sqliteTable(
+  'part_sentences',
+  {
+    statement_id: text()
+      .primaryKey()
+      .references(() => statements.id),
+    text: text().notNull(),
+    based_on_json: text({ mode: 'json' }).$type<string[]>().notNull(),
+    state: words(partSentence.shape.state.options).notNull(),
+    model: text().notNull(),
+    prompt_version: text().notNull(),
+    created_at: text().notNull(),
+  },
+  (t) => [oneOf('part_sentences_state', t.state, partSentence.shape.state.options)],
+);
+
 export const news = sqliteTable('news', {
   problem_id: text()
     .primaryKey()
@@ -650,6 +666,7 @@ export const tables = {
   questions,
   computer_checks,
   outcomes,
+  part_sentences,
   news,
   corrections,
   discrepancies,

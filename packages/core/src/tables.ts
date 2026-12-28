@@ -114,6 +114,12 @@ export const TABLES = {
     kind: 'record',
     partition: 'single',
   },
+  part_sentences: {
+    schema: records.partSentence,
+    key: ['statement_id'],
+    kind: 'record',
+    partition: 'single',
+  },
   news: { schema: records.news, key: ['problem_id'], kind: 'record', partition: 'single' },
   corrections: { schema: records.correction, key: ['id'], kind: 'record', partition: 'single' },
   discrepancies: {
