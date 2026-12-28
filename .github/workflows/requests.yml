@@ -1,0 +1,64 @@
+# Counts the requests that Workers answered today. Cloudflare's free plan stops at 100,000 a day,
+# so this opens an issue at 80,000, which GitHub emails to the owner. It closes after midnight UTC,
+# when the count starts again.
+name: Worker requests
+
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: requests
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  count:
+    name: Count
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      MANY: Worker requests are near the daily limit
+      BLIND: Worker requests cannot be counted
+      RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      # A failure becomes an issue below. A failed run every 15 minutes would be an email each time.
+      - name: Count
+        id: count
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/ci/worker-requests.ts
+      - name: Say that nothing was counted
+        if: steps.count.outcome == 'failure'
+        run: >-
+          scripts/ci/alert.sh raise "$BLIND"
+          "[What Cloudflare answered]($RUN). The token needs the permission Account Analytics: Read, see docs/environments.md. This issue closes itself when the count works."
+      - name: Clear that
+        if: steps.count.outcome == 'success'
+        run: scripts/ci/alert.sh clear "$BLIND"
+      - name: Raise an alert
+        if: steps.count.outputs.over == 'true'
+        env:
+          TODAY: ${{ steps.count.outputs.today }}
+        run: >-
+          scripts/ci/alert.sh raise "$MANY"
+          "$TODAY requests so far today, and the free plan stops at 100,000. Then the API, /browse and most problem pages fail until midnight UTC. The plan for 5 dollars a month lifts the limit at once. [The last days]($RUN). This issue closes itself when the count starts again."
+      - name: Clear the alert
+        if: steps.count.outputs.over == 'false'
+        run: scripts/ci/alert.sh clear "$MANY"
