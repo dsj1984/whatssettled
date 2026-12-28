@@ -28,3 +28,10 @@ paths = ['''^packages/pipeline/src/resolve/fixtures/golden-computing/records/'''
 description = "The World Register of Marine Species in GBIF"
 regexTarget = "secret"
 regexes = ['''^2d59e5db-57ad-41ff-97d6-11f5fb264527$''']
+
+# The audience tag of the Access application for /admin. Cloudflare shows it to everybody, in the
+# address of its sign-in page.
+[[allowlists]]
+description = "Public Access audience tag"
+regexTarget = "secret"
+regexes = ['''^a23816beaaa61700bbfff3572cddf5e992b10dbd9c5c8263511b2f8fde420375$''']
