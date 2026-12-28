@@ -1,9 +1,10 @@
 ---
-import type { Citation, ExplanationBody } from '@whatssettled/core';
+import type { Citation, ExplanationBody, StatementLean } from '@whatssettled/core';
 import type { FormalText } from '../lib/problem-page.ts';
 import { wordsToHtml } from '../lib/text.ts';
 import FormalStatement from './FormalStatement.astro';
 import Inline from './Inline.astro';
+import LeanFile from './LeanFile.astro';
 import Section from './Section.astro';
 
 interface Props {
@@ -12,10 +13,12 @@ interface Props {
   /** The statement in our own words, where no source's may be shown. */
   ours?: ExplanationBody['exact_statement'];
   citations?: readonly Citation[];
+  /** The same as code, where the source states it in words only. */
+  lean: StatementLean | null;
   /** Shows the code at once when nothing on the page says it in words. */
   open: boolean;
 }
-const { formal, open, ours, citations = [] } = Astro.props;
+const { formal, lean, open, ours, citations = [] } = Astro.props;
 const cited = new Set(ours?.flatMap(({ cites }) => cites));
 const origin = citations.find(({ id }) => cited.has(id));
 ---
@@ -24,7 +27,7 @@ const origin = citations.find(({ id }) => cited.has(id));
   {ours && origin && (
     <p class="small dim">In our own words. <a href={origin.url}>{origin.title}</a> has the original.</p>
   )}
-  {!formal && !ours && <p>We hold no exact statement for this part yet.</p>}
+  {!formal && !ours && !lean && <p>We hold no exact statement for this part yet.</p>}
   {formal?.inWords && (
     <>
       <Fragment set:html={wordsToHtml(formal.inWords)} />
@@ -43,4 +46,10 @@ const origin = citations.find(({ id }) => cited.has(id));
       <div><FormalStatement formal={formal} lead /></div>
     </details>
   ))}
+  {!formal && lean && (
+    <details>
+      <summary>For a computer, in Lean</summary>
+      <div><LeanFile lean={lean} /></div>
+    </details>
+  )}
 </Section>

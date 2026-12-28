@@ -1,0 +1,10 @@
+---
+import type { StatementLean } from '@whatssettled/core';
+
+interface Props {
+  lean: StatementLean;
+}
+const { lean } = Astro.props;
+---
+<pre tabindex="0" role="region" aria-label="The question in Lean"><code>{lean.text}</code></pre>
+<p class="small dim"><a href={lean.url}>Source file</a>, {lean.license_spdx}.</p>

@@ -240,9 +240,12 @@ class ProblemBuilder {
     );
     const same = versions[known];
     if (same) {
-      const { in_words: _, ...context_json } = same.context_json;
-      const { in_words } = input.context_json;
-      if (in_words !== undefined) context_json.in_words = in_words;
+      const context_json = { ...same.context_json };
+      for (const beside of ['in_words', 'in_lean']) {
+        const text = input.context_json[beside];
+        if (text === undefined) delete context_json[beside];
+        else context_json[beside] = text;
+      }
       this.#versionsOf.set(statementId, versions.with(known, { ...same, context_json }));
       return;
     }

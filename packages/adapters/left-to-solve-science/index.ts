@@ -1,6 +1,13 @@
-import { defineAdapter, readStatus } from '@whatssettled/adapter-kit';
+import path from 'node:path';
+import {
+  defineAdapter,
+  type FetchContext,
+  fetchGit,
+  type RawItem,
+  readStatus,
+} from '@whatssettled/adapter-kit';
 import { z } from 'zod';
-import { manifest } from './manifest.ts';
+import { LISTS, manifest } from './manifest.ts';
 
 /** At most this many references are linked from a page. */
 const MOST_REFERENCES = 3;
@@ -41,6 +48,8 @@ const listSchema = z.object({
 const fieldsSchema = z.object({
   authors: z.array(z.string()),
   check: z.string(),
+  /** Entries stored before 2026-12-29 have none until the next run reads them again. */
+  lean: z.string().nullable().default(null),
   references: z.array(z.string()),
   results: z.object({ count: z.number(), latest: z.string().nullable() }),
   status: z.string(),
@@ -197,9 +206,34 @@ function referencesOf(urls: readonly string[]): { name: string; value: string; u
     .map(([value, url]) => ({ name: 'Reference', value, url }));
 }
 
+const REPOSITORY = 'https://github.com/lefttosolve2/open-math-agents';
+const FOLDER = 'statements/';
+
+/** The lists, each with the statements in Lean by problem. The repository has 59,000 others. */
+async function* fetchLists({ http }: FetchContext): AsyncIterable<RawItem> {
+  const lists: Omit<RawItem, 'context'>[] = [];
+  for (const url of LISTS) {
+    lists.push({ name: path.basename(url), url, body: (await http.get(url)).body });
+  }
+  const wanted = lists
+    .flatMap(({ body }) => listSchema.parse(JSON.parse(body)).problems)
+    .filter(({ id }) => !ONE_MACHINE.test(id))
+    .map(({ id }) => `/${FOLDER}${id}.lean`);
+  const context: Record<string, string> = {};
+  for await (const { name, body } of fetchGit({ url: REPOSITORY, include: wanted, context: [] })) {
+    context[name.slice(FOLDER.length, -'.lean'.length)] = body.trim();
+  }
+  // Without this, a change of the folder would take every statement off its page.
+  if (Object.keys(context).length === 0) throw new Error(`${REPOSITORY} has no statements`);
+  for (const list of lists) yield { ...list, context };
+}
+
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
+
+  probe: async () => null,
+  fetch: fetchLists,
 
   parse(item) {
     return listSchema.parse(JSON.parse(item.body)).problems.map((entry) => ({
@@ -209,6 +243,7 @@ export const adapter = defineAdapter({
       fields: {
         authors: entry.authors,
         check: entry.verify,
+        lean: item.context[entry.id] ?? null,
         references: entry.references,
         results: {
           count: entry.results.length,
@@ -266,6 +301,13 @@ export const adapter = defineAdapter({
               ...(results ? [{ name: 'Results checked there', value: results }] : []),
               ...referencesOf(fields.references),
             ],
+            ...(fields.lean && {
+              in_lean: {
+                text: fields.lean,
+                url: `${REPOSITORY}/blob/main/${FOLDER}${id}.lean`,
+                license_spdx: 'Apache-2.0',
+              },
+            }),
           },
           license_spdx: null,
         },

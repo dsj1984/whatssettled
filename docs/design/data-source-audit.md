@@ -71,6 +71,8 @@ Three findings shape the design:
 
 Computer science and chemistry were compared with our pages by title, name and wording, and the likely pairs were read side by side. 39 ask what a page here asks and join it. Their `known` texts are not stored, because nothing licenses them.
 
+**What we may show of these lists.** The NOTICE of the repository puts every Lean file in `statements/`, `proofs/` and `reductions/` under Apache-2.0, so a page shows the file of its problem. On 2026-12-28 there was one for 434 of 506 in computer science, 104 of 139 in chemistry, 24 of 77 in physics and none in biology. The descriptions belong to their authors and are not copied. Pages state those questions in our own words instead.
+
 Only a Lean proof that a maintainer signed off settles a problem of physics or biology there. Computed bounds never do ([rules](https://lefttosolve.com/physics/verify)).
 
 **Use:** full list sweep once a day (315 requests at one every three seconds, about 16 minutes). Fetch detail only for rows that changed and belong to a problem we publish. Store identifiers, titles, statuses and hashes. Do not republish descriptions.
@@ -95,6 +97,8 @@ Only a Lean proof that a maintainer signed off settles a problem of physics or b
 **Data quality.** A solved mark lags the claim. Weak BSD, abc and Beal were still `research open` at the check despite public Lean proofs. That is caution as much as lag, because [`PROOFS.md`](https://github.com/google-deepmind/formal-conjectures/blob/main/PROOFS.md) normally asks for a Palomar entry first.
 
 **Use:** the anchor for formal statements. Every research declaration becomes a statement with its source text, commit and hash.
+
+**The words above each statement** (its docstring) are CC BY 4.0, and pages quote them since 2026-12-28. Left out are the folders `Wikipedia`, `Mathoverflow`, `OEIS`, `Arxiv` and `Kourovka`, and any file that links to one of those sites, because such text can be copied from them under another license or none.
 
 ## Palomar Registry
 

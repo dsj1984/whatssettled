@@ -1,5 +1,9 @@
 import { defineManifest } from '@whatssettled/adapter-kit';
 
+export const LISTS = ['physics', 'biology', 'cs', 'chemistry'].map(
+  (list) => `https://lefttosolve.com/api/${list}`,
+);
+
 export const manifest = defineManifest({
   id: 'left-to-solve-science',
   name: 'Left to Solve (sciences)',
@@ -13,14 +17,10 @@ export const manifest = defineManifest({
   staleAfterHours: 48,
   upstream: null,
   tiers: ['formal'],
-  file: {
-    urls: ['physics', 'biology', 'cs', 'chemistry'].map(
-      (list) => `https://lefttosolve.com/api/${list}`,
-    ),
-  },
+  file: { urls: LISTS },
   license: {
     spdx: null,
-    note: 'Descriptions belong to their authors and are not stored. Facts and links only',
+    note: 'Descriptions belong to their authors and are not stored. Statements in Lean are Apache-2.0, by the NOTICE of the repository. Otherwise facts and links only',
     checkedAt: '2026-12-28',
   },
   access: {
@@ -29,5 +29,15 @@ export const manifest = defineManifest({
     checkedAt: '2026-12-28',
   },
   attribution: 'Left to Solve',
-  stores: ['title', 'authors', 'check', 'references', 'results', 'status', 'subjects', 'year'],
+  stores: [
+    'title',
+    'authors',
+    'check',
+    'lean',
+    'references',
+    'results',
+    'status',
+    'subjects',
+    'year',
+  ],
 });

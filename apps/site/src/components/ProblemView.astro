@@ -44,7 +44,8 @@ const LONG_TITLE = 60;
 /** The main part as its source states it. A page that explains nothing also says if we have none. */
 const exact = page.statements[0]?.formal[0] ?? null;
 const ours = page.explanation?.body.exact_statement;
-const hasStatement = ours !== undefined || (isProof && (exact !== null || !page.explanation));
+const hasStatement =
+  ours !== undefined || page.lean !== null || (isProof && (exact !== null || !page.explanation));
 const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
 const summary = page.question
@@ -226,6 +227,7 @@ const ENOUGH_TO_JUMP = 4;
     {hasStatement && (
       <ExactStatement
         formal={exact}
+        lean={page.lean}
         open={!page.explanation}
         ours={ours}
         citations={page.explanation?.citations}
