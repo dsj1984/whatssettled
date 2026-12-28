@@ -3,12 +3,14 @@ import { SITE_ORIGIN } from '@whatssettled/core';
 import Shell from '../layouts/Shell.astro';
 import { areaOf } from '../lib/areas.ts';
 import { bibtex, embedCode } from '../lib/cite.ts';
+import { COLLECTION_TEXTS } from '../lib/collection-text.ts';
 import { reportUrl } from '../lib/links.ts';
 import { checksOf } from '../lib/page-dates.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate, formatDateTime, inlineToText } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import Answer from './Answer.astro';
+import Collection from './Collection.astro';
 import ContactEmail from './ContactEmail.astro';
 import DateLine from './DateLine.astro';
 import DifferNotes from './DifferNotes.astro';
@@ -46,6 +48,7 @@ const exact = page.statements[0]?.formal[0] ?? null;
 const ours = page.explanation?.body.exact_statement;
 const hasStatement =
   ours !== undefined || page.lean !== null || (isProof && (exact !== null || !page.explanation));
+const shared = page.collection && COLLECTION_TEXTS[page.collection];
 const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
 const summary = page.question
@@ -93,7 +96,7 @@ const jumps = [
   { id: 'checks', text: 'Checks', on: isProof && page.glance },
   { id: 'differ', text: 'Disagreements', on: page.differ.length > 0 },
   { id: 'outcome', text: 'The answer', on: page.outcome },
-  { id: 'explained', text: 'In plain words', on: page.explanation },
+  { id: 'explained', text: 'In plain words', on: page.explanation || shared },
   { id: 'statement', text: 'Exact statement', on: hasStatement },
   { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
   { id: 'expert', text: 'Every detail', on: isProof },
@@ -224,6 +227,7 @@ const ENOUGH_TO_JUMP = 4;
     {!page.contested && <DifferNotes notes={page.differ} />}
 
     {page.explanation && <Explanation {...page.explanation} />}
+    {shared && <Collection text={shared} />}
     {hasStatement && (
       <ExactStatement
         formal={exact}

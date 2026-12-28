@@ -1,0 +1,21 @@
+---
+import type { CollectionText } from '../lib/collection-text.ts';
+import Section from './Section.astro';
+
+interface Props {
+  text: CollectionText;
+}
+const { text } = Astro.props;
+---
+<Section title="In plain words" id="explained">
+  <div class="story">
+    <div>
+      <h3>How anyone finds out</h3>
+      <p>{text.how}</p>
+    </div>
+    <div>
+      <h3>Why it matters</h3>
+      <p>{text.why}</p>
+    </div>
+  </div>
+</Section>
