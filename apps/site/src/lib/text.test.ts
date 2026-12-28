@@ -100,7 +100,9 @@ describe('wordsToHtml', () => {
   });
 
   it('lets no HTML through', () => {
-    expect(wordsToHtml('<script> **<b>** `<i>`')).not.toMatch(/<(?:script|i)>/);
+    const html = wordsToHtml('<script> **<b>** `<i>`');
+    expect(html).not.toContain('<script');
+    expect(html).not.toContain('<i>');
   });
 });
 

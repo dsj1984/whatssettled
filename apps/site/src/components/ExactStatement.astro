@@ -1,19 +1,30 @@
 ---
+import type { Citation, ExplanationBody } from '@whatssettled/core';
 import type { FormalText } from '../lib/problem-page.ts';
 import { wordsToHtml } from '../lib/text.ts';
 import FormalStatement from './FormalStatement.astro';
+import Inline from './Inline.astro';
 import Section from './Section.astro';
 
 interface Props {
   /** Null when we hold no wording. */
   formal: FormalText | null;
+  /** The statement in our own words, where no source's may be shown. */
+  ours?: ExplanationBody['exact_statement'];
+  citations?: readonly Citation[];
   /** Shows the code at once when nothing on the page says it in words. */
   open: boolean;
 }
-const { formal, open } = Astro.props;
+const { formal, open, ours, citations = [] } = Astro.props;
+const cited = new Set(ours?.flatMap(({ cites }) => cites));
+const origin = citations.find(({ id }) => cited.has(id));
 ---
 <Section title="The exact statement" id="statement" prose>
-  {!formal && <p>We hold no exact statement for this part yet.</p>}
+  {ours?.map(({ text }) => <p><Inline text={text} /></p>)}
+  {ours && origin && (
+    <p class="small dim">In our own words. <a href={origin.url}>{origin.title}</a> has the original.</p>
+  )}
+  {!formal && !ours && <p>We hold no exact statement for this part yet.</p>}
   {formal?.inWords && (
     <>
       <Fragment set:html={wordsToHtml(formal.inWords)} />
@@ -24,7 +35,7 @@ const { formal, open } = Astro.props;
       )}
     </>
   )}
-  {formal && (open && !formal.inWords ? (
+  {formal && (open && !formal.inWords && !ours ? (
     <FormalStatement formal={formal} lead />
   ) : (
     <details>

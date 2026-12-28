@@ -132,6 +132,22 @@ export function putInWords(data: Dataset, problemId: string): void {
   }
 }
 
+/** Known by title only, as the problems of the science lists of Left to Solve are. */
+export function pose(data: Dataset, problemId: string): void {
+  putInWords(data, problemId);
+  const ids = new Set(
+    data.statements.filter((row) => row.problem_id === problemId).map((row) => row.id),
+  );
+  for (const version of data.statement_versions) {
+    if (!ids.has(version.statement_id)) continue;
+    const old = version.source_record_version_id;
+    const row = data.source_record_versions.find(({ id }) => id === old);
+    const id = `left-to-solve-science:${version.statement_id}@1`;
+    if (row) row.id = id;
+    Object.assign(version, { body: null, source_record_version_id: id });
+  }
+}
+
 export function goodDraft(problem = 1): Draft {
   const cites = ['wikipedia'];
   return {

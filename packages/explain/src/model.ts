@@ -18,7 +18,7 @@ import {
 import { outcomeCheckSchema, outcomeDraftSchema } from './outcomes/schema.ts';
 import { partCheckSchema, partDraftSchema } from './parts/schema.ts';
 import { questionCheckSchema, questionDraftSchema } from './questions/schema.ts';
-import { checkSchema, draftSchema } from './schema.ts';
+import { checkSchema, draftSchema, posedDraftSchema } from './schema.ts';
 
 /** Which model answers, how hard it thinks, and how long its reply may be. */
 export interface ModelSettings {
@@ -68,6 +68,7 @@ export class BatchRejected extends Error {
 
 const FORMATS = {
   draft: zodOutputFormat(draftSchema),
+  'posed-draft': zodOutputFormat(posedDraftSchema),
   check: zodOutputFormat(checkSchema),
   question: zodOutputFormat(questionDraftSchema),
   'question-check': zodOutputFormat(questionCheckSchema),

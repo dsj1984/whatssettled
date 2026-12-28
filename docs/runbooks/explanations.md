@@ -45,6 +45,10 @@ anything.
   first, then those in `curation/well-known.yaml`, in that order. Outside mathematics,
   only those in `curation/well-known-fields.yaml` get one, each with what to read,
   and those in the long list `curation/well-known-more.yaml`.
+- **From the science lists of Left to Solve:** the daily run only finishes those it has
+  started. Start the workflow "Explain" with `posed` set to how many to begin, or to their ids
+  with commas between. `pnpm explain plan --posed 20` shows which. Those texts also hold the
+  exact question in our own words, because the list's wording may not be copied.
 - **"Spending limit reached":** the rest waits, and the owner is asked. The limits, and the
   sums that some groups of problems had once, are in [Scheduled jobs](../scheduled-jobs.md).
   Outside mathematics, and on the long list, the monthly money pays only for new versions of

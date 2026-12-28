@@ -2,12 +2,14 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { parseArgs } from 'node:util';
 import { createHttpClient } from '@whatssettled/adapter-kit';
+import { type Dataset, medicalProblems } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import { Explainer } from './advance.ts';
 import { ANSWERS_USAGE, answersCommand } from './answers/cli.ts';
 import { createPaperSearch } from './answers/papers.ts';
 import { createArticleReader } from './article.ts';
 import { describeMoney, readOtherCharges } from './books.ts';
+import { createBriefReader } from './brief.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
@@ -18,10 +20,10 @@ import { NEWS_USAGE, newsCommand } from './news/cli.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
 import { buildPack } from './pack.ts';
 import { PARTS_USAGE, partsCommand } from './parts/cli.ts';
-import { draftRequest, PROMPTS } from './prompts.ts';
+import { draftRequest, PROMPT_VERSIONS, PROMPTS } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
-import { createPosedReader } from './questions/posed.ts';
+import { createPosedReader, posedByProblem } from './questions/posed.ts';
 import { pickRecent, recentProblems } from './recent.ts';
 import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
@@ -30,8 +32,8 @@ import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 
 const USAGE = `Usage:
-  pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent]
-  pnpm explain plan [--data dir] [--limit n] [--recent]   what would be written next. Costs nothing
+  pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent] [--posed what]
+  pnpm explain plan [--data dir] [--limit n] [--recent] [--posed what]   what would be written next. Costs nothing
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
   pnpm explain money [--data dir]                  what every job and both keys have spent
@@ -48,7 +50,9 @@ ${NEWS_USAGE}
 --data defaults to ./data. "run" needs one of the two API keys and spends money, up to
 $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
 --recent also starts on notable new problems and newly settled ones, for
-at most $${RECENT_CAP_USD} a week.`;
+at most $${RECENT_CAP_USD} a week.
+--posed also starts on problems from the science lists of Left to Solve: a number of them, or
+their ids with commas between.`;
 
 const POLL_MS = 60_000;
 /** Wikimedia asks unregistered tools to go slowly and one at a time. */
@@ -74,6 +78,7 @@ const { values, positionals } = parseArgs({
     by: { type: 'string' },
     writers: { type: 'string' },
     recent: { type: 'boolean', default: false },
+    posed: { type: 'string' },
     problems: { type: 'string' },
     since: { type: 'string' },
   },
@@ -83,6 +88,22 @@ const [command, subject, third] = positionals;
 function wholeNumber(text: string, name: string): number {
   if (!/^\d+$/.test(text)) throw new Error(`--${name} must be a whole number`);
   return Number(text);
+}
+
+/** The posed problems to start on: as many as `wanted` says, or those it names. */
+function pickPosed(wanted: string, data: Dataset, state: ExplainState, versions: CurrentVersions) {
+  const all = [...posedByProblem(data, versions).keys()];
+  if (!/^\d*$/.test(wanted)) {
+    const names = wanted.split(',').map((name) => name.trim());
+    const unknown = names.filter((name) => !all.includes(name));
+    if (unknown.length > 0) throw new Error(`Not posed problems: ${unknown.join(', ')}`);
+    return names;
+  }
+  const done = new Set(
+    [...data.explanations, ...state.items, ...state.dropped].map((row) => row.problem_id),
+  );
+  const medical = medicalProblems(data);
+  return all.filter((id) => !done.has(id) && !medical.has(id)).slice(0, Number(wanted));
 }
 
 const dollars = (usd: number) => `$${usd.toFixed(3)}`;
@@ -233,7 +254,11 @@ async function main(): Promise<void> {
   const names = [...mathematics, ...fields.map((each) => each.problem), ...longNames];
   const wellKnown = findWellKnown(names, data);
   const more = new Set(findWellKnown(longNames, data).ids);
-  const reader = createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }));
+  const posed = pickPosed(values.posed ?? '0', data, state, versions);
+  const reader = {
+    ...createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS })),
+    ...createBriefReader(createHttpClient({ minIntervalMs: POSED_INTERVAL_MS })),
+  };
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
 
   if (command === 'plan') {
@@ -242,11 +267,12 @@ async function main(): Promise<void> {
       state,
       versions,
       extra,
-      { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
+      PROMPT_VERSIONS,
       limit,
       wellKnown.ids,
       more,
       recent,
+      posed,
     );
     for (const each of chosen) {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
@@ -279,7 +305,14 @@ async function main(): Promise<void> {
     wellKnown: wellKnown.ids,
     more,
     recent,
-    rounds: { formal: 'held-back', words: 'field-texts', more: 'held-back', recent: 'recent' },
+    posed,
+    rounds: {
+      formal: 'held-back',
+      words: 'field-texts',
+      more: 'held-back',
+      recent: 'recent',
+      posed: 'posed-texts',
+    },
     otherCharges: await readOtherCharges(values.data, 'explanations'),
     log: console.log,
     // Explanations first: writing one twice is better than losing one that was paid for.

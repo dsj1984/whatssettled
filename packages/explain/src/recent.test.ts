@@ -96,7 +96,7 @@ it('starts on them only when asked, outside every other limit', () => {
       emptyState(),
       versions,
       new ExtraReading([], data, found),
-      { formal: 'v1', words: 'w1' },
+      { formal: 'v1', words: 'w1', posed: 'p1' },
       1,
       [],
       new Set(),

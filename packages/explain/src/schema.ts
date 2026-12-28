@@ -16,7 +16,14 @@ export const draftSchema = z.strictObject({
   parts: z.array(z.strictObject({ statement_id: z.string(), plain: cited })),
   terms: z.array(z.strictObject({ term: z.string(), meaning: z.string() })),
 });
-export type Draft = z.infer<typeof draftSchema>;
+
+/** For a question whose own wording no license lets us show. */
+export const posedDraftSchema = draftSchema.extend({ exact_statement: z.array(cited) });
+
+export const anyDraftSchema = draftSchema.extend({
+  exact_statement: posedDraftSchema.shape.exact_statement.optional(),
+});
+export type Draft = z.infer<typeof anyDraftSchema>;
 
 export const ISSUE_TYPES = [
   'wrong_statement',

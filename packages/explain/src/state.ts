@@ -3,12 +3,12 @@ import path from 'node:path';
 import { canonicalJson } from '@whatssettled/core';
 import { z } from 'zod';
 import { KEYS, type Key, ROUNDS } from './money.ts';
-import { draftSchema } from './schema.ts';
+import { anyDraftSchema } from './schema.ts';
 
 const usd = z.number().nonnegative();
 const entry = z.strictObject({
   id: z.string(),
-  kind: z.enum(['formal', 'question', 'reference']),
+  kind: z.enum(['formal', 'question', 'brief', 'reference']),
   title: z.string(),
   url: z.string(),
   revision: z.string().nullable(),
@@ -43,7 +43,7 @@ const item = z.strictObject({
   retried: z.boolean(),
   /** Null while it waits to be sent. */
   batch_id: z.string().nullable(),
-  draft: draftSchema.nullable(),
+  draft: anyDraftSchema.nullable(),
   /** What the next attempt must fix. */
   issues: z.array(z.string()),
   pack_sha256: z.string().nullable(),

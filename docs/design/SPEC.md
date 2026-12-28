@@ -1311,6 +1311,7 @@ Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and
 ```ts
 type Explanation = {
   one_line: Cited;            // aim for 20 words, max 25, a question
+  exact_statement?: Cited[];  // 40 to 200 words with formulas, only for posed problems
   what_is_asked: Cited[];     // 80 to 150 words
   why_it_matters: Cited[];    // 60 to 120 words
   real_world: {
@@ -1322,6 +1323,8 @@ type Explanation = {
 };
 type Cited = { text: string; cites: string[] };      // cites are pack entry IDs
 ```
+
+**Exact statement in our own words** (2026-12-28, asked for by the owner). Some lists state a question exactly, and no license lets us copy that. For those the model also writes `exact_statement`: the full question with every definition, condition and formula, for a reader who knows the field. It starts with the science lists of Left to Solve, about 650 problems. The model reads the list's page once, and it is never stored. The check compares each formula and condition with that page. Code turns down a draft that repeats more than 14 words in a row, formulas aside. Reading level and sentence length do not count for this field, because the plain text above it covers the same question. Prompts: `posed-draft.md` and `posed-check.md`, added to those of other fields.
 
 There is **no field for status**. "What is still open" on the page is rendered from headlines, using `parts[].plain` as the wording.
 
@@ -2164,7 +2167,7 @@ One page, two depths. A layperson never has to open anything. An expert never ha
 3. **How far it has been checked:** six marks for the leading claim
 4. **Where sources disagree**, if they do
 5. **In plain words:** what is asked, why it matters, what it changes in the real world, with its label where a source names a use. Without one the last part is "Why people study it". Then **words used here**
-6. **The exact statement** of the main part, in words with formulas as the source writes them (2026-12-28, asked for by the owner), with the Lean code folded below. Without such words the code shows at once if the page has no explanation
+6. **The exact statement** of the main part, in words with formulas as the source writes them (2026-12-28, asked for by the owner), with the Lean code folded below. Without such words the code shows at once if the page has no explanation. Where the source's words may not be shown, the explanation can hold the full statement in our own words, on pages about an entry on a list too
 7. **New papers and posts**, if a feed found any: title, authors or website, what the paper says it does and its own words for it. A note beside them says that they do not count as evidence
 8. **Each part, in detail**, in native `details` elements. Closed, a part shows its status, what it asks and its headline. Open, it has the formal text and versions, all nine dimensions with provenance, claims and evidence with "Not shown", and source positions
 9. **Timeline**, newest first, with older events folded

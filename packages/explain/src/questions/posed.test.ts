@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
+import { statementIn } from '../brief.ts';
 import { ReferenceUnavailable } from '../references.ts';
-import { createPosedReader, statementIn } from './posed.ts';
+import { createPosedReader } from './posed.ts';
 
 const PAGE = `COMPUTER-SCIENCE PROBLEM mix
 STATUS: Open.

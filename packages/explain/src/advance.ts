@@ -1,15 +1,16 @@
 import { type Dataset, type Explanation, explanationBody } from '@whatssettled/core';
 import { Batches, MISSING } from './batches.ts';
+import { copiedFrom } from './brief.ts';
 import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import type { Notice } from './limits.ts';
 import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
 import { type Charge, MODEL, type Round, TYPICAL_USD, worstCost } from './money.ts';
-import { buildPack, type Pack, type Wording } from './pack.ts';
-import { checkRequest, draftRequest, PROMPTS, redraftRequest } from './prompts.ts';
-import { type ReferenceReader, ReferenceUnavailable } from './references.ts';
-import { checkSchema, draftSchema, isBlocking } from './schema.ts';
+import { buildPack, type Pack, type PackReader, type Wording } from './pack.ts';
+import { checkRequest, draftRequest, PROMPT_VERSIONS, PROMPTS, redraftRequest } from './prompts.ts';
+import { ReferenceUnavailable } from './references.ts';
+import { anyDraftSchema, checkSchema, isBlocking } from './schema.ts';
 import { type Group, MAX_EXPLAINED, type RecentWork, selectProblems } from './select.ts';
 import type { ExplainState, Item } from './state.ts';
 import { CurrentVersions } from './versions.ts';
@@ -21,7 +22,7 @@ export interface Work {
   readonly data: Dataset;
   readonly state: ExplainState;
   readonly extra: ExtraReading;
-  readonly reader: ReferenceReader;
+  readonly reader: PackReader;
   readonly model: BatchModel;
   /** Writes explanations and state to disk. Called before and after anything that costs money. */
   readonly save: () => Promise<void>;
@@ -34,6 +35,8 @@ export interface Work {
   readonly more?: ReadonlySet<string>;
   /** What the weekly run explains, also with money of its own. */
   readonly recent?: RecentWork;
+  /** Posed problems to start on now, most wanted first. */
+  readonly posed?: readonly string[];
   /** Approved money to use up before the monthly cap is touched. */
   readonly rounds?: Partial<Readonly<Record<Group, Round>>>;
   readonly capUsd?: number;
@@ -114,14 +117,15 @@ export class Explainer {
   }
 
   #receiveDraft(item: Item, reply: ModelReply): void {
-    const draft = draftSchema.safeParse(reply.json);
+    const draft = anyDraftSchema.safeParse(reply.json);
     if (!draft.success) {
       this.#noAnswer(item, reply.reason ?? 'the draft has the wrong shape');
       return;
     }
     item.draft = draft.data;
     const statementIds = item.based_on.map((id) => id.slice(0, id.indexOf('.')));
-    const problems = lintDraft(draft.data, item.entries, statementIds);
+    const isPosed = this.#wordingOf(item) === 'posed';
+    const problems = lintDraft(draft.data, item.entries, statementIds, isPosed);
     // A draft that breaks a rule is sent back at once: checking it would cost as much as fixing it.
     if (problems.length > 0) this.#sendBack(item, problems);
     else Object.assign(item, { stage: 'check', retried: false, issues: [] });
@@ -153,6 +157,28 @@ export class Explainer {
       const attempt = item.attempt + 1;
       Object.assign(item, { stage: 'draft', attempt, retried: false, issues });
     }
+  }
+
+  /** Nothing may repeat a wording that is not ours to copy. True when that ended the item. */
+  #sendBackCopy(item: Item, pack: Pack): boolean {
+    if (item.stage !== 'check' || !item.draft) return false;
+    const { draft } = item;
+    const source = pack.entries.filter(({ kind }) => kind === 'brief').map(({ text }) => text);
+    const texts = [
+      ...(draft.exact_statement ?? []),
+      ...draft.what_is_asked,
+      ...draft.why_it_matters,
+      ...draft.real_world.text,
+    ];
+    const copied = texts.flatMap(({ text }) => copiedFrom(source.join('\n'), text) ?? []);
+    if (copied.length === 0) return false;
+    this.#sendBack(
+      item,
+      copied.map(
+        (run) => `The draft copies these words from the pack: "${run} ...". Say it your own way.`,
+      ),
+    );
+    return !this.#work.state.items.includes(item);
   }
 
   #drop(item: Item, reasons: string[]): void {
@@ -210,17 +236,27 @@ export class Explainer {
   }
 
   #addNewItems(): void {
-    const { data, state, extra, limit = MAX_EXPLAINED, wellKnown, more, recent } = this.#work;
+    const {
+      data,
+      state,
+      extra,
+      limit = MAX_EXPLAINED,
+      wellKnown,
+      more,
+      recent,
+      posed,
+    } = this.#work;
     const chosen = selectProblems(
       data,
       state,
       this.#versions,
       extra,
-      { formal: PROMPTS.formal.version, words: PROMPTS.words.version },
+      PROMPT_VERSIONS,
       limit,
       wellKnown,
       more,
       recent,
+      posed,
     );
     for (const { problem_id, based_on, wording, reason } of chosen) {
       state.items.push({
@@ -242,7 +278,8 @@ export class Explainer {
   }
 
   #wordingOf(item: Item): Wording {
-    return this.#versions.isFormal(item.based_on) ? 'formal' : 'words';
+    if (this.#versions.isFormal(item.based_on)) return 'formal';
+    return this.#versions.arePosed(item.based_on) ? 'posed' : 'words';
   }
 
   async #packFor(item: Item): Promise<Pack | null> {
@@ -272,13 +309,15 @@ export class Explainer {
       return { id, stage: 'check', system: prompts.check, user: checkRequest(pack, item.draft) };
     }
     const user = item.draft ? redraftRequest(pack, item.draft, item.issues) : draftRequest(pack);
-    return { id, stage: 'draft', system: prompts.draft, user };
+    const stage = pack.wording === 'posed' ? 'posed-draft' : 'draft';
+    return { id, stage, system: prompts.draft, user };
   }
 
   async #submit(): Promise<void> {
     await this.#submitFor('formal');
     await this.#submitFor('words');
     await this.#submitFor('more');
+    await this.#submitFor('posed');
     await this.#submitFor('recent');
   }
 
@@ -292,6 +331,7 @@ export class Explainer {
     const id = item.problem_id;
     if (this.#hasText(id)) return this.#wordingOf(item);
     if (more?.has(id)) return 'more';
+    if (this.#wordingOf(item) === 'posed') return 'posed';
     return recent?.all.has(id) && !wellKnown?.includes(id) ? 'recent' : this.#wordingOf(item);
   }
 
@@ -315,6 +355,7 @@ export class Explainer {
     for (const [place, item] of waiting.entries()) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
+      if (this.#sendBackCopy(item, pack)) continue;
       const request = this.#requestFor(item, pack);
       const cost = worstCost(request.system + request.user);
       // The round pays until it cannot cover one request more, even with nothing running.
@@ -322,8 +363,8 @@ export class Explainer {
         if (!this.#batches.hasRoomFor(cost, round)) round = undefined;
       }
       if (!round && !this.#mayUseMonthlyMoney(item, group)) {
-        // Everything new in these two groups needs the money that is gone.
-        const all = group === 'recent' || group === 'more';
+        // Everything new in these groups needs the money that is gone.
+        const all = group === 'recent' || group === 'more' || group === 'posed';
         this.#batches.hold(all ? waiting.length - place : 1, TYPICAL_USD.explanation);
         if (all) break;
         continue;
@@ -358,6 +399,7 @@ function progressOf(item: Item): number {
 function citesOf(body: Explanation['body_json']): string[] {
   return [
     body.one_line,
+    ...(body.exact_statement ?? []),
     ...body.what_is_asked,
     ...body.why_it_matters,
     ...body.real_world.text,
