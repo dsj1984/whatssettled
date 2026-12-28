@@ -10,7 +10,7 @@ const items = ['physics', 'biology', 'cs', 'chemistry'].map((name) => ({
   name,
   url: `https://lefttosolve.com/api/${name}`,
   body: readFileSync(path.join(import.meta.dirname, 'fixtures', `${name}.json`), 'utf8'),
-  context: {},
+  context: { 'median-comparisons': 'theorem main : True := by\n  sorry' },
 }));
 const [physics] = items;
 if (!physics) throw new Error('No fixtures');
@@ -105,6 +105,17 @@ it('reads the lists that name one subject and give no references', () => {
     'own:mathematical-chemistry',
     'msc:05',
   ]);
+});
+
+it('keeps the statement in Lean beside the entry, and none where there is none', () => {
+  const leanOf = (id: string) =>
+    emitFacts(adapter, recordOf(id)).statements[0]?.context_json.in_lean;
+  expect(leanOf('median-comparisons')).toEqual({
+    text: 'theorem main : True := by\n  sorry',
+    url: 'https://github.com/lefttosolve2/open-math-agents/blob/main/statements/median-comparisons.lean',
+    license_spdx: 'Apache-2.0',
+  });
+  expect(leanOf('bicyclic-graph-maximal-energy')).toBeUndefined();
 });
 
 it.each(['bb6-tape-1e64', 'lucys-moonlight-bb6', 'fractran-23-no47'])(

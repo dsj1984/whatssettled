@@ -6,6 +6,7 @@ import {
   type Explanation,
   type ExplanationBody,
   isQuoted,
+  leanBeside,
   type News,
   NOT_MEDICAL_ADVICE,
   type Outcome,
@@ -13,6 +14,7 @@ import {
   problemPath,
   type Question,
   type Statement,
+  type StatementLean,
   statementPath,
   type Tier,
   wordsBeside,
@@ -174,6 +176,8 @@ export interface ProblemPage {
   /** The last important news about the question. */
   news: NewsLine | null;
   statements: StatementDetail[];
+  /** The main statement as code, where its source states it in words only. */
+  lean: StatementLean | null;
   /** Found by a computer and checked by nobody. */
   papers: PaperLine[];
   timeline: TimelineEvent[];
@@ -283,6 +287,11 @@ function formalTexts(index: SiteIndex, statement: Statement): FormalText[] {
           null,
       };
     });
+}
+
+function leanOf(index: SiteIndex, statements: readonly Statement[]): StatementLean | null {
+  const versions = statements.flatMap(({ id }) => index.versionsByStatement.get(id) ?? []);
+  return versions.map((version) => leanBeside(version.context_json)).find(Boolean) ?? null;
 }
 
 function isWithdrawn(index: SiteIndex, claimId: string): boolean {
@@ -648,6 +657,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
       ? { at: news.dated, text: news.text, source: news.source_title, url: news.source_url }
       : null,
     statements: details,
+    lean: leanOf(index, statements),
     papers: papers.map((found) => paperLine(index, found)),
     timeline: timeline(index, problem, [...claims.values()]),
     related: relatedStatements(index, problem),
