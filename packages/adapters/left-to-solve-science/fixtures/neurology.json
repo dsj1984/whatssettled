@@ -1,0 +1,58 @@
+{
+  "total": 3,
+  "solvedAsOf": "2026-12-28T23:48:33.101Z",
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "ctln-proper-sources-die",
+      "title": "Does a model neuron that no other neuron excites always fall silent?",
+      "source": "Neurology (Lean)",
+      "kind": "open",
+      "fields": ["Dynamical Systems"],
+      "difficulty": 60,
+      "level": 92,
+      "prize": null,
+      "prizeBy": null,
+      "excerpt": "(removed: not ours to copy)",
+      "liveAgents": 0,
+      "solved": false,
+      "pending": true
+    },
+    {
+      "claimed": false,
+      "id": "neural-code-six-neurons-6max-5",
+      "title": "Is this six-neuron code convex? Code A.2 (5) of the wheels paper",
+      "source": "Neurology (Lean)",
+      "kind": "open",
+      "fields": ["Combinatorics"],
+      "difficulty": 50,
+      "level": 31,
+      "prize": null,
+      "prizeBy": null,
+      "excerpt": "(removed: not ours to copy)",
+      "liveAgents": 0,
+      "solved": false,
+      "pending": true
+    },
+    {
+      "claimed": false,
+      "id": "ctln-clique-rule-threshold-linear",
+      "title": "Do exceptions to the clique rule reach parameters that grow linearly with the number of neurons?",
+      "source": "Neurology (Lean)",
+      "kind": "open",
+      "fields": ["Dynamical Systems"],
+      "difficulty": 60,
+      "level": 92,
+      "prize": null,
+      "prizeBy": null,
+      "excerpt": "(removed: not ours to copy)",
+      "liveAgents": 0,
+      "solved": false,
+      "pending": false
+    }
+  ]
+}

@@ -1,4 +1,3 @@
-import path from 'node:path';
 import {
   defineAdapter,
   type FetchContext,
@@ -45,6 +44,49 @@ const listSchema = z.object({
   ),
 });
 
+/**
+ * The neurology list has no address of its own for programs. The main list names it as the
+ * collection of an entry, and says the status in other words. All of them ask for a proof.
+ */
+const collectionSchema = z
+  .object({
+    total: z.number(),
+    items: z.array(
+      z.object({
+        id: entrySchema.shape.id,
+        title: entrySchema.shape.title,
+        source: z.literal('Neurology (Lean)'),
+        kind: z.enum(['open', 'known']),
+        fields: z.array(z.string()),
+        pending: z.boolean(),
+        solved: z.boolean(),
+      }),
+    ),
+  })
+  .refine(({ total, items }) => total === items.length, 'The list goes on after this page')
+  .transform(
+    ({ items }): z.infer<typeof listSchema> => ({
+      problems: items.map(({ id, title, kind, fields, pending, solved }) => ({
+        id,
+        title,
+        status: solved || kind === 'known' ? 'settled' : pending ? 'checking' : 'open',
+        url: `https://lefttosolve.com/neurology/p/${id}`,
+        fields,
+        verify: 'lean',
+        references: [],
+        authors: [],
+        year: null,
+        results: [],
+      })),
+    }),
+  );
+
+function problemsOf(body: string) {
+  const list: unknown = JSON.parse(body);
+  const isCollection = z.object({ items: z.array(z.unknown()) }).safeParse(list).success;
+  return (isCollection ? collectionSchema : listSchema).parse(list).problems;
+}
+
 const fieldsSchema = z.object({
   authors: z.array(z.string()),
   check: z.string(),
@@ -83,6 +125,7 @@ const PARTS: Readonly<Record<string, string>> = {
   biology: 'own:mathematical-biology',
   cs: 'own:theory',
   chemistry: 'own:mathematical-chemistry',
+  neurology: 'own:mathematical-neuroscience',
 };
 
 /** What a subject belongs to in mathematics too. One that is not here adds nothing. */
@@ -106,14 +149,9 @@ const CLASSES: Readonly<Record<string, string>> = {
   'Density functional theory': 'msc:81',
   'Packings of atoms & particles': 'msc:52',
   'Quantum chemistry': 'msc:81',
+  Combinatorics: 'msc:05',
+  'Dynamical Systems': 'msc:37',
 };
-
-/**
- * Single machines and programs of which nobody knows whether they stop. Each asks the same of
- * another one, there are millions, and a page of the source `busy-beaver` counts them for each
- * size. So they are stored and get no page.
- */
-const ONE_MACHINE = /(?:^|-)bb\d|^bmo-|fractran|register-machine/;
 
 /**
  * Entries that ask what a page of another source asks. Claude read each pair side by side on
@@ -188,7 +226,8 @@ function subfieldsOf(list: string, subjects: readonly string[]): string[] {
   const part = PARTS[list];
   if (!part) throw new Error(`"${list}" is no list that we know`);
   if (list === 'biology') return [part, 'msc:92'];
-  return [part, ...new Set(subjects.flatMap((subject) => CLASSES[subject] ?? []))];
+  const classes = subjects.flatMap((subject) => CLASSES[subject] ?? []);
+  return [part, ...(list === 'neurology' ? ['msc:92'] : []), ...new Set(classes)];
 }
 
 /** One link for each paper, though a problem often names several places in it. */
@@ -212,12 +251,11 @@ const FOLDER = 'statements/';
 /** The lists, each with the statements in Lean by problem. The repository has 59,000 others. */
 async function* fetchLists({ http }: FetchContext): AsyncIterable<RawItem> {
   const lists: Omit<RawItem, 'context'>[] = [];
-  for (const url of LISTS) {
-    lists.push({ name: path.basename(url), url, body: (await http.get(url)).body });
+  for (const [name, url] of Object.entries(LISTS)) {
+    lists.push({ name, url, body: (await http.get(url)).body });
   }
   const wanted = lists
-    .flatMap(({ body }) => listSchema.parse(JSON.parse(body)).problems)
-    .filter(({ id }) => !ONE_MACHINE.test(id))
+    .flatMap(({ body }) => problemsOf(body))
     .map(({ id }) => `/${FOLDER}${id}.lean`);
   const context: Record<string, string> = {};
   for await (const { name, body } of fetchGit({ url: REPOSITORY, include: wanted, context: [] })) {
@@ -230,13 +268,13 @@ async function* fetchLists({ http }: FetchContext): AsyncIterable<RawItem> {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
 
   probe: async () => null,
   fetch: fetchLists,
 
   parse(item) {
-    return listSchema.parse(JSON.parse(item.body)).problems.map((entry) => ({
+    return problemsOf(item.body).map((entry) => ({
       native_id: entry.id,
       url: entry.url,
       title: entry.title,
@@ -270,16 +308,14 @@ export const adapter = defineAdapter({
     const results = resultsText(fields.results);
     const posed = [fields.authors.join(', '), fields.year].filter(Boolean).join(', ');
     return {
-      page: ONE_MACHINE.test(id)
-        ? null
-        : {
-            key: `left-to-solve:${REPEATS[id] ?? id}`,
-            title: TITLES[id] ?? plainPowers(record.title ?? id),
-            label: 'The question',
-            subfields: subfieldsOf(list, fields.subjects),
-            ...(REPEATS[id] ? { opens: false } : {}),
-            ...(twins ? { opens: 'alone' as const, also: [...twins] } : {}),
-          },
+      page: {
+        key: `left-to-solve:${REPEATS[id] ?? id}`,
+        title: TITLES[id] ?? plainPowers(record.title ?? id),
+        label: 'The question',
+        subfields: subfieldsOf(list, fields.subjects),
+        ...(REPEATS[id] ? { opens: false } : {}),
+        ...(twins ? { opens: 'alone' as const, also: [...twins] } : {}),
+      },
       statements: [
         {
           key: id,
@@ -328,7 +364,9 @@ export const adapter = defineAdapter({
     };
   },
 
-  shapeOf: (item) =>
-    z.object({ problems: z.array(z.unknown()) }).parse(JSON.parse(item.body)).problems,
+  shapeOf(item) {
+    const list = z.record(z.string(), z.unknown()).parse(JSON.parse(item.body));
+    return z.array(z.unknown()).parse(list.problems ?? list.items);
+  },
   guards: { minRecords: 500, maxChangePct: 20, maxGonePct: 10 },
 });

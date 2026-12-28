@@ -65,9 +65,9 @@ Three findings shape the design:
 | --- | --- | --- |
 | [Physics](https://lefttosolve.com/api/physics) | 77: 69 open, 8 with a proof under review | Yes, by `left-to-solve-science` |
 | [Biology](https://lefttosolve.com/api/biology) | 49, all open, with 122 checked computations | Yes, by `left-to-solve-science` |
-| [Computer science](https://lefttosolve.com/api/cs) | 506: 362 open, 144 with a proof under review | Yes, by `left-to-solve-science`. 78 are single machines or programs that may never halt. They are stored without a page: each asks the same of another machine, and `busy-beaver` counts the undecided ones of each size |
+| [Computer science](https://lefttosolve.com/api/cs) | 506: 362 open, 144 with a proof under review | Yes, by `left-to-solve-science`. 78 are single machines or programs that may never halt. They have pages since 2026-12-29, when the owner asked for all problems of the list |
 | [Chemistry](https://lefttosolve.com/api/chemistry) | 139: 89 open, 50 with a proof under review | Yes, by `left-to-solve-science` |
-| [Neurology](https://lefttosolve.com/neurology) | 63: 2 open | No. It has no data interface yet |
+| [Neurology](https://lefttosolve.com/neurology) | 63: 2 open, 61 with a proof under review | Yes, by `left-to-solve-science`, since 2026-12-29. It has no address of its own for programs, but `/api/problems?source=Neurology%20(Lean)` gives all 63. That holds only problems that ask for a proof, so compare the count with the page if other kinds appear |
 
 Computer science and chemistry were compared with our pages by title, name and wording, and the likely pairs were read side by side. 39 ask what a page here asks and join it. Their `known` texts are not stored, because nothing licenses them.
 
