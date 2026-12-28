@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   abstractToHtml,
+  exactToHtml,
   formatDateTime,
   formatSaid,
   inlineToHtml,
@@ -135,5 +136,14 @@ describe('statementToHtml', () => {
     expect(statementToHtml('\\(a\\) and \\[b\\] and $$c$$').match(/<math/g)).toHaveLength(3);
     expect(statementToHtml('$T &gt; 0$ &lt;b&gt;')).toMatch(/<mo>&gt;<\/mo>.*&lt;b&gt;<\/p>$/s);
     expect(statementToHtml('$\\nosuch{<x>}$')).toBe('<p><code>$\\nosuch{&lt;x&gt;}$</code></p>');
+  });
+});
+
+describe('exactToHtml', () => {
+  it('gives a long formula a line of its own, with the mark that follows it', () => {
+    const long = '2I(C{:}D)\\le I(A{:}B)+I(A{:}CD)+3I(C{:}D|A)+I(C{:}D|B)';
+    const html = exactToHtml(`Is $${long}$? Let $n \\ge 3$.`);
+    expect(html.match(/class="formula"/g)).toHaveLength(1);
+    expect(html).toMatch(/\?<\/mo><\/mrow>.*<\/math><\/span> Let <math/);
   });
 });

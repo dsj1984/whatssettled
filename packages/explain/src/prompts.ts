@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { shortHash } from '@whatssettled/core';
-import type { Pack, Wording } from './pack.ts';
+import { namedParts, type Pack, type Wording } from './pack.ts';
 import type { Draft } from './schema.ts';
 
 function load(name: string): string {
@@ -39,7 +39,12 @@ export const PROMPT_VERSIONS: Readonly<Record<Wording, string>> = {
 
 function packText(pack: Pack): string {
   const names = pack.names.length > 0 ? `\nAlso called: ${pack.names.join('; ')}` : '';
+  const named = namedParts(
+    pack.parts.map(({ statement }) => statement.id),
+    pack.wording,
+  );
   const parts = pack.parts
+    .filter(({ statement }) => named.includes(statement.id))
     .map(({ statement }) => `- ${statement.id} (${statement.role}): ${statement.label}`)
     .join('\n');
   const entries = pack.entries
@@ -48,7 +53,7 @@ function packText(pack: Pack): string {
         `<entry id="${id}" kind="${kind}" title=${JSON.stringify(title)}>\n${text}\n</entry>`,
     )
     .join('\n\n');
-  return `Problem: ${pack.problem.title}${names}\n\nParts to describe:\n${parts}\n\n<pack>\n${entries}\n</pack>`;
+  return `Problem: ${pack.problem.title}${names}\n\nParts to describe:\n${parts || 'None. Leave `parts` empty.'}\n\n<pack>\n${entries}\n</pack>`;
 }
 
 export function draftRequest(pack: Pack): string {

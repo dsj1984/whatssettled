@@ -160,6 +160,37 @@ export function inlineToHtml(text: string): string {
     .join('');
 }
 
+/** Wider than this many signs, a formula does not fit in a line on a phone. */
+const MAX_INLINE_SIGNS = 28;
+
+/** About how many signs a formula draws. */
+function signsIn(source: string): number {
+  return source
+    .replace(
+      /\\(?:text|math[a-z]+|operatorname|left|right|[bB]ig+|[td]?frac|sqrt)(?![A-Za-z])/g,
+      '',
+    )
+    .replace(/\\[A-Za-z]+/g, 'x')
+    .replace(/\\[,;! ]|[{}^_\s]/g, '').length;
+}
+
+/** The same markup for an exact statement, where a long formula gets a line of its own. */
+export function exactToHtml(text: string): string {
+  return text
+    .split(/(\$[^$]+\$[.,;:?]?)/)
+    .map((piece) => {
+      const [, source = '', mark = ''] = /^\$([^$]+)\$(.?)$/.exec(piece) ?? [];
+      if (signsIn(source) <= MAX_INLINE_SIGNS) return inlineToHtml(piece);
+      return formulaLine(texToHtml(`${source}${mark}`, true));
+    })
+    .join('');
+}
+
+/** A formula on a line of its own, which scrolls when it is wider than the screen. */
+function formulaLine(html: string, after = ''): string {
+  return `<span class="formula" role="group" aria-label="Formula" tabindex="0">${html}${after && `<span>${escapeHtml(after)}</span>`}</span>`;
+}
+
 /**
  * A title or a sentence from a paper. Its authors wrote for TeX, so what our own
  * rules would refuse is shown as they typed it.
@@ -249,7 +280,7 @@ function paragraphsOf(text: string, marks: RegExp): string[] {
     try {
       const html = texToHtml(source, !isInline);
       if (isInline) return html;
-      return `<span class="formula" role="group" aria-label="Formula" tabindex="0">${html}${number ? `<span>(${escapeHtml(number)})</span>` : ''}</span>`;
+      return formulaLine(html, number && `(${number})`);
     } catch {
       return `<code>${escapeHtml(piece)}</code>`;
     }

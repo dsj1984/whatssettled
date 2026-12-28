@@ -27,8 +27,8 @@ const BANNED =
 const STATUS =
   /\b(?:(?:still|remains?) (?:an? )?(?:open|unknown|unproved|a mystery)|unproved|unresolved|open (?:problem|question)s?|(?:nobody|no one|no-one) (?:has|knows|yet|can)|yet to be|not yet|to this day|proof (?:is|was|has been) (?:claimed|announced|found)|claim(?:s|ed)? (?:a|to have a) proof)\b/giu;
 
-/** Our own word for the material the model gets. Readers have never seen a pack. */
-const OUR_WORDS = /\bthe pack\b/iu;
+/** Our own words for the material the model gets, which readers have never seen. */
+const OUR_WORDS = /\bthe (?:pack|sources? (?:for|of|behind) this page)\b/iu;
 
 interface Passage {
   readonly where: string;
@@ -103,7 +103,9 @@ function sentenceProblems({ where, text }: Pick<Passage, 'where' | 'text'>): str
   const plain = readable(text);
   return [
     ...(OUR_WORDS.test(plain)
-      ? [`${where} says "the pack", which readers do not know. Name the thing itself.`]
+      ? [
+          `${where} speaks of the pack or the source of this page. Readers do not know them: name the thing itself, or leave it out.`,
+        ]
       : []),
     ...(plain.includes('!') ? [`${where} has an exclamation mark.`] : []),
     ...sentencesOf(plain)
@@ -230,7 +232,9 @@ function exactProblems(
         ...citeProblems(passage, entries),
         ...markupProblems(passage),
         ...statusProblems(passage),
-        ...(OUR_WORDS.test(each.text) ? [`${passage.where} says "the pack".`] : []),
+        ...(OUR_WORDS.test(each.text)
+          ? [`${passage.where} speaks of the pack or the source of this page.`]
+          : []),
       ];
     }),
   ];

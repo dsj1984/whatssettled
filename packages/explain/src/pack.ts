@@ -64,6 +64,14 @@ export interface Pack {
 }
 
 /**
+ * The statements that need a sentence of their own. A page prints them only to tell parts
+ * apart, so a question from a list that has no parts needs none.
+ */
+export function namedParts(ids: readonly string[], wording: Wording): readonly string[] {
+  return wording === 'posed' && ids.length === 1 ? [] : ids;
+}
+
+/**
  * The main statements and parts that have a formal wording, or else those that a source
  * states in words or only names. Variants are left to the page.
  */

@@ -34,3 +34,7 @@ The entry with the question also has background. Use it for `why_it_matters` and
 date them. `real_world` should say what the subject touches in daily life,
 industry or other sciences wherever an entry supports it, and what an answer
 would and would not change there.
+
+Never speak of the source, the list or this page in any field. Where the pack
+names no use, say what the subject is about instead of saying that no use is
+named.
