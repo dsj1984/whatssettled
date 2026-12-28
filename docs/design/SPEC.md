@@ -283,7 +283,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `rewild-lost-species` | Two pages of Re:wild, the species it searches for and those that were found | Once a week | Pages for lost animals, plants and fungi, positions | Root |
 | `uniprot` | The search of UniProt, 41 pages of 500 human proteins | Once a week | Pages for human proteins, seen or not, positions | Root |
 | `arxiv-problems` | The API of DataCite, which holds arXiv's descriptions, 100 papers a request, for the papers that Left to Solve lists | Once a week | Pages for the problems those papers pose | Root |
-| `left-to-solve-science` | Two lists of Left to Solve, `/api/physics` and `/api/biology` | Once a day | Pages for about 125 exact questions from physics and biology, positions | Root |
+| `left-to-solve-science` | Four lists of Left to Solve: `/api/physics`, `/api/biology`, `/api/cs` and `/api/chemistry` | Once a day | Pages for about 650 exact questions from these sciences, positions | Root |
 | `mathoverflow` | The API of Stack Exchange, about 50 requests, for the questions that Left to Solve lists | Once a week | Pages for well-regarded questions | Root |
 | `oeis` | None | Never fetched | Links only | None |
 
@@ -311,7 +311,7 @@ The other fields have no such list that a program can read. The [audit](data-sou
 - **No second page.** An entry gives way when it has the name of a problem we list, names one, or is the source of a Lean statement we list.
 - **They come last** in lists that sort by "Suggested", and among search results that match equally well. `isMinor` in `packages/core/src/source-traits.ts` says for which sources this holds.
 - **They cost nothing.** No model writes about them, and the paper search of 4.12 does not look for their names.
-- **Physics and biology.** Since 2026-12-28 its two short lists of exact questions from these sciences get pages too. A proof or an exact computation settles them, not an experiment, so they stand in parts of their own, Mathematical physics and Mathematical biology, in the tier of proofs. A computed bound narrows a question there and never settles it.
+- **Other sciences.** Since 2026-12-28 its lists of exact questions from physics, biology, chemistry and computer science get pages too. A proof or an exact computation settles them, not an experiment, so they stand in the tier of proofs: in Theory of computing, and in parts of their own, Mathematical physics, Mathematical biology and Mathematical chemistry. Single machines that may never halt get no page, because `busy-beaver` counts them. A computed bound narrows a question there and never settles it.
 
 The `curated` source exists for a few dozen high-value facts that no machine-readable source carries, such as an independent re-check published as a web page. It is capped at **100 records**. A test enforces it, and reaching it means an adapter is missing. It started with 20 records, and the `sutherland` adapter took over 10 of them the same day. Adapters for other fields are planned in 4.11, and the audit lists the [candidates](data-source-audit.md#candidate-sources-for-other-fields).
 

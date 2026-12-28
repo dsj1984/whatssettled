@@ -2,7 +2,7 @@ import { defineManifest } from '@whatssettled/adapter-kit';
 
 export const manifest = defineManifest({
   id: 'left-to-solve-science',
-  name: 'Left to Solve, physics and biology',
+  name: 'Left to Solve (sciences)',
   homeUrl: 'https://lefttosolve.com/physics',
   role: 'registry',
   kind: 'file',
@@ -14,7 +14,9 @@ export const manifest = defineManifest({
   upstream: null,
   tiers: ['formal'],
   file: {
-    urls: ['https://lefttosolve.com/api/physics', 'https://lefttosolve.com/api/biology'],
+    urls: ['physics', 'biology', 'cs', 'chemistry'].map(
+      (list) => `https://lefttosolve.com/api/${list}`,
+    ),
   },
   license: {
     spdx: null,
