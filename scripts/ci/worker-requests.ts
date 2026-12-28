@@ -1,12 +1,13 @@
 import { appendFile } from 'node:fs/promises';
 
 // Counts the requests that Workers answered today, for alert.sh. The plan counts all Workers of
-// the account together, 10 million a month, so this counts the whole account and not only this site. The
-// output is public, so it names no other Worker.
+// the account together, 10 million a month, so this counts the whole account and not only this
+// site. The output is public, so it names no other Worker.
 //
 // Needs CLOUDFLARE_API_TOKEN with "Account Analytics: Read", and CLOUDFLARE_ACCOUNT_ID.
 
-const ALERT_AT = 80_000;
+/** Well above a normal day. The busiest of the first week had 344,965. */
+const ALERT_AT = 500_000;
 const DAYS = 7;
 const OURS = /^whatssettled(-|$)/;
 
