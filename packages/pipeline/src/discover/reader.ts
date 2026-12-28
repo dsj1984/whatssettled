@@ -64,7 +64,10 @@ export class PaperReader {
       batches: options.state.batches,
       capUsd: READING_CAP_USD,
     });
-    this.#wordings = wordingsByProblem(options.data, new CurrentVersions(options.data));
+    // Many famous problems come from a list without sentences, and have only our wording.
+    this.#wordings = wordingsByProblem(options.data, new CurrentVersions(options.data), {
+      withOurs: true,
+    });
   }
 
   /** Limits that hold work back, and keys that failed. */

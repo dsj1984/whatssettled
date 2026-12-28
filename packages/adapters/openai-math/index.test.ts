@@ -73,6 +73,14 @@ describe('openai-math', () => {
     });
   });
 
+  it('gives an abstract without tags and codes, so that a reader can quote it', () => {
+    const abstracts = [...records.keys()].flatMap((id) =>
+      factsOf(id).papers.map((p) => p.abstract),
+    );
+    expect(abstracts.join()).toContain('The constant c > 0 is absolute');
+    expect(abstracts.join()).not.toMatch(/&(?:gt|lt|amp);|<\/?i>/);
+  });
+
   it('never says that the lab checked its own proofs, because the repository does not', () => {
     const dimensions = [...records.keys()].flatMap((id) =>
       factsOf(id).assertions.map((each) => each.dimension),

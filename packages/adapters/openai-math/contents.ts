@@ -1,4 +1,4 @@
-import { readStatus, stripTags } from '@whatssettled/adapter-kit';
+import { decodeEntities, readStatus, stripTags } from '@whatssettled/adapter-kit';
 
 /** One PDF of a result family. */
 export interface Manuscript {
@@ -46,9 +46,9 @@ function dateOfFolder(folder: string): string | null {
   return isoDate(written?.[1], written?.[2], written?.[3]);
 }
 
-/** Titles carry a few HTML tags for italics. */
+/** Titles and abstracts carry a few HTML tags for italics, and signs such as `&gt;`. */
 function plain(text: string): string {
-  return stripTags(text).replace(/\s+/g, ' ').trim();
+  return decodeEntities(stripTags(text)).replace(/\s+/g, ' ').trim();
 }
 
 /** The folder without its date, which stays the same when a new edition comes out. */

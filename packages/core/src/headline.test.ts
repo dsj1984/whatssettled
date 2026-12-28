@@ -162,6 +162,38 @@ describe('each headline rule', () => {
     expect(world.headline[0]).toBe('H13');
   });
 
+  it('H12: a claim that its source calls partial counts before a reading of its older papers', () => {
+    world.claim('C1', { effect: 'partial' });
+    for (const claim of world.data.claims) claim.source_record_id = 'lab:1';
+    const paper = {
+      id: 'lab:p',
+      source_id: 'lab',
+      kind: 'paper' as const,
+      title: 'A paper',
+      authors_json: [],
+      url: 'https://example.org/another-paper',
+      version_date: '2026-12-19',
+      withdrawn: false,
+      found_at: at,
+    };
+    world.data.papers.push(paper);
+    world.data.paper_problems.push({
+      paper_id: paper.id,
+      problem_id: 'P1',
+      match_rule: 'name',
+      says: 'settles',
+      conditional: false,
+      statement_ids_json: ['S1'],
+      quote: 'We prove it',
+      read_by: 'a-model',
+      read_at: at,
+    });
+    expect(world.headline[0]).toBe('H12');
+    // A later paper can go further than the claim did.
+    paper.version_date = '2026-12-20';
+    expect(world.headline[0]).toBe('H15');
+  });
+
   it('H17: open only in the words of whoever asked', () => {
     world.position('a', 'stated_open');
     expect(world.headline).toEqual([
