@@ -69,11 +69,16 @@ export function stateOf(health: Pick<PageHealth, 'type' | 'has' | 'isOutdated'>)
  * Whether a reader finds the question itself, in words or in mathematics. The name of a theorem
  * and code alone do not count. Outside mathematics a title that asks is the published question.
  */
-function isAsked({ title, statements, listed, finding, question }: ProblemPage): boolean {
+function isAsked(page: ProblemPage): boolean {
+  const { title, statements, explanation, listed, finding, question } = page;
+  if (explanation?.body.exact_statement) return true;
   if (statements[0]?.formal.some(({ inWords }) => inWords)) return true;
   if (finding) return Boolean(finding.says?.text ?? question);
   if (!listed) return false;
-  return Boolean(listed.says?.text) || (!listed.isQuestion && title.trim().endsWith('?'));
+  return (
+    Boolean(listed.says?.text || listed.abstract.length) ||
+    (!listed.isQuestion && title.trim().endsWith('?'))
+  );
 }
 
 function partsOf(page: ProblemPage): Part[] {
