@@ -153,6 +153,19 @@ describe('papers that a claimant lists itself', () => {
     expect(headline()).toBe('H15');
   });
 
+  it('can settle a statement that only we have put into words', async () => {
+    const [version] = data.statement_versions;
+    Object.assign(version ?? {}, {
+      kind: 'natural',
+      language: 'en',
+      context_json: { our_words: true },
+    });
+    release({ papers: [paper()] });
+    await look();
+    await read({});
+    expect(data.paper_problems).toMatchObject([{ says: 'settles', statement_ids_json: ['S1'] }]);
+  });
+
   it('drops a paper that turns out to be about something else', async () => {
     release({ papers: [paper()] });
     await look();

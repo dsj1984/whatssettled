@@ -155,7 +155,7 @@ export function answeredProblems(
 }
 
 /** Raise this when a rule or its wording changes. It is stored with every headline. */
-export const HEADLINE_RULE_VERSION = 14;
+export const HEADLINE_RULE_VERSION = 15;
 
 /** Everything the rules look at for one statement. */
 export interface HeadlineInput {
@@ -343,45 +343,67 @@ export interface FoundSettled {
 
 type PapersAndClaims = Pick<
   Dataset,
-  'papers' | 'paper_problems' | 'evidence' | 'claim_statements' | 'statement_versions'
+  'papers' | 'paper_problems' | 'claims' | 'evidence' | 'claim_statements' | 'statement_versions'
 >;
 
 /**
- * For each address that a claim gives as evidence, the statements the claim is about. What
- * is on record about the two says more than an automatic reading, for example that the
- * paper covers only a part.
+ * The statements that a claim on record speaks for, by the address of its evidence and by
+ * its source, with the day of the newest claim. What is on record says more than an
+ * automatic reading, for example that a paper covers only a part.
  */
-function statementsByEvidence(dataset: PapersAndClaims): Map<string, Set<string>> {
+function statementsClaimed(dataset: PapersAndClaims): {
+  byEvidence: Map<string, Set<string>>;
+  bySource: Map<string, string>;
+} {
   const papers = new Set(dataset.papers.map((paper) => paper.url));
   const urls = new Map<string, string[]>();
   for (const { claim_id, url } of dataset.evidence) {
     if (papers.has(url)) urls.set(claim_id, [...(urls.get(claim_id) ?? []), url]);
   }
-  const linked = dataset.claim_statements.filter((row) => urls.has(row.claim_id));
+  const paperSources = new Set(dataset.papers.map((paper) => paper.source_id));
+  const claims = new Map(
+    dataset.claims.flatMap(({ id, source_record_id, claimed_at }) => {
+      const source = source_record_id?.split(':')[0];
+      return source && claimed_at && paperSources.has(source)
+        ? [[id, { source, claimed_at }] as const]
+        : [];
+    }),
+  );
+  const linked = dataset.claim_statements.filter(
+    (row) => urls.has(row.claim_id) || claims.has(row.claim_id),
+  );
   const versions = new Set(linked.map((row) => row.statement_version_id));
   const statementOf = new Map(
     dataset.statement_versions
       .filter((row) => versions.has(row.id))
       .map((row) => [row.id, row.statement_id]),
   );
-  const found = new Map<string, Set<string>>();
+  const byEvidence = new Map<string, Set<string>>();
+  const bySource = new Map<string, string>();
   for (const { claim_id, statement_version_id } of linked) {
     const statement = statementOf.get(statement_version_id);
     if (statement === undefined) continue;
     for (const url of urls.get(claim_id) ?? []) {
-      found.set(url, (found.get(url) ?? new Set()).add(statement));
+      byEvidence.set(url, (byEvidence.get(url) ?? new Set()).add(statement));
+    }
+    const claim = claims.get(claim_id);
+    if (!claim) continue;
+    const key = `${claim.source} ${statement}`;
+    if (compareText(bySource.get(key) ?? '', claim.claimed_at) < 0) {
+      bySource.set(key, claim.claimed_at);
     }
   }
-  return found;
+  return { byEvidence, bySource };
 }
 
 /**
  * Statements that a paper or post on record says are settled, without an unproved
  * assumption. A paper counts before a post, and then the newest. A paper that a claim
- * about the statement rests on is left to the claim.
+ * about the statement rests on is left to the claim. So is one that the same source had
+ * published by the time it made its claim.
  */
 export function settledInPapers(dataset: PapersAndClaims): Map<string, FoundSettled> {
-  const claimed = statementsByEvidence(dataset);
+  const { byEvidence, bySource } = statementsClaimed(dataset);
   const papers = new Map(dataset.papers.map((paper) => [paper.id, paper]));
   const found = new Map<string, FoundSettled>();
   for (const {
@@ -394,7 +416,9 @@ export function settledInPapers(dataset: PapersAndClaims): Map<string, FoundSett
     const paper = papers.get(paper_id);
     if (says !== 'settles' || conditional || !paper || paper.withdrawn || !read_at) continue;
     for (const id of statement_ids_json) {
-      if (claimed.get(paper.url)?.has(id)) continue;
+      if (byEvidence.get(paper.url)?.has(id)) continue;
+      const claimedAt = bySource.get(`${paper.source_id} ${id}`);
+      if (claimedAt && compareText(paper.version_date, claimedAt) <= 0) continue;
       const known = found.get(id);
       const better =
         !known ||

@@ -209,7 +209,7 @@ function emitWithdrawn(record: StoredRecord, withdrawn_on: string): FactsInput {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
 
   parse(item) {
     const { context } = item;

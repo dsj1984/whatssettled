@@ -273,6 +273,8 @@
 
 &emsp;[Circuit lower bounds for Hamiltonian cycle and the permanent](preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf)
 
+We prove that over every field, arithmetic circuits for the directed Hamiltonian cycle polynomial of order $`N`$ require at least $`\exp\!\bigl(c(\log N)^2/(\log\log N)^2\bigr)`$ gates for all sufficiently large $`N`$. The constant <i>c</i> &gt; 0 is absolute, and the threshold depends only on the characteristic. The same lower bound holds for the permanent outside characteristic two. Both bounds hold even when a circuit need only approximate the coefficients of degree $`N`$.
+
 </td>
 </tr></tbody>
 <tbody><tr>

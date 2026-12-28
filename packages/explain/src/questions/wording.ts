@@ -21,10 +21,14 @@ export interface Wording {
   readonly not: MeaningOfNot | null;
 }
 
-/** The main statements of every problem, and their parts, as far as we hold a text for them. */
+/**
+ * The main statements of every problem, and their parts, as far as we hold a text for them.
+ * Those that we worded ourselves are left out unless `withOurs` is set.
+ */
 export function wordingsByProblem(
   data: Pick<Dataset, 'statements' | 'positions'>,
   versions: CurrentVersions,
+  { withOurs = false } = {},
 ): Map<string, Wording[]> {
   const refuted = refutedIn(data);
   const found = new Map<string, Wording[]>();
@@ -35,7 +39,7 @@ export function wordingsByProblem(
     // The title of a paper does not say what was tested, and we do not guess.
     if (!version || version.context_json.basis === 'title') continue;
     // Such a sentence is plain already, and thousands of them would use up the budget.
-    if (isOurWording(version.context_json)) continue;
+    if (!withOurs && isOurWording(version.context_json)) continue;
     const not = meaningOfNot(statement, version, refuted);
     const list = found.get(statement.problem_id);
     if (list) list.push({ statement, version, not });
