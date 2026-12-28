@@ -39,6 +39,7 @@ describe('left-to-solve', () => {
         record.fields.kind === kind &&
         record.fields.solved === solved &&
         record.fields.claimed === claimed &&
+        !record.fields.pending &&
         !isStated(record),
     );
     expect(matching.length).toBeGreaterThan(0);
@@ -70,6 +71,34 @@ describe('left-to-solve', () => {
     const { page, positions } = emitFacts(adapter, { ...record, native_id, fields });
     expect(page).toMatchObject({ key, opens: false });
     expect(positions).toMatchObject([{ value: 'stated_open' }]);
+  });
+
+  it.each([
+    ['open', false, 'claimed', 'Proof accepted · statement being verified'],
+    ['unformalized', false, 'claimed', 'Proof accepted · statement being verified'],
+    // Already settled, so the review of one more proof changes nothing.
+    ['known', false, 'solved_unspecified', 'known'],
+    ['open', true, 'solved_unspecified', 'open, solved'],
+  ])('reads a pending proof of %s, solved %s, as %s', (kind, solved, value, original_word) => {
+    const [record] = records;
+    if (!record) throw new Error('No records');
+    const fields = { ...record.fields, kind, solved, claimed: false, pending: true };
+    const { positions } = emitFacts(adapter, { ...record, fields });
+    expect(positions).toMatchObject([{ value, original_word }]);
+  });
+
+  it('puts a pending proof on the page of a question as a claim', () => {
+    const [record] = records;
+    if (!record) throw new Error('No records');
+    const fields = { ...record.fields, kind: 'open', solved: false, claimed: false, pending: true };
+    const facts = emitFacts(adapter, { ...record, native_id: 'mo-218145', fields });
+    expect(facts.positions).toMatchObject([{ value: 'claimed' }]);
+  });
+
+  it('saves pending only when it is true', () => {
+    const saved = (id: string) => records.find((each) => each.native_id === id)?.fields.pending;
+    expect(saved('wpc-langlands-functoriality')).toBe(true);
+    expect(saved('ComplexityTheory.P_ne_NP')).toBeUndefined();
   });
 
   it('asks for no page for its other entries', () => {

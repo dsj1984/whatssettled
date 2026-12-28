@@ -69,6 +69,11 @@
   answer: same
   on: "2026-12-24"
 
+- record: "left-to-solve-science:refined-bmv-general-lower-bound"
+  statement: S5253
+  answer: same
+  on: "2026-12-28"
+
 - record: "open-quantum:A36"
   statement: S3855
   answer: same
