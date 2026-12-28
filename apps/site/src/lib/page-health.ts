@@ -82,12 +82,13 @@ function isAsked(page: ProblemPage): boolean {
 }
 
 function partsOf(page: ProblemPage): Part[] {
-  const { answer, explanation, finding, listed, outcome, question } = page;
+  const { answer, collection, explanation, finding, listed, outcome, question } = page;
   const has: Record<Part, boolean> = {
     asked: isAsked(page),
     line: question !== null,
     explained: explanation !== null,
-    implications: (explanation?.body.real_world.text.length ?? 0) > 0,
+    // The entries of a collection share one text, because the same is at stake in each.
+    implications: collection !== null || (explanation?.body.real_world.text.length ?? 0) > 0,
     result: Boolean(finding || outcome || answer || listed?.lines.length),
   };
   return PARTS.flatMap(({ part }) => (has[part] ? [part] : []));

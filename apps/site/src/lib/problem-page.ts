@@ -20,6 +20,8 @@ import {
   wordsBeside,
   wordsOf,
 } from '@whatssettled/core';
+import { SERIES, type SeriesSlug } from '../explore/series.ts';
+import { COLLECTION_TEXTS } from './collection-text.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import {
   buildDifferNote,
@@ -37,6 +39,7 @@ import { type PageDates, pageDates } from './page-dates.ts';
 import { type PaperLine, paperLine, papersOf } from './papers.ts';
 import { plainName } from './part-name.ts';
 import { overviewSentence, resultWord } from './sentences.ts';
+import { seriesOf } from './series.ts';
 import { answerOf, headlineText } from './settled-answer.ts';
 import {
   actorName,
@@ -171,6 +174,8 @@ export interface ProblemPage {
     body: ExplanationBody;
     citations: readonly Citation[];
   } | null;
+  /** The collection whose shared text the page shows, where it has no explanation of its own. */
+  collection: SeriesSlug | null;
   /** What the answer to a settled question is. */
   outcome: { body: Outcome['body_json']; citations: readonly Citation[] } | null;
   /** The last important news about the question. */
@@ -521,6 +526,13 @@ function withAnswer(
   return { listed: { ...listed, facts }, answer };
 }
 
+/** The collection of an entry, if there is a text for it that the page may show. */
+function collectionOf(index: SiteIndex, problem: Problem): SeriesSlug | null {
+  if (index.medical.has(problem.id)) return null;
+  const slug = SERIES[seriesOf(index, problem) - 1]?.slug;
+  return slug && COLLECTION_TEXTS[slug] ? slug : null;
+}
+
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
   const main = mainPart(index, problem);
   const mainFirst = (parts: readonly Statement[]) =>
@@ -652,6 +664,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
           citations: explanation.citations_json,
         }
       : null,
+    collection: explanation ? null : collectionOf(index, problem),
     outcome: outcome ? { body: outcome.body_json, citations: outcome.citations_json } : null,
     news: news
       ? { at: news.dated, text: news.text, source: news.source_title, url: news.source_url }

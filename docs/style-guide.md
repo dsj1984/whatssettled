@@ -179,6 +179,7 @@ These are in `apps/site/src/components/`.
 | `ClaimTable` | The nine dimensions of one claim |
 | `FormalStatement` | Lean code with its source, license and version |
 | `Explanation` | A plain-language explanation, with a note when it is out of date |
+| `Collection` | The text that all entries of a collection share, where a page has no explanation |
 
 View models in `apps/site/src/lib/` decide what a page says. Templates only lay
 it out, so wording is tested without a browser.
@@ -203,6 +204,10 @@ The rules are in [SPEC 6.7](design/SPEC.md#67-rules-for-plain-language-text).
 `packages/explain/src/lint.ts` enforces the ones that code can check. Change all
 three together. One-line questions follow the same rules, in
 `prompts/question.md` and `prompts/question-check.md`.
+
+The entries of a collection, such as planets, share one text in
+`apps/site/src/lib/collection-text.ts`. It has to be true of every entry, settled or
+not, so it names no result. Collections about health and genes have none.
 
 ## Accessibility
 
