@@ -1,6 +1,7 @@
 import { type Problem, problemPath, shortHash } from '@whatssettled/core';
 import type { SiteIndex } from '../lib/dataset.ts';
 import { activeProblems, prizesOf } from '../lib/lists.ts';
+import { type PageHealth, pageHealth } from '../lib/page-health.ts';
 import { perIndex } from '../lib/per-index.ts';
 import { buildProblemPage } from '../lib/problem-page.ts';
 import { survivorOf } from '../lib/problem-paths.ts';
@@ -67,6 +68,15 @@ export function pageHasFormula(index: SiteIndex, problem: Problem): boolean {
   return formulas(index).get(problem) ?? hasFormula(problemView(index, problem));
 }
 
+const healths = perIndex(() => new Map<Problem, PageHealth>());
+
+/** What /admin records about a page. Kept from when the page was made, for the same reason. */
+export function healthOfPage(index: SiteIndex, problem: Problem): PageHealth {
+  return (
+    healths(index).get(problem) ?? pageHealth(index, problem, buildProblemPage(index, problem))
+  );
+}
+
 /**
  * A merged problem leads to the one that replaced it, at the line that tells the
  * reader why they are on another page.
@@ -77,6 +87,7 @@ export function storedPage(index: SiteIndex, problem: Problem): StoredPage | nul
   if (problem.lifecycle !== 'active') return null;
   const view = problemView(index, problem);
   formulas(index).set(problem, hasFormula(view));
+  healths(index).set(problem, pageHealth(index, problem, view.page));
   return { view };
 }
 

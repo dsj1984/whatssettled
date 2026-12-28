@@ -117,3 +117,9 @@ jobs:
         run: >-
           pnpm exec wrangler rollback --config deploy/wrangler.json --yes
           --message "The checks after the deploy failed"
+      # Last, because a deploy that was taken back must not count.
+      - name: Record page health
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node apps/site/scripts/publish-health.ts apps/site/deploy/assets/admin/today.json

@@ -4,8 +4,8 @@ This document owns the controls in force, threat by threat. The rules for writin
 code are in [`security-baseline.md`](../.agents/rules/security-baseline.md). To
 report a vulnerability, see [`SECURITY.md`](../SECURITY.md).
 
-The site has no accounts, takes no input that it stores, and has no database
-server. What is left to protect is the accuracy of the record, the publishing
+The site has no accounts for readers, takes no input that it stores, and has no database
+server. One page, `/admin`, is for the people who run it. It only shows, and changes nothing. What is left to protect is the accuracy of the record, the publishing
 credentials, and the running cost.
 
 ## Threats and controls
@@ -15,6 +15,7 @@ credentials, and the running cost.
 | A source's text carries a script or a bad link | Pages escape all text. The content security policy allows no inline script, and from other sites only Cloudflare's visit counter. Links must be web addresses | `apps/site/public/_headers`, `packages/core/src/records.ts` |
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model that writes has no tools and no secrets. The one that looks for news can search and read the web, and has nothing else. Texts are checked by rules and a second pass, and About says that a model writes them | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
+| Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `apps/site/src/admin/serve.ts` |
 | Someone floods the API | A limit for each address, applied by the Worker. Files do not run it. Most problem pages do, and have no limit | `apps/site/wrangler.jsonc` |
 | Model spending runs away | Limits for each key and each job, reserved before each request | [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) |
 | A pull request steals a credential | The job that builds never sees a secret. The job that holds the token runs only merged code. Forks get no secrets | `.github/workflows/` |

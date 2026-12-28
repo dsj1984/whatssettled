@@ -28,6 +28,7 @@ Pull requests from forks get no preview, because they get no secrets.
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |
+| `ACCESS_TEAM`, `ACCESS_AUDIENCE` | Whose signature opens `/admin`. Not secrets. Without them it is closed, as in previews | `apps/site/wrangler.jsonc` |
 | `CHROMIUM_PATH` | A browser for the end-to-end tests other than Playwright's own | Your shell, if needed |
 
 The build job runs project code and dependencies and never sees a secret. A
@@ -39,7 +40,8 @@ configuration from code that is already merged.
 | Resource | Holds | Made by |
 | --- | --- | --- |
 | R2 bucket `whatssettled-data` | Raw responses. **Private**: some sources do not let their text be republished | By hand, once |
-| R2 bucket `whatssettled-downloads` | Bulk files, all public, and under `assets/` the stylesheets, scripts and fonts of every version. The Worker serves those to a page that loads while a deploy is under way | `publish-downloads.ts`, at the first deploy |
+| R2 bucket `whatssettled-downloads` | Public bulk files, and under `assets/` the stylesheets, scripts and fonts of every version. The Worker serves those to a page that loads while a deploy is under way. Under `admin/` one file that is not public: how many pages were complete, by day | `publish-downloads.ts`, at the first deploy |
+| Access application for `whatssettled.com/admin` | Who may sign in, by email address, for 24 hours at a time. The deploy token cannot change it | By hand, in the dashboard under Zero Trust |
 | Rate limit namespaces `7101` and `7102` | API requests per address, in production and in previews | `wrangler.jsonc` |
 
 ## Domains and DNS
