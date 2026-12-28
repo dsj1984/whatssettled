@@ -65,6 +65,13 @@ is internal and may change.
 | `#related` | Related problems |
 | `#from-P90` | A line saying that P90 was merged into this problem |
 
+### For the people who run the site
+
+`/admin` shows what each page has and lacks, and when it last changed. It is the one address
+that is not public: Cloudflare Access asks for a sign-in first, and the Worker answers 404 to
+any request without its signature. Nothing links to it. What makes a page complete is in
+`apps/site/src/lib/page-health.ts`, and only there.
+
 ## API
 
 `/api` is the guide for readers, and `/api/v1/openapi.json` describes every

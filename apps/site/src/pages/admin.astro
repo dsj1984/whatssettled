@@ -1,0 +1,99 @@
+---
+import Page from '../layouts/Page.astro';
+import { PAGE_TYPES, PARTS } from '../lib/page-health.ts';
+
+// Only the frame. src/scripts/admin.ts fills it from the record that src/admin/build.ts makes.
+// The Worker shows this page to nobody that Cloudflare Access has not let in.
+const TYPE_COLUMNS = ['Type', 'Pages', 'Complete', ...PARTS.map(({ name }) => name)];
+const GROUP_COLUMNS = ['Pages', 'Complete', 'Partly', 'Nothing yet'];
+const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked'];
+---
+<Page title="Page health | What’s Settled" description="What each page has and lacks." noindex search={false}>
+  <div class="band slim">
+    <h1>Page health</h1>
+    <p class="ask" id="health-summary" role="status">Loading…</p>
+    <p class="dates" id="health-dates"></p>
+  </div>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+  <div id="health" hidden>
+    <section aria-labelledby="h-types">
+      <h2 id="h-types">What pages have</h2>
+      <table class="stack health-table" role="table">
+        <caption class="vh">Each type of page and how many have each part</caption>
+        <thead role="rowgroup"><tr role="row">{TYPE_COLUMNS.map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+        <tbody role="rowgroup" id="health-types"></tbody>
+      </table>
+      <p class="fine dim">A page is complete when it has every part that is not in gray. The gray ones are not needed for that type.</p>
+    </section>
+    <section aria-labelledby="h-days" id="health-history" hidden>
+      <h2 id="h-days">Complete pages by day</h2>
+      <table class="stack health-table" role="table">
+        <caption class="vh">Complete pages at the end of each day</caption>
+        <thead role="rowgroup"><tr role="row">{['Day', ...PAGE_TYPES.map(({ name }) => name), 'All'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+        <tbody role="rowgroup" id="health-days"></tbody>
+      </table>
+    </section>
+    <section aria-labelledby="h-list">
+      <h2 id="h-list">Pages</h2>
+      <form id="health-tools" class="found-top" role="search" aria-label="Pages">
+        <label class="grow"><span class="vh">Search pages</span><input type="search" name="q" placeholder="Search by name or ID" autocomplete="off" spellcheck="false" /></label>
+        <label><span class="vh">Type</span>
+          <select name="type">
+            <option value="">All types</option>
+            {PAGE_TYPES.map(({ type, name }) => <option value={type}>{name}</option>)}
+          </select>
+        </label>
+        <label><span class="vh">Health</span>
+          <select name="state">
+            <option value="">Any health</option>
+            <option value="complete">Complete</option>
+            <option value="partial">Partly</option>
+            <option value="bare">Nothing yet</option>
+            <option value="outdated">Text out of date</option>
+            <option value="held">Waiting for a medical reader</option>
+          </select>
+        </label>
+        <label><span class="vh">Missing part</span>
+          <select name="missing">
+            <option value="">Any missing part</option>
+            {PARTS.map(({ part, name }) => <option value={part}>Missing: {name.toLowerCase()}</option>)}
+          </select>
+        </label>
+        <label><span class="vh">Field</span><select name="field"><option value="">All fields</option></select></label>
+        <label><span class="vh">Source</span><select name="source"><option value="">All sources</option></select></label>
+        <label><span class="vh">Sort by</span>
+          <select name="sort">
+            <option value="">Best known first</option>
+            <option value="oldest">Updated longest ago</option>
+            <option value="newest">Updated last</option>
+            <option value="unchecked">Checked longest ago</option>
+          </select>
+        </label>
+        <button type="reset" class="chip">Clear</button>
+      </form>
+      <p id="health-count" role="status" class="dim"></p>
+      <table class="stack health-table health-list" role="table">
+        <caption class="vh">Pages, what they lack and when they last changed</caption>
+        <thead role="rowgroup"><tr role="row">{LIST_COLUMNS.map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+        <tbody role="rowgroup" id="health-rows"></tbody>
+      </table>
+      <p id="health-pages" class="found-top">
+        <button type="button" class="chip" id="health-before">Previous</button>
+        <span id="health-page"></span>
+        <button type="button" class="chip" id="health-after">Next</button>
+      </p>
+    </section>
+    <section aria-labelledby="h-groups">
+      <h2 id="h-groups">By field and source</h2>
+      <p class="dim">For the pages that the filters above show.</p>
+      {['field', 'source'].map((group) => (
+        <table class="stack health-table" role="table">
+          <caption class="vh">Pages by {group}</caption>
+          <thead role="rowgroup"><tr role="row">{[group === 'field' ? 'Field' : 'Source', ...GROUP_COLUMNS].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+          <tbody role="rowgroup" id={`health-by-${group}`}></tbody>
+        </table>
+      ))}
+    </section>
+  </div>
+  <script src="../scripts/admin.ts"></script>
+</Page>

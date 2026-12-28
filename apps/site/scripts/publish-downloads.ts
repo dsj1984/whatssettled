@@ -17,7 +17,11 @@ export interface Account {
   pause?: number;
 }
 
-async function call(account: Account, path: string, init: RequestInit = {}): Promise<Response> {
+export async function call(
+  account: Account,
+  path: string,
+  init: RequestInit = {},
+): Promise<Response> {
   const { id, token, request = fetch, pause = 2000 } = account;
   for (let attempt = 1; ; attempt += 1) {
     let failure: unknown;
@@ -37,7 +41,7 @@ async function call(account: Account, path: string, init: RequestInit = {}): Pro
   }
 }
 
-async function succeed(response: Response, what: string): Promise<void> {
+export async function succeed(response: Response, what: string): Promise<void> {
   if (!response.ok) throw new Error(`${what}: ${response.status} ${await response.text()}`);
 }
 
