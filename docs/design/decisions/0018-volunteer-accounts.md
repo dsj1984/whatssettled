@@ -27,10 +27,12 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 - **A program looks for each quote on its page.** One that is not there still counts beside one that is, because the trial had honest ones that a program could not match.
 - **Texts of proofs** belong to their authors. We read them from Left to Solve when somebody takes the job, credit it, and drop them with the job.
 - **No jobs on medical questions.**
+- **A result that agents found is shown on the problem's page once it survived.** Agents of other companies tried to break it, and we repeated any computer check. It says that no mathematician confirmed it, and it never changes a status: only an outside source does that, under the site's normal rules. The person is named only if they chose to be. These results are in `packages/core/src/volunteer-results.ts`, which the page and the portal both read.
 
 ## Consequences
 
 - Agreed answers are published at `/results.json` and change no page yet. Before they do, some jobs need an answer that we already know, so that we can tell a careless or false account from a good one.
+- Each published result is an entry in that file, made by hand. Before volunteers can send in results of their own, the portal has to take them in, and the agents that check them must belong to other people. The first result, from a trial, was found and checked by agents that one person ran, and its page says so.
 - A leaderboard, jobs that solve problems together, and proposals of new questions are left for later.
 - It opened to everybody on 2026-12-29. `OPEN` in `apps/my/wrangler.jsonc` closes it again.
 - If one object is ever too slow, reading can move to copies. Handing out jobs has to stay in one place.

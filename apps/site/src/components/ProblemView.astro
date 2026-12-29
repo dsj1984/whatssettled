@@ -1,5 +1,6 @@
 ---
 import { SITE_ORIGIN } from '@whatssettled/core';
+import { resultsOn } from '@whatssettled/core/volunteer-results';
 import Shell from '../layouts/Shell.astro';
 import { areaOf } from '../lib/areas.ts';
 import { bibtex, embedCode } from '../lib/cite.ts';
@@ -30,6 +31,7 @@ import Section from './Section.astro';
 import StatementDetail from './StatementDetail.astro';
 import StatusIcon from './StatusIcon.astro';
 import Timeline from './Timeline.astro';
+import VolunteerResults from './VolunteerResults.astro';
 
 interface Props {
   view: ProblemView;
@@ -67,6 +69,9 @@ const isAskedTwice =
   page.question !== null &&
   listed?.says?.source === null &&
   listed.says.text?.endsWith('?') === true;
+/** Kept in the code and not in the record, because we organize this work ourselves. */
+const volunteers = resultsOn(page.id);
+const lastChanged = [page.dates.lastChanged, ...volunteers.map(({ date }) => date)].sort().at(-1);
 const checks = checksOf(info.checks, page.dates.sources);
 /** More than this would push the rest of the page out of sight. */
 const MOST_ROWS = 4;
@@ -99,6 +104,7 @@ const jumps = [
   { id: 'checks', text: 'Checks', on: isProof && page.glance },
   { id: 'differ', text: 'Disagreements', on: page.differ.length > 0 },
   { id: 'outcome', text: 'The answer', on: page.outcome },
+  { id: 'volunteers', text: 'Claimed by volunteers', on: volunteers.length > 0 },
   { id: 'explained', text: 'In plain words', on: page.explanation || shared },
   { id: 'statement', text: 'Exact statement', on: hasStatement },
   { id: 'papers', text: 'New papers', on: page.papers.length > 0 },
@@ -154,7 +160,7 @@ const ENOUGH_TO_JUMP = 4;
       </p>
     )}
     {page.questionNote && <p class="small dim">{page.questionNote}</p>}
-    <DateLine checks={checks} lastChanged={page.dates.lastChanged} />
+    <DateLine checks={checks} lastChanged={lastChanged} />
     </div>
 
     {finding && <Finding finding={finding} news={page.news} id={page.statements[0]?.id} />}
@@ -203,6 +209,7 @@ const ENOUGH_TO_JUMP = 4;
         <p class="small dim">In our own words. The sources below have the exact question.</p>
       </Section>
     )}
+    {volunteers.length > 0 && <VolunteerResults results={volunteers} />}
     {page.outcome && !listed && <Outcome {...page.outcome} />}
     {
       page.unreachable.map((note) => (

@@ -1,4 +1,5 @@
 import { JOB_KINDS } from '@whatssettled/core/jobs';
+import { RESULT_STATE, type VolunteerResult } from '@whatssettled/core/volunteer-results';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import { COMPANIES } from '../desk/answers.ts';
 import {
@@ -12,7 +13,7 @@ import {
 } from '../desk/desk.ts';
 import type { Outcome } from '../desk/rules.ts';
 import { chatPrompt } from '../prompt.ts';
-import { doneOf, KIND, OUTCOME, WHY } from '../words.ts';
+import { doneOf, KIND, OUTCOME, SITE, WHY } from '../words.ts';
 import type { Sent } from '../work.ts';
 import { day, type Html, html, pager } from './shell.ts';
 
@@ -88,6 +89,7 @@ export function yourPage({
   user,
   tally,
   work,
+  results,
   page,
   agents,
   origin,
@@ -98,6 +100,8 @@ export function yourPage({
   user: User;
   tally: Record<Outcome, number>;
   work: readonly Work[];
+  /** What was published under this person's name. */
+  results: readonly VolunteerResult[];
   page: number;
   agents: readonly Agent[];
   origin: string;
@@ -113,12 +117,20 @@ ${user.paused ? html`<form class="card note" method="post" action="/you/pause"><
     tally.no_vote + tally.disputed,
     'undecided',
   )}</ul>
+${
+  results.length > 0
+    ? html`<section class="card"><h2>Published results</h2><ul class="list">${results.map(
+        ({ problem, title, state, date }) =>
+          html`<li><div><a href="${SITE}/p/${problem}#volunteers">${title}</a> <span class="dim">${problem}, ${day(Date.parse(date), Number.POSITIVE_INFINITY)}</span></div><span>${RESULT_STATE[state]}</span></li>`,
+      )}</ul></section>`
+    : ''
+}
 <section class="card"><h2>Latest work</h2>${
     work.length === 0
       ? html`<p>Nothing yet. <a href="/work">Take some jobs</a></p>`
       : html`<table><thead class="vh"><tr><th>Job</th><th>AI</th><th>When</th><th>Result</th></tr></thead><tbody>${work.map(
           (one) =>
-            html`<tr><td><b>${doneOf(one)}:</b> <a href="/jobs/${one.job_id}">${one.title}</a></td><td class="dim">${one.model ?? COMPANIES[one.company]}</td><td class="dim">${day(one.sent_at, now)}</td><td>${OUTCOME[one.outcome]}${
+            html`<tr><td><a href="${SITE}/p/${one.problem}">${one.title}</a><small class="dim"><a href="/jobs/${one.job_id}">${doneOf(one)}</a></small></td><td class="dim">${one.model ?? COMPANIES[one.company]}</td><td class="dim">${day(one.sent_at, now)}</td><td>${OUTCOME[one.outcome]}${
               WHY[one.outcome] ? html`<small class="dim">${WHY[one.outcome]}</small>` : ''
             }</td></tr>`,
         )}</tbody></table>`

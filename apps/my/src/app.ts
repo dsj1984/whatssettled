@@ -1,5 +1,6 @@
 import type { OAuthHelpers } from '@cloudflare/workers-oauth-provider';
 import { JOB_KINDS, type JobKind } from '@whatssettled/core/jobs';
+import { resultsBy } from '@whatssettled/core/volunteer-results';
 import { type Context, Hono, type MiddlewareHandler } from 'hono';
 import { bodyLimit } from 'hono/body-limit';
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie';
@@ -415,11 +416,12 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const { desk, now } = c.get('setup');
     const page = pageOf(c.req.query('page'));
     const user = me(c);
-    const [tally, work, agents, fields] = await Promise.all([
+    const [tally, work, agents, fields, accounts] = await Promise.all([
       desk.tally(user.id),
       desk.history(user.id, page),
       desk.agents(user.id),
       desk.fields(),
+      desk.accounts(user.id),
     ]);
     const saved = c.req.query('saved') !== undefined;
     return show(
@@ -429,6 +431,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
         user,
         tally,
         work,
+        results: page === 1 ? resultsBy(accounts) : [],
         page,
         agents,
         origin: c.get('setup').auth.origin,
@@ -486,7 +489,12 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   );
   app.get('/settings/data.json', async (c) => {
     c.header('Content-Disposition', 'attachment; filename="whatssettled-my-data.json"');
-    return c.json(await c.get('setup').desk.exportUser(me(c).id));
+    const { desk } = c.get('setup');
+    const [mine, accounts] = await Promise.all([
+      desk.exportUser(me(c).id),
+      desk.accounts(me(c).id),
+    ]);
+    return c.json({ ...mine, published_results: resultsBy(accounts) });
   });
   app.post('/settings/delete', async (c) => {
     if ((await c.req.formData()).get('sure') !== 'yes') return c.redirect('/settings', 303);

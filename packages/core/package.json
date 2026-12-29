@@ -12,7 +12,8 @@
     "./quotes": "./src/quotes.ts",
     "./record-store": "./src/record-store.ts",
     "./testing": "./src/testing.ts",
-    "./text": "./src/text.ts"
+    "./text": "./src/text.ts",
+    "./volunteer-results": "./src/volunteer-results.ts"
   },
   "dependencies": {
     "zod": "4.6.7"

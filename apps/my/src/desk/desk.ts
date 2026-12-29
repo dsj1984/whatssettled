@@ -51,6 +51,7 @@ export interface JobView {
 
 export interface Work {
   job_id: string;
+  problem: string;
   kind: JobKind;
   is_review: boolean;
   title: string;
@@ -235,6 +236,13 @@ export class Desk {
   removeAgent(user: string, id: string): void {
     this.#store.all('DELETE FROM agents WHERE id = ? AND user_id = ?', id, user);
     this.#store.all('DELETE FROM leases WHERE agent_id = ? AND user_id = ?', id, user);
+  }
+
+  /** The accounts a person signs in with, such as `github:123`. */
+  accounts(user: string): string[] {
+    return this.#store
+      .all('SELECT provider, account FROM identities WHERE user_id = ?', user)
+      .map(({ provider, account }) => `${provider}:${account}`);
   }
 
   /** Everything we hold about one person. */
@@ -571,7 +579,7 @@ export class Desk {
   history(user: string, page: number): Work[] {
     return this.#store
       .all(
-        `SELECT answers.*, jobs.kind,
+        `SELECT answers.*, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
            coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS title
          FROM answers JOIN jobs ON jobs.id = answers.job_id
          WHERE user_id = ? ORDER BY sent_at DESC, answers.rowid DESC LIMIT ? OFFSET ?`,
@@ -581,6 +589,7 @@ export class Desk {
       )
       .map((row) => ({
         job_id: row.job_id as string,
+        problem: row.problem as string,
         kind: row.kind as JobKind,
         is_review: row.about !== null,
         title: row.title as string,

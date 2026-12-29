@@ -1,0 +1,44 @@
+---
+import { RESULT_STATE, type VolunteerResult } from '@whatssettled/core/volunteer-results';
+import { formatDate } from '../lib/text.ts';
+import Section from './Section.astro';
+
+interface Props {
+  results: readonly VolunteerResult[];
+}
+const { results } = Astro.props;
+---
+<Section
+  title="Claimed by volunteers"
+  note="Found by volunteers’ AI agents. It does not change the status."
+  id="volunteers"
+>
+  {results.map((result) => (
+    <div>
+    <h3>{result.title}</h3>
+    {result.state !== 'claimed' && result.reason && (
+      <p>
+        <b>{RESULT_STATE[result.state]}.</b> {result.reason.text}
+        {result.reason.url && <a href={result.reason.url}>Source</a>}
+      </p>
+    )}
+    {result.claims.map((claim) => <p class="mt-2">{claim}</p>)}
+    <dl class="about mt-5">
+      {result.state === 'claimed' && <div><dt>Confirmed</dt><dd>Not by a mathematician yet</dd></div>}
+      <div><dt>Not shown</dt><dd>{result.not_shown}</dd></div>
+      <div>
+        <dt>Found by</dt>
+        <dd>
+          {result.found_by}, run by <a href={result.person.url}>{result.person.name}</a>,{' '}
+          <time datetime={result.date}>{formatDate(result.date)}</time>
+        </dd>
+      </div>
+      <div><dt>Checked by</dt><dd>{result.checked_by}</dd></div>
+      <div>
+        <dt>Files</dt>
+        <dd>{result.files.map(({ name, path }, i) => <>{i > 0 && ', '}<a href={path}>{name}</a></>)}</dd>
+      </div>
+    </dl>
+    </div>
+  ))}
+</Section>
