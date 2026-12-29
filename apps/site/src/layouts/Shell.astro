@@ -1,14 +1,13 @@
 ---
 import { ICON_SHEET } from '../brand/status-icons.ts';
-import ContactEmail from '../components/ContactEmail.astro';
 import FieldsMenu from '../components/FieldsMenu.astro';
+import Footer from '../components/Footer.astro';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
-import { ANALYTICS_TOKEN, PORTAL_URL, reportUrl } from '../lib/links.ts';
+import { ANALYTICS_TOKEN, PORTAL_URL } from '../lib/links.ts';
 import { NEW_TAB_NOTE } from '../lib/new-tabs.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
-import { formatDate } from '../lib/text.ts';
 import { DEFAULT_PREVIEW, PREVIEW_SIZE } from '../social/paths.ts';
 import font from '../styles/fonts/figtree-latin-wght-normal.woff2?url';
 import '../styles/global.css';
@@ -85,7 +84,6 @@ const canonical = new URL(
       <div class="wrap">
         <a class="brand" href="/"><Logo />What’s Settled</a>
         <nav aria-label={tabs ? 'Parts of this page' : 'Main'}>
-          <span class="pane" aria-hidden="true"></span>
           {
             tabs ? (
               <ul>
@@ -111,10 +109,10 @@ const canonical = new URL(
         </nav>
         {
           !tabs && (
-            <div class="ends">
+            <>
               {search && <SearchForm />}
-              <a class="portal" href={PORTAL_URL}>My portal</a>
-            </div>
+              <a class="end wide" href={PORTAL_URL}>My portal</a>
+            </>
           )
         }
       </div>
@@ -140,22 +138,7 @@ const canonical = new URL(
     }
     <p id="late" class="bar" role="status" hidden data-as-of={asOf}></p>
     <main id="main"><div class="wrap"><slot /></div></main>
-    <footer>
-      <div class="wrap">
-        <ul>
-          <li><a href="/sources">Sources</a></li>
-          <li><a href="/api">API and data</a></li>
-          <li>
-            <a href={reportUrl(canonical.pathname)}>Report an error</a> or
-            <ContactEmail page={canonical.pathname} text="send an email" />
-          </li>
-        </ul>
-        <p>
-          Sources last read <time datetime={asOf}>{formatDate(asOf)}</time>. Data
-          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-        </p>
-      </div>
-    </footer>
+    <Footer path={canonical.pathname} asOf={asOf} />
     <p id={NEW_TAB_NOTE} hidden>Opens in a new tab</p>
     <script src="../scripts/page.ts"></script>
     {

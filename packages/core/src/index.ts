@@ -6,6 +6,7 @@ export * from './empirical-headline.ts';
 export * from './evaluate-claim.ts';
 export * from './fields.ts';
 export * from './finite-cases.ts';
+export * from './frame.ts';
 export * from './guesses.ts';
 export * from './hash.ts';
 export * from './headline.ts';

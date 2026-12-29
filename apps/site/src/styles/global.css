@@ -1,5 +1,6 @@
 /* The design in docs/design/SPEC.md section 6.2. Color never says true or false. */
 @import "tailwindcss";
+@import "../../../my/public/frame.css" layer(components);
 
 @font-face {
   font-family: "Figtree";
@@ -303,20 +304,10 @@ body[data-area="all"] {
   }
 }
 
-@keyframes veil {
-  to {
-    background: color-mix(in srgb, var(--paper) 85%, transparent);
-  }
-}
-
 @layer components {
   /* Glass: a clear middle that softens what is behind it, and a bright rim that catches light.
      It sits on layers of its own, so that a menu inside can be wider than its bar. */
   .glass,
-  .top .brand,
-  .top .portal,
-  .top .pane,
-  .top form,
   form.big,
   .mega,
   #suggestions {
@@ -333,10 +324,6 @@ body[data-area="all"] {
     --round: 1.75rem;
   }
   .glass::before,
-  .top .brand::before,
-  .top .portal::before,
-  .top .pane::before,
-  .top form::before,
   form.big::before {
     content: "";
     position: absolute;
@@ -372,65 +359,6 @@ body[data-area="all"] {
   }
 
   /* frame */
-  .top {
-    position: sticky;
-    top: 0;
-    z-index: 6;
-    pointer-events: none;
-  }
-  /* What scrolls under the pills fades out, or its letters would show between them. */
-  .top::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 -0.75rem;
-    z-index: -1;
-    backdrop-filter: blur(12px);
-    mask: linear-gradient(#000 60%, transparent);
-  }
-  /* At the top of a page there is only its own color, which stays as it is. */
-  @supports (animation-timeline: scroll()) {
-    .top::before {
-      /* Written out, because the build folds the short form into one that browsers reject. */
-      animation-name: veil;
-      animation-timing-function: linear;
-      animation-fill-mode: both;
-      animation-timeline: scroll();
-      animation-range: 0 6rem;
-    }
-  }
-  .top .wrap > * {
-    pointer-events: auto;
-  }
-  .top .wrap {
-    position: relative;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 1rem;
-    padding-block: 0.875rem;
-  }
-  .brand {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-self: start;
-    gap: 0.625rem;
-    height: 3rem;
-    margin-left: -0.625rem;
-    padding: 0 1.125rem 0 0.625rem;
-    font-size: 1.1875rem;
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .brand .logo {
-    flex: none;
-    width: 1.75rem;
-    height: 1.75rem;
-  }
   /* The same colors as in brand/mark.ts, which draws the logo outside the pages. */
   .logo .math {
     stop-color: light-dark(#2f4bd8, #8ea2ff);
@@ -444,79 +372,13 @@ body[data-area="all"] {
   .logo .society {
     stop-color: light-dark(#c06a00, #f0a34a);
   }
-  /* The menu is as wide as the page, so it must not be placed by its bar. The bar's glass
-     is a pane of its own, behind the links. */
-  .top nav {
-    display: grid;
-    z-index: 1;
-  }
-  .top nav > * {
-    grid-area: 1 / 1;
-  }
-  .top .pane {
-    position: relative;
-  }
-  .top nav > ul {
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    height: 3rem;
-    padding-inline: 0.625rem;
-  }
-  .top nav > ul > li > a,
-  .menu > summary {
-    display: flex;
-    align-items: center;
-    min-height: 2.75rem;
-    padding: 0 0.875rem;
-    font-size: 0.9375rem;
-    font-weight: 400;
-    color: var(--ink);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .top nav > ul > li > a:hover,
-  .menu > summary:hover {
-    text-decoration: underline;
-  }
-  .top nav [aria-current="page"],
-  .menu > .on {
-    font-weight: 700;
-  }
-  .ends {
-    display: flex;
-    justify-content: end;
-    gap: 0.5rem;
-    min-width: 0;
-  }
-  .portal {
-    position: relative;
-    display: flex;
-    flex: none;
-    align-items: center;
-    height: 3rem;
-    margin-right: -0.625rem;
-    padding: 0 1.125rem;
-    font-size: 0.9375rem;
-    font-weight: 600;
-    color: var(--ink);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .portal:hover {
-    text-decoration: underline;
-  }
   .top form.find {
-    border: 0;
-    background: none;
-    width: 11rem;
-    height: 3rem;
+    flex: none;
+    width: 10.5rem;
+    height: 2.5rem;
   }
   .top form button {
     display: none;
-  }
-  .top form.find:focus-within {
-    width: 100%;
   }
   .menu {
     border: 0;
@@ -622,38 +484,6 @@ body[data-area="all"] {
   .band form.big {
     max-width: 42rem;
     margin-top: 1.5rem;
-  }
-  footer {
-    border-top: 1px solid var(--line);
-    margin-top: 2rem;
-    padding-block: 1.75rem;
-    font-size: 0.875rem;
-    color: var(--ink-2);
-  }
-  /* The links on one side, the facts on the other, below each other on a phone. */
-  footer .wrap,
-  footer ul {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.25rem 1.5rem;
-  }
-  footer .wrap {
-    justify-content: space-between;
-  }
-  footer ul,
-  footer li,
-  footer p {
-    margin: 0;
-  }
-  footer li a {
-    display: inline-block;
-    padding-block: 0.25rem;
-    color: var(--ink);
-    text-decoration: none;
-  }
-  footer li a:hover {
-    text-decoration: underline;
   }
   /* A section's title, with the way to more of it on the other side. */
   .head {
@@ -3038,14 +2868,11 @@ body[data-area="all"] {
   }
   /* The search box makes room for the menu and the portal. */
   @media (max-width: 70rem) {
-    .top .wrap {
-      grid-template-columns: 1fr auto auto;
-      gap: 0.5rem;
-    }
     /* A round button, until it has the focus. Then it takes the whole row. */
     .top form.find {
-      width: 3rem;
-      padding-left: 0.9375rem;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding-left: 0.6875rem;
     }
     .top form:not(:focus-within) input {
       position: absolute;
@@ -3062,21 +2889,13 @@ body[data-area="all"] {
     }
     .top form.find:focus-within {
       position: absolute;
-      justify-self: stretch;
-      inset: 0.875rem 1rem auto;
+      inset: 1rem 1rem auto;
       z-index: 1;
       width: auto;
     }
     .top #suggestions {
       left: 0;
       width: auto;
-    }
-  }
-  /* The three parts of the header must not touch on a small tablet or phone. */
-  @media (max-width: 860px) {
-    .top nav > ul > li > a,
-    .menu > summary {
-      padding-inline: 0.5rem;
     }
   }
   @media (max-width: 760px) {
@@ -3089,29 +2908,18 @@ body[data-area="all"] {
     .big input {
       font-size: 1rem;
     }
-    .wide,
-    .top .portal {
+    .wide {
       display: none;
     }
     .narrow {
       display: block;
     }
-    .top nav > ul {
-      padding-inline: 0.25rem;
-    }
-    .top .wrap {
-      padding-block: 0.625rem;
-    }
     .tabbed .wrap {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 0.5rem;
+      flex-wrap: wrap;
+      padding-block: 0.625rem 0.25rem;
     }
     .tabbed nav {
-      justify-self: start;
-    }
-    .brand {
-      margin-left: -0.375rem;
-      padding: 0 0.875rem 0 0.5rem;
+      width: 100%;
     }
     .top form.find:focus-within {
       top: 0.625rem;
@@ -3122,14 +2930,6 @@ body[data-area="all"] {
     }
     .mega li a {
       padding-block: 0.5rem;
-    }
-    .brand {
-      font-size: 1.0625rem;
-      gap: 0.5rem;
-    }
-    .brand .logo {
-      width: 1.5rem;
-      height: 1.5rem;
     }
     .band {
       padding-block: 1rem 1rem;
@@ -3412,17 +3212,6 @@ body[data-area="all"] {
     text-decoration: line-through;
   }
   /* High contrast themes replace colors, and drop the backgrounds that mark a choice. */
-  @media (max-width: 360px) {
-    .top .wrap {
-      gap: 0.375rem;
-    }
-    .brand {
-      gap: 0.375rem;
-      padding: 0 0.625rem 0 0.375rem;
-      font-size: 0.9375rem;
-    }
-  }
-
   @media (forced-colors: active) {
     .mk,
     .none .mk,
@@ -3441,13 +3230,7 @@ body[data-area="all"] {
       outline: 2px solid Highlight;
       outline-offset: -2px;
     }
-    .top nav [aria-current="page"] {
-      text-decoration: underline;
-    }
     .glass,
-    .top .brand,
-    .top .pane,
-    .top form.find,
     .mega,
     #suggestions,
     .tabs,
@@ -3470,9 +3253,6 @@ body[data-area="all"] {
     body {
       display: block;
       min-height: 0;
-    }
-    .top {
-      position: static;
     }
     .jump,
     .top form,

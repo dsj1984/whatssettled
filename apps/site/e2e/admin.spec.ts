@@ -58,7 +58,8 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   const tab = (name: string) =>
     page.getByRole('navigation', { name: 'Parts of this page' }).getByRole('link', { name });
   await expect(tab('Health')).toHaveAttribute('aria-current', 'page');
-  await expect(page.getByRole('link', { name: 'What’s Settled' })).toHaveAttribute('href', '/');
+  const logo = page.getByRole('banner').getByRole('link', { name: 'What’s Settled' });
+  await expect(logo).toHaveAttribute('href', '/');
   const total = today.tallies.finding.pages;
   await expect(page.locator('#health-count')).toHaveText(new RegExp(`^${total} pages?$`));
   await expect(page.locator('#health-types tr')).toHaveCount(3);

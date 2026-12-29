@@ -21,6 +21,16 @@ test('a stranger sees that it is not open', async ({ page }) => {
   await sound(page);
 });
 
+test('a page has the frame of the main site', async ({ page }) => {
+  await page.goto('/privacy');
+  const footer = page.getByRole('contentinfo');
+  await expect(footer.getByRole('link')).toHaveCount(14);
+  await expect(footer.getByRole('link', { name: 'Sources' })).toHaveAttribute(
+    'href',
+    'https://whatssettled.com/sources',
+  );
+});
+
 test('from signing in to a history, and out again', async ({ page, request, baseURL }, {
   project,
 }) => {
@@ -59,6 +69,11 @@ test('from signing in to a history, and out again', async ({ page, request, base
   await expect(page.getByText('list at least two pages')).toBeVisible();
   await sound(page);
   await page.getByRole('button', { name: 'Give these jobs back' }).click();
+  await page.getByRole('banner').getByRole('button', { name: 'Sign out' }).click();
+  await expect(page.getByRole('button', { name: 'Sign out' })).toBeHidden();
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Continue with GitHub' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Take some jobs');
 
   await page.getByRole('link', { name: 'Your page' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 2 jobs');

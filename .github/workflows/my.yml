@@ -8,6 +8,7 @@ on:
     paths:
       - "apps/my/**"
       - "packages/mcp/**"
+      - "packages/core/src/frame.ts"
       - "packages/core/src/jobs.ts"
       - "packages/core/src/quotes.ts"
       - ".github/workflows/my.yml"
