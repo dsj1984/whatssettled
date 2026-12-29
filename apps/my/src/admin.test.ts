@@ -1,0 +1,106 @@
+import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testing';
+import type { Job } from '@whatssettled/core/jobs';
+import { USERS, type Volunteer, workPath } from '@whatssettled/core/volunteers';
+import { afterEach, beforeAll, expect, it, vi } from 'vitest';
+import { createAdmin } from './admin.ts';
+import { memoryDesk, remote } from './desk/testing.ts';
+
+const NOW = Date.UTC(2026, 11, 29);
+const desk = memoryDesk();
+const admin = createAdmin(() => remote(desk));
+let access: FakeAccess;
+const get = (path: string, token?: string, env: object = ACCESS) =>
+  admin.request(path, { headers: token ? { 'Cf-Access-Jwt-Assertion': token } : {} }, env);
+
+const join = (account: string) =>
+  desk.signIn({
+    provider: 'github',
+    account,
+    current: null,
+    token_hash: account,
+    expires_at: NOW + 1,
+    now: NOW,
+  }).user;
+const job: Job = {
+  id: 'claim-P1',
+  kind: 'claim',
+  problem: 'P1',
+  title: 'A question',
+  question: null,
+  fields: ['mathematics'],
+  entry: 'e-1',
+};
+
+const worker = join('20933070');
+const idle = join('2');
+desk.sync([job], NOW);
+desk.take({ user: worker, company: 'openai', kinds: ['claim'], count: 1, agent: null, now: NOW });
+desk.answer({
+  user: worker,
+  job: job.id,
+  model: 'GPT-6',
+  answer: { verdict: 'full', reason: 'Secret words' },
+  quote: 'none',
+  now: NOW,
+});
+
+beforeAll(async () => {
+  access = await fakeAccess();
+  vi.stubGlobal('fetch', access.fetch);
+  return () => vi.unstubAllGlobals();
+});
+afterEach(() => vi.restoreAllMocks());
+
+it('tells whom Access let in who volunteers, and counts their work', async () => {
+  const response = await get(USERS, access.good);
+  expect(response.headers.get('Cache-Control')).toBe('private, no-store');
+  const people = (await response.json()) as Volunteer[];
+  expect(people.find(({ id }) => id === worker)).toEqual({
+    id: worker,
+    accounts: ['github:20933070'],
+    name: 'dsj1984',
+    joined_at: NOW,
+    paused: false,
+    trusted: true,
+    agents: [],
+    results: 1,
+    work: [
+      { kind: 'claim', company: 'openai', outcome: 'waiting', test: null, n: 1, last_at: NOW },
+    ],
+  });
+  expect(people.find(({ id }) => id === idle)).toMatchObject({ name: null, results: 0, work: [] });
+});
+
+it('lists the work of one person', async () => {
+  expect(await (await get(workPath(worker, 1), access.good)).json()).toEqual([
+    {
+      problem: 'P1',
+      title: 'A question',
+      kind: 'claim',
+      is_review: false,
+      company: 'openai',
+      model: 'GPT-6',
+      outcome: 'waiting',
+      test: null,
+      sent_at: NOW,
+    },
+  ]);
+  expect(await (await get(workPath(worker, 2), access.good)).json()).toEqual([]);
+  expect((await get(`/admin/users/${worker}.json?page=x`, access.good)).status).toBe(404);
+});
+
+it('has nothing for anybody else, or without the settings', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {});
+  for (const path of [USERS, workPath(worker, 1)]) {
+    for (const [name, token] of Object.entries(access.bad)) {
+      expect((await get(path, token)).status, `${name}: ${path}`).toBe(404);
+    }
+    expect((await get(path, access.good, {})).status).toBe(404);
+  }
+});
+
+it('leaves out who deleted their account', async () => {
+  desk.deleteUser(worker);
+  const people = (await (await get(USERS, access.good)).json()) as Volunteer[];
+  expect(people.map(({ id }) => id)).toEqual([idle]);
+});

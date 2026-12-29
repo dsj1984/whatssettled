@@ -7,11 +7,13 @@ on:
     branches: [main]
     paths:
       - "apps/my/**"
+      - "packages/access/**"
       - "packages/mcp/**"
       - "packages/core/src/frame.ts"
       - "packages/core/src/jobs.ts"
       - "packages/core/src/quotes.ts"
       - "packages/core/src/volunteer-results.ts"
+      - "packages/core/src/volunteers.ts"
       - ".github/workflows/my.yml"
   workflow_dispatch:
 

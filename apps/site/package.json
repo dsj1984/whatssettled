@@ -17,6 +17,7 @@
   "dependencies": {
     "@tailwindcss/vite": "4.3.5",
     "@whatssettled/adapter-kit": "workspace:*",
+    "@whatssettled/access": "workspace:*",
     "@whatssettled/core": "workspace:*",
     "@whatssettled/db": "workspace:*",
     "@whatssettled/mcp": "workspace:*",

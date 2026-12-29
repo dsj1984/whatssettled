@@ -16,7 +16,8 @@ credentials, and the running cost.
 | A source's text carries a script or a bad link | Pages escape all text. The content security policy allows no inline script, and from other sites only Cloudflare's visit counter. Links must be web addresses | `apps/site/public/_headers`, `packages/core/src/records.ts` |
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model that writes has no tools and no secrets. The one that looks for news can search and read the web, and has nothing else. Texts are checked by rules and a second pass, and About says that a model writes them | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
-| Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `apps/site/src/admin/serve.ts` |
+| Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `packages/access`, `apps/site/src/admin/serve.ts` |
+| The list of volunteers leaks through the site | It is never in a file. The site's Worker asks `apps/my` for it through a binding, and `apps/my` checks the signature of Access again before it answers. No public address leads there, and previews have no such binding | `apps/my/src/admin.ts`, `packages/access` |
 | Someone takes over a volunteer's account | We hold no passwords. Sign-in is by GitHub or Google, with a state and PKCE. The session is a random number in a cookie that scripts and other sites cannot use, and we store only its hash | `apps/my/src/app.ts`, `apps/my/src/auth/` |
 | A connected AI app does more than its owner wants | Its token reaches only `/mcp`, which hands out jobs and takes answers, within the owner's weekly limit. Removing it on `/you` works at once. The connect page shows where access goes | `apps/my/src/agent.ts`, `apps/my/src/app.ts` |
 | One person confirms their own answers | Nobody can pick a job, or get the same one twice. An answer counts when two people agree, and for a proof their agents must be of two companies | `apps/my/src/desk/` |
@@ -42,7 +43,7 @@ About volunteers, `apps/my` keeps the number of their GitHub or Google account, 
 the names of connected apps, and their agents' answers. No name, email address or IP address. They can download it all and
 delete their account; the answers then stay under a random number.
 The page `/privacy` there promises that it changes before we keep or show more, and that nobody is
-named without their own yes. A test lists every column, so that a new one is noticed.
+named without their own yes. It also says that Dan can see it. A test lists every column, so that a new one is noticed.
 
 Error reports are public GitHub issues.
 

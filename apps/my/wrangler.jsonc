@@ -29,6 +29,9 @@
     "SAMPLES_URL": "https://whatssettled.com/data/job-samples.json",
     // "no" closes it again to all but these accounts.
     "OPEN": "yes",
-    "ALLOWED": "github:20933070"
+    "ALLOWED": "github:20933070",
+    // Whose signature opens the list of volunteers. The same as in apps/site, and not secrets.
+    "ACCESS_TEAM": "https://holy-wind-4ecd.cloudflareaccess.com",
+    "ACCESS_AUDIENCE": "a23816beaaa61700bbfff3572cddf5e992b10dbd9c5c8263511b2f8fde420375"
   }
 }
