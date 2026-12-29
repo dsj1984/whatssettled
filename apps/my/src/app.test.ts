@@ -195,6 +195,11 @@ describe('before it opens', () => {
     expect((await someone.ask('/privacy')).status).toBe(200);
   });
 
+  it('says whether the jobs still arrive', async () => {
+    const health = await (await new Visitor().ask('/health.json')).json();
+    expect(health).toEqual({ open_jobs: 3, minutes_since_sync: 0 });
+  });
+
   it('keeps nothing about a stranger who signs in, and lets the owner in', async () => {
     account = 2;
     const someone = new Visitor();

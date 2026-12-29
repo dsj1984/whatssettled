@@ -168,6 +168,13 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const buttons = providers(c.get('setup'));
     return show(c, open ? 'Lend your AI' : 'Not open yet', open ? front(buttons) : closed(buttons));
   });
+  // For monitor.yml. Says nothing that /data/jobs.json on the site does not.
+  app.get('/health.json', async (c) => {
+    const { desk, now } = c.get('setup');
+    const { open_jobs, synced_at } = await desk.health();
+    const minutes = synced_at === null ? null : Math.round((now() - synced_at) / 60_000);
+    return c.json({ open_jobs, minutes_since_sync: minutes });
+  });
   app.get('/privacy', (c) => show(c, 'Privacy', privacy()));
 
   // Signing in
