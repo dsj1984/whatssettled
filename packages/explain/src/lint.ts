@@ -28,7 +28,8 @@ const STATUS =
   /\b(?:(?:still|remains?) (?:an? )?(?:open|unknown|unproved|a mystery)|unproved|unresolved|open (?:problem|question)s?|(?:nobody|no one|no-one) (?:has|knows|yet|can)|yet to be|not yet|to this day|proof (?:is|was|has been) (?:claimed|announced|found)|claim(?:s|ed)? (?:a|to have a) proof)\b/giu;
 
 /** Our own words for the material the model gets, which readers have never seen. */
-const OUR_WORDS = /\bthe (?:pack|sources? (?:for|of|behind) this page)\b/iu;
+const OUR_WORDS =
+  /\bthe (?:pack|sources? (?:for|of|behind) this page)\b|\b(?:source|summary|abstract|list|paper)s?\b[^.]{0,60}\b(?:names?|describes?|mentions?|gives?|documents?) no\b/iu;
 
 interface Passage {
   readonly where: string;

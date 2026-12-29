@@ -74,8 +74,12 @@ function packText(pack: Pack): string {
   return `Problem: ${pack.problem.title}${names}\n\nParts to describe:\n${parts || 'None. Leave `parts` empty.'}\n\n<pack>\n${entries}\n</pack>`;
 }
 
+// Without this, half of the texts on papers said that the paper's summary names no use.
+const NO_SOURCES = `Readers do not see the pack. Never speak of the source, the paper's summary or the \
+list, and never say that no use is named: say what the subject is about instead.`;
+
 export function draftRequest(pack: Pack): string {
-  return `${packText(pack)}\n\nWrite the explanation.`;
+  return `${packText(pack)}\n\nWrite the explanation. ${NO_SOURCES}`;
 }
 
 export function redraftRequest(pack: Pack, draft: Draft, issues: readonly string[]): string {
