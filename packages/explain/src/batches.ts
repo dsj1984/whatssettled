@@ -3,6 +3,7 @@ import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } fr
 import {
   addUsage,
   type Charge,
+  isOutsideTheMonth,
   leftInMonth,
   leftInRound,
   NO_USAGE,
@@ -124,6 +125,7 @@ export class Batches<R = ModelRequest> {
       ? leftInRound(everything, round, this.#now)
       : capUsd - spentInMonth(everything, this.#now);
     if (usd > left) return limitOf(round ?? (writing ? 'reading' : 'writing'), this.#now, capUsd);
+    if (isOutsideTheMonth(round)) return null;
     const job = writing ? 'reading' : 'writing';
     const month = leftInMonth([...everything, ...(writing?.() ?? [])], this.#now, job);
     return usd > month ? limitOf('month', this.#now) : null;

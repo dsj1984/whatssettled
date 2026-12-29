@@ -59,6 +59,17 @@ describe('the monthly limit on everything', () => {
     expect(setup(spent, { now }).batches.hasRoomFor(1)).toBe(true);
   });
 
+  it('neither holds back nor counts a sum with credit of its own, which ends at its own limit', () => {
+    const round = 'full-details';
+    const full = [charge(WRITERS_CAP, 'usual')];
+    expect(setup(full).batches.hasRoomFor(1, round)).toBe(true);
+    expect(setup(full).batches.hasRoomFor(1, 'posed-texts')).toBe(false);
+    const paid = [charge(174, 'usual', { round })];
+    expect(setup(paid).batches.hasRoomFor(WRITERS_CAP, 'more-texts')).toBe(true);
+    expect(setup(paid).batches.hasRoomFor(1, round)).toBe(true);
+    expect(setup(paid).batches.hasRoomFor(1.01, round)).toBe(false);
+  });
+
   it('keeps room for the jobs that read, which count everything', () => {
     const writing = () => [charge(WRITERS_CAP, 'usual')];
     const reader = setup([], { writing, capUsd: READING_CAP_USD });
