@@ -49,6 +49,40 @@ describe('new papers', () => {
   });
 });
 
+describe('a question from a list that somebody claims to have answered', () => {
+  const problem = must(states.problems, 'P921');
+  const [statement] = states.statementsByProblem.get(problem.id) ?? [];
+  const [version] = states.versionsByStatement.get(statement?.id ?? '') ?? [];
+  if (!statement || !version) throw new Error('P921 has no wording');
+  const facts = [{ name: 'Asked by', value: 'Ada Example, 1981' }];
+  const askedAs = (row: Partial<typeof version>) =>
+    buildProblemPage(
+      {
+        ...states,
+        versionsByStatement: new Map(states.versionsByStatement).set(statement.id, [
+          { ...version, ...row },
+        ]),
+      },
+      problem,
+    ).asked;
+
+  it('is printed with what the list says about it', () => {
+    const body = 'Is every example a sample?';
+    expect(
+      askedAs({ kind: 'natural', body, context_json: { our_words: true, facts } })?.facts,
+    ).toEqual(facts);
+    // Words that are not ours need a license and a credit, so only the facts are shown.
+    expect(askedAs({ kind: 'natural', body, context_json: { facts } })).toEqual({
+      text: null,
+      facts,
+    });
+  });
+
+  it('is left to the exact statement where there is one', () => {
+    expect(askedAs({ kind: 'formal', context_json: { facts } })).toBeNull();
+  });
+});
+
 describe('the first screen of a problem page', () => {
   it('separates the proved part of BSD from the open parts', () => {
     const page = pageOf('P7');

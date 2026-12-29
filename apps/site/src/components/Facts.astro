@@ -1,0 +1,24 @@
+---
+import type { StatementFact } from '@whatssettled/core';
+import Section from './Section.astro';
+
+interface Props {
+  facts: readonly StatementFact[];
+  note?: string | undefined;
+}
+const { facts, note } = Astro.props;
+---
+{
+  facts.length > 0 && (
+    <Section title="Details" note={note}>
+      <dl class="facts">
+        {facts.map((fact) => (
+          <div>
+            <dt>{fact.name}</dt>
+            <dd>{fact.url ? <a href={fact.url}>{fact.value}</a> : fact.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
+  )
+}
