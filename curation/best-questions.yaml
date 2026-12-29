@@ -1,0 +1,5921 @@
+# Well-known questions whose pages lack an explanation, most wanted first within each kind:
+# theorems by how many languages have an article, MathOverflow by votes, papers by citations,
+# formal conjectures by collection and prize, and published lists of research questions.
+# `exact`: the page only names the question or has it as code, so the text states it in full.
+# The workflow "Explain" starts on them with its input `best`. Chosen by code on 2026-12-29.
+- id: P100509
+  exact: true
+- id: P24170
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fourier_theorem
+- id: P30638
+  exact: true
+- id: P90734
+  read:
+    - https://en.wikipedia.org/wiki/Black_hole_thermodynamics
+    - https://en.wikipedia.org/wiki/Hawking_radiation
+- id: P26563
+  read:
+    - https://arxiv.org/abs/2606.09096
+- id: P2144
+  exact: true
+- id: P23922
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Critical_line_theorem
+- id: P30382
+  exact: true
+- id: P90721
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P27983
+  read:
+    - https://arxiv.org/abs/1904.10491
+- id: P2153
+  exact: true
+- id: P23709
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/CPCTC
+- id: P30652
+  exact: true
+- id: P81476
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P2156
+  exact: true
+- id: P23560
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/G%C3%B6del's_incompleteness_theorem
+- id: P28008
+  read:
+    - https://arxiv.org/abs/2010.01906
+- id: P30273
+  exact: true
+- id: P81472
+  read:
+    - https://en.wikipedia.org/wiki/Primordial_black_hole
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://arxiv.org/abs/2403.02907
+- id: P2161
+  exact: true
+- id: P23917
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Independence_of_the_axiom_of_choice
+- id: P29802
+  exact: true
+- id: P27008
+  read:
+    - https://arxiv.org/abs/1906.10655
+- id: P2172
+  exact: true
+- id: P24466
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Euler's_polyhedron_theorem
+- id: P90746
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P30875
+  exact: true
+- id: P2177
+  exact: true
+- id: P23850
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lyapunov's_central_limit_theorem
+- id: P27996
+  read:
+    - https://arxiv.org/abs/2002.05309
+- id: P90740
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P30227
+  exact: true
+- id: P2189
+  exact: true
+- id: P24429
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bolzano's_theorem
+- id: P28180
+  read:
+    - https://arxiv.org/abs/2006.08012
+- id: P90749
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P30539
+  exact: true
+- id: P2213
+  exact: true
+- id: P23731
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Stirling's_theorem
+- id: P2214
+  exact: true
+- id: P30672
+  exact: true
+- id: P90752
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P27629
+  read:
+    - https://arxiv.org/abs/2111.08611
+- id: P23985
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Euler's_theorem
+- id: P2215
+  exact: true
+- id: P30094
+  exact: true
+- id: P24061
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Altitude_(triangle)
+- id: P90730
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://en.wikipedia.org/wiki/Cuprate_superconductor
+    - https://arxiv.org/abs/2606.29249
+- id: P28957
+  read:
+    - https://arxiv.org/abs/2206.15373
+- id: P2237
+  exact: true
+- id: P30755
+  exact: true
+- id: P23510
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Stokes's_theorem
+- id: P90733
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P2256
+  exact: true
+- id: P27387
+  read:
+    - https://arxiv.org/abs/1804.02424
+- id: P23650
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Laurent_expansion_theorem
+- id: P31124
+  exact: true
+- id: P90771
+  read:
+    - https://en.wikipedia.org/wiki/Hubbard_model
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2103.12097
+- id: P2259
+  exact: true
+- id: P24229
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Schwenk's_theorem
+- id: P30976
+  exact: true
+- id: P26995
+  read:
+    - https://arxiv.org/abs/1809.02116
+- id: P2260
+  exact: true
+- id: P90764
+  read:
+    - https://en.wikipedia.org/wiki/Neutron_star
+    - https://en.wikipedia.org/wiki/Glitch_(astronomy)
+    - https://en.wikipedia.org/wiki/Superfluidity
+    - https://arxiv.org/abs/2609.01022
+- id: P23521
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mycielski's_theorem
+- id: P30231
+  exact: true
+- id: P2263
+  exact: true
+- id: P28864
+  read:
+    - https://arxiv.org/abs/2609.01367
+- id: P23679
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_theorem
+- id: P90789
+  read:
+    - https://en.wikipedia.org/wiki/Twistronics
+    - https://en.wikipedia.org/wiki/Superconductivity
+    - https://arxiv.org/abs/2204.12579
+- id: P29747
+  exact: true
+- id: P2279
+  exact: true
+- id: P23571
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bondy%E2%80%93Chv%C3%A1tal_theorem
+- id: P27882
+  read:
+    - https://arxiv.org/abs/2309.09961
+- id: P90825
+  read:
+    - https://en.wikipedia.org/wiki/Many-body_localization
+    - https://en.wikipedia.org/wiki/Anderson_localization
+    - https://arxiv.org/abs/2403.07111
+- id: P30049
+  exact: true
+- id: P2280
+  exact: true
+- id: P23785
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Absolute_convergence_theorem
+- id: P2284
+  exact: true
+- id: P90769
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_tunnelling
+    - https://en.wikipedia.org/wiki/Attosecond_physics
+- id: P30938
+  exact: true
+- id: P27777
+  read:
+    - https://arxiv.org/abs/1902.00071
+- id: P54226
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hohenberg%E2%80%93Kohn_theorems
+- id: P2285
+  exact: true
+- id: P29487
+  exact: true
+- id: P90738
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_reconnection
+- id: P24180
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Orbit-stabilizer_theorem
+- id: P27019
+  read:
+    - https://arxiv.org/abs/2002.09852
+- id: P2286
+  exact: true
+- id: P30506
+  exact: true
+- id: P90759
+  read:
+    - https://en.wikipedia.org/wiki/Beta_decay
+    - https://en.wikipedia.org/wiki/Neutrinoless_double_beta_decay
+    - https://en.wikipedia.org/wiki/Standard_Model
+    - https://arxiv.org/abs/2403.08485
+- id: P23532
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert%E2%80%93Waring_theorem
+- id: P2293
+  exact: true
+- id: P28257
+  read:
+    - https://arxiv.org/abs/2410.16249
+- id: P29548
+  exact: true
+- id: P24165
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Classification_of_finite_simple_groups
+- id: P90731
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P2297
+  exact: true
+- id: P30376
+  exact: true
+- id: P24032
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cauchy_integral_theorem
+- id: P28624
+  read:
+    - https://arxiv.org/abs/2401.12397
+- id: P2301
+  exact: true
+- id: P81473
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P30912
+  exact: true
+- id: P23511
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Quadratic_reciprocity_theorem
+- id: P2322
+  exact: true
+- id: P28991
+  read:
+    - https://arxiv.org/abs/2311.04110
+- id: P81479
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P23700
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Euler's_theorem_on_homogeneous_functions
+- id: P30729
+  exact: true
+- id: P2325
+  exact: true
+- id: P81471
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29115
+  read:
+    - https://arxiv.org/abs/2003.01415
+- id: P24189
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Butterfly_theorem
+- id: P30827
+  exact: true
+- id: P2334
+  exact: true
+- id: P24053
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Integral_root_theorem
+- id: P90735
+  read:
+    - https://en.wikipedia.org/wiki/Tsallis_entropy
+    - https://en.wikipedia.org/wiki/Statistical_mechanics
+- id: P2341
+  exact: true
+- id: P30429
+  exact: true
+- id: P29399
+  read:
+    - https://arxiv.org/abs/2405.19881
+- id: P23477
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carnot's_theorem_(inradius,_circumradius)
+- id: P2356
+  exact: true
+- id: P30452
+  exact: true
+- id: P90754
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P27774
+  read:
+    - https://arxiv.org/abs/1812.10586
+- id: P23975
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Banach%E2%80%93Steinhaus_theorem
+- id: P2359
+  exact: true
+- id: P29697
+  exact: true
+- id: P90790
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2411.19783
+- id: P23615
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Constant_rank_theorem
+- id: P2360
+  exact: true
+- id: P26390
+  read:
+    - https://arxiv.org/abs/1807.02627
+- id: P29713
+  exact: true
+- id: P90799
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2606.11950
+- id: P23550
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Isomorphism_theorem
+- id: P2372
+  exact: true
+- id: P29579
+  exact: true
+- id: P26432
+  read:
+    - https://arxiv.org/abs/2008.10597
+- id: P24034
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Robin's_theorem
+- id: P2375
+  exact: true
+- id: P90723
+  read:
+    - https://en.wikipedia.org/wiki/Biomolecular_condensate
+    - https://en.wikipedia.org/wiki/Phase_separation
+- id: P30484
+  exact: true
+- id: P23762
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Khinchin's_theorem_on_Diophantine_approximations
+- id: P2376
+  exact: true
+- id: P27081
+  read:
+    - https://arxiv.org/abs/2302.12229
+- id: P90726
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P29781
+  exact: true
+- id: P23473
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cantor%E2%80%93Bernstein%E2%80%93Schroeder_theorem
+- id: P2379
+  exact: true
+- id: P90829
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_skyrmion
+    - https://arxiv.org/abs/2601.16575
+- id: P27874
+  read:
+    - https://arxiv.org/abs/2306.02959
+- id: P29899
+  exact: true
+- id: P2384
+  exact: true
+- id: P23892
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fermat's_theorem_(stationary_points)
+- id: P64179
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P99005
+  exact: true
+- id: P24200
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Isoperimetric_theorem
+- id: P30015
+  exact: true
+- id: P28646
+  read:
+    - https://arxiv.org/abs/2503.02225
+- id: P92
+  exact: true
+- id: P24220
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cauchy%E2%80%93Hadamard_theorem
+- id: P30812
+  exact: true
+- id: P81917
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P27606
+  read:
+    - https://arxiv.org/abs/2006.02922
+- id: P1393
+- id: P24253
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cook's_theorem
+- id: P29612
+  exact: true
+- id: P65014
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P1394
+- id: P23834
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gauss's_Theorema_Egregium
+- id: P27631
+  read:
+    - https://arxiv.org/abs/2112.04238
+- id: P30198
+  exact: true
+- id: P81912
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P1395
+- id: P23536
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Soundness_theorem
+- id: P29886
+  exact: true
+- id: P27006
+  read:
+    - https://arxiv.org/abs/1905.06208
+- id: P1396
+- id: P81993
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P23946
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Picard&ndash;Lindel%C3%B6f_theorem
+- id: P30475
+  exact: true
+- id: P1398
+- id: P23663
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Birkhoff's_ergodic_theorem
+- id: P26714
+  read:
+    - https://arxiv.org/abs/2410.00118
+- id: P63922
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P30345
+  exact: true
+- id: P1399
+- id: P24108
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Morera's_theorem
+- id: P81962
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P29289
+  read:
+    - https://arxiv.org/abs/1808.02329
+- id: P30157
+  exact: true
+- id: P1400
+- id: P24178
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carath%C3%A9odory's_theorem_(measure_theory)
+- id: P81926
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P1401
+- id: P30831
+  exact: true
+- id: P28796
+  read:
+    - https://arxiv.org/abs/2307.03086
+- id: P24339
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem
+- id: P1402
+- id: P81949
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Radiative_forcing
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P30046
+  exact: true
+- id: P23625
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Alternate_Interior_Angles_Theorem
+- id: P27697
+  read:
+    - https://arxiv.org/abs/2501.00344
+- id: P1403
+- id: P30579
+  exact: true
+- id: P23475
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bounded_convergence_theorem
+- id: P81918
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P1406
+- id: P27592
+  read:
+    - https://arxiv.org/abs/1908.03714
+- id: P54168
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Buckingham_%CF%80_theorem
+- id: P30913
+  exact: true
+- id: P81928
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P1407
+- id: P24036
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)
+- id: P30337
+  exact: true
+- id: P28161
+  read:
+    - https://arxiv.org/abs/1810.08963
+- id: P82003
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P1408
+- id: P24327
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Max_flow_min_cut_theorem
+- id: P31026
+  exact: true
+- id: P1409
+- id: P27299
+  read:
+    - https://arxiv.org/abs/2306.12308
+- id: P81973
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P23781
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Vitali_set
+- id: P29972
+  exact: true
+- id: P1410
+- id: P23835
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ces%C3%A0ro's_theorem
+- id: P31291
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P28619
+  read:
+    - https://arxiv.org/abs/2310.09288
+- id: P30566
+  exact: true
+- id: P1411
+- id: P23622
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Metrization_theorems
+- id: P90724
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2201.07895
+- id: P1412
+- id: P30853
+  exact: true
+- id: P28675
+  read:
+    - https://arxiv.org/abs/2605.30823
+- id: P23568
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Pivot_theorem
+- id: P1413
+- id: P90725
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2203.06816
+- id: P30811
+  exact: true
+- id: P24290
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sklar's_theorem
+- id: P28160
+  read:
+    - https://arxiv.org/abs/1809.05260
+- id: P1414
+- id: P30454
+  exact: true
+- id: P90773
+  read:
+    - https://en.wikipedia.org/wiki/Charmed_baryon
+    - https://en.wikipedia.org/wiki/Baryon
+    - https://arxiv.org/abs/2208.03340
+- id: P23524
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Banach%E2%80%93Alaoglu_theorem
+- id: P1415
+- id: P27094
+  read:
+    - https://arxiv.org/abs/2311.10069
+- id: P29534
+  exact: true
+- id: P90765
+  read:
+    - https://en.wikipedia.org/wiki/Limits_of_computation
+    - https://en.wikipedia.org/wiki/Quantum_limit
+- id: P24475
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tychonoff's_theorem
+- id: P1416
+- id: P29777
+  exact: true
+- id: P23854
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Art_gallery_theorem
+- id: P26693
+  read:
+    - https://arxiv.org/abs/2311.00200
+- id: P90722
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P1417
+- id: P29936
+  exact: true
+- id: P24107
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cauchy's_theorem_(group_theory)
+- id: P1418
+- id: P81483
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P27194
+  read:
+    - https://arxiv.org/abs/1802.07309
+- id: P23707
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dirac's_theorem_on_chordal_graphs
+- id: P30570
+  exact: true
+- id: P1419
+- id: P81480
+  read:
+    - https://en.wikipedia.org/wiki/Primordial_black_hole
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://arxiv.org/abs/2403.02907
+- id: P26916
+  read:
+    - https://arxiv.org/abs/2406.16735
+- id: P23771
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Riemann's_theorem_on_removable_singularities
+- id: P30300
+  exact: true
+- id: P1420
+- id: P90760
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P24123
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Shannon's_theorem
+- id: P1422
+- id: P30201
+  exact: true
+- id: P29132
+  read:
+    - https://arxiv.org/abs/2101.00763
+- id: P23695
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Thabit_number
+- id: P1423
+- id: P90786
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P31057
+  exact: true
+- id: P29002
+  read:
+    - https://arxiv.org/abs/2404.11550
+- id: P24111
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Zeckendorf's_theorem
+- id: P1425
+- id: P30965
+  exact: true
+- id: P90845
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P24424
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Routh's_theorem
+- id: P1426
+- id: P29190
+  read:
+    - https://arxiv.org/abs/2311.01144
+- id: P29761
+  exact: true
+- id: P90753
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P23607
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Artin%E2%80%93Wedderburn_theorem
+- id: P1427
+- id: P29613
+  exact: true
+- id: P27915
+  read:
+    - https://arxiv.org/abs/2506.09840
+- id: P90781
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://en.wikipedia.org/wiki/Cuprate_superconductor
+    - https://arxiv.org/abs/2606.29249
+- id: P24087
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dandelin's_theorem
+- id: P1428
+- id: P30880
+  exact: true
+- id: P1429
+- id: P24293
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/De_Rham's_theorem
+- id: P90782
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P28005
+  read:
+    - https://arxiv.org/abs/2007.13611
+- id: P30901
+  exact: true
+- id: P1430
+- id: P54189
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Goldstone's_theorem
+- id: P90851
+  read:
+    - https://en.wikipedia.org/wiki/Hubbard_model
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2103.12097
+- id: P26946
+  read:
+    - https://arxiv.org/abs/2510.00823
+- id: P31187
+  exact: true
+- id: P1431
+- id: P24082
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hahn%E2%80%93Mazurkiewicz_theorem
+- id: P90800
+  read:
+    - https://en.wikipedia.org/wiki/Neutron_star
+    - https://en.wikipedia.org/wiki/Glitch_(astronomy)
+    - https://en.wikipedia.org/wiki/Superfluidity
+    - https://arxiv.org/abs/2609.01022
+- id: P1432
+- id: P30794
+  exact: true
+- id: P23972
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Japanese_theorem_for_concyclic_polygons
+- id: P28347
+  read:
+    - https://arxiv.org/abs/2002.08737
+- id: P1433
+- id: P90810
+  read:
+    - https://en.wikipedia.org/wiki/Twistronics
+    - https://en.wikipedia.org/wiki/Superconductivity
+    - https://arxiv.org/abs/2204.12579
+- id: P24351
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Japanese_theorem_for_concyclic_quadrilaterals
+- id: P29594
+  exact: true
+- id: P28928
+  read:
+    - https://arxiv.org/abs/2009.07614
+- id: P1434
+- id: P23838
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kirby%E2%80%93Paris_theorem
+- id: P90867
+  read:
+    - https://en.wikipedia.org/wiki/Many-body_localization
+    - https://en.wikipedia.org/wiki/Anderson_localization
+    - https://arxiv.org/abs/2403.07111
+- id: P30640
+  exact: true
+- id: P1435
+- id: P23704
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mertens's_theorems
+- id: P29194
+  read:
+    - https://arxiv.org/abs/2311.18050
+- id: P30098
+  exact: true
+- id: P90795
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_tunnelling
+    - https://en.wikipedia.org/wiki/Attosecond_physics
+- id: P1436
+- id: P23988
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weierstrass%E2%80%93Casorati_theorem
+- id: P30189
+  exact: true
+- id: P28629
+  read:
+    - https://arxiv.org/abs/2404.04085
+- id: P90804
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_reconnection
+- id: P1437
+- id: P24377
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Freyd's_adjoint_functor_theorem
+- id: P29633
+  exact: true
+- id: P1439
+- id: P90826
+  read:
+    - https://en.wikipedia.org/wiki/Beta_decay
+    - https://en.wikipedia.org/wiki/Neutrinoless_double_beta_decay
+    - https://en.wikipedia.org/wiki/Standard_Model
+    - https://arxiv.org/abs/2403.08485
+- id: P29208
+  read:
+    - https://arxiv.org/abs/2407.01341
+- id: P23710
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lebesgue_covering_dimension
+- id: P30095
+  exact: true
+- id: P1440
+- id: P54153
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fluctuation_dissipation_theorem
+- id: P90732
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P26619
+  read:
+    - https://arxiv.org/abs/2003.13166
+- id: P29684
+  exact: true
+- id: P1441
+- id: P23720
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gauss%E2%80%93Wantzel_theorem
+- id: P81474
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P1442
+- id: P29896
+  exact: true
+- id: P26457
+  read:
+    - https://arxiv.org/abs/2108.13566
+- id: P24251
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kraft%E2%80%93McMillan_theorem
+- id: P81486
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P1443
+- id: P30738
+  exact: true
+- id: P23859
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nicomachus's_theorem
+- id: P26666
+  read:
+    - https://arxiv.org/abs/2208.11952
+- id: P1444
+- id: P81477
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29636
+  exact: true
+- id: P24378
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Seifert%E2%80%93van_Kampen_theorem
+- id: P1445
+- id: P29280
+  read:
+    - https://arxiv.org/abs/1803.02550
+- id: P31135
+  exact: true
+- id: P23559
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Inverse_eigenvalues_theorem
+- id: P90819
+  read:
+    - https://en.wikipedia.org/wiki/Tsallis_entropy
+    - https://en.wikipedia.org/wiki/Statistical_mechanics
+- id: P1446
+- id: P23974
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kronecker%E2%80%93Weber_theorem
+- id: P30151
+  exact: true
+- id: P26746
+  read:
+    - https://arxiv.org/abs/2509.21253
+- id: P90755
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P1448
+- id: P24047
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Luzin's_theorem
+- id: P30631
+  exact: true
+- id: P1449
+- id: P90812
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2411.19783
+- id: P28992
+  read:
+    - https://arxiv.org/abs/2311.14201
+- id: P23722
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Perlis_theorem
+- id: P30322
+  exact: true
+- id: P1450
+- id: P90750
+  read:
+    - https://en.wikipedia.org/wiki/Biomolecular_condensate
+    - https://en.wikipedia.org/wiki/Phase_separation
+- id: P23936
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem
+- id: P29203
+  read:
+    - https://arxiv.org/abs/2405.03626
+- id: P30635
+  exact: true
+- id: P1451
+- id: P24122
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Exchange_theorem
+- id: P90743
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P1452
+- id: P30263
+  exact: true
+- id: P27088
+  read:
+    - https://arxiv.org/abs/2307.03312
+- id: P24227
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fundamental_theorem_on_homomorphisms
+- id: P90879
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_skyrmion
+    - https://arxiv.org/abs/2601.16575
+- id: P1453
+- id: P29710
+  exact: true
+- id: P23904
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Harnack's_theorem
+- id: P184302
+  read:
+    - https://arxiv.org/abs/2411.17604
+- id: P1455
+- id: P64181
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30855
+  exact: true
+- id: P23780
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Jordan%E2%80%93H%C3%B6lder_theorem
+- id: P1456
+- id: P28468
+  read:
+    - https://arxiv.org/abs/2507.15589
+- id: P30236
+  exact: true
+- id: P81934
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P24307
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mann's_theorem
+- id: P1457
+- id: P30789
+  exact: true
+- id: P65015
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P29417
+  read:
+    - https://arxiv.org/abs/2501.17488
+- id: P23855
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Poincar%C3%A9_duality_theorem
+- id: P1458
+- id: P30549
+  exact: true
+- id: P23569
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Bendixson_theorem
+- id: P1459
+- id: P81955
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P27460
+  read:
+    - https://arxiv.org/abs/2208.06237
+- id: P24237
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Theorem_of_de_Moivre%E2%80%93Laplace
+- id: P30480
+  exact: true
+- id: P1460
+- id: P81994
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P26896
+  read:
+    - https://arxiv.org/abs/2309.14648
+- id: P24052
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Wolstenholme's_theorem
+- id: P30414
+  exact: true
+- id: P1461
+- id: P63923
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P23908
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dirichlet's_unit_theorem
+- id: P1463
+- id: P30268
+  exact: true
+- id: P26659
+  read:
+    - https://arxiv.org/abs/2205.04969
+- id: P81974
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P24049
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Algebraic_surface
+- id: P1464
+- id: P30616
+  exact: true
+- id: P29401
+  read:
+    - https://arxiv.org/abs/2406.01778
+- id: P23776
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sarkovskii's_theorem
+- id: P1465
+- id: P81936
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P29880
+  exact: true
+- id: P24421
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Anne's_theorem
+- id: P1466
+- id: P28822
+  read:
+    - https://arxiv.org/abs/2409.09793
+- id: P82028
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Radiative_forcing
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P30320
+  exact: true
+- id: P24487
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Artin%E2%80%93Schreier_theorem
+- id: P1467
+- id: P30045
+  exact: true
+- id: P81927
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P28742
+  read:
+    - https://arxiv.org/abs/2009.11077
+- id: P1468
+- id: P24402
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Beatty's_theorem
+- id: P30611
+  exact: true
+- id: P81938
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P1469
+- id: P23640
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gomory's_theorem
+- id: P27744
+  read:
+    - https://arxiv.org/abs/2608.16086
+- id: P30997
+  exact: true
+- id: P1470
+- id: P54205
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/K%C3%B6nig's_theorem_(kinetics)
+- id: P82044
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P29015
+  read:
+    - https://arxiv.org/abs/2410.19295
+- id: P30769
+  exact: true
+- id: P1471
+- id: P23983
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lasker%E2%80%93Noether_theorem
+- id: P81985
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P1472
+- id: P30653
+  exact: true
+- id: P23935
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Proth's_theorem
+- id: P28840
+  read:
+    - https://arxiv.org/abs/2509.19162
+- id: P31459
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P1473
+- id: P24239
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Skolem's_theorem
+- id: P30995
+  exact: true
+- id: P28290
+  read:
+    - https://arxiv.org/abs/2512.24221
+- id: P1474
+- id: P90824
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2201.07895
+- id: P24203
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Slutsky's_theorem
+- id: P31093
+  exact: true
+- id: P1475
+- id: P24247
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Th%C3%A9bault's_theorem
+- id: P27574
+  read:
+    - https://arxiv.org/abs/1808.06667
+- id: P90788
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2203.06816
+- id: P30111
+  exact: true
+- id: P1560
+  exact: true
+- id: P24225
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hurwitz's_theorem_(complex_analysis)
+- id: P29963
+  exact: true
+- id: P90783
+  read:
+    - https://en.wikipedia.org/wiki/Superconductivity
+    - https://en.wikipedia.org/wiki/Superfluidity
+- id: P29409
+  read:
+    - https://arxiv.org/abs/2410.16075
+- id: P1999
+- id: P54157
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bohr%E2%80%93van_Leeuwen_theorem
+- id: P29604
+  exact: true
+- id: P90785
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P2000
+- id: P29129
+  read:
+    - https://arxiv.org/abs/2011.09227
+- id: P24345
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Frobenius_theorem_(real_division_algebras)
+- id: P30515
+  exact: true
+- id: P2001
+- id: P81484
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P23563
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hartman%E2%80%93Grobman_theorem
+- id: P26908
+  read:
+    - https://arxiv.org/abs/2401.09156
+- id: P30468
+  exact: true
+- id: P2002
+- id: P23556
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hurwitz's_theorem_(number_theory)
+- id: P81481
+  read:
+    - https://en.wikipedia.org/wiki/Primordial_black_hole
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://arxiv.org/abs/2403.02907
+- id: P2003
+- id: P30849
+  exact: true
+- id: P28635
+  read:
+    - https://arxiv.org/abs/2407.11739
+- id: P24270
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Krein%E2%80%93Milman_theorem
+- id: P90778
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P2004
+- id: P30411
+  exact: true
+- id: P24204
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lefschetz%E2%80%93Hopf_theorem
+- id: P28668
+  read:
+    - https://arxiv.org/abs/2601.06715
+- id: P2005
+- id: P90850
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P29696
+  exact: true
+- id: P24322
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Montel's_theorem
+- id: P2006
+- id: P26696
+  read:
+    - https://arxiv.org/abs/2312.03981
+- id: P90846
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P31017
+  exact: true
+- id: P24055
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Reuschle's_theorem
+- id: P2008
+- id: P24305
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tangent-secant_theorem
+- id: P30427
+  exact: true
+- id: P90787
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P27325
+  read:
+    - https://arxiv.org/abs/2412.16150
+- id: P2009
+- id: P23683
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Thue%E2%80%93Siegel%E2%80%93Roth_theorem
+- id: P30331
+  exact: true
+- id: P90792
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://en.wikipedia.org/wiki/Cuprate_superconductor
+    - https://arxiv.org/abs/2606.29249
+- id: P2129
+  exact: true
+- id: P28495
+  read:
+    - https://arxiv.org/abs/2606.30287
+- id: P23590
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bombieri%E2%80%93Friedlander%E2%80%93Iwaniec_theorem
+- id: P30099
+  exact: true
+- id: P82105
+- id: P90880
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P23485
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/%C5%81o%C5%9B'_theorem
+- id: P27652
+  read:
+    - https://arxiv.org/abs/2302.07694
+- id: P30745
+  exact: true
+- id: P82106
+- id: P90925
+  read:
+    - https://en.wikipedia.org/wiki/Hubbard_model
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2103.12097
+- id: P23479
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Pitman&ndash;Koopman&ndash;Darmois_theorem
+- id: P82107
+- id: P30561
+  exact: true
+- id: P29354
+  read:
+    - https://arxiv.org/abs/2109.11006
+- id: P24181
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Unmixedness_theorem
+- id: P90801
+  read:
+    - https://en.wikipedia.org/wiki/Neutron_star
+    - https://en.wikipedia.org/wiki/Glitch_(astronomy)
+    - https://en.wikipedia.org/wiki/Superfluidity
+    - https://arxiv.org/abs/2609.01022
+- id: P82108
+- id: P30749
+  exact: true
+- id: P23719
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Abel's_binomial_theorem
+- id: P28773
+  read:
+    - https://arxiv.org/abs/2112.08335
+- id: P90914
+  read:
+    - https://en.wikipedia.org/wiki/Twistronics
+    - https://en.wikipedia.org/wiki/Superconductivity
+    - https://arxiv.org/abs/2204.12579
+- id: P82109
+- id: P30134
+  exact: true
+- id: P24073
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Brooks's_theorem
+- id: P1365
+- id: P28245
+  read:
+    - https://arxiv.org/abs/2404.06315
+- id: P90868
+  read:
+    - https://en.wikipedia.org/wiki/Many-body_localization
+    - https://en.wikipedia.org/wiki/Anderson_localization
+    - https://arxiv.org/abs/2403.07111
+- id: P30531
+  exact: true
+- id: P24315
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cayley%E2%80%93Bacharach_theorem
+- id: P1366
+- id: P90885
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_tunnelling
+    - https://en.wikipedia.org/wiki/Attosecond_physics
+- id: P31184
+  exact: true
+- id: P28228
+  read:
+    - https://arxiv.org/abs/2308.00226
+- id: P24287
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Four-vertex_theorem
+- id: P1367
+- id: P30928
+  exact: true
+- id: P90917
+  read:
+    - https://en.wikipedia.org/wiki/Beta_decay
+    - https://en.wikipedia.org/wiki/Neutrinoless_double_beta_decay
+    - https://en.wikipedia.org/wiki/Standard_Model
+    - https://arxiv.org/abs/2403.08485
+- id: P24159
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Girsanov's_theorem
+- id: P1368
+- id: P26755
+  read:
+    - https://arxiv.org/abs/2602.06011
+- id: P30851
+  exact: true
+- id: P23758
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/K%C3%B6nig's_theorem_(set_theory)
+- id: P1369
+  exact: true
+- id: P90748
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P26511
+  read:
+    - https://arxiv.org/abs/2405.00996
+- id: P23505
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Krull's_principal_ideal_theorem
+- id: P30303
+  exact: true
+- id: P1370
+  exact: true
+- id: P81475
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P24425
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/L%C3%A9vy_continuity_theorem
+- id: P1371
+- id: P29790
+  exact: true
+- id: P29054
+  read:
+    - https://arxiv.org/abs/2609.39917
+- id: P81492
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P23970
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lions%E2%80%93Lax%E2%80%93Milgram_theorem
+- id: P1372
+  exact: true
+- id: P29994
+  exact: true
+- id: P27787
+  read:
+    - https://arxiv.org/abs/1908.05879
+- id: P81478
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P24294
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nash_embedding_theorem
+- id: P1373
+- id: P29689
+  exact: true
+- id: P1374
+- id: P24497
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Skolem%E2%80%93Noether_theorem
+- id: P90834
+  read:
+    - https://en.wikipedia.org/wiki/Tsallis_entropy
+    - https://en.wikipedia.org/wiki/Statistical_mechanics
+- id: P26651
+  read:
+    - https://arxiv.org/abs/2111.05698
+- id: P30207
+  exact: true
+- id: P1375
+- id: P23540
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Van_der_Waerden's_theorem
+- id: P90756
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P29681
+  exact: true
+- id: P27522
+  read:
+    - https://arxiv.org/abs/2509.00227
+- id: P1376
+- id: P23863
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Vitali_covering_theorem
+- id: P30882
+  exact: true
+- id: P90827
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2411.19783
+- id: P1377
+- id: P23965
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Zsigmondy's_theorem
+- id: P27240
+  read:
+    - https://arxiv.org/abs/2009.03418
+- id: P31130
+  exact: true
+- id: P1378
+- id: P90751
+  read:
+    - https://en.wikipedia.org/wiki/Biomolecular_condensate
+    - https://en.wikipedia.org/wiki/Phase_separation
+- id: P23914
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kowalevski_theorem
+- id: P26399
+  read:
+    - https://arxiv.org/abs/1811.06382
+- id: P30970
+  exact: true
+- id: P1379
+  exact: true
+- id: P24515
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cochran's_theorem
+- id: P90838
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P1380
+- id: P29984
+  exact: true
+- id: P24456
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hadamard_three-circle_theorem
+- id: P28749
+  read:
+    - https://arxiv.org/abs/2011.03268
+- id: P64182
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P1381
+  exact: true
+- id: P31064
+  exact: true
+- id: P23721
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Newlander%E2%80%93Niremberg_theorem
+- id: P27644
+  read:
+    - https://arxiv.org/abs/2206.11111
+- id: P81972
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P1382
+- id: P24329
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Shirshov%E2%80%93Cohn_theorem
+- id: P29890
+  exact: true
+- id: P1383
+- id: P65016
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P29000
+  read:
+    - https://arxiv.org/abs/2403.19573
+- id: P24065
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Akra%E2%80%93Bazzi_theorem
+- id: P30403
+  exact: true
+- id: P1384
+- id: P23916
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Berry%E2%80%93Ess%C3%A9en_theorem
+- id: P81968
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P30249
+  exact: true
+- id: P27402
+  read:
+    - https://arxiv.org/abs/1905.04761
+- id: P1385
+- id: P24113
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Birkhoff%E2%80%93Von_Neumann_theorem
+- id: P29500
+  exact: true
+- id: P82055
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P1386
+- id: P27863
+  read:
+    - https://arxiv.org/abs/2208.13356
+- id: P23860
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carath%C3%A9odory's_theorem_(convex_hull)
+- id: P29853
+  exact: true
+- id: P63934
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P1387
+- id: P23870
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carmichael's_theorem
+- id: P29319
+  read:
+    - https://arxiv.org/abs/1910.05932
+- id: P30341
+  exact: true
+- id: P1388
+- id: P81986
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P24059
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cartan%E2%80%93Dieudonn%C3%A9_theorem
+- id: P1389
+- id: P29797
+  exact: true
+- id: P29199
+  read:
+    - https://arxiv.org/abs/2401.01315
+- id: P23760
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Chern%E2%80%93Gauss%E2%80%93Bonnet_theorem
+- id: P81950
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P1390
+- id: P30419
+  exact: true
+- id: P54160
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Clairaut's_theorem
+- id: P29078
+  read:
+    - https://arxiv.org/abs/1805.04219
+- id: P82029
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Radiative_forcing
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P1391
+- id: P29835
+  exact: true
+- id: P24427
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Commandino's_theorem
+- id: P2010
+- id: P81942
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P27589
+  read:
+    - https://arxiv.org/abs/1906.10061
+- id: P29724
+  exact: true
+- id: P23782
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Convolution_theorem
+- id: P2014
+- id: P81976
+  read:
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+    - https://en.wikipedia.org/wiki/General_circulation_model
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P30869
+  exact: true
+- id: P24166
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Finsler%E2%80%93Hadwiger_theorem
+- id: P26967
+  read:
+    - https://arxiv.org/abs/2606.14687
+- id: P2015
+- id: P23913
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hahn_decomposition_theorem
+- id: P81991
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P30704
+  exact: true
+- id: P878
+  exact: true
+- id: P27889
+  read:
+    - https://arxiv.org/abs/2402.00648
+- id: P24104
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hartogs's_theorem
+- id: P30295
+  exact: true
+- id: P31630
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P5
+- id: P23921
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Karhunen%E2%80%93Lo%C3%A8ve_theorem
+- id: P28613
+  read:
+    - https://arxiv.org/abs/2307.01561
+- id: P29654
+  exact: true
+- id: P1182
+  exact: true
+- id: P90889
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2201.07895
+- id: P54170
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kramers'_theorem
+- id: P409
+  exact: true
+- id: P29902
+  exact: true
+- id: P29257
+  read:
+    - https://arxiv.org/abs/2605.16542
+- id: P90808
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2203.06816
+- id: P23842
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/K%C3%BCnneth_theorem
+- id: P349
+- id: P29894
+  exact: true
+- id: P23570
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Li%C3%A9nard's_theorem
+- id: P27484
+  read:
+    - https://arxiv.org/abs/2401.14927
+- id: P90802
+  read:
+    - https://en.wikipedia.org/wiki/Generation_(particle_physics)
+    - https://en.wikipedia.org/wiki/Standard_Model
+- id: P367
+  exact: true
+- id: P29669
+  exact: true
+- id: P54231
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Maximum_power_theorem
+- id: P210
+  exact: true
+- id: P90793
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P29436
+  read:
+    - https://arxiv.org/abs/2510.02955
+- id: P29692
+  exact: true
+- id: P24308
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mordell%E2%80%93Weil_theorem
+- id: P835
+- id: P81488
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P30644
+  exact: true
+- id: P26917
+  read:
+    - https://arxiv.org/abs/2406.19506
+- id: P23831
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Myers_theorem
+- id: P987
+  exact: true
+- id: P81489
+  read:
+    - https://en.wikipedia.org/wiki/Primordial_black_hole
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://arxiv.org/abs/2403.02907
+- id: P30964
+  exact: true
+- id: P23555
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Peter%E2%80%93Weyl_theorem
+- id: P201
+  exact: true
+- id: P27608
+  read:
+    - https://arxiv.org/abs/2008.04827
+- id: P30005
+  exact: true
+- id: P90828
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P23816
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Riesz%E2%80%93Fischer_theorem
+- id: P494
+  exact: true
+- id: P28499
+  read:
+    - https://arxiv.org/abs/2609.06553
+- id: P24337
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Rosser's_theorem
+- id: P31051
+  exact: true
+- id: P778
+  exact: true
+- id: P90898
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P24218
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Structure_theorem_for_finitely_generated_modules_over_a_principal_ideal_domain
+- id: P934
+- id: P30666
+  exact: true
+- id: P28030
+  read:
+    - https://arxiv.org/abs/2205.11167
+- id: P90906
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-energy_cosmic_ray
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P24041
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Supporting_hyperplane_theorem
+- id: P1063
+  exact: true
+- id: P29885
+  exact: true
+- id: P90807
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P27928
+  read:
+    - https://arxiv.org/abs/2603.15098
+- id: P1100
+  exact: true
+- id: P54259
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Taylor%E2%80%93Proudman_theorem
+- id: P29498
+  exact: true
+- id: P12
+  exact: true
+- id: P90904
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://en.wikipedia.org/wiki/Cuprate_superconductor
+    - https://arxiv.org/abs/2606.29249
+- id: P23562
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Uniformization_theorem
+- id: P26624
+  read:
+    - https://arxiv.org/abs/2006.05225
+- id: P31181
+  exact: true
+- id: P542
+  exact: true
+- id: P24430
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Universal_coefficient_theorem
+- id: P90881
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P30451
+  exact: true
+- id: P26764
+  read:
+    - https://arxiv.org/abs/2607.12597
+- id: P626
+  exact: true
+- id: P23628
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Van_Schooten's_theorem
+- id: P90844
+  read:
+    - https://en.wikipedia.org/wiki/Neutron_star
+    - https://en.wikipedia.org/wiki/Glitch_(astronomy)
+    - https://en.wikipedia.org/wiki/Superfluidity
+    - https://arxiv.org/abs/2609.01022
+- id: P29590
+  exact: true
+- id: P627
+- id: P54253
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Wigner%E2%80%93Eckart_theorem
+- id: P27587
+  read:
+    - https://arxiv.org/abs/1905.06692
+- id: P29992
+  exact: true
+- id: P90901
+  read:
+    - https://en.wikipedia.org/wiki/Many-body_localization
+    - https://en.wikipedia.org/wiki/Anderson_localization
+    - https://arxiv.org/abs/2403.07111
+- id: P669
+  exact: true
+- id: P23772
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ado's_theorem
+- id: P28118
+  read:
+    - https://arxiv.org/abs/2605.06845
+- id: P30759
+  exact: true
+- id: P704
+  exact: true
+- id: P90897
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_tunnelling
+    - https://en.wikipedia.org/wiki/Attosecond_physics
+- id: P24443
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Brun%E2%80%93Titchmarsh_theorem
+- id: P91
+- id: P30351
+  exact: true
+- id: P24358
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Burnside's_theorem
+- id: P28540
+  read:
+    - https://arxiv.org/abs/1903.11484
+- id: P90762
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P124
+  exact: true
+- id: P29820
+  exact: true
+- id: P23978
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Marden's_theorem
+- id: P81482
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P26798
+  read:
+    - https://arxiv.org/abs/1803.01603
+- id: P263
+  exact: true
+- id: P23843
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Runge's_theorem
+- id: P29721
+  exact: true
+- id: P81493
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P283
+- id: P28143
+  read:
+    - https://arxiv.org/abs/2611.29726
+- id: P23797
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tutte_theorem
+- id: P30733
+  exact: true
+- id: P340
+- id: P81485
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P23575
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weierstrass_preparation_theorem
+- id: P30848
+  exact: true
+- id: P27994
+  read:
+    - https://arxiv.org/abs/1911.13095
+- id: P394
+  exact: true
+- id: P24525
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bendixson%E2%80%93Dulac_theorem
+- id: P90859
+  read:
+    - https://en.wikipedia.org/wiki/Tsallis_entropy
+    - https://en.wikipedia.org/wiki/Statistical_mechanics
+- id: P30946
+  exact: true
+- id: P416
+  exact: true
+- id: P26715
+  read:
+    - https://arxiv.org/abs/2410.22259
+- id: P23741
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Berge's_theorem
+- id: P90757
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P30719
+  exact: true
+- id: P596
+- id: P24230
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Besicovitch_covering_theorem
+- id: P28099
+  read:
+    - https://arxiv.org/abs/2506.23498
+- id: P30966
+  exact: true
+- id: P686
+- id: P90934
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2411.19783
+- id: P54210
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Betti's_theorem
+- id: P743
+- id: P30845
+  exact: true
+- id: P27951
+  read:
+    - https://arxiv.org/abs/2610.17046
+- id: P90770
+  read:
+    - https://en.wikipedia.org/wiki/Biomolecular_condensate
+    - https://en.wikipedia.org/wiki/Phase_separation
+- id: P23968
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Boolean_prime_ideal_theorem
+- id: P789
+- id: P30257
+  exact: true
+- id: P23718
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carath%C3%A9odory's_extension_theorem
+- id: P90839
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P29240
+  read:
+    - https://arxiv.org/abs/2512.04807
+- id: P876
+  exact: true
+- id: P29723
+  exact: true
+- id: P24143
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cartan%E2%80%93Hadamard_theorem
+- id: P64184
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P935
+  exact: true
+- id: P28485
+  read:
+    - https://arxiv.org/abs/2601.11376
+- id: P31179
+  exact: true
+- id: P23724
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cayley%E2%80%93Salmon_theorem
+- id: P936
+  exact: true
+- id: P81990
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P30728
+  exact: true
+- id: P23867
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/De_Bruijn%E2%80%93Erd%C5%91s_theorem_(graph_theory)
+- id: P27923
+  read:
+    - https://arxiv.org/abs/2602.11999
+- id: P939
+- id: P65017
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P23932
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/De_Bruijn%E2%80%93Erd%C5%91s_theorem_(incidence_geometry)
+- id: P29615
+  exact: true
+- id: P950
+  exact: true
+- id: P29421
+  read:
+    - https://arxiv.org/abs/2504.12293
+- id: P24494
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Envelope_theorem
+- id: P81981
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P29754
+  exact: true
+- id: P963
+  exact: true
+- id: P54220
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fluctuation_theorem
+- id: P28634
+  read:
+    - https://arxiv.org/abs/2405.18079
+- id: P29682
+  exact: true
+- id: P1048
+- id: P63935
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P24033
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Frobenius_theorem_(differential_topology)
+- id: P1074
+  exact: true
+- id: P30947
+  exact: true
+- id: P28024
+  read:
+    - https://arxiv.org/abs/2112.10140
+- id: P82000
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P54181
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Furry's_theorem
+- id: P1085
+  exact: true
+- id: P30216
+  exact: true
+- id: P81975
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P27188
+  read:
+    - https://arxiv.org/abs/2610.29846
+- id: P23712
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem
+- id: P1129
+- id: P30862
+  exact: true
+- id: P54258
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Helmholtz's_theorems
+- id: P82043
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Radiative_forcing
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P1130
+  exact: true
+- id: P28301
+  read:
+    - https://arxiv.org/abs/2606.24685
+- id: P30025
+  exact: true
+- id: P24346
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert's_theorem_90
+- id: P1189
+  exact: true
+- id: P81992
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P29973
+  exact: true
+- id: P27685
+  read:
+    - https://arxiv.org/abs/2406.06733
+- id: P24060
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hinge_theorem
+- id: P1208
+- id: P31696
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P30115
+  exact: true
+- id: P24300
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Holditch's_theorem
+- id: P11
+- id: P29314
+  read:
+    - https://arxiv.org/abs/1908.01366
+- id: P90927
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2201.07895
+- id: P31029
+  exact: true
+- id: P24063
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kleene_fixed-point_theorem
+- id: P291
+  exact: true
+- id: P26500
+  read:
+    - https://arxiv.org/abs/2308.11832
+- id: P29559
+  exact: true
+- id: P90809
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2203.06816
+- id: P23789
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kolmogorov's_three-series_theorem
+- id: P302
+  exact: true
+- id: P23634
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lebesgue's_decomposition_theorem
+- id: P318
+  exact: true
+- id: P30735
+  exact: true
+- id: P90803
+  read:
+    - https://en.wikipedia.org/wiki/Color_confinement
+    - https://en.wikipedia.org/wiki/Quark
+- id: P26688
+  read:
+    - https://arxiv.org/abs/2309.01893
+- id: P420
+  exact: true
+- id: P23966
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lebesgue's_density_theorem
+- id: P30014
+  exact: true
+- id: P90794
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P29206
+  read:
+    - https://arxiv.org/abs/2406.16760
+- id: P456
+  exact: true
+- id: P24404
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Midy's_theorem
+- id: P31069
+  exact: true
+- id: P81497
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P535
+- id: P24341
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Noether's_second_theorem
+- id: P26761
+  read:
+    - https://arxiv.org/abs/2605.13567
+- id: P30164
+  exact: true
+- id: P554
+- id: P81500
+  read:
+    - https://en.wikipedia.org/wiki/Primordial_black_hole
+    - https://en.wikipedia.org/wiki/Dark_matter
+    - https://arxiv.org/abs/2403.02907
+- id: P54161
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Optical_theorem
+- id: P30974
+  exact: true
+- id: P26556
+  read:
+    - https://arxiv.org/abs/2604.28116
+- id: P576
+- id: P23599
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Paris%E2%80%93Harrington_theorem
+- id: P90877
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P31062
+  exact: true
+- id: P589
+- id: P24286
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Pasch's_theorem
+- id: P28254
+  read:
+    - https://arxiv.org/abs/2409.06655
+- id: P90923
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P30708
+  exact: true
+- id: P629
+- id: P23778
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Birkhoff%E2%80%93Witt_theorem
+- id: P29163
+  read:
+    - https://arxiv.org/abs/2209.13571
+- id: P90875
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P29793
+  exact: true
+- id: P652
+- id: P24187
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Six_circles_theorem
+- id: P654
+  exact: true
+- id: P30077
+  exact: true
+- id: P90894
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P29095
+  read:
+    - https://arxiv.org/abs/1902.03207
+- id: P23725
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sophie_Germain's_theorem
+- id: P700
+  exact: true
+- id: P30953
+  exact: true
+- id: P23637
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sperner's_theorem
+- id: P90933
+  read:
+    - https://en.wikipedia.org/wiki/Many-body_localization
+    - https://en.wikipedia.org/wiki/Anderson_localization
+    - https://arxiv.org/abs/2403.07111
+- id: P28503
+  read:
+    - https://arxiv.org/abs/2609.15591
+- id: P787
+- id: P29585
+  exact: true
+- id: P23747
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Szemer%C3%A9di%E2%80%93Trotter_theorem
+- id: P90763
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P902
+- id: P26588
+  read:
+    - https://arxiv.org/abs/1804.03165
+- id: P23576
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Von_Staudt%E2%80%93Clausen_theorem
+- id: P31109
+  exact: true
+- id: P955
+- id: P81487
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P23930
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Baker's_theorem
+- id: P30805
+  exact: true
+- id: P29416
+  read:
+    - https://arxiv.org/abs/2501.12805
+- id: P978
+  exact: true
+- id: P81503
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P24420
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Binomial_inverse_theorem
+- id: P31102
+  exact: true
+- id: P1095
+- id: P28572
+  read:
+    - https://arxiv.org/abs/2108.13284
+- id: P24144
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Clifford's_circle_theorems
+- id: P81499
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29569
+  exact: true
+- id: P1209
+  exact: true
+- id: P23853
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/H%C3%B6lder's_theorem
+- id: P28487
+  read:
+    - https://arxiv.org/abs/2603.22610
+- id: P90860
+  read:
+    - https://en.wikipedia.org/wiki/Tsallis_entropy
+    - https://en.wikipedia.org/wiki/Statistical_mechanics
+- id: P30200
+  exact: true
+- id: P10
+- id: P24151
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Koebe_1%2F4_theorem
+- id: P112
+- id: P31076
+  exact: true
+- id: P90772
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P26870
+  read:
+    - https://arxiv.org/abs/2208.08325
+- id: P23934
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lattice_theorem
+- id: P125
+- id: P29588
+  exact: true
+- id: P90866
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P23991
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lax&ndash;Richtmyer_theorem
+- id: P26977
+  read:
+    - https://arxiv.org/abs/2609.34958
+- id: P205
+  exact: true
+- id: P30397
+  exact: true
+- id: P24350
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Matiyasevich's_theorem
+- id: P64185
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P214
+- id: P29408
+  read:
+    - https://arxiv.org/abs/2410.14962
+- id: P30184
+  exact: true
+- id: P24162
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Paley&ndash;Wiener_theorem
+- id: P82034
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P216
+- id: P30024
+  exact: true
+- id: P24370
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Post's_theorem
+- id: P28514
+  read:
+    - https://arxiv.org/abs/2610.40321
+- id: P261
+  exact: true
+- id: P65018
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P23608
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/15_and_290_theorems
+- id: P30505
+  exact: true
+- id: P264
+  exact: true
+- id: P28025
+  read:
+    - https://arxiv.org/abs/2112.12891
+- id: P81987
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P24433
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Balinski's_theorem
+- id: P30013
+  exact: true
+- id: P301
+  exact: true
+- id: P23517
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Birkhoff%E2%80%93Grothendieck_theorem
+- id: P27905
+  read:
+    - https://arxiv.org/abs/2503.23286
+- id: P63936
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P29675
+  exact: true
+- id: P358
+  exact: true
+- id: P24127
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bloch's_theorem_(complex_variables)
+- id: P413
+  exact: true
+- id: P30358
+  exact: true
+- id: P82001
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P29273
+  read:
+    - https://arxiv.org/abs/2611.14735
+- id: P24417
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Chebotarev's_density_theorem
+- id: P423
+- id: P30920
+  exact: true
+- id: P82002
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P26515
+  read:
+    - https://arxiv.org/abs/2406.06094
+- id: P24521
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Chevalley%E2%80%93Warning_theorem
+- id: P441
+- id: P30731
+  exact: true
+- id: P82036
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P24008
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Continuous_mapping_theorem
+- id: P460
+  exact: true
+- id: P28868
+  read:
+    - https://arxiv.org/abs/2609.31489
+- id: P31169
+  exact: true
+- id: P23697
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cox's_theorem
+- id: P31770
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P504
+- id: P30002
+  exact: true
+- id: P28467
+  read:
+    - https://arxiv.org/abs/2507.14473
+- id: P23496
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Diller%E2%80%93Dress_theorem
+- id: P525
+  exact: true
+- id: P90928
+  read:
+    - https://en.wikipedia.org/wiki/Particle_accelerator
+    - https://en.wikipedia.org/wiki/Plasma_acceleration
+    - https://arxiv.org/abs/2201.07895
+- id: P30916
+  exact: true
+- id: P24133
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Donsker's_theorem
+- id: P556
+- id: P27414
+  read:
+    - https://arxiv.org/abs/2002.10323
+- id: P90815
+  read:
+    - https://en.wikipedia.org/wiki/Closed_timelike_curve
+    - https://en.wikipedia.org/wiki/Wormhole
+- id: P29959
+  exact: true
+- id: P24145
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Equal_incircles_theorem
+- id: P559
+- id: P27054
+  read:
+    - https://arxiv.org/abs/2111.07097
+- id: P90806
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P29755
+  exact: true
+- id: P617
+- id: P24137
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Equidistribution_theorem
+- id: P651
+- id: P23929
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Anning_theorem
+- id: P81498
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P30305
+  exact: true
+- id: P27709
+  read:
+    - https://arxiv.org/abs/2506.17118
+- id: P657
+- id: P23601
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ko%E2%80%93Rado_theorem
+- id: P29958
+  exact: true
+- id: P90878
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P26776
+  read:
+    - https://arxiv.org/abs/2609.13765
+- id: P692
+  exact: true
+- id: P24249
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Excision_theorem
+- id: P29975
+  exact: true
+- id: P90924
+  read:
+    - https://en.wikipedia.org/wiki/Higgs_boson
+    - https://en.wikipedia.org/wiki/Physics_beyond_the_Standard_Model
+    - https://arxiv.org/abs/1905.00382
+- id: P724
+- id: P54222
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fisher_separation_theorem
+- id: P29428
+  read:
+    - https://arxiv.org/abs/2506.12424
+- id: P31170
+  exact: true
+- id: P90886
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P766
+  exact: true
+- id: P54156
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Folk_theorem_(game_theory)
+- id: P30559
+  exact: true
+- id: P28398
+  read:
+    - https://arxiv.org/abs/2208.13758
+- id: P811
+- id: P90907
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P23950
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Friendship_theorem
+- id: P30927
+  exact: true
+- id: P830
+  exact: true
+- id: P24121
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gelfand%E2%80%93Naimark_theorem
+- id: P27665
+  read:
+    - https://arxiv.org/abs/2307.16794
+- id: P90905
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P30267
+  exact: true
+- id: P867
+- id: P23808
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hadwiger's_theorem
+- id: P81490
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P28079
+  read:
+    - https://arxiv.org/abs/2410.17379
+- id: P29637
+  exact: true
+- id: P897
+  exact: true
+- id: P24192
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hardy's_theorem
+- id: P81508
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P918
+  exact: true
+- id: P30525
+  exact: true
+- id: P28253
+  read:
+    - https://arxiv.org/abs/2407.20169
+- id: P24317
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hirzebruch%E2%80%93Riemann%E2%80%93Roch_theorem
+- id: P975
+- id: P30751
+  exact: true
+- id: P81502
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P24169
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hjelmslev's_theorem
+- id: P28797
+  read:
+    - https://arxiv.org/abs/2307.06194
+- id: P976
+- id: P30327
+  exact: true
+- id: P23645
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Holland's_schema_theorem
+- id: P90796
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P977
+- id: P26510
+  read:
+    - https://arxiv.org/abs/2404.17458
+- id: P23701
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hurwitz's_theorem_(normed_division_algebras)
+- id: P31176
+  exact: true
+- id: P90916
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P1013
+  exact: true
+- id: P23682
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Immerman%E2%80%93Szelepcs%C3%A9nyi_theorem
+- id: P29544
+  exact: true
+- id: P27613
+  read:
+    - https://arxiv.org/abs/2012.05118
+- id: P1038
+  exact: true
+- id: P64186
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24374
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Jacobi's_four-square_theorem
+- id: P29634
+  exact: true
+- id: P1047
+- id: P26980
+  read:
+    - https://arxiv.org/abs/2610.05068
+- id: P82035
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Reproducibility
+    - https://arxiv.org/abs/2608.05179
+- id: P24140
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Jordan%E2%80%93Sch%C3%B6nflies_theorem
+- id: P30442
+  exact: true
+- id: P1084
+  exact: true
+- id: P23791
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kirszbraun_theorem
+- id: P65019
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P27320
+  read:
+    - https://arxiv.org/abs/2408.10728
+- id: P30488
+  exact: true
+- id: P1109
+- id: P24434
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kolmogorov_extension_theorem
+- id: P82009
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P1154
+  exact: true
+- id: P29595
+  exact: true
+- id: P26533
+  read:
+    - https://arxiv.org/abs/2504.19893
+- id: P23993
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Le_Cam's_theorem
+- id: P1180
+- id: P30833
+  exact: true
+- id: P63937
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P54159
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/May's_theorem
+- id: P27508
+  read:
+    - https://arxiv.org/abs/2503.11610
+- id: P1204
+  exact: true
+- id: P30621
+  exact: true
+- id: P82012
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P24298
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mazur%E2%80%93Ulam_theorem
+- id: P61
+- id: P28310
+  read:
+    - https://arxiv.org/abs/2609.31617
+- id: P30500
+  exact: true
+- id: P23852
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mergelyan's_theorem
+- id: P82054
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P62
+- id: P30571
+  exact: true
+- id: P23729
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Meusnier's_theorem
+- id: P29390
+  read:
+    - https://arxiv.org/abs/2310.10000
+- id: P100
+- id: P82059
+  read:
+    - https://en.wikipedia.org/wiki/Earth_system_science
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P30470
+  exact: true
+- id: P24042
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mitchell's_embedding_theorem
+- id: P121
+- id: P29215
+  read:
+    - https://arxiv.org/abs/2410.18269
+- id: P32361
+  read:
+    - https://en.wikipedia.org/wiki/Blue_carbon
+    - https://en.wikipedia.org/wiki/Mangrove
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+- id: P24126
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nagata%E2%80%93Smirnov_metrization_theorem
+- id: P30137
+  exact: true
+- id: P150
+- id: P90816
+  read:
+    - https://en.wikipedia.org/wiki/Gauge_theory
+    - https://en.wikipedia.org/wiki/Fundamental_interaction
+- id: P26940
+  read:
+    - https://arxiv.org/abs/2507.10266
+- id: P54199
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/No_free_lunch_theorem
+- id: P30001
+  exact: true
+- id: P169
+- id: P54207
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/No-communication_theorem
+- id: P90836
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P187
+- id: P30063
+  exact: true
+- id: P28261
+  read:
+    - https://arxiv.org/abs/2412.01811
+- id: P24476
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/PCP_theorem
+- id: P222
+  exact: true
+- id: P81501
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P30251
+  exact: true
+- id: P27567
+  read:
+    - https://arxiv.org/abs/1803.00792
+- id: P23891
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Planar_separator_theorem
+- id: P232
+- id: P30037
+  exact: true
+- id: P90902
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P24276
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Principal_axis_theorem
+- id: P292
+- id: P29415
+  read:
+    - https://arxiv.org/abs/2412.18558
+- id: P30129
+  exact: true
+- id: P90899
+  read:
+    - https://en.wikipedia.org/wiki/Strongly_correlated_material
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+    - https://arxiv.org/abs/2010.00584
+- id: P24092
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Prokhorov's_theorem
+- id: P304
+  exact: true
+- id: P29576
+  exact: true
+- id: P27367
+  read:
+    - https://arxiv.org/abs/2608.15219
+- id: P24398
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Robbins_theorem
+- id: P90938
+  read:
+    - https://en.wikipedia.org/wiki/Room-temperature_superconductor
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P305
+- id: P29780
+  exact: true
+- id: P24518
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Separating_axis_theorem
+- id: P323
+  exact: true
+- id: P28825
+  read:
+    - https://arxiv.org/abs/2410.21057
+- id: P90936
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P31095
+  exact: true
+- id: P329
+- id: P24279
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Siegel%E2%80%93Walfisz_theorem
+- id: P81491
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P28050
+  read:
+    - https://arxiv.org/abs/2309.01388
+- id: P30535
+  exact: true
+- id: P346
+- id: P23648
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Skorokhod's_representation_theorem
+- id: P81509
+  read:
+    - https://en.wikipedia.org/wiki/Uranus
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus_Orbiter_and_Probe
+    - https://arxiv.org/abs/2401.08900
+- id: P353
+- id: P31048
+  exact: true
+- id: P23632
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Smn_theorem
+- id: P28856
+  read:
+    - https://arxiv.org/abs/2607.11225
+- id: P368
+  exact: true
+- id: P23727
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Soul_theorem
+- id: P81507
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29789
+  exact: true
+- id: P27731
+  read:
+    - https://arxiv.org/abs/2603.26921
+- id: P374
+  exact: true
+- id: P23896
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tijdeman's_theorem
+- id: P30464
+  exact: true
+- id: P90823
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P375
+- id: P23611
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tverberg's_theorem
+- id: P28489
+  read:
+    - https://arxiv.org/abs/2604.16653
+- id: P29680
+  exact: true
+- id: P90932
+  read:
+    - https://en.wikipedia.org/wiki/Soft_matter
+    - https://en.wikipedia.org/wiki/Soil_mechanics
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://arxiv.org/abs/2308.00162
+- id: P377
+- id: P24291
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Vitali_convergence_theorem
+- id: P29846
+  exact: true
+- id: P27826
+  read:
+    - https://arxiv.org/abs/2103.10004
+- id: P64187
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P393
+- id: P23574
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Whitehead_theorem
+- id: P30533
+  exact: true
+- id: P399
+- id: P65020
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P29099
+  read:
+    - https://arxiv.org/abs/1907.00160
+- id: P23910
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Whitney_embedding_theorem
+- id: P30463
+  exact: true
+- id: P408
+  exact: true
+- id: P24131
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Borel%E2%80%93Carath%C3%A9odory_theorem
+- id: P82017
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P28850
+  read:
+    - https://arxiv.org/abs/2602.08721
+- id: P29706
+  exact: true
+- id: P448
+- id: P24326
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Constant_chord_theorem
+- id: P63953
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P503
+- id: P30366
+  exact: true
+- id: P26605
+  read:
+    - https://arxiv.org/abs/1906.10332
+- id: P23769
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Grothendieck%E2%80%93Hirzebruch%E2%80%93Riemann%E2%80%93Roch_theorem
+- id: P533
+- id: P82042
+  read:
+    - https://en.wikipedia.org/wiki/Cloud_feedback
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+    - https://en.wikipedia.org/wiki/Coupled_Model_Intercomparison_Project
+- id: P29814
+  exact: true
+- id: P23626
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hellinger&ndash;Toeplitz_theorem
+- id: P28774
+  read:
+    - https://arxiv.org/abs/2201.00125
+- id: P611
+  exact: true
+- id: P30608
+  exact: true
+- id: P82060
+  read:
+    - https://en.wikipedia.org/wiki/Polar_amplification
+    - https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
+    - https://en.wikipedia.org/wiki/Jet_stream
+- id: P23561
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lie's_theorem
+- id: P619
+- id: P28164
+  read:
+    - https://arxiv.org/abs/1903.01420
+- id: P24124
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Abelian_and_Tauberian_theorems
+- id: P30081
+  exact: true
+- id: P90817
+  read:
+    - https://en.wikipedia.org/wiki/Theory_of_relativity
+    - https://en.wikipedia.org/wiki/Modern_searches_for_Lorentz_violation
+- id: P643
+  exact: true
+- id: P23847
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Alexandrov's_uniqueness_theorem
+- id: P30703
+  exact: true
+- id: P27681
+  read:
+    - https://arxiv.org/abs/2403.04911
+- id: P90849
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P650
+  exact: true
+- id: P23699
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ap%C3%A9ry's_theorem
+- id: P31154
+  exact: true
+- id: P690
+- id: P81515
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P26842
+  read:
+    - https://arxiv.org/abs/2009.12189
+- id: P23543
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Basu's_theorem
+- id: P30117
+  exact: true
+- id: P697
+  exact: true
+- id: P90935
+  read:
+    - https://en.wikipedia.org/wiki/Exotic_star
+    - https://en.wikipedia.org/wiki/Event_horizon
+    - https://en.wikipedia.org/wiki/Black_hole
+    - https://arxiv.org/abs/2505.09014
+- id: P24235
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Blum's_speedup_theorem
+- id: P28222
+  read:
+    - https://arxiv.org/abs/2304.01381
+- id: P30934
+  exact: true
+- id: P723
+- id: P23580
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carath%C3%A9odory's_theorem_(conformal_mapping)
+- id: P90937
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_physics
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+    - https://arxiv.org/abs/2608.26207
+- id: P751
+  exact: true
+- id: P29776
+  exact: true
+- id: P27511
+  read:
+    - https://arxiv.org/abs/2504.09429
+- id: P23497
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Caristi_fixed-point_theorem
+- id: P770
+  exact: true
+- id: P81494
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P30281
+  exact: true
+- id: P24361
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Castelnuovo_theorem
+- id: P27376
+  read:
+    - https://arxiv.org/abs/2610.00275
+- id: P772
+  exact: true
+- id: P81511
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29839
+  exact: true
+- id: P54194
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Coleman%E2%80%93Mandula_theorem
+- id: P805
+  exact: true
+- id: P27234
+  read:
+    - https://arxiv.org/abs/2005.12115
+- id: P30356
+  exact: true
+- id: P90864
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P23696
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Craig's_interpolation_theorem
+- id: P813
+- id: P29823
+  exact: true
+- id: P24222
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Wold_theorem
+- id: P29038
+  read:
+    - https://arxiv.org/abs/2602.19989
+- id: P64188
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P827
+- id: P30410
+  exact: true
+- id: P24135
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem
+- id: P841
+- id: P65021
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P28813
+  read:
+    - https://arxiv.org/abs/2403.03782
+- id: P23733
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Denjoy%E2%80%93Luzin_theorem
+- id: P29638
+  exact: true
+- id: P856
+- id: P82018
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P27369
+  read:
+    - https://arxiv.org/abs/2608.24930
+- id: P23868
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dimension_theorem_for_vector_spaces
+- id: P30359
+  exact: true
+- id: P868
+  exact: true
+- id: P63954
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P24091
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ginzburg%E2%80%93Ziv_theorem
+- id: P882
+- id: P29510
+  exact: true
+- id: P28871
+  read:
+    - https://arxiv.org/abs/2610.22875
+- id: P24011
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fenchel%E2%80%93Moreau_theorem
+- id: P90818
+  read:
+    - https://en.wikipedia.org/wiki/State_of_matter
+    - https://en.wikipedia.org/wiki/Condensed_matter_physics
+- id: P887
+  exact: true
+- id: P29953
+  exact: true
+- id: P26987
+  read:
+    - https://arxiv.org/abs/1803.00324
+- id: P23803
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fisher%E2%80%93Tippett%E2%80%93Gnedenko_theorem
+- id: P890
+  exact: true
+- id: P90862
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P29775
+  exact: true
+- id: P54256
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fundamental_theorem_of_arbitrage-free_pricing
+- id: P920
+- id: P28554
+  read:
+    - https://arxiv.org/abs/2003.13651
+- id: P31060
+  exact: true
+- id: P81516
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P54200
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/FWL_theorem
+- id: P940
+- id: P29887
+  exact: true
+- id: P27439
+  read:
+    - https://arxiv.org/abs/2105.06985
+- id: P81495
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P23951
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gleason's_theorem
+- id: P946
+- id: P31039
+  exact: true
+- id: P961
+- id: P23665
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Graph_structure_theorem
+- id: P81514
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P27549
+  read:
+    - https://arxiv.org/abs/2610.02064
+- id: P29506
+  exact: true
+- id: P967
+- id: P23742
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gromov's_compactness_theorem_(geometry)
+- id: P90900
+  read:
+    - https://en.wikipedia.org/wiki/Active_matter
+    - https://en.wikipedia.org/wiki/Self-propelled_particles
+    - https://en.wikipedia.org/wiki/Pattern_formation
+    - https://arxiv.org/abs/2107.00724
+- id: P26577
+  read:
+    - https://arxiv.org/abs/2610.30415
+- id: P30782
+  exact: true
+- id: P983
+  exact: true
+- id: P23811
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gross%E2%80%93Zagier_theorem
+- id: P64189
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P1000
+- id: P30192
+  exact: true
+- id: P24148
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gr%C3%B6tzsch's_theorem
+- id: P29363
+  read:
+    - https://arxiv.org/abs/2205.02109
+- id: P65022
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P1026
+- id: P54245
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Haag's_theorem
+- id: P30787
+  exact: true
+- id: P28483
+  read:
+    - https://arxiv.org/abs/2601.04353
+- id: P1066
+- id: P23641
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_maximal_theorem
+- id: P82047
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P29914
+  exact: true
+- id: P1070
+  exact: true
+- id: P23810
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Harnack's_curve_theorem
+- id: P27831
+  read:
+    - https://arxiv.org/abs/2104.07764
+- id: P31013
+  exact: true
+- id: P63955
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P1102
+  exact: true
+- id: P24254
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hartogs's_extension_theorem
+- id: P30241
+  exact: true
+- id: P90847
+  read:
+    - https://en.wikipedia.org/wiki/Topological_order
+    - https://en.wikipedia.org/wiki/Topological_insulator
+- id: P27470
+  read:
+    - https://arxiv.org/abs/2303.13454
+- id: P1111
+- id: P23864
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hasse's_theorem_on_elliptic_curves
+- id: P30951
+  exact: true
+- id: P1118
+  exact: true
+- id: P90863
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P27172
+  read:
+    - https://arxiv.org/abs/2609.00777
+- id: P24136
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Herbrand%E2%80%93Ribet_theorem
+- id: P30179
+  exact: true
+- id: P1127
+- id: P81517
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P24241
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert's_theorem_(differential_geometry)
+- id: P28314
+  read:
+    - https://arxiv.org/abs/2610.06521
+- id: P30984
+  exact: true
+- id: P1132
+  exact: true
+- id: P54217
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kochen%E2%80%93Specker_theorem
+- id: P81496
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P1167
+- id: P30274
+  exact: true
+- id: P28009
+  read:
+    - https://arxiv.org/abs/2011.07244
+- id: P24219
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kronecker's_theorem
+- id: P81519
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P1190
+- id: P30910
+  exact: true
+- id: P24412
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Krylov%E2%80%93Bogolyubov_theorem
+- id: P29459
+  read:
+    - https://arxiv.org/abs/2607.19412
+- id: P1193
+  exact: true
+- id: P64190
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P31028
+  exact: true
+- id: P24474
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ladner's_theorem
+- id: P1194
+- id: P29204
+  read:
+    - https://arxiv.org/abs/2405.04703
+- id: P65023
+  read:
+    - https://en.wikipedia.org/wiki/Quantitative_comparative_linguistics
+    - https://en.wikipedia.org/wiki/Comparative_method
+    - https://en.wikipedia.org/wiki/Historical_linguistics
+- id: P30763
+  exact: true
+- id: P23529
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lefschetz_hyperplane_theorem
+- id: P1217
+- id: P23989
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lindstr%C3%B6m's_theorem
+- id: P29490
+  exact: true
+- id: P82057
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P27793
+  read:
+    - https://arxiv.org/abs/1911.10590
+- id: P22
+- id: P24376
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Linear_speedup_theorem
+- id: P30340
+  exact: true
+- id: P63967
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P49
+- id: P27491
+  read:
+    - https://arxiv.org/abs/2405.03472
+- id: P23627
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lochs's_theorem
+- id: P29888
+  exact: true
+- id: P65
+  exact: true
+- id: P90857
+  read:
+    - https://en.wikipedia.org/wiki/False_vacuum
+    - https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe
+- id: P24250
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Monsky's_theorem
+- id: P27106
+  read:
+    - https://arxiv.org/abs/2405.11725
+- id: P29611
+  exact: true
+- id: P102
+- id: P90873
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P23578
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mostow_rigidity_theorem
+- id: P116
+- id: P29647
+  exact: true
+- id: P27149
+  read:
+    - https://arxiv.org/abs/2601.18715
+- id: P54218
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/No-deleting_theorem
+- id: P81518
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+    - https://en.wikipedia.org/wiki/O-type_star
+    - https://en.wikipedia.org/wiki/Supernova
+    - https://arxiv.org/abs/2209.04165
+- id: P145
+- id: P29866
+  exact: true
+- id: P23644
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Non-squeezing_theorem
+- id: P29433
+  read:
+    - https://arxiv.org/abs/2509.02319
+- id: P151
+- id: P81504
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P30563
+  exact: true
+- id: P24503
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Phragm%C3%A9n%E2%80%93Lindel%C3%B6f_theorem
+- id: P186
+- id: P27732
+  read:
+    - https://arxiv.org/abs/2603.29048
+- id: P81520
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P30693
+  exact: true
+- id: P54171
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Positive_energy_theorem
+- id: P191
+- id: P30963
+  exact: true
+- id: P64191
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P26671
+  read:
+    - https://arxiv.org/abs/2212.11995
+- id: P23678
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem_for_surfaces
+- id: P198
+- id: P30553
+  exact: true
+- id: P24480
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ryll-Nardzewski_fixed-point_theorem
+- id: P81913
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P218
+  exact: true
+- id: P26727
+  read:
+    - https://arxiv.org/abs/2504.21204
+- id: P29567
+  exact: true
+- id: P24490
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Shannon's_expansion_theorem
+- id: P223
+- id: P63981
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P26799
+  read:
+    - https://arxiv.org/abs/1804.03752
+- id: P24147
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Shirshov%E2%80%93Witt_theorem
+- id: P30178
+  exact: true
+- id: P240
+- id: P90895
+  read:
+    - https://en.wikipedia.org/wiki/QCD_matter
+    - https://en.wikipedia.org/wiki/Phase_diagram
+- id: P24438
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sobolev_embedding_theorem
+- id: P243
+- id: P30156
+  exact: true
+- id: P29036
+  read:
+    - https://arxiv.org/abs/2601.00674
+- id: P90874
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P23501
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Stark%E2%80%93Heegner_theorem
+- id: P269
+  exact: true
+- id: P29628
+  exact: true
+- id: P27487
+  read:
+    - https://arxiv.org/abs/2403.15929
+- id: P24312
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Steinhaus_theorem
+- id: P270
+- id: P81505
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P29934
+  exact: true
+- id: P24462
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Steinitz_theorem
+- id: P272
+- id: P28910
+  read:
+    - https://arxiv.org/abs/1909.08577
+- id: P81521
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_science
+    - https://en.wikipedia.org/wiki/Solar_System
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+    - https://arxiv.org/abs/2211.04474
+- id: P29841
+  exact: true
+- id: P288
+- id: P23495
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Thomsen's_theorem
+- id: P31171
+  exact: true
+- id: P64192
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P29440
+  read:
+    - https://arxiv.org/abs/2511.16208
+- id: P307
+- id: P23881
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Time_hierarchy_theorem
+- id: P29817
+  exact: true
+- id: P81930
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P327
+  exact: true
+- id: P24188
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tits_alternative
+- id: P28688
+  read:
+    - https://arxiv.org/abs/2609.31689
+- id: P30545
+  exact: true
+- id: P337
+- id: P23753
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Wagner's_theorem
+- id: P63994
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P28299
+  read:
+    - https://arxiv.org/abs/2606.15086
+- id: P30404
+  exact: true
+- id: P342
+  exact: true
+- id: P23516
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Belyi's_theorem
+- id: P90908
+  read:
+    - https://en.wikipedia.org/wiki/Theory_of_everything
+    - https://en.wikipedia.org/wiki/Mathematical_formulation_of_quantum_mechanics
+- id: P359
+  exact: true
+- id: P29881
+  exact: true
+- id: P24419
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dunford%E2%80%93Pettis_theorem
+- id: P29392
+  read:
+    - https://arxiv.org/abs/2310.20600
+- id: P90883
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P382
+  exact: true
+- id: P30628
+  exact: true
+- id: P23837
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lehmann%E2%80%93Scheff%C3%A9_theorem
+- id: P29450
+  read:
+    - https://arxiv.org/abs/2605.09210
+- id: P81506
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P385
+  exact: true
+- id: P23723
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Moore%E2%80%93Aronszajn_theorem
+- id: P31023
+  exact: true
+- id: P400
+  exact: true
+- id: P24258
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ostrowski%E2%80%93Hadamard_gap_theorem
+- id: P28125
+  read:
+    - https://arxiv.org/abs/2606.22614
+- id: P64194
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30753
+  exact: true
+- id: P404
+  exact: true
+- id: P23652
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Albert%E2%80%93Brauer%E2%80%93Hasse%E2%80%93Noether_theorem
+- id: P81931
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P30519
+  exact: true
+- id: P28535
+  read:
+    - https://arxiv.org/abs/1810.05317
+- id: P422
+- id: P24440
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Aumann's_agreement_theorem
+- id: P30007
+  exact: true
+- id: P63995
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P440
+  exact: true
+- id: P29169
+  read:
+    - https://arxiv.org/abs/2210.14883
+- id: P23513
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ax%E2%80%93Grothendieck_theorem
+- id: P29752
+  exact: true
+- id: P451
+  exact: true
+- id: P90919
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_field_theory
+    - https://en.wikipedia.org/wiki/History_of_quantum_field_theory
+- id: P24319
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Aztec_diamond_theorem
+- id: P28280
+  read:
+    - https://arxiv.org/abs/2507.05417
+- id: P30959
+  exact: true
+- id: P482
+- id: P90884
+  read:
+    - https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics
+    - https://en.wikipedia.org/wiki/Measurement_problem
+    - https://en.wikipedia.org/wiki/Quantum_foundations
+- id: P24382
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Banach%E2%80%93Stone_theorem
+- id: P506
+  exact: true
+- id: P30658
+  exact: true
+- id: P27371
+  read:
+    - https://arxiv.org/abs/2609.20071
+- id: P23827
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Baranyai's_theorem
+- id: P81510
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P513
+- id: P31128
+  exact: true
+- id: P24310
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/BEST_theorem
+- id: P27723
+  read:
+    - https://arxiv.org/abs/2602.00976
+- id: P64195
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P531
+- id: P30485
+  exact: true
+- id: P23866
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Birch's_theorem
+- id: P557
+- id: P81940
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P27313
+  read:
+    - https://arxiv.org/abs/2403.17098
+- id: P29909
+  exact: true
+- id: P54238
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bondareva%E2%80%93Shapley_theorem
+- id: P560
+- id: P64005
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P24309
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bondy's_theorem
+- id: P29874
+  exact: true
+- id: P26697
+  read:
+    - https://arxiv.org/abs/2312.09962
+- id: P567
+  exact: true
+- id: P23656
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bott_periodicity_theorem
+- id: P30165
+  exact: true
+- id: P81512
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P580
+- id: P28236
+  read:
+    - https://arxiv.org/abs/2311.17106
+- id: P24116
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Brauer%E2%80%93Suzuki_theorem
+- id: P30565
+  exact: true
+- id: P583
+- id: P64196
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23636
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bruck%E2%80%93Chowla%E2%80%93Ryser_theorem
+- id: P28182
+  read:
+    - https://arxiv.org/abs/2006.11170
+- id: P30240
+  exact: true
+- id: P585
+- id: P81941
+  read:
+    - https://en.wikipedia.org/wiki/Scholarly_peer_review
+    - https://en.wikipedia.org/wiki/Open_peer_review
+- id: P23734
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carath%C3%A9odory's_existence_theorem
+- id: P600
+  exact: true
+- id: P30838
+  exact: true
+- id: P28442
+  read:
+    - https://arxiv.org/abs/2411.07234
+- id: P64017
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P24483
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Closed_subgroup_theorem
+- id: P628
+- id: P30424
+  exact: true
+- id: P23799
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Courcelle's_theorem
+- id: P29262
+  read:
+    - https://arxiv.org/abs/2607.01219
+- id: P81513
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P639
+- id: P29821
+  exact: true
+- id: P23775
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%99s_decomposition_theorem
+- id: P649
+- id: P64197
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P28135
+  read:
+    - https://arxiv.org/abs/2610.04944
+- id: P30757
+  exact: true
+- id: P54216
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Crooks_fluctuation_theorem
+- id: P668
+  exact: true
+- id: P64018
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P29488
+  exact: true
+- id: P28969
+  read:
+    - https://arxiv.org/abs/2211.02778
+- id: P23764
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Eilenberg%E2%80%93Zilber_theorem
+- id: P673
+  exact: true
+- id: P31120
+  exact: true
+- id: P81522
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P23661
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93P%C3%B3sa_theorem
+- id: P683
+- id: P27718
+  read:
+    - https://arxiv.org/abs/2511.15635
+- id: P29807
+  exact: true
+- id: P24048
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Rado_theorem
+- id: P64198
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P688
+  exact: true
+- id: P29388
+  read:
+    - https://arxiv.org/abs/2309.13870
+- id: P24389
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Stone_theorem
+- id: P30489
+  exact: true
+- id: P698
+- id: P64019
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P23933
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/F%C3%A1ry%E2%80%93Milnor_theorem
+- id: P699
+- id: P30898
+  exact: true
+- id: P27735
+  read:
+    - https://arxiv.org/abs/2605.09215
+- id: P81523
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P23579
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Final_value_theorem
+- id: P709
+- id: P30624
+  exact: true
+- id: P28260
+  read:
+    - https://arxiv.org/abs/2411.17144
+- id: P64199
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23508
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fredholm's_theorem
+- id: P739
+- id: P29495
+  exact: true
+- id: P750
+- id: P23995
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Freiman's_theorem
+- id: P64026
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P29442
+  read:
+    - https://arxiv.org/abs/2602.05622
+- id: P30670
+  exact: true
+- id: P761
+  exact: true
+- id: P23484
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Freudenthal_suspension_theorem
+- id: P81524
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P30576
+  exact: true
+- id: P27811
+  read:
+    - https://arxiv.org/abs/2007.01660
+- id: P775
+- id: P23482
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Frucht's_theorem
+- id: P64200
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30908
+  exact: true
+- id: P777
+  exact: true
+- id: P24356
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Fubini's_theorem_on_differentiation
+- id: P28101
+  read:
+    - https://arxiv.org/abs/2510.08947
+- id: P30238
+  exact: true
+- id: P64027
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P781
+  exact: true
+- id: P23523
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dinitz_conjecture
+- id: P26765
+  read:
+    - https://arxiv.org/abs/2607.19172
+- id: P30269
+  exact: true
+- id: P786
+  exact: true
+- id: P54261
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gell-Mann_and_Low_theorem
+- id: P81525
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Lakes_of_Titan
+    - https://arxiv.org/abs/2501.00971
+- id: P794
+- id: P30981
+  exact: true
+- id: P24081
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Grinberg's_theorem
+- id: P26660
+  read:
+    - https://arxiv.org/abs/2205.05408
+- id: P64201
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P804
+  exact: true
+- id: P30527
+  exact: true
+- id: P54187
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Haag%E2%80%93%C5%81opusza%C5%84ski%E2%80%93Sohnius_theorem
+- id: P27799
+  read:
+    - https://arxiv.org/abs/2002.03417
+- id: P64028
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P812
+  exact: true
+- id: P23667
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hammersley%E2%80%93Clifford_theorem
+- id: P30509
+  exact: true
+- id: P829
+- id: P64203
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P27827
+  read:
+    - https://arxiv.org/abs/2103.13182
+- id: P24150
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_tauberian_theorem
+- id: P30420
+  exact: true
+- id: P838
+  exact: true
+- id: P23646
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Helly's_selection_theorem
+- id: P64029
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P29969
+  exact: true
+- id: P28331
+  read:
+    - https://arxiv.org/abs/1806.11180
+- id: P840
+- id: P23996
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert_projection_theorem
+- id: P64204
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30594
+  exact: true
+- id: P860
+- id: P26744
+  read:
+    - https://arxiv.org/abs/2509.11977
+- id: P24223
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hille%E2%80%93Yosida_theorem
+- id: P30497
+  exact: true
+- id: P64045
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Wind_farm
+- id: P862
+  exact: true
+- id: P24040
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hironaka_theorem
+- id: P26501
+  read:
+    - https://arxiv.org/abs/2308.16306
+- id: P29891
+  exact: true
+- id: P865
+- id: P64206
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24439
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Initial_value_theorem
+- id: P873
+- id: P30116
+  exact: true
+- id: P28085
+  read:
+    - https://arxiv.org/abs/2501.05437
+- id: P64207
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23493
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Jacobson_density_theorem
+- id: P875
+- id: P30529
+  exact: true
+- id: P24363
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Jordan%E2%80%93Schur_theorem
+- id: P64208
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P28344
+  read:
+    - https://arxiv.org/abs/2001.07356
+- id: P877
+- id: P31141
+  exact: true
+- id: P24174
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kantorovich_theorem
+- id: P888
+- id: P64209
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P27966
+  read:
+    - https://arxiv.org/abs/1809.03462
+- id: P31012
+  exact: true
+- id: P24450
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kodaira_embedding_theorem
+- id: P929
+  exact: true
+- id: P64211
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30036
+  exact: true
+- id: P24175
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Krull%E2%80%93Schmidt_theorem
+- id: P27161
+  read:
+    - https://arxiv.org/abs/2606.31649
+- id: P931
+- id: P64213
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23833
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lam%C3%A9%E2%80%99s_theorem
+- id: P30360
+  exact: true
+- id: P945
+- id: P29056
+  read:
+    - https://arxiv.org/abs/2610.09650
+- id: P54174
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lerner_symmetry_theorem
+- id: P29768
+  exact: true
+- id: P64214
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P990
+- id: P23671
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Levi's_theorem
+- id: P26804
+  read:
+    - https://arxiv.org/abs/1805.12261
+- id: P30009
+  exact: true
+- id: P1007
+- id: P64215
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24296
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lie's_third_theorem
+- id: P1008
+- id: P30242
+  exact: true
+- id: P29458
+  read:
+    - https://arxiv.org/abs/2607.03584
+- id: P64216
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23819
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Maxwell's_theorem
+- id: P1011
+- id: P31033
+  exact: true
+- id: P64217
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P28532
+  read:
+    - https://arxiv.org/abs/1807.11899
+- id: P24129
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mirsky%E2%80%93Newman_theorem
+- id: P1015
+- id: P30814
+  exact: true
+- id: P24504
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Monodromy_theorem
+- id: P64218
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P1028
+- id: P27141
+  read:
+    - https://arxiv.org/abs/2510.00756
+- id: P30474
+  exact: true
+- id: P24375
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/M%C3%BCntz%E2%80%93Sz%C3%A1sz_theorem
+- id: P1034
+- id: P64219
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30871
+  exact: true
+- id: P29441
+  read:
+    - https://arxiv.org/abs/2512.18825
+- id: P54214
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mutual_fund_separation_theorem
+- id: P1044
+- id: P64220
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30967
+  exact: true
+- id: P23705
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nielsen%E2%80%93Schreier_theorem
+- id: P1050
+- id: P27862
+  read:
+    - https://arxiv.org/abs/2208.12912
+- id: P64221
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30104
+  exact: true
+- id: P23938
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Novikov's_compact_leaf_theorem
+- id: P1062
+  exact: true
+- id: P28117
+  read:
+    - https://arxiv.org/abs/2604.14639
+- id: P30633
+  exact: true
+- id: P23821
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Paley's_theorem
+- id: P1072
+  exact: true
+- id: P64223
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23928
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Perfect_graph_theorem
+- id: P1076
+- id: P30501
+  exact: true
+- id: P28462
+  read:
+    - https://arxiv.org/abs/2505.18108
+- id: P64224
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P1099
+- id: P23779
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Riesz%E2%80%93Thorin_theorem
+- id: P30234
+  exact: true
+- id: P64225
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P27933
+  read:
+    - https://arxiv.org/abs/2605.18116
+- id: P1119
+- id: P24259
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Routh%E2%80%93Hurwitz_theorem
+- id: P30438
+  exact: true
+- id: P64226
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P1136
+- id: P24096
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Schnyder's_theorem
+- id: P28498
+  read:
+    - https://arxiv.org/abs/2608.08692
+- id: P30720
+  exact: true
+- id: P1143
+- id: P23507
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Simplicial_approximation_theorem
+- id: P64227
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P31019
+  exact: true
+- id: P28171
+  read:
+    - https://arxiv.org/abs/1909.02546
+- id: P1155
+  exact: true
+- id: P24031
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/%C5%9Aleszy%C5%84ski%E2%80%93Pringsheim_theorem
+- id: P64228
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P31047
+  exact: true
+- id: P1162
+- id: P54167
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sonnenschein%E2%80%93Mantel%E2%80%93Debreu_Theorem
+- id: P28239
+  read:
+    - https://arxiv.org/abs/2312.16235
+- id: P64231
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30214
+  exact: true
+- id: P1177
+  exact: true
+- id: P23925
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sphere_theorem
+- id: P26447
+  read:
+    - https://arxiv.org/abs/2105.06043
+- id: P31021
+  exact: true
+- id: P1183
+  exact: true
+- id: P64232
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23871
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sturm%E2%80%93Picone_comparison_theorem
+- id: P14
+  exact: true
+- id: P30973
+  exact: true
+- id: P23606
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sylvester's_determinant_theorem
+- id: P26767
+  read:
+    - https://arxiv.org/abs/2608.17771
+- id: P64233
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P15
+- id: P31067
+  exact: true
+- id: P24313
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Synge's_theorem
+- id: P64234
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P28733
+  read:
+    - https://arxiv.org/abs/2003.14233
+- id: P16
+- id: P23901
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Szpilrajn_extension_theorem
+- id: P31127
+  exact: true
+- id: P64235
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P17
+- id: P27140
+  read:
+    - https://arxiv.org/abs/2509.25105
+- id: P24268
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Theorem_of_the_gnomon
+- id: P29528
+  exact: true
+- id: P23
+- id: P64236
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24492
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Thue_equation
+- id: P30458
+  exact: true
+- id: P27523
+  read:
+    - https://arxiv.org/abs/2509.02365
+- id: P26
+- id: P54178
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weinberg%E2%80%93Witten_theorem
+- id: P64237
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30206
+  exact: true
+- id: P33
+- id: P28409
+  read:
+    - https://arxiv.org/abs/2301.08681
+- id: P24532
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Wiener%E2%80%93Ikehara_theorem
+- id: P64240
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30070
+  exact: true
+- id: P37
+- id: P23499
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Wold's_theorem
+- id: P27530
+  read:
+    - https://arxiv.org/abs/2602.08286
+- id: P30318
+  exact: true
+- id: P64241
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P46
+- id: P23774
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Banach%E2%80%93Mazur_theorem
+- id: P69
+- id: P30143
+  exact: true
+- id: P64242
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P27146
+  read:
+    - https://arxiv.org/abs/2512.04523
+- id: P23515
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Behnke%E2%80%93Stein_theorem
+- id: P80
+  exact: true
+- id: P29591
+  exact: true
+- id: P64244
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24386
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Carlson's_theorem
+- id: P28516
+  read:
+    - https://arxiv.org/abs/2611.13676
+- id: P87
+  exact: true
+- id: P31042
+  exact: true
+- id: P24172
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Eberlein%E2%80%93%C5%A0mulian_theorem
+- id: P64245
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P110
+- id: P28717
+  read:
+    - https://arxiv.org/abs/1907.05379
+- id: P29694
+  exact: true
+- id: P24437
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/F._and_M._Riesz_theorem
+- id: P127
+- id: P64246
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30954
+  exact: true
+- id: P24199
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Glaisher's_theorem
+- id: P27307
+  read:
+    - https://arxiv.org/abs/2310.09184
+- id: P131
+- id: P64247
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24246
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Going_up_and_going_down
+- id: P29986
+  exact: true
+- id: P137
+- id: P26526
+  read:
+    - https://arxiv.org/abs/2412.13430
+- id: P64248
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P23824
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Great_orthogonality_theorem
+- id: P30562
+  exact: true
+- id: P148
+- id: P23616
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lax%E2%80%93Milgram_theorem
+- id: P29357
+  read:
+    - https://arxiv.org/abs/2111.13134
+- id: P64249
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30950
+  exact: true
+- id: P149
+- id: P54173
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Lee%E2%80%93Yang_theorem
+- id: P158
+- id: P30605
+  exact: true
+- id: P64250
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P26702
+  read:
+    - https://arxiv.org/abs/2403.14976
+- id: P24244
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Looman%E2%80%93Menchoff_theorem
+- id: P170
+  exact: true
+- id: P30183
+  exact: true
+- id: P64251
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P27355
+  read:
+    - https://arxiv.org/abs/2604.04505
+- id: P24379
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Min-max_theorem
+- id: P176
+  exact: true
+- id: P29954
+  exact: true
+- id: P64252
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P24103
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Multiplication_theorem
+- id: P188
+- id: P26522
+  read:
+    - https://arxiv.org/abs/2410.18008
+- id: P29718
+  exact: true
+- id: P23537
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nash%E2%80%93Moser_theorem
+- id: P189
+- id: P64253
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30969
+  exact: true
+- id: P27913
+  read:
+    - https://arxiv.org/abs/2506.02770
+- id: P23675
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nielsen_fixed-point_theorem
+- id: P195
+- id: P64254
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P29666
+  exact: true
+- id: P23643
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Principal_ideal_theorem
+- id: P231
+- id: P28463
+  read:
+    - https://arxiv.org/abs/2506.05036
+- id: P64255
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30940
+  exact: true
+- id: P23713
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Schur%E2%80%93Zassenhaus_theorem
+- id: P237
+- id: P28473
+  read:
+    - https://arxiv.org/abs/2509.07788
+- id: P64256
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://arxiv.org/abs/2404.09932
+- id: P30195
+  exact: true
+- id: P23538
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Toda's_theorem
+- id: P257

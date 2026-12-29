@@ -2,7 +2,7 @@ import { decodeEntities, type HttpClient, stripTags } from '@whatssettled/adapte
 import type { Dataset, Problem, StatementVersion } from '@whatssettled/core';
 import { z } from 'zod';
 import { shorten } from '../pack.ts';
-import { ReferenceUnavailable } from '../references.ts';
+import { isReadable, ReferenceUnavailable } from '../references.ts';
 import type { CurrentVersions } from '../versions.ts';
 import { headOf, type ProblemNames } from './wording.ts';
 
@@ -15,10 +15,14 @@ const RECORD = 'mathoverflow:';
 /** The interface takes so many numbers in one request, and few requests a day. */
 const PER_REQUEST = 100;
 const MAX_CHARS = 9_000;
+/** Those named first say what a question is about. Later ones are often asides. */
+const MAX_LINKS = 3;
 
 export interface AskedReader {
   /** What somebody asked, by the number of the question. Null when it is gone. */
   readAsked(id: string): Promise<string | null>;
+  /** The articles and papers that it links to, as far as we can read them. */
+  linksIn(id: string): Promise<readonly string[]>;
 }
 
 const replySchema = z.object({
@@ -41,24 +45,30 @@ export function createAskedReader(http: HttpClient, ids: readonly string[]): Ask
     const url = `https://api.stackexchange.com/2.3/questions/${wanted}?site=mathoverflow&filter=withbody&pagesize=${PER_REQUEST}`;
     try {
       const { items } = replySchema.parse(JSON.parse((await http.get(url)).body));
-      return new Map(
-        items.map(({ question_id, body }) => [
-          String(question_id),
-          decodeEntities(stripTags(body)).trim(),
-        ]),
-      );
+      return new Map(items.map(({ question_id, body }) => [String(question_id), body]));
     } catch (cause) {
       throw new ReferenceUnavailable('Could not read questions of MathOverflow', { cause });
     }
   }
 
+  async function bodyOf(id: string): Promise<string> {
+    const page = places.get(id);
+    if (page === undefined) return '';
+    const texts = pages.get(page) ?? readPage(page);
+    pages.set(page, texts);
+    return (await texts).get(id) ?? '';
+  }
+
   return {
     async readAsked(id) {
-      const page = places.get(id);
-      if (page === undefined) return null;
-      const texts = pages.get(page) ?? readPage(page);
-      pages.set(page, texts);
-      return (await texts).get(id) || null;
+      return decodeEntities(stripTags(await bodyOf(id))).trim() || null;
+    },
+
+    async linksIn(id) {
+      const links = [...(await bodyOf(id)).matchAll(/href="([^"]+)"/g)].map(([, link = '']) =>
+        decodeEntities(link).replace(/^http:/, 'https:'),
+      );
+      return [...new Set(links.filter(isReadable))].slice(0, MAX_LINKS);
     },
   };
 }

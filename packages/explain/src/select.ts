@@ -19,7 +19,7 @@ import type { CurrentVersions } from './versions.ts';
  * the long list. Raise a number in a pull request, once the latest texts have been read and the
  * cost of more is approved.
  */
-const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent' | 'posed'>, number>> = {
+const MAX_BY_GROUP: Readonly<Record<Exclude<Group, 'recent' | 'posed' | 'best'>, number>> = {
   formal: 502,
   words: 152,
   more: 2_188,
@@ -29,14 +29,17 @@ export const MAX_EXPLAINED = Object.values(MAX_BY_GROUP).reduce((sum, each) => s
 /**
  * What a text counts toward, and which money pays for it. `more` is the long list of
  * curation/well-known-more.yaml, whatever the wording. `recent` is what `recentProblems` finds,
- * and only its money limits it, as for `posed`. The others go by the wording.
+ * and only its money limits it, as for `posed` and for `best`, the list of
+ * curation/best-questions.yaml. The others go by the wording.
  */
-export type Group = Wording | 'more' | 'recent';
+export type Group = Wording | 'more' | 'recent' | 'best';
 
 export interface Candidate {
   readonly problem_id: string;
   readonly based_on: readonly string[];
   readonly wording: Wording;
+  /** Whether the text also states the full question. */
+  readonly exact: boolean;
   readonly reason: (typeof REASONS)[number];
 }
 
@@ -49,6 +52,7 @@ const REASONS = [
   'article',
   'recent',
   'posed',
+  'best',
 ] as const;
 
 export interface RecentWork {
@@ -58,6 +62,17 @@ export interface RecentWork {
   readonly start: ReadonlySet<string>;
 }
 
+/** The list of curation/best-questions.yaml, most wanted first. */
+export interface BestQuestions {
+  readonly all: ReadonlySet<string>;
+  /** Those that need the full question too, because their page only names it or has code. */
+  readonly exact: ReadonlySet<string>;
+  /** Those to start on now. */
+  readonly start: ReadonlySet<string>;
+}
+
+export const NO_BEST: BestQuestions = { all: new Set(), exact: new Set(), start: new Set() };
+
 const NO_RECENT: RecentWork = { all: new Set(), start: new Set() };
 
 /** What to write next, most wanted first. SPEC 4.6, stage 1. */
@@ -66,7 +81,7 @@ export function selectProblems(
   state: ExplainState,
   versions: CurrentVersions,
   extra: ExtraReading,
-  promptVersions: Readonly<Record<Wording, string>>,
+  promptVersions: readonly string[],
   limit = MAX_EXPLAINED,
   /** Problem ids, best known first. */
   wellKnown: readonly string[] = [],
@@ -75,6 +90,7 @@ export function selectProblems(
   recent: RecentWork = NO_RECENT,
   /** Posed problems to start on now, most wanted first. */
   posed: readonly string[] = [],
+  best: BestQuestions = NO_BEST,
 ): Candidate[] {
   const newest = new Map<string, Dataset['explanations'][number]>();
   for (const row of data.explanations) {
@@ -86,7 +102,7 @@ export function selectProblems(
   const busy = new Set(state.items.map((item) => item.problem_id));
   const given = new Set(
     state.dropped
-      .filter((entry) => Object.values(promptVersions).includes(entry.prompt_version))
+      .filter((entry) => promptVersions.includes(entry.prompt_version))
       .map((entry) => keyOf(entry.problem_id, entry.based_on)),
   );
   const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
@@ -99,6 +115,7 @@ export function selectProblems(
 
   const medical = medicalProblems(data);
   const asked = new Map(posed.map((id, index) => [id, index]));
+  const places = new Map([...best.all].map((id, index) => [id, index]));
   const fame = new Map(wellKnown.map((id, index) => [id, index]));
 
   const statementsOf = new Map<string, Statement[]>();
@@ -125,9 +142,11 @@ export function selectProblems(
     const wording = wordingOf(parts);
     // The lists of other fields are long, so only what was chosen by hand gets a text.
     const isAsked = wording === 'posed' && asked.has(problem.id);
-    const isRecent = recent.all.has(problem.id) && !fame.has(problem.id);
+    const isBest = best.start.has(problem.id);
+    if (best.all.has(problem.id) && !written && !isBest) continue;
+    const isRecent = recent.all.has(problem.id) && !fame.has(problem.id) && !isBest;
     if (isRecent && !written && !isAsked && !recent.start.has(problem.id)) continue;
-    const isChosen = isAsked || isRecent || fame.has(problem.id);
+    const isChosen = isAsked || isBest || isRecent || fame.has(problem.id);
     if (wording !== 'formal' && !written && !isChosen) continue;
 
     const links = [...extra.linksFor(problem.id), ...linksOf(problem.title, parts, versions)];
@@ -135,26 +154,33 @@ export function selectProblems(
       ? 'out of date'
       : isAsked
         ? 'posed'
-        : isRecent
-          ? 'recent'
-          : problem.featured_rank !== null
-            ? 'featured'
-            : fame.has(problem.id)
-              ? 'well known'
-              : disputed.has(problem.id)
-                ? 'disagreement'
-                : prized.has(problem.id)
-                  ? 'prize'
-                  : links.some(isArticle)
-                    ? 'article'
-                    : null;
+        : isBest
+          ? 'best'
+          : isRecent
+            ? 'recent'
+            : problem.featured_rank !== null
+              ? 'featured'
+              : fame.has(problem.id)
+                ? 'well known'
+                : disputed.has(problem.id)
+                  ? 'disagreement'
+                  : prized.has(problem.id)
+                    ? 'prize'
+                    : links.some(isArticle)
+                      ? 'article'
+                      : null;
     if (reason === null) continue;
     found.push({
       problem_id: problem.id,
       based_on: basedOn,
       wording,
+      exact: wording === 'posed' || best.exact.has(problem.id),
       reason,
-      rank: problem.featured_rank ?? fame.get(problem.id) ?? asked.get(problem.id) ?? 0,
+      rank:
+        (isBest ? places.get(problem.id) : problem.featured_rank) ??
+        fame.get(problem.id) ??
+        asked.get(problem.id) ??
+        0,
       number: parseId('problem', problem.id) ?? 0,
     });
   }
@@ -167,7 +193,9 @@ export function selectProblems(
   );
 
   const isApart = (id: string) =>
-    (recent.all.has(id) && !fame.has(id)) || wordingOf(partsFor(id)) === 'posed';
+    best.all.has(id) ||
+    (recent.all.has(id) && !fame.has(id)) ||
+    wordingOf(partsFor(id)) === 'posed';
   const taken = [...new Set([...newest.keys(), ...busy])].filter((id) => !isApart(id));
   let room = limit - taken.length;
   const roomFor = { ...MAX_BY_GROUP };
@@ -179,7 +207,14 @@ export function selectProblems(
   return found
     .filter(({ problem_id, reason, wording }) => {
       const group = groupOf(problem_id, wording);
-      if (reason === 'out of date' || reason === 'recent' || group === 'posed') return true;
+      if (
+        reason === 'out of date' ||
+        reason === 'recent' ||
+        reason === 'best' ||
+        group === 'posed'
+      ) {
+        return true;
+      }
       if (room <= 0 || roomFor[group] <= 0) return false;
       room -= 1;
       roomFor[group] -= 1;

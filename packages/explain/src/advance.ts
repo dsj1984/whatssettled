@@ -8,10 +8,23 @@ import { lintDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
 import { type Charge, MODEL, type Round, TYPICAL_USD, worstCost } from './money.ts';
 import { buildPack, namedParts, type Pack, type PackReader, type Wording } from './pack.ts';
-import { checkRequest, draftRequest, PROMPT_VERSIONS, PROMPTS, redraftRequest } from './prompts.ts';
+import {
+  checkRequest,
+  draftRequest,
+  PROMPT_VERSIONS,
+  promptsFor,
+  redraftRequest,
+} from './prompts.ts';
 import { ReferenceUnavailable } from './references.ts';
 import { anyDraftSchema, checkSchema, isBlocking } from './schema.ts';
-import { type Group, MAX_EXPLAINED, type RecentWork, selectProblems } from './select.ts';
+import {
+  type BestQuestions,
+  type Group,
+  MAX_EXPLAINED,
+  NO_BEST,
+  type RecentWork,
+  selectProblems,
+} from './select.ts';
 import type { ExplainState, Item } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 
@@ -37,6 +50,8 @@ export interface Work {
   readonly recent?: RecentWork;
   /** Posed problems to start on now, most wanted first. */
   readonly posed?: readonly string[];
+  /** The list of best-known questions, with money of its own. */
+  readonly best?: BestQuestions;
   /** Approved money to use up before the monthly cap is touched. */
   readonly rounds?: Partial<Readonly<Record<Group, Round>>>;
   readonly capUsd?: number;
@@ -127,7 +142,7 @@ export class Explainer {
     const wording = this.#wordingOf(item);
     const named = namedParts(statementIds, wording);
     if (named.length === 0) draft.data.parts = [];
-    const problems = lintDraft(draft.data, item.entries, named, wording === 'posed');
+    const problems = lintDraft(draft.data, item.entries, named, this.#isExact(item));
     // A draft that breaks a rule is sent back at once: checking it would cost as much as fixing it.
     if (problems.length > 0) this.#sendBack(item, problems);
     else Object.assign(item, { stage: 'check', retried: false, issues: [] });
@@ -165,7 +180,9 @@ export class Explainer {
   #sendBackCopy(item: Item, pack: Pack): boolean {
     if (item.stage !== 'check' || !item.draft) return false;
     const { draft } = item;
-    const source = pack.entries.filter(({ kind }) => kind === 'brief').map(({ text }) => text);
+    // An article is not ours to copy either, and a theorem's exact wording often comes from one.
+    const kinds = pack.exact ? ['brief', 'reference'] : ['brief'];
+    const source = pack.entries.filter(({ kind }) => kinds.includes(kind)).map(({ text }) => text);
     const texts = [
       ...(draft.exact_statement ?? []),
       ...draft.what_is_asked,
@@ -247,6 +264,7 @@ export class Explainer {
       more,
       recent,
       posed,
+      best,
     } = this.#work;
     const chosen = selectProblems(
       data,
@@ -259,12 +277,13 @@ export class Explainer {
       more,
       recent,
       posed,
+      best,
     );
-    for (const { problem_id, based_on, wording, reason } of chosen) {
+    for (const { problem_id, based_on, wording, exact, reason } of chosen) {
       state.items.push({
         problem_id,
         based_on: [...based_on],
-        prompt_version: PROMPTS[wording].version,
+        prompt_version: promptsFor({ wording, exact }).version,
         stage: 'draft',
         attempt: 1,
         retried: false,
@@ -284,15 +303,28 @@ export class Explainer {
     return this.#versions.arePosed(item.based_on) ? 'posed' : 'words';
   }
 
+  #isExact(item: Item): boolean {
+    const { best = NO_BEST } = this.#work;
+    return this.#wordingOf(item) === 'posed' || best.exact.has(item.problem_id);
+  }
+
   async #packFor(item: Item): Promise<Pack | null> {
-    const { data, extra, reader } = this.#work;
+    const { data, extra, reader, best = NO_BEST } = this.#work;
     if (this.#unavailable.has(item.problem_id)) return null;
     const known = this.#packs.get(item.problem_id);
     if (known) return known;
     const problem = data.problems.find((row) => row.id === item.problem_id);
     if (!problem) throw new Error(`${item.problem_id} is not a problem`);
     try {
-      const pack = await buildPack(problem, data, this.#versions, extra, reader);
+      const pack = await buildPack(
+        problem,
+        data,
+        this.#versions,
+        extra,
+        reader,
+        undefined,
+        best.exact,
+      );
       this.#packs.set(item.problem_id, pack);
       return pack;
     } catch (error) {
@@ -305,13 +337,13 @@ export class Explainer {
 
   #requestFor(item: Item, pack: Pack): ModelRequest {
     const id = requestId(item);
-    const prompts = PROMPTS[pack.wording];
+    const prompts = promptsFor(pack);
     if (item.stage === 'check') {
       if (!item.draft) throw new Error(`${item.problem_id} has no draft to check`);
       return { id, stage: 'check', system: prompts.check, user: checkRequest(pack, item.draft) };
     }
     const user = item.draft ? redraftRequest(pack, item.draft, item.issues) : draftRequest(pack);
-    const stage = pack.wording === 'posed' ? 'posed-draft' : 'draft';
+    const stage = pack.exact ? 'posed-draft' : 'draft';
     return { id, stage, system: prompts.draft, user };
   }
 
@@ -320,6 +352,7 @@ export class Explainer {
     await this.#submitFor('words');
     await this.#submitFor('more');
     await this.#submitFor('posed');
+    await this.#submitFor('best');
     await this.#submitFor('recent');
   }
 
@@ -329,9 +362,10 @@ export class Explainer {
 
   /** A new version of a text that was paid for once goes by its wording, like any other. */
   #groupOf(item: Item): Group {
-    const { more, recent, wellKnown } = this.#work;
+    const { more, recent, wellKnown, best } = this.#work;
     const id = item.problem_id;
     if (this.#hasText(id)) return this.#wordingOf(item);
+    if (best?.all.has(id)) return 'best';
     if (more?.has(id)) return 'more';
     if (this.#wordingOf(item) === 'posed') return 'posed';
     return recent?.all.has(id) && !wellKnown?.includes(id) ? 'recent' : this.#wordingOf(item);
@@ -366,7 +400,7 @@ export class Explainer {
       }
       if (!round && !this.#mayUseMonthlyMoney(item, group)) {
         // Everything new in these groups needs the money that is gone.
-        const all = group === 'recent' || group === 'more' || group === 'posed';
+        const all = ['recent', 'more', 'posed', 'best'].includes(group);
         this.#batches.hold(all ? waiting.length - place : 1, TYPICAL_USD.explanation);
         if (all) break;
         continue;

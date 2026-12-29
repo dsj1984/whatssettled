@@ -20,7 +20,7 @@ function select(
     emptyState(),
     new CurrentVersions(data),
     new ExtraReading([], data),
-    { formal: 'v1', words: 'w1', posed: 'p1' },
+    ['v1', 'w1', 'p1'],
     limit,
     wellKnown,
     more,

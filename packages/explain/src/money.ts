@@ -74,6 +74,7 @@ const ROUNDS_USD = {
   'left-to-solve': 17,
   parts: 43,
   'posed-texts': 88,
+  'best-questions': 250,
 } as const;
 
 /**
