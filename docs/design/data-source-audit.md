@@ -1805,7 +1805,7 @@ Checked 2026-12-27. A sixth outside review tried 100 famous questions and found 
 
 ### The 99 fields that Left to Solve lets people vote for
 
-On 2026-12-29 each of the 99 fields on [its vote page](https://lefttosolve.com/vote) was compared with this site. Every field has a subject here that meets the coverage rule, so no field was missing. For more than half of them, the example question on that page had no close match here. 65 papers under CC BY now fill most of those gaps, at no AI cost. The example questions were used to find topics only: no wording of theirs is copied.
+On 2026-12-29 each of the 99 fields on [its vote page](https://lefttosolve.com/vote) was compared with this site. Every field has a subject here that meets the coverage rule, so no field was missing. For more than half of them, the example question on that page had no close match here. 65 papers under CC BY now fill many of those gaps, at no AI cost. The example questions were used to find topics only: no wording of theirs is copied.
 
 | Where they went | Papers |
 | --- | --- |
@@ -1826,7 +1826,7 @@ The license of each paper was checked at Crossref, DataCite, Europe PMC or the j
 - **Papers on auctions of several items, boron in superalloys, magnets of tiny grains and power grid stability.** No CC BY license could be confirmed at the publisher.
 - **The proofs that solving a Rubik's Cube in the fewest moves is hard, and on how many clues a sudoku needs.** They report their own result, and no source here takes a proof from its own authors alone.
 
-**Fields whose example question still has no close page:** magnets without rare earths, chip wiring, new antibiotics, trials with few patients, kidney exchanges, spacecraft routes, satellite coverage, sharpening telescope images, light bridges, stiff and light materials, simple controllers, floor plans for daylight, large sudokus, the limit of the 100 meters and lost towns. Most of them ask for a method or a design, not for a fact. Searches at OpenAlex and Europe PMC found no paper under CC BY that calls them open.
+**What is still thin.** Of the 99 example questions, 56 have a page here on the same or nearly the same question, 28 have one on a related question, and 15 have none: chip wiring, wing shape, magnets without rare earths, stiff and light materials, scans from few X-ray views, exchanges between donors, the limit of the 100 meters, spacecraft routes, sharpening telescope images, predicting choices, harvests seen from space, lost towns in texts, dating one site by several methods, floor plans for daylight and large sudokus. Many of them ask for a method or a design, not for a fact. Searches at OpenAlex and Europe PMC found no paper under CC BY that calls them open and that we could use.
 
 ## Seed cases
 

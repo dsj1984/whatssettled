@@ -4,7 +4,7 @@ import { manifest } from './manifest.ts';
 /** Open questions of biology and neuroscience, as reviews in journals list them. */
 export const adapter = defineQuestionPapers({
   manifest,
-  parserVersion: '3',
+  parserVersion: '4',
   keyPrefix: 'biology-question',
   guards: { minRecords: 900, maxChangePct: 10, maxGonePct: 5 },
 });
