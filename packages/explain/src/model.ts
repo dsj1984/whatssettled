@@ -4,13 +4,11 @@ import { findingCheckSchema, findingSchema } from './answers/schema.ts';
 import { checkableSchema, screenSchema } from './checkable/schema.ts';
 import {
   costOf,
-  KEYS,
-  type Key,
+  KEY,
   MAX_OUTPUT_TOKENS,
   MODEL,
   type ModelName,
   NO_USAGE,
-  PAYS,
   pricedAs,
   regionFactor,
   SEARCH_USD,
@@ -58,10 +56,10 @@ export interface ModelReply {
 
 export interface BatchModel<R = ModelRequest> {
   submit(requests: readonly R[]): Promise<string>;
-  /** Null while the batch is still running. Only the key that sent a batch can read it. */
-  collect(batchId: string, key: Key): Promise<ReadonlyMap<string, ModelReply> | null>;
-  /** Whether we hold this key. Left out, we hold all of them. */
-  has?(key: Key): boolean;
+  /** Null while the batch is still running. */
+  collect(batchId: string): Promise<ReadonlyMap<string, ModelReply> | null>;
+  /** Whether there is a key. Left out, there is one. */
+  readonly hasKey?: boolean;
 }
 
 /** The request was turned down, so nothing ran and nothing is owed. */
@@ -154,24 +152,14 @@ export function readMessage(message: Anthropic.Message): ModelReply {
   }
 }
 
-/** Reads the keys from the variables that `KEYS` names, as every client here does. */
+/** Reads the key from the variable that `KEY` names, as every client here does. */
 export function createAnthropicModel(client?: Anthropic): BatchModel {
   return createBatchModel(toBatchRequest, client);
 }
 
-/** One client for each key. A client given by hand stands in for all of them. */
-function clients(given?: Anthropic): (key: Key) => Anthropic {
-  const made = new Map<Key, Anthropic>();
-  return (key) => {
-    const client = given ?? made.get(key) ?? new Anthropic({ apiKey: process.env[KEYS[key]] });
-    made.set(key, client);
-    return client;
-  };
-}
-
-/** Whether the key that pays is set. */
+/** Whether the key is set. */
 export function holdsKey(): boolean {
-  return Boolean(process.env[KEYS[PAYS]]);
+  return Boolean(process.env[KEY]);
 }
 
 /** For another kind of request. `toRequest` sets the `custom_id` that its answer comes back under. */
@@ -179,13 +167,18 @@ export function createBatchModel<R>(
   toRequest: (request: R) => Anthropic.Messages.BatchCreateParams.Request,
   given?: Anthropic,
 ): BatchModel<R> {
-  const clientFor = clients(given);
+  // Made when first needed, because it cannot be made without a key.
+  let made = given;
+  const client = () => {
+    made ??= new Anthropic({ apiKey: process.env[KEY] });
+    return made;
+  };
   return {
-    has: (key) => given !== undefined || Boolean(process.env[KEYS[key]]),
+    hasKey: given !== undefined || holdsKey(),
 
     async submit(requests) {
       try {
-        const batch = await clientFor(PAYS).messages.batches.create({
+        const batch = await client().messages.batches.create({
           requests: requests.map(toRequest),
         });
         return batch.id;
@@ -197,12 +190,11 @@ export function createBatchModel<R>(
       }
     },
 
-    async collect(batchId, key) {
-      const client = clientFor(key);
-      const batch = await client.messages.batches.retrieve(batchId);
+    async collect(batchId) {
+      const batch = await client().messages.batches.retrieve(batchId);
       if (batch.processing_status !== 'ended') return null;
       const replies = new Map<string, ModelReply>();
-      for await (const { custom_id, result } of await client.messages.batches.results(batchId)) {
+      for await (const { custom_id, result } of await client().messages.batches.results(batchId)) {
         replies.set(
           custom_id,
           result.type === 'succeeded'

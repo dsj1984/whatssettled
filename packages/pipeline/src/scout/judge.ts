@@ -42,7 +42,7 @@ export function toBatchRequest(
   };
 }
 
-/** Reads the keys from the variables that `KEYS` names. */
+/** Reads the key from the variable that `KEY` names. */
 export function createJudge(): BatchModel<JudgeRequest> {
   return createBatchModel(toBatchRequest);
 }

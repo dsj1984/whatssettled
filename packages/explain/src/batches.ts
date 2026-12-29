@@ -3,11 +3,9 @@ import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } fr
 import {
   addUsage,
   type Charge,
-  type Key,
   leftInMonth,
   leftInRound,
   NO_USAGE,
-  PAYS,
   type Round,
   spentInMonth,
   WRITING_CAP_USD,
@@ -61,15 +59,13 @@ export class Batches<R = ModelRequest> {
     this.#options.log?.(line);
   }
 
-  /** Without the batches of a key that this run does not hold, for which waiting is no use. */
+  /** Without the key, waiting is no use. */
   get running(): boolean {
-    return this.#options.batches.some(
-      (batch) => batch.settled === null && this.#holds(batch.key ?? 'usual'),
-    );
+    return this.#hasKey && this.#options.batches.some((batch) => batch.settled === null);
   }
 
-  #holds(key: Key): boolean {
-    return this.#options.model.has?.(key) ?? true;
+  get #hasKey(): boolean {
+    return this.#options.model.hasKey ?? true;
   }
 
   /** A run died while creating a batch. It may be running, so its price stays on the books. */
@@ -93,11 +89,10 @@ export class Batches<R = ModelRequest> {
     receive: (batchId: string, replies: ReadonlyMap<string, ModelReply>) => void,
   ): Promise<void> {
     this.#held.clear();
+    if (!this.#hasKey) return;
     for (const batch of this.#options.batches) {
       if (batch.settled !== null || batch.id === null) continue;
-      const key = batch.key ?? 'usual';
-      if (!this.#holds(key)) continue;
-      const replies = await this.#options.model.collect(batch.id, key);
+      const replies = await this.#options.model.collect(batch.id);
       if (replies === null) continue;
       const all = [...replies.values()];
       const usage = all.reduce((sum, each) => addUsage(sum, each.usage), NO_USAGE);
@@ -113,7 +108,7 @@ export class Batches<R = ModelRequest> {
   /** Whether this much more is sure to stay under every limit. */
   hasRoomFor(usd: number, round?: Round): boolean {
     this.#inTheWay = null;
-    if (!this.#holds(PAYS)) {
+    if (!this.#hasKey) {
       this.#log('There is no key, so this waits.');
       return false;
     }
@@ -167,7 +162,6 @@ export class Batches<R = ModelRequest> {
       submitted_at: this.#now.toISOString(),
       reserved_usd: reservedUsd,
       settled: null,
-      key: PAYS,
       ...(round && { round }),
     };
     batches.push(batch);

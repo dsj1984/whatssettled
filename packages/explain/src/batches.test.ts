@@ -2,13 +2,13 @@ import { describe, expect, it } from 'vitest';
 import { Batches, type BatchesOptions } from './batches.ts';
 import { announce } from './limits.ts';
 import { type BatchModel, BatchRejected } from './model.ts';
-import { type Charge, type Key, MONTH_CAP_USD, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
+import { type Charge, MONTH_CAP_USD, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
 import type { BatchRecord } from './state.ts';
 
 const NOW = new Date('2027-01-20T09:00:00Z');
 const WRITERS_CAP = MONTH_CAP_USD - READING_CAP_USD;
 
-function charge(usd: number, key: Key, more: Partial<Charge> = {}): Charge {
+function charge(usd: number, key: 'usual' | 'extra', more: Partial<Charge> = {}): Charge {
   return {
     submitted_at: '2027-01-05T00:00:00Z',
     reserved_usd: usd,
@@ -20,14 +20,10 @@ function charge(usd: number, key: Key, more: Partial<Charge> = {}): Charge {
 }
 
 function setup(spent: readonly Charge[], more: Partial<BatchesOptions<string>> = {}) {
-  const asked: string[] = [];
   let sent = 0;
   const model: BatchModel<string> = {
     submit: async () => `batch-${++sent}`,
-    collect: async (id, key) => {
-      asked.push(`${id} with ${key}`);
-      return new Map();
-    },
+    collect: async () => new Map(),
   };
   const batches = new Batches<string>({
     batches: [],
@@ -37,7 +33,7 @@ function setup(spent: readonly Charge[], more: Partial<BatchesOptions<string>> =
     now: () => NOW,
     ...more,
   });
-  return { asked, batches, send: () => batches.send(['a'], 1, () => {}) };
+  return { batches, send: () => batches.send(['a'], 1, () => {}) };
 }
 
 describe('the monthly limit on everything', () => {
@@ -54,7 +50,7 @@ describe('the monthly limit on everything', () => {
     expect(later.batches.hasRoomFor(1)).toBe(true);
   });
 
-  it('leaves out what the old key paid, and what was spent before the limits began', () => {
+  it('leaves out what the second key paid, and what was spent before the limits began', () => {
     const now = () => new Date('2026-12-30T00:00:00Z');
     const spent = [
       charge(230, 'usual', { submitted_at: '2026-12-26T00:00:00Z' }),
@@ -72,14 +68,6 @@ describe('the monthly limit on everything', () => {
 });
 
 describe('the key', () => {
-  it('reads a batch with the key that sent it', async () => {
-    const old = { ...charge(1, 'extra'), id: 'old', settled: null };
-    const { asked, batches, send } = setup([], { batches: [old] });
-    await send();
-    await batches.collect(() => {});
-    expect(asked).toEqual(['old with extra', 'batch-1 with usual']);
-  });
-
   it('fails when it is refused, and counts nothing', async () => {
     const records: BatchRecord[] = [];
     const { send } = setup([], {
@@ -95,7 +83,7 @@ describe('the key', () => {
 
   it('is waited for without a notice when it is missing', () => {
     const { batches } = setup([], {
-      model: { submit: async () => '', collect: async () => null, has: () => false },
+      model: { submit: async () => '', collect: async () => null, hasKey: false },
     });
     expect(batches.hasRoomFor(1)).toBe(false);
     batches.hold(1, 1);
