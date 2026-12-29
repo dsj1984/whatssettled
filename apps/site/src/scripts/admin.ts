@@ -49,7 +49,12 @@ const cell = (html: string, label: string, dim = false) =>
   `<td role="cell" data-l="${escapeHtml(label)}"${dim ? ' class="dim"' : ''}>${html}</td>`;
 const line = (head: string, cells: readonly string[]) =>
   `<tr role="row"><th role="rowheader" scope="row">${head}</th>${cells.join('')}</tr>`;
-const share = (n: number, of: number) => `${count(n)} <span class="dim">${percent(n, of)}</span>`;
+/** The percentage leads, because it is what can be compared between rows of any size. */
+const share = (n: number, of: number) =>
+  `<span class="health-share"><b>${percent(n, of)}</b> <span class="dim">${count(n)}</span></span>`;
+/** An attribute sets the width, because the content security policy allows no inline style. */
+const bar = (n: number, of: number) =>
+  `<svg class="health-bar" viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="${of === 0 ? 0 : (100 * n) / of}" height="1"/></svg>`;
 
 async function read(path: string): Promise<Response> {
   const response = await fetch(path);
@@ -70,9 +75,11 @@ function drawTypes(columns: HealthColumns): void {
     const { pages, complete, parts } = tallies[type];
     return line(name, [
       cell(count(pages), 'Pages'),
-      cell(share(complete, pages), 'Complete'),
+      cell(share(complete, pages) + bar(complete, pages), 'Complete'),
       ...PARTS.map(({ part, name: label }) =>
-        cell(share(parts[part], pages), label, !needs(type, part)),
+        needs(type, part)
+          ? cell(share(parts[part], pages) + bar(parts[part], pages), label)
+          : cell(share(parts[part], pages), label, true),
       ),
     ]);
   }).join('');
