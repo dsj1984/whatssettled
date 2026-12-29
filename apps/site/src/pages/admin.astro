@@ -1,4 +1,5 @@
 ---
+import { AIS, COLUMNS, KINDS, USER_STATUS } from '../admin/users.ts';
 import Page from '../layouts/Page.astro';
 import { PAGE_TYPES, PARTS } from '../lib/page-health.ts';
 
@@ -7,6 +8,7 @@ const TABS = [
   { id: 'added', text: 'Added' },
   { id: 'pages', text: 'Pages' },
   { id: 'fields', text: 'Fields' },
+  { id: 'users', text: 'Users' },
 ];
 // Only the frame. src/scripts/admin.ts fills it from the record that src/admin/build.ts makes.
 // The Worker shows this page to nobody that Cloudflare Access has not let in.
@@ -117,6 +119,63 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
           <tbody role="rowgroup" id={`health-by-${group}`}></tbody>
         </table>
       ))}
+    </div>
+    <div data-tab="users">
+      <p class="ask" id="users-status" role="status">Loading…</p>
+      <div id="users-list">
+        <div class="band slim"><h1>Users</h1></div>
+        <form id="users-tools" class="found-top admin-tools" role="search" aria-label="Users">
+          <label class="grow"><span class="vh">Search users</span><input type="search" name="user" placeholder="Search by account or app" autocomplete="off" spellcheck="false" /></label>
+          <label><span class="vh">Status</span>
+            <select name="status">
+              <option value="">Any status</option>
+              {Object.entries(USER_STATUS).map(([id, name]) => <option value={id}>{name}</option>)}
+            </select>
+          </label>
+          <label><span class="vh">Job</span>
+            <select name="job">
+              <option value="">All jobs</option>
+              {Object.entries(KINDS).map(([id, name]) => <option value={id}>{name}</option>)}
+            </select>
+          </label>
+          <label><span class="vh">AI</span>
+            <select name="ai">
+              <option value="">All AIs</option>
+              {Object.entries(AIS).map(([id, name]) => <option value={id}>{name}</option>)}
+            </select>
+          </label>
+          <label><span class="vh">Sort by</span>
+            <select name="by">
+              {COLUMNS.map(({ by, name }) => <option value={by === 'answers' ? '' : by} selected={by === 'answers'}>Sort: {name.toLowerCase()}</option>)}
+            </select>
+          </label>
+          <button type="button" class="chip" id="users-turn" aria-pressed="false">Reverse</button>
+          <button type="reset" class="chip">Clear</button>
+        </form>
+        <p id="users-count" role="status" class="dim"></p>
+        <table class="stack health-table users-table" role="table">
+          <caption class="vh">Users and their work</caption>
+          <thead role="rowgroup"><tr role="row" id="users-head">{COLUMNS.map(({ by, name }) => <th role="columnheader" scope="col"><button type="button" data-by={by}>{name}</button></th>)}</tr></thead>
+          <tbody role="rowgroup" id="users-rows"></tbody>
+        </table>
+        <p class="fine dim">Answers leave out test jobs, whose answer we know. A user is trusted, and their answers count, after three tests right and while three of four of the newest are.</p>
+      </div>
+      <div id="user-work" hidden>
+        <div class="band slim">
+          <p><button type="button" class="as-link" id="user-back">All users</button></p>
+          <h1 id="user-name"></h1>
+        </div>
+        <table class="stack health-table" role="table">
+          <caption class="vh">Work of this user, newest first</caption>
+          <thead role="rowgroup"><tr role="row">{['Question', 'Job', 'AI', 'Outcome', 'Sent'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+          <tbody role="rowgroup" id="user-rows"></tbody>
+        </table>
+        <p class="found-top">
+          <button type="button" class="chip" id="user-before">Previous</button>
+          <span id="user-page"></span>
+          <button type="button" class="chip" id="user-after">Next</button>
+        </p>
+      </div>
     </div>
   </div>
   <script src="../scripts/admin.ts"></script>

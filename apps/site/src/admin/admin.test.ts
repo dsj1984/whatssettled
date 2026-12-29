@@ -1,5 +1,6 @@
 import { gunzipSync } from 'node:zlib';
 import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testing';
+import { USERS } from '@whatssettled/core/volunteers';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { activeProblems } from '../lib/lists.ts';
 import { pageHealth, stateOf } from '../lib/page-health.ts';
@@ -107,6 +108,20 @@ it('shows the page and the record to whom Access let in, and lets nothing keep t
     expect(response.headers.get('X-Robots-Tag')).toBe('noindex');
   }
   expect((await get('/admin/other', token)).status).toBe(404);
+});
+
+it('hands on what the portal says about volunteers, with the signature that it checks', async () => {
+  const VOLUNTEERS = {
+    fetch: async (request: Request) =>
+      request.headers.get('Cf-Access-Jwt-Assertion') === access.good
+        ? Response.json([new URL(request.url).pathname])
+        : new Response(null, { status: 404 }),
+  };
+  const asked = await get(USERS, access.good, { ...env, VOLUNTEERS });
+  expect(await asked.json()).toEqual([USERS]);
+  expect(asked.headers.get('Cache-Control')).toBe('private, no-store');
+  expect((await get(USERS, access.good)).status).toBe(404);
+  expect((await get(USERS, undefined, { ...env, VOLUNTEERS })).status).toBe(404);
 });
 
 it('has nothing for anybody else', async () => {

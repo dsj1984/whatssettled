@@ -20,6 +20,17 @@ import {
 import { Catalog } from '../explore/catalog.ts';
 import { count, escapeHtml } from '../explore/view.ts';
 import { type HealthState, missingParts, PAGE_TYPES, PARTS } from '../lib/page-health.ts';
+import {
+  cell,
+  day,
+  fillFromAddress,
+  find,
+  keepInAddress,
+  line,
+  read,
+  valuesOf,
+} from './admin-dom.ts';
+import { failUsers, startUsers } from './admin-users.ts';
 
 const PAGE = 50;
 const DAYS = 30;
@@ -29,7 +40,6 @@ const LIGHTS: Record<HealthState, [light: string, name: string]> = {
   bare: ['red', 'Nothing yet'],
 };
 
-const find = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const form = find<HTMLFormElement>('health-tools');
 const partName = new Map(PARTS.map(({ part, name }) => [part, name] as const));
 
@@ -41,29 +51,12 @@ function percent(n: number, of: number): string {
   if (n > 0 && share < 0.1) return '<0.1%';
   return `${share.toFixed(share < 10 && n > 0 ? 1 : 0)}%`;
 }
-const day = (n: number) =>
-  n === 0
-    ? '–'
-    : new Date(fromDay(n)).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
-
-/** `cells` are HTML already. `label` names a cell on a phone, where the head is hidden. */
-const cell = (html: string, label: string, dim = false) =>
-  `<td role="cell" data-l="${escapeHtml(label)}"${dim ? ' class="dim"' : ''}>${html}</td>`;
-const line = (head: string, cells: readonly string[]) =>
-  `<tr role="row"><th role="rowheader" scope="row">${head}</th>${cells.join('')}</tr>`;
 /** The percentage leads, because it is what can be compared between rows of any size. */
 const share = (n: number, of: number) =>
   `<span class="health-share"><b>${percent(n, of)}</b> <span class="dim">${count(n)}</span></span>`;
 /** An attribute sets the width, because the content security policy allows no inline style. */
 const bar = (n: number, of: number) =>
   `<svg class="health-bar" viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="${of === 0 ? 0 : (100 * n) / of}" height="1"/></svg>`;
-
-async function read(path: string): Promise<Response> {
-  const response = await fetch(path);
-  // An expired sign-in leads to another site, which the browser refuses to follow, or to a page.
-  if (!response.ok) throw new Error(`${path}: ${response.status}`);
-  return response;
-}
 
 async function columnsOf(total: number): Promise<HealthColumns> {
   const { body } = await read(HEALTH_COLUMNS);
@@ -117,14 +110,6 @@ function drawHistory(history: readonly HealthDay[]): void {
   find('health-days').innerHTML = rows.slice(-DAYS).reverse().join('');
   find('health-history').hidden = false;
 }
-
-/** The filters are in the query, and the open tab after the #. */
-const keepAddress = (query: URLSearchParams) =>
-  history.replaceState(
-    null,
-    '',
-    (query.size > 0 ? `?${query}` : location.pathname) + location.hash,
-  );
 
 function showTab(): void {
   const links = [...document.querySelectorAll<HTMLAnchorElement>('.tabbed nav a')];
@@ -210,19 +195,11 @@ function startAdded(meta: HealthMeta, columns: HealthColumns): void {
   chart.addEventListener('pointerdown', point);
   chart.addEventListener('pointerleave', () => say(days.length - 1));
   menu.addEventListener('change', () => {
-    const query = new URLSearchParams(location.search);
-    if (menu.value) query.set('added', menu.value);
-    else query.delete('added');
-    keepAddress(query);
+    keepInAddress({ added: menu.value });
     draw();
   });
   draw();
 }
-
-const chosen = () =>
-  Object.fromEntries(
-    [...new FormData(form)].map(([name, value]) => [name, String(value).trim()]),
-  ) as Record<string, string>;
 
 function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void {
   const healthOf = reader(columns);
@@ -236,15 +213,7 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
     menu.append(...sorted.map((each) => new Option(each.name, each.id)));
   }
 
-  const query = new URLSearchParams(location.search);
-  for (const [name, value] of query) {
-    const input = form.elements.namedItem(name);
-    if (input instanceof HTMLInputElement || input instanceof HTMLSelectElement) {
-      input.value = value;
-      // A menu shows nothing at all when the address names something that it does not have.
-      if (input.value !== value) input.value = '';
-    }
-  }
+  fillFromAddress(form);
 
   let page = 0;
   let shown: number[] = [];
@@ -324,12 +293,9 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
   async function update(): Promise<void> {
     asked += 1;
     const own = asked;
-    const { q, type, state, missing, field, source, sort } = chosen();
-    const rest = Object.entries(chosen()).filter(([, value]) => value);
-    const address = new URLSearchParams(rest);
-    const { value: added } = find<HTMLSelectElement>('added-field');
-    if (added) address.set('added', added);
-    keepAddress(address);
+    const chosen = valuesOf(form);
+    const { q, type, state, missing, field, source, sort } = chosen;
+    keepInAddress(chosen);
 
     const fieldPlace = meta.fields.findIndex(({ id }) => id === field) + 1;
     const sourcePlace = meta.sources.findIndex(({ id }) => id === source) + 1;
@@ -412,6 +378,7 @@ async function open(): Promise<void> {
   find('health').hidden = false;
   startAdded(meta, columns);
   start(meta, columns, catalog);
+  startUsers().catch(failUsers);
   // The page is useful without it, and there is none before the first deploy has written it.
   const days = await read(HISTORY).then((response) => response.json() as Promise<HealthDay[]>);
   drawHistory(days);
