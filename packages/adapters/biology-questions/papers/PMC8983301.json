@@ -1,0 +1,19 @@
+{
+  "doi": "10.18699/vjgb-22-25",
+  "title": "A review of hyperspectral image analysis techniques for plant disease detection and identif ication",
+  "authors": "Cheshkova",
+  "year": "2022",
+  "published": "2022-04-05",
+  "license": "CC-BY-4.0",
+  "topic": "Plant disease",
+  "subfield": "1110",
+  "questions": {
+    "1": "Can special cameras find sick plants reliably in the field?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite the encouraging progress made over the past few decades in monitoring plant diseases based on hyperspectral technologies, some technical problems that make these methods difficult to apply in practice remain unresolved.",
+      "word": "remain unresolved"
+    }
+  }
+}

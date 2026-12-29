@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2944789514",
+    "name": "Parker and others"
+  },
+  "list": "From invisibility to readability: Recovering the ink of Herculaneum",
+  "url": "https://doi.org/10.1371/journal.pone.0215775",
+  "topic": "Scrolls of Herculaneum",
+  "decided": "2019",
+  "subfield": "own:manuscripts",
+  "answers": {
+    "herculaneum-ink": {
+      "title": "Can X-ray scans pick up the ink inside the Herculaneum scrolls?",
+      "verdict": "argued",
+      "word": "subtle but detectable signature",
+      "quote": "Instead, we show new experiments indicating a subtle but detectable signature from carbon ink in micro-CT.",
+      "details": {
+        "What the paper says": "Yes, faintly, in the experiments of the paper.",
+        "Authors": "Parker and others"
+      }
+    }
+  }
+}

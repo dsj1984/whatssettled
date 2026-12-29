@@ -1,0 +1,19 @@
+{
+  "doi": "10.1051/swsc/2020042",
+  "title": "Ensemble forecasting of major solar flares: methods for combining models",
+  "authors": "Guerra and others",
+  "year": "2020",
+  "published": "2020-08-21",
+  "license": "CC-BY-4.0",
+  "topic": "Solar flares",
+  "subfield": "own:stars",
+  "questions": {
+    "1": "Which method forecasts solar flares best?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "With a multitude of flare forecasting methods now available online it is still unclear which of these methods performs best, and none are substantially better than climatological forecasts.",
+      "word": "still unclear"
+    }
+  }
+}

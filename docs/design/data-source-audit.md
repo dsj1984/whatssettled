@@ -1768,6 +1768,31 @@ Checked 2026-12-27. A sixth outside review tried 100 famous questions and found 
 - **Single trials**, such as those of lenacapavir and of the R21 vaccine. Reviews that report them are used instead.
 - **The growth rate of unit distances**, on [a list of constants](https://teorth.github.io/optimizationproblems/constants/84a.html) that nothing here reads yet. It could be a source of its own.
 
+### The 99 fields that Left to Solve lets people vote for
+
+On 2026-12-29 each of the 99 fields on [its vote page](https://lefttosolve.com/vote) was compared with this site. Every field has a subject here that meets the coverage rule, so no field was missing. For more than half of them, the example question on that page had no close match here. 65 papers under CC BY now fill most of those gaps, at no AI cost. The example questions were used to find topics only: no wording of theirs is copied.
+
+| Where they went | Papers |
+| --- | --- |
+| `society-questions` | 13, on contracts, taxes, privacy law, patents, auctions, bubbles, voting, AI and jobs, dyslexia and color |
+| `earth-questions` | 13, on climate sensitivity, earthquakes, volcanoes, wildfires, groundwater, ore, soil carbon, plastics and forecasts |
+| `humanities-questions` | 9, on the Bronze Age, Stonehenge, harmony, fading paints, grammar and endangered languages |
+| `culture-answers` | 7, on Stonehenge, Herculaneum, harmony, violins, word order, the way out of Africa and voting maps |
+| `medicine-questions`, `engineering-questions`, `biology-questions`, `astronomy-questions` | 6, 5, 4 and 3 |
+| The four sources of reviews for society, engineering, the Earth and the environment | 5, on roads, rogue waves, forest fires and health records |
+
+The license of each paper was checked at Crossref, DataCite, Europe PMC or the journal.
+
+**Looked at and not used:**
+
+- **A review of presumed consent for organ donation ([2009](https://doi.org/10.3310/hta13260)).** Under the Non-Commercial Government Licence, although OpenAlex says CC BY.
+- **A review of combined antibiotics ([2014](https://doi.org/10.3109/03009734.2014.899279)).** CC BY-NC-ND.
+- **Papers on chip placement ([2026](https://arxiv.org/abs/2610.20224)) and grid-forming inverters ([2026](https://arxiv.org/abs/2610.08948)).** The first gives arXiv the right to share it and nobody else, the second is CC BY-NC-SA.
+- **Papers on auctions of several items, boron in superalloys, magnets of tiny grains and power grid stability.** No CC BY license could be confirmed at the publisher.
+- **The proofs that solving a Rubik's Cube in the fewest moves is hard, and on how many clues a sudoku needs.** They report their own result, and no source here takes a proof from its own authors alone.
+
+**Fields whose example question still has no close page:** magnets without rare earths, chip wiring, new antibiotics, trials with few patients, kidney exchanges, spacecraft routes, satellite coverage, sharpening telescope images, light bridges, stiff and light materials, simple controllers, floor plans for daylight, large sudokus, the limit of the 100 meters and lost towns. Most of them ask for a method or a design, not for a fact. Searches at OpenAlex and Europe PMC found no paper under CC BY that calls them open.
+
 ## Seed cases
 
 Positions as of 2026-12-23.

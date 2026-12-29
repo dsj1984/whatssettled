@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4401575341",
+    "name": "Clarke and others"
+  },
+  "list": "A Scottish provenance for the Altar Stone of Stonehenge",
+  "url": "https://doi.org/10.1038/s41586-024-07652-1",
+  "topic": "Stonehenge",
+  "decided": "2024",
+  "subfield": "1204",
+  "answers": {
+    "altar-stone": {
+      "title": "Did the Altar Stone of Stonehenge come from Scotland?",
+      "verdict": "argued",
+      "word": "northeast Scotland",
+      "quote": "Detrital age comparisons to sedimentary packages throughout Britain and Ireland reveal a remarkable similarity to the Old Red Sandstone of the Orcadian Basin in northeast Scotland.",
+      "details": {
+        "What the paper says": "Probably. The grains in it match rock at least 750 km away.",
+        "Authors": "Clarke and others"
+      }
+    }
+  }
+}

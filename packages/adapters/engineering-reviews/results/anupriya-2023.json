@@ -1,0 +1,16 @@
+{
+  "doi": "10.1016/j.tra.2023.103726",
+  "published": "2023-06-20",
+  "title": "Congestion in cities: Can road capacity expansions provide a solution?",
+  "authors": "Anupriya et al. (2023)",
+  "results": {
+    "congestion": {
+      "title": "Does building more roads end traffic jams?",
+      "topic": "Road traffic",
+      "subfield": "3313",
+      "result": "unlikely",
+      "word": "in general not an efficient solution",
+      "finding": "Our results suggest that increasing network capacity is in general not an efficient solution to manage congestion, in the sense that the average travel speed in the network does not increase substantially with an increase in capacity."
+    }
+  }
+}

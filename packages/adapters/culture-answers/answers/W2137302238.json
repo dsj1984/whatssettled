@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2137302238",
+    "name": "Tassi and others"
+  },
+  "list": "Early modern human dispersal from Africa: genomic evidence for multiple waves of migration",
+  "url": "https://doi.org/10.1186/s13323-015-0030-2",
+  "topic": "Out of Africa",
+  "decided": "2015",
+  "subfield": "own:anthropology",
+  "answers": {
+    "one-wave": {
+      "title": "Did modern humans leave Africa in a single wave?",
+      "verdict": "unlikely",
+      "word": "hardly compatible",
+      "quote": "We conclude that the hypothesis of a single major human dispersal from Africa appears hardly compatible with the observed historical and geographical patterns of genome diversity and that Australo-Melanesian populations seem still to retain a genomic signature of a more ancient divergence from Africa.",
+      "details": {
+        "What the paper says": "Probably not. The genes of peoples today point to more than one.",
+        "Authors": "Tassi and others"
+      }
+    }
+  }
+}

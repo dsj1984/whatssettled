@@ -1,0 +1,19 @@
+{
+  "doi": "10.1093/idpl/ipac008",
+  "title": "The GDPR and unstructured data: is anonymization possible?",
+  "authors": "Weitzenboeck and others",
+  "year": "2022",
+  "published": "2022-03-23",
+  "license": "CC-BY-4.0",
+  "topic": "Privacy law",
+  "subfield": "3308",
+  "questions": {
+    "1": "When does the law count a text or picture as anonymous?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, unstructured data such as text documents or images are far more common, and the legal requirements that must be fulfilled to properly anonymize such data formats remain unclear and underaddressed by the literature.",
+      "word": "remain unclear"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.proci.2014.05.048",
+  "title": "Computational smoldering combustion: Predicting the roles of moisture and inert contents in peat wildfires",
+  "authors": "Huang and others",
+  "year": "2014",
+  "published": "2014-06-25",
+  "license": "CC-BY-3.0",
+  "topic": "Peat fires",
+  "subfield": "own:extreme-weather",
+  "questions": {
+    "1": "How do fires smolder and spread through peat?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It is the driving phenomenon of wildfires in peatlands, like those causing haze episodes in Southeast Asia and Northeast Europe, but is poorly understood.",
+      "word": "poorly understood"
+    }
+  }
+}

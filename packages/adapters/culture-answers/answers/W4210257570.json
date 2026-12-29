@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4210257570",
+    "name": "Rozzi and others"
+  },
+  "list": "A listening experiment comparing the timbre of two Stradivari with other violins",
+  "url": "https://doi.org/10.1121/10.0009320",
+  "topic": "Violins",
+  "decided": "2022",
+  "subfield": "1210",
+  "answers": {
+    "stradivari": {
+      "title": "Do violin makers prefer the sound of a Stradivari in a blind test?",
+      "verdict": "argued",
+      "word": "converged on one particular Stradivari",
+      "quote": "The mythic instruments were listened to among other well regarded and not so well regarded violins. 70 listeners (violin makers of the Cremona area) rated the timbre difference between the simple musical scales played on a test and a reference violin, and the results showed that their preference converged on one particular Stradivari.",
+      "details": {
+        "What the paper says": "They preferred one of the two on trial.",
+        "Authors": "Rozzi and others"
+      }
+    }
+  }
+}

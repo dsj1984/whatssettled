@@ -1,0 +1,19 @@
+{
+  "doi": "10.1145/3820171.3806860",
+  "title": "Nash Equilibria in Uniform Price Auctions: Theory, Computation, and Market Insights",
+  "authors": "Feng and others",
+  "year": "2026",
+  "published": "2026-07-27",
+  "license": "CC-BY-4.0",
+  "topic": "Auctions",
+  "subfield": "2002",
+  "questions": {
+    "1": "How should bidders act when many equal items are sold at one price?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Despite their widespread use in resource allocation markets such as treasury bond sales, electricity markets, and carbon credit trading, these auctions remain poorly understood due to their combinatorial complexity and bidders' strategic incentives for bid shading.",
+      "word": "remain poorly understood"
+    }
+  }
+}

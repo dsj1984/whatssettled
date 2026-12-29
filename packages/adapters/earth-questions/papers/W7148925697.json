@@ -1,0 +1,19 @@
+{
+  "doi": "10.1029/2025gl120435",
+  "title": "Quantifying Sources of Subseasonal Prediction Skill in CESM2 Within a Perfect Modeling Framework",
+  "authors": "Berner and others",
+  "year": "2026",
+  "published": "2026-04-03",
+  "license": "CC-BY-4.0",
+  "topic": "Weather forecasts",
+  "subfield": "own:forecasting",
+  "questions": {
+    "1": "Can weather forecasts for the next month still get better?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "While operational systems provide skillful subseasonal‐to‐seasonal forecasts, it remains uncertain whether this skill can be extended or if it reflects the intrinsic predictability limit.",
+      "word": "remains uncertain"
+    }
+  }
+}

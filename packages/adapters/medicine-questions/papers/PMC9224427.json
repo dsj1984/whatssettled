@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ijms23126792",
+  "title": "New Developments and Possibilities in Reanalysis and Reinterpretation of Whole Exome Sequencing Datasets for Unsolved Rare Diseases Using Machine Learning Approaches",
+  "authors": "Setty and others",
+  "year": "2022",
+  "published": "2022-06-18",
+  "license": "CC-BY-4.0",
+  "topic": "Rare diseases",
+  "subfield": "2716",
+  "questions": {
+    "1": "Which genes lie behind the rare diseases that are still unexplained?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "However, most rare diseases have remained as unsolved enigmas to date.",
+      "word": "unsolved enigmas"
+    }
+  }
+}

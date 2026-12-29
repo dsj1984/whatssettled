@@ -1,0 +1,19 @@
+{
+  "doi": "10.48550/arxiv.2509.15265",
+  "title": "AI and jobs. A review of theory, estimates, and evidence",
+  "authors": "del Rio-Chanona and others",
+  "year": "2025",
+  "published": "2025-09-18",
+  "license": "CC-BY-4.0",
+  "topic": "Artificial intelligence and jobs",
+  "subfield": "own:jobs",
+  "questions": {
+    "1": "Will generative AI cut the number of jobs?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Generative AI is altering work processes, task composition, and organizational design, yet its effects on employment and the macroeconomy remain unresolved.",
+      "word": "remain unresolved"
+    }
+  }
+}

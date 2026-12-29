@@ -1,0 +1,19 @@
+{
+  "doi": "10.1177/23312165221092919",
+  "title": "Perceptual Matching of Room Acoustics for Auditory Augmented Reality in Small Rooms - Literature Review and Theoretical Framework",
+  "authors": "Neidhardt and others",
+  "year": "2022",
+  "published": "2022-05-03",
+  "license": "CC-BY-4.0",
+  "topic": "Concert halls",
+  "subfield": "3102",
+  "questions": {
+    "1": "How small a change in a concert hall’s sound can a listener hear?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "In the context of studying the preferred acoustical properties of concert halls, Vorländer (2011) summarizes that “the three most important factors (loudness, reverberance and spatial impression) explain most of the statistical variance when comparing the acoustic conditions in auditoria.” He also points out that open questions remain, for example, regarding “the listener’s sensitivity to changes in a sound field regarding those subjective aspects.”",
+      "word": "open questions remain"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.neuron.2013.07.003",
+  "title": "In the Mind of the Market: Theory of Mind Biases Value Computation during Financial Bubbles",
+  "authors": "De Martino and others",
+  "year": "2013",
+  "published": "2013-09-01",
+  "license": "CC-BY-3.0",
+  "topic": "Financial bubbles",
+  "subfield": "2003",
+  "questions": {
+    "1": "Why do financial bubbles form and then crash?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The nature of bubbles has also been intensely investigated in theory, but empirical reasons why bubbles arise and then crash are still not well understood in economics.",
+      "word": "still not well understood"
+    }
+  }
+}

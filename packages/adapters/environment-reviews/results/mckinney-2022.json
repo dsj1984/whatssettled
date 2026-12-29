@@ -1,0 +1,16 @@
+{
+  "doi": "10.1186/s42408-022-00146-3",
+  "published": "2022-09-15",
+  "title": "A systematic review of empirical evidence for landscape-level fuel treatment effectiveness",
+  "authors": "McKinney et al. (2022)",
+  "results": {
+    "fuel-treatments": {
+      "title": "Does thinning or burning a forest change how a wildfire behaves there?",
+      "topic": "Forest fires",
+      "subfield": "1107",
+      "result": "confirmed",
+      "word": "All studies demonstrated wildfire behavior changes",
+      "finding": "All studies demonstrated wildfire behavior changes within treatment boundaries (i.e., site-level effect), but only 12 studies provided evidence that treatments influence wildfires outside of treatment boundaries (i.e., landscape-level effect)."
+    }
+  }
+}
