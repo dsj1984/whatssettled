@@ -6,25 +6,23 @@ export interface ReadText {
   readonly text: string;
 }
 
-/** Models copy quotes, dashes, spaces and footnote marks in their own way. */
+/**
+ * Letters and digits only. Models copy quotes, dashes and footnotes in their own way, and a PDF
+ * breaks words at the ends of its lines.
+ */
 function flat(text: string): string {
   return text
     .replace(/\[\w{1,3}\]/g, '')
-    .replace(/[‘’ʼ′]/g, "'")
-    .replace(/[“”″]/g, '"')
-    .replace(/[‐‑–—−]/g, '-')
-    .replace(/[*_]/g, '')
-    .replace(/\s+/g, ' ')
-    .replace(/ (?=[.,;:)])/g, '')
-    .toLowerCase()
-    .trim();
+    .normalize('NFKD')
+    .replace(/[^\p{L}\p{N}]/gu, '')
+    .toLowerCase();
 }
 
 export function stands(quote: string, text: string): boolean {
   // Pieces around an ellipsis must each stand in the text.
-  const pieces = flat(quote)
+  const pieces = quote
     .split(/\.\.\.|…/)
-    .map((piece) => piece.trim())
+    .map(flat)
     .filter(Boolean);
   const all = flat(text);
   return pieces.length > 0 && pieces.every((piece) => all.includes(piece));
@@ -40,7 +38,7 @@ export function evidenceOf(
   quotes: YearGuess['quotes'],
 ): Evidence {
   const confirmed = quotes.filter((each) => each.confirmed);
-  if (confirmed.length === 0) return 'memory';
+  if (confirmed.length === 0) return quotes.length > 0 ? 'unconfirmed' : 'memory';
   if (basis === 'memory' || basis === 'hint') return 'hint';
   const naming = confirmed.filter(({ quote }) => quote.includes(String(Math.abs(best ?? 0))));
   if (naming.length === 0) return 'hint';

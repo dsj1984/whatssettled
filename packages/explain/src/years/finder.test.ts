@@ -91,7 +91,7 @@ describe('YearFinder', () => {
     await finish();
     expect(sent.map(([first]) => first?.stage)).toEqual(['years', 'years-search']);
     expect(state.results[0]?.guesses).toMatchObject([
-      { best: 1990, evidence: 'memory' },
+      { best: 1990, evidence: 'unconfirmed' },
       { best: 1994, evidence: 'two_sources' },
     ]);
     expect(state.results[0]?.usd).toBeCloseTo(0.04);
@@ -135,7 +135,8 @@ describe('evidenceOf', () => {
     ['paper_date', 'paper_date', [quote(PAGE)]],
     ['hint', 'stated', [quote(PAGE, 'Berg proved it.')]],
     ['hint', 'hint', [quote(PAGE)]],
-    ['memory', 'stated', []],
+    ['unconfirmed', 'stated', [quote(PAGE, QUOTE, false)]],
+    ['memory', 'memory', []],
   ] as const)('says %s for %s', (expected, basis, quotes) => {
     expect(evidenceOf({ best: 1994, basis }, [...quotes])).toBe(expected);
   });
@@ -145,13 +146,16 @@ it('finds a quote despite other dashes, spaces and footnotes', () => {
   expect(
     stands('proved  by “Ada Berg” … in 1994.', 'Was proved by "Ada Berg"[12] in\n1994 .'),
   ).toBe(true);
+  expect(stands('a historical refutation', 'A his- torical refu-\ntation of 1689')).toBe(true);
   expect(stands('', ARTICLE)).toBe(false);
 });
 
-it('lets only the second request use the web, and never two closed sites', () => {
+it('lets only the second request use the web, and never the closed sites', () => {
   const of = (stage: YearRequest['stage']) => toYearRequest({ id: 'x', stage, user: 'y' }).params;
   expect(of('years').tools).toBeUndefined();
   for (const tool of of('years-search').tools ?? []) {
-    expect(tool).toMatchObject({ blocked_domains: ['erdosproblems.com', 'whatssettled.com'] });
+    expect(tool).toMatchObject({
+      blocked_domains: ['erdosproblems.com', 'whatssettled.com', 'grokipedia.com'],
+    });
   }
 });

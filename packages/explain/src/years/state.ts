@@ -3,7 +3,15 @@ import { batchSchema, StateFile } from '../state.ts';
 import { yearReplySchema } from './schema.ts';
 
 /** What a year rests on, strongest first. Code decides it, never the model alone. */
-export const EVIDENCE = ['two_sources', 'stated', 'paper_date', 'hint', 'memory'] as const;
+export const EVIDENCE = [
+  'two_sources',
+  'stated',
+  'paper_date',
+  /** It quotes a text, and code did not find the passage there. */
+  'unconfirmed',
+  'hint',
+  'memory',
+] as const;
 export type Evidence = (typeof EVIDENCE)[number];
 
 const guess = z.strictObject({
