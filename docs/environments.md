@@ -31,7 +31,7 @@ Pull requests from forks get no preview, because they get no secrets.
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |
 | `SIGNIN_GITHUB_ID`, `SIGNIN_GITHUB_SECRET`, `SIGNIN_GOOGLE_ID`, `SIGNIN_GOOGLE_SECRET` | The sign-in of `apps/my`. A provider without its two values has no button. `my.yml` hands them to the Worker, where they have no `SIGNIN_` in front | Actions secrets, in the code repository |
 | `OPEN`, `ALLOWED` | Whether everybody may sign in at `my.whatssettled.com`, and which accounts may before that. Not secrets | `apps/my/wrangler.jsonc` |
-| `ACCESS_TEAM`, `ACCESS_AUDIENCE` | Whose signature opens `/admin`. Not secrets. Without them it is closed, as in previews | `apps/site/wrangler.jsonc` |
+| `ACCESS_TEAM`, `ACCESS_AUDIENCE` | Whose signature opens `/admin`. Not secrets. Without them it is closed, as in previews | `apps/site/wrangler.jsonc`, `apps/my/wrangler.jsonc` |
 | `CHROMIUM_PATH` | A browser for the end-to-end tests other than Playwright's own | Your shell, if needed |
 
 The build job runs project code and dependencies and never sees a secret. A

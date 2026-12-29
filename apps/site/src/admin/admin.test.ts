@@ -1,4 +1,5 @@
 import { gunzipSync } from 'node:zlib';
+import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testing';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { activeProblems } from '../lib/lists.ts';
 import { pageHealth, stateOf } from '../lib/page-health.ts';
@@ -75,24 +76,7 @@ it('keeps one line for each day, the last one, oldest first', () => {
   expect(days[0]?.tallies.question.pages).toBe(2);
 });
 
-// The guard, with a key pair of our own in the place of Cloudflare's.
-const TEAM = 'https://team.example';
-const algorithm = { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' };
-let ours: CryptoKeyPair;
-let theirs: CryptoKeyPair;
-
-const encode = (value: object | ArrayBuffer) =>
-  (value instanceof ArrayBuffer ? Buffer.from(value) : Buffer.from(JSON.stringify(value))).toString(
-    'base64url',
-  );
-async function tokenOf(claims: object = {}, { privateKey } = ours): Promise<string> {
-  const now = Math.floor(Date.now() / 1000);
-  const payload = { iss: TEAM, aud: ['tag'], iat: now - 10, exp: now + 600, ...claims };
-  const text = `${encode({ alg: 'RS256', kid: 'k', typ: 'JWT' })}.${encode(payload)}`;
-  const signature = await crypto.subtle.sign(algorithm, privateKey, new TextEncoder().encode(text));
-  return `${text}.${encode(signature)}`;
-}
-
+let access: FakeAccess;
 const store = {
   ASSETS: {
     fetch: async (input: RequestInfo | URL) => {
@@ -103,29 +87,19 @@ const store = {
     },
   },
 };
-const env = { ...store, ACCESS_TEAM: TEAM, ACCESS_AUDIENCE: 'tag' };
+const env = { ...store, ...ACCESS };
 const get = (path: string, token?: string, bindings: object = env) =>
   admin.request(path, { headers: token ? { 'Cf-Access-Jwt-Assertion': token } : {} }, bindings);
 
 beforeAll(async () => {
-  const make = () =>
-    crypto.subtle.generateKey(
-      { ...algorithm, modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]) },
-      true,
-      ['sign', 'verify'],
-    ) as Promise<CryptoKeyPair>;
-  [ours, theirs] = await Promise.all([make(), make()]);
-  const key = await crypto.subtle.exportKey('jwk', ours.publicKey);
-  vi.stubGlobal('fetch', async (url: string) => {
-    expect(url).toBe(`${TEAM}/cdn-cgi/access/certs`);
-    return Response.json({ keys: [{ ...key, kid: 'k', alg: 'RS256', use: 'sig' }] });
-  });
+  access = await fakeAccess();
+  vi.stubGlobal('fetch', access.fetch);
   return () => vi.unstubAllGlobals();
 });
 afterEach(() => vi.restoreAllMocks());
 
 it('shows the page and the record to whom Access let in, and lets nothing keep them', async () => {
-  const token = await tokenOf();
+  const token = access.good;
   for (const path of ['/admin', HEALTH_META, HEALTH_COLUMNS, HISTORY]) {
     const response = await get(path, token);
     expect(response.status, path).toBe(200);
@@ -137,16 +111,7 @@ it('shows the page and the record to whom Access let in, and lets nothing keep t
 
 it('has nothing for anybody else', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {});
-  const past = Math.floor(Date.now() / 1000) - 60;
-  const tokens = {
-    none: undefined,
-    nonsense: 'a.b.c',
-    'signed by another key': await tokenOf({}, theirs),
-    'for another application': await tokenOf({ aud: ['other'] }),
-    'from another team': await tokenOf({ iss: 'https://other.example' }),
-    expired: await tokenOf({ exp: past }),
-  };
-  for (const [name, token] of Object.entries(tokens)) {
+  for (const [name, token] of Object.entries(access.bad)) {
     for (const path of ['/admin', '/admin/', HEALTH_META, HISTORY]) {
       expect((await get(path, token)).status, `${name}: ${path}`).toBe(404);
     }
@@ -154,7 +119,7 @@ it('has nothing for anybody else', async () => {
 });
 
 it('is closed where the settings are missing, such as in a preview', async () => {
-  const token = await tokenOf();
+  const token = access.good;
   expect((await get('/admin', token, store)).status).toBe(404);
   expect((await get('/admin', token, { ...env, ACCESS_AUDIENCE: '' })).status).toBe(404);
 });

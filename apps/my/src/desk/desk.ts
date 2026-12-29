@@ -1,4 +1,5 @@
 import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
+import type { TestGrade, Volunteer, VolunteerWork, WorkCount } from '@whatssettled/core/volunteers';
 import type { Answer, AnswerKind, Company, NewsAnswer } from './answers.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
 import {
@@ -692,29 +693,64 @@ export class Desk {
   }
 
   history(user: string, page: number): Work[] {
-    return this.#store
-      .all(
-        `SELECT answers.*, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
-           coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS title
-         FROM answers JOIN jobs ON jobs.id = answers.job_id
-         WHERE user_id = ? ORDER BY sent_at DESC, answers.rowid DESC LIMIT ? OFFSET ?`,
-        user,
-        PAGE_SIZE,
-        (page - 1) * PAGE_SIZE,
-      )
-      .map((row) => ({
-        job_id: row.job_id as string,
-        problem: row.problem as string,
-        kind: row.kind as JobKind,
-        is_review: row.about !== null,
-        title: row.title as string,
-        company: row.company as Company,
-        model: row.model as string | null,
-        outcome: row.outcome as Outcome,
-        sent_at: Number(row.sent_at),
-      }));
+    return this.#work(user, page).map(workOf);
+  }
+
+  // What only the people who run the site see
+
+  /** Everybody with an account, the newest first. Who deleted theirs is not among them. */
+  volunteers(): Omit<Volunteer, 'name' | 'results'>[] {
+    return this.#store.all('SELECT * FROM users ORDER BY created_at DESC, id').map((row) => {
+      const id = row.id as string;
+      return {
+        id,
+        accounts: this.accounts(id),
+        joined_at: Number(row.created_at),
+        paused: row.paused === 1,
+        trusted: this.isTrusted(id),
+        agents: this.agents(id).map(({ name }) => name),
+        work: this.#store.all(
+          `SELECT jobs.kind, company, outcome, test, count(*) AS n, max(sent_at) AS last_at
+           FROM answers JOIN jobs ON jobs.id = answers.job_id WHERE user_id = ?
+           GROUP BY jobs.kind, company, outcome, test`,
+          id,
+        ) as unknown as WorkCount[],
+      };
+    });
+  }
+
+  /** The history of one person, and which jobs were tests. */
+  volunteerWork(user: string, page: number): VolunteerWork[] {
+    return this.#work(user, page).map((row) => {
+      const { job_id: _, ...work } = workOf(row);
+      return { ...work, test: row.test as TestGrade };
+    });
+  }
+
+  #work(user: string, page: number): Row[] {
+    return this.#store.all(
+      `SELECT answers.*, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
+         coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS title
+       FROM answers JOIN jobs ON jobs.id = answers.job_id
+       WHERE user_id = ? ORDER BY sent_at DESC, answers.rowid DESC LIMIT ? OFFSET ?`,
+      user,
+      PAGE_SIZE,
+      (page - 1) * PAGE_SIZE,
+    );
   }
 }
+
+const workOf = (row: Row): Work => ({
+  job_id: row.job_id as string,
+  problem: row.problem as string,
+  kind: row.kind as JobKind,
+  is_review: row.about !== null,
+  title: row.title as string,
+  company: row.company as Company,
+  model: row.model as string | null,
+  outcome: row.outcome as Outcome,
+  sent_at: Number(row.sent_at),
+});
 
 function viewOf(row: Row): JobView {
   return {

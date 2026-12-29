@@ -1,5 +1,8 @@
+import { WorkerEntrypoint } from 'cloudflare:workers';
 import { type OAuthHelpers, OAuthProvider } from '@cloudflare/workers-oauth-provider';
+import type { AccessBindings } from '@whatssettled/access';
 import { jobsFileSchema } from '@whatssettled/core/jobs';
+import { createAdmin } from './admin.ts';
 import { answerAgent, type Caller } from './agent.ts';
 import { createApp, type Setup } from './app.ts';
 import type { Desk, RemoteDesk } from './desk/desk.ts';
@@ -7,7 +10,7 @@ import { refreshSamples } from './samples.ts';
 
 export { DeskObject } from './desk-object.ts';
 
-interface Bindings {
+interface Bindings extends AccessBindings {
   DESK: {
     getByName: (name: string) => { call: (name: keyof Desk, args: unknown[]) => Promise<unknown> };
   };
@@ -108,6 +111,15 @@ async function syncJobs(env: Bindings): Promise<void> {
   console.log(`Jobs: ${JSON.stringify(totals)}`);
   const { fetch: ask, statements, now } = setupOf(env);
   await refreshSamples(desk, { fetch: ask, statements, samplesUrl: env.SAMPLES_URL }, now());
+}
+
+const admin = createAdmin((env) => deskOf(env as Bindings));
+
+/** For the site's /admin. No address leads here, only the binding of a Worker of ours. */
+export class Admin extends WorkerEntrypoint<Bindings> {
+  fetch(request: Request) {
+    return admin.fetch(request, this.env);
+  }
 }
 
 export default {

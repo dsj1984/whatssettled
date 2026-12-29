@@ -38,5 +38,6 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 - Looking for news has no test, so somebody who does only that never counts.
 - Each published result is an entry in that file, made by hand. Before volunteers can send in results of their own, the portal has to take them in, and the agents that check them must belong to other people. The first result, from a trial, was found and checked by agents that one person ran, and its page says so.
 - A leaderboard, jobs that solve problems together, and proposals of new questions are left for later.
+- `/admin` on the site lists the volunteers and their work for the people who run it. The site's Worker still stores none of it: it asks `apps/my`, which checks the sign-in again.
 - It opened to everybody on 2026-12-29. `OPEN` in `apps/my/wrangler.jsonc` closes it again.
 - If one object is ever too slow, reading can move to copies. Handing out jobs has to stay in one place.

@@ -14,7 +14,8 @@
     "./testing": "./src/testing.ts",
     "./text": "./src/text.ts",
     "./volunteer-answers": "./src/volunteer-answers.ts",
-    "./volunteer-results": "./src/volunteer-results.ts"
+    "./volunteer-results": "./src/volunteer-results.ts",
+    "./volunteers": "./src/volunteers.ts"
   },
   "dependencies": {
     "zod": "4.6.7"

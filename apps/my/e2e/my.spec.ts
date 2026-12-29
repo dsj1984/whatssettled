@@ -21,6 +21,13 @@ test('a stranger sees that it is not open', async ({ page }) => {
   await sound(page);
 });
 
+test('no address leads to the list of volunteers', async ({ request }) => {
+  for (const path of ['/admin/users.json', '/admin', '/users.json']) {
+    const response = await request.get(path, { headers: { 'Cf-Access-Jwt-Assertion': 'a.b.c' } });
+    expect(response.status(), path).toBe(404);
+  }
+});
+
 test('a page has the frame of the main site', async ({ page }) => {
   await page.goto('/privacy');
   const footer = page.getByRole('contentinfo');
