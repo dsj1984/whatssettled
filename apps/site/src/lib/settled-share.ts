@@ -189,7 +189,6 @@ const DATES: Readonly<Record<string, DateOf>> = {
   'fda-early-approvals': (_, fields) => approval.parse(fields).decided_on,
   'nasa-exoplanets': ({ value }, fields) =>
     value === 'confirmed' ? (planet.safeParse(fields).data?.year ?? null) : null,
-  'chemistry-lists': itsYear,
   'deciphered-scripts': itsYear,
   'solved-conjectures': itsYear,
   'solved-games': itsYear,

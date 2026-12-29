@@ -31,6 +31,7 @@ import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import { type ExplainState, explainState } from './state.ts';
 import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
+import { YEARS_USAGE, yearsCommand } from './years/cli.ts';
 
 const USAGE = `Usage:
   pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent] [--posed what] [--best what]
@@ -47,6 +48,7 @@ ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
 ${PARTS_USAGE}
 ${NEWS_USAGE}
+${YEARS_USAGE}
 
 --data defaults to ./data. "run" needs one of the two API keys and spends money, up to
 $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
@@ -84,6 +86,7 @@ const { values, positionals } = parseArgs({
     best: { type: 'string' },
     problems: { type: 'string' },
     since: { type: 'string' },
+    blind: { type: 'string' },
   },
 });
 const [command, subject, third] = positionals;
@@ -162,6 +165,18 @@ async function main(): Promise<void> {
       problems: values.problems,
       since: values.since,
       otherCharges: await readOtherCharges(values.data, 'news'),
+      keepGoing,
+    });
+    return;
+  }
+  if (command === 'years') {
+    await yearsCommand(subject, {
+      store,
+      root: values.data,
+      reader: createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS })),
+      problems: values.problems,
+      blind: values.blind,
+      otherCharges: await readOtherCharges(values.data, 'years'),
       keepGoing,
     });
     return;

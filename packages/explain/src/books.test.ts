@@ -13,6 +13,7 @@ const WRITING = [
   'outcomes',
   'parts',
   'questions',
+  'years',
 ] as const;
 
 let root: string;
@@ -30,9 +31,9 @@ afterEach(() => rm(root, { recursive: true, force: true }));
 it('counts what every job that writes has spent, except its own', async () => {
   const total = (charges: readonly { reserved_usd: number }[]) =>
     charges.reduce((sum, each) => sum + each.reserved_usd, 0);
-  expect(total(await readWritingCharges(root))).toBe(28);
+  expect(total(await readWritingCharges(root))).toBe(36);
   for (const [i, name] of WRITING.entries()) {
-    expect(total((await readOtherCharges(root, name))())).toBe(28 - (i + 1));
+    expect(total((await readOtherCharges(root, name))())).toBe(36 - (i + 1));
   }
 });
 

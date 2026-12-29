@@ -75,6 +75,7 @@ const ROUNDS_USD = {
   parts: 43,
   'posed-texts': 88,
   'best-questions': 250,
+  'years-trial': 5,
 } as const;
 
 /**
