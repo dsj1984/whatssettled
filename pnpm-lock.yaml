@@ -1353,6 +1353,21 @@ importers:
         specifier: 4.6.7
         version: 4.6.7
 
+  packages/adapters/open-problem-garden:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+      yaml:
+        specifier: 2.9.1
+        version: 2.9.1
+      zod:
+        specifier: 4.6.7
+        version: 4.6.7
+
   packages/adapters/open-quantum:
     dependencies:
       '@whatssettled/adapter-kit':

@@ -72,3 +72,23 @@
   title: OpenAI's proof of Zagier's conjecture on multiple zeta values
 - claim: openai-math:382#lean:RiemannZetaValues
   title: OpenAI's proof that zeta values at odd numbers are irrational
+
+# Questions of the Open Problem Garden that OpenAI says it has answered. The Garden's other
+# claims come with the adapter `open-problem-garden`.
+- claim: openai-math:162#lean:RyserCovering
+  title: OpenAI's counterexample to Ryser's conjecture
+  about:
+    - { page: "garden:rysers_conjecture", effect: disproves }
+# The formal proof is about whole colors only, so the manuscript stands alone here.
+- claim: openai-math:157#paper:A-counterexample-to-Hadwigers-conjecture-September-23-2026
+  about:
+    - { page: "garden:fractional_hadwiger", effect: disproves }
+# The listed statement asks for a subgroup lattice of a finite group. Pálfy and Pudlák (1980,
+# https://doi.org/10.1007/bf02483080) showed that it stands or falls with the question about finite algebras.
+- claim: openai-math:206#paper:A-Negative-Solution-to-the-Finite-Lattice-Representation-Problem-September-24-2026
+  title: OpenAI's answer to the finite lattice representation problem
+  about:
+    - {
+        lean_name: FiniteLatticeRepresentationProblem.finite_lattice_representation_problem,
+        effect: disproves,
+      }

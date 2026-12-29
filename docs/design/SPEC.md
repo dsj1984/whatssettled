@@ -210,6 +210,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `rtaloop` | One page of the RTA List of Open Problems | Once a week | Pages for problems in rewriting, positions | Root |
 | `tlca` | One page of the TLCA List of Open Problems | Once a week | Pages for problems in lambda calculus, positions | Root |
 | `computing-questions` | Wikipedia's list of unsolved problems in computer science, and its category of the same name | Once a week | Pages for open problems of computer science, positions | Root |
+| `open-problem-garden` | 58 questions of the Open Problem Garden, each checked against the newest paper about it, in this repository | Copied once | Pages for questions of mathematics, positions, claims | Root |
 | `fermi-lat` | NASA's list of gamma-ray sources seen by the Fermi telescope, one FITS file | Once a week | Pages for gamma-ray sources, explained or not, positions | Root |
 | `nasa-sentry` | The interface of NASA's Sentry, two requests | Every day | Pages for asteroids that might hit Earth or were cleared, positions | Root |
 | `ics-chart` | Git, the International Chronostratigraphic Chart, with the table of boundary points from stratigraphy.org | Once a week | Pages for the start of each geologic age, positions | Root |

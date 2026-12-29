@@ -1,0 +1,1047 @@
+# Questions of the Open Problem Garden, each checked on its own against the paper that asked it
+# and the newest paper about it. The questions are in our words: the Garden's own text has a
+# license that would bind ours. Which entries are left out, and why, is in
+# docs/design/data-source-audit.md.
+#
+# `id` is the address of the entry at the Garden and part of the key of its page: never change it.
+# The first of `papers` decides the status. `says` is our description of that paper.
+
+# Settled: a paper in a journal or at a conference, or a paper by others about the proof.
+
+- id: cycle_double_cover_conjecture
+  title: Cycle double cover conjecture
+  names: [Szekeres–Seymour conjecture]
+  subfields: ["msc:05"]
+  question: Does every graph without a bridge have a list of cycles that uses each edge exactly twice? A bridge is an edge whose removal disconnects the graph.
+  asked:
+    {
+      by: "George Szekeres, 1973, and Paul Seymour, 1979",
+      url: https://doi.org/10.1017/s0004972700042660,
+    }
+  status: proved
+  papers:
+    - {
+        by: Jim Geelen,
+        on: "2026-07-16",
+        url: https://arxiv.org/abs/2607.15399,
+        says: Explains OpenAI’s proof in detail,
+      }
+    - {
+        by: Sang-il Oum,
+        on: "2026-07-17",
+        url: https://arxiv.org/abs/2607.16356,
+        says: Presents the same proof with small changes,
+      }
+
+- id: barnettes_conjecture
+  title: Barnette’s conjecture
+  names: [Barnette's conjecture on Hamiltonian cycles]
+  subfields: ["msc:05"]
+  question: Take a 3-connected planar graph in which every vertex has three edges and the vertices can be colored with two colors. Does it always have a cycle through every vertex?
+  asked: { by: "David Barnette, 1969" }
+  status: proved
+  papers:
+    - {
+        by: Zhentao Li,
+        on: "2026-10-21",
+        url: https://arxiv.org/abs/2610.30490,
+        says: Explains OpenAI’s proof in a shorter form,
+      }
+    - {
+        by: OpenAI,
+        on: "2026-10-06",
+        url: https://doi.org/10.83295/v3xq-nyqj,
+        says: The proof itself,
+      }
+
+- id: the_crossing_number_of_the_complete_bipartite_graph
+  title: Zarankiewicz’s crossing number conjecture
+  names: [Turán's brick factory problem, Crossing number of the complete bipartite graph]
+  subfields: ["msc:05"]
+  question: Join each of m points to each of n others by a curve in the plane. Is the smallest possible number of crossings ⌊m/2⌋⌊(m−1)/2⌋⌊n/2⌋⌊(n−1)/2⌋?
+  asked: { by: "Kazimierz Zarankiewicz, 1955", url: https://doi.org/10.4064/fm-41-1-137-145 }
+  status: proved
+  papers:
+    - {
+        by: Marcus Schaefer and Daniel Štefankovič,
+        on: "2026-11-16",
+        url: https://arxiv.org/abs/2611.21516,
+        says: Says that OpenAI established the bound and extends it to other ways of counting crossings,
+      }
+    - {
+        by: OpenAI,
+        on: "2026-10-06",
+        url: https://doi.org/10.83295/fs4z-bkz6,
+        says: The proof itself,
+      }
+
+- id: the_crossing_number_of_the_complete_graph
+  title: Harary–Hill conjecture
+  names: [Crossing number of the complete graph, Guy's conjecture on crossing numbers]
+  subfields: ["msc:05"]
+  question: Join every two of n points by a curve in the plane. Is the smallest possible number of crossings ¼⌊n/2⌋⌊(n−1)/2⌋⌊(n−2)/2⌋⌊(n−3)/2⌋?
+  asked:
+    { by: "Frank Harary and Anthony Hill, 1963", url: https://doi.org/10.1017/s0013091500025645 }
+  status: proved
+  papers:
+    - {
+        by: Gelasio Salazar,
+        on: "2026-11-02",
+        url: https://arxiv.org/abs/2611.03515,
+        says: Explains OpenAI’s proof in detail and extends it,
+      }
+    - {
+        by: Martin Balko,
+        on: "2026-10-25",
+        url: https://arxiv.org/abs/2610.34444,
+        says: Presents a streamlined form of the same proof,
+      }
+
+- id: goldbergs_conjecture
+  title: Goldberg–Seymour conjecture
+  names: [Goldberg's conjecture]
+  subfields: ["msc:05"]
+  question: Color the edges of a graph that may have parallel edges, so that edges that meet differ. If no crowded part of the graph forces more, are at most one more color than the largest degree always enough?
+  asked:
+    {
+      by: "Mark Goldberg, 1973, and Paul Seymour, 1979",
+      url: https://doi.org/10.1112/plms/s3-38.3.423,
+    }
+  status: proved
+  papers:
+    - {
+        by: "Guantao Chen, Guangming Jing and Wenan Zang",
+        on: "2025-09-26",
+        url: https://doi.org/10.1007/s10878-025-01348-6,
+        says: Proves it in a journal,
+      }
+    - {
+        by: "Guantao Chen, Yanli Hao, Xingxing Yu and Wenan Zang",
+        on: "2024-07-12",
+        url: https://arxiv.org/abs/2407.09403,
+        says: Gives a shorter proof,
+      }
+
+- id: partition_of_complete_geometric_graph_into_plane_trees
+  title: Splitting a complete geometric graph into plane spanning trees
+  subfields: ["msc:05", "msc:52"]
+  question: Join every two of an even number of points in the plane, no three on a line, by straight segments. Can the segments always be divided into spanning trees without crossings?
+  asked:
+    {
+      by: "Discussed by Prosenjit Bose, Ferran Hurtado, Eduardo Rivera-Campo and David Wood, 2006",
+      url: https://doi.org/10.1016/j.comgeo.2005.08.006,
+    }
+  status: disproved
+  papers:
+    - {
+        by: "Oswin Aichholzer, Johannes Obenaus, Joachim Orthaber, Rosna Paul and Patrick Schnider",
+        on: "2022-06-01",
+        url: https://doi.org/10.4230/LIPIcs.SoCG.2022.6,
+        says: Gives sets of points for which it is impossible,
+      }
+
+- id: the_crossing_number_of_the_hypercube
+  title: Erdős–Guy conjecture on the crossing number of the hypercube
+  names: [Crossing number of the hypercube]
+  subfields: ["msc:05"]
+  question: Is the smallest number of crossings in a drawing of the d-dimensional hypercube in the plane exactly (5/32)·4ᵈ − ⌊(d²+1)/2⌋·2ᵈ⁻²?
+  asked: { by: "Paul Erdős and Richard Guy, 1973", url: https://doi.org/10.2307/2319261 }
+  status: disproved
+  papers:
+    - {
+        by: "Yuansheng Yang, Guoqing Wang, Haoli Wang and Yan Zhou",
+        on: "2021-12-28",
+        url: https://doi.org/10.1002/jgt.22787,
+        says: Draws hypercubes with fewer crossings than the formula,
+      }
+
+- id: coloring_the_odd_distance_graph
+  title: Coloring the plane without odd distances
+  names: [Odd distance graph, Rosenfeld's odd distance problem]
+  subfields: ["msc:05", "msc:52"]
+  question: Color the points of the plane with finitely many colors. Must two points of the same color be at a distance that is an odd whole number?
+  asked: { by: "Moshe Rosenfeld", url: https://doi.org/10.1007/s00454-009-9190-2 }
+  status: proved
+  papers:
+    - {
+        by: James Davies,
+        on: "2024-01-30",
+        url: https://doi.org/10.1007/s00039-024-00659-w,
+        says: Proves it in a journal,
+      }
+    - {
+        by: "James Davies, Rose McCarty and Michał Pilipczuk",
+        on: "2025-11-30",
+        url: https://doi.org/10.1007/s11856-025-2857-4,
+        says: Extends the theorem to prime and polynomial distances,
+      }
+
+- id: textbf_convex_fair_partitions_of_convex_polygons
+  title: Convex fair partitions
+  names: [Nandakumar and Ramana Rao problem, Fair partitions of convex polygons]
+  subfields: ["msc:52"]
+  question: Can every convex polygon be cut into any given number of convex pieces that all have the same area and the same perimeter?
+  asked: { by: "R. Nandakumar and N. Ramana Rao", url: https://doi.org/10.1007/s12044-012-0076-5 }
+  status: proved
+  papers:
+    - {
+        by: "Arseniy Akopyan, Sergey Avvakumov and Roman Karasev",
+        on: "2026-03-24",
+        url: https://doi.org/10.1016/j.aim.2026.110927,
+        says: Proves it for any number of pieces in a journal,
+      }
+
+- id: antidirected_trees_in_digraphs
+  title: Antidirected trees in dense digraphs
+  names: [Antidirected tree conjecture]
+  subfields: ["msc:05"]
+  question: Does a directed graph with n vertices and more than (k − 2)·n arrows contain every tree on k vertices in which each vertex has only outgoing or only incoming arrows?
+  asked:
+    {
+      by: "Louigi Addario-Berry, Frédéric Havet, Cláudia Linhares Sales, Bruce Reed and Stéphan Thomassé, 2013",
+      url: https://doi.org/10.1016/j.disc.2013.01.011,
+    }
+  status: proved
+  papers:
+    - {
+        by: Bryce Frederickson,
+        on: "2026-09-18",
+        url: https://arxiv.org/abs/2609.21159,
+        says: Gives another proof of the conjecture,
+      }
+
+- id: a_conjecture_on_iterated_circumcentres
+  title: Goddyn’s conjecture on iterated circumcenters
+  subfields: ["msc:51"]
+  question: Start with d + 1 points in d-dimensional space and keep adding the center of the sphere through the last d + 1 points. If the sequence repeats, is its period always 2d + 4?
+  asked: { by: Luis Goddyn }
+  status: proved
+  papers:
+    - {
+        by: Shuho Kanda and Junnosuke Koizumi,
+        on: "2024-07-29",
+        url: https://arxiv.org/abs/2407.19767,
+        says: "Proves it, as another author did independently",
+      }
+
+- id: unfriendly_partitions
+  title: Unfriendly partition conjecture
+  names: [Cowan–Emerson conjecture, Unfriendly partitions of countable graphs]
+  subfields: ["msc:05", "msc:03"]
+  question: Can the vertices of every countable graph be divided into two classes so that each vertex has at least as many neighbors in the other class as in its own?
+  asked:
+    {
+      by: "Robert Cowan and William Emerson; discussed by Ron Aharoni, Eric Milner and Karel Prikry, 1990",
+      url: https://doi.org/10.1016/0095-8956(90)90092-e,
+    }
+  status: disproved
+  papers:
+    - {
+        by: Jan Ouborny,
+        on: "2026-12-14",
+        url: https://arxiv.org/abs/2612.22819,
+        says: "Gives a countable graph without such a division, and notes another by Jun Le Goh with a formal proof",
+      }
+
+- id: grunbaums_conjecture
+  title: Grünbaum’s conjecture on triangulated surfaces
+  names: [Grünbaum's edge-coloring conjecture]
+  subfields: ["msc:05", "msc:57"]
+  question: Cut a closed surface with two sides, such as a sphere or a torus, into triangles with no loops or double edges. Can the edges always be colored with three colors so that every triangle has all three?
+  asked: { by: "Branko Grünbaum, 1968" }
+  status: disproved
+  papers:
+    - {
+        by: Martin Kochol,
+        on: "2008-11-14",
+        url: https://doi.org/10.1090/s0002-9939-08-09698-6,
+        says: Gives counterexamples on every surface with five or more holes,
+      }
+    - {
+        by: Austin Ulrigg,
+        on: "2026-12-08",
+        url: https://arxiv.org/abs/2612.12823,
+        says: Gives counterexamples for three and four holes and leaves two holes open,
+      }
+    - {
+        by: "Yuta Inoue, Ken-ichi Kawarabayashi, Atsuyuki Miyashita, Bojan Mohar and Tomohiro Sonobe",
+        on: "2025-05-11",
+        url: https://arxiv.org/abs/2505.07002,
+        says: "Proves it for the torus, with one hole",
+      }
+
+# Claimed: one group says it has the answer, and we found nobody else who checked it.
+# The two with no `claim` get theirs from curation/claims.yaml.
+
+- id: rysers_conjecture
+  title: Ryser’s conjecture
+  names: [Ryser's covering conjecture, Ryser–Brualdi–Lovász conjecture]
+  subfields: ["msc:05"]
+  question: Divide points into r classes, and take sets with one point of each class. If at most n of the sets are pairwise disjoint, are (r − 1)·n points always enough to meet every set?
+  asked: { by: Herbert Ryser }
+  status: claimed
+  papers:
+    - {
+        by: OpenAI,
+        on: "2026-10-06",
+        url: https://doi.org/10.83295/692y-zbj7,
+        says: Constructs counterexamples among families in which every two sets meet,
+      }
+
+- id: fractional_hadwiger
+  title: Fractional Hadwiger conjecture
+  names: [Fractional version of Hadwiger's conjecture]
+  subfields: ["msc:05"]
+  question: Give each vertex of a graph colors in fractions, with none shared between neighbors. If the graph cannot be contracted to t + 1 vertices that are all joined, are t colors in total always enough?
+  asked:
+    {
+      by: "Discussed by Bruce Reed and Paul Seymour, 1998",
+      url: https://doi.org/10.1006/jctb.1998.1835,
+    }
+  status: claimed
+  papers:
+    - {
+        by: OpenAI,
+        on: "2026-10-09",
+        url: https://doi.org/10.83295/rtvv-nwmc,
+        says: Constructs graphs that need more colors even in fractions,
+      }
+
+- id: the_additive_basis_conjecture
+  title: Additive basis conjecture
+  names: [Jaeger–Linial–Payan–Tarsi conjecture]
+  subfields: ["msc:05", "msc:11"]
+  question: For each prime p, is there a number c so that any c bases of a vector space over the integers mod p, taken together, let every vector be written as a sum of some of their vectors?
+  asked:
+    {
+      by: "François Jaeger, Nathan Linial, Charles Payan and Michael Tarsi, 1992",
+      url: https://doi.org/10.1016/0095-8956(92)90016-q,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Peter Keevash,
+        on: "2026-12-17",
+        url: https://arxiv.org/abs/2612.28575,
+        says: "Proves it in a stronger form, with 2(p − 1) bases",
+      }
+  claim: { effect: proves, title: Proof of the additive basis conjecture }
+
+- id: big_line_or_big_clique_in_planar_point_sets
+  title: Big-line-big-clique conjecture
+  names: [Big line or big clique in planar point sets]
+  subfields: ["msc:52", "msc:05"]
+  question: Two points of a set see each other when no other point of it lies between them. Does every large enough finite set in the plane contain ℓ points on a line or k points that all see each other?
+  asked:
+    {
+      by: "Jan Kára, Attila Pór and David Wood, 2005",
+      url: https://doi.org/10.1007/s00454-005-1177-z,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Neel Sarkar,
+        on: "2026-12-13",
+        url: https://arxiv.org/abs/2612.20478,
+        says: Proves it for all k and ℓ,
+      }
+  claim: { effect: proves, title: Proof of the big-line-big-clique conjecture }
+
+- id: kneser_poulsen_conjecture
+  title: Kneser–Poulsen conjecture
+  subfields: ["msc:52"]
+  question: Move the centers of finitely many balls so that no two come closer together. Is the volume that the balls cover together never smaller than before?
+  asked:
+    {
+      by: "Ebbe Thue Poulsen, 1954, and Martin Kneser, 1955",
+      url: https://doi.org/10.1007/bf01900510,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Heng Ma,
+        on: "2026-12-19",
+        url: https://doi.org/10.5281/zenodo.25430846,
+        says: "Claims a proof for every dimension, with ChatGPT named as an author",
+      }
+  claim: { effect: proves, title: Proof of the Kneser–Poulsen conjecture }
+
+- id: crossing_numbers_and_coloring
+  title: Albertson’s conjecture
+  names: [Crossing number and chromatic number]
+  subfields: ["msc:05"]
+  question: Does a graph that needs r colors always have at least as many crossings, when drawn in the plane, as the graph in which r points are all joined?
+  asked:
+    {
+      by: "Michael Albertson; studied by Michael Albertson, Daniel Cranston and Jacob Fox, 2009",
+      url: https://doi.org/10.37236/134,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Ankan Sadhu,
+        on: "2026-09-01",
+        url: https://arxiv.org/abs/2609.01682,
+        says: Proves it for every number of colors,
+      }
+  claim: { effect: proves, title: Proof of Albertson’s conjecture }
+
+- id: imbalance_conjecture
+  title: Imbalance conjecture
+  names: [Kozerenko–Skochko conjecture]
+  subfields: ["msc:05"]
+  question: Label each edge of a graph with the difference between the degrees of its ends. If no label is zero, is there always a graph whose degrees are exactly these labels?
+  asked: { by: Sergiy Kozerenko and Volodymyr Skochko }
+  status: claimed
+  papers:
+    - {
+        by: James Alexander Schreib and Yousof Yavari,
+        on: "2026-08-10",
+        url: https://arxiv.org/abs/2608.09191,
+        says: Proves it,
+      }
+  claim: { effect: proves, title: Proof of the imbalance conjecture }
+
+- id: linial_berge_path_partition_duality
+  title: Linial’s conjecture on path partitions
+  names: [Linial–Berge path partition duality]
+  subfields: ["msc:05"]
+  question: Divide a directed graph into paths, and count each path as its length but never more than k. Can the total always be made as small as the most vertices that k colors can properly color?
+  asked: { by: "Nathan Linial, 1981", url: https://doi.org/10.1016/0097-3165(81)90029-7 }
+  status: claimed
+  papers:
+    - {
+        by: "Hui Lei, Yongtang Shi and Zhenyu Yang",
+        on: "2026-12-17",
+        url: https://arxiv.org/abs/2612.28170,
+        says: Proves it together with its counterpart for colorings,
+      }
+  claim: { effect: proves, title: Proof of Linial’s path partition conjecture }
+
+- id: bouchets_6_flow_conjecture
+  title: Bouchet’s 6-flow conjecture
+  subfields: ["msc:05"]
+  question: Give each end of every edge of a graph its own direction. If the edges can carry whole numbers other than zero that balance at each vertex, can the numbers always be chosen between −5 and 5?
+  asked: { by: "André Bouchet, 1983", url: https://doi.org/10.1016/0095-8956(83)90041-2 }
+  status: claimed
+  papers:
+    - {
+        by: "Miaomiao Han, Jiaao Li, You Lu and Rong Luo",
+        on: "2026-12-24",
+        url: https://arxiv.org/abs/2612.40142,
+        says: Proves it,
+      }
+  claim: { effect: proves, title: Proof of Bouchet’s 6-flow conjecture }
+
+- id: the_double_cap_conjecture
+  title: Double cap conjecture
+  names: [Witsenhausen's problem]
+  subfields: ["msc:52", "msc:05"]
+  question: How much of a sphere can a set cover if no two of its points are at a right angle, seen from the center? Are two opposite caps, each reaching 45 degrees from its pole, the best?
+  asked:
+    {
+      by: "Hans Witsenhausen, 1974; the two caps by Gil Kalai, 2009",
+      url: https://doi.org/10.1080/00029890.1974.11993744,
+    }
+  status: claimed
+  papers:
+    - {
+        by: "Allen Ibiapina, Carlos Gomes, Alan Pio, Samuel Belo and Ernandes Ferreira",
+        on: "2026-10-20",
+        url: https://arxiv.org/abs/2610.27523,
+        says: Proves it in every dimension from three,
+      }
+  claim: { effect: proves, title: Proof of the double cap conjecture }
+
+- id: subdivision_of_a_transitive_tournament_in_digraphs_with_large_outdegree
+  title: Mader’s conjecture on transitive tournaments
+  names: [Subdivisions of transitive tournaments]
+  subfields: ["msc:05"]
+  question: Order k points and draw an arrow from each to every later one. If enough arrows leave each vertex of a directed graph, does it always contain this pattern, with separate paths in place of arrows?
+  asked: { by: "Wolfgang Mader, 1985", url: https://doi.org/10.1007/bf02579379 }
+  status: claimed
+  papers:
+    - {
+        by: "Yufei Chang, Yangyang Cheng, Zhilan Wang and Shuo Wei",
+        on: "2026-12-14",
+        url: https://arxiv.org/abs/2612.22664,
+        says: Proves that 27k⁴ arrows out of each vertex are enough,
+      }
+  claim: { effect: proves, title: Proof of Mader’s subdivision conjecture }
+
+- id: stable_set_meeting_all_longest_directed_paths
+  title: Laborde–Payan–Xuong conjecture
+  names: [Stable set meeting all longest directed paths]
+  subfields: ["msc:05"]
+  question: Does every directed graph have a set of vertices, no two of them joined, that meets every longest path?
+  asked: { by: "Jean-Marie Laborde, Charles Payan and Nguyen Huy Xuong, 1982" }
+  status: claimed
+  papers:
+    - {
+        by: "Jiangdong Ai, Xiangjun Wang and Ruibo Zhao",
+        on: "2026-11-26",
+        url: https://doi.org/10.13140/rg.2.2.20433.36960,
+        says: Constructs a counterexample with 868 vertices,
+      }
+  claim: { effect: disproves, title: Counterexample to the Laborde–Payan–Xuong conjecture }
+
+- id: counterexamples_to_the_baillie_psw_primality_test
+  title: Counterexamples to the Baillie–PSW primality test
+  names: [Baillie-PSW primality test, BPSW pseudoprime]
+  subfields: ["msc:11"]
+  question: Does some composite number pass the Baillie–PSW test, a fast check that software uses to recognize primes?
+  asked:
+    {
+      by: "The test is from Robert Baillie and Samuel Wagstaff, 1980, and Carl Pomerance, John Selfridge and Samuel Wagstaff, 1980",
+      url: https://doi.org/10.1090/s0025-5718-1980-0583518-6,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Joseph M. Shunia,
+        on: "2026-12-23",
+        url: https://arxiv.org/abs/2612.38104,
+        says: Proves that infinitely many do but names none,
+      }
+    - {
+        by: M. P. Ivanov,
+        on: "2026-12-20",
+        url: https://doi.org/10.5281/zenodo.25456331,
+        says: Offers a formal proof in Lean that infinitely many do,
+      }
+  claim: { effect: proves, title: Proof that composite numbers pass the Baillie–PSW test }
+
+- id: shuffle_exchange_conjecture
+  title: Shuffle-exchange conjecture
+  names: [Beneš conjecture on shuffle-exchange networks]
+  subfields: ["msc:68", "msc:05"]
+  question: A shuffle-exchange network connects kⁿ inputs to kⁿ outputs through stages of small switches. Are 2n − 1 stages always enough to connect them in any order?
+  asked:
+    {
+      by: "Harold Stone, 1971, and Václav Beneš, 1975",
+      url: https://doi.org/10.1109/t-c.1971.223205,
+    }
+  status: claimed
+  papers:
+    - {
+        by: Przemek Chojecki,
+        on: "2026-07-02",
+        url: https://arxiv.org/abs/2607.15296,
+        says: Proves that 27 inputs with switches of size three need six stages and not five,
+      }
+  claim: { effect: disproves, title: Counterexample to the shuffle-exchange conjecture }
+
+# Open: a recent paper on the question still treats it as open.
+
+- id: star_chromatic_index_of_cubic_graphs
+  title: Star edge coloring of subcubic graphs
+  names: [Star chromatic index of cubic graphs]
+  subfields: ["msc:05"]
+  question: Color the edges of a graph with at most three edges at each vertex, so that edges that meet differ and no path or cycle of four edges uses only two colors. Are six colors always enough?
+  asked:
+    {
+      by: "Zdeněk Dvořák, Bojan Mohar and Robert Šámal, 2013",
+      url: https://arxiv.org/abs/1011.3376,
+    }
+  status: open
+  papers:
+    - {
+        by: Behnaz Omoomi,
+        on: "2024-10-19",
+        url: https://arxiv.org/abs/2410.15024,
+        says: Proves it only for generalized Petersen graphs,
+      }
+
+- id: do_any_three_longest_paths_in_a_connected_graph_have_a_vertex_in_common
+  title: Three longest paths problem
+  names: [Do three longest paths share a vertex]
+  subfields: ["msc:05"]
+  question: Do any three longest paths in a connected graph always have a vertex in common?
+  asked:
+    {
+      by: "Grew out of a question of Tibor Gallai, 1966; seven paths by Zdzisław Skupień, 1996",
+      url: https://doi.org/10.1017/s0963548300002170,
+    }
+  status: open
+  papers:
+    - {
+        by: Max Croucher,
+        on: "2025",
+        url: https://doi.org/10.26021/15960,
+        says: Calls it unsolved and searches small polyhedral graphs,
+      }
+
+- id: shannon_capacity_of_the_seven_cycle
+  title: Shannon capacity of the seven-cycle
+  subfields: ["msc:94", "msc:05"]
+  question: Seven symbols stand in a circle, and each can be mistaken for its two neighbors. How much can be sent per symbol without any error, in messages as long as you like?
+  asked:
+    {
+      by: "Left open by László Lovász, 1979, who solved it for five symbols",
+      url: https://doi.org/10.1109/tit.1979.1055985,
+    }
+  status: open
+  papers:
+    - {
+        by: Ravi Tandon,
+        on: "2026-08-31",
+        url: https://arxiv.org/abs/2608.30273,
+        says: Calls the exact value unknown for every odd cycle beyond five,
+      }
+
+- id: are_almost_all_graphs_determined_by_their_spectrum
+  title: Are almost all graphs determined by their spectrum?
+  names: [Haemers' conjecture]
+  subfields: ["msc:05"]
+  question: Among graphs with n vertices, does the share that can be recovered from the eigenvalues of the adjacency matrix approach 100% as n grows?
+  asked:
+    {
+      by: "Edwin van Dam and Willem Haemers, 2003",
+      url: https://doi.org/10.1016/s0024-3795(03)00483-x,
+    }
+  status: open
+  papers:
+    - {
+        by: Illya Koval and Matthew Kwan,
+        on: "2024-06-19",
+        url: https://doi.org/10.1093/qmath/haae030,
+        says: Calls it a conjecture and proves it for exponentially many graphs,
+      }
+
+- id: switching_reconstruction_conjecture
+  title: Switching reconstruction conjecture
+  names: [Vertex-switching reconstruction problem]
+  subfields: ["msc:05"]
+  question: Switch a vertex of a graph by joining it to exactly the vertices it was not joined to. Do the graphs made by switching each vertex once determine every graph with at least five vertices?
+  asked: { by: "Richard Stanley, 1985", url: https://doi.org/10.1016/0095-8956(85)90078-4 }
+  status: open
+  papers:
+    - {
+        by: "Matteo Cavaleri, Alfredo Donno and Stefano Spessato",
+        on: "2026-11-10",
+        url: https://arxiv.org/abs/2611.13901,
+        says: Says that the question is still open,
+      }
+
+- id: caccetta_haggkvist_conjecture
+  title: Caccetta–Häggkvist conjecture
+  subfields: ["msc:05"]
+  question: If at least r arrows leave every vertex of a directed graph with n vertices, is there always a directed cycle of length at most ⌈n/r⌉?
+  asked: { by: "Louis Caccetta and Roland Häggkvist, 1978", url: https://zbmath.org/3630786 }
+  status: open
+  papers:
+    - {
+        by: "Jiangdong Ai, Gregory Gutin, Yiming Hao and Xiangzhou Liu",
+        on: "2026-12-22",
+        url: https://arxiv.org/abs/2612.37087,
+        says: Calls it one of the best known open problems on directed graphs,
+      }
+
+- id: 3_flow_conjecture
+  title: Tutte’s 3-flow conjecture
+  names: [Nowhere-zero 3-flow conjecture]
+  subfields: ["msc:05"]
+  question: Take a graph that stays connected when any three edges are removed. Can its edges be directed and numbered 1 or 2 so that as much flows into every vertex as out of it?
+  asked: { by: W. T. Tutte }
+  status: open
+  papers:
+    - {
+        by: Jiaao Li and Hongli Liao,
+        on: "2026-12-24",
+        url: https://arxiv.org/abs/2612.40533,
+        says: Treats it as a conjecture and proves it for some classes of graphs,
+      }
+
+- id: 4_flow_conjecture
+  title: Tutte’s 4-flow conjecture
+  names: [Nowhere-zero 4-flow conjecture]
+  subfields: ["msc:05"]
+  question: Take a graph with no bridge that cannot be contracted to the Petersen graph. Can its edges be directed and numbered 1 to 3 so that as much flows into every vertex as out of it?
+  asked: { by: "W. T. Tutte, 1966", url: https://doi.org/10.1016/s0021-9800(66)80004-2 }
+  status: open
+  papers:
+    - {
+        by: "Yuta Inoue, Ken-ichi Kawarabayashi, Atsuyuki Miyashita, Bojan Mohar and Tomohiro Sonobe",
+        on: "2025-05-11",
+        url: https://arxiv.org/abs/2505.07002,
+        says: Says that it is still open,
+      }
+
+- id: 5_flow_conjecture
+  title: Tutte’s 5-flow conjecture
+  names: [Nowhere-zero 5-flow conjecture]
+  subfields: ["msc:05"]
+  question: Can the edges of every graph without a bridge be directed and numbered 1 to 4 so that as much flows into every vertex as out of it?
+  asked: { by: "W. T. Tutte, 1954", url: https://doi.org/10.4153/cjm-1954-010-9 }
+  status: open
+  papers:
+    - {
+        by: "Ján Karabáš, Edita Máčajová, Roman Nedela and Martin Škoviera",
+        on: "2025",
+        url: https://doi.org/10.1016/j.procs.2025.10.292,
+        says: Calls it still widely open,
+      }
+
+- id: coloring_and_immersion
+  title: Abu-Khzam–Langston conjecture
+  names: [Immersion version of Hadwiger's conjecture, Coloring and immersion]
+  subfields: ["msc:05"]
+  question: Does every graph that needs t colors contain t vertices that are joined in pairs by paths with no edge in common?
+  asked:
+    {
+      by: "Faisal Abu-Khzam and Michael Langston, 2003",
+      url: https://doi.org/10.1007/3-540-45071-8_40,
+    }
+  status: open
+  papers:
+    - {
+        by: Jonathan Dahlke,
+        on: "2026-05-27",
+        url: https://arxiv.org/abs/2605.28159,
+        says: Proves it only for graphs in which no three vertices are free of edges,
+      }
+
+- id: jorgensens_conjecture
+  title: Jørgensen’s conjecture
+  subfields: ["msc:05"]
+  question: Take a graph that stays connected when any five vertices are removed and cannot be contracted to six vertices that are all joined. Does it always become planar when one vertex is removed?
+  asked: { by: "Leif Jørgensen, 1994", url: https://doi.org/10.1002/jgt.3190180502 }
+  status: open
+  papers:
+    - {
+        by: Ken-ichi Kawarabayashi and Alexandre Simon,
+        on: "2026-11-09",
+        url: https://arxiv.org/abs/2611.12172,
+        says: Treats it as a conjecture and proves a related structure theorem,
+      }
+
+- id: list_chromatic_number_and_maximum_degree_of_bipartite_graphs
+  title: Alon–Krivelevich conjecture
+  names: [List chromatic number of bipartite graphs]
+  subfields: ["msc:05"]
+  question: Each vertex of a bipartite graph chooses its color from a list of its own. Are lists always long enough when their length is a fixed multiple of the logarithm of the largest degree?
+  asked: { by: "Noga Alon and Michael Krivelevich, 1998", url: https://doi.org/10.1007/bf01608526 }
+  status: open
+  papers:
+    - {
+        by: "Peter Bradshaw, Bojan Mohar and Ladislav Stacho",
+        on: "2024-09-03",
+        url: https://arxiv.org/abs/2409.01513,
+        says: "Improves the best known bound, which is still far from the conjecture",
+      }
+
+- id: oriented_trees_in_n_chromatic_digraphs
+  title: Burr’s conjecture on oriented trees
+  names: [Oriented trees in n-chromatic digraphs]
+  subfields: ["msc:05"]
+  question: Does every directed graph that needs 2k − 2 colors contain every tree on k vertices, with its arrows in any directions?
+  asked: { by: "Stefan Burr, 1980" }
+  status: open
+  papers:
+    - {
+        by: "Stéphane Bessy, Daniel Gonçalves and Amadeus Reinald",
+        on: "2026-09-30",
+        url: https://doi.org/10.1016/j.jctb.2026.09.007,
+        says: Proves the first bound that grows more slowly than k²,
+      }
+
+- id: seymours_self_minor_conjecture
+  title: Seymour’s self-minor conjecture
+  subfields: ["msc:05"]
+  question: Can every countably infinite graph be turned into a copy of itself by removing or contracting something?
+  asked:
+    {
+      by: "Paul Seymour; the uncountable case was disproved by Bogdan Oporowski, 1990",
+      url: https://doi.org/10.1002/jgt.3190140502,
+    }
+  status: open
+  papers:
+    - {
+        by: Max Pitz,
+        on: "2026-12-22",
+        url: https://arxiv.org/abs/2612.37394,
+        says: Shows that it is equivalent to a conjecture of Robin Thomas,
+      }
+
+- id: edge_list_coloring_conjecture
+  title: List edge coloring conjecture
+  names: [List coloring conjecture, Edge list coloring conjecture]
+  subfields: ["msc:05"]
+  question: Suppose k colors are enough to color the edges of a graph so that edges that meet differ. Is it always possible too when each edge chooses from its own list of k colors?
+  asked:
+    {
+      by: "Suggested by several people; discussed by Roland Häggkvist and Amanda Chetwynd, 1992",
+      url: https://doi.org/10.1002/jgt.3190160510,
+    }
+  status: open
+  papers:
+    - {
+        by: Amir Jafari,
+        on: "2026-08-24",
+        url: https://arxiv.org/abs/2608.22895,
+        says: Proves it for two new families of complete graphs,
+      }
+
+- id: the_bermond_thomassen_conjecture
+  title: Bermond–Thomassen conjecture
+  names: [Disjoint directed cycles in digraphs]
+  subfields: ["msc:05"]
+  question: If at least 2k − 1 arrows leave every vertex of a directed graph, does it always contain k directed cycles with no vertex in common?
+  asked:
+    {
+      by: "Jean-Claude Bermond and Carsten Thomassen, 1981",
+      url: https://doi.org/10.1002/jgt.3190050102,
+    }
+  status: open
+  papers:
+    - {
+        by: Jiangdong Ai and Xiangjie Yi,
+        on: "2026-12-22",
+        url: https://arxiv.org/abs/2612.36586,
+        says: Proves it only for extremely large k,
+      }
+
+- id: colouring_the_square_of_a_planar_graph
+  title: Wegner’s conjecture
+  names: [Coloring the square of a planar graph]
+  subfields: ["msc:05"]
+  question: Color a planar graph so that vertices one or two steps apart differ. If the largest degree Δ is at least 8, are ⌊3Δ/2⌋ + 1 colors always enough, and Δ + 5 for degrees 4 to 7?
+  asked: { by: "Gerd Wegner, 1977", url: https://doi.org/10.17877/de290r-16496 }
+  status: open
+  papers:
+    - {
+        by: Yuxuan Lu and Guanghui Wang,
+        on: "2026-12-09",
+        url: https://arxiv.org/abs/2612.15150,
+        says: Proves it only for a large enough degree and says that degree 4 is open,
+      }
+
+- id: domination_in_plane_triangulations
+  title: Matheson–Tarjan conjecture
+  names: [Domination in plane triangulations]
+  subfields: ["msc:05"]
+  question: Cut the sphere into triangles with n corners. If n is large, do n/4 corners always suffice so that every other corner is joined to one of them?
+  asked:
+    { by: "Lesley Matheson and Robert Tarjan, 1996", url: https://doi.org/10.1006/eujc.1996.0048 }
+  status: open
+  papers:
+    - {
+        by: "Aleksander Christiansen, Eva Rotenberg and Daniel Rutschmann",
+        on: "2024-01-04",
+        url: https://doi.org/10.1137/1.9781611977912.47,
+        says: "Proves the bound 2n/7, still above the conjecture",
+      }
+
+- id: rendezvous_on_a_line
+  title: Symmetric rendezvous on the line
+  names: [Rendezvous search problem]
+  subfields: ["msc:91", "msc:90"]
+  question: Two people stand two steps apart on a line, and neither knows where the other is. If both must follow the same plan, how quickly can they expect to meet?
+  asked: { by: "Steve Alpern, 1995", url: https://doi.org/10.1137/s0363012993249195 }
+  status: open
+  papers:
+    - {
+        by: Konstantinos Georgiou,
+        on: "2026-12-19",
+        url: https://arxiv.org/abs/2612.32578,
+        says: Calls the exact value open and puts it between 4.2505 and 4.2507,
+      }
+
+- id: arc_disjoint_strongly_connected_spanning_subdigraphs
+  title: Bang-Jensen–Yeo conjecture
+  names: [Arc-disjoint strongly connected spanning subdigraphs, Strong arc decomposition]
+  subfields: ["msc:05"]
+  question: Is there a number k so that the arrows of every directed graph that stays strongly connected when any k − 1 arrows are removed can be split into two strongly connected graphs on all vertices?
+  asked:
+    {
+      by: "Jørgen Bang-Jensen and Anders Yeo, 2004",
+      url: https://doi.org/10.1007/s00493-004-0021-z,
+    }
+  status: open
+  papers:
+    - {
+        by: "Jia Zhou, Jørgen Bang-Jensen and Yunshu Gao",
+        on: "2026-12-04",
+        url: https://arxiv.org/abs/2612.07611,
+        says: Lists it as a conjecture and proves it for directed graphs with nearly all arrows,
+      }
+
+- id: mapping_planar_graphs_to_odd_cycles
+  title: Jaeger’s conjecture on planar graphs and odd cycles
+  names: [Mapping planar graphs to odd cycles]
+  subfields: ["msc:05"]
+  question: Take a planar graph with no cycle shorter than 4k. Can its vertices always be placed on a cycle of length 2k + 1 so that vertices that are joined land next to each other?
+  asked: { by: "François Jaeger, 1984", url: https://doi.org/10.1016/b978-0-444-86893-0.50031-0 }
+  status: open
+  papers:
+    - {
+        by: Reza Naserasr,
+        on: "2026-11-06",
+        url: https://arxiv.org/abs/2611.08862,
+        says: Proves it when no odd cycle is shorter than 4k + 3,
+      }
+
+- id: partitioning_planar_digraphs
+  title: Neumann-Lara’s conjecture on planar digraphs
+  names: [Two-color conjecture for planar digraphs, Partitioning planar digraphs]
+  subfields: ["msc:05"]
+  question: Give each edge of a planar graph a direction. Can the vertices always be divided into two classes so that no directed cycle lies within one class?
+  asked: { by: "Víctor Neumann-Lara, 1985" }
+  status: open
+  papers:
+    - {
+        by: "Stijn Cambie, François Dross, Kolja Knauer, Hoang La and Petru Valicov",
+        on: "2026-02-13",
+        url: https://doi.org/10.37236/13673,
+        says: Treats it as a conjecture and studies a special case,
+      }
+
+- id: perfect_2_error_correcting_codes_over_arbitrary_finite_alphabets
+  title: Perfect codes that correct two errors
+  names: [Perfect 2-error-correcting codes over arbitrary alphabets]
+  subfields: ["msc:94"]
+  question: Is the ternary Golay code the only perfect code that corrects two errors, over any finite alphabet, apart from trivial ones?
+  asked: { by: "Studied by Marc Best, 1983", url: https://doi.org/10.1109/tit.1983.1056677 }
+  status: open
+  papers:
+    - {
+        by: Pedro-José Cazorla García,
+        on: "2024-05-23",
+        url: https://doi.org/10.3390/math12111642,
+        says: Calls it an open problem and rules out 172 more sizes of the alphabet,
+      }
+
+- id: splitting_a_digraph_with_minimum_outdegree_constraints
+  title: Splitting a digraph with many arrows out of every vertex
+  names: [Alon–Stiebitz digraph splitting problem]
+  subfields: ["msc:05"]
+  question: For every d, is there a number so that a directed graph with at least that many arrows out of each vertex can be divided into two parts, each with at least d arrows out of each vertex?
+  asked:
+    {
+      by: "Michael Stiebitz, 1995, and Noga Alon, 1996 and 2006",
+      url: https://doi.org/10.1017/s0963548306008042,
+    }
+  status: open
+  papers:
+    - {
+        by: "Micha Christoph, Kalina Petrova and Raphael Steiner",
+        on: "2025-03-21",
+        url: https://doi.org/10.1017/s0963548325000045,
+        says: Calls it an open problem and shows that d = 2 decides every other case,
+      }
+
+- id: waring_rank_of_determinant
+  title: Waring rank of the determinant
+  subfields: ["msc:15", "msc:14"]
+  question: The determinant of an n × n matrix can be written as a sum of n-th powers of linear forms. What is the smallest number of powers needed?
+  asked:
+    {
+      by: "Zach Teitler; studied with J. M. Landsberg, 2010",
+      url: https://doi.org/10.1007/s10208-009-9055-3,
+    }
+  status: open
+  papers:
+    - {
+        by: "Jeong-Hoon Ju, Hayoung Choi and Taehyeong Kim",
+        on: "2026-10-13",
+        url: https://arxiv.org/abs/2610.18394,
+        says: Improves the best upper bound for n from 17,
+      }
+
+- id: ramsey_properties_of_cayley_graphs
+  title: Alon’s conjecture on Ramsey Cayley graphs
+  names: [Ramsey properties of Cayley graphs]
+  subfields: ["msc:05", "msc:20"]
+  question: Does every finite group G have a Cayley graph in which every set of vertices that are all joined, or all unjoined, has at most a fixed multiple of log |G| members?
+  asked: { by: Noga Alon }
+  status: open
+  papers:
+    - {
+        by: Carl Schildkraut,
+        on: "2025-12-17",
+        url: https://arxiv.org/abs/2512.15125,
+        says: Proves it only for groups of almost all orders,
+      }
+
+- id: intersecting_two_perfect_matchings
+  title: Máčajová–Škoviera conjecture
+  names: [Intersecting two perfect matchings]
+  subfields: ["msc:05"]
+  question: Take a graph without a bridge and with three edges at each vertex. Are there always two perfect matchings whose common edges contain no cut with an odd number of edges?
+  asked:
+    {
+      by: "Edita Máčajová and Martin Škoviera, 2005",
+      url: https://doi.org/10.1016/j.tcs.2005.09.034,
+    }
+  status: open
+  papers:
+    - {
+        by: Paulo Magalhães Júnior and Antônio Kelson Silva,
+        on: "2026-07-31",
+        url: https://arxiv.org/abs/2607.29511,
+        says: Calls it wide open,
+      }
+
+- id: chords_of_longest_cycles
+  title: Thomassen’s chord conjecture
+  names: [Chords of longest cycles]
+  subfields: ["msc:05"]
+  question: Take a graph that stays connected when any two vertices are removed. Does every longest cycle have a chord, an edge between two of its vertices that is not on the cycle?
+  asked: { by: Carsten Thomassen }
+  status: open
+  papers:
+    - {
+        by: Carsten Thomassen,
+        on: "2026-03-19",
+        url: https://doi.org/10.1016/j.jctb.2026.03.001,
+        says: Proves only that some longest cycle has a chord,
+      }
+
+- id: which_compact_boundaryless_3_manifolds_embed_smoothly_in_the_4_sphere
+  title: Which 3-manifolds embed in the 4-sphere?
+  names: [Embedding 3-manifolds in the 4-sphere]
+  subfields: ["msc:57"]
+  question: Is there a method that decides which closed three-dimensional spaces fit smoothly inside the four-dimensional sphere?
+  asked: { by: "Listed by Rob Kirby" }
+  status: open
+  papers:
+    - {
+        by: Michael Freedman and Vyacheslav Krushkal,
+        on: "2025-06-13",
+        url: https://arxiv.org/abs/2506.11941,
+        says: Finds a new obstacle that keeps some of these spaces out,
+      }
+
+- id: earth_moon_problem
+  title: Earth–Moon problem
+  names: [Ringel's Earth-Moon problem, Chromatic number of thickness-two graphs]
+  subfields: ["msc:05"]
+  question: Every country has one region on the Earth and one on the Moon. How many colors are needed so that countries that share a border on either always differ?
+  asked:
+    {
+      by: "Gerhard Ringel, 1959; history by Joan Hutchinson, 1993",
+      url: https://doi.org/10.1080/0025570x.1993.11996124,
+    }
+  status: open
+  papers:
+    - {
+        by: Stefan Szeider,
+        on: "2026-12-16",
+        url: https://doi.org/10.5281/zenodo.25297392,
+        says: Says that the answer is known to be between 9 and 12,
+      }
+
+- id: friendly_partitions
+  title: Friendly partitions of regular graphs
+  names: [Internal partitions of regular graphs]
+  subfields: ["msc:05"]
+  question: For each d, can all but finitely many graphs with d edges at each vertex be divided into two classes so that every vertex has at least as many neighbors in its own class as in the other?
+  asked: { by: Matt DeVos }
+  status: open
+  papers:
+    - {
+        by: "Daniil Shapko, Egor Yurov, Dmitrii Iarochkin, Aleksandr Mamleev and Artem Solganik",
+        on: "2026-12-17",
+        url: https://arxiv.org/abs/2612.27709,
+        says: "Says that it is open, and known for degrees 3, 4, 5, 6 and 8",
+      }
