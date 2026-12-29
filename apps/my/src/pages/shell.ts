@@ -12,6 +12,10 @@ const LINKS = [
   ['/jobs', 'Jobs'],
   ['/settings', 'Settings'],
 ] as const;
+const STRANGERS = [
+  ['/jobs', 'Jobs'],
+  ['/', 'Sign in'],
+] as const;
 
 export interface Frame {
   title: string;
@@ -22,7 +26,7 @@ export interface Frame {
 }
 
 export function shell({ title, path, user, open }: Frame, body: Html | Html[]): Html {
-  const links = user ? LINKS : open ? LINKS.filter(([to]) => to === '/jobs') : [];
+  const links = user ? LINKS : open ? STRANGERS : [];
   return html`<!doctype html>
 <html lang="en">
 <head>
@@ -39,7 +43,7 @@ ${open ? '' : raw('<meta name="robots" content="noindex">')}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
-<a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">What’s Settled</a>
+<a class="brand" href="${SITE}"><img src="/favicon.svg" alt="" width="28" height="28">What’s Settled</a>
 ${
   links.length > 0
     ? html`<nav aria-label="Main">${links.map(
@@ -50,7 +54,7 @@ ${
 }
 </header>
 <main class="wrap" id="main">${body}</main>
-<footer class="wrap"><a href="${SITE}">whatssettled.com</a><a href="/privacy">Privacy</a>${
+<footer class="wrap"><a href="/privacy">Privacy</a>${
     user
       ? html`<form method="post" action="/auth/out"><button class="link">Sign out</button></form>`
       : ''

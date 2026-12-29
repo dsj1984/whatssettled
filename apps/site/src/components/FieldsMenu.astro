@@ -1,5 +1,6 @@
 ---
 import { count } from '../explore/view.ts';
+import { PORTAL_URL } from '../lib/links.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 
 interface Props {
@@ -15,6 +16,7 @@ const { areas, current, others } = Astro.props;
   <div class="mega">
     <ul class="mega-top narrow">
       {others.map(({ id, text }) => <li><a href={`/${id}`}>{text}</a></li>)}
+      <li><a href={PORTAL_URL}>My portal</a></li>
     </ul>
     {
       areas.map((area) => (

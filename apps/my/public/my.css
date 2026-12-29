@@ -197,7 +197,7 @@ p {
   border-top: 0;
 }
 .list.card {
-  padding-block: 0.625rem;
+  padding: 0.625rem 1.5rem;
 }
 .list li > :last-child {
   flex: 0 0 auto;

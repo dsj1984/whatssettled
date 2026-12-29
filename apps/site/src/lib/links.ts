@@ -3,6 +3,9 @@ export const REPOSITORY = 'https://github.com/dsj1984/whatssettled';
 /** For readers without a GitHub account. */
 export const CONTACT_EMAIL = 'dan@whatssettled.com';
 
+/** Where volunteers sign in, `apps/my`. */
+export const PORTAL_URL = 'https://my.whatssettled.com';
+
 /** The Stripe payment link, where a reader picks an amount. */
 export const DONATE_URL = 'https://donate.stripe.com/fZudR90oI63d1ggeu8cbC00';
 

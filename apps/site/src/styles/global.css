@@ -314,6 +314,7 @@ body[data-area="all"] {
      It sits on layers of its own, so that a menu inside can be wider than its bar. */
   .glass,
   .top .brand,
+  .top .portal,
   .top .pane,
   .top form,
   form.big,
@@ -333,6 +334,7 @@ body[data-area="all"] {
   }
   .glass::before,
   .top .brand::before,
+  .top .portal::before,
   .top .pane::before,
   .top form::before,
   form.big::before {
@@ -481,10 +483,32 @@ body[data-area="all"] {
   .menu > .on {
     font-weight: 700;
   }
+  .ends {
+    display: flex;
+    justify-content: end;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+  .portal {
+    position: relative;
+    display: flex;
+    flex: none;
+    align-items: center;
+    height: 3rem;
+    margin-right: -0.625rem;
+    padding: 0 1.125rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .portal:hover {
+    text-decoration: underline;
+  }
   .top form.find {
     border: 0;
     background: none;
-    justify-self: end;
     width: 11rem;
     height: 3rem;
   }
@@ -3007,6 +3031,13 @@ body[data-area="all"] {
     .sect-head p {
       max-width: 60ch;
     }
+    .mega {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      inset-inline: 1rem;
+    }
+  }
+  /* The search box makes room for the menu and the portal. */
+  @media (max-width: 70rem) {
     .top .wrap {
       grid-template-columns: 1fr auto auto;
       gap: 0.5rem;
@@ -3040,10 +3071,6 @@ body[data-area="all"] {
       left: 0;
       width: auto;
     }
-    .mega {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      inset-inline: 1rem;
-    }
   }
   /* The three parts of the header must not touch on a small tablet or phone. */
   @media (max-width: 860px) {
@@ -3062,7 +3089,8 @@ body[data-area="all"] {
     .big input {
       font-size: 1rem;
     }
-    .wide {
+    .wide,
+    .top .portal {
       display: none;
     }
     .narrow {

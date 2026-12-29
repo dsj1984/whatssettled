@@ -15,6 +15,7 @@ it('leaves every other link as it is', () => {
     '<a href="#life">',
     '<a href="mailto:a@b.org">',
     '<a href="https://whatssettled.com/p/P7">',
+    '<a href="https://my.whatssettled.com">',
     '<a href="https://donate.stripe.com/x" target="_blank" aria-describedby="terms">',
     '<link rel="canonical" href="https://whatssettled.com/">',
     '&lt;a href="https://arxiv.org"&gt;',

@@ -4,6 +4,7 @@ const ORIGIN = 'http://localhost:8790';
 const STAND_IN = 'http://localhost:8791';
 const vars = {
   ORIGIN,
+  OPEN: 'no',
   ALLOWED: 'github:1',
   GITHUB_ID: 'id',
   GITHUB_SECRET: 'secret',

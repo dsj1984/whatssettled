@@ -275,7 +275,8 @@ test('only links to other sites open in a new tab, and they say so', async ({ pa
     const wrong = await page.locator('a[href]').evaluateAll((links) =>
       links.flatMap((link) => {
         if (!(link instanceof HTMLAnchorElement) || link.protocol === 'mailto:') return [];
-        const leaves = link.origin !== location.origin;
+        const leaves =
+          link.origin !== location.origin && link.origin !== 'https://my.whatssettled.com';
         return leaves === (link.target === '_blank') ? [] : link.outerHTML;
       }),
     );
