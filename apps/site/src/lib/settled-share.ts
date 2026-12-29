@@ -387,6 +387,15 @@ const allEntries = perIndex((index): Entry[] => {
   return entries;
 });
 
+/** Settled questions of which nobody says when. Entries of a collection are left out. */
+export const settledWithoutYear = perIndex((index): Problem[] => {
+  const entries = allEntries(index);
+  return activeProblems(index).filter((_, i) => {
+    const entry = entries[i];
+    return entry?.isSettled && entry.on === null && entry.series === 0;
+  });
+});
+
 /**
  * A group is settled when all its entries are, and was so on the last of their dates. With fewer
  * dates than this share of its entries, that day would be a guess.

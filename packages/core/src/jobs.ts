@@ -1,0 +1,45 @@
+import { z } from 'zod';
+import { ID_PATTERNS } from './ids.ts';
+
+// The small jobs that volunteers' agents can do. The site's build picks them from the record
+// and publishes them at /data/jobs.json. apps/my reads that file and hands them out.
+
+export const JOB_KINDS = ['claim', 'year', 'news'] as const;
+export type JobKind = (typeof JOB_KINDS)[number];
+
+const shared = {
+  id: z.string().regex(/^(?:claim|year|news)-[A-Za-z0-9.-]{1,120}$/),
+  problem: z.string().regex(ID_PATTERNS.problem),
+  title: z.string().min(1),
+  /** The question in one plain line, where we have one. */
+  question: z.string().min(1).nullable(),
+  /** Whole fields, such as `mathematics`. */
+  fields: z.array(z.string().min(1)),
+};
+
+export const jobSchema = z.discriminatedUnion('kind', [
+  z.strictObject({
+    ...shared,
+    kind: z.literal('claim'),
+    /** The entry of Left to Solve. Its texts belong to their authors, so only its ID is here. */
+    entry: z.string().regex(/^[A-Za-z0-9.-]+$/),
+  }),
+  z.strictObject({ ...shared, kind: z.literal('year') }),
+  z.strictObject({
+    ...shared,
+    kind: z.literal('news'),
+    /** The first day that counts. */
+    since: z.iso.date(),
+  }),
+]);
+export type Job = z.infer<typeof jobSchema>;
+
+export const jobsFileSchema = z.strictObject({
+  data_as_of: z.iso.datetime(),
+  license: z.string(),
+  /** The names of the fields that the jobs use, by ID. */
+  fields: z.record(z.string(), z.string()),
+  /** The most useful of each kind first. */
+  jobs: z.array(jobSchema),
+});
+export type JobsFile = z.infer<typeof jobsFileSchema>;
