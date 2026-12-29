@@ -572,7 +572,7 @@
 - id: P23946
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Picard&ndash;Lindel%C3%B6f_theorem
+    - https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem
 - id: P30475
   exact: true
 - id: P1398
@@ -1633,7 +1633,7 @@
 - id: P23479
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Pitman&ndash;Koopman&ndash;Darmois_theorem
+    - https://en.wikipedia.org/wiki/Pitman%E2%80%93Koopman%E2%80%93Darmois_theorem
 - id: P82107
 - id: P30561
   exact: true
@@ -2959,7 +2959,7 @@
 - id: P23991
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Lax&ndash;Richtmyer_theorem
+    - https://en.wikipedia.org/wiki/Lax%E2%80%93Richtmyer_theorem
 - id: P26977
   read:
     - https://arxiv.org/abs/2609.34958
@@ -2986,7 +2986,7 @@
 - id: P24162
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Paley&ndash;Wiener_theorem
+    - https://en.wikipedia.org/wiki/Paley%E2%80%93Wiener_theorem
 - id: P82034
   read:
     - https://en.wikipedia.org/wiki/Large_language_model
@@ -3785,7 +3785,7 @@
 - id: P23626
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Hellinger&ndash;Toeplitz_theorem
+    - https://en.wikipedia.org/wiki/Hellinger%E2%80%93Toeplitz_theorem
 - id: P28774
   read:
     - https://arxiv.org/abs/2201.00125

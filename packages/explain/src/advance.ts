@@ -453,14 +453,16 @@ export class Explainer {
   }
 }
 
-/** Shorter articles are mostly lists of what a name can mean. */
-const LEAST_TO_READ = 600;
+/** How an article begins that only lists what a name can mean. */
+const LISTS_MEANINGS = /\b(?:may|can|might) (?:also )?refer to\b/iu;
 
 /** Whether a pack has only the name of a problem that the text would have to state in full. */
 function saysNothing({ exact, wording, entries }: Pack): boolean {
   if (!exact || wording !== 'words') return false;
-  const known = entries.filter(({ kind }) => kind !== 'question');
-  return known.reduce((sum, { text }) => sum + text.length, 0) < LEAST_TO_READ;
+  return entries.every(
+    ({ kind, text }) =>
+      kind === 'question' || (kind === 'reference' && LISTS_MEANINGS.test(text.slice(0, 300))),
+  );
 }
 
 function requestId(item: Item): string {
