@@ -12,6 +12,7 @@ import { z } from 'zod';
 import type { BriefReader } from './brief.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import { ABOUT_NOT, meaningOfNot, refutedIn } from './negation.ts';
+import type { AskedReader } from './questions/asked.ts';
 import { isReadable, type ReferenceReader, wikipediaTitle } from './references.ts';
 import { type CurrentVersions, isPosed } from './versions.ts';
 
@@ -34,8 +35,8 @@ export interface PackRoom {
  */
 export type Wording = 'formal' | 'words' | 'posed';
 
-/** Without `readBrief`, a posed problem has only its title. */
-export type PackReader = ReferenceReader & Partial<BriefReader>;
+/** Without `readBrief` or `readAsked`, a problem whose text we may not keep has only its title. */
+export type PackReader = ReferenceReader & Partial<BriefReader & AskedReader>;
 
 export interface PackEntry {
   /** What `cites` refers to. */
@@ -57,6 +58,8 @@ export interface PackPart {
 export interface Pack {
   readonly problem: Problem;
   readonly wording: Wording;
+  /** Whether the text also states the full question in our own words. */
+  readonly exact: boolean;
   readonly names: readonly string[];
   readonly parts: readonly PackPart[];
   readonly entries: readonly (PackEntry & { readonly text: string })[];
@@ -65,10 +68,10 @@ export interface Pack {
 
 /**
  * The statements that need a sentence of their own. A page prints them only to tell parts
- * apart, so a question from a list that has no parts needs none.
+ * apart, so a question in words that has no parts needs none.
  */
 export function namedParts(ids: readonly string[], wording: Wording): readonly string[] {
-  return wording === 'posed' && ids.length === 1 ? [] : ids;
+  return wording !== 'formal' && ids.length === 1 ? [] : ids;
 }
 
 /**
@@ -147,6 +150,11 @@ export function shorten(text: string, limit: number): string {
   return `${cut.slice(0, Math.max(cut.lastIndexOf('\n'), limit / 2))}\n[The rest is left out.]`;
 }
 
+/** The number of a question on MathOverflow. */
+function askedId(url: string): string | null {
+  return /^https:\/\/mathoverflow\.net\/questions\/(\d+)/.exec(url)?.[1] ?? null;
+}
+
 const factsSchema = z.array(
   z.object({ name: z.string(), value: z.string(), url: z.string().optional() }),
 );
@@ -185,6 +193,7 @@ async function statementEntries(
   versions: CurrentVersions,
   reader: PackReader,
   room: PackRoom,
+  exact: boolean,
 ): Promise<(PackEntry & { text: string })[]> {
   const records = new Map(data.source_records.map((row) => [row.id, row]));
   const sources = new Map(data.sources.map((row) => [row.id, row]));
@@ -209,7 +218,13 @@ async function statementEntries(
   for (const [url, group] of byUrl) {
     // The file holds the definitions, without which a line of Lean says little.
     const file = kind === 'formal' ? await reader.readSourceFile(url, group.commit) : null;
-    const brief = wording === 'posed' ? await reader.readBrief?.(url) : undefined;
+    const asked = kind === 'question' ? askedId(url) : null;
+    const brief =
+      wording === 'posed'
+        ? await reader.readBrief?.(url)
+        : asked && exact
+          ? await reader.readAsked?.(asked)
+          : undefined;
     const text = [
       group.parts.map((part) => textOf(part, refuted)).join('\n\n'),
       ...(file ? [`The whole file:\n${shorten(file, room.sourceFile)}`] : []),
@@ -265,6 +280,8 @@ export async function buildPack(
   extra: ExtraReading,
   reader: PackReader,
   room: PackRoom = EXPLANATION_ROOM,
+  /** Problems whose text also states the full question. Posed ones always do. */
+  exact: ReadonlySet<string> = new Set(),
 ): Promise<Pack> {
   const parts = partsOf(problem.id, data, versions);
   if (parts.length === 0) throw new Error(`${problem.id} has no statement to explain`);
@@ -277,13 +294,20 @@ export async function buildPack(
     ...extra.linksFor(problem.id),
     ...linksOf(problem.title, parts, versions),
   ]);
-  const entries = [
-    ...(await statementEntries(parts, data, versions, reader, room)),
-    ...(await referenceEntries([...links], reader, room)),
-  ];
+  const isExact = exact.has(problem.id);
+  const stated = await statementEntries(parts, data, versions, reader, room, isExact);
+  // What a person links to in a question is the best guide to what it is about.
+  for (const { kind, url } of stated) {
+    const asked = kind === 'brief' ? askedId(url) : null;
+    if (!asked) continue;
+    for (const link of (await reader.linksIn?.(asked)) ?? []) links.add(link);
+  }
+  const entries = [...stated, ...(await referenceEntries([...links], reader, room))];
+  const wording = wordingOf(parts);
   return {
     problem,
-    wording: wordingOf(parts),
+    wording,
+    exact: wording === 'posed' || isExact,
     names,
     parts,
     entries,

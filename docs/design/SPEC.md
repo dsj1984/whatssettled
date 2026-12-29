@@ -1312,7 +1312,7 @@ Handle `refusal` and `schema_enforcement_failed` stop reasons as "no draft", and
 ```ts
 type Explanation = {
   one_line: Cited;            // aim for 20 words, max 25, a question
-  exact_statement?: Cited[];  // 40 to 200 words with formulas, only for posed problems
+  exact_statement?: Cited[];  // 40 to 200 words with formulas, only where the page has none
   what_is_asked: Cited[];     // 80 to 150 words
   why_it_matters: Cited[];    // 60 to 120 words
   real_world: {
@@ -1325,7 +1325,7 @@ type Explanation = {
 type Cited = { text: string; cites: string[] };      // cites are pack entry IDs
 ```
 
-**Exact statement in our own words** (2026-12-28, asked for by the owner). Some lists state a question exactly, and no license lets us copy that. For those the model also writes `exact_statement`: the full question with every definition, condition and formula, for a reader who knows the field. It starts with the science lists of Left to Solve, about 650 problems. The model reads the list's page once, and it is never stored. The check compares each formula and condition with that page. Code turns down a draft that repeats more than 14 words in a row, formulas aside. Reading level and sentence length do not count for this field, because the plain text above it covers the same question. Prompts: `posed-draft.md` and `posed-check.md`, added to those of other fields.
+**Exact statement in our own words** (2026-12-28, asked for by the owner). Some lists state a question exactly, and no license lets us copy that. For those the model also writes `exact_statement`: the full question with every definition, condition and formula, for a reader who knows the field. It starts with the science lists of Left to Solve, about 650 problems. The model reads the list's page once, and it is never stored. The check compares each formula and condition with that page. Code turns down a draft that repeats more than 14 words in a row, formulas aside. Reading level and sentence length do not count for this field, because the plain text above it covers the same question. Prompts: `posed-draft.md` and `posed-check.md`, added to those of other fields. Since 2026-12-29 the same goes for the problems marked `exact` in `curation/best-questions.yaml`: theorems and MathOverflow questions of which we hold only the name, and formal statements that nobody put into words. Prompts: `exact-draft.md` and `exact-check.md`.
 
 There is **no field for status**. "What is still open" on the page is rendered from headlines, using `parts[].plain` as the wording.
 

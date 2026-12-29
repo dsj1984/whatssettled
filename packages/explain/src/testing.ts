@@ -227,6 +227,7 @@ export function fakeReader(changes: Partial<QuestionReader> = {}): QuestionReade
     readSourceFile: async () => 'def Claim1 := True',
     readArticle: async () => 'An article about elliptic curves.',
     readAsked: async () => 'Is every such curve modular?',
+    linksIn: async () => [],
     readPosed: async () => 'Is every such curve modular?',
     ...changes,
   };

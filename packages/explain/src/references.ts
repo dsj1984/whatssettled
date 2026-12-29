@@ -146,12 +146,22 @@ export function createReferenceReader(http: HttpClient): ReferenceReader {
     };
   }
 
+  async function readLink(url: string): Promise<Reference | null> {
+    const title = wikipediaTitle(url);
+    if (title) return readWikipedia(title, url);
+    const id = arxivId(url);
+    return id ? readArxiv(id) : null;
+  }
+
+  // The questions of one published list share their articles.
+  const known = new Map<string, Promise<Reference | null>>();
+
   return {
-    async read(url) {
-      const title = wikipediaTitle(url);
-      if (title) return readWikipedia(title, url);
-      const id = arxivId(url);
-      return id ? readArxiv(id) : null;
+    read(url) {
+      const reading = known.get(url) ?? readLink(url);
+      known.set(url, reading);
+      reading.catch(() => known.delete(url));
+      return reading;
     },
 
     async readSourceFile(url, commit) {

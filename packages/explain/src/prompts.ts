@@ -20,9 +20,25 @@ function promptsNamed(name: string, draft: string, check: string): Prompts {
 
 const FIELDS = { draft: load('field-draft'), check: load('field-check') };
 
+const MATHEMATICS = { draft: load('draft'), check: load('check') };
+const EXACT = { draft: load('exact-draft'), check: load('exact-check') };
+
+/** The `-exact` ones also state the full question, which every posed problem needs. */
+type PromptKind = Wording | 'formal-exact' | 'words-exact';
+
 /** Formal wordings are mathematics. Those in words are every other field. */
-export const PROMPTS: Readonly<Record<Wording, Prompts>> = {
-  formal: promptsNamed('mathematics', load('draft'), load('check')),
+export const PROMPTS: Readonly<Record<PromptKind, Prompts>> = {
+  formal: promptsNamed('mathematics', MATHEMATICS.draft, MATHEMATICS.check),
+  'formal-exact': promptsNamed(
+    'mathematics-exact',
+    `${MATHEMATICS.draft}\n${EXACT.draft}`,
+    `${MATHEMATICS.check}\n${EXACT.check}`,
+  ),
+  'words-exact': promptsNamed(
+    'fields-exact',
+    `${FIELDS.draft}\n${EXACT.draft}`,
+    `${FIELDS.check}\n${EXACT.check}`,
+  ),
   words: promptsNamed('fields', FIELDS.draft, FIELDS.check),
   posed: promptsNamed(
     'posed',
@@ -31,11 +47,13 @@ export const PROMPTS: Readonly<Record<Wording, Prompts>> = {
   ),
 };
 
-export const PROMPT_VERSIONS: Readonly<Record<Wording, string>> = {
-  formal: PROMPTS.formal.version,
-  words: PROMPTS.words.version,
-  posed: PROMPTS.posed.version,
-};
+export function promptsFor({ wording, exact }: Pick<Pack, 'wording' | 'exact'>): Prompts {
+  return PROMPTS[exact && wording !== 'posed' ? (`${wording}-exact` as const) : wording];
+}
+
+export const PROMPT_VERSIONS: readonly string[] = Object.values(PROMPTS).map(
+  ({ version }) => version,
+);
 
 function packText(pack: Pack): string {
   const names = pack.names.length > 0 ? `\nAlso called: ${pack.names.join('; ')}` : '';

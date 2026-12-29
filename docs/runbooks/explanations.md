@@ -49,6 +49,10 @@ anything.
   started. Start the workflow "Explain" with `posed` set to how many to begin, or to their ids
   with commas between. `pnpm explain plan --posed 20` shows which. Those texts also hold the
   exact question in our own words, because the list's wording may not be copied.
+- **On the list `curation/best-questions.yaml`:** started in the same way, with the input `best`.
+  Where the list says `exact`, the text also states the full question: from the code of a formal
+  statement, the article about a theorem, or the question on MathOverflow, which is read once
+  and never stored.
 - **"Spending limit reached":** the rest waits, and the owner is asked. The limits, and the
   sums that some groups of problems had once, are in [Scheduled jobs](../scheduled-jobs.md).
   Outside mathematics, and on the long list, the monthly money pays only for new versions of

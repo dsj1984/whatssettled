@@ -8,6 +8,7 @@ import { Explainer } from './advance.ts';
 import { ANSWERS_USAGE, answersCommand } from './answers/cli.ts';
 import { createPaperSearch } from './answers/papers.ts';
 import { createArticleReader } from './article.ts';
+import { pickBest, readBestQuestions } from './best-questions.ts';
 import { describeMoney, readOtherCharges } from './books.ts';
 import { createBriefReader } from './brief.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
@@ -20,7 +21,7 @@ import { NEWS_USAGE, newsCommand } from './news/cli.ts';
 import { OUTCOMES_USAGE, outcomesCommand } from './outcomes/cli.ts';
 import { buildPack } from './pack.ts';
 import { PARTS_USAGE, partsCommand } from './parts/cli.ts';
-import { draftRequest, PROMPT_VERSIONS, PROMPTS } from './prompts.ts';
+import { draftRequest, PROMPT_VERSIONS, promptsFor } from './prompts.ts';
 import { createAskedReader, mathOverflowIds } from './questions/asked.ts';
 import { QUESTIONS_USAGE, questionsCommand, readOnce } from './questions/cli.ts';
 import { createPosedReader, posedByProblem } from './questions/posed.ts';
@@ -32,8 +33,8 @@ import { CurrentVersions } from './versions.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 
 const USAGE = `Usage:
-  pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent] [--posed what]
-  pnpm explain plan [--data dir] [--limit n] [--recent] [--posed what]   what would be written next. Costs nothing
+  pnpm explain run [--data dir] [--limit n] [--wait minutes] [--recent] [--posed what] [--best what]
+  pnpm explain plan [--data dir] [--limit n] [--recent] [--posed what] [--best what]   what would be written next. Costs nothing
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
   pnpm explain money [--data dir]                  what every job and both keys have spent
@@ -52,7 +53,8 @@ $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanatio
 --recent also starts on notable new problems and newly settled ones, for
 at most $${RECENT_CAP_USD} a week.
 --posed also starts on problems from the science lists of Left to Solve: a number of them, or
-their ids with commas between.`;
+their ids with commas between.
+--best also starts on problems of curation/best-questions.yaml: how many, or ids.`;
 
 const POLL_MS = 60_000;
 /** Wikimedia asks unregistered tools to go slowly and one at a time. */
@@ -79,6 +81,7 @@ const { values, positionals } = parseArgs({
     writers: { type: 'string' },
     recent: { type: 'boolean', default: false },
     posed: { type: 'string' },
+    best: { type: 'string' },
     problems: { type: 'string' },
     since: { type: 'string' },
   },
@@ -248,15 +251,22 @@ async function main(): Promise<void> {
     all: new Set(found.map((each) => each.problem_id)),
     start: values.recent ? pickRecent(data, state, found) : new Set<string>(),
   };
-  const extra = new ExtraReading([...file, ...fields, ...long], data, found);
+  const bestFile = await readBestQuestions(path.join(repoRoot, 'curation/best-questions.yaml'));
+  const bestLinks = bestFile.map(({ id, read }) => ({ problem_id: id, links: read }));
+  const extra = new ExtraReading([...file, ...fields, ...long], data, [...found, ...bestLinks]);
   const mathematics = await readWellKnown(path.join(repoRoot, 'curation/well-known.yaml'));
   const longNames = long.map((each) => each.problem);
   const names = [...mathematics, ...fields.map((each) => each.problem), ...longNames];
   const wellKnown = findWellKnown(names, data);
   const more = new Set(findWellKnown(longNames, data).ids);
   const posed = pickPosed(values.posed ?? '0', data, state, versions);
+  const best = pickBest(bestFile, values.best ?? '0', data, state);
   const reader = {
     ...createReferenceReader(createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS })),
+    ...createAskedReader(
+      createHttpClient({ minIntervalMs: REFERENCE_INTERVAL_MS }),
+      mathOverflowIds(data.source_records),
+    ),
     ...createBriefReader(createHttpClient({ minIntervalMs: POSED_INTERVAL_MS })),
   };
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
@@ -273,6 +283,7 @@ async function main(): Promise<void> {
       more,
       recent,
       posed,
+      best,
     );
     for (const each of chosen) {
       const title = data.problems.find((row) => row.id === each.problem_id)?.title;
@@ -286,9 +297,9 @@ async function main(): Promise<void> {
   if (command === 'pack' && subject) {
     const problem = data.problems.find((row) => row.id === subject);
     if (!problem) throw new Error(`There is no problem ${subject}`);
-    const pack = await buildPack(problem, data, versions, extra, reader);
+    const pack = await buildPack(problem, data, versions, extra, reader, undefined, best.exact);
     const user = draftRequest(pack);
-    const prompt = PROMPTS[pack.wording].draft;
+    const prompt = promptsFor(pack).draft;
     console.log(`${prompt}\n-----\n${user}`);
     console.error(`At most ${dollars(worstCost(prompt + user))}, normally about a third.`);
     return;
@@ -306,12 +317,14 @@ async function main(): Promise<void> {
     more,
     recent,
     posed,
+    best,
     rounds: {
       formal: 'held-back',
       words: 'field-texts',
       more: 'held-back',
       recent: 'recent',
       posed: 'posed-texts',
+      best: 'best-questions',
     },
     otherCharges: await readOtherCharges(values.data, 'explanations'),
     log: console.log,
