@@ -5,6 +5,8 @@ import { activeProblems, familyGroups } from './lists.ts';
 import {
   allShares,
   areaShares,
+  everyShare,
+  FIRST_YEAR,
   fieldShares,
   overallShare,
   percentSettled,
@@ -235,4 +237,35 @@ it('also gives the share with every problem counted on its own', () => {
   // A group is settled only when all its entries are, so grouping can only lose settled ones.
   expect(plain.settled).toBeGreaterThanOrEqual(overallShare(states).settled);
   expect(plain.settled).toBeLessThan(plain.total);
+});
+
+it('charts a share that never falls and ends at the one beside it', () => {
+  const shares = [everyShare(states), ...areaShares(states)];
+  for (const { history, settled, total } of shares) {
+    const { undated, years } = history;
+    expect(years).toHaveLength(Number(DAY.slice(0, 4)) - FIRST_YEAR + 1);
+    expect(years).toEqual(years.toSorted((a, b) => a - b));
+    expect(undated + (years.at(-1) ?? 0)).toBeCloseTo((100 * settled) / total, 0);
+  }
+});
+
+it('puts an answer in the chart in its year, and one without a year below it', () => {
+  const at2010 = ({ history }: { history: { years: number[] } }) =>
+    history.years[2010 - FIRST_YEAR] ?? 0;
+  const [dated, later, undated] = ['2010-05-01', '2011-05-01', null].map((day) =>
+    solvedOn(day, DAY),
+  );
+  if (!dated || !later || !undated) return expect.fail('no shares');
+  expect(at2010(dated)).toBeGreaterThan(at2010(later));
+  expect(undated.history.undated).toBeGreaterThan(later.history.undated);
+});
+
+it('takes no date from a day on which a list was filled in bulk', () => {
+  expect(solvedOn('2025-08-31', DAY).history.undated).toBe(solvedOn(null, DAY).history.undated);
+});
+
+it('links the parts of the whole site to lists without a field', () => {
+  const { href, parts } = everyShare(states);
+  expect(href).toBe('/browse');
+  expect(parts.map((part) => part.href)).toContain('/browse?ring=open');
 });

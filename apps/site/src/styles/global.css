@@ -2267,6 +2267,288 @@ body[data-area="all"] {
     stroke-width: 2;
   }
 
+  /* How the settled share grew: one large chart, and a small one for each domain or field. */
+  .overtime {
+    --area: var(--math);
+    padding-block: 1.5rem 1rem;
+    border-top: 1px solid var(--line);
+  }
+  /* A domain has its color from its own rule, which this must not hide. */
+  .overtime[data-area="physical"] {
+    --area: var(--physical);
+  }
+  .overtime[data-area="engineering"] {
+    --area: var(--engineering);
+  }
+  .overtime[data-area="life"] {
+    --area: var(--life);
+  }
+  .overtime[data-area="society"] {
+    --area: var(--society);
+  }
+  .overtime[data-area="humanities"] {
+    --area: var(--humanities);
+  }
+  .overtime-top {
+    display: grid;
+    grid-template-columns: 16.5rem minmax(0, 1fr);
+    gap: 2.25rem;
+  }
+  .overtime-up {
+    min-height: 1.5rem;
+    margin: 0;
+    font-size: 0.9375rem;
+    color: var(--ink-2);
+  }
+  .overtime-says h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .overtime-count {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.5rem;
+    color: var(--ink-2);
+  }
+  .overtime-count a {
+    display: inline-block;
+    min-height: 1.5rem;
+    color: inherit;
+    font-variant-numeric: tabular-nums;
+  }
+  .overtime-share {
+    margin: 0.75rem 0;
+  }
+  .overtime-share :is(strong, span) {
+    display: block;
+    font-variant-numeric: tabular-nums;
+  }
+  .overtime-share strong {
+    font-size: 5.5rem;
+    line-height: 1;
+    letter-spacing: -0.05em;
+  }
+  .overtime-share span {
+    font-size: 1.125rem;
+    color: var(--ink-2);
+  }
+  .growth {
+    display: block;
+    width: 100%;
+    height: 5.25rem;
+    overflow: hidden;
+  }
+  .growth .undated {
+    fill: color-mix(in srgb, var(--area) 32%, var(--paper));
+  }
+  .growth .dated {
+    fill: color-mix(in srgb, var(--area) 86%, var(--paper));
+  }
+  .growth .line {
+    fill: none;
+    stroke: var(--area);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .growth .later {
+    stroke: color-mix(in srgb, var(--area) 40%, var(--paper));
+  }
+  .overtime-chart {
+    position: relative;
+    margin: 0.5rem 0.5rem 1.75rem 3rem;
+    touch-action: pan-y;
+    cursor: ew-resize;
+  }
+  .overtime-chart .growth {
+    height: 18rem;
+  }
+  .overtime-axes {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .overtime-axes .grid {
+    stroke: color-mix(in srgb, var(--ink) 11%, transparent);
+  }
+  .overtime-axes text {
+    font-size: 0.8125rem;
+    fill: var(--ink-2);
+    text-anchor: middle;
+    user-select: none;
+  }
+  .overtime-axes :is(.percent, .today) {
+    text-anchor: end;
+  }
+  .overtime-axes .now {
+    stroke: var(--ink);
+  }
+  .overtime-axes circle {
+    fill: var(--area);
+    stroke: var(--paper);
+    stroke-width: 2.5;
+  }
+  .overtime-move {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .overtime-move button {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--paper);
+    cursor: pointer;
+  }
+  .overtime-move button svg {
+    width: 1.125rem;
+    height: 1.125rem;
+    fill: currentColor;
+    stroke: none;
+  }
+  .overtime-move [aria-label="Play"] .pause,
+  .overtime-move [aria-label="Pause"] .play {
+    display: none;
+  }
+  .overtime-move input {
+    flex: 1;
+    height: 2.75rem;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--area);
+    cursor: pointer;
+  }
+  .overtime-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+  .overtime-key li {
+    margin: 0;
+    font-size: inherit;
+    color: inherit;
+  }
+  .overtime-key i {
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.4375rem;
+    border-radius: 0.1875rem;
+    background: var(--area);
+    vertical-align: -0.0625rem;
+  }
+  .overtime-key .undated {
+    background: color-mix(in srgb, var(--area) 32%, var(--paper));
+  }
+  .overtime-group {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+  }
+  .overtime-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 2.25rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .overtime-tile {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-content: end;
+    column-gap: 0.75rem;
+    margin: 0;
+  }
+  .overtime-tile .title {
+    align-self: end;
+    min-height: 1.5rem;
+    padding-block: 0.125rem;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  /* The whole tile opens its large chart. The links to its lists lie above that. */
+  .overtime-tile .title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 0.5rem;
+  }
+  .overtime-tile .title[aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+  .overtime-tile :is(.overtime-count, .ring-line) a {
+    position: relative;
+    z-index: 1;
+  }
+  .overtime :is(.overtime-up, th) a {
+    display: inline-block;
+    min-height: 1.5rem;
+  }
+  .overtime-tile .overtime-count a:not(:hover) {
+    text-decoration: none;
+  }
+  .overtime-percent {
+    align-self: end;
+    font-size: 1.75rem;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .overtime-tile > :is(.overtime-count, .growth, .ring-line) {
+    grid-column: 1 / -1;
+  }
+  .overtime-tile .overtime-count {
+    display: grid;
+    grid-template-columns: 7.75rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+  .overtime-count svg {
+    width: 100%;
+    height: 0.25rem;
+    fill: var(--area);
+  }
+  .overtime-tile .growth {
+    margin-block: 0.5rem 0.25rem;
+    border-bottom: 1px solid var(--line);
+  }
+  @media (scripting: enabled) {
+    .overtime-group.shut {
+      display: none;
+    }
+    .overtime-title {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+  }
+  @media (scripting: none) {
+    .overtime-move {
+      display: none;
+    }
+  }
+
   /* waits: a line from the question to its answer */
   .waits li,
   .waits-axis {
@@ -2844,6 +3126,28 @@ body[data-area="all"] {
     }
     .ring-row {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .overtime-top {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+    .overtime-share strong {
+      font-size: 4.25rem;
+    }
+    .overtime-chart .growth {
+      height: 13rem;
+    }
+    .overtime-tiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.75rem 1.25rem;
+    }
+    .overtime-percent {
+      font-size: 1.375rem;
+    }
+    .overtime-tile .overtime-count {
+      grid-template-columns: 7rem minmax(0, 1fr);
+      gap: 0.25rem;
+      font-size: 0.8125rem;
     }
     .ring-row .share {
       max-width: 6rem;

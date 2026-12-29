@@ -1,0 +1,173 @@
+---
+import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import { inPercent, STEPS, scaleText, shareAt, shareToday, topOf } from '../lib/growth.ts';
+import {
+  allShares,
+  areaShares,
+  everyShare,
+  FIRST_YEAR,
+  type SettledShare,
+  settledText,
+} from '../lib/settled-share.ts';
+import { siteIndex } from '../lib/site-data.ts';
+import GrowthChart from './GrowthChart.astro';
+import RingParts from './RingParts.astro';
+
+// One large chart, and a small one for each domain. A domain opens its fields. The script
+// overtime.ts moves the year and fills the large chart. Without it every chart is on the page.
+interface Chart {
+  key: string;
+  name: string;
+  area: string | null;
+  share: SettledShare;
+}
+
+const index = siteIndex();
+const every = everyShare(index);
+const fieldsIn = new Map(allShares(index).areas.map((area) => [area.slug, area]));
+const domains = areaShares(index).flatMap((share) => {
+  const area = fieldsIn.get(share.area);
+  return area
+    ? [{ key: area.slug, name: area.name, area: area.slug, share, fields: area.shares }]
+    : [];
+});
+const everything: Chart = { key: 'all', name: 'All problems', area: null, share: every };
+const groups = [
+  { of: everything, title: 'Domains', charts: domains },
+  ...domains.map((domain) => ({
+    of: domain,
+    title: domain.name,
+    charts: domain.fields.map(
+      (share): Chart => ({
+        // A field and a domain can have the same name.
+        key: `field-${share.field}`,
+        name: share.name,
+        area: domain.key,
+        share,
+      }),
+    ),
+  })),
+].map((group) => ({
+  ...group,
+  top: topOf([group.of, ...group.charts].map(({ share }) => share.history)),
+  most: Math.max(...group.charts.map(({ share }) => share.count)),
+}));
+
+const last = FIRST_YEAR + every.history.years.length - 1;
+const marks = [2000, 2005, 2010, 2015, 2020, 2025].filter((year) => year < last - 2);
+const inTable = [2010, 2020].filter((year) => year < last);
+
+/** What the large chart needs of each. */
+const known = Object.fromEntries(
+  groups.flatMap(({ of, charts }) =>
+    [of, ...charts].map(({ key, name, area, share }) => [
+      key,
+      {
+        name,
+        area,
+        up: key === 'all' ? null : of.key === key ? 'all' : of.key,
+        problems: share.problems,
+        href: share.href,
+        settled: settledText(share),
+        parts: share.parts.map(({ text, href }) => ({ text, href })),
+        history: share.history,
+      },
+    ]),
+  ),
+);
+const recentOf = ({ parts }: SettledShare) => parts.find(({ part }) => part === 'fresh');
+---
+<section class="overtime" id="over-time" data-known={JSON.stringify(known)} data-first={FIRST_YEAR}>
+  <div class="overtime-top">
+    <div class="overtime-says">
+      <p class="overtime-up"></p>
+      <h2 tabindex="-1">{everything.name}</h2>
+      <p class="overtime-count"><a href={every.href}>{every.problems}</a></p>
+      <p class="overtime-share"><strong>{settledText(every)}</strong> <span>settled today</span></p>
+      <div class="overtime-parts"><RingParts share={every} /></div>
+    </div>
+    <div class="overtime-plot">
+      <div class="overtime-chart">
+        <GrowthChart history={every.history} top={groups[0]?.top ?? 100} />
+        <svg class="overtime-axes" aria-hidden="true">
+          {Array.from({ length: STEPS + 1 }, (_, step) => (
+            <line class="grid" x2="100%" y1={`${(100 * step) / STEPS}%`} y2={`${(100 * step) / STEPS}%`} />
+            <text class="percent" x="-10" y={`${(100 * step) / STEPS}%`} dy="4">{scaleText(groups[0]?.top ?? 100, STEPS - step)}</text>
+          ))}
+          {marks.map((year) => (
+            <text class="year" x={`${(100 * (year - FIRST_YEAR)) / (last - FIRST_YEAR)}%`} y="100%" dy="22">{year}</text>
+          ))}
+          <text class="year today" x="100%" y="100%" dy="22">Today</text>
+          <line class="now" x1="100%" x2="100%" y2="100%" />
+          <circle cx="100%" cy={`${100 - (100 * shareToday(every.history)) / (groups[0]?.top ?? 100)}%`} r="6" />
+        </svg>
+      </div>
+      <div class="overtime-move">
+        <button type="button" aria-label="Play">
+          <svg viewBox="0 0 18 18" aria-hidden="true"><path class="play" d="M5 2.2v13.6L16 9z" /><path class="pause" d="M4 2h3.5v14H4zM10.5 2H14v14h-3.5z" /></svg>
+        </button>
+        <input type="range" min={FIRST_YEAR} max={last} value={last} step="1" aria-label="Year" autocomplete="off" />
+      </div>
+      <ul class="overtime-key">
+        <li><i class="dated"></i>Settled</li>
+        <li><i class="undated"></i>Settled, year not recorded</li>
+        <li>The year is when a source gave its answer.</li>
+      </ul>
+    </div>
+  </div>
+  {
+    groups.map(({ of, title, charts, top, most }) => (
+      <div class:list={['overtime-group', { shut: of.key !== 'all' }]} data-of={of.key} data-top={top} id={of.key === 'all' ? undefined : of.key}>
+        <h2 class="overtime-title">{title}</h2>
+        <ul class="overtime-tiles">
+          {charts.map(({ key, name, area, share }) => {
+            const recent = recentOf(share);
+            return (
+              <li class="overtime-tile" data-key={key} data-area={area}>
+                <a class="title" href={`#${key}`}>{name}</a>
+                <strong class="overtime-percent">{settledText(share)}</strong>
+                <p class="overtime-count">
+                  <a href={share.href}>{share.problems}</a>
+                  <svg viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
+                    <rect width={Math.max(1, (100 * share.count) / most).toFixed(1)} height="4" />
+                  </svg>
+                </p>
+                <GrowthChart history={share.history} top={top} />
+                <p class="ring-line">
+                  <a href={share.settledHref}>{settledText(share)} settled</a>{recent?.href && (
+                    <>, <a href={recent.href}>{recent.text.replace('recently settled', 'recently')}</a></>
+                  )}
+                </p>
+              </li>
+            );
+          })}
+        </ul>
+        {charts.some(({ share }) => share.medical) && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
+        <details class="fold">
+          <summary>Show as a table</summary>
+          <table class="stack" role="table">
+            <caption class="vh">{title}: the share settled by the end of each year</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                {['Name', 'Problems', ...inTable, 'Today'].map((text) => <th role="columnheader" scope="col">{text}</th>)}
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {charts.map(({ name, share }) => (
+                <tr role="row">
+                  <th role="rowheader" scope="row"><a href={share.href}>{name}</a></th>
+                  <td role="cell" data-l="Problems">{share.count.toLocaleString('en-US')}</td>
+                  {inTable.map((year) => (
+                    <td role="cell" data-l={year}>{inPercent(shareAt(share.history, year - FIRST_YEAR))}</td>
+                  ))}
+                  <td role="cell" data-l="Today">{settledText(share)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </details>
+      </div>
+    ))
+  }
+</section>
+<script src="../scripts/overtime.ts"></script>

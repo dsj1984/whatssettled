@@ -1,7 +1,6 @@
 ---
-import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
+import OverTime from '../components/OverTime.astro';
 import RingNote from '../components/RingNote.astro';
-import RingRow from '../components/RingRow.astro';
 import Section from '../components/Section.astro';
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
@@ -15,7 +14,7 @@ import {
 } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
-const { period, areas, tooFew } = allShares(siteIndex());
+const { period, tooFew } = allShares(siteIndex());
 const grouped = settledText(overallShare(siteIndex()));
 const plain = settledText(plainShare(siteIndex()));
 const covered = coverage(siteIndex());
@@ -23,7 +22,7 @@ const covered = coverage(siteIndex());
 <Page
   section="progress"
   title="How much is settled? | What’s Settled"
-  description="The share of the problems on this site with a clear answer, for each field."
+  description="The share of the problems on this site with a clear answer, for each field and over the years."
 >
   <div class="band full">
     <h1>How much is settled?</h1>
@@ -34,24 +33,15 @@ const covered = coverage(siteIndex());
     <div class="band-links">
       <p><RingNote /></p>
       <p><a href="/ai">How AI speeds up answers</a></p>
-      <p class="ring-line"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="fresh" x="1" y="1" width="14" height="14" rx="4" /><path d="M3 13 13 3M2 7 7 2M9 14l5-5" /></svg>Recently settled means {period}.</p>
+      <p>Recently settled means {period}.</p>
       <p>Claims that did not hold up count as settled.</p>
     </div>
   </div>
-  {
-    areas.map(({ slug, name, shares }) => (
-      <div data-area={slug}>
-        <Section title={name} id={slug}>
-          <RingRow shares={shares} />
-          {shares.some(({ medical }) => medical) && <p class="fine dim after-rings">{NOT_MEDICAL_ADVICE}</p>}
-        </Section>
-      </div>
-    ))
-  }
+  <OverTime />
   {
     tooFew.length > 0 && (
       <p class="dim after-rings">
-        Fields with fewer than {LEAST_PROBLEMS} problems have no ring yet:{' '}
+        Fields with fewer than {LEAST_PROBLEMS} problems have no chart yet:{' '}
         {tooFew.map(({ id, name }, i) => (
           <Fragment>{i > 0 && ', '}<a href={`/browse/field/${id}`}>{name}</a></Fragment>
         ))}.

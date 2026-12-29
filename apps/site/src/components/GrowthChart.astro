@@ -1,0 +1,20 @@
+---
+import { growthOf, HEIGHT, WIDTH } from '../lib/growth.ts';
+import type { History } from '../lib/settled-share.ts';
+
+interface Props {
+  history: History;
+  /** What the top of the chart stands for, in percent. */
+  top: number;
+}
+const { history, top } = Astro.props;
+const { line, dated, floor } = growthOf(history, top);
+---
+<svg class="growth" viewBox={`0 0 ${WIDTH} ${HEIGHT}`} preserveAspectRatio="none" aria-hidden="true">
+  <path class="line later" d={line} />
+  <svg class="past" width={WIDTH} height={HEIGHT}>
+    <rect class="undated" y={floor} width={WIDTH} height={HEIGHT} />
+    <path class="dated" d={dated} />
+    <path class="line" d={line} />
+  </svg>
+</svg>
