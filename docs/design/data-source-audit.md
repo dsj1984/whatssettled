@@ -536,7 +536,7 @@ An outside reviewer suggested about 30 sources. Each was checked against the sam
 **Already covered:**
 
 - **NIST's post-quantum standards** come through `pqc-zoo` and `crypto-status`.
-- **[Formalizing 100 theorems](https://www.cs.ru.nl/~freek/100/)** is contained in `thousand-theorems`. The Archive of Formal Proofs and Open Problem Garden are described under "Read, and not used".
+- **[Formalizing 100 theorems](https://www.cs.ru.nl/~freek/100/)** is contained in `thousand-theorems`. The Archive of Formal Proofs is described under "Read, and not used", and the Open Problem Garden has a section of its own.
 - **OpenFrontiers.** 12,151 rows, 11,349 of them mathematics, mostly from lists we read at their source. It calls 5,591 "unassessed".
 
 **Could be added, and waits:**
@@ -1606,11 +1606,46 @@ Checked 2026-12-24. Whoever solved them, and whenever.
 **Read, and not used:**
 
 - **The rest of UnsolvedMath**, from workshops of AIM and Oberwolfach and from lists by single authors: about 850 entries it calls solved. Its own notes on some of them still say open. Its solved Erdős problems are the ones we already read at their source.
-- **[Open Problem Garden](http://www.openproblemgarden.org).** Of 31 solved entries, about a third are one author's questions about their own theory.
+- **The solved entries of the [Open Problem Garden](https://www.openproblemgarden.org/).** Of 31, about a third are one author's questions about their own theory. Its open entries are under [Open Problem Garden](#open-problem-garden).
 - **UnsolvedPhysics.** Open questions that a model drew from papers, and almost none solved.
 - **Milestones atlas.** Most of it comes from Formal Conjectures and the Erdős problems, which we read at their source.
 - **Prize in Economic Sciences in Memory of Alfred Nobel**, from the same source. Nearly all of its 58 years honor a theory, a method or an analysis, and economists still argue about several. "Accepted by the field" would claim too much.
 - **[Timeline of fundamental physics discoveries](https://en.wikipedia.org/wiki/Timeline_of_fundamental_physics_discoveries) and list of experiments.** Discoveries stand beside inventions, proposals and models that were given up.
+
+## Open Problem Garden
+
+Checked 2026-12-29, entry by entry. The [Garden](https://www.openproblemgarden.org/) is a wiki that nobody has kept up for years, so its word "open" is no evidence. The adapter `open-problem-garden` holds 58 of its questions, almost all about graphs. Its text is under the GNU Free Documentation License, so nothing is copied: the questions are in our words. Its `robots.txt` asks for ten seconds between pages, and the site itself is not read again.
+
+An entry got a page when all of this held:
+
+1. Somebody other than the person who posted it treats it as a question, in a paper that exists and is about it.
+2. For a question still open or claimed, a paper from 2024 or later says where it stands. That paper, and not the Garden, decides what the page says.
+3. No page here asks the same. A trial run on a copy of the data and a search by keyword found the last five.
+
+| What the newest papers say | Questions | What the page says |
+| --- | --- | --- |
+| Settled | 13 | Settled, by the word of a paper in a journal or at a conference, or of a paper by others about the proof |
+| Claimed by one group, and we found nobody else who checked it | 14 | A claim with no check on record. For Ryser's conjecture and the fractional Hadwiger conjecture it comes from `openai-math` |
+| Open | 31 | Listed as open, by the word of that paper |
+
+**Left out:**
+
+| Entries | Why |
+| --- | --- |
+| About 290 | Advertising |
+| About 30 | One author's questions about their own theory of funcoids and reloids |
+| Those that have a page already, among them reconstruction, Hedetniemi, Sidorenko, Gyárfás–Sumner, Reed, Berge–Fulkerson, graceful trees, the union-closed sets conjecture, Rota's basis conjecture, the lonely runner, Hilbert–Smith, KPZ universality and the Millennium problems | The same question |
+| Five found in the trial run: 4-connected toroidal graphs, finite congruence lattices, Sabidussi's conjecture, Stanley's question on trees, strong coloring | Formal Conjectures or VibeMathed lists them. OpenAI's answer on finite lattices is now linked to the page we had |
+| Closing lemma and stability in higher smoothness, Palis, unit vector flows, circular embedding, a strong 5-cycle double cover, hypercube saturation, knapsack in 2^(n/3) steps, squarefree Mersenne and Fermat numbers | The newest papers disagree, are not reviewed, or are about another form of the question |
+| T-joins, Kelmans, Hoàng–Reed, Jones, Jackson, double-critical graphs, triangle-free strongly regular graphs, Graham's tree sequences, oriented colorings of planar graphs, fatness of polytopes, empty hexagons, planar continua, torsion in the homology of subsets of space, homology spheres, recognizing the 4-sphere, words in 2-knot groups, order-invariant queries, random 3-SAT, derandomizing AM and similar ones | No recent paper that we could read says whether it is still open |
+| Acyclic 5-choosability of planar graphs | The only recent paper is in a journal that we could not confirm reviews its papers |
+| Decomposing a k-arc-strong tournament | Its newest paper proves nearly all of it, and the Kelly conjecture is the rest |
+| Partial list coloring and other small ones | Settled long ago, and little known |
+
+Two more things to know:
+
+- **The Lean files of Left to Solve for these entries are not used.** It has "disproofs" of the Bermond–Thomassen conjecture and of Mader's conjecture that contradict papers of December 2026. The formal statements probably differ from the conjectures.
+- **The disproof of the Erdős–Guy conjecture** is about their exact formula. The Garden states a weaker form, about the limit, and the page asks about the formula.
 
 ## Settled entries that get no page
 
@@ -1620,7 +1655,7 @@ Every source was gone through on 2026-12-25 for entries that it calls settled an
 | --- | --- | --- |
 | Left to Solve, conjectures about number sequences | About 8,000 | Small remarks, most of them settled by a program on that site. The owner left out the open ones for the same reason |
 | Left to Solve, questions from MathOverflow | 2,000 "known" | The label is not reliable. MathOverflow shows an accepted answer for 35 of the 2,082. Among the "known" ones are questions about famous open problems |
-| Left to Solve, other lists | About 200 | Its copies of the Open Problem Garden and Wikipedia. We read Wikipedia itself, and the other is described under "Key solved problems of any age" |
+| Left to Solve, other lists | About 200 | Its copies of the Open Problem Garden and Wikipedia. We read Wikipedia itself, and the other is described under "Open Problem Garden" |
 | Palomar Registry | 3,823 proofs | A program checked each proof against its own statement. Nobody compared that with a question that somebody asked, and anyone can register |
 | openai/math | 349 families | Claims of one lab, which are no verdict |
 | Pleiades | Places with a known site | It does not say which of them were ever lost |
@@ -1635,7 +1670,7 @@ For quantum information, computing theory and mathematical physics, checked 2026
 
 - [Open Quantum Problems](https://oqp.iqoqi.oeaw.ac.at/) (Vienna): closed on 2026-12-14, no license, and lists settled problems as open.
 - [sublinear.info](https://sublinear.info): its list of unsolved problems is from 2019 and wrong for at least two.
-- [Open Problem Garden](http://www.openproblemgarden.org): 13 problems in computing theory among much spam.
+- The computing part of the [Open Problem Garden](https://www.openproblemgarden.org/): 13 problems among much spam. For the rest see [Open Problem Garden](#open-problem-garden).
 - OpenFrontiers: copies of other lists, under mixed licenses.
 
 For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no license and has not been updated for long. For verified software, the [Archive of Formal Proofs](https://www.isa-afp.org) (1,076 entries, 544 in computer science) has no second source beside it: the [Rocq package index](https://github.com/rocq-prover/opam) records no result of a check. Wikidata's query service and article pages disallow automated reading in `robots.txt`. No list of open questions in the history of science was found.

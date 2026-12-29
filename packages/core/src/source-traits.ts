@@ -163,6 +163,7 @@ export const SOURCE_TRAITS = {
   'nobel-medicine': { isMinor: false, words: 'quoted' },
   'nobel-physics': { isMinor: false, words: 'quoted' },
   'ntp-carcinogens': { isMinor: true, words: 'quoted', verdict: 'evidence' },
+  'open-problem-garden': { isMinor: false, words: 'ours' },
   'open-quantum': { isMinor: false, words: 'quoted' },
   'open-questions': { isMinor: false, words: 'ours' },
   'openai-math': { isMinor: false, words: 'quoted' },
