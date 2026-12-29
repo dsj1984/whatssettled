@@ -438,10 +438,11 @@ export class Desk {
   }
 
   /** Whether the list of jobs still arrives. */
-  health(): { open_jobs: number; synced_at: number | null } {
+  health(): { open_jobs: number; test_jobs: number; synced_at: number | null } {
     const synced = this.#first("SELECT value FROM facts WHERE name = 'synced_at'")?.value;
     return {
       open_jobs: this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'open'"),
+      test_jobs: this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'known'"),
       synced_at: synced ? one<number>(synced) : null,
     };
   }
