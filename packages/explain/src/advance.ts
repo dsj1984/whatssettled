@@ -4,7 +4,7 @@ import { copiedFrom } from './brief.ts';
 import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import type { Notice } from './limits.ts';
-import { lintDraft } from './lint.ts';
+import { lintDraft, mendDraft } from './lint.ts';
 import type { BatchModel, ModelReply, ModelRequest } from './model.ts';
 import { type Charge, MODEL, type Round, TYPICAL_USD, worstCost } from './money.ts';
 import { buildPack, namedParts, type Pack, type PackReader, type Wording } from './pack.ts';
@@ -16,7 +16,7 @@ import {
   redraftRequest,
 } from './prompts.ts';
 import { ReferenceUnavailable } from './references.ts';
-import { anyDraftSchema, checkSchema, isBlocking } from './schema.ts';
+import { anyDraftSchema, checkSchema, type Draft, isBlocking } from './schema.ts';
 import {
   type BestQuestions,
   type Group,
@@ -142,7 +142,16 @@ export class Explainer {
     const wording = this.#wordingOf(item);
     const named = namedParts(statementIds, wording);
     if (named.length === 0) draft.data.parts = [];
-    const problems = lintDraft(draft.data, item.entries, named, this.#isExact(item));
+    const lint = (each: Draft) => lintDraft(each, item.entries, named, this.#isExact(item));
+    let problems = lint(draft.data);
+    // The first redraft may do better. After that, leaving a little out beats paying again.
+    if (problems.length > 0 && item.attempt > 1) {
+      const mended = mendDraft(draft.data);
+      if (lint(mended).length === 0) {
+        item.draft = mended;
+        problems = [];
+      }
+    }
     // A draft that breaks a rule is sent back at once: checking it would cost as much as fixing it.
     if (problems.length > 0) this.#sendBack(item, problems);
     else Object.assign(item, { stage: 'check', retried: false, issues: [] });
@@ -156,8 +165,24 @@ export class Explainer {
     }
     const { issues } = check.data;
     const remarks = issues.map(({ type, quote, reason }) => `${type}: "${quote}" ${reason}`);
-    if (issues.some(isBlocking)) this.#sendBack(item, remarks);
-    else this.#publish(item, remarks);
+    const blocking = issues.filter(isBlocking);
+    const onlyLine = blocking.every(({ type }) => type === 'unclear_question');
+    const line = onlyLine && item.attempt >= MAX_ATTEMPTS ? this.#checkedLine(item) : null;
+    if (blocking.length === 0) this.#publish(item, remarks);
+    else if (line && item.draft) {
+      item.draft = { ...item.draft, one_line: { ...item.draft.one_line, text: line } };
+      this.#publish(item, remarks);
+    } else this.#sendBack(item, remarks);
+  }
+
+  /** The question that its page shows now, which passed a check of its own. */
+  #checkedLine({ problem_id, based_on }: Item): string | null {
+    const row = this.#work.data.questions.find(
+      (each) =>
+        each.problem_id === problem_id && each.language === 'en' && each.state === 'ai_checked',
+    );
+    const isCurrent = row?.based_on_json.every((id) => based_on.includes(id));
+    return row && isCurrent ? row.text : null;
   }
 
   /** One more try for a reply that never came. */
@@ -391,6 +416,10 @@ export class Explainer {
     for (const [place, item] of waiting.entries()) {
       const pack = await this.#packFor(item);
       if (!pack) continue;
+      if (item.stage === 'draft' && saysNothing(pack)) {
+        this.#drop(item, ['There is nothing to read that says what it states.']);
+        continue;
+      }
       if (this.#sendBackCopy(item, pack)) continue;
       const request = this.#requestFor(item, pack);
       const cost = worstCost(request.system + request.user);
@@ -422,6 +451,16 @@ export class Explainer {
     };
     await this.#batches.send(requests, reserved, onSent, round);
   }
+}
+
+/** Shorter articles are mostly lists of what a name can mean. */
+const LEAST_TO_READ = 600;
+
+/** Whether a pack has only the name of a problem that the text would have to state in full. */
+function saysNothing({ exact, wording, entries }: Pack): boolean {
+  if (!exact || wording !== 'words') return false;
+  const known = entries.filter(({ kind }) => kind !== 'question');
+  return known.reduce((sum, { text }) => sum + text.length, 0) < LEAST_TO_READ;
 }
 
 function requestId(item: Item): string {

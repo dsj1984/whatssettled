@@ -36,6 +36,9 @@ describe('the exact statement', () => {
     expect(withExact()).toEqual(['exact_statement has 0 words. It needs 15 to 260.']);
     expect(withExact(`${terms} $\\nonsense{x}$.`)[0]).toContain('KaTeX cannot read');
     expect(withExact(`${terms}. This is still open.`)[0]).toContain('about status');
+    expect(
+      withExact(`${terms}. Only its name is available, so no precise claim is given here.`)[0],
+    ).toContain('Give the statement');
   });
 });
 
@@ -60,6 +63,7 @@ describe('lintDraft', () => {
       'Readers do not know',
     );
     expect(lint(withSentence('A wolf may leave its pack.'))).toEqual([]);
+    expect(lint(withSentence('A list of numbers that gives no square.'))).toEqual([]);
   });
 
   it.each([

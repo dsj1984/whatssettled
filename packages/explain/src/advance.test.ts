@@ -163,6 +163,43 @@ describe('Explainer', () => {
     expect(model.batches).toHaveLength(6);
   });
 
+  it('mends a redraft that explains a term at too great a length, and pays for no third', async () => {
+    const wordy = (attempt: number) => {
+      const draft = goodDraft();
+      const meaning = `${'A curve with a very long story '.repeat(6)}ends here.`;
+      draft.terms.push({ term: `Curve ${attempt}`, meaning });
+      return answer(draft);
+    };
+    const model = new FakeModel({ 'P1-draft-1': [wordy(1)], 'P1-draft-2': [wordy(2)] });
+    const { data, explainer } = setup({ model });
+    await finish(explainer);
+    expect(model.ids.flat()).toEqual(['P1-draft-1', 'P1-draft-2', 'P1-check-2']);
+    expect(data.explanations[0]?.body_json.terms).toEqual(goodDraft().terms);
+  });
+
+  it('falls back on the checked question of the page when only that line stays unclear', async () => {
+    const unclear = () =>
+      new FakeModel({
+        'P1-check-1': [issue('unclear_question')],
+        'P1-check-2': [issue('unclear_question')],
+        'P1-check-3': [issue('unclear_question')],
+      });
+    const data = sampleData();
+    const text = 'Can counting tell how many solutions an equation has?';
+    data.questions.push({
+      problem_id: 'P1',
+      language: 'en',
+      text,
+      based_on_json: ['S11.v1'],
+      state: 'ai_checked',
+      model: 'claude-opus-5-6',
+      prompt_version: 'q1',
+      created_at: '2026-12-24T00:00:00Z',
+    });
+    await finish(setup({ data, model: unclear() }).explainer);
+    expect(data.explanations[0]?.body_json.one_line.text).toBe(text);
+  });
+
   it('publishes when the third draft is right', async () => {
     const model = new FakeModel({
       'P1-check-1': [issue('overclaim')],
