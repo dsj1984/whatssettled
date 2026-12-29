@@ -115,10 +115,23 @@ describe('YearFinder', () => {
 
   it('stops before its money is used up', async () => {
     const { state, finish } = setup({
-      'P1-years': [reply(MEMORY.json, { usd: 4.95 })],
+      'P1-years': [reply(MEMORY.json, { usd: 39.95 })],
     });
     await finish();
     expect(state.items).toMatchObject([{ problem_id: 'P1', stage: 'years-search' }]);
+  });
+
+  it('reads for every question before it searches for one', async () => {
+    const { sent, finish } = setup(
+      { 'P1-years': [MEMORY], 'P2-years': [NO_REPLY] },
+      { problems: ['P1', 'P2'] },
+    );
+    await finish();
+    expect(sent.map((batch) => batch.map(({ id }) => id))).toEqual([
+      ['P1-years', 'P2-years'],
+      ['P2-years'],
+      ['P1-years-search', 'P2-years-search'],
+    ]);
   });
 
   it('refuses a problem that does not exist', () => {

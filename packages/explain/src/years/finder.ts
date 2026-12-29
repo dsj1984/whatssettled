@@ -18,16 +18,16 @@ import {
 } from './schema.ts';
 import type { YearGuess, YearItem, YearState } from './state.ts';
 
-const YEARS_ROUND = 'years-trial';
+const YEARS_ROUND = 'years';
 export const READER: ModelName = 'claude-sonnet-5-6';
 const MAX_OUTPUT_TOKENS = 4_000;
 /**
  * What is set aside for one search. What it brings back is not known beforehand, so this is a
- * cautious guess and not a maximum. Searches for news, with one more try each, cost $0.07.
+ * cautious guess and not a maximum. In the trial a search cost $0.07 on average.
  */
 const SEARCH_RESERVED_USD = 0.12;
 /** So that a guess that was too low shows before most of the money is gone. */
-const SEARCHES_AT_ONCE = 25;
+const SEARCHES_AT_ONCE = 100;
 const ROOM: PackRoom = { firstText: 10_000, otherText: 4_000, sourceFile: 6_000 };
 /**
  * One site forbids programs, ours would give the answer away, and the last is written by a
@@ -262,12 +262,18 @@ export class YearFinder {
     const requests: YearRequest[] = [];
     const sent: YearItem[] = [];
     let reserved = 0;
-    let searches = 0;
     // One batch of searches at a time shows what they cost before the next is sent.
     if (this.#batches.running) return;
-    for (const item of this.#work.state.items.filter((each) => each.batch_id === null)) {
+    const waiting = this.#work.state.items.filter((each) => each.batch_id === null);
+    // Reading what we have costs a tenth of a search, so all of it goes first.
+    const readingFirst = [
+      ...waiting.filter((each) => each.stage === 'years'),
+      ...waiting.filter((each) => each.stage === 'years-search'),
+    ];
+    for (const item of readingFirst) {
       const searching = item.stage === 'years-search';
-      if (searching && searches === SEARCHES_AT_ONCE) continue;
+      const isMixed = requests[0]?.stage === 'years';
+      if (searching && (isMixed || requests.length === SEARCHES_AT_ONCE)) break;
       let user: string;
       try {
         ({ user } = await this.#materialFor(item));
@@ -281,7 +287,6 @@ export class YearFinder {
         : worstCost(YEARS_PROMPT + user, READER, MAX_OUTPUT_TOKENS);
       if (!this.#batches.hasRoomFor(reserved + cost, YEARS_ROUND)) break;
       reserved += cost;
-      if (searching) searches += 1;
       requests.push({ id: requestId(item), stage: item.stage, user });
       sent.push(item);
     }
