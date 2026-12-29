@@ -39,6 +39,22 @@ describe('medicalProblems', () => {
   });
 });
 
+it('leaves out the mathematics of neurons, unless a problem is in medicine too', () => {
+  const found = medicalProblems({
+    fields: [
+      field('neuroscience', null, 'fields/28'),
+      field('neuroscience/mathematical-neuroscience', 'neuroscience', null),
+      field('neuroscience/sensory-systems', 'neuroscience', 'subfields/2809'),
+    ],
+    problem_fields: [
+      { problem_id: 'P1', field_id: 'neuroscience/mathematical-neuroscience' },
+      { problem_id: 'P2', field_id: 'neuroscience/mathematical-neuroscience' },
+      { problem_id: 'P2', field_id: 'neuroscience/sensory-systems' },
+    ],
+  });
+  expect([...found]).toEqual(['P2']);
+});
+
 describe('asksWhatToTake', () => {
   it.each([
     'High-dose vitamin C and the common cold',
