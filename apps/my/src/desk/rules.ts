@@ -11,6 +11,8 @@ export type Outcome = 'waiting' | 'confirmed' | 'not_confirmed' | 'no_vote' | 'd
 export interface Given {
   id: string;
   user: string;
+  /** Did well on jobs whose answer we know. The answers of others wait, and decide nothing. */
+  trusted: boolean;
   company: string;
   /** The find that a second look is about. */
   about: string | null;
@@ -21,9 +23,14 @@ export interface Given {
 /** Only facts: a verdict, a year, an address, and words that a program found there. */
 export type Result =
   | { verdict: 'full' | 'part' | 'no' }
-  | { year: number | null; year_published: number | null; source_url: string | null }
+  | {
+      year: number | null;
+      year_published: number | null;
+      source_url: string | null;
+      is_quote_found: boolean;
+    }
   | { found: false }
-  | { found: true; date: string; source_url: string };
+  | { found: true; date: string; source_url: string; is_quote_found: boolean };
 
 export interface Decision {
   state: 'open' | 'confirmed' | 'disputed';
@@ -37,7 +44,7 @@ export interface Decision {
 export const MOST_ANSWERS = 5;
 
 type Apart = (a: Given, b: Given) => boolean;
-const twoPeople: Apart = (a, b) => a.user !== b.user;
+const twoPeople: Apart = (a, b) => a.trusted && b.trusted && a.user !== b.user;
 /** Two quotes that nobody can find do not hold each other up. */
 const twoPeopleOneQuote: Apart = (a, b) =>
   twoPeople(a, b) && !(a.quote === 'missing' && b.quote === 'missing');
@@ -57,10 +64,10 @@ function byVotes(
   given: readonly Given[],
   voteOf: (one: Given) => string | null,
   apart: Apart,
-  resultOf: (one: Given) => Result,
+  resultOf: (alike: readonly Given[]) => Result,
 ): Decision {
   const winner = agreed(given, voteOf, apart);
-  const isOver = !winner && given.length >= MOST_ANSWERS;
+  const isOver = !winner && given.filter(({ trusted }) => trusted).length >= MOST_ANSWERS;
   const outcomes = new Map<string, Outcome>();
   for (const one of given) {
     const vote = voteOf(one);
@@ -79,7 +86,8 @@ function byVotes(
   }
   return {
     state: winner ? 'confirmed' : isOver ? 'disputed' : 'open',
-    result: winner && resultOf(winner),
+    result:
+      winner && resultOf(given.filter((one) => one.trusted && voteOf(one) === voteOf(winner))),
     about: null,
     outcomes,
   };
@@ -95,8 +103,15 @@ const yearVote = ({ answer }: Given) => {
   return result === 'not_found' ? null : result === 'year' ? String(year_announced) : result;
 };
 
+/** A program found the words on the page, and the year is among them. */
+const provesYear = ({ quote, answer }: Given) => {
+  const { quote: words, year_announced } = answer as YearAnswer;
+  return quote === 'found' && Boolean(words?.includes(String(Math.abs(year_announced ?? 0))));
+};
+
 function decideYear(given: readonly Given[]): Decision {
-  return byVotes(given, yearVote, twoPeopleOneQuote, (winner) => {
+  return byVotes(given, yearVote, twoPeopleOneQuote, (alike) => {
+    const winner = alike.find(provesYear) ?? (alike.at(-1) as Given);
     const { result, year_announced, year_published, source_url } = winner.answer as YearAnswer;
     const isYear = result === 'year';
     // The other year only if somebody else gives it too.
@@ -108,6 +123,7 @@ function decideYear(given: readonly Given[]): Decision {
       year: isYear ? (year_announced ?? null) : null,
       year_published: isYear && isShared ? (year_published ?? null) : null,
       source_url: source_url ?? null,
+      is_quote_found: isYear && provesYear(winner),
     };
   });
 }
@@ -132,9 +148,9 @@ function decideNews(given: readonly Given[]): Decision {
     const about = looks.filter((look) => look.about === find.id);
     const unsure = about.filter((look) => says(look) === 'unsure');
     for (const look of unsure) outcomes.set(look.id, 'no_vote');
-    const isRefused = about.some((look) => says(look) === 'no');
+    const isRefused = about.some((look) => look.trusted && says(look) === 'no');
     const isBacked =
-      about.some((look) => says(look) === 'yes') ||
+      (find.trusted && about.some((look) => look.trusted && says(look) === 'yes')) ||
       finds.some((other) => twoPeople(other, find) && page(other) === page(find));
     if (isBacked && !confirmed) confirmed = find;
     else if (isRefused) outcomes.set(find.id, 'not_confirmed');
@@ -152,14 +168,19 @@ function decideNews(given: readonly Given[]): Decision {
     }
   }
   if (confirmed) {
-    const { id, answer } = confirmed;
+    const { id, answer, quote } = confirmed;
     const { date, source_url } = answer as NewsAnswer;
     for (const other of finds) {
       if (other.id === id || page(other) === page(confirmed)) outcomes.set(other.id, 'confirmed');
       else if (outcomes.get(other.id) === 'waiting') outcomes.set(other.id, 'disputed');
     }
     for (const nothing of nothings) outcomes.set(nothing.id, 'not_confirmed');
-    const result = { found: true, date: date as string, source_url: source_url as string } as const;
+    const result = {
+      found: true,
+      date: date as string,
+      source_url: source_url as string,
+      is_quote_found: quote === 'found',
+    } as const;
     return { state: 'confirmed', result, about: null, outcomes };
   }
   if (!waiting && agreed(nothings, () => 'nothing', twoPeople)) {
@@ -167,7 +188,7 @@ function decideNews(given: readonly Given[]): Decision {
     return { state: 'confirmed', result: { found: false }, about: null, outcomes };
   }
   // A find is always looked at, so looks do not count towards the end.
-  if (!waiting && finds.length + nothings.length >= MOST_ANSWERS) {
+  if (!waiting && [...finds, ...nothings].filter(({ trusted }) => trusted).length >= MOST_ANSWERS) {
     for (const [id, outcome] of outcomes) if (outcome === 'waiting') outcomes.set(id, 'disputed');
     return { state: 'disputed', result: null, about: null, outcomes };
   }
@@ -177,7 +198,7 @@ function decideNews(given: readonly Given[]): Decision {
 export function decide(kind: JobKind, given: readonly Given[]): Decision {
   if (kind === 'news') return decideNews(given);
   if (kind === 'year') return decideYear(given);
-  return byVotes(given, claimVote, twoCompanies, ({ answer }) => ({
-    verdict: (answer as ClaimAnswer).verdict as 'full' | 'part' | 'no',
+  return byVotes(given, claimVote, twoCompanies, ([one]) => ({
+    verdict: ((one as Given).answer as ClaimAnswer).verdict as 'full' | 'part' | 'no',
   }));
 }

@@ -3,6 +3,7 @@ import { jobsFileSchema } from '@whatssettled/core/jobs';
 import { answerAgent, type Caller } from './agent.ts';
 import { createApp, type Setup } from './app.ts';
 import type { Desk, RemoteDesk } from './desk/desk.ts';
+import { refreshSamples } from './samples.ts';
 
 export { DeskObject } from './desk-object.ts';
 
@@ -18,6 +19,7 @@ interface Bindings {
   /** Accounts that may come in before, such as `github:123 google:456`. */
   ALLOWED: string;
   JOBS_URL: string;
+  SAMPLES_URL: string;
   GITHUB_ID?: string;
   GITHUB_SECRET?: string;
   GOOGLE_ID?: string;
@@ -104,6 +106,8 @@ async function syncJobs(env: Bindings): Promise<void> {
   const totals = await desk.sync(jobs, Date.now());
   await desk.setFields(fields);
   console.log(`Jobs: ${JSON.stringify(totals)}`);
+  const { fetch: ask, statements, now } = setupOf(env);
+  await refreshSamples(desk, { fetch: ask, statements, samplesUrl: env.SAMPLES_URL }, now());
 }
 
 export default {

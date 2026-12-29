@@ -395,6 +395,12 @@ const allEntries = perIndex((index): Entry[] => {
   return entries;
 });
 
+/** The year that a source gives for the answer to a settled question. Never a guess. */
+export function yearOfAnswer(index: SiteIndex, problem: Problem): number | null {
+  const { on } = entryOf(index, problem);
+  return on ? Number(on.slice(0, 4)) : null;
+}
+
 /** Settled questions of which nobody says when. Entries of a collection are left out. */
 export const settledWithoutYear = perIndex((index): Problem[] => {
   const entries = allEntries(index);

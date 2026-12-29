@@ -2,6 +2,7 @@ import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type Answer, type Company, readAnswer } from './answers.ts';
 import type { Desk } from './desk.ts';
+import { grade, type Known, type Sample } from './samples.ts';
 import { migrate } from './store.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
 
@@ -140,6 +141,7 @@ describe('deciding a year', () => {
       year: 1999,
       year_published: 2000,
       source_url: 'https://a.example/1',
+      is_quote_found: true,
     });
   });
 
@@ -151,6 +153,7 @@ describe('deciding a year', () => {
       year: null,
       year_published: null,
       source_url: null,
+      is_quote_found: false,
     });
   });
 });
@@ -351,10 +354,10 @@ describe('people', () => {
       .map(({ name, columns }) => [name, columns]);
     expect(Object.fromEntries(columns)).toEqual({
       agents: 'id user_id name company created_at last_used',
-      answers: 'id job_id user_id company model agent_id about answer quote outcome sent_at',
+      answers: 'id job_id user_id company model agent_id about answer quote outcome sent_at test',
       facts: 'name value',
       identities: 'provider account user_id',
-      jobs: 'id kind title fields rank payload state about result answers decided_at',
+      jobs: 'id kind title fields rank payload state about result answers decided_at known',
       leases: 'job_id user_id about company agent_id text expires_at',
       sessions: 'token_hash user_id expires_at',
       steps: 'step',
@@ -401,5 +404,101 @@ describe('reading an answer', () => {
   it('drops what nobody asked for', () => {
     const read = readAnswer('review', { holds: 'yes', reason, email: 'a@b.example' });
     expect(read).toEqual({ ok: true, answer: { holds: 'yes', reason } });
+  });
+});
+
+describe('jobs whose answer we know', () => {
+  const samples = (count: number): Sample[] =>
+    Array.from({ length: count }, (_, n) => ({
+      job: yearJob(100 + n),
+      known: { year: 1900 },
+    }));
+  const REAL = [1, 2, 3].map((n) => yearJob(n));
+  /** Each person gets only test jobs, until the chance is changed. */
+  let chance = 0;
+  beforeEach(() => {
+    chance = 0;
+    desk = memoryDesk({ needed: 3, random: () => chance });
+    desk.sync(REAL, NOW);
+    desk.setSamples(samples(8), NOW);
+  });
+  const test = (user: string, value: number, now = NOW) => {
+    const [id = ''] = ids(take(user, 'openai', { now })) as string[];
+    expect(id).toMatch(/^year-P10\d$/);
+    return { id, outcome: send(user, id, year(value), now) };
+  };
+  const real = (user: string, value: number) => {
+    chance = 1;
+    expect(ids(take(user))).toEqual(['year-P1']);
+    const outcome = send(user, 'year-P1', year(value));
+    chance = 0;
+    return outcome;
+  };
+  const pass = (user: string) => {
+    for (let n = 0; n < 3; n++) test(user, 1900);
+  };
+
+  it('decides a real job only with people who got three right, also afterwards', () => {
+    const [early, late] = [person(), person()];
+    expect(real(early, 1999)).toBe('waiting');
+    expect(real(late, 1999)).toBe('waiting');
+    pass(early);
+    expect(desk.job('year-P1')?.state).toBe('open');
+    pass(late);
+    expect(desk.job('year-P1')).toMatchObject({ state: 'confirmed', result: { year: 1999 } });
+  });
+
+  it('takes a result back when somebody starts to get them wrong', () => {
+    const [one, other] = [person(), person()];
+    for (const user of [one, other]) {
+      pass(user);
+      real(user, 1999);
+    }
+    expect(desk.job('year-P1')?.state).toBe('confirmed');
+    test(one, 1700);
+    expect(desk.job('year-P1')?.state).toBe('confirmed');
+    test(one, 1700);
+    expect(desk.job('year-P1')).toMatchObject({ state: 'open', result: null });
+  });
+
+  it('looks like any other job, and says a day later how it went', () => {
+    const user = person();
+    const { id, outcome } = test(user, 1900);
+    expect(outcome).toBe('waiting');
+    expect(desk.job(id)).toMatchObject({ state: 'open', result: null });
+    expect(JSON.stringify(desk.exportUser(user))).not.toContain('right');
+    expect(desk.listJobs({ kind: null, state: 'open', page: 1 }).total).toBe(REAL.length);
+    desk.sync(REAL, NOW + DAY);
+    expect(outcomeOf(user)).toBe('confirmed');
+    expect(desk.exportUser(user).answers[0]).toMatchObject({ known_answer: 'right' });
+  });
+
+  it('gives nobody the same one twice, and real jobs when none is left', () => {
+    desk.setSamples(samples(1), NOW);
+    const user = person();
+    test(user, 1900);
+    expect(ids(take(user))).toEqual(['year-P1']);
+  });
+
+  it('becomes a real job when nobody knows the answer any more', () => {
+    const user = person();
+    const { id } = test(user, 1900);
+    desk.sync([...REAL, yearJob(Number(id.slice(6)))], NOW);
+    chance = 1;
+    expect(ids(take(person(), 'openai', { count: 5 }))).toContain(id);
+  });
+
+  it.each([
+    [{ year: 1900 }, year(1901), 'right'],
+    [{ year: 1900 }, year(1899), 'right'],
+    [{ year: 1900 }, year(1903), 'wrong'],
+    [{ year: 1900 }, { result: 'not_found', reason }, 'none'],
+    [{ verdict: 'full' }, verdict('full'), 'right'],
+    [{ verdict: 'full' }, verdict('part'), 'wrong'],
+    [{ verdict: 'no' }, verdict('part'), 'right'],
+    [{ verdict: 'no' }, verdict('full'), 'wrong'],
+    [{ verdict: 'no' }, verdict('unsure'), 'none'],
+  ] as [Known, Answer, string][])('grades %j', (known, answer, result) => {
+    expect(grade(known, answer)).toBe(result);
   });
 });

@@ -52,7 +52,7 @@ and needs JavaScript to load it. It never shows all problems as if they were the
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so
 is a picture for each of the first 3,000 problems at `/social/{id}.png`, which other sites show beside a link. It never says a status,
 because they keep it after the status has changed. Everything in `/data/`
-is internal and may change. That includes `/data/jobs.json`, the small jobs that
+is internal and may change. That includes `/data/volunteers.json`, `/data/job-samples.json` and `/data/jobs.json`, the small jobs that
 volunteers' agents can take on, which `apps/site/src/jobs/build.ts` picks by rule.
 
 ### Anchors on a problem page

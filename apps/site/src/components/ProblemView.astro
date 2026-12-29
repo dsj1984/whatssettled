@@ -163,7 +163,7 @@ const ENOUGH_TO_JUMP = 4;
     <DateLine checks={checks} lastChanged={lastChanged} />
     </div>
 
-    {finding && <Finding finding={finding} news={page.news} id={page.statements[0]?.id} />}
+    {finding && <Finding finding={finding} news={page.news} found={page.volunteers} id={page.statements[0]?.id} />}
     {listed && (
       <Listed
         listed={listed}
@@ -172,13 +172,14 @@ const ENOUGH_TO_JUMP = 4;
         id={page.statements[0]?.id}
         hasStatement={ours !== undefined}
         volunteers={volunteers}
+        found={page.volunteers}
       >
         {volunteers.length > 0 && <VolunteerResults slot="volunteers" results={volunteers} />}
         {page.outcome && <Outcome {...page.outcome} />}
       </Listed>
     )}
     {isProof && (
-      <Answer news={page.news} volunteers={volunteers}>
+      <Answer news={page.news} volunteers={volunteers} found={page.volunteers}>
         <div class:list={['groups', { split: filled.length > 1 }]}>
           {filled.map(({ title, rows }) => (
             <div>

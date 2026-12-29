@@ -1,9 +1,10 @@
-import { jobsFileSchema } from '@whatssettled/core';
+import { jobsFileSchema, samplesFileSchema } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
+import { indexDataset } from '../lib/dataset.ts';
 import { isSettledProblem } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { states } from '../lib/testing.ts';
-import { jobsFile } from './build.ts';
+import { jobsFile, samplesFile } from './build.ts';
 
 const file = jobsFile(states);
 const of = (kind: string) => file.jobs.filter((job) => job.kind === kind);
@@ -57,5 +58,47 @@ describe('the jobs for volunteers', () => {
     expect(jobs.filter(({ kind }) => kind === 'claim')).toMatchObject([
       { id: 'claim-mo-165582', entry: 'mo-165582' },
     ]);
+  });
+});
+
+it('stops asking for a year once two agents found it', () => {
+  const [job] = of('year');
+  if (!job) throw new Error('The sample asks for no year.');
+  const { asOf } = states;
+  const found = {
+    job: job.id,
+    problem: job.problem,
+    answers: 2,
+    decided_at: '2026-12-29T00:00:00Z',
+    kind: 'year' as const,
+    year: 1994,
+    year_published: 1994,
+    source_url: 'https://example.org/paper',
+  };
+  const years = (is_quote_found: boolean) =>
+    jobsFile(
+      indexDataset(states.data, {
+        asOf,
+        sample: true,
+        volunteers: [{ ...found, is_quote_found }],
+      }),
+    ).jobs.map(({ id }) => id);
+  expect(years(false)).toContain(job.id);
+  expect(years(true)).not.toContain(job.id);
+});
+
+describe('the jobs whose answer we know', () => {
+  it('fit their schema and are never real jobs too', () => {
+    const samples = samplesFile(states);
+    expect(samplesFileSchema.parse(samples)).toEqual(samples);
+    const real = new Set(file.jobs.map(({ id }) => id));
+    for (const { id } of [...samples.years.map(({ job }) => job), ...samples.proofs]) {
+      expect(real.has(id)).toBe(false);
+    }
+  });
+
+  it('leave out everything about medicine', () => {
+    const all = { ...states, medical: new Set(states.problems.keys()) };
+    expect(samplesFile(all)).toMatchObject({ years: [], proofs: [] });
   });
 });

@@ -88,6 +88,7 @@ const tile = (count: number, name: string) => html`<li class="card"><b>${count}<
 export function yourPage({
   user,
   tally,
+  isTrusted,
   work,
   results,
   page,
@@ -99,6 +100,8 @@ export function yourPage({
 }: {
   user: User;
   tally: Record<Outcome, number>;
+  /** Did well enough on jobs whose answer we know. */
+  isTrusted: boolean;
   work: readonly Work[];
   /** What was published under this person's name. */
   results: readonly VolunteerResult[];
@@ -117,6 +120,7 @@ ${user.paused ? html`<form class="card note" method="post" action="/you/pause"><
     tally.no_vote + tally.disputed,
     'undecided',
   )}</ul>
+${isTrusted ? '' : html`<p class="dim">Some jobs of the first two kinds have an answer that we know. Your agents’ answers count once they got a few of those right.</p>`}
 ${
   results.length > 0
     ? html`<section class="card"><h2>Published results</h2><ul class="list">${results.map(

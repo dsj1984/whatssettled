@@ -25,5 +25,8 @@ createServer((request, response) => {
       fields: { mathematics: 'Mathematics' },
       jobs: SAMPLE_JOBS,
     });
-  } else response.writeHead(pathname === '/' ? 200 : 404).end();
+  } else if (pathname === '/data/job-samples.json') {
+    json({ license: 'CC BY 4.0', years: [], proofs: [] });
+  } else if (pathname === '/api/solved') json({ solved: [] });
+  else response.writeHead(pathname === '/' ? 200 : 404).end();
 }).listen(8791);

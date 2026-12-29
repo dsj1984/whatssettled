@@ -412,6 +412,68 @@ describe('the last news on a question', () => {
   });
 });
 
+describe('what volunteers agreed on', () => {
+  const shared = { answers: 2, decided_at: '2099-01-01T00:00:00Z' };
+  const page = (id: string) =>
+    pageOf(
+      id,
+      indexDataset(states.data, {
+        asOf: SAMPLE_AS_OF,
+        sample: true,
+        volunteers: [
+          { ...shared, job: 'claim-mo-1', problem: id, kind: 'claim', verdict: 'part' },
+          {
+            ...shared,
+            job: `year-${id}`,
+            problem: id,
+            kind: 'year',
+            year: 1994,
+            year_published: 1995,
+            source_url: 'https://www.example.org/paper',
+            is_quote_found: true,
+          },
+          {
+            ...shared,
+            job: `news-${id}`,
+            problem: id,
+            kind: 'news',
+            found: true,
+            date: '2026-11',
+            source_url: 'https://example.org/unread',
+            is_quote_found: false,
+          },
+        ],
+      }),
+    );
+
+  it('shows with its source, and changes no status', () => {
+    const { volunteers, dates, claimed, open } = page('P905');
+    expect(volunteers).toEqual([
+      {
+        at: shared.decided_at,
+        text: 'Volunteers’ AI agents compared a proof that Lean accepted with the question. It answers a part of the question.',
+        url: 'https://lefttosolve.com/problem/mo-1',
+        source: 'lefttosolve.com',
+      },
+      {
+        at: shared.decided_at,
+        text: 'Volunteers’ AI agents found when it was first answered: 1994.',
+        url: 'https://www.example.org/paper',
+        source: 'example.org',
+      },
+    ]);
+    expect(dates.lastChanged).toBe('2099-01-01T00:00:00.000Z');
+    expect({ claimed, open }).toEqual({
+      claimed: pageOf('P905').claimed,
+      open: pageOf('P905').open,
+    });
+  });
+
+  it('stays off pages about medicine', () => {
+    expect(page('P949').volunteers).toEqual([]);
+  });
+});
+
 describe('a page about medicine', () => {
   it('says that it is not medical advice, and shows no text by AI', () => {
     expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);

@@ -1,9 +1,9 @@
-import type { Job, JobsFile, Problem } from '@whatssettled/core';
+import type { Job, JobsFile, Problem, SamplesFile } from '@whatssettled/core';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { activeProblems } from '../lib/lists.ts';
 import { questionOf } from '../lib/problem-page.ts';
 import { seriesOf } from '../lib/series.ts';
-import { settledWithoutYear } from '../lib/settled-share.ts';
+import { settledWithoutYear, yearOfAnswer } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
 
@@ -16,7 +16,11 @@ const NEWS_SINCE = '2025-01-01';
 
 const CLAIMS_FROM = 'left-to-solve';
 /** What this source prints when Lean accepted a proof and nobody has compared the statement. */
-const UNCHECKED = 'Proof accepted · statement being verified';
+const UNCHECKED = ['Proof accepted · statement being verified'];
+/** What it prints where a proof was compared already, and may have shown something else. */
+const COMPARED = ['open', 'open, solved'];
+/** Lists whose year is that of the answer, and not of a list or a later edition. */
+const DATED_BY = ['solved-conjectures', 'solved-games', 'deciphered-scripts'];
 
 type Shared = Pick<Job, 'problem' | 'title' | 'question' | 'fields'>;
 
@@ -31,10 +35,10 @@ function describe(index: SiteIndex, problem: Problem): Shared {
   };
 }
 
-function claimJobs(index: SiteIndex, problem: Problem): Job[] {
+function claimJobs(index: SiteIndex, problem: Problem, words: readonly string[]): Job[] {
   const entries = leadStatements(index, problem.id)
     .flatMap(({ id }) => index.positionsByStatement.get(id) ?? [])
-    .filter((row) => row.source_id === CLAIMS_FROM && row.original_word === UNCHECKED)
+    .filter((row) => row.source_id === CLAIMS_FROM && words.includes(row.original_word ?? ''))
     .flatMap(({ source_url }) => decodeURIComponent(source_url.split('/p/')[1] ?? ''))
     // Names from Lean belong to copied entries, whose question is the statement itself.
     .filter((entry) => /^[a-z]+-[A-Za-z0-9.-]+$/.test(entry));
@@ -46,6 +50,16 @@ function claimJobs(index: SiteIndex, problem: Problem): Job[] {
   }));
 }
 
+const yearJob = (index: SiteIndex, problem: Problem): Job => ({
+  id: `year-${problem.id}`,
+  kind: 'year',
+  ...describe(index, problem),
+});
+
+/** No agent works on health, genes or the brain, as nothing of ours by AI shows there. */
+const allowedProblems = (index: SiteIndex) =>
+  activeProblems(index).filter(({ id }) => !index.medical.has(id));
+
 function isWatched(index: SiteIndex, problem: Problem): boolean {
   return (
     questionOf(index, problem.id) !== null &&
@@ -55,21 +69,13 @@ function isWatched(index: SiteIndex, problem: Problem): boolean {
 }
 
 export function jobsFile(index: SiteIndex): JobsFile {
-  // No agent works on health, genes or the brain, as nothing of ours by AI shows there.
-  const isAllowed = ({ id }: Problem) => !index.medical.has(id);
-  const problems = activeProblems(index).filter(isAllowed);
+  const problems = allowedProblems(index);
   const month = index.asOf.slice(0, 7);
   const jobs: Job[] = [
-    ...problems.flatMap((problem) => claimJobs(index, problem)),
+    ...problems.flatMap((problem) => claimJobs(index, problem, UNCHECKED)),
     ...settledWithoutYear(index)
-      .filter(isAllowed)
-      .map(
-        (problem): Job => ({
-          id: `year-${problem.id}`,
-          kind: 'year',
-          ...describe(index, problem),
-        }),
-      ),
+      .filter(({ id }) => !index.medical.has(id))
+      .map((problem) => yearJob(index, problem)),
     // A new job each month, because there can be news again.
     ...problems
       .filter((problem) => isWatched(index, problem))
@@ -89,5 +95,22 @@ export function jobsFile(index: SiteIndex): JobsFile {
     license: 'CC BY 4.0',
     fields: Object.fromEntries(fields.map((id) => [id, must(index.fields, id).name])),
     jobs,
+  };
+}
+
+/** Jobs that somebody else answered. apps/my mixes some of them in, to see how careful agents are. */
+export function samplesFile(index: SiteIndex): SamplesFile {
+  const problems = allowedProblems(index);
+  const isDated = ({ id }: Problem) =>
+    leadStatements(index, id).some((part) =>
+      index.positionsByStatement.get(part.id)?.some((row) => DATED_BY.includes(row.source_id)),
+    );
+  return {
+    license: 'CC BY 4.0',
+    years: problems.filter(isDated).flatMap((problem) => {
+      const year = questionOf(index, problem.id) === null ? null : yearOfAnswer(index, problem);
+      return year === null ? [] : [{ job: yearJob(index, problem), year }];
+    }),
+    proofs: problems.flatMap((problem) => claimJobs(index, problem, COMPARED)),
   };
 }

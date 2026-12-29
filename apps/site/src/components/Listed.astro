@@ -19,12 +19,13 @@ interface Props {
   /** The page states the question in full further down. */
   hasStatement: boolean;
   volunteers: readonly VolunteerResult[];
+  found: readonly NewsLine[];
 }
-const { listed, answer, news, id, hasStatement, volunteers } = Astro.props;
+const { listed, answer, news, id, hasStatement, volunteers, found } = Astro.props;
 const { says, abstract, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
-<Answer id={id} answer={answer} news={news} volunteers={volunteers} verdict={{ status: listed.status, text: listed.headline }} />
+<Answer id={id} answer={answer} news={news} volunteers={volunteers} found={found} verdict={{ status: listed.status, text: listed.headline }} />
 {/* The answer in our own words, for a settled question. */}
 <slot />
 {
