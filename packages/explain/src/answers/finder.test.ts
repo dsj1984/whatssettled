@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
-import type { Key } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { putInWords, sampleData } from '../testing.ts';
 import { AnswerFinder } from './finder.ts';
@@ -50,11 +49,11 @@ function setup(
   script: Record<string, ModelReply[]>,
   options: { count?: number; limit?: number; failures?: number } = {},
 ) {
-  const sent: { request: ModelRequest; key: Key }[] = [];
+  const sent: ModelRequest[] = [];
   const batches: ReadonlyMap<string, ModelReply>[] = [];
   const model: BatchModel = {
-    async submit(requests, key) {
-      sent.push(...requests.map((request) => ({ request, key })));
+    async submit(requests) {
+      sent.push(...requests);
       batches.push(
         new Map(
           requests.map(({ id }) => {
@@ -97,8 +96,8 @@ function setup(
 }
 
 describe('AnswerFinder', () => {
-  it('records an answer when both readers find it, on the extra key', async () => {
-    const { state, sent, asked, finish } = setup({
+  it('records an answer when both readers find it', async () => {
+    const { state, asked, finish } = setup({
       'P1-answers': [found('answered')],
       'P1-answers-check': [check('answered')],
     });
@@ -112,15 +111,14 @@ describe('AnswerFinder', () => {
       },
     ]);
     expect(state.items).toEqual([]);
-    expect(sent.map(({ key }) => key)).toEqual(['extra', 'extra']);
     expect(asked).toMatchObject([{ since: 2021, until: 2026 }]);
   });
 
   it('does not offer the paper that asks the question', async () => {
     const { sent, finish } = setup({ 'P1-answers': [nothing('not_answered')] });
     await finish();
-    expect(sent[0]?.request.user).toContain('[2] Paper W2');
-    expect(sent[0]?.request.user).not.toContain('Paper ASKS');
+    expect(sent[0]?.user).toContain('[2] Paper W2');
+    expect(sent[0]?.user).not.toContain('Paper ASKS');
   });
 
   it('keeps the weaker claim when the readers differ', async () => {

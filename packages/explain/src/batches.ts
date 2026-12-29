@@ -1,13 +1,13 @@
-import { type Limit, limitOf, type Notice, refusalOf } from './limits.ts';
+import { type Limit, limitOf, type Notice } from './limits.ts';
 import { type BatchModel, BatchRejected, type ModelReply, type ModelRequest } from './model.ts';
 import {
   addUsage,
   type Charge,
   type Key,
+  leftInMonth,
   leftInRound,
-  leftOnKey,
   NO_USAGE,
-  POOL,
+  PAYS,
   type Round,
   spentInMonth,
   WRITING_CAP_USD,
@@ -44,14 +44,10 @@ export interface BatchesOptions<R> {
  */
 export class Batches<R = ModelRequest> {
   readonly #options: BatchesOptions<R>;
-  /** Keys that the provider turned down, which must not stop the work on the other. */
-  readonly #refused = new Set<Key>();
   /** The limit in the way of the last request that had no room. */
   #inTheWay: Limit | null = null;
   /** What waits for each limit now. */
   readonly #held = new Map<string, Notice>();
-  /** What happened to the keys during this run. */
-  readonly #keyNotices = new Map<string, Notice>();
 
   constructor(options: BatchesOptions<R>) {
     this.#options = options;
@@ -114,19 +110,10 @@ export class Batches<R = ModelRequest> {
     }
   }
 
-  /** The first key that surely has this much left. */
-  #keyFor(usd: number): Key | null {
-    const { batches, otherCharges, writing } = this.#options;
-    const charges = [...batches, ...(otherCharges?.() ?? []), ...(writing?.() ?? [])];
-    const job = writing ? 'reading' : 'writing';
-    const held = POOL.filter((key) => this.#holds(key) && !this.#refused.has(key));
-    return held.find((key) => usd <= leftOnKey(key, charges, this.#now, job)) ?? null;
-  }
-
   /** Whether this much more is sure to stay under every limit. */
   hasRoomFor(usd: number, round?: Round): boolean {
     this.#inTheWay = null;
-    if (!POOL.some((key) => this.#holds(key))) {
+    if (!this.#holds(PAYS)) {
       this.#log('There is no key, so this waits.');
       return false;
     }
@@ -142,7 +129,9 @@ export class Batches<R = ModelRequest> {
       ? leftInRound(everything, round, this.#now)
       : capUsd - spentInMonth(everything, this.#now);
     if (usd > left) return limitOf(round ?? (writing ? 'reading' : 'writing'), this.#now, capUsd);
-    return this.#keyFor(usd) ? null : limitOf('keys', this.#now);
+    const job = writing ? 'reading' : 'writing';
+    const month = leftInMonth([...everything, ...(writing?.() ?? [])], this.#now, job);
+    return usd > month ? limitOf('month', this.#now) : null;
   }
 
   /** Notes how much work has to wait because the last request had no room. */
@@ -162,7 +151,7 @@ export class Batches<R = ModelRequest> {
    * promised, and room can come back, so nothing counts as held until all have ended.
    */
   get notices(): Notice[] {
-    return [...this.#keyNotices.values(), ...(this.running ? [] : this.#held.values())];
+    return this.running ? [] : [...this.#held.values()];
   }
 
   async send(
@@ -173,37 +162,25 @@ export class Batches<R = ModelRequest> {
   ): Promise<void> {
     if (requests.length === 0) return;
     const { batches, model, save } = this.#options;
-    const key = this.#keyFor(reservedUsd);
-    if (!key) return;
     const batch: BatchRecord = {
       id: null,
       submitted_at: this.#now.toISOString(),
       reserved_usd: reservedUsd,
       settled: null,
-      key,
+      key: PAYS,
       ...(round && { round }),
     };
     batches.push(batch);
     await save();
     let id: string;
     try {
-      id = await model.submit(requests, key);
+      id = await model.submit(requests);
     } catch (error) {
-      if (!(error instanceof BatchRejected)) throw error;
-      batches.splice(batches.indexOf(batch), 1);
-      await save();
-      this.#refused.add(key);
-      // With no other key to try, someone has to look at it.
-      if (!this.#keyFor(reservedUsd)) throw error;
-      this.#log(`One key was refused, so another pays. ${error.message}`);
-      const notice = refusalOf(key, this.#now);
-      this.#keyNotices.set(notice.title, notice);
-      return this.send(requests, reservedUsd, onSent, round);
-    }
-    const [first] = POOL;
-    if (first && key !== first && this.#holds(first) && !this.#refused.has(first)) {
-      const limit = limitOf(first, this.#now);
-      this.#keyNotices.set(limit.title, { ...limit, waiting: 0, usd: 0 });
+      if (error instanceof BatchRejected) {
+        batches.splice(batches.indexOf(batch), 1);
+        await save();
+      }
+      throw error;
     }
     batch.id = id;
     onSent(id);

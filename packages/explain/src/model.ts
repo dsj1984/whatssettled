@@ -10,6 +10,7 @@ import {
   MODEL,
   type ModelName,
   NO_USAGE,
+  PAYS,
   pricedAs,
   regionFactor,
   SEARCH_USD,
@@ -56,7 +57,7 @@ export interface ModelReply {
 }
 
 export interface BatchModel<R = ModelRequest> {
-  submit(requests: readonly R[], key: Key): Promise<string>;
+  submit(requests: readonly R[]): Promise<string>;
   /** Null while the batch is still running. Only the key that sent a batch can read it. */
   collect(batchId: string, key: Key): Promise<ReadonlyMap<string, ModelReply> | null>;
   /** Whether we hold this key. Left out, we hold all of them. */
@@ -168,9 +169,9 @@ function clients(given?: Anthropic): (key: Key) => Anthropic {
   };
 }
 
-/** Whether any key is set. */
+/** Whether the key that pays is set. */
 export function holdsKey(): boolean {
-  return Object.values(KEYS).some((name) => Boolean(process.env[name]));
+  return Boolean(process.env[KEYS[PAYS]]);
 }
 
 /** For another kind of request. `toRequest` sets the `custom_id` that its answer comes back under. */
@@ -182,9 +183,9 @@ export function createBatchModel<R>(
   return {
     has: (key) => given !== undefined || Boolean(process.env[KEYS[key]]),
 
-    async submit(requests, key) {
+    async submit(requests) {
       try {
-        const batch = await clientFor(key).messages.batches.create({
+        const batch = await clientFor(PAYS).messages.batches.create({
           requests: requests.map(toRequest),
         });
         return batch.id;

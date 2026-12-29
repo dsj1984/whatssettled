@@ -337,7 +337,7 @@ describe('the spending cap', () => {
     expect(state.items.map((item) => item.problem_id)).toEqual(['P2']);
   });
 
-  it('pays for the long list only from its own money, on the extra key', async () => {
+  it('pays for the long list only from its own money', async () => {
     const data = sampleData(2);
     const model = new FakeModel({});
     const options = {
@@ -362,6 +362,7 @@ describe('the spending cap', () => {
       submitted_at: '2026-12-24T00:00:00Z',
       reserved_usd: 346,
       settled: { input_tokens: 1, output_tokens: 1, at: '2026-12-24T00:00:00Z', usd: 346 },
+      key: 'extra',
       round: 'more-texts',
     });
     const other = setup({ data: sampleData(2), state: poor, model, options });

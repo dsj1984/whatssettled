@@ -34,26 +34,25 @@ Four more jobs run only when somebody starts them, in the data repository: "Good
 
 ## What they may cost
 
-Two keys pay, as one pool. `ANTHROPIC_API_KEY_DAN_ORG` pays first. When it reaches its
-limit or is refused, `ANTHROPIC_API_KEY` pays. When both are used up, work waits.
+One key, `ANTHROPIC_API_KEY`, pays for everything. When a limit is reached, work waits.
 
 | Limit | Amount | In the code |
 | --- | --- | --- |
-| Each key | $200 a calendar month | `KEY_CAP_USD` |
+| Everything together | $200 a calendar month | `MONTH_CAP_USD` |
 | Explain new problems, answers included | $20 a week, from Monday, 00:00 UTC | `RECENT_CAP_USD` |
 | Daily writing | $40 a calendar month | `WRITING_CAP_USD` |
 | Reading papers and judging new sources | $15 a calendar month | `READING_CAP_USD` |
 
 They are in [`money.ts`](../packages/explain/src/money.ts). All months are counted in UTC,
-and began again when the pool did, on 2026-12-27. The jobs together can cost about $142 in
-a month with four weeks and a bit, so the first key covers them. What the pool has beyond
-that is for larger jobs, and each of those needs the owner's yes.
+and began again on 2026-12-27. The scheduled jobs together can cost about $142 in a month
+with four weeks and a bit. What is left of the $200 is for larger jobs, and each of those
+needs the owner's yes.
 
 - **The books:** every request is recorded in `state/` of the data repository, with the key
   that paid. `pnpm explain money --data ../whatssettled-data` adds it all up.
 - **Before a request is sent**, the most it can cost is set aside. The real cost replaces
   that afterwards, so a limit is never passed.
-- **Jobs that write leave $15 of each key alone**, the whole reading limit, because a data
+- **Jobs that write leave $15 of the month alone**, the whole reading limit, because a data
   update can run beside them and neither sees what the other is spending.
 - **The code counts only this project.** A limit in the Anthropic console protects whatever
   else a key pays for.
@@ -63,8 +62,9 @@ that is for larger jobs, and each of those needs the owner's yes.
 The rest of the work waits, and nothing is lost. The job opens an issue in the data
 repository with the label `spending-limit`: one for each limit and period, with how much
 is waiting and what it would cost. The owner decides whether to raise the limit once or
-for good. A key that the provider refuses gets an issue of the same kind. Claude looks for
-these issues every day at 12:52 PM Eastern time and asks the owner about each new one.
+for good. Claude looks for these issues every day at 12:52 PM Eastern time and asks the
+owner about each new one. When the provider refuses the key, for example because its
+credits are used up, the job fails and GitHub emails the owner.
 
 - **For good:** change the number in `money.ts` and in the table above.
 - **Once:** add a sum to `ROUNDS_USD`, or raise the number and put it back later.

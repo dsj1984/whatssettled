@@ -38,7 +38,7 @@ const USAGE = `Usage:
   pnpm explain plan [--data dir] [--limit n] [--recent] [--posed what] [--best what]   what would be written next. Costs nothing
   pnpm explain pack <problem> [--data dir]         prints the first request. Costs nothing
   pnpm explain status [--data dir]                 what was spent, and what was given up on
-  pnpm explain money [--data dir]                  what every job and both keys have spent
+  pnpm explain money [--data dir]                  what every job has spent
   pnpm explain review <explanation> --by <actor>   a named person has read it
   pnpm explain rewrite <explanation>               asks for a better version in the next run
   pnpm explain withdraw <explanation>              takes it off its page
@@ -50,7 +50,7 @@ ${PARTS_USAGE}
 ${NEWS_USAGE}
 ${YEARS_USAGE}
 
---data defaults to ./data. "run" needs one of the two API keys and spends money, up to
+--data defaults to ./data. "run" needs an API key and spends money, up to
 $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
 --recent also starts on notable new problems and newly settled ones, for
 at most $${RECENT_CAP_USD} a week.
