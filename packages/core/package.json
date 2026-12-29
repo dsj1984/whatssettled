@@ -8,6 +8,7 @@
     ".": "./src/index.ts",
     "./hash": "./src/hash.ts",
     "./jobs": "./src/jobs.ts",
+    "./quotes": "./src/quotes.ts",
     "./record-store": "./src/record-store.ts",
     "./testing": "./src/testing.ts",
     "./text": "./src/text.ts"

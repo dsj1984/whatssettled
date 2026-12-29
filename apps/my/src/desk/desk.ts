@@ -1,0 +1,535 @@
+import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
+import type { Answer, AnswerKind, Company, NewsAnswer } from './answers.ts';
+import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
+import { migrate, type Row, type Store, type Value } from './store.ts';
+
+const HOUR = 3_600_000;
+const DAY = 24 * HOUR;
+const WEEK = 7 * DAY;
+/** Copying and pasting may wait for a person. An agent that is connected does not. */
+const HOLD = { paste: DAY, agent: 2 * HOUR };
+/** Against a flood. Nobody reaches it by hand. */
+const MOST_A_DAY = 200;
+export const PAGE_SIZE = 50;
+
+export type Provider = 'github' | 'google';
+export type JobState = 'open' | 'confirmed' | 'disputed' | 'closed' | 'gone';
+
+export interface User {
+  id: string;
+  paused: boolean;
+  /** What this person's agents may do. */
+  kinds: JobKind[];
+  /** Whole fields. Empty means all. */
+  fields: string[];
+  /** Jobs a week for agents that are connected. */
+  weekly_limit: number;
+  providers: Provider[];
+}
+
+export interface Task {
+  job: Job;
+  /** What to answer: the job itself, or whether another agent's find holds. */
+  asks: AnswerKind;
+  company: Company;
+  /** The find to look at. Its quote only if a program saw it on that page. */
+  find: { url: string; date: string; quote: string | null } | null;
+  /** The texts of a proof, kept only while somebody holds the job. */
+  text: string | null;
+  expires_at: number;
+}
+
+export interface JobView {
+  job: Job;
+  state: JobState;
+  answers: number;
+  result: Result | null;
+  decided_at: number | null;
+}
+
+export interface Work {
+  job_id: string;
+  kind: JobKind;
+  is_review: boolean;
+  title: string;
+  company: Company;
+  model: string | null;
+  outcome: Outcome;
+  sent_at: number;
+}
+
+export interface TakeAsk {
+  user: string;
+  company: Company;
+  /** Narrows what the person allows, never widens it. */
+  kinds: JobKind[];
+  count: number;
+  /** The connected agent that asks, or null when a person copies and pastes. */
+  agent: string | null;
+  now: number;
+}
+
+export type Taken = { ok: true; tasks: Task[] } | { ok: false; why: 'paused' | 'limit' };
+
+const one = <T>(value: Value | undefined) => JSON.parse(String(value)) as T;
+
+/** Everything that is remembered about people and their agents' work, behind one small door. */
+export class Desk {
+  readonly #store: Store;
+
+  constructor(store: Store) {
+    this.#store = store;
+    migrate(store);
+  }
+
+  #first(query: string, ...values: Value[]): Row | undefined {
+    return this.#store.all(query, ...values)[0];
+  }
+
+  #count(query: string, ...values: Value[]): number {
+    return Number(this.#first(query, ...values)?.n ?? 0);
+  }
+
+  // People
+
+  /**
+   * Finds or makes the person behind an account. Somebody who is signed in links the account
+   * instead, unless it already belongs to another person here.
+   */
+  signIn(ask: {
+    provider: Provider;
+    account: string;
+    current: string | null;
+    token_hash: string;
+    expires_at: number;
+    now: number;
+  }): { user: string; is_taken: boolean } {
+    return this.#store.transaction(() => {
+      const { provider, account, current, token_hash, expires_at, now } = ask;
+      const known = this.#first(
+        'SELECT user_id FROM identities WHERE provider = ? AND account = ?',
+        provider,
+        account,
+      )?.user_id as string | undefined;
+      if (current) {
+        if (known) return { user: current, is_taken: known !== current };
+        this.#link(provider, account, current);
+        return { user: current, is_taken: false };
+      }
+      const user = known ?? crypto.randomUUID();
+      if (!known) {
+        this.#store.all(
+          'INSERT INTO users (id, created_at, kinds, weekly_limit) VALUES (?, ?, ?, 20)',
+          user,
+          now,
+          JSON.stringify(JOB_KINDS),
+        );
+        this.#link(provider, account, user);
+      }
+      this.#store.all('INSERT INTO sessions VALUES (?, ?, ?)', token_hash, user, expires_at);
+      return { user, is_taken: false };
+    });
+  }
+
+  #link(provider: Provider, account: string, user: string) {
+    this.#store.all('INSERT INTO identities VALUES (?, ?, ?)', provider, account, user);
+  }
+
+  /** Whether this account has signed in before. */
+  knows(provider: Provider, account: string): boolean {
+    const query = 'SELECT count(*) AS n FROM identities WHERE provider = ? AND account = ?';
+    return this.#count(query, provider, account) > 0;
+  }
+
+  userBySession(tokenHash: string, now: number): User | null {
+    const row = this.#first(
+      'SELECT user_id FROM sessions WHERE token_hash = ? AND expires_at > ?',
+      tokenHash,
+      now,
+    );
+    return row ? this.user(row.user_id as string) : null;
+  }
+
+  user(id: string): User | null {
+    const row = this.#first('SELECT * FROM users WHERE id = ?', id);
+    if (!row) return null;
+    const providers = this.#store
+      .all('SELECT provider FROM identities WHERE user_id = ? ORDER BY provider', id)
+      .map(({ provider }) => provider as Provider);
+    return {
+      id,
+      paused: row.paused === 1,
+      kinds: one(row.kinds),
+      fields: one(row.fields),
+      weekly_limit: Number(row.weekly_limit),
+      providers,
+    };
+  }
+
+  signOut(tokenHash: string): void {
+    this.#store.all('DELETE FROM sessions WHERE token_hash = ?', tokenHash);
+  }
+
+  saveSettings(
+    user: string,
+    { kinds, fields, weekly_limit }: Pick<User, 'kinds' | 'fields' | 'weekly_limit'>,
+  ): void {
+    this.#store.all(
+      'UPDATE users SET kinds = ?, fields = ?, weekly_limit = ? WHERE id = ?',
+      JSON.stringify(kinds),
+      JSON.stringify(fields),
+      weekly_limit,
+      user,
+    );
+  }
+
+  /** A pause also gives back the jobs that are out. */
+  setPaused(user: string, paused: boolean): void {
+    this.#store.all('UPDATE users SET paused = ? WHERE id = ?', paused ? 1 : 0, user);
+    if (paused) this.giveBack(user);
+  }
+
+  /** Everything we hold about one person. */
+  exportUser(id: string) {
+    return {
+      settings: this.user(id),
+      accounts: this.#store.all('SELECT provider, account FROM identities WHERE user_id = ?', id),
+      answers: this.#store
+        .all('SELECT * FROM answers WHERE user_id = ? ORDER BY sent_at', id)
+        .map(({ user_id: _, answer, ...row }) => ({ ...row, answer: one<Answer>(answer) })),
+    };
+  }
+
+  /** The answers stay, because others were checked against them, under a name that leads nowhere. */
+  deleteUser(id: string): void {
+    this.#store.transaction(() => {
+      this.#store.all(
+        'UPDATE answers SET user_id = ?, agent_id = NULL WHERE user_id = ?',
+        crypto.randomUUID(),
+        id,
+      );
+      for (const table of ['identities', 'sessions', 'leases']) {
+        this.#store.all(`DELETE FROM ${table} WHERE user_id = ?`, id);
+      }
+      this.#store.all('DELETE FROM users WHERE id = ?', id);
+    });
+  }
+
+  // Jobs
+
+  /**
+   * Takes over the list that the site's build made. A list that lost half its jobs is more likely
+   * a fault than news, so it is refused.
+   */
+  sync(jobs: readonly Job[], now: number): { added: number; changed: number; gone: number } {
+    return this.#store.transaction(() => {
+      const known = new Map(
+        this.#store
+          .all("SELECT id, rank, payload FROM jobs WHERE state NOT IN ('closed', 'gone')")
+          .map((row) => [row.id as string, row]),
+      );
+      const kept = jobs.filter(({ id }) => known.has(id)).length;
+      if (known.size > 100 && kept < known.size / 2) {
+        throw new Error(`The new list keeps only ${kept} of ${known.size} jobs`);
+      }
+      const totals = { added: 0, changed: 0, gone: 0 };
+      const ranks = new Map<JobKind, number>();
+      for (const job of jobs) {
+        // Counted within its kind, so that the kinds take turns.
+        const rank = ranks.get(job.kind) ?? 0;
+        ranks.set(job.kind, rank + 1);
+        const payload = JSON.stringify(job);
+        const before = known.get(job.id);
+        known.delete(job.id);
+        if (before?.payload === payload && before.rank === rank) continue;
+        this.#store.all(
+          `INSERT INTO jobs (id, kind, title, fields, rank, payload) VALUES (?, ?, ?, ?, ?, ?)
+           ON CONFLICT (id) DO UPDATE SET title = excluded.title, fields = excluded.fields,
+             rank = excluded.rank, payload = excluded.payload,
+             state = CASE jobs.state WHEN 'gone' THEN 'open' ELSE jobs.state END`,
+          job.id,
+          job.kind,
+          job.title,
+          JSON.stringify(job.fields),
+          rank,
+          payload,
+        );
+        totals[before ? 'changed' : 'added'] += 1;
+      }
+      for (const id of known.keys()) {
+        this.#store.all('DELETE FROM jobs WHERE id = ? AND answers = 0', id);
+        this.#store.all("UPDATE jobs SET state = 'gone' WHERE id = ? AND state = 'open'", id);
+        this.#store.all('DELETE FROM leases WHERE job_id = ?', id);
+        totals.gone += 1;
+      }
+      this.#store.all('DELETE FROM sessions WHERE expires_at <= ?', now);
+      this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
+      return totals;
+    });
+  }
+
+  /** The names of the fields that jobs are in, by ID. */
+  setFields(fields: Record<string, string>): void {
+    this.#store.all(
+      "INSERT INTO facts VALUES ('fields', ?1) ON CONFLICT (name) DO UPDATE SET value = ?1",
+      JSON.stringify(fields),
+    );
+  }
+
+  fields(): Record<string, string> {
+    return one(this.#first("SELECT value FROM facts WHERE name = 'fields'")?.value ?? '{}');
+  }
+
+  /**
+   * Hands out jobs. Nobody picks a certain one, because then two accounts of one person could
+   * confirm each other. Jobs that wait for a second answer come first.
+   */
+  take({ user: id, company, kinds, count, agent, now }: TakeAsk): Taken {
+    const user = this.user(id);
+    if (!user || user.paused) return { ok: false, why: 'paused' };
+    this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
+    const held = this.held(id, agent, now);
+    if (held.length > 0) return { ok: true, tasks: held };
+
+    const sent = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND sent_at > ?';
+    if (this.#count(sent, id, now - DAY) >= MOST_A_DAY) return { ok: false, why: 'limit' };
+    if (agent) {
+      const week = this.#count(`${sent} AND agent_id IS NOT NULL`, id, now - WEEK);
+      const out = this.#count(
+        'SELECT count(*) AS n FROM leases WHERE user_id = ? AND agent_id IS NOT NULL',
+        id,
+      );
+      if (week + out >= user.weekly_limit) return { ok: false, why: 'limit' };
+    }
+
+    const allowed = kinds.filter((kind) => user.kinds.includes(kind));
+    const rows = this.#store.all(
+      `SELECT id, about FROM jobs WHERE state = 'open'
+         AND kind IN (SELECT value FROM json_each(?1))
+         AND (?2 = '[]' OR EXISTS (
+           SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
+         AND NOT EXISTS (SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3)
+         AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
+         AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
+           < CASE WHEN answers = 0 THEN 2 ELSE 1 END
+         -- A proof needs a second company, so one more answer from the only company is no help.
+         AND (kind != 'claim' OR answers = 0 OR EXISTS (
+           SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
+       ORDER BY answers > 0 DESC, rank, kind LIMIT ?5`,
+      JSON.stringify(allowed),
+      JSON.stringify(user.fields),
+      id,
+      company,
+      count,
+    );
+    for (const row of rows) {
+      this.#store.all(
+        'INSERT INTO leases (job_id, user_id, about, company, agent_id, expires_at) VALUES (?, ?, ?, ?, ?, ?)',
+        row.id as string,
+        id,
+        row.about as string | null,
+        company,
+        agent,
+        now + (agent ? HOLD.agent : HOLD.paste),
+      );
+    }
+    return { ok: true, tasks: this.held(id, agent, now) };
+  }
+
+  /** The jobs that a person, or one connected agent, has out now. */
+  held(user: string, agent: string | null, now: number): Task[] {
+    return this.#store
+      .all(
+        `SELECT leases.*, jobs.payload, find.answer AS find, find.quote AS find_quote
+         FROM leases JOIN jobs ON jobs.id = leases.job_id
+         LEFT JOIN answers AS find ON find.id = leases.about
+         WHERE leases.user_id = ? AND leases.agent_id IS ? AND leases.expires_at > ?
+         ORDER BY jobs.kind, jobs.rank`,
+        user,
+        agent,
+        now,
+      )
+      .map((row) => {
+        const job = one<Job>(row.payload);
+        const find = row.find ? one<NewsAnswer>(row.find) : null;
+        return {
+          job,
+          asks: row.about ? 'review' : job.kind,
+          company: row.company as Company,
+          find: find && {
+            url: find.source_url as string,
+            date: find.date as string,
+            quote: row.find_quote === 'found' ? (find.quote ?? null) : null,
+          },
+          text: row.text as string | null,
+          expires_at: Number(row.expires_at),
+        };
+      });
+  }
+
+  keepText(user: string, job: string, text: string): void {
+    this.#store.all('UPDATE leases SET text = ? WHERE user_id = ? AND job_id = ?', text, user, job);
+  }
+
+  /** Gives back one job, or all that a person has out. */
+  giveBack(user: string, job?: string): void {
+    if (job) this.#store.all('DELETE FROM leases WHERE user_id = ? AND job_id = ?', user, job);
+    else this.#store.all('DELETE FROM leases WHERE user_id = ?', user);
+  }
+
+  /** For a job that turned out to need no answer any more. */
+  close(job: string): void {
+    this.#store.all("UPDATE jobs SET state = 'closed' WHERE id = ? AND state = 'open'", job);
+    this.#store.all('DELETE FROM leases WHERE job_id = ?', job);
+  }
+
+  /** Keeps an answer to a job that this person has out, and decides the job again. */
+  answer(ask: {
+    user: string;
+    job: string;
+    model: string | null;
+    answer: Answer;
+    quote: QuoteState;
+    now: number;
+  }): Outcome | null {
+    return this.#store.transaction(() => {
+      const { user, job, model, answer, quote, now } = ask;
+      const lease = this.#first(
+        'SELECT * FROM leases WHERE user_id = ? AND job_id = ? AND expires_at > ?',
+        user,
+        job,
+        now,
+      );
+      if (!lease) return null;
+      const id = crypto.randomUUID();
+      this.giveBack(user, job);
+      this.#store.all(
+        "INSERT INTO answers VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'waiting', ?)",
+        id,
+        job,
+        user,
+        lease.company as string,
+        model,
+        lease.agent_id as string | null,
+        lease.about as string | null,
+        JSON.stringify(answer),
+        quote,
+        now,
+      );
+      this.#decide(job, now);
+      return this.#first('SELECT outcome FROM answers WHERE id = ?', id)?.outcome as Outcome;
+    });
+  }
+
+  #decide(job: string, now: number) {
+    const kind = this.#first('SELECT kind FROM jobs WHERE id = ?', job)?.kind as JobKind;
+    const given = this.#store
+      .all('SELECT * FROM answers WHERE job_id = ? ORDER BY sent_at, rowid', job)
+      .map(
+        (row): Given => ({
+          id: row.id as string,
+          user: row.user_id as string,
+          company: row.company as string,
+          about: row.about as string | null,
+          quote: row.quote as QuoteState,
+          answer: one(row.answer),
+        }),
+      );
+    const { state, result, about, outcomes } = decide(kind, given);
+    this.#store.all(
+      `UPDATE jobs SET state = ?, result = ?, about = ?, answers = ?,
+         decided_at = CASE WHEN ?1 = 'open' THEN NULL ELSE coalesce(decided_at, ?) END
+       WHERE id = ? AND state != 'closed'`,
+      state,
+      result && JSON.stringify(result),
+      about,
+      given.length,
+      now,
+      job,
+    );
+    for (const [id, outcome] of outcomes) {
+      this.#store.all('UPDATE answers SET outcome = ? WHERE id = ?', outcome, id);
+    }
+  }
+
+  // What the pages show
+
+  listJobs({ kind, state, page }: { kind: JobKind | null; state: JobState; page: number }) {
+    const where = 'state = ?1 AND (?2 IS NULL OR kind = ?2)';
+    const total = this.#count(`SELECT count(*) AS n FROM jobs WHERE ${where}`, state, kind);
+    const order = state === 'open' ? 'answers > 0 DESC, rank, kind' : 'decided_at DESC, id';
+    const jobs = this.#store
+      .all(
+        `SELECT * FROM jobs WHERE ${where} ORDER BY ${order} LIMIT ?3 OFFSET ?4`,
+        state,
+        kind,
+        PAGE_SIZE,
+        (page - 1) * PAGE_SIZE,
+      )
+      .map(viewOf);
+    return { total, jobs };
+  }
+
+  job(id: string): JobView | null {
+    const row = this.#first('SELECT * FROM jobs WHERE id = ?', id);
+    return row ? viewOf(row) : null;
+  }
+
+  /** For the results file: only facts, never an agent's own words. */
+  results(): JobView[] {
+    return this.#store
+      .all('SELECT * FROM jobs WHERE result IS NOT NULL ORDER BY decided_at DESC, id LIMIT 20000')
+      .map(viewOf);
+  }
+
+  tally(user: string): Record<Outcome, number> {
+    const tally = { waiting: 0, confirmed: 0, not_confirmed: 0, no_vote: 0, disputed: 0 };
+    for (const { outcome, n } of this.#store.all(
+      'SELECT outcome, count(*) AS n FROM answers WHERE user_id = ? GROUP BY outcome',
+      user,
+    )) {
+      tally[outcome as Outcome] = Number(n);
+    }
+    return tally;
+  }
+
+  history(user: string, page: number): Work[] {
+    return this.#store
+      .all(
+        `SELECT answers.*, jobs.kind,
+           coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS title
+         FROM answers JOIN jobs ON jobs.id = answers.job_id
+         WHERE user_id = ? ORDER BY sent_at DESC, answers.rowid DESC LIMIT ? OFFSET ?`,
+        user,
+        PAGE_SIZE,
+        (page - 1) * PAGE_SIZE,
+      )
+      .map((row) => ({
+        job_id: row.job_id as string,
+        kind: row.kind as JobKind,
+        is_review: row.about !== null,
+        title: row.title as string,
+        company: row.company as Company,
+        model: row.model as string | null,
+        outcome: row.outcome as Outcome,
+        sent_at: Number(row.sent_at),
+      }));
+  }
+}
+
+function viewOf(row: Row): JobView {
+  return {
+    job: one(row.payload),
+    state: row.state as JobState,
+    answers: Number(row.answers),
+    result: row.result ? one(row.result) : null,
+    decided_at: row.decided_at === null ? null : Number(row.decided_at),
+  };
+}
+
+type Remote<T> = {
+  // biome-ignore lint/suspicious/noExplicitAny: any method of the desk fits.
+  [K in keyof T]: T[K] extends (...args: infer A) => infer R ? (...args: A) => Promise<R> : any;
+};
+/** The desk as the pages see it, in another place and so only by promise. */
+export type RemoteDesk = Remote<Desk>;

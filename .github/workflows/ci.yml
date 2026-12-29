@@ -83,6 +83,8 @@ jobs:
         run: pnpm --filter @whatssettled/site exec playwright install --with-deps --only-shell chromium
       - name: Browser and accessibility tests
         run: pnpm run e2e
+      - name: The same for my.whatssettled.com
+        run: pnpm --filter @whatssettled/my e2e
 
   data:
     name: The real data

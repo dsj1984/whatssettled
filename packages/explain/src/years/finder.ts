@@ -1,6 +1,7 @@
 import type Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { type Dataset, medicalProblems } from '@whatssettled/core';
+import { stands } from '@whatssettled/core/quotes';
 import { Batches, MISSING } from '../batches.ts';
 import { ExtraReading } from '../extra-reading.ts';
 import type { BatchModel, ModelReply } from '../model.ts';
@@ -8,7 +9,7 @@ import { type Charge, type ModelName, worstCost } from '../money.ts';
 import { buildPack, type PackReader, type PackRoom } from '../pack.ts';
 import { isReadable, ReferenceUnavailable, wikipediaAddress } from '../references.ts';
 import { CurrentVersions } from '../versions.ts';
-import { evidenceOf, type ReadText, stands } from './evidence.ts';
+import { evidenceOf, type ReadText } from './evidence.ts';
 import {
   YEARS_PROMPT,
   YEARS_PROMPT_VERSION,

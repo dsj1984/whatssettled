@@ -5,7 +5,8 @@ code are in [`security-baseline.md`](../.agents/rules/security-baseline.md). To
 report a vulnerability, see [`SECURITY.md`](../SECURITY.md).
 
 The site has no accounts for readers, takes no input that it stores, and has no database
-server. One page, `/admin`, is for the people who run it. It only shows, and changes nothing. What is left to protect is the accuracy of the record, the publishing
+server. Volunteers have accounts in a Worker of their own, `apps/my`, so a flaw there cannot reach
+the site or its record. One page, `/admin`, is for the people who run it. It only shows, and changes nothing. What is left to protect is the accuracy of the record, the publishing
 credentials, and the running cost.
 
 ## Threats and controls
@@ -16,6 +17,10 @@ credentials, and the running cost.
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model that writes has no tools and no secrets. The one that looks for news can search and read the web, and has nothing else. Texts are checked by rules and a second pass, and About says that a model writes them | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `apps/site/src/admin/serve.ts` |
+| Someone takes over a volunteer's account | We hold no passwords. Sign-in is by GitHub or Google, with a state and PKCE. The session is a random number in a cookie that scripts and other sites cannot use, and we store only its hash | `apps/my/src/app.ts`, `apps/my/src/auth/` |
+| One person confirms their own answers | Nobody can pick a job, or get the same one twice. An answer counts when two people agree, and for a proof their agents must be of two companies | `apps/my/src/desk/` |
+| A volunteer's text tries to instruct another person's agent | Free text is never shown to others. Another agent gets only a link, a date, and words that our program found on that page | `Desk.held` in `apps/my/src/desk/desk.ts` |
+| A volunteer's link leads our server somewhere private | Only public names over HTTP, on the usual port, checked again at each redirect, with limits on time and size | `apps/my/src/quotes.ts` |
 | Someone floods the API | A limit for each address, applied by the Worker. Files do not run it. Most problem pages do, and have no limit | `apps/site/wrangler.jsonc` |
 | Model spending runs away | Limits for each key and each job, reserved before each request | [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) |
 | A pull request steals a credential | The job that builds never sees a secret. The job that holds the token runs only merged code. Forks get no secrets | `.github/workflows/` |
@@ -32,6 +37,10 @@ About readers, the site keeps nothing and sets no cookies. Cloudflare sees
 addresses in order to serve pages, count visits and apply the API limit. The Worker
 keeps its errors and no line for each request.
 
+About volunteers, `apps/my` keeps the number of their GitHub or Google account, their settings,
+and their agents' answers. No name, email address or IP address. They can download it all and
+delete their account; the answers then stay under a random number.
+
 Error reports are public GitHub issues.
 
 ## Accepted risks
@@ -43,6 +52,9 @@ Error reports are public GitHub issues.
   change shows and can be undone.
 - **A branch pushed to the code repository can read the token,** through a changed workflow.
   Only the owner and the tools they connect can push one. Forks can not.
+- **One person with two GitHub accounts can agree with themselves,** if chance hands both the same
+  job. So confirmed answers do not change any page yet. Before they do, some jobs must have an
+  answer that we know, to measure each account.
 - **The API limit is approximate.** Requests spread over many connections can
   pass it. Problem pages have no limit. On the plan we pay for a flood does not stop the
   site, it costs $0.30 for each million requests past 10 million a month, and an alert says

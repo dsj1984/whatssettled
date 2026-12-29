@@ -1,0 +1,99 @@
+import { z } from 'zod';
+import type { Provider } from '../desk/desk.ts';
+
+// Signing in with GitHub or Google. We ask for as little as each allows, read one number that
+// stands for the account, and throw the rest away, the access token included.
+
+export interface AuthSettings {
+  origin: string;
+  github?: { id: string; secret: string };
+  google?: { id: string; secret: string };
+  /** Stand-ins for tests. */
+  github_site: string;
+  github_api: string;
+}
+
+export const PROVIDER_NAMES: Record<Provider, string> = { github: 'GitHub', google: 'Google' };
+export const isProvider = (name: string): name is Provider => Object.hasOwn(PROVIDER_NAMES, name);
+
+const callback = ({ origin }: AuthSettings, provider: Provider) =>
+  `${origin}/auth/${provider}/callback`;
+
+export function signInAddress(
+  settings: AuthSettings,
+  provider: Provider,
+  state: string,
+  challenge: string,
+): string | null {
+  const client = settings[provider];
+  if (!client) return null;
+  const query = new URLSearchParams({
+    client_id: client.id,
+    redirect_uri: callback(settings, provider),
+    state,
+    code_challenge: challenge,
+    code_challenge_method: 'S256',
+  });
+  if (provider === 'github') return `${settings.github_site}/login/oauth/authorize?${query}`;
+  query.set('response_type', 'code');
+  query.set('scope', 'openid');
+  return `https://accounts.google.com/o/oauth2/v2/auth?${query}`;
+}
+
+const HEADERS = { Accept: 'application/json', 'User-Agent': 'WhatsSettled' };
+
+/** The number of the account that a code stands for. Throws when the provider refuses. */
+export async function accountOf(
+  fetcher: typeof fetch,
+  settings: AuthSettings,
+  provider: Provider,
+  code: string,
+  verifier: string,
+): Promise<string> {
+  const client = settings[provider];
+  if (!client) throw new Error(`${provider} is not set up`);
+  const ask = async (address: string, init: RequestInit) => {
+    const response = await fetcher(address, { ...init, signal: AbortSignal.timeout(10_000) });
+    if (!response.ok) throw new Error(`${provider} answered ${response.status}`);
+    return response.json();
+  };
+  const body = new URLSearchParams({
+    client_id: client.id,
+    client_secret: client.secret,
+    code,
+    code_verifier: verifier,
+    redirect_uri: callback(settings, provider),
+    grant_type: 'authorization_code',
+  });
+  if (provider === 'github') {
+    const token = z.object({ access_token: z.string().min(1) }).parse(
+      await ask(`${settings.github_site}/login/oauth/access_token`, {
+        method: 'POST',
+        body,
+        headers: HEADERS,
+      }),
+    );
+    const { id } = z.object({ id: z.int().positive() }).parse(
+      await ask(`${settings.github_api}/user`, {
+        headers: { ...HEADERS, Authorization: `Bearer ${token.access_token}` },
+      }),
+    );
+    return String(id);
+  }
+  const { id_token } = z
+    .object({ id_token: z.string() })
+    .parse(
+      await ask('https://oauth2.googleapis.com/token', { method: 'POST', body, headers: HEADERS }),
+    );
+  // It came straight from Google over TLS, so its signature adds nothing (OpenID Connect 3.1.3.7).
+  const part = id_token.split('.')[1] ?? '';
+  const claims: unknown = JSON.parse(atob(part.replace(/-/g, '+').replace(/_/g, '/')));
+  const { sub } = z
+    .object({
+      sub: z.string().min(1).max(255),
+      aud: z.literal(client.id),
+      iss: z.enum(['https://accounts.google.com', 'accounts.google.com']),
+    })
+    .parse(claims);
+  return sub;
+}

@@ -1,0 +1,4 @@
+# For files. The Worker sets its own.
+/*
+  Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff

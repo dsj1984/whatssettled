@@ -20,6 +20,9 @@ sometimes skips one. Minutes are odd on purpose, because full hours are busy.
 | **Explain new problems** ([`explain-new.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain-new.yml)): explains notable new problems and newly settled ones, then says what the answers are | Mondays, 12:47 | Mondays, 7:47 AM | Data | Yes, if there is work |
 | **Update dependencies**, by Renovate ([`renovate.json`](../renovate.json)) | Mondays, Eastern time | Mondays, any hour | Code | No |
 
+`apps/my` also reads the list of jobs from the site at 17 minutes past every hour, by its own
+schedule at Cloudflare. It costs nothing.
+
 How they fit together:
 
 - Everything weekly is on Monday. "Explain new problems" comes after the data update of

@@ -1,0 +1,60 @@
+export type Value = string | number | null;
+export type Row = Record<string, Value>;
+
+/** The little of SQLite that the desk needs, so that its tests run without Cloudflare. */
+export interface Store {
+  all(query: string, ...values: Value[]): Row[];
+  /** Undoes everything inside when it throws. */
+  transaction<T>(run: () => T): T;
+}
+
+/** Each step runs once, in order. Never change one that is live: add another. */
+const STEPS: readonly (readonly string[])[] = [
+  [
+    'CREATE TABLE facts (name TEXT PRIMARY KEY, value TEXT NOT NULL) STRICT',
+    `CREATE TABLE users (
+      id TEXT PRIMARY KEY, created_at INTEGER NOT NULL, paused INTEGER NOT NULL DEFAULT 0,
+      kinds TEXT NOT NULL, fields TEXT NOT NULL DEFAULT '[]', weekly_limit INTEGER NOT NULL
+    ) STRICT`,
+    // The number that GitHub or Google gives an account. No name and no email address.
+    `CREATE TABLE identities (
+      provider TEXT NOT NULL, account TEXT NOT NULL, user_id TEXT NOT NULL,
+      PRIMARY KEY (provider, account)
+    ) STRICT`,
+    'CREATE INDEX identities_user ON identities (user_id)',
+    `CREATE TABLE sessions (
+      token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires_at INTEGER NOT NULL
+    ) STRICT`,
+    `CREATE TABLE jobs (
+      id TEXT PRIMARY KEY, kind TEXT NOT NULL, title TEXT NOT NULL, fields TEXT NOT NULL,
+      rank INTEGER NOT NULL, payload TEXT NOT NULL, state TEXT NOT NULL DEFAULT 'open',
+      about TEXT, result TEXT, answers INTEGER NOT NULL DEFAULT 0, decided_at INTEGER
+    ) STRICT`,
+    'CREATE INDEX jobs_open ON jobs (state, kind, rank)',
+    `CREATE TABLE leases (
+      job_id TEXT NOT NULL, user_id TEXT NOT NULL, about TEXT, company TEXT NOT NULL,
+      agent_id TEXT, text TEXT, expires_at INTEGER NOT NULL,
+      PRIMARY KEY (job_id, user_id)
+    ) STRICT`,
+    'CREATE INDEX leases_user ON leases (user_id)',
+    `CREATE TABLE answers (
+      id TEXT PRIMARY KEY, job_id TEXT NOT NULL, user_id TEXT NOT NULL, company TEXT NOT NULL,
+      model TEXT, agent_id TEXT, about TEXT, answer TEXT NOT NULL, quote TEXT NOT NULL,
+      outcome TEXT NOT NULL, sent_at INTEGER NOT NULL
+    ) STRICT`,
+    'CREATE INDEX answers_job ON answers (job_id)',
+    'CREATE INDEX answers_user ON answers (user_id, sent_at)',
+  ],
+];
+
+export function migrate(store: Store): void {
+  store.all('CREATE TABLE IF NOT EXISTS steps (step INTEGER PRIMARY KEY) STRICT');
+  const done = Number(store.all('SELECT count(*) AS n FROM steps')[0]?.n);
+  for (const [index, step] of STEPS.entries()) {
+    if (index < done) continue;
+    store.transaction(() => {
+      for (const query of step) store.all(query);
+      store.all('INSERT INTO steps (step) VALUES (?)', index);
+    });
+  }
+}

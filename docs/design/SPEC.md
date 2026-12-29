@@ -69,7 +69,8 @@ The MVP is limited to those three. Anything that repeats a claim tracker is cut.
 | Adapter kit: manifests, contract tests, shadow runs, drift detection | **In** | The product depends on adding sources cheaply. See 4.2 |
 | Agent-drafted repairs and source discovery | **Deferred** to platform step A | Needs real failures to learn from |
 | Fields other than mathematics | **Out** at launch, planned next | 4.11 has the order and the entry gate |
-| Accounts, submissions, peer review, reputation, comments, notifications, payments | **Out** | As the brief says. Section 4.7 keeps the door open |
+| Accounts for volunteers whose AI agents do small jobs | **In**, since 2026-12-29 | Apart from the site, which readers still use without an account. See [ADR 0018](decisions/0018-volunteer-accounts.md) |
+| Other submissions, peer review, reputation, comments, notifications, payments | **Out** | As the brief says. Section 4.7 keeps the door open |
 
 **Which problems get a page.** A problem is created when it has a research-level declaration in Formal Conjectures, an Erdős number, or a curated entry. That gives about 2,500 pages at launch (2,383 Formal Conjectures files with a research statement, plus 112 Erdős problems with no file). The design allows for 5,000.
 
@@ -1905,7 +1906,8 @@ The starting point is the owner's existing production stack: TypeScript, Astro o
 | Search | Our own index files, read by the browser | **Different**, see [ADR 0014](decisions/0014-catalog-files.md) |
 | Ingestion | GitHub Actions | **Different**, see [ADR 0008](decisions/0008-ingestion-runtime.md) |
 | Hosting | Cloudflare Workers with static assets, and R2 | Yes. **Workers, not Pages** |
-| Accounts, email, error tracking | None | Left out. Nothing to log in to |
+| Accounts | GitHub or Google sign-in, in a Durable Object with SQLite, only in `apps/my` | **Different**, see [ADR 0018](decisions/0018-volunteer-accounts.md) |
+| Email, error tracking | None | Left out |
 | Lint, tests | Biome, Vitest, Playwright, axe-core | Yes |
 | Packages | pnpm workspaces, Node 26 | Yes |
 
@@ -1915,6 +1917,7 @@ Code repository `whatssettled` (AGPL-3.0):
 
 ```text
 apps/site/            Astro pages, Worker entry, API routes
+apps/my/              the Worker for volunteers, at my.whatssettled.com
 apps/redirects/       the Worker that sends the other domains to whatssettled.com
 packages/core/        dimensions.ts, vocab/, headline.ts, discrepancy.ts, ids.ts, Zod types, record store
 packages/adapter-kit/ fetchers by kind, manifest schema, contract tests, drift, adapter:new
