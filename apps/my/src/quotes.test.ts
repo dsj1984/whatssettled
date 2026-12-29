@@ -31,6 +31,15 @@ describe('textOf', () => {
   });
 });
 
+it.each(['<script>', '<!--', '<a ', '<', '&#', '</svg'])(
+  'is not held up by a page full of %s',
+  (piece) => {
+    const start = performance.now();
+    textOf(piece.repeat(3_000_000 / piece.length));
+    expect(performance.now() - start).toBeLessThan(2000);
+  },
+);
+
 describe('checkQuote', () => {
   const at = 'https://a.example/x';
   it.each([

@@ -37,11 +37,41 @@ const NAMED: Record<string, string> = {
   hellip: '…',
 };
 
+/** Parts that nobody sees. */
+const UNSEEN = new Set(['script', 'style', 'noscript', 'svg', 'template']);
+/** Tags inside a word or sentence, which leave no gap. */
+const INLINE = new Set('a b i em strong span sup sub cite abbr mark small u wbr'.split(' '));
+
+/**
+ * The words of a page, only to compare a quote with. Never shown to anybody. Goes over the page
+ * once: a pattern that looks for an end that never comes could be kept busy for minutes.
+ */
 export function textOf(html: string): string {
-  return html
-    .replace(/<!--[\s\S]*?-->|<(script|style|noscript|svg)\b[\s\S]*?<\/\1\s*>/gi, ' ')
-    .replace(/<\/?(?:a|b|i|em|strong|span|sup|sub|cite|abbr|mark|small|u|wbr)\b[^>]*>/gi, '')
-    .replace(/<[^>]*>/g, ' ')
+  const lower = html.toLowerCase();
+  const parts: string[] = [];
+  let at = 0;
+  while (at < html.length) {
+    const open = html.indexOf('<', at);
+    if (open < 0) break;
+    parts.push(html.slice(at, open));
+    const isComment = html.startsWith('<!--', open);
+    const end = html.indexOf(isComment ? '-->' : '>', open);
+    // What never ends hides the rest, as in a browser.
+    if (end < 0) {
+      at = html.length;
+      break;
+    }
+    at = end + (isComment ? 3 : 1);
+    const name = /^<\/?([a-z][a-z0-9]*)/.exec(lower.slice(open, open + 20))?.[1] ?? '';
+    if (UNSEEN.has(name) && lower[open + 1] !== '/' && html[end - 1] !== '/') {
+      const close = lower.indexOf(`</${name}`, at);
+      at = close < 0 ? html.length : close;
+    }
+    if (!INLINE.has(name)) parts.push(' ');
+  }
+  parts.push(html.slice(at));
+  return parts
+    .join('')
     .replace(/&(?:#(\d+)|#x([\da-f]+)|([a-z]+));/gi, (whole, decimal, hex, name) => {
       if (name) return NAMED[String(name).toLowerCase()] ?? whole;
       const code = decimal ? Number(decimal) : Number.parseInt(hex, 16);
