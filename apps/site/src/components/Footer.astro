@@ -1,0 +1,40 @@
+---
+import { footerGroups, LICENSE_URL, PORTAL_URL, SITE_ORIGIN } from '@whatssettled/core';
+import { formatDate } from '../lib/text.ts';
+import Logo from './Logo.astro';
+
+interface Props {
+  path: string;
+  /** When the sources were last read. */
+  asOf: string;
+}
+const { path, asOf } = Astro.props;
+const groups = footerGroups({ site: '', portal: PORTAL_URL, page: SITE_ORIGIN + path });
+// The comments stop Cloudflare from replacing the address with a script that
+// decodes it, which would hide it from readers without JavaScript.
+---
+<!-- `shellOf` in apps/my/src/pages/shell.ts has the same markup. -->
+<footer class="foot-band">
+  <div class="wrap">
+    <div class="home">
+      <a class="brand" href="/"><Logo id="foot" />What’s Settled</a>
+      <p>What do we really know?</p>
+    </div>
+    {
+      groups.map(({ title, links }) => (
+        <nav aria-label={title}>
+          <h2>{title}</h2>
+          <!--email_off-->
+          <ul>
+            {links.map(({ text, href }) => <li><a href={href}>{text}</a></li>)}
+          </ul>
+          <!--/email_off-->
+        </nav>
+      ))
+    }
+    <p class="terms">
+      <span>Data <a href={LICENSE_URL}>CC BY 4.0</a></span>
+      <span>Sources last read <time datetime={asOf}>{formatDate(asOf)}</time></span>
+    </p>
+  </div>
+</footer>

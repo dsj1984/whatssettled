@@ -1,3 +1,4 @@
+import { footerGroups, LICENSE_URL, PORTAL_URL } from '@whatssettled/core/frame';
 import { html, raw } from 'hono/html';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import type { Provider, User } from '../desk/desk.ts';
@@ -12,10 +13,7 @@ const LINKS = [
   ['/jobs', 'Jobs'],
   ['/settings', 'Settings'],
 ] as const;
-const STRANGERS = [
-  ['/jobs', 'Jobs'],
-  ['/', 'Sign in'],
-] as const;
+const STRANGERS = [['/jobs', 'Jobs']] as const;
 
 export interface Frame {
   title: string;
@@ -23,6 +21,33 @@ export interface Frame {
   user: User | null;
   /** Whether everybody may see this, and so search engines too. */
   open: boolean;
+}
+
+const LOGO = raw('<img src="/favicon.svg" alt="" width="32" height="32">');
+const OUTSIDE = raw(' target="_blank" aria-describedby="new-tab"');
+
+/** `Footer.astro` of the site has the same markup, and `/frame.css` the look of both. */
+function footer(path: string): Html {
+  const groups = footerGroups({ site: SITE, portal: '', page: PORTAL_URL + path });
+  return html`<footer class="foot-band"><div class="wrap">
+<div class="home"><a class="brand" href="${SITE}">${LOGO}What’s Settled</a><p>What do we really know?</p></div>
+${groups.map(
+  ({ title, links }) =>
+    html`<nav aria-label="${title}"><h2>${title}</h2><!--email_off--><ul>${links.map(
+      ({ text, href }) =>
+        html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
+    )}</ul><!--/email_off--></nav>`,
+)}
+<p class="terms"><span>Data <a href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></span></p>
+</div></footer>
+<p id="new-tab" hidden>Opens in a new tab</p>`;
+}
+
+function wayInOrOut(user: User | null, open: boolean): Html | string {
+  if (user) {
+    return html`<form method="post" action="/auth/out"><button class="end">Sign out</button></form>`;
+  }
+  return open ? html`<a class="end" href="/">Sign in</a>` : '';
 }
 
 export function shell({ title, path, user, open }: Frame, body: Html | Html[]): Html {
@@ -38,27 +63,25 @@ ${open ? '' : raw('<meta name="robots" content="noindex">')}
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/my.css">
+<link rel="stylesheet" href="/frame.css">
 <script src="/my.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top">
-<a class="brand" href="${SITE}"><img src="/favicon.svg" alt="" width="28" height="28">What’s Settled</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="${SITE}">${LOGO}What’s Settled</a>
 ${
   links.length > 0
-    ? html`<nav aria-label="Main">${links.map(
+    ? html`<nav aria-label="Main"><ul>${links.map(
         ([to, name]) =>
-          html`<a href="${to}"${path === to ? raw(' aria-current="page"') : ''}>${name}</a>`,
-      )}</nav>`
+          html`<li><a href="${to}"${path === to ? raw(' aria-current="page"') : ''}>${name}</a></li>`,
+      )}</ul></nav>`
     : ''
 }
-</header>
+${wayInOrOut(user, open)}
+</div></header>
 <main class="wrap" id="main">${body}</main>
-<footer class="wrap"><a href="/privacy">Privacy</a>${
-    user
-      ? html`<form method="post" action="/auth/out"><button class="link">Sign out</button></form>`
-      : ''
-  }</footer>
+${footer(path)}
 </body>
 </html>`;
 }

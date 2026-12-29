@@ -1,10 +1,6 @@
-export const REPOSITORY = 'https://github.com/dsj1984/whatssettled';
+import { emailAbout, reportAbout, SITE_ORIGIN } from '@whatssettled/core';
 
-/** For readers without a GitHub account. */
-export const CONTACT_EMAIL = 'dan@whatssettled.com';
-
-/** Where volunteers sign in, `apps/my`. */
-export const PORTAL_URL = 'https://my.whatssettled.com';
+export { CONTACT_EMAIL, PORTAL_URL, REPOSITORY } from '@whatssettled/core';
 
 /** The Stripe payment link, where a reader picks an amount. */
 export const DONATE_URL = 'https://donate.stripe.com/fZudR90oI63d1ggeu8cbC00';
@@ -15,16 +11,5 @@ export const DONATE_URL = 'https://donate.stripe.com/fZudR90oI63d1ggeu8cbC00';
  */
 export const ANALYTICS_TOKEN = '6fd2218de1804a889a2cc955eeca4de6';
 
-/** Opens an email that names the page, for the same thing without an account. */
-export function reportEmail(path: string): string {
-  const subject = `Error on https://whatssettled.com${path}`;
-  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
-}
-
-/** Opens the error form with the page filled in. */
-export function reportUrl(path: string): string {
-  const url = new URL(`${REPOSITORY}/issues/new`);
-  url.searchParams.set('template', 'error-report.yml');
-  url.searchParams.set('page', `https://whatssettled.com${path}`);
-  return url.href;
-}
+export const reportEmail = (path: string) => emailAbout(SITE_ORIGIN + path);
+export const reportUrl = (path: string) => reportAbout(SITE_ORIGIN + path);

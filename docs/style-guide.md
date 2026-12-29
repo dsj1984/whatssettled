@@ -13,6 +13,10 @@ A well-kept public record: calm, exact, readable. Nothing moves.
 - Titles in lists, filters and menus are in ink. The link color is for links inside
   text, which are also underlined.
 - Group with space first, then a card or a panel. No heavy borders.
+- The main site and the portal have the same header and footer. `apps/my/public/frame.css`
+  has their look and `packages/core/src/frame.ts` the footer's links, for both. The header
+  is plain text on the page, with one outlined button at the end: "My portal" on the site, and
+  "Sign in" or "Sign out" in the portal.
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
   page a tall desktop window also shares its spare height between the parts (`--air`).
 - A page shows where it belongs. A field or a problem has the color and the drawing of
@@ -106,16 +110,16 @@ is for reading. A long list shows its first few lines and folds the rest.
 ## Glass
 
 The page fades out under the header as it scrolls (`.top::before`), so that no letters show
-between its parts. At the top of a page nothing is covered.
+through its text. At the top of a page nothing is covered.
 
-Glass is for what floats over the page: the three parts of the header, menus, search
-suggestions, and the answer card. Nothing else is glass, so that it keeps its meaning.
+Glass is for what floats over the page: menus, search suggestions, the large search box and
+the answer card. Nothing else is glass, so that it keeps its meaning.
 
 - It is blur, a tint and a bright rim, all in `global.css` under "Glass". It has no script,
   and it does not move.
 - The tint alone keeps text readable over whatever scrolls below. Do not make it thinner.
 - An element with `backdrop-filter` becomes what everything inside it is placed by, and
-  glass inside glass does not blur. So a bar that holds a menu has its glass on a layer.
+  glass inside glass does not blur. So a bar that holds a menu has its blur on a layer.
 - It turns solid when a reader asks for less transparency, and into plain borders in
   forced colors.
 - Bending what is behind, as real glass does, was tried and left out. It works in one family

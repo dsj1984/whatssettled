@@ -154,7 +154,7 @@ test('the header stays in view and covers neither a linked section nor its own m
   page,
 }) => {
   await page.goto(`${PAGES.problem}#explained`);
-  const header = await page.locator('.brand').boundingBox();
+  const header = await page.locator('.top .brand').boundingBox();
   const title = await page.locator('#explained h2').first().boundingBox();
   expect(header?.y).toBeGreaterThanOrEqual(0);
   expect(title?.y).toBeGreaterThanOrEqual((header?.y ?? 0) + (header?.height ?? 0));
@@ -172,16 +172,19 @@ test('the parts of the header never touch', async ({ page }) => {
     await page.setViewportSize({ width, height: 800 });
     const box = async (part: string) =>
       (await page.locator(part).boundingBox()) ?? { x: 0, width: 0 };
-    const brand = await box('.brand');
-    const menu = await box('.top .pane');
+    const brand = await box('.top .brand');
+    const menu = await box('.top nav');
     const search = await box('.top form');
     expect(brand.x + brand.width, `${width} px`).toBeLessThan(menu.x);
     expect(menu.x + menu.width, `${width} px`).toBeLessThan(search.x);
+    // On a phone the button is in the menu.
+    const portal = await box('.top .end');
+    if (portal.width) expect(search.x + search.width, `${width} px`).toBeLessThan(portal.x);
   }
 });
 
 test('the footer rests at the bottom of a window taller than the page', async ({ page }) => {
-  await page.setViewportSize({ width: 1711, height: 1600 });
+  await page.setViewportSize({ width: 1711, height: 2000 });
   for (const path of ['/', '/not-a-page']) {
     await page.goto(path);
     const [below, scroll] = await page.evaluate(() => [
