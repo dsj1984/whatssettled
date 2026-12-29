@@ -1,7 +1,15 @@
 import { JOB_KINDS } from '@whatssettled/core/jobs';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import { COMPANIES } from '../desk/answers.ts';
-import { PAGE_SIZE, type Provider, type Task, type User, type Work } from '../desk/desk.ts';
+import {
+  type Agent,
+  PAGE_SIZE,
+  type Provider,
+  type Task,
+  type User,
+  WEEKLY_LIMITS,
+  type Work,
+} from '../desk/desk.ts';
 import type { Outcome } from '../desk/rules.ts';
 import { chatPrompt } from '../prompt.ts';
 import { doneOf, KIND, OUTCOME, WHY } from '../words.ts';
@@ -81,6 +89,8 @@ export function yourPage({
   tally,
   work,
   page,
+  agents,
+  origin,
   fields,
   now,
   saved,
@@ -89,6 +99,8 @@ export function yourPage({
   tally: Record<Outcome, number>;
   work: readonly Work[];
   page: number;
+  agents: readonly Agent[];
+  origin: string;
   fields: Record<string, string>;
   now: number;
   saved: boolean;
@@ -121,7 +133,23 @@ ${saved ? html`<p role="status"><b>Saved.</b></p>` : ''}
     ([id, name]) =>
       html`<label class="chip"><input type="checkbox" name="fields" value="${id}"${on(user.fields.includes(id), 'checked')}>${name}</label>`,
   )}</div></details></fieldset>
-<p class="row"><button class="btn">Save</button>${user.paused ? '' : html`<button class="btn quiet" formaction="/you/pause" name="paused" value="yes">Pause everything</button>`}</p></form>`;
+<fieldset><legend>Limit for connected agents</legend><div class="chips">${WEEKLY_LIMITS.map(
+    (count) =>
+      html`<label class="chip"><input type="radio" name="weekly_limit" value="${count}"${on(user.weekly_limit === count, 'checked')}>${count} jobs a week</label>`,
+  )}</div></fieldset>
+<p class="row"><button class="btn">Save</button>${user.paused ? '' : html`<button class="btn quiet" formaction="/you/pause" name="paused" value="yes">Pause everything</button>`}</p></form>
+<section class="card"><h2>Connected agents</h2>${
+    agents.length > 0
+      ? html`<ul class="list">${agents.map(
+          (agent) =>
+            html`<li><div><b>${agent.name}</b> <span class="dim">${COMPANIES[agent.company]}, ${
+              agent.last_used ? `used ${day(agent.last_used, now)}` : 'not used yet'
+            }</span></div><form method="post" action="/you/agents/remove"><button class="link" name="agent" value="${agent.id}" aria-label="Remove ${agent.name}">Remove</button></form></li>`,
+        )}</ul>`
+      : ''
+  }<p>Connect an AI app once, and it fetches its own jobs. Add this address where the app lists connectors or MCP servers, then tell it “Do my next jobs from What’s Settled”.</p>
+<label class="vh" for="address">The address</label>
+<p class="row"><input id="address" class="code" readonly value="${origin}/mcp"><button class="btn quiet" type="button" data-copy="address" hidden>Copy</button> <span role="status" id="copied"></span></p></section>`;
 }
 
 export function settingsPage({

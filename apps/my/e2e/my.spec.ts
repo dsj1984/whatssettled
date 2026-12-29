@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
@@ -20,7 +21,9 @@ test('a stranger sees that it is not open', async ({ page }) => {
   await sound(page);
 });
 
-test('from signing in to a history, and out again', async ({ page, request }, { project }) => {
+test('from signing in to a history, and out again', async ({ page, request, baseURL }, {
+  project,
+}) => {
   const errors: string[] = [];
   page.on('console', (line) => line.type() === 'error' && errors.push(line.text()));
   // What the schedule does each hour.
@@ -65,6 +68,63 @@ test('from signing in to a history, and out again', async ({ page, request }, { 
   await page.getByText('Mathematics').click();
   await page.getByRole('button', { name: 'Save' }).click();
   await expect(page.getByText('Saved.')).toBeVisible();
+
+  // An AI app that connects by itself, as Claude or ChatGPT would.
+  const mcp = `${baseURL}/mcp`;
+  const call = (token: string, method: string, params: object = {}) =>
+    request.post('/mcp', {
+      headers: { Authorization: `Bearer ${token}` },
+      data: { jsonrpc: '2.0', id: 1, method, params },
+    });
+  expect((await call('none', 'tools/list')).status()).toBe(401);
+  const back = `${baseURL}/privacy`;
+  const registered = await request.post('/oauth/register', {
+    data: { client_name: 'Test app', redirect_uris: [back], token_endpoint_auth_method: 'none' },
+  });
+  const { client_id } = await registered.json();
+  const verifier = 'v'.repeat(64);
+  const query = new URLSearchParams({
+    client_id,
+    redirect_uri: back,
+    response_type: 'code',
+    scope: 'jobs',
+    state: 'state',
+    resource: mcp,
+    code_challenge: createHash('sha256').update(verifier).digest('base64url'),
+    code_challenge_method: 'S256',
+  });
+  await page.goto(`/authorize?${query}`);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connect Test app?');
+  await sound(page);
+  await page.getByText('Meta (Muse)').click();
+  await page.getByRole('button', { name: 'Connect' }).click();
+  await page.waitForURL(/privacy\?.*code=/);
+  const code = new URL(page.url()).searchParams.get('code') as string;
+  const answer = await request.post('/oauth/token', {
+    form: {
+      grant_type: 'authorization_code',
+      code,
+      client_id,
+      redirect_uri: back,
+      code_verifier: verifier,
+      resource: mcp,
+    },
+  });
+  const { access_token } = await answer.json();
+  const text = async (name: string, args: object = {}) =>
+    (await (await call(access_token, 'tools/call', { name, arguments: args })).json()).result
+      .content[0].text;
+  expect(await text('next_jobs')).toContain('news-P3-2026-12');
+  const job = { job: 'news-P3-2026-12', found: false, reason: 'Nothing new.' };
+  expect(await text('send_answers', { answers: [job] })).toContain('NOT KEPT');
+  const looked_at = ['https://a.example/1', 'https://a.example/2'];
+  expect(await text('send_answers', { answers: [{ ...job, looked_at }] })).toContain('kept.');
+  await page.goto('/you');
+  await expect(page.getByText('used 1 min ago')).toBeVisible();
+  await sound(page);
+  await page.getByRole('button', { name: 'Remove Test app' }).click();
+  await expect(page.getByText('used 1 min ago')).toBeHidden();
+  expect((await call(access_token, 'tools/list')).status()).toBe(401);
 
   await page.getByRole('link', { name: 'Settings' }).click();
   await sound(page);

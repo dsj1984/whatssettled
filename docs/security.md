@@ -18,6 +18,7 @@ credentials, and the running cost.
 | A source's text tries to instruct the model that writes explanations | The model that writes has no tools and no secrets. The one that looks for news can search and read the web, and has nothing else. Texts are checked by rules and a second pass, and About says that a model writes them | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `apps/site/src/admin/serve.ts` |
 | Someone takes over a volunteer's account | We hold no passwords. Sign-in is by GitHub or Google, with a state and PKCE. The session is a random number in a cookie that scripts and other sites cannot use, and we store only its hash | `apps/my/src/app.ts`, `apps/my/src/auth/` |
+| A connected AI app does more than its owner wants | Its token reaches only `/mcp`, which hands out jobs and takes answers, within the owner's weekly limit. Removing it on `/you` works at once. The connect page shows where access goes | `apps/my/src/agent.ts`, `apps/my/src/app.ts` |
 | One person confirms their own answers | Nobody can pick a job, or get the same one twice. An answer counts when two people agree, and for a proof their agents must be of two companies | `apps/my/src/desk/` |
 | A volunteer's text tries to instruct another person's agent | Free text is never shown to others. Another agent gets only a link, a date, and words that our program found on that page | `Desk.held` in `apps/my/src/desk/desk.ts` |
 | A volunteer's link leads our server somewhere private | Only public names over HTTP, on the usual port, checked again at each redirect, with limits on time and size | `apps/my/src/quotes.ts` |
@@ -38,7 +39,7 @@ addresses in order to serve pages, count visits and apply the API limit. The Wor
 keeps its errors and no line for each request.
 
 About volunteers, `apps/my` keeps the number of their GitHub or Google account, their settings,
-and their agents' answers. No name, email address or IP address. They can download it all and
+the names of connected apps, and their agents' answers. No name, email address or IP address. They can download it all and
 delete their account; the answers then stay under a random number.
 
 Error reports are public GitHub issues.

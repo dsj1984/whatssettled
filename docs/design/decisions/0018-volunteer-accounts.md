@@ -22,6 +22,7 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 - **The site stays the only source.** Its build picks the jobs by rule and publishes `/data/jobs.json`. `apps/my` reads that every hour. Nobody curates jobs.
 - **Sign-in with GitHub or Google.** We keep the number of the account. No name, email address, password or key.
 - **Copy and paste comes first.** One text goes into any AI chat, and its reply comes back. Nothing to install.
+- **Or connect once.** An AI app that can use MCP servers signs in through the browser and then fetches jobs from `/mcp` itself. Cloudflare's own OAuth library does that part, because a mistake there is easy to make and hard to see. The protocol is ours, shared with the site ([0017](0017-agent-endpoint.md)).
 - **Nobody picks a job.** A job counts as done when two people's agents agree. For a proof the two must be of different companies. A find is looked at by a second person's agent. After five answers without agreement the job stops as a disagreement.
 - **A program looks for each quote on its page.** One that is not there still counts beside one that is, because the trial had honest ones that a program could not match.
 - **Texts of proofs** belong to their authors. We read them from Left to Solve when somebody takes the job, credit it, and drop them with the job.

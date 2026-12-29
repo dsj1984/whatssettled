@@ -5,7 +5,8 @@ import { z } from 'zod';
 
 const entrySchema = z.object({
   title: z.string(),
-  statement: z.string().min(1),
+  /** Empty where the text may not be copied. Then `ref` leads to it. */
+  statement: z.string(),
   lean: z.string().min(1),
   ref: z.string().nullish(),
   license: z.string().nullish(),
@@ -40,14 +41,18 @@ export async function readStatement(
       return 'later';
     }
     const { statement, lean, ref, license, solution } = entrySchema.parse(await response.json());
-    if (!solution || statement.length + lean.length > MOST) return 'closed';
+    const address = ref && /^https?:/.test(ref) ? ref : null;
+    const words = statement.trim() || (address && `Read it at ${address}`);
+    // Settled there, and the credit is not written down yet.
+    if (!solution) return 'later';
+    if (!words || statement.length + lean.length > MOST) return 'closed';
     const proved =
       solution.polarity === 'proof'
         ? 'The proof shows that the Lean statement is TRUE.'
         : 'The proof shows that the Lean statement is FALSE.';
     return {
       text: [
-        `The question, in words:\n${statement.trim()}`,
+        `The question, in words:\n${words}`,
         `The Lean statement:\n${lean.trim()}`,
         `What was proved: ${proved}`,
         `Texts from ${origin}/problem/${entry}${ref ? `, after ${ref}` : ''}${license ? ` (${license})` : ''}`,

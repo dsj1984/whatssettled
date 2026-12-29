@@ -1,5 +1,7 @@
+import { type OAuthHelpers, OAuthProvider } from '@cloudflare/workers-oauth-provider';
 import { jobsFileSchema } from '@whatssettled/core/jobs';
-import { createApp } from './app.ts';
+import { answerAgent, type Caller } from './agent.ts';
+import { createApp, type Setup } from './app.ts';
 import type { Desk, RemoteDesk } from './desk/desk.ts';
 
 export { DeskObject } from './desk-object.ts';
@@ -38,8 +40,7 @@ function deskOf({ DESK }: Bindings): RemoteDesk {
 
 const client = (id?: string, secret?: string) => (id && secret ? { id, secret } : undefined);
 
-const app = createApp((bindings) => {
-  const env = bindings as Bindings;
+function setupOf(env: Bindings): Omit<Setup, 'oauth'> {
   const github = client(env.GITHUB_ID, env.GITHUB_SECRET);
   const google = client(env.GOOGLE_ID, env.GOOGLE_SECRET);
   return {
@@ -58,7 +59,41 @@ const app = createApp((bindings) => {
       github_api: env.GITHUB_API ?? 'https://api.github.com',
     },
   };
+}
+
+const app = createApp((bindings) => {
+  const env = bindings as Bindings & { OAUTH_PROVIDER: OAuthHelpers };
+  return { ...setupOf(env), oauth: env.OAUTH_PROVIDER };
 });
+
+/** Lets AI apps connect by OAuth, and asks for a token in front of /mcp. */
+function providerOf({ ORIGIN }: Bindings): OAuthProvider<Bindings> {
+  return new OAuthProvider<Bindings>({
+    apiRoute: '/mcp',
+    apiHandler: {
+      fetch: (request: Request, env: Bindings, { props }: { props: Caller }) =>
+        answerAgent(request, { ...setupOf(env), origin: ORIGIN }, props),
+    },
+    defaultHandler: {
+      fetch: (request: Request, env: Bindings) => app.fetch(request, env),
+    },
+    authorizeEndpoint: '/authorize',
+    tokenEndpoint: '/oauth/token',
+    clientRegistrationEndpoint: '/oauth/register',
+    scopesSupported: ['jobs'],
+    requiredScopes: ['jobs'],
+    resourceMetadata: {
+      resource: `${ORIGIN}/mcp`,
+      authorization_servers: [ORIGIN],
+      resource_name: 'What’s Settled jobs',
+    },
+    clientIdMetadataDocumentEnabled: true,
+    // An app that is used stays connected, and one that is not falls away.
+    refreshTokenIdleTTL: 90 * 86_400,
+  });
+}
+type Context = Parameters<OAuthProvider<Bindings>['fetch']>[2];
+let provider: OAuthProvider<Bindings> | undefined;
 
 /** Takes over the jobs that the last build of the site picked. */
 async function syncJobs(env: Bindings): Promise<void> {
@@ -72,6 +107,9 @@ async function syncJobs(env: Bindings): Promise<void> {
 }
 
 export default {
-  fetch: app.fetch,
+  fetch(request: Request, env: Bindings, context: Context) {
+    provider ??= providerOf(env);
+    return provider.fetch(request, env, context);
+  },
   scheduled: (_event: unknown, env: Bindings) => syncJobs(env),
 };
