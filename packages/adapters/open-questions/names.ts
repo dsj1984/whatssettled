@@ -13,8 +13,10 @@ export interface Entry {
   readonly title: string;
   /** Null under the rules for medicine, where we word nothing, and where the title is the question. */
   readonly question: string | null;
-  /** A number of OpenAlex, or `own:` and one of our IDs. */
+  /** A number of OpenAlex, `own:` and one of our IDs, or `msc:` and a class of mathematics. */
   readonly subfield: string;
+  /** Other names that readers may search for. */
+  readonly names?: readonly string[];
 }
 
 type Row = readonly [id: string, find: string, title: string, question: string | null];
@@ -1594,6 +1596,35 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
       ],
     ]),
   ),
+  // Most of mathematics comes from other sources. These three had no page when a proof of
+  // them was claimed on 2026-12-29.
+  List_of_unsolved_problems_in_mathematics: {
+    'grand-riemann-hypothesis': {
+      find: 'Grand Riemann hypothesis',
+      title: 'Grand Riemann hypothesis',
+      question: 'Do the nontrivial zeros of every automorphic L-function lie on the critical line?',
+      subfield: 'msc:11',
+    },
+    'selberg-eigenvalue': {
+      find: "Selberg's 1/4 conjecture",
+      title: 'Selberg’s 1/4 conjecture',
+      question:
+        'Is every eigenvalue above zero of the Laplace operator on a congruence surface at least 1/4?',
+      subfield: 'msc:11',
+      names: ['Selberg eigenvalue conjecture'],
+    },
+  },
+  Langlands_program: {
+    'langlands-reciprocity': {
+      // The heading of the part about it.
+      find: '#Reciprocity',
+      title: 'Langlands reciprocity for GL(n)',
+      question:
+        'Can the symmetries of equations (Galois representations) always be matched with highly symmetric functions (automorphic forms) on GL(n), and the other way round?',
+      subfield: 'msc:11',
+      names: ['Langlands program', 'Langlands conjectures', 'Langlands correspondence'],
+    },
+  },
   List_of_philosophical_problems: Object.fromEntries([
     ...list('1211', [
       [
