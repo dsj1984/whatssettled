@@ -1,3 +1,4 @@
+import type { OAuthHelpers } from '@cloudflare/workers-oauth-provider';
 import { JOB_KINDS, type JobKind } from '@whatssettled/core/jobs';
 import { type Context, Hono, type MiddlewareHandler } from 'hono';
 import { bodyLimit } from 'hono/body-limit';
@@ -15,7 +16,8 @@ import {
 } from './auth/providers.ts';
 import { randomToken, sha256 } from './auth/secrets.ts';
 import { companySchema } from './desk/answers.ts';
-import type { JobState, Provider, User } from './desk/desk.ts';
+import { type JobState, type Provider, type User, WEEKLY_LIMITS } from './desk/desk.ts';
+import { connectPage, signInFirst } from './pages/connect.ts';
 import { settingsPage, workPage, yourPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message, privacy } from './pages/public.ts';
 import { type Html, shell } from './pages/shell.ts';
@@ -24,6 +26,18 @@ import { parseReply, sendAnswers, type Tools, takeJobs } from './work.ts';
 
 /** What the app works with. Tests hand it a desk in memory and a stand-in for the web. */
 export interface Setup extends Tools {
+  /** What lets AI apps connect. */
+  oauth: Pick<
+    OAuthHelpers,
+    | 'parseAuthRequest'
+    | 'describeConsent'
+    | 'beginConsent'
+    | 'approveConsent'
+    | 'denyConsent'
+    | 'completeAuthorization'
+    | 'listUserGrants'
+    | 'revokeGrant'
+  >;
   auth: AuthSettings;
   /** Whether everybody may come in, or only the accounts in `allowed`. */
   open: boolean;
@@ -34,7 +48,7 @@ export interface Setup extends Tools {
 
 type AppEnv = {
   Bindings: object;
-  Variables: { setup: Setup; user: User | null };
+  Variables: { setup: Setup; user: User | null; formTarget?: string };
 };
 
 const SESSION = '__Host-session';
@@ -43,8 +57,17 @@ const MONTH = 30 * 86_400;
 const COOKIE = { path: '/', secure: true, httpOnly: true, sameSite: 'Lax' } as const;
 
 /** Only a path of our own, so that a link cannot send somebody elsewhere after signing in. */
-const safeNext = (next: string | undefined) =>
-  next && /^\/[a-z][\w/?=&%.-]*$/i.test(next) ? next : '/work';
+const safeNext = (next: string | undefined) => {
+  if (!next || !/^\/[a-z]/i.test(next) || next.length > 2500) return '/work';
+  const { origin, pathname, search } = new URL(next, 'https://here.invalid');
+  return origin === 'https://here.invalid' ? `${pathname}${search}` : '/work';
+};
+
+/** A refusal of the library that lets apps connect: the app's doing, and not a fault of ours. */
+const refusalOf = (error: unknown): { redirectTo?: string } | null =>
+  error instanceof Error && ['AuthorizationError', 'CimdFetchError'].includes(error.name)
+    ? (error as { redirectTo?: string })
+    : null;
 
 const pageOf = (text: string | undefined) => {
   const page = Number(text ?? 1);
@@ -63,6 +86,16 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   const providers = ({ auth }: Setup) =>
     (['github', 'google'] as const).filter((provider) => auth[provider]);
 
+  app.use(async (c, next) => {
+    await next();
+    // Outside the next one, which writes its headers last.
+    const target = c.get('formTarget');
+    const policy = c.res.headers.get('Content-Security-Policy');
+    if (target && policy) {
+      const wider = policy.replace("form-action 'self'", `form-action 'self' ${target}`);
+      c.res.headers.set('Content-Security-Policy', wider);
+    }
+  });
   app.use(
     secureHeaders({
       contentSecurityPolicy: {
@@ -289,6 +322,85 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     return c.redirect('/work', 303);
   });
 
+  // Connecting an AI app, so that it fetches jobs and sends answers by itself
+
+  const refused = (c: C, error: unknown) => {
+    const refusal = refusalOf(error);
+    if (!refusal) throw error;
+    if (refusal.redirectTo) return c.redirect(refusal.redirectTo);
+    const text =
+      'The app’s request was not valid, or this page was open too long. Start again there.';
+    return show(c, 'Not connected', message('Not connected', text), 400);
+  };
+  const copyHeaders = (c: C, headers: Headers) => {
+    for (const [name, value] of headers) {
+      if (name === 'set-cookie') c.header('Set-Cookie', value, { append: true });
+    }
+  };
+
+  app.get('/authorize', async (c) => {
+    if (!c.get('user')) {
+      const { pathname, search } = new URL(c.req.url);
+      return show(c, 'Connect', signInFirst(providers(c.get('setup')), `${pathname}${search}`));
+    }
+    const { oauth } = c.get('setup');
+    try {
+      const request = await oauth.parseAuthRequest(c.req.raw);
+      const details = await oauth.describeConsent(request);
+      const { handle, headers } = await oauth.beginConsent(request);
+      copyHeaders(c, headers);
+      // The answer to the form leads back to the app, which a browser refuses without this.
+      c.set('formTarget', new URL(details.redirectUri).origin);
+      return show(c, 'Connect', connectPage(details, handle));
+    } catch (error) {
+      return refused(c, error);
+    }
+  });
+  app.post('/authorize', signedIn, async (c) => {
+    const { oauth, desk, now } = c.get('setup');
+    const form = await c.req.formData();
+    const handle = String(form.get('handle'));
+    const user = me(c).id;
+    try {
+      if (form.get('decision') !== 'approve') {
+        const denied = await oauth.denyConsent(c.req.raw, handle);
+        copyHeaders(c, denied.headers);
+        return c.redirect(denied.redirectTo);
+      }
+      const company = companySchema.safeParse(form.get('company'));
+      const approved = await oauth.approveConsent(c.req.raw, handle);
+      copyHeaders(c, approved.headers);
+      const { clientName } = await oauth.describeConsent(approved.request);
+      const agent = await desk.addAgent(
+        user,
+        clientName.slice(0, 60),
+        company.data ?? 'other',
+        now(),
+      );
+      const { redirectTo } = await oauth.completeAuthorization({
+        request: approved.request,
+        userId: user,
+        metadata: { agent },
+        scope: approved.request.scope,
+        props: { user, agent },
+      });
+      return c.redirect(redirectTo);
+    } catch (error) {
+      return refused(c, error);
+    }
+  });
+  /** Ends what one agent, or all of a person's, may do. The desk alone would already stop them. */
+  const revoke = async ({ oauth }: Setup, user: string, agent?: string) => {
+    let cursor: string | undefined;
+    do {
+      const grants = await oauth.listUserGrants(user, cursor ? { cursor } : {});
+      for (const { id, metadata } of grants.items) {
+        if (!agent || metadata?.agent === agent) await oauth.revokeGrant(id, user);
+      }
+      cursor = grants.cursor;
+    } while (cursor);
+  };
+
   // The dashboard and its history
 
   app.use('/you/*', signedIn);
@@ -296,13 +408,28 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const { desk, now } = c.get('setup');
     const page = pageOf(c.req.query('page'));
     const user = me(c);
-    const [tally, work, fields] = await Promise.all([
+    const [tally, work, agents, fields] = await Promise.all([
       desk.tally(user.id),
       desk.history(user.id, page),
+      desk.agents(user.id),
       desk.fields(),
     ]);
     const saved = c.req.query('saved') !== undefined;
-    return show(c, 'Your page', yourPage({ user, tally, work, page, fields, now: now(), saved }));
+    return show(
+      c,
+      'Your page',
+      yourPage({
+        user,
+        tally,
+        work,
+        page,
+        agents,
+        origin: c.get('setup').auth.origin,
+        fields,
+        now: now(),
+        saved,
+      }),
+    );
   });
   app.post('/you/settings', async (c) => {
     const form = await c.req.formData();
@@ -314,12 +441,22 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       .getAll('fields')
       .map(String)
       .filter((id) => Object.hasOwn(known, id));
-    await desk.saveSettings(me(c).id, { kinds, fields, weekly_limit: me(c).weekly_limit });
+    const limit = Number(form.get('weekly_limit'));
+    const weekly_limit = WEEKLY_LIMITS.find((each) => each === limit) ?? me(c).weekly_limit;
+    await desk.saveSettings(me(c).id, { kinds, fields, weekly_limit });
     return c.redirect('/you?saved', 303);
   });
   app.post('/you/pause', async (c) => {
     const isPaused = (await c.req.formData()).get('paused') === 'yes';
     await c.get('setup').desk.setPaused(me(c).id, isPaused);
+    return c.redirect('/you', 303);
+  });
+
+  app.post('/you/agents/remove', async (c) => {
+    const agent = String((await c.req.formData()).get('agent'));
+    const setup = c.get('setup');
+    await setup.desk.removeAgent(me(c).id, agent);
+    await revoke(setup, me(c).id, agent);
     return c.redirect('/you', 303);
   });
 
@@ -347,6 +484,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   app.post('/settings/delete', async (c) => {
     if ((await c.req.formData()).get('sure') !== 'yes') return c.redirect('/settings', 303);
     await c.get('setup').desk.deleteUser(me(c).id);
+    await revoke(c.get('setup'), me(c).id);
     deleteCookie(c, SESSION, COOKIE);
     c.set('user', null);
     return show(

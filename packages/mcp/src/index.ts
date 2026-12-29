@@ -34,6 +34,8 @@ export interface McpOptions<E extends Env> {
   instructions: string;
   tools: Readonly<Record<string, Tool<E>>>;
   isOverLimit: (c: Context<E>) => Promise<boolean>;
+  /** Such as `20 requests in 10 seconds`. */
+  limit: string;
   /** Where a person who opens the address in a browser can read about it. */
   about: string;
   /** Whether every caller is told the same, so that caches on the way may keep it. */
@@ -104,7 +106,7 @@ function failed(id: unknown, code: number, message: string, data?: JsonObject) {
 
 /** A handler for `POST` at one address. */
 export function mcpEndpoint<E extends Env>(path: string, options: McpOptions<E>): Hono<E> {
-  const { server, instructions, tools, isOverLimit, about, cacheScope } = options;
+  const { server, instructions, tools, isOverLimit, limit, about, cacheScope } = options;
   const list = Object.entries(tools).map(
     ([name, { title, description, properties, required, readOnly }]) => ({
       name,
@@ -183,7 +185,7 @@ export function mcpEndpoint<E extends Env>(path: string, options: McpOptions<E>)
       c.header('Cache-Control', 'no-store');
       if (await isOverLimit(c)) {
         c.header('Retry-After', '10');
-        return c.json(failed(null, -32000, 'The limit is 20 requests in 10 seconds'), 429);
+        return c.json(failed(null, -32000, `The limit is ${limit}`), 429);
       }
       const message: unknown = await c.req.json().catch(() => undefined);
       if (message === undefined) return c.json(failed(null, -32700, 'This is not JSON'), 400);

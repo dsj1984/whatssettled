@@ -34,7 +34,7 @@ flowchart LR
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
 | `packages/explain` | Writes the plain-language explanations and one-line questions with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for the API, downloads and redirects | `core`, `db`, `adapter-kit` and `pipeline`. In the Worker, only `core/hash`, `core/text` and `adapter-kit/refs` |
-| `apps/my` | Volunteers' sign-in, jobs, dashboard and history, at `my.whatssettled.com` ([ADR 0018](design/decisions/0018-volunteer-accounts.md)) | `core` |
+| `apps/my` | Volunteers' sign-in, jobs, dashboard and history, at `my.whatssettled.com` ([ADR 0018](design/decisions/0018-volunteer-accounts.md)) | `core`, `mcp` |
 | `apps/redirects` | Sends the other domains to the main one | Nothing here |
 
 ## A run

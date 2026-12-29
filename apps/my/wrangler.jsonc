@@ -5,6 +5,8 @@
   "name": "whatssettled-my",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
+  // Keeps requests to addresses that an app gives us off our own network.
+  "compatibility_flags": ["global_fetch_strictly_public"],
   "workers_dev": false,
   "preview_urls": false,
   // A deploy creates the DNS record and certificate.
@@ -12,6 +14,8 @@
   "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   "assets": { "directory": "./public" },
   "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "DeskObject" }] },
+  // Hashed tokens of connected apps. Without an ID, the first deploy makes the namespace.
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DeskObject"] }],
   // After the site's builds, which publish the list.
   "triggers": { "crons": ["17 * * * *"] },

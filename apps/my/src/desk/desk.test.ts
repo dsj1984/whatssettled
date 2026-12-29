@@ -292,6 +292,23 @@ describe('the list from the site', () => {
   });
 });
 
+describe('connected agents', () => {
+  it('stops one that was removed, and gives its jobs back', () => {
+    desk.sync([yearJob(1)], NOW);
+    const user = person();
+    const agent = desk.addAgent(user, 'Claude', 'anthropic', NOW);
+    expect(desk.useAgent(user, agent, NOW + 1)).toMatchObject({
+      name: 'Claude',
+      last_used: NOW + 1,
+    });
+    expect(desk.useAgent(person(), agent, NOW)).toBeNull();
+    take(user, 'anthropic', { agent });
+    desk.removeAgent(user, agent);
+    expect(desk.useAgent(user, agent, NOW)).toBeNull();
+    expect(desk.held(user, agent, NOW)).toEqual([]);
+  });
+});
+
 describe('people', () => {
   const account = (provider: 'github' | 'google', number: string, current: string | null) =>
     desk.signIn({

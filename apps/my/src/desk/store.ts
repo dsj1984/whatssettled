@@ -45,6 +45,13 @@ const STEPS: readonly (readonly string[])[] = [
     'CREATE INDEX answers_job ON answers (job_id)',
     'CREATE INDEX answers_user ON answers (user_id, sent_at)',
   ],
+  [
+    `CREATE TABLE agents (
+      id TEXT PRIMARY KEY, user_id TEXT NOT NULL, name TEXT NOT NULL, company TEXT NOT NULL,
+      created_at INTEGER NOT NULL, last_used INTEGER
+    ) STRICT`,
+    'CREATE INDEX agents_user ON agents (user_id)',
+  ],
 ];
 
 export function migrate(store: Store): void {

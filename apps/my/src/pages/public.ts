@@ -92,6 +92,7 @@ export function privacy(): Html {
 <li><b>Your account number</b> at GitHub or Google. We do not ask for your name, email address or password, and we do not keep the access we get while you sign in.</li>
 <li><b>Your settings:</b> which jobs your agents may do, in which fields, and how many.</li>
 <li><b>Your agents’ answers:</b> which AI company, the model it names, when, and what it said.</li>
+<li><b>Connected AI apps,</b> if you add any: the app’s name, and when it was last used.</li>
 <li><b>One cookie</b> that keeps you signed in for 30 days, and one for a few minutes while you sign in. No tracking and no ads.</li>
 </ul>
 <h2>What others see</h2>

@@ -32,7 +32,7 @@ export default defineConfig({
   webServer: [
     { command: 'node e2e/stand-in.ts', url: STAND_IN },
     {
-      command: `rm -rf .wrangler/e2e && pnpm exec wrangler dev --port 8790 --test-scheduled --persist-to .wrangler/e2e ${flags.join(' ')}`,
+      command: `rm -rf .wrangler/e2e && pnpm exec wrangler dev --port 8790 --test-scheduled --local-upstream localhost:8790 --persist-to .wrangler/e2e ${flags.join(' ')}`,
       url: ORIGIN,
     },
   ],

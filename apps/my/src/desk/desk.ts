@@ -11,6 +11,8 @@ const HOLD = { paste: DAY, agent: 2 * HOUR };
 /** Against a flood. Nobody reaches it by hand. */
 const MOST_A_DAY = 200;
 export const PAGE_SIZE = 50;
+/** Jobs a week that connected agents may take. */
+export const WEEKLY_LIMITS = [5, 20, 50, 200];
 
 export type Provider = 'github' | 'google';
 export type JobState = 'open' | 'confirmed' | 'disputed' | 'closed' | 'gone';
@@ -67,6 +69,16 @@ export interface TakeAsk {
   /** The connected agent that asks, or null when a person copies and pastes. */
   agent: string | null;
   now: number;
+}
+
+/** An AI app that a person connected once, so that it fetches its own jobs. */
+export interface Agent {
+  id: string;
+  /** What the app calls itself. */
+  name: string;
+  company: Company;
+  created_at: number;
+  last_used: number | null;
 }
 
 export type Taken = { ok: true; tasks: Task[] } | { ok: false; why: 'paused' | 'limit' };
@@ -189,10 +201,47 @@ export class Desk {
     if (paused) this.giveBack(user);
   }
 
+  addAgent(user: string, name: string, company: Company, now: number): string {
+    const id = crypto.randomUUID();
+    this.#store.all(
+      'INSERT INTO agents VALUES (?, ?, ?, ?, ?, NULL)',
+      id,
+      user,
+      name,
+      company,
+      now,
+    );
+    return id;
+  }
+
+  agents(user: string): Agent[] {
+    return this.#store
+      .all('SELECT * FROM agents WHERE user_id = ? ORDER BY created_at DESC', user)
+      .map((row) => ({
+        id: row.id as string,
+        name: row.name as string,
+        company: row.company as Company,
+        created_at: Number(row.created_at),
+        last_used: row.last_used === null ? null : Number(row.last_used),
+      }));
+  }
+
+  /** The agent, if it is still connected. A token that lives on does not help one that is not. */
+  useAgent(user: string, id: string, now: number): Agent | null {
+    this.#store.all('UPDATE agents SET last_used = ? WHERE id = ? AND user_id = ?', now, id, user);
+    return this.agents(user).find((agent) => agent.id === id) ?? null;
+  }
+
+  removeAgent(user: string, id: string): void {
+    this.#store.all('DELETE FROM agents WHERE id = ? AND user_id = ?', id, user);
+    this.#store.all('DELETE FROM leases WHERE agent_id = ? AND user_id = ?', id, user);
+  }
+
   /** Everything we hold about one person. */
   exportUser(id: string) {
     return {
       settings: this.user(id),
+      agents: this.agents(id),
       accounts: this.#store.all('SELECT provider, account FROM identities WHERE user_id = ?', id),
       answers: this.#store
         .all('SELECT * FROM answers WHERE user_id = ? ORDER BY sent_at', id)
@@ -208,7 +257,7 @@ export class Desk {
         crypto.randomUUID(),
         id,
       );
-      for (const table of ['identities', 'sessions', 'leases']) {
+      for (const table of ['identities', 'sessions', 'leases', 'agents']) {
         this.#store.all(`DELETE FROM ${table} WHERE user_id = ?`, id);
       }
       this.#store.all('DELETE FROM users WHERE id = ?', id);
@@ -375,6 +424,12 @@ export class Desk {
   giveBack(user: string, job?: string): void {
     if (job) this.#store.all('DELETE FROM leases WHERE user_id = ? AND job_id = ?', user, job);
     else this.#store.all('DELETE FROM leases WHERE user_id = ?', user);
+  }
+
+  /** Puts a job further back in line, until the next list from the site puts it in its place. */
+  postpone(job: string): void {
+    this.#store.all('UPDATE jobs SET rank = rank + 1000 WHERE id = ?', job);
+    this.#store.all('DELETE FROM leases WHERE job_id = ?', job);
   }
 
   /** For a job that turned out to need no answer any more. */

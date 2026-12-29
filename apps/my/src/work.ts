@@ -18,8 +18,8 @@ const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
   const { desk } = tools;
   let refusal: 'paused' | 'limit' | null = null;
-  // A second round when all jobs of the first turned out to be over.
-  for (let round = 0; round < 2; round++) {
+  // Another round when none of the jobs could be used.
+  for (let round = 0; round < 3; round++) {
     const taken = await desk.take({ ...ask, now: tools.now() });
     if (!taken.ok) {
       refusal = taken.why;
@@ -35,7 +35,7 @@ export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
       if (asked++ > 0) await pause(1000);
       const statement = await readStatement(tools.fetch, tools.statements, task.job.entry);
       if (statement === 'closed') await desk.close(task.job.id);
-      else if (statement === 'later') await desk.giveBack(ask.user, task.job.id);
+      else if (statement === 'later') await desk.postpone(task.job.id);
       else {
         await desk.keepText(ask.user, task.job.id, statement.text);
         ready.push({ ...task, text: statement.text });

@@ -1,3 +1,4 @@
+import type { AuthRequest } from '@cloudflare/workers-oauth-provider';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, type Setup } from './app.ts';
 import type { Desk } from './desk/desk.ts';
@@ -11,6 +12,7 @@ const PAGE = `<html><head><title>x</title></head><body><p>${'Words. '.repeat(100
 let desk: Desk;
 let setup: Setup;
 let account: number;
+let grants: string[];
 let web: Record<string, () => Response>;
 
 beforeEach(() => {
@@ -26,7 +28,42 @@ beforeEach(() => {
     'https://news.example/four': () =>
       new Response(PAGE, { headers: { 'Content-Type': 'text/html' } }),
   };
+  const request = { scope: ['jobs'] } as unknown as AuthRequest;
+  const headers = new Headers({ 'Set-Cookie': '__Host-oauth-consent=1; Path=/' });
+  grants = [];
   setup = {
+    oauth: {
+      parseAuthRequest: async () => request,
+      describeConsent: async () => ({
+        clientId: 'x',
+        clientName: 'Claude <b>',
+        clientDomain: 'claude.ai',
+        redirectUri: 'https://claude.ai/back',
+        redirectHost: 'claude.ai',
+        redirectIsLoopback: false,
+        scope: ['jobs'],
+      }),
+      beginConsent: async () => ({ handle: 'handle', headers }),
+      approveConsent: async () => ({ request, headers }),
+      denyConsent: async () => ({ request, headers, redirectTo: 'https://claude.ai/back?error=1' }),
+      completeAuthorization: async ({ metadata }) => {
+        grants.push(metadata.agent);
+        return { redirectTo: 'https://claude.ai/back?code=1' };
+      },
+      listUserGrants: async (userId) => ({
+        items: grants.map((agent) => ({
+          id: agent,
+          clientId: 'x',
+          userId,
+          scope: [],
+          metadata: { agent },
+          createdAt: 0,
+        })),
+      }),
+      revokeGrant: async (id) => {
+        grants = grants.filter((grant) => grant !== id);
+      },
+    },
     desk: remote(desk),
     fetch: (async (input: string) =>
       web[input]?.() ?? new Response('', { status: 404 })) as typeof fetch,
@@ -239,6 +276,15 @@ describe('work by copy and paste', () => {
     expect(desk.job('year-P2')?.answers).toBe(1);
   });
 
+  it('leads to the question where its text may not be copied', async () => {
+    const entry = { ...SAMPLE_ENTRY, statement: '', ref: 'https://www.erdosproblems.com/172' };
+    web['https://left.test/api/problems/odd-sum'] = () => Response.json(entry);
+    const one = await visitor(1);
+    await take(one);
+    const page = await (await one.ask('/work')).text();
+    expect(page).toContain('Read it at https://www.erdosproblems.com/172');
+  });
+
   it('closes a proof that nobody has to check any more', async () => {
     web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 410 });
     const one = await visitor(1);
@@ -249,7 +295,9 @@ describe('work by copy and paste', () => {
 
   it('gives a proof back when its texts cannot be read now', async () => {
     web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 500 });
-    await take(await visitor(1));
+    const one = await visitor(1);
+    await one.ask('/work/take', { company: 'openai', count: '1' });
+    expect(await (await one.ask('/work')).text()).toContain('news-P3-2026-12');
     expect(desk.job('claim-P1')?.state).toBe('open');
   });
 
@@ -259,6 +307,50 @@ describe('work by copy and paste', () => {
     expect(await (await one.ask('/work/send', { reply: 'Sorry.' })).text()).toContain(
       'We could not read that',
     );
+  });
+});
+
+describe('connecting an AI app', () => {
+  const ADDRESS = '/authorize?client_id=x&redirect_uri=https%3A%2F%2Fclaude.ai%2Fback';
+
+  it('asks a stranger to sign in, and comes back', async () => {
+    const someone = new Visitor();
+    const page = await (await someone.ask(ADDRESS)).text();
+    const next = /auth\/github\?next=([^"]+)/.exec(page)?.[1] as string;
+    expect((await someone.signIn(`?next=${next}`)).headers.get('Location')).toBe(ADDRESS);
+  });
+
+  it('says who asks, connects on a yes, and lets the owner remove it', async () => {
+    const one = await visitor(1);
+    const response = await one.ask(ADDRESS);
+    expect(response.headers.get('Content-Security-Policy')).toContain(
+      "form-action 'self' https://claude.ai",
+    );
+    const page = await response.text();
+    expect(page).toContain('Connect Claude &lt;b&gt;?');
+    expect(page).toMatch(/value="anthropic" required checked/);
+    const yes = await one.ask('/authorize', {
+      handle: 'handle',
+      decision: 'approve',
+      company: 'anthropic',
+    });
+    expect(yes.headers.get('Location')).toBe('https://claude.ai/back?code=1');
+    expect(grants).toHaveLength(1);
+    expect(await (await one.ask('/you')).text()).toContain('not used yet');
+    await one.ask('/you/agents/remove', { agent: grants[0] as string });
+    expect(grants).toEqual([]);
+    expect(await (await one.ask('/you')).text()).not.toContain('not used yet');
+  });
+
+  it('connects nothing on a no, and shows a request that is not valid', async () => {
+    const one = await visitor(1);
+    const no = await one.ask('/authorize', { handle: 'handle', decision: 'deny' });
+    expect(no.headers.get('Location')).toBe('https://claude.ai/back?error=1');
+    expect(grants).toEqual([]);
+    setup.oauth.parseAuthRequest = async () => {
+      throw Object.assign(new Error('bad client'), { name: 'AuthorizationError' });
+    };
+    expect((await one.ask(ADDRESS)).status).toBe(400);
   });
 });
 

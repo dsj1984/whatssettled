@@ -140,6 +140,7 @@ mcp.route(
     instructions: INSTRUCTIONS,
     tools: TOOLS,
     isOverLimit,
+    limit: '20 requests in 10 seconds',
     about: `${SITE_ORIGIN}/api#agents`,
     cacheScope: 'public',
   }),
