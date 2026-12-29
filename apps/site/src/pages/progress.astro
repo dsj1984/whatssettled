@@ -1,4 +1,5 @@
 ---
+import Contribute from '../components/Contribute.astro';
 import OverTime from '../components/OverTime.astro';
 import RingNote from '../components/RingNote.astro';
 import Section from '../components/Section.astro';
@@ -48,6 +49,7 @@ const covered = coverage(siteIndex());
       </p>
     )
   }
+  <Contribute />
   <Section
     title="How much do we cover?"
     id="coverage"

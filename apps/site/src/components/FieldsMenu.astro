@@ -16,7 +16,7 @@ const { areas, current, others } = Astro.props;
   <div class="mega">
     <ul class="mega-top narrow">
       {others.map(({ id, text }) => <li><a href={`/${id}`}>{text}</a></li>)}
-      <li><a href={PORTAL_URL}>My portal</a></li>
+      <li><a href={PORTAL_URL}>My Portal</a></li>
     </ul>
     {
       areas.map((area) => (

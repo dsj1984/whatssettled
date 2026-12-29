@@ -43,7 +43,7 @@ export function footerGroups(at: { site: string; portal: string; page: string })
     {
       title: 'Take part',
       links: [
-        { text: 'My portal', href: `${at.portal}/` },
+        { text: 'My Portal', href: `${at.portal}/` },
         { text: 'Jobs for your AI', href: `${at.portal}/jobs` },
         { text: 'Portal privacy', href: `${at.portal}/privacy` },
         { text: 'Donate', href: `${at.site}/donate` },

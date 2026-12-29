@@ -641,6 +641,21 @@ body[data-area="all"] {
     border-color: var(--link);
     background: var(--link);
   }
+  /* Below the charts, the way to help. */
+  .join {
+    max-width: none;
+    margin: 1.5rem 0 0;
+    text-align: center;
+  }
+  /* The section below begins with a line. */
+  .band ~ .join {
+    margin-bottom: 2.5rem;
+  }
+  .join .btn.main {
+    height: 3rem;
+    padding-inline: 1.75rem;
+    font-size: 1.0625rem;
+  }
   .give {
     margin: 1.75rem 0 0.875rem;
   }
@@ -1678,7 +1693,7 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 63.25rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 67.75rem) * 0.18, 3.5rem);
     }
   }
   .hero {
