@@ -1429,6 +1429,26 @@ body[data-area="all"] {
       white-space: nowrap;
     }
   }
+  .users-table thead button {
+    font: inherit;
+    color: inherit;
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+  }
+  .users-table [aria-sort] button {
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .users-table [aria-sort="ascending"] button::after {
+    content: " ↑";
+  }
+  .users-table [aria-sort="descending"] button::after {
+    content: " ↓";
+  }
+  .users-table small,
   .health-list small {
     display: block;
   }

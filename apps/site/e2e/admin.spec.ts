@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page } from '@playwright/test';
+import type { Volunteer, VolunteerWork } from '@whatssettled/core/volunteers';
 import { CLIENT } from '../scripts/dist.ts';
 import type { HealthDay } from '../src/admin/files.ts';
 import { test } from './test.ts';
@@ -9,7 +10,14 @@ test('nobody gets to /admin without Cloudflare Access, however they write it', a
   request,
 }) => {
   const files = ['/admin/health.json', '/admin/health-2.gz', '/admin/today.json'];
-  const others = ['/admin', '/admin/', '/admin.html', '/admin/index.html', '/admin/history.json'];
+  const others = [
+    '/admin',
+    '/admin/',
+    '/admin.html',
+    '/admin/index.html',
+    '/admin/history.json',
+    '/admin/users.json',
+  ];
   const written = [
     '/%61dmin',
     '/%61dmin/health.json',
@@ -30,6 +38,44 @@ test('nobody gets to /admin without Cloudflare Access, however they write it', a
   }
 });
 
+const USER: Volunteer = {
+  id: 'a-1',
+  accounts: ['github:11'],
+  name: null,
+  joined_at: Date.UTC(2026, 11, 28),
+  paused: false,
+  trusted: true,
+  agents: ['<b>Codex</b>'],
+  results: 0,
+  work: [
+    {
+      kind: 'year',
+      company: 'openai',
+      outcome: 'confirmed',
+      test: null,
+      n: 4,
+      last_at: Date.UTC(2026, 11, 29),
+    },
+  ],
+};
+const USERS: Volunteer[] = [
+  USER,
+  { ...USER, id: 'a-2', accounts: ['google:22'], trusted: false, agents: [], work: [] },
+];
+const WORK: VolunteerWork[] = [
+  {
+    problem: 'P1',
+    title: 'Is <i>this</i> true?',
+    kind: 'year',
+    is_review: false,
+    company: 'openai',
+    model: 'GPT-6',
+    outcome: 'confirmed',
+    test: null,
+    sent_at: Date.UTC(2026, 11, 29),
+  },
+];
+
 /** Shows the files of the build as the Worker does to whom Access let in. */
 async function signIn(page: Page, history: HealthDay[]) {
   const { headers } = await fetch('http://localhost:8788/about');
@@ -37,6 +83,8 @@ async function signIn(page: Page, history: HealthDay[]) {
   await page.route(/\/admin(\/|\?|$)/, async (route) => {
     const { pathname } = new URL(route.request().url());
     if (pathname === '/admin/history.json') return route.fulfill({ json: history });
+    if (pathname === '/admin/users.json') return route.fulfill({ json: USERS });
+    if (pathname === '/admin/users/a-1.json') return route.fulfill({ json: WORK });
     const file = pathname === '/admin' ? 'admin.html' : pathname.slice(1);
     return route.fulfill({
       body: await readFile(`${CLIENT}/${file}`),
@@ -83,7 +131,24 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   await page.getByLabel('Missing part').selectOption('explained');
   await expect(page.locator('#health-rows tr').first()).toContainText('Plain explanation');
 
-  for (const name of ['Health', 'Added', 'Pages', 'Fields']) {
+  await tab('Users').click();
+  const rows = page.locator('#users-rows tr');
+  await expect(rows.first()).toContainText('GitHub 11');
+  await expect(rows.first()).toContainText('<b>Codex</b>');
+  await page.getByRole('button', { name: 'Reverse' }).click();
+  await expect(rows.first()).toContainText('Google 22');
+  await page.locator('#users-tools [name=job]').selectOption('year');
+  await expect(rows).toHaveCount(1);
+  await expect(page).toHaveURL(/turned=yes&job=year#users$/);
+  await page.locator('#users-list').getByRole('button', { name: 'Clear' }).click();
+  await expect(rows).toHaveCount(2);
+  await page.getByRole('button', { name: 'GitHub 11' }).click();
+  await expect(page.locator('#user-rows')).toContainText('Is <i>this</i> true?');
+  await expect(page).toHaveURL(/of=a-1#users$/);
+  await page.getByRole('button', { name: 'All users' }).click();
+  await expect(rows).toHaveCount(2);
+
+  for (const name of ['Health', 'Added', 'Pages', 'Fields', 'Users']) {
     await tab(name).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
     for (const colorScheme of ['light', 'dark'] as const) {

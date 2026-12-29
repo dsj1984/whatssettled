@@ -21,6 +21,8 @@
   },
   // Made by scripts/publish-downloads.ts. The raw responses are in another bucket.
   "r2_buckets": [{ "binding": "DOWNLOADS", "bucket_name": "whatssettled-downloads" }],
+  // Who volunteers, for /admin. It must exist before this Worker is deployed.
+  "services": [{ "binding": "VOLUNTEERS", "service": "whatssettled-my", "entrypoint": "Admin" }],
   // The namespace is a number of our choosing, unique in the account.
   "ratelimits": [
     { "name": "API_LIMIT", "namespace_id": "7101", "simple": { "limit": 20, "period": 10 } }
