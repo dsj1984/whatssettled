@@ -24,7 +24,14 @@ export function pricedAs(name: string | undefined): ModelName {
 export const KEY = 'ANTHROPIC_API_KEY';
 
 /** The most that all jobs together may cost in a calendar month (UTC), set by the owner on 2026-12-29. */
-export const MONTH_CAP_USD = 200;
+const USUAL_MONTH_CAP_USD = 200;
+
+/** Months (UTC) for which the owner set another limit, that month only. */
+const MONTH_CAPS_USD: Readonly<Record<string, number>> = { '2026-12': 300 };
+
+export function monthCapUsd(now: Date): number {
+  return MONTH_CAPS_USD[now.toISOString().slice(0, 7)] ?? USUAL_MONTH_CAP_USD;
+}
 
 /** The monthly limits began here, so what was spent before is left out. */
 const LIMITS_START = '2026-12-27T12:13:00Z';
@@ -120,7 +127,7 @@ export function leftInMonth(
   job: 'writing' | 'reading' = 'writing',
 ): number {
   const spent = since(charges, monthStart(now)).filter((each) => each.key !== 'extra');
-  return MONTH_CAP_USD - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
+  return monthCapUsd(now) - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
 }
 
 /** What is left of a round's money, counting what running batches can still cost. */

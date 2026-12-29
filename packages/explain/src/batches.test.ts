@@ -2,11 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { Batches, type BatchesOptions } from './batches.ts';
 import { announce } from './limits.ts';
 import { type BatchModel, BatchRejected } from './model.ts';
-import { type Charge, MONTH_CAP_USD, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
+import { type Charge, monthCapUsd, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
 import type { BatchRecord } from './state.ts';
 
 const NOW = new Date('2027-01-20T09:00:00Z');
-const WRITERS_CAP = MONTH_CAP_USD - READING_CAP_USD;
+const WRITERS_CAP = monthCapUsd(NOW) - READING_CAP_USD;
 
 function charge(usd: number, key: 'usual' | 'extra', more: Partial<Charge> = {}): Charge {
   return {
@@ -125,4 +125,9 @@ describe('notices', () => {
     expect(made[0]?.[1]).toBe('spending-limit');
     expect(made[0]?.[2]).toContain('Waiting: 85 items, which would cost about $2.13.');
   });
+});
+
+it('allows more in December 2026 only', () => {
+  expect(monthCapUsd(new Date('2026-12-31T23:59:59Z'))).toBe(300);
+  expect(monthCapUsd(new Date('2027-01-01T00:00:00Z'))).toBe(200);
 });

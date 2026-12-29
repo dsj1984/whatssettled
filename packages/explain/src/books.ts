@@ -3,7 +3,7 @@ import {
   type Charge,
   leftInMonth,
   leftInRound,
-  MONTH_CAP_USD,
+  monthCapUsd,
   READING_CAP_USD,
   RECENT_CAP_USD,
   ROUNDS,
@@ -60,7 +60,7 @@ export async function describeMoney(root: string, now = new Date()): Promise<str
   const reading = await readCharges(root, READING);
   const spent = (usd: number, cap: number) => `$${usd.toFixed(2)} of $${cap}`;
   return [
-    `Everything, this month: ${spent(MONTH_CAP_USD - leftInMonth([...writing, ...reading], now, 'reading'), MONTH_CAP_USD)}`,
+    `Everything, this month: ${spent(monthCapUsd(now) - leftInMonth([...writing, ...reading], now, 'reading'), monthCapUsd(now))}`,
     'Jobs:',
     `  New and newly settled problems, this week: ${spent(RECENT_CAP_USD - leftInRound(writing, 'recent', now), RECENT_CAP_USD)}`,
     `  Daily writing, this month: ${spent(spentInMonth(writing, now), WRITING_CAP_USD)}`,

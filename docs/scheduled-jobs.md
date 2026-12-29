@@ -41,7 +41,7 @@ One key, `ANTHROPIC_API_KEY`, pays for everything. When a limit is reached, work
 
 | Limit | Amount | In the code |
 | --- | --- | --- |
-| Everything together | $200 a calendar month | `MONTH_CAP_USD` |
+| Everything together | $200 a calendar month ($300 in December 2026 only) | `monthCapUsd` |
 | Explain new problems, answers included | $20 a week, from Monday, 00:00 UTC | `RECENT_CAP_USD` |
 | Daily writing | $40 a calendar month | `WRITING_CAP_USD` |
 | Reading papers and judging new sources | $15 a calendar month | `READING_CAP_USD` |
