@@ -451,7 +451,7 @@ describe('what volunteers agreed on', () => {
     expect(volunteers).toEqual([
       {
         at: shared.decided_at,
-        text: 'Volunteers’ AI agents compared a proof that Lean accepted with the question. It answers a part of the question.',
+        text: 'Volunteers’ AI agents compared a proof that Lean accepted with the question. They say that it answers a part of the question.',
         url: 'https://lefttosolve.com/problem/mo-1',
         source: 'lefttosolve.com',
       },

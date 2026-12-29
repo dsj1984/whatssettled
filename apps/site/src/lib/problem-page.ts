@@ -232,9 +232,9 @@ function currentOutcome(index: SiteIndex, problemId: string): Outcome | null {
 }
 
 const COMPARED = {
-  full: 'It answers the question in full.',
-  part: 'It answers a part of the question.',
-  no: 'It does not answer the question.',
+  full: 'They say that it answers the question in full.',
+  part: 'They say that it answers a part of the question.',
+  no: 'They say that it does not answer the question.',
 };
 /** The newest ones. More would hide where the question stands. */
 const MOST_VOLUNTEER_LINES = 3;
