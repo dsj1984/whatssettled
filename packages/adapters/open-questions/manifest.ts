@@ -15,7 +15,7 @@ export const manifest = defineManifest({
   minIntervalMs: 10_000,
   staleAfterHours: 24 * 16,
   upstream: null,
-  tiers: ['empirical', 'computational', 'interpretive'],
+  tiers: ['formal', 'empirical', 'computational', 'interpretive'],
   file: { urls: Object.keys(ENTRIES).map((article) => ARTICLES + article) },
   license: {
     spdx: 'CC-BY-SA-4.0',

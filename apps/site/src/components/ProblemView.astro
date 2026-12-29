@@ -94,7 +94,10 @@ const groups = [
       ? 'The main part is not open. Some other versions are, and they are listed below.'
       : page.disproved
         ? 'This settles the question as it was asked. What is true instead can still be open.'
-        : 'No part that we list is still open.',
+        : page.claimedTitle === 'Claimed'
+          ? // Nobody has checked the proof, so the question can still be open.
+            null
+          : 'No part that we list is still open.',
   },
 ];
 if (page.openFirst) groups.reverse();
