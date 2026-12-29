@@ -19,6 +19,20 @@ describe('pickBest', () => {
     const state = emptyState();
     const data = { explanations: [{ problem_id: 'P1' }] } as never;
     expect([...pickBest(FILE, '1', data, state).start]).toEqual(['P2']);
+    const drop = (problem_id: string, prompt_version: string) =>
+      state.dropped.push({
+        problem_id,
+        prompt_version,
+        based_on: [],
+        at: '2026-12-27T00:00:00Z',
+        reasons: [],
+        usd: 0,
+      });
+    drop('P2', 'fields-1');
+    drop('P3', 'fields-1');
+    expect([...pickBest(FILE, '9', data, state).start]).toEqual(['P3']);
+    drop('P3', 'fields-exact-1');
+    expect([...pickBest(FILE, '9', data, state).start]).toEqual([]);
     expect([...pickBest(FILE, '0', data, state).start]).toEqual([]);
     expect([...pickBest(FILE, 'P3, P2', data, state).start]).toEqual(['P3', 'P2']);
     expect(() => pickBest(FILE, 'P9', data, state)).toThrow('Not on the list: P9');

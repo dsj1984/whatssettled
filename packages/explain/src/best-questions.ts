@@ -3,7 +3,7 @@ import type { Dataset } from '@whatssettled/core';
 import { parse } from 'yaml';
 import { z } from 'zod';
 import { isReadable } from './references.ts';
-import type { BestQuestions } from './select.ts';
+import { type BestQuestions, isExactVersion } from './select.ts';
 import type { ExplainState } from './state.ts';
 
 /** Most wanted first. By number, because the titles of many of these fit more than one problem. */
@@ -34,8 +34,12 @@ export function pickBest(
   const all = new Set(file.map(({ id }) => id));
   const exact = new Set(file.filter((each) => each.exact).map(({ id }) => id));
   if (/^\d+$/.test(wanted)) {
+    // One that failed before these prompts existed gets another chance with them.
+    const failed = state.dropped.filter(
+      ({ problem_id, prompt_version }) => !exact.has(problem_id) || isExactVersion(prompt_version),
+    );
     const done = new Set(
-      [...data.explanations, ...state.items, ...state.dropped].map((row) => row.problem_id),
+      [...data.explanations, ...state.items, ...failed].map((row) => row.problem_id),
     );
     const next = [...all].filter((id) => !done.has(id)).slice(0, Number(wanted));
     return { all, exact, start: new Set(next) };

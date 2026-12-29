@@ -100,11 +100,14 @@ export function selectProblems(
     }
   }
   const busy = new Set(state.items.map((item) => item.problem_id));
-  const given = new Set(
-    state.dropped
-      .filter((entry) => promptVersions.includes(entry.prompt_version))
-      .map((entry) => keyOf(entry.problem_id, entry.based_on)),
-  );
+  const givenWith = (wasExact: boolean) =>
+    new Set(
+      state.dropped
+        .filter((entry) => !wasExact || isExactVersion(entry.prompt_version))
+        .filter((entry) => promptVersions.includes(entry.prompt_version))
+        .map((entry) => keyOf(entry.problem_id, entry.based_on)),
+    );
+  const [given, givenExact] = [givenWith(false), givenWith(true)];
   const problemOf = new Map(data.statements.map((row) => [row.id, row.problem_id]));
   const disputed = new Set(
     data.discrepancies
@@ -137,9 +140,12 @@ export function selectProblems(
     if (written && written.state !== 'out_of_date') continue;
     const parts = partsFor(problem.id);
     const basedOn = parts.map((part) => part.version.id);
-    if (parts.length === 0 || given.has(keyOf(problem.id, basedOn))) continue;
-
+    if (parts.length === 0) continue;
     const wording = wordingOf(parts);
+    // One that failed before the exact prompts existed gets another chance with them.
+    const failed = best.exact.has(problem.id) && wording !== 'posed' ? givenExact : given;
+    if (failed.has(keyOf(problem.id, basedOn))) continue;
+
     // The lists of other fields are long, so only what was chosen by hand gets a text.
     const isAsked = wording === 'posed' && asked.has(problem.id);
     const isBest = best.start.has(problem.id);
@@ -221,6 +227,11 @@ export function selectProblems(
       return true;
     })
     .map(({ rank: _rank, number: _number, ...candidate }) => candidate);
+}
+
+/** Whether a text was written with a prompt that also asks for the full question. */
+export function isExactVersion(promptVersion: string): boolean {
+  return promptVersion.includes('-exact-');
 }
 
 function keyOf(problemId: string, basedOn: readonly string[]): string {
