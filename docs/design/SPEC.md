@@ -961,6 +961,20 @@ CREATE TABLE news (                               -- the last news on a well-kno
   source_url      TEXT NOT NULL,
   created_at      TEXT NOT NULL
 );
+CREATE TABLE guesses (                            -- a value that no source of ours gives, see 6.5
+  problem_id      TEXT NOT NULL REFERENCES problems(id),
+  kind            TEXT NOT NULL CHECK (kind IN ('settled_year')),
+  best            INTEGER NOT NULL,
+  earliest        INTEGER NOT NULL,
+  latest          INTEGER NOT NULL,
+  confidence      INTEGER NOT NULL,               -- in percent, measured per kind of evidence
+  evidence        TEXT NOT NULL CHECK (evidence IN ('two_sources','stated','paper_date','unconfirmed','hint','memory')),
+  quotes_json     TEXT NOT NULL,                  -- the passages found word for word, with their links
+  model           TEXT NOT NULL,
+  prompt_version  TEXT NOT NULL,
+  created_at      TEXT NOT NULL,
+  PRIMARY KEY (problem_id, kind)
+);
 CREATE TABLE corrections (
   id              TEXT PRIMARY KEY,
   subject_ref     TEXT NOT NULL,
@@ -2225,6 +2239,8 @@ Pages about a finding or an entry on a list follow the same order with their own
   - Every year is measured against the problems of today, because few sources say when a question was asked. So the chart ends at the percentage that stands everywhere else.
   - What has no date is a pale layer that counts from the start, "Settled, year not recorded". The early years are therefore too high, and the page shows by how much.
   - For birds, mammals and marine species the year is that of the first description, because their lists do not say when they accepted a species. The page says so. For minerals it is the first description, or else the approval. Proteins stay without a year: their list does not say when a protein was first seen.
+  - Where no source gives a year, a model looks for it (`pnpm explain years`), and `guesses` keeps its best guess, a range and a confidence. The owner asked for this on 2026-12-28. The confidence is never the model's own: it says how often guesses with the same evidence were right on questions whose year we knew (`packages/core/src/guesses.ts`). From 70% on, a guess counts in these charts. The weaker ones wait there for more research.
+  - A guess never changes a status and never makes an answer recent, and a year from a source always goes first.
   - Charts that stand together share one scale.
   - The address holds what is open, such as `/progress#math`. Without JavaScript the page has every small chart, and no slider.
 - **Home cards:** every field of an area is a small link, with nothing folded away, over a bar that shows its settled share. The bar takes the place of the dividers that the owner asked for on 2026-12-24, and they picked it on 2026-12-25. A field with fewer than five problems has a thin line and no share. The fields stay in the order of the menu and are never sorted by share. The names are short (`SHORT_NAMES` in `lib/areas.ts`), and the full one is in the link for screen readers.

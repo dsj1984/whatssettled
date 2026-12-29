@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { DIMENSION_NAMES, isDimensionValue } from './dimensions.ts';
+import { GUESS_EVIDENCE } from './guesses.ts';
 import { ID_PATTERNS } from './ids.ts';
 import { jsonObject } from './json.ts';
 import { TIERS } from './vocab/index.ts';
@@ -451,6 +452,33 @@ export const news = z.strictObject({
   created_at: timestamp,
 });
 
+/** What a guess can be about. */
+export const GUESS_KINDS = ['settled_year'] as const;
+
+/**
+ * The best guess at a value that no source of ours gives, with how far to rely on it. It never
+ * changes a status, and what a source says always goes first.
+ */
+export const guess = z
+  .strictObject({
+    problem_id: problemId,
+    kind: z.enum(GUESS_KINDS),
+    best: z.int(),
+    earliest: z.int(),
+    latest: z.int(),
+    /** In percent: how often guesses with this evidence were right when we knew the answer. */
+    confidence: z.int().min(0).max(100),
+    evidence: z.enum(GUESS_EVIDENCE),
+    /** The passages that code found in their texts, word for word. */
+    quotes_json: z.array(z.strictObject({ url: webUrl, quote: text })),
+    model: text,
+    prompt_version: text,
+    created_at: timestamp,
+  })
+  .refine(({ best, earliest, latest }) => earliest <= best && best <= latest, {
+    message: 'The best guess lies outside its own range',
+  });
+
 export const correction = z.strictObject({
   id: text,
   subject_ref: text,
@@ -552,6 +580,7 @@ export type ComputerCheck = z.infer<typeof computerCheck>;
 export type Outcome = z.infer<typeof outcome>;
 export type PartSentence = z.infer<typeof partSentence>;
 export type News = z.infer<typeof news>;
+export type Guess = z.infer<typeof guess>;
 export type PaperProblem = z.infer<typeof paperProblem>;
 export type ExplanationBody = z.infer<typeof explanationBody>;
 export type Citation = z.infer<typeof citation>;

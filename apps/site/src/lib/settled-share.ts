@@ -68,6 +68,11 @@ interface Entry {
   isSettled: boolean;
   /** The day or the year it was settled. Null when nobody says. */
   on: string | null;
+  /**
+   * The year of `on`, or else a good guess at it. Only the charts through the years use it, so
+   * that a guess never makes an answer recent.
+   */
+  year: number | null;
   /** Its fields and every field above them. */
   fields: ReadonlySet<string>;
   medical: boolean;
@@ -80,7 +85,7 @@ interface Entry {
 }
 
 /** What a ring counts: one problem, or one group of a collection. */
-type Unit = Pick<Entry, 'isSettled' | 'on' | 'weight'>;
+type Unit = Pick<Entry, 'isSettled' | 'on' | 'year' | 'weight'>;
 
 export const inProblems = (n: number) =>
   `${n.toLocaleString('en-US')} problem${n === 1 ? '' : 's'}`;
@@ -352,9 +357,12 @@ function entryOf(index: SiteIndex, problem: Problem): Omit<Entry, 'group' | 'wei
   const parts = leadStatements(index, problem.id);
   const isSettled = isSettledProblem(index, problem);
   const dates = isSettled ? parts.map((part) => settledOn(index, part)) : [];
+  const on = dates.every((date) => date) ? (dates.toSorted().at(-1) ?? null) : null;
+  const guessed = isSettled ? index.guessedYearByProblem.get(problem.id) : undefined;
   return {
     isSettled,
-    on: dates.every((date) => date) ? (dates.toSorted().at(-1) ?? null) : null,
+    on,
+    year: on ? Number(on.slice(0, 4)) : (guessed ?? null),
     fields: fieldsWithParents(index, problem),
     medical: index.medical.has(problem.id),
     series: seriesOf(index, problem),
@@ -392,7 +400,7 @@ export const settledWithoutYear = perIndex((index): Problem[] => {
   const entries = allEntries(index);
   return activeProblems(index).filter((_, i) => {
     const entry = entries[i];
-    return entry?.isSettled && entry.on === null && entry.series === 0;
+    return entry?.isSettled && entry.year === null && entry.series === 0;
   });
 });
 
@@ -406,9 +414,15 @@ function unitsOf(entries: readonly Entry[]): Unit[] {
   return [...groups].flatMap(([group, members]) => {
     if (group === null) return members;
     const isSettled = members.every((entry) => entry.isSettled);
+    const enough = isSettled ? DATED * members.length : Number.POSITIVE_INFINITY;
     const days = members.flatMap(({ on }) => on ?? []).toSorted();
-    const isDated = isSettled && days.length >= DATED * members.length;
-    return { isSettled, on: isDated ? (days.at(-1) ?? null) : null, weight: 1 };
+    const years = members.flatMap(({ year }) => year ?? []);
+    return {
+      isSettled,
+      on: days.length >= enough ? (days.at(-1) ?? null) : null,
+      year: years.length >= enough ? Math.max(...years) : null,
+      weight: 1,
+    };
   });
 }
 
@@ -419,12 +433,12 @@ function historyOf(units: readonly Unit[], thisYear: number): History {
   const total = weigh(units);
   const percent = (some: readonly Unit[]) => Math.round((1000 * weigh(some)) / total) / 10;
   const settled = units.filter(({ isSettled }) => isSettled);
-  const dated = settled.filter(({ on }) => on);
+  const dated = settled.filter(({ year }) => year !== null);
   const years = Array.from({ length: thisYear - FIRST_YEAR + 1 }, (_, i) => FIRST_YEAR + i);
   return {
-    undated: percent(settled.filter(({ on }) => !on)),
+    undated: percent(settled.filter(({ year }) => year === null)),
     years: years.map((year) =>
-      percent(dated.filter(({ on }) => year === thisYear || Number(on?.slice(0, 4)) <= year)),
+      percent(dated.filter((unit) => year === thisYear || (unit.year ?? year) <= year)),
     ),
   };
 }

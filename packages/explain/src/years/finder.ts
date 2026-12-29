@@ -18,7 +18,7 @@ import {
 import type { YearGuess, YearItem, YearState } from './state.ts';
 
 const YEARS_ROUND = 'years-trial';
-const READER: ModelName = 'claude-sonnet-5-6';
+export const READER: ModelName = 'claude-sonnet-5-6';
 const MAX_OUTPUT_TOKENS = 4_000;
 /**
  * What is set aside for one search. What it brings back is not known beforehand, so this is a
@@ -129,7 +129,7 @@ function linksFor(data: Dataset, versions: CurrentVersions) {
 /**
  * Finds the year in which a question was settled. One request reads what we have, and a second
  * searches the web when that does not state it. Code looks for every quote in its text, and
- * grades a guess by what was found. It only writes guesses down: no page shows them.
+ * grades a guess by what was found. `guessesFrom` makes rows of the results.
  */
 export class YearFinder {
   readonly #work: YearWork;

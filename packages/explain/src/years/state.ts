@@ -1,18 +1,7 @@
+import { GUESS_EVIDENCE } from '@whatssettled/core';
 import { z } from 'zod';
 import { batchSchema, StateFile } from '../state.ts';
 import { yearReplySchema } from './schema.ts';
-
-/** What a year rests on, strongest first. Code decides it, never the model alone. */
-export const EVIDENCE = [
-  'two_sources',
-  'stated',
-  'paper_date',
-  /** It quotes a text, and code did not find the passage there. */
-  'unconfirmed',
-  'hint',
-  'memory',
-] as const;
-export type Evidence = (typeof EVIDENCE)[number];
 
 const guess = z.strictObject({
   ...yearReplySchema.shape,
@@ -24,7 +13,7 @@ const guess = z.strictObject({
       confirmed: z.boolean(),
     }),
   ),
-  evidence: z.enum(EVIDENCE),
+  evidence: z.enum(GUESS_EVIDENCE),
   stage: z.enum(['years', 'years-search']),
 });
 export type YearGuess = z.infer<typeof guess>;
@@ -54,7 +43,7 @@ const result = item
 const stateSchema = z.strictObject({
   batches: z.array(batchSchema),
   items: z.array(item),
-  /** Every guess is kept, the weaker ones too. No page shows them. */
+  /** Every guess is kept, the weaker ones too. `guessesFrom` makes rows of them. */
   results: z.array(result),
 });
 export type YearState = z.infer<typeof stateSchema>;

@@ -2,6 +2,7 @@ import {
   answeredProblems,
   currentPositions,
   type Dataset,
+  ENOUGH_CONFIDENCE,
   evaluateClaims,
   medicalProblems,
   versionNumber,
@@ -98,6 +99,12 @@ export function indexDataset(data: Dataset, info: DataInfo) {
       data.part_sentences
         .filter((row) => row.state === 'ai_checked')
         .map((row) => [row.statement_id, row]),
+    ),
+    /** The year it was settled, by a guess that is good enough to count in a chart. */
+    guessedYearByProblem: new Map(
+      data.guesses
+        .filter((row) => row.kind === 'settled_year' && row.confidence >= ENOUGH_CONFIDENCE)
+        .map((row) => [row.problem_id, row.best]),
     ),
     newsByProblem: new Map(data.news.map((row) => [row.problem_id, row])),
     answered: answeredProblems(data),
