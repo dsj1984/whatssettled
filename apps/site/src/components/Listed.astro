@@ -4,6 +4,7 @@ import type { ListedAnswer } from '../lib/listed-answer.ts';
 import type { NewsLine } from '../lib/problem-page.ts';
 import { abstractToHtml, statementToHtml } from '../lib/text.ts';
 import Answer from './Answer.astro';
+import Facts from './Facts.astro';
 import Mark from './Mark.astro';
 import Section from './Section.astro';
 import TopicLists from './TopicLists.astro';
@@ -96,20 +97,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
     </tbody>
   </table>
 </Section>
-{
-  facts.length > 0 && (
-    <Section title="Details" note={says?.source ? `As given by ${says.source}.` : undefined}>
-      <dl class="facts">
-        {facts.map((fact) => (
-          <div>
-            <dt>{fact.name}</dt>
-            <dd>{fact.url ? <a href={fact.url}>{fact.value}</a> : fact.value}</dd>
-          </div>
-        ))}
-      </dl>
-    </Section>
-  )
-}
+<Facts facts={facts} note={says?.source ? `As given by ${says.source}.` : undefined} />
 {
   papers.length > 0 && (
     <Section title="Papers about it" prose>

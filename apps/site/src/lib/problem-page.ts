@@ -5,6 +5,7 @@ import {
   dimensionsFor,
   type Explanation,
   type ExplanationBody,
+  factsOf,
   isQuoted,
   leanBeside,
   type News,
@@ -14,6 +15,7 @@ import {
   problemPath,
   type Question,
   type Statement,
+  type StatementFact,
   type StatementLean,
   statementPath,
   type Tier,
@@ -152,6 +154,11 @@ export interface ProblemPage {
   finding: Finding | null;
   /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
   listed: Listed | null;
+  /**
+   * For a page about proofs whose question comes from a list: our wording, unless the page opens
+   * with a question already, and what else the list says. Null for every other page.
+   */
+  asked: { text: string | null; facts: StatementFact[] } | null;
   /** What the source of a listed page answers. Null when our own text says it. */
   answer: ListedAnswer | null;
   claimedTitle: string;
@@ -529,6 +536,14 @@ function collectionOf(index: SiteIndex, problem: Problem): SeriesSlug | null {
   return SERIES[seriesOf(index, problem) - 1]?.slug ?? null;
 }
 
+function askedOf(index: SiteIndex, main: Statement | null, hasQuestion: boolean) {
+  const wording = (index.versionsByStatement.get(main?.id ?? '') ?? []).at(-1);
+  if (!wording || wording.kind === 'formal') return null;
+  const text = wording.context_json.our_words && !hasQuestion ? wording.body : null;
+  const facts = factsOf(wording.context_json);
+  return text || facts.length > 0 ? { text, facts } : null;
+}
+
 export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPage {
   const main = mainPart(index, problem);
   const mainFirst = (parts: readonly Statement[]) =>
@@ -617,16 +632,19 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
   ].flatMap((row) => row?.created_at ?? []);
   const { listed, answer } = withAnswer(index, problem, outcome !== null);
   if (listed?.says?.source) credits.add(listed.says.source);
+  const question = questionOf(index, problem.id);
+  const finding = listed ? null : buildFinding(index, problem);
   return {
     id: problem.id,
     path: problemPath(problem),
     title: problem.title,
     fields: fields.map((f) => ({ id: f.id, name: f.name })),
     caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
-    question: questionOf(index, problem.id),
+    question,
     questionNote: questionNote(index, problem.id),
-    finding: listed ? null : buildFinding(index, problem),
+    finding,
     listed,
+    asked: listed || finding ? null : askedOf(index, main, question !== null),
     answer,
     claimedTitle: claimedTitle(
       lead.map((s) => headlineOf(index, s).headline_rule).filter((rule) => !isOpen(rule)),

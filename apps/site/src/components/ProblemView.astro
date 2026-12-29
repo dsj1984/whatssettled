@@ -7,7 +7,7 @@ import { COLLECTION_TEXTS } from '../lib/collection-text.ts';
 import { reportUrl } from '../lib/links.ts';
 import { checksOf } from '../lib/page-dates.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
-import { formatDate, formatDateTime, inlineToText } from '../lib/text.ts';
+import { formatDate, formatDateTime, inlineToText, statementToHtml } from '../lib/text.ts';
 import type { ProblemView } from '../problem-pages/stored.ts';
 import Answer from './Answer.astro';
 import Collection from './Collection.astro';
@@ -16,6 +16,7 @@ import DateLine from './DateLine.astro';
 import DifferNotes from './DifferNotes.astro';
 import ExactStatement from './ExactStatement.astro';
 import Explanation from './Explanation.astro';
+import Facts from './Facts.astro';
 import Finding from './Finding.astro';
 import Inline from './Inline.astro';
 import Listed from './Listed.astro';
@@ -47,7 +48,9 @@ const LONG_TITLE = 60;
 const exact = page.statements[0]?.formal[0] ?? null;
 const ours = page.explanation?.body.exact_statement;
 const hasStatement =
-  ours !== undefined || page.lean !== null || (isProof && (exact !== null || !page.explanation));
+  ours !== undefined ||
+  page.lean !== null ||
+  (isProof && (exact !== null || !(page.explanation || page.asked?.text)));
 const shared = page.collection && COLLECTION_TEXTS[page.collection];
 const area = areaOf(page.fields[0]?.id);
 const several = page.statements.length > 1;
@@ -194,6 +197,12 @@ const ENOUGH_TO_JUMP = 4;
         {groups.filter(({ rows, empty }) => rows.length === 0 && empty).map(({ empty }) => <p class="foot">{empty}</p>)}
       </Answer>
     )}
+    {page.asked?.text && (
+      <Section title="The question" prose>
+        <Fragment set:html={statementToHtml(page.asked.text)} />
+        <p class="small dim">In our own words. The sources below have the exact question.</p>
+      </Section>
+    )}
     {page.outcome && !listed && <Outcome {...page.outcome} />}
     {
       page.unreachable.map((note) => (
@@ -225,6 +234,7 @@ const ENOUGH_TO_JUMP = 4;
       )
     }
     {!page.contested && <DifferNotes notes={page.differ} />}
+    {page.asked && <Facts facts={page.asked.facts} />}
 
     {page.explanation && <Explanation {...page.explanation} />}
     {shared && <Collection text={shared} />}
