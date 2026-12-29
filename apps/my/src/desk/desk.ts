@@ -311,18 +311,33 @@ export class Desk {
         this.#store.all('DELETE FROM leases WHERE job_id = ?', id);
         totals.gone += 1;
       }
+      this.#note('synced_at', now);
       this.#store.all('DELETE FROM sessions WHERE expires_at <= ?', now);
       this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
       return totals;
     });
   }
 
+  #note(name: string, value: unknown) {
+    this.#store.all(
+      'INSERT INTO facts VALUES (?1, ?2) ON CONFLICT (name) DO UPDATE SET value = ?2',
+      name,
+      JSON.stringify(value),
+    );
+  }
+
   /** The names of the fields that jobs are in, by ID. */
   setFields(fields: Record<string, string>): void {
-    this.#store.all(
-      "INSERT INTO facts VALUES ('fields', ?1) ON CONFLICT (name) DO UPDATE SET value = ?1",
-      JSON.stringify(fields),
-    );
+    this.#note('fields', fields);
+  }
+
+  /** Whether the list of jobs still arrives. */
+  health(): { open_jobs: number; synced_at: number | null } {
+    const synced = this.#first("SELECT value FROM facts WHERE name = 'synced_at'")?.value;
+    return {
+      open_jobs: this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'open'"),
+      synced_at: synced ? one<number>(synced) : null,
+    };
   }
 
   fields(): Record<string, string> {

@@ -128,5 +128,6 @@ first two.
 | `/work` | Take jobs, copy them into an AI chat, paste its reply |
 | `/you` | Dashboard, history, and what a person's agents may do |
 | `/settings` | Sign-in accounts, a download of all we hold, and deleting the account |
+| `/health.json` | How many jobs are open, and minutes since the list was last read. For `monitor.yml` |
 | `/authorize` | Asks whether an AI app may connect |
 | `POST /mcp` | For a connected app: `next_jobs` and `send_answers`. `/oauth/` and `/.well-known/` belong to connecting |
