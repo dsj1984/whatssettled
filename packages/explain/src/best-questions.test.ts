@@ -45,6 +45,26 @@ it('has a list that names each problem once', async () => {
   expect(new Set(file.map(({ id }) => id)).size).toBe(file.length);
 });
 
+it('does not pay for a theorem of which it can read nothing but the name', async () => {
+  const data = sampleData(1);
+  putInWords(data, 'P1');
+  for (const row of data.statement_versions) row.body = null;
+  const state = emptyState();
+  const explainer = new Explainer({
+    data,
+    state,
+    model: { submit: async () => 'batch_1', collect: async () => null },
+    extra: new ExtraReading([], data),
+    reader: fakeReader({ read: async () => null }),
+    best: pickBest(FILE, '1', data, state),
+    rounds: { best: 'best-questions' },
+    save: async () => {},
+  });
+  await explainer.advance();
+  expect(state.batches).toEqual([]);
+  expect(state.dropped[0]?.reasons[0]).toContain('nothing to read');
+});
+
 it('asks for the full statement only where the page lacks it, and pays from its own money', async () => {
   const data = sampleData(3);
   putInWords(data, 'P1');
@@ -74,7 +94,7 @@ it('asks for the full statement only where the page lacks it, and pays from its 
     extra: new ExtraReading([], data),
     reader: {
       ...fakeReader({
-        readAsked: async (id) => `Question ${id} about curves`,
+        readAsked: async (id) => `Question ${id} about curves. ${'Is it so? '.repeat(80)}`,
         linksIn: async () => ['https://arxiv.org/abs/2007.03528'],
       }),
       read: async (url) => {

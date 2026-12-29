@@ -76,7 +76,8 @@ function packText(pack: Pack): string {
 
 // Without this, half of the texts on papers said that the paper's summary names no use.
 const NO_SOURCES = `Readers do not see the pack. Never speak of the source, the paper's summary or the \
-list, and never say that no use is named: say what the subject is about instead.`;
+list, and never say that no use is named: say what the subject is about instead. \
+Do not say why people study it unless an entry says so: say what a yes and a no would tell.`;
 
 export function draftRequest(pack: Pack): string {
   return `${packText(pack)}\n\nWrite the explanation. ${NO_SOURCES}`;

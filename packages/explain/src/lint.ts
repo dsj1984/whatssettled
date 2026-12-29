@@ -29,7 +29,12 @@ const STATUS =
 
 /** Our own words for the material the model gets, which readers have never seen. */
 const OUR_WORDS =
-  /\bthe (?:pack|sources? (?:for|of|behind) this page)\b|\b(?:source|summary|abstract|list|paper)s?\b[^.]{0,60}\b(?:names?|describes?|mentions?|gives?|documents?) no\b/iu;
+  /\bthe (?:pack|sources? (?:for|of|behind) this page)\b|\b(?:sources?|summary|abstract|paper)\b[^.]{0,60}\b(?:names?|describes?|mentions?|documents?|records?|states?) no\b/iu;
+
+/** A writer with too little to go by says so, in place of the statement. */
+const NO_STATEMENT =
+  /\bno (?:formal|exact|full|precise) (?:statement|claim|formulation)\b|\bstatement\b[^.]{0,60}\bis (?:not (?:given|reproduced|stated)|missing)\b|\bonly (?:by|its) (?:the )?(?:name|title)\b/iu;
+const ASKS_FOR_STATEMENT = /^What does\b.*\b(?:say|state|claim|ask)\?$/iu;
 
 interface Passage {
   readonly where: string;
@@ -227,6 +232,9 @@ function exactProblems(
     ...(words < min || words > max
       ? [`exact_statement has ${words} words. It needs ${min} to ${max}.`]
       : []),
+    ...(exact.some(({ text }) => NO_STATEMENT.test(text))
+      ? ['exact_statement says that the statement is missing. Give the statement.']
+      : []),
     ...exact.flatMap((each, index) => {
       const passage = { where: `exact_statement[${index}]`, ...each };
       return [
@@ -241,6 +249,34 @@ function exactProblems(
   ];
 }
 
+/**
+ * What code can mend without a new draft: it leaves out a term that is explained at too great
+ * a length, and sentences that speak of the pack.
+ */
+export function mendDraft(draft: Draft): Draft {
+  const mended = (paragraphs: Draft['what_is_asked']) =>
+    paragraphs
+      .map(({ text, cites }) => ({
+        text: OUR_WORDS.test(readable(text))
+          ? text
+              .split(/(?<=[.?!]) (?=\p{Lu})/u)
+              .filter((sentence) => !OUR_WORDS.test(readable(sentence)))
+              .join(' ')
+          : text,
+        cites,
+      }))
+      .filter(({ text }) => text !== '');
+  return {
+    ...draft,
+    why_it_matters: mended(draft.why_it_matters),
+    real_world: { ...draft.real_world, text: mended(draft.real_world.text) },
+    terms: draft.terms.filter(
+      ({ term, meaning }) =>
+        sentenceProblems({ where: 'terms', text: `${term}: ${meaning}` }).length === 0,
+    ),
+  };
+}
+
 /** The rules of SPEC 4.6 and 6.7 that code can check. Each problem is written for the writer. */
 export function lintDraft(
   draft: Draft,
@@ -253,6 +289,9 @@ export function lintDraft(
   const problems = [
     ...sizeProblems(draft),
     ...(needsExact ? exactProblems(draft.exact_statement ?? [], byId) : []),
+    ...(ASKS_FOR_STATEMENT.test(draft.one_line.text)
+      ? ['one_line asks what the statement is. Ask what it states.']
+      : []),
     ...passages.flatMap((passage) => [
       ...citeProblems(passage, byId),
       ...markupProblems(passage),
