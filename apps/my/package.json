@@ -1,0 +1,21 @@
+{
+  "name": "@whatssettled/my",
+  "version": "0.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "serve": "wrangler dev --port 8790",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@whatssettled/core": "workspace:*",
+    "hono": "5.0.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "wrangler": "4.175.0"
+  }
+}

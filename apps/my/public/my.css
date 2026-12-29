@@ -1,0 +1,374 @@
+/* The look of whatssettled.com, in what these few pages need of it. */
+@font-face {
+  font-family: "Figtree";
+  src: url(/figtree-latin-wght-normal.woff2) format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fbfbfd, #0e1014);
+  --card: light-dark(#fff, #171a20);
+  --panel: light-dark(#f1f3f6, #1e222a);
+  --ink: light-dark(#101218, #eef0f5);
+  --ink-2: light-dark(#474d59, #b3b9c6);
+  --line: light-dark(#e4e6ec, #2c313b);
+  --edge: light-dark(#8a909c, #747b8a);
+  --link: light-dark(#1d2f96, #b9c5ff);
+  --glow:
+    radial-gradient(50% 60% at 12% 0, light-dark(#2f4bd824, #8ea2ff2b), transparent),
+    radial-gradient(45% 55% at 42% -8%, light-dark(#0096a621, #35bccb26), transparent),
+    radial-gradient(45% 55% at 68% -6%, light-dark(#8c1f721f, #e07cc426), transparent),
+    radial-gradient(45% 60% at 95% 0, light-dark(#d9780026, #f0a04b26), transparent);
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  /* biome-ignore lint/complexity/noImportantStyles: a later display rule must not reveal it. */
+  display: none !important;
+}
+body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    1.0625rem / 1.6 "Figtree",
+    system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: min(40rem, 100%);
+  background: var(--glow);
+}
+.wrap {
+  width: 100%;
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+main {
+  flex: 1 0 auto;
+  padding-block: 1.5rem 4rem;
+}
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+h1 {
+  margin: 0.75rem 0 1.5rem;
+  font-size: clamp(2.125rem, 1.6rem + 2.6vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+h1.long {
+  font-size: clamp(1.625rem, 1.3rem + 1.6vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+p {
+  margin: 0 0 1rem;
+  max-width: 66ch;
+}
+.lead {
+  font-size: 1.1875rem;
+  color: var(--ink-2);
+}
+.dim {
+  color: var(--ink-2);
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.25rem 0.5rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.top nav {
+  display: flex;
+  gap: 1.25rem;
+}
+.top nav a {
+  padding-block: 0.375rem;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+.top nav a:hover,
+.top nav a[aria-current] {
+  color: var(--ink);
+}
+.top nav a[aria-current] {
+  box-shadow: inset 0 -2px var(--link);
+  font-weight: 600;
+}
+.hero {
+  padding-block: clamp(2rem, 8vw, 5rem) 2rem;
+}
+.card {
+  margin: 0 0 1.25rem;
+  padding: 1.375rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--card);
+}
+.card > :last-child,
+.prose > :last-child {
+  margin-bottom: 0;
+}
+.note {
+  border-color: var(--edge);
+}
+.steps,
+.tiles,
+.list {
+  padding: 0;
+  list-style: none;
+}
+.steps {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  margin: 0;
+}
+.steps .card,
+.tiles .card {
+  margin: 0;
+}
+.tiles {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  margin: 0 0 1.25rem;
+}
+.tiles .card {
+  color: var(--ink-2);
+  line-height: 1.35;
+}
+.tiles b {
+  display: block;
+  margin-bottom: 0.375rem;
+  color: var(--ink);
+  font-size: 2rem;
+  line-height: 1;
+}
+.list {
+  margin: 0 0 1.25rem;
+}
+.list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+.list li:first-child {
+  border-top: 0;
+}
+.list.card {
+  padding-block: 0.625rem;
+}
+.list li > :last-child {
+  flex: 0 0 auto;
+  max-width: 50%;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+td {
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-top: 1px solid var(--line);
+  vertical-align: top;
+}
+tbody tr:first-child td {
+  border-top: 0;
+}
+td small {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+.row,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+.chips {
+  margin-bottom: 0.875rem;
+}
+.btn,
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.375rem 1.25rem;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.quiet,
+.chip {
+  border-color: var(--edge);
+  background: var(--card);
+  color: var(--ink);
+}
+.chip {
+  position: relative;
+  padding-inline: 1rem;
+  font-weight: 500;
+}
+.chip input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.chip:has(:checked),
+.chip[aria-current] {
+  border-color: var(--link);
+  box-shadow: inset 0 0 0 1px var(--link);
+  color: var(--link);
+  font-weight: 600;
+}
+.chip:has(:checked)::before {
+  content: "✓" / "";
+  margin-right: 0.375rem;
+}
+.chip:has(:focus-visible) {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+}
+fieldset {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+legend {
+  margin-bottom: 0.5rem;
+  padding: 0;
+  font-weight: 600;
+}
+summary {
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+}
+textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--edge);
+  border-radius: 0.875rem;
+  background: var(--panel);
+  color: var(--ink);
+  font:
+    0.875rem / 1.5 ui-monospace,
+    "SF Mono",
+    Menlo,
+    Consolas,
+    monospace;
+  resize: vertical;
+}
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.prose h2 {
+  margin-top: 2rem;
+}
+.prose ul {
+  max-width: 66ch;
+  padding-left: 1.25rem;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding-block: 1.5rem;
+  font-size: 0.9375rem;
+}
+.skip,
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  width: auto;
+  height: auto;
+  padding: 0.5rem 1rem;
+  background: var(--card);
+  clip-path: none;
+}
+@media (max-width: 40rem) {
+  .list li {
+    flex-direction: column;
+  }
+  .list li > :last-child {
+    max-width: none;
+  }
+  tr,
+  td {
+    display: block;
+  }
+  td,
+  tbody tr:first-child td {
+    padding: 0;
+    border: 0;
+  }
+  tr {
+    padding-block: 0.75rem;
+    border-top: 1px solid var(--line);
+  }
+  tbody tr:first-child {
+    border-top: 0;
+  }
+}

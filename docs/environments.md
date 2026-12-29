@@ -11,6 +11,8 @@ contains a secret value.
 | Preview | One address per pull request that touches the site or packages, hidden from search engines. The link is on the pull request, under "View deployment" | `preview.yml`, on every push |
 | Production | The Worker `whatssettled`, at `whatssettled.com`. Its `workers.dev` address shows the same, hidden from search engines | `deploy.yml`, on every merge to `main` and after each data run |
 
+The Worker `whatssettled-my`, at `my.whatssettled.com`, is apart from these. `my.yml` publishes it when a merge changes it. It has no previews.
+
 Previews and production both show the head of the public data repository.
 A preview has no downloads: the binding to their bucket could also write to it, and a
 preview runs code that is not merged yet.
@@ -27,6 +29,8 @@ Pull requests from forks get no preview, because they get no secrets.
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |
+| `SIGNIN_GITHUB_ID`, `SIGNIN_GITHUB_SECRET`, `SIGNIN_GOOGLE_ID`, `SIGNIN_GOOGLE_SECRET` | The sign-in of `apps/my`. A provider without its two values has no button. `my.yml` hands them to the Worker, where they have no `SIGNIN_` in front | Actions secrets, in the code repository |
+| `OPEN`, `ALLOWED` | Whether everybody may sign in at `my.whatssettled.com`, and which accounts may before that. Not secrets | `apps/my/wrangler.jsonc` |
 | `ACCESS_TEAM`, `ACCESS_AUDIENCE` | Whose signature opens `/admin`. Not secrets. Without them it is closed, as in previews | `apps/site/wrangler.jsonc` |
 | `CHROMIUM_PATH` | A browser for the end-to-end tests other than Playwright's own | Your shell, if needed |
 
@@ -41,6 +45,8 @@ configuration from code that is already merged.
 | R2 bucket `whatssettled-data` | Raw responses. **Private**: some sources do not let their text be republished | By hand, once |
 | R2 bucket `whatssettled-downloads` | Public bulk files, and under `assets/` the stylesheets, scripts and fonts of every version. The Worker serves those to a page that loads while a deploy is under way. Under `admin/` one file that is not public: how many pages were complete, by day | `publish-downloads.ts`, at the first deploy |
 | Access application for `whatssettled.com/admin` | Who may sign in, by email address, for 24 hours at a time. The deploy token cannot change it | By hand, in the dashboard under Zero Trust |
+| Durable Object `DeskObject` of `whatssettled-my` | Volunteers' accounts, settings and answers, and the jobs. Cloudflare can restore any moment of the last 30 days | `apps/my/wrangler.jsonc`, at the first deploy |
+| Rate limit namespace `7201` | Forms and sign-ins of `apps/my`, per person or address | Same |
 | Rate limit namespaces `7101` and `7102` | API requests per address, in production and in previews | `wrangler.jsonc` |
 
 ## Domains and DNS
@@ -50,6 +56,7 @@ All four domains use Cloudflare's name servers.
 | Host | Answered by |
 | --- | --- |
 | `whatssettled.com` | Custom domain of the Worker `whatssettled` |
+| `my.whatssettled.com` | Custom domain of the Worker `whatssettled-my` |
 | `www.whatssettled.com`, `isitsettled.com`, `www.isitsettled.com`, `problemregistry.com`, `www.problemregistry.com`, `whatissettled.com`, `www.whatissettled.com` | Custom domains of the Worker `whatssettled-redirects`, which sends each to the same path on `whatssettled.com` |
 
 Cloudflare creates the DNS records and certificates when a Worker with a custom

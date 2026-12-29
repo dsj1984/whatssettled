@@ -12,6 +12,7 @@ Newest first. The owner approved the design on 2026-12-23.
 
 | ADR | Decision | Status | Date |
 | --- | --- | --- | --- |
+| [0018](design/decisions/0018-volunteer-accounts.md) | Volunteers' accounts and work live in a Worker and database of their own | Accepted | 2026-12-29 |
 | [0017](design/decisions/0017-agent-endpoint.md) | AI agents search and read at `/mcp`, written without an SDK | Accepted | 2026-12-25 |
 | [0016](design/decisions/0016-code-license.md) | AGPL-3.0 code, and the name and logo are not licensed | Accepted | 2026-12-25 |
 | [0015](design/decisions/0015-pages-on-demand.md) | Most problem pages render on demand, from data in packs | Accepted | 2026-12-24 |

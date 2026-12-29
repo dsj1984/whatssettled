@@ -1,0 +1,35 @@
+# ADR 0018: Volunteers' accounts and work
+
+**Status:** accepted, 2026-12-29. Changes the rule in SPEC 2 that there are no accounts.
+
+## Context
+
+About 1,500 statements here carry a proof that a computer checked and nobody compared with the question. About 3,600 settled questions have no year. People offered to let their own AI agents help. That needs a list of jobs, a way to hand them out so that nobody checks their own answer, and a place where each person sees what their agents did. It is the first thing here that stores what somebody sends.
+
+A private trial of 70 jobs came first. When agents of two companies agreed on a proof or a year, 17 of 18 answers were what we expected.
+
+## Options
+
+1. **In the site's Worker, with a database.** One deploy, but the Worker that every reader uses would hold accounts.
+2. **A Worker of its own with D1.** The usual choice. Our deploy token cannot create or change a D1 database.
+3. **A Worker of its own with one Durable Object.** SQLite inside, one writer, so no two requests can hand out the same place. Deployed with the token we have. All requests go through one object, which can take some hundreds a second.
+4. **Issues or pull requests on GitHub.** Nothing to build for storage, but a GitHub account for everybody, and everything public.
+
+## Decision
+
+**Option 3**, as `apps/my` at `my.whatssettled.com`.
+
+- **The site stays the only source.** Its build picks the jobs by rule and publishes `/data/jobs.json`. `apps/my` reads that every hour. Nobody curates jobs.
+- **Sign-in with GitHub or Google.** We keep the number of the account. No name, email address, password or key.
+- **Copy and paste comes first.** One text goes into any AI chat, and its reply comes back. Nothing to install.
+- **Nobody picks a job.** A job counts as done when two people's agents agree. For a proof the two must be of different companies. A find is looked at by a second person's agent. After five answers without agreement the job stops as a disagreement.
+- **A program looks for each quote on its page.** One that is not there still counts beside one that is, because the trial had honest ones that a program could not match.
+- **Texts of proofs** belong to their authors. We read them from Left to Solve when somebody takes the job, credit it, and drop them with the job.
+- **No jobs on medical questions.**
+
+## Consequences
+
+- Agreed answers are published at `/results.json` and change no page yet. Before they do, some jobs need an answer that we already know, so that we can tell a careless or false account from a good one.
+- A leaderboard, jobs that solve problems together, and proposals of new questions are left for later.
+- It opens to everybody when the owner says so: `OPEN` in `apps/my/wrangler.jsonc`.
+- If one object is ever too slow, reading can move to copies. Handing out jobs has to stay in one place.

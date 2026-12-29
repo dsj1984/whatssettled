@@ -17,5 +17,11 @@
     "forceConsistentCasingInFileNames": true,
     "noEmit": true
   },
-  "include": ["*.ts", "tests/**/*.ts", "packages/**/*.ts", "apps/redirects/**/*.ts"]
+  "include": [
+    "*.ts",
+    "tests/**/*.ts",
+    "packages/**/*.ts",
+    "apps/redirects/**/*.ts",
+    "apps/my/**/*.ts"
+  ]
 }

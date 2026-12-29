@@ -1,0 +1,317 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { createApp, type Setup } from './app.ts';
+import type { Desk } from './desk/desk.ts';
+import { memoryDesk, remote } from './desk/testing.ts';
+import { SAMPLE_ENTRY, SAMPLE_JOBS } from './testing.ts';
+
+const ORIGIN = 'https://my.example.com';
+const NOW = Date.UTC(2026, 11, 29);
+const PAGE = `<html><head><title>x</title></head><body><p>${'Words. '.repeat(100)}The proof was announced in&nbsp;1976 by two people.</p></body></html>`;
+
+let desk: Desk;
+let setup: Setup;
+let account: number;
+let web: Record<string, () => Response>;
+
+beforeEach(() => {
+  desk = memoryDesk();
+  desk.sync(SAMPLE_JOBS, NOW);
+  desk.setFields({ mathematics: 'Mathematics' });
+  account = 1;
+  web = {
+    'https://github.test/login/oauth/access_token': () => Response.json({ access_token: 't' }),
+    'https://api.github.test/user': () =>
+      Response.json({ id: account, login: 'x', email: 'a@b.example' }),
+    'https://left.test/api/problems/odd-sum': () => Response.json(SAMPLE_ENTRY),
+    'https://news.example/four': () =>
+      new Response(PAGE, { headers: { 'Content-Type': 'text/html' } }),
+  };
+  setup = {
+    desk: remote(desk),
+    fetch: (async (input: string) =>
+      web[input]?.() ?? new Response('', { status: 404 })) as typeof fetch,
+    now: () => NOW,
+    statements: 'https://left.test',
+    open: true,
+    allowed: ['github:1'],
+    isOverLimit: async () => false,
+    auth: {
+      origin: ORIGIN,
+      github: { id: 'gh', secret: 's' },
+      github_site: 'https://github.test',
+      github_api: 'https://api.github.test',
+    },
+  };
+});
+
+/** A browser that keeps its cookies. */
+class Visitor {
+  readonly #app = createApp(() => setup);
+  readonly cookies = new Map<string, string>();
+
+  async ask(path: string, form?: Record<string, string>, headers: Record<string, string> = {}) {
+    const response = await this.#app.request(`${ORIGIN}${path}`, {
+      method: form ? 'POST' : 'GET',
+      headers: {
+        Cookie: [...this.cookies].map(([name, value]) => `${name}=${value}`).join('; '),
+        ...(form && { Origin: ORIGIN }),
+        ...headers,
+      },
+      ...(form && { body: new URLSearchParams(form) }),
+    });
+    for (const line of response.headers.getSetCookie()) {
+      const [, name, value] = /^([^=]+)=([^;]*)/.exec(line) as unknown as [string, string, string];
+      if (/max-age=0/i.test(line)) this.cookies.delete(name);
+      else this.cookies.set(name, value);
+    }
+    return response;
+  }
+
+  async signIn(next = '') {
+    const start = await this.ask(`/auth/github${next}`);
+    const state = new URL(start.headers.get('Location') as string).searchParams.get('state');
+    return this.ask(`/auth/github/callback?code=c&state=${state}`);
+  }
+}
+
+const visitor = async (number: number) => {
+  account = number;
+  const someone = new Visitor();
+  expect((await someone.signIn()).headers.get('Location')).toBe('/work');
+  return someone;
+};
+
+describe('signing in', () => {
+  it('asks for no scope, and keeps only the number of the account', async () => {
+    const someone = new Visitor();
+    const start = await someone.ask('/auth/github');
+    const { origin, searchParams } = new URL(start.headers.get('Location') as string);
+    expect(origin).toBe('https://github.test');
+    expect(searchParams.get('scope')).toBeNull();
+    expect(searchParams.get('code_challenge_method')).toBe('S256');
+    expect(searchParams.get('redirect_uri')).toBe(`${ORIGIN}/auth/github/callback`);
+    const user = await visitor(7);
+    const mine = await (await user.ask('/settings/data.json')).json();
+    expect(mine).toMatchObject({ accounts: [{ provider: 'github', account: '7' }], answers: [] });
+    expect(JSON.stringify(mine)).not.toContain('a@b.example');
+  });
+
+  it('sets a cookie that scripts and other sites cannot use', async () => {
+    const response = await new Visitor().signIn();
+    const session = response.headers
+      .getSetCookie()
+      .find((line) => line.startsWith('__Host-session'));
+    expect(session).toMatch(/Path=\/.*HttpOnly.*Secure.*SameSite=Lax/i);
+  });
+
+  it('refuses a callback that this browser did not begin', async () => {
+    const someone = new Visitor();
+    expect((await someone.ask('/auth/github/callback?code=c&state=x')).status).toBe(400);
+    await someone.ask('/auth/github');
+    expect((await someone.ask('/auth/github/callback?code=c&state=x')).status).toBe(400);
+    expect(someone.cookies.size).toBe(0);
+  });
+
+  it('never leads to another site', async () => {
+    for (const next of ['https://evil.example', '//evil.example', '/\\evil.example']) {
+      const response = await new Visitor().signIn(`?next=${encodeURIComponent(next)}`);
+      expect(response.headers.get('Location')).toBe('/work');
+    }
+  });
+
+  it('says so when the provider fails', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    web['https://github.test/login/oauth/access_token'] = () => Response.json({ error: 'bad' });
+    expect((await new Visitor().signIn()).status).toBe(400);
+  });
+
+  it('has no button and no address for a provider that is not set up', async () => {
+    expect(await (await new Visitor().ask('/')).text()).not.toContain('Google');
+    expect((await new Visitor().ask('/auth/google')).status).toBe(404);
+  });
+
+  it('refuses a form from another site', async () => {
+    const someone = await visitor(1);
+    const response = await someone.ask(
+      '/settings/delete',
+      { sure: 'yes' },
+      { Origin: 'https://evil.example' },
+    );
+    expect(response.status).toBe(403);
+    expect((await someone.ask('/settings')).status).toBe(200);
+  });
+});
+
+describe('before it opens', () => {
+  beforeEach(() => {
+    setup.open = false;
+  });
+
+  it('shows strangers only the front and the privacy page', async () => {
+    const someone = new Visitor();
+    for (const path of ['/jobs', '/jobs/claim-P1', '/results.json', '/work', '/you', '/settings']) {
+      expect((await someone.ask(path)).headers.get('Location')).toBe('/');
+    }
+    const front = await someone.ask('/');
+    expect(front.headers.get('X-Robots-Tag')).toBe('noindex');
+    expect(await front.text()).toContain('Not open yet');
+    expect((await someone.ask('/privacy')).status).toBe(200);
+  });
+
+  it('keeps nothing about a stranger who signs in, and lets the owner in', async () => {
+    account = 2;
+    const someone = new Visitor();
+    expect((await someone.signIn()).status).toBe(403);
+    expect(someone.cookies.size).toBe(0);
+    expect(desk.knows('github', '2')).toBe(false);
+    await visitor(1);
+  });
+});
+
+describe('work by copy and paste', () => {
+  const reply = (year = 1976, quote = 'announced in 1976 by two people') =>
+    `Here you go:\n\`\`\`json\n${JSON.stringify([
+      { job: 'claim-P1', model: 'gpt-6', verdict: 'full', reason: 'Same question.' },
+      {
+        job: 'year-P2',
+        model: 'gpt-6',
+        result: 'year',
+        year_announced: year,
+        year_published: 1977,
+        source_url: 'https://news.example/four',
+        quote,
+        reason: 'It says so.',
+      },
+      {
+        job: 'news-P3-2026-12',
+        found: false,
+        looked_at: ['https://a.example/1', 'https://a.example/2'],
+        reason: 'Nothing.',
+      },
+    ])}\n\`\`\``;
+  const take = (someone: Visitor, company = 'openai') =>
+    someone.ask('/work/take', { company, count: '3' });
+
+  it('goes from taking jobs to a confirmed result', async () => {
+    const one = await visitor(1);
+    await take(one);
+    const page = await (await one.ask('/work')).text();
+    expect(page).toContain('3 jobs for your AI');
+    expect(page).toContain('Is the sum of two odd integers always even?');
+    expect(page).toContain('The proof shows that the Lean statement is TRUE.');
+    expect(await (await one.ask('/work/send', { reply: reply() })).text()).toContain('3 jobs sent');
+
+    const two = await visitor(2);
+    await take(two, 'google');
+    await two.ask('/work/send', { reply: reply() });
+    const mine = await (await one.ask('/you')).text();
+    expect(mine).toContain('Your agents did 3 jobs');
+    expect(mine).toContain('<b>3</b>confirmed');
+    const { results } = (await (await one.ask('/results.json')).json()) as { results: object[] };
+    expect(results).toHaveLength(3);
+    expect(results).toContainEqual(
+      expect.objectContaining({ problem: 'P2', year: 1976, year_published: 1977 }),
+    );
+    expect(JSON.stringify(results)).not.toContain('It says so');
+    expect(await (await one.ask('/jobs?state=confirmed')).text()).toContain(
+      'The proof answers the question.',
+    );
+  });
+
+  it('keeps a job whose answer has to be fixed, and what was pasted', async () => {
+    const one = await visitor(1);
+    await take(one);
+    const page = await (
+      await one.ask('/work/send', { reply: reply(1976).replace('news.example', 'gone.example') })
+    ).text();
+    expect(page).toContain('2 jobs sent');
+    expect(page).toContain('There is no page at https://gone.example/four');
+    expect(page).toContain('1 job for your AI');
+  });
+
+  it('says when a quote is not on its page, and keeps the answer', async () => {
+    const one = await visitor(1);
+    await take(one);
+    const page = await (
+      await one.ask('/work/send', { reply: reply(1976, 'words that nobody wrote') })
+    ).text();
+    expect(page).toContain('The quote is not on that page');
+    expect(desk.job('year-P2')?.answers).toBe(1);
+  });
+
+  it('closes a proof that nobody has to check any more', async () => {
+    web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 410 });
+    const one = await visitor(1);
+    await take(one);
+    expect(await (await one.ask('/work')).text()).toContain('2 jobs for your AI');
+    expect(desk.job('claim-P1')?.state).toBe('closed');
+  });
+
+  it('gives a proof back when its texts cannot be read now', async () => {
+    web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 500 });
+    await take(await visitor(1));
+    expect(desk.job('claim-P1')?.state).toBe('open');
+  });
+
+  it('says when it cannot read a reply', async () => {
+    const one = await visitor(1);
+    await take(one);
+    expect(await (await one.ask('/work/send', { reply: 'Sorry.' })).text()).toContain(
+      'We could not read that',
+    );
+  });
+});
+
+describe('the pages', () => {
+  it('escapes what comes from elsewhere', async () => {
+    const page = await (await new Visitor().ask('/jobs')).text();
+    expect(page).toContain('Are there infinitely many twin primes?');
+    const one = await visitor(1);
+    await one.ask('/work/take', { company: 'openai', count: '5' });
+    const work = await (await one.ask('/work')).text();
+    expect(work).toContain('Twin primes &lt;script&gt;');
+    expect(work).not.toContain('primes <script>');
+  });
+
+  it('saves settings, pauses, and deletes the account', async () => {
+    const one = await visitor(1);
+    expect(
+      (await one.ask('/you/settings', { kinds: 'year', fields: 'mathematics' })).headers.get(
+        'Location',
+      ),
+    ).toBe('/you?saved');
+    expect(await (await one.ask('/you?saved')).text()).toMatch(
+      /value="year" checked[\s\S]*value="mathematics" checked/,
+    );
+    await one.ask('/you/pause', { paused: 'yes' });
+    expect(await (await one.ask('/work/take', { company: 'openai' })).text()).toContain(
+      'You paused everything',
+    );
+    expect(await (await one.ask('/settings/delete', { sure: 'yes' })).text()).toContain(
+      'Your account is deleted',
+    );
+    expect((await one.ask('/you')).headers.get('Location')).toBe('/');
+    expect(desk.knows('github', '1')).toBe(false);
+  });
+
+  it('links a second account only through a sign-in of its own', async () => {
+    const one = await visitor(1);
+    account = 2;
+    expect((await one.signIn('?next=/settings')).headers.get('Location')).toBe('/settings');
+    expect(desk.knows('github', '2')).toBe(true);
+    await visitor(3);
+    account = 3;
+    expect((await one.signIn()).headers.get('Location')).toBe('/settings?notice=taken');
+  });
+
+  it('answers 404, 429 and strict headers', async () => {
+    const someone = new Visitor();
+    const missing = await someone.ask('/jobs/claim-P999');
+    expect(missing.status).toBe(404);
+    expect(missing.headers.get('Content-Security-Policy')).toContain("default-src 'none'");
+    expect(missing.headers.get('Cache-Control')).toBe('private, no-store');
+    setup.isOverLimit = async () => true;
+    expect((await someone.ask('/auth/github')).status).toBe(429);
+    expect((await someone.ask('/jobs')).status).toBe(200);
+  });
+});

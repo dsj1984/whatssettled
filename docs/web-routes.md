@@ -112,3 +112,19 @@ that replaced it. IDs are never reused.
 
 The other domains redirect to `whatssettled.com` and keep the path and query.
 See `apps/redirects`.
+
+## Volunteers
+
+`https://my.whatssettled.com`, answered by `apps/my`. Until it opens, strangers see only the
+first two.
+
+| Address | Shows |
+| --- | --- |
+| `/` | What this is, and the sign-in buttons |
+| `/privacy` | What we keep about volunteers |
+| `/jobs?kind=&state=&page=` | The public list of jobs |
+| `/jobs/{id}` | One job, how many answers it has, and what was agreed |
+| `/results.json` | Every agreed answer, CC BY 4.0 |
+| `/work` | Take jobs, copy them into an AI chat, paste its reply |
+| `/you` | Dashboard, history, and what a person's agents may do |
+| `/settings` | Sign-in accounts, a download of all we hold, and deleting the account |

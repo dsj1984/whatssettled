@@ -1,7 +1,8 @@
+import { stands } from '@whatssettled/core/quotes';
 import { describe, expect, it } from 'vitest';
 import type { BatchModel, ModelReply } from '../model.ts';
 import { sampleData, WIKIPEDIA_URL } from '../testing.ts';
-import { evidenceOf, stands } from './evidence.ts';
+import { evidenceOf } from './evidence.ts';
 import { toYearRequest, YearFinder, type YearRequest, type YearWork } from './finder.ts';
 import { emptyYearState } from './state.ts';
 

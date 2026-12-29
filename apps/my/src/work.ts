@@ -1,0 +1,121 @@
+import { type Answer, envelopeSchema, quoteOf, readAnswer } from './desk/answers.ts';
+import type { RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
+import type { Outcome, QuoteState } from './desk/rules.ts';
+import { checkQuote } from './quotes.ts';
+import { readStatement } from './statements.ts';
+
+export interface Tools {
+  desk: RemoteDesk;
+  fetch: typeof fetch;
+  now: () => number;
+  /** Left to Solve, or its stand-in in tests. */
+  statements: string;
+}
+
+const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Takes jobs, and reads the texts of proofs from their owner, one at a time and not in a hurry. */
+export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
+  const { desk } = tools;
+  let refusal: 'paused' | 'limit' | null = null;
+  // A second round when all jobs of the first turned out to be over.
+  for (let round = 0; round < 2; round++) {
+    const taken = await desk.take({ ...ask, now: tools.now() });
+    if (!taken.ok) {
+      refusal = taken.why;
+      break;
+    }
+    const ready: Task[] = [];
+    let asked = 0;
+    for (const task of taken.tasks) {
+      if (task.asks !== 'claim' || task.text || task.job.kind !== 'claim') {
+        ready.push(task);
+        continue;
+      }
+      if (asked++ > 0) await pause(1000);
+      const statement = await readStatement(tools.fetch, tools.statements, task.job.entry);
+      if (statement === 'closed') await desk.close(task.job.id);
+      else if (statement === 'later') await desk.giveBack(ask.user, task.job.id);
+      else {
+        await desk.keepText(ask.user, task.job.id, statement.text);
+        ready.push({ ...task, text: statement.text });
+      }
+    }
+    if (ready.length > 0 || taken.tasks.length === 0) return { tasks: ready, refusal };
+  }
+  return { tasks: [] as Task[], refusal };
+}
+
+export type Sent =
+  | { title: string; ok: true; outcome: Outcome; quote: QuoteState }
+  | { title: string; ok: false; problem: string };
+
+/** The JSON inside whatever a chat wrote around it. */
+export function parseReply(reply: string): unknown[] | null {
+  const pieces = [...reply.matchAll(/```(?:json)?\s*([\s\S]*?)```/gi)].map(
+    (match) => match[1] ?? '',
+  );
+  const from = Math.min(...['[', '{'].map((sign) => reply.indexOf(sign)).filter((at) => at >= 0));
+  const to = Math.max(reply.lastIndexOf(']'), reply.lastIndexOf('}'));
+  if (Number.isFinite(from) && to > from) pieces.push(reply.slice(from, to + 1));
+  for (const piece of pieces) {
+    try {
+      const value: unknown = JSON.parse(piece);
+      if (Array.isArray(value)) return value;
+      if (value && typeof value === 'object') return [value];
+    } catch {
+      // The next piece may be the one.
+    }
+  }
+  return null;
+}
+
+/** Keeps the answers that can be read and whose quotes hold. The others stay with their sender. */
+export async function sendAnswers(
+  { desk, fetch, now }: Tools,
+  user: string,
+  agent: string | null,
+  values: readonly unknown[],
+): Promise<Sent[]> {
+  const held = new Map((await desk.held(user, agent, now())).map((task) => [task.job.id, task]));
+  type Checked =
+    | { job: string; problem: string }
+    | { job: string; model: string | null; answer: Answer; quote: QuoteState };
+  const checked = await Promise.all(
+    values.slice(0, 10).map(async (value): Promise<Checked> => {
+      const envelope = envelopeSchema.safeParse(value);
+      if (!envelope.success) return { job: '?', problem: 'The answer does not name its job' };
+      const { job, model } = envelope.data;
+      const task = held.get(job);
+      if (!task) return { job, problem: 'You do not have this job, or no longer' };
+      const read = readAnswer(task.asks, value);
+      if (!read.ok) return { job, problem: read.problem };
+      const source = quoteOf(read.answer);
+      const quote = source ? await checkQuote(fetch, source.url, source.quote) : 'none';
+      if (quote === 'no_page') {
+        return { job, problem: `There is no page at ${source?.url}` };
+      }
+      return { job, model: model ?? null, answer: read.answer, quote };
+    }),
+  );
+  const nameOf = (id: string) => {
+    const job = held.get(id)?.job;
+    return job?.question ?? job?.title ?? id;
+  };
+  const sent: Sent[] = [];
+  for (const one of checked) {
+    const { job } = one;
+    const title = nameOf(job);
+    if ('problem' in one) {
+      sent.push({ title, ok: false, problem: one.problem });
+      continue;
+    }
+    const { model, answer, quote } = one;
+    const outcome = await desk.answer({ user, job, model, answer, quote, now: now() });
+    // Only when the same job is in the list twice.
+    if (!outcome)
+      sent.push({ title, ok: false, problem: 'You do not have this job, or no longer' });
+    else sent.push({ title, ok: true, outcome, quote });
+  }
+  return sent;
+}
