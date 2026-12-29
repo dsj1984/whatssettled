@@ -14,7 +14,7 @@ import {
 
 export const HEALTH_META = '/admin/health.json';
 /** Raise the number when the layout of `HealthColumns` changes. */
-export const HEALTH_COLUMNS = '/admin/health-1.gz';
+export const HEALTH_COLUMNS = '/admin/health-2.gz';
 /** What the deploy adds to HISTORY. */
 export const HEALTH_TODAY = '/admin/today.json';
 /** Read from the bucket. */
@@ -31,6 +31,8 @@ export interface HealthColumns {
   updated: Uint16Array;
   /** The same for the source on it that was read longest ago. 0 when no source is read. */
   checked: Uint16Array;
+  /** The day when the problem got its page. */
+  added: Uint16Array;
   /** Place in `HealthMeta.sources` plus one, or 0. */
   source: Uint16Array;
   /** Place in `HealthMeta.fields` plus one, or 0. */
@@ -95,7 +97,7 @@ export function reader({ type, flags }: Pick<HealthColumns, 'type' | 'flags'>) {
 
 /** The wide columns come first, so each one starts at a multiple of its width. */
 export function packHealth(c: HealthColumns): Uint8Array {
-  const parts = [c.updated, c.checked, c.source, c.field, c.type, c.flags];
+  const parts = [c.updated, c.checked, c.added, c.source, c.field, c.type, c.flags];
   const bytes = new Uint8Array(parts.reduce((sum, part) => sum + part.byteLength, 0));
   let at = 0;
   for (const part of parts) {
@@ -107,15 +109,46 @@ export function packHealth(c: HealthColumns): Uint8Array {
 
 export function unpackHealth(buffer: ArrayBuffer, total: number): HealthColumns {
   const wide = (place: number) => new Uint16Array(buffer, place * 2 * total, total);
-  const narrow = (place: number) => new Uint8Array(buffer, (6 + place) * total, total);
+  const narrow = (place: number) => new Uint8Array(buffer, (8 + place) * total, total);
   return {
     updated: wide(0),
     checked: wide(1),
-    source: wide(2),
+    added: wide(2),
+    source: wide(3),
     field: narrow(0),
     type: narrow(1),
     flags: narrow(2),
   };
+}
+
+/** One line for each day since the first problem came, also for the days that brought none. */
+export interface AddedDay {
+  /** Days since 1970. */
+  day: number;
+  added: number;
+  /** All problems at the end of the day. */
+  total: number;
+}
+
+/** `field` is a place in `HealthMeta.fields` plus one. Without it, all fields count. `until` is a day. */
+export function addedByDay(
+  { added, field: fields }: Pick<HealthColumns, 'added' | 'field'>,
+  until: number,
+  field = 0,
+): AddedDay[] {
+  const byDay = new Map<number, number>();
+  added.forEach((day, row) => {
+    if (field === 0 || fields[row] === field) byDay.set(day, (byDay.get(day) ?? 0) + 1);
+  });
+  if (byDay.size === 0) return [];
+  const first = Math.min(...byDay.keys());
+  const last = Math.max(until, ...byDay.keys());
+  let total = 0;
+  return Array.from({ length: last - first + 1 }, (_, i) => {
+    const count = byDay.get(first + i) ?? 0;
+    total += count;
+    return { day: first + i, added: count, total };
+  });
 }
 
 export interface Tally {

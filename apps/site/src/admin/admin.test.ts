@@ -5,6 +5,7 @@ import { pageHealth, stateOf } from '../lib/page-health.ts';
 import { pageOf, states } from '../lib/testing.ts';
 import { buildHealth } from './build.ts';
 import {
+  addedByDay,
   HEALTH_COLUMNS,
   HEALTH_META,
   HEALTH_TODAY,
@@ -33,8 +34,25 @@ it('records every page in the order of the catalog, and reads back what it wrote
     const { type, has, isHeld, isOutdated } = health;
     expect(read(row)).toEqual({ type, has, isHeld, isOutdated, state: stateOf(health) });
     expect(columns.updated[row]).toBe(toDay(health.updated));
+    expect(columns.added[row]).toBe(toDay(problem.created_at));
     expect(meta.sources[(columns.source[row] ?? 0) - 1]?.id ?? null).toBe(health.source);
   });
+});
+
+it('counts the problems added on each day, also on days that brought none', () => {
+  const columns = { added: new Uint16Array([12, 10, 12, 13]), field: new Uint8Array([1, 1, 2, 2]) };
+  expect(addedByDay(columns, 14)).toEqual([
+    { day: 10, added: 1, total: 1 },
+    { day: 11, added: 0, total: 1 },
+    { day: 12, added: 2, total: 3 },
+    { day: 13, added: 1, total: 4 },
+    { day: 14, added: 0, total: 4 },
+  ]);
+  expect(addedByDay(columns, 13, 2)).toEqual([
+    { day: 12, added: 1, total: 1 },
+    { day: 13, added: 1, total: 2 },
+  ]);
+  expect(addedByDay(columns, 13, 3)).toEqual([]);
 });
 
 it('counts every page once in the line for the history', () => {

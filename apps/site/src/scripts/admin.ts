@@ -1,4 +1,5 @@
 import {
+  addedByDay,
   addTo,
   emptyTally,
   fromDay,
@@ -13,6 +14,7 @@ import {
   reader,
   type Tally,
   talliesOf,
+  toDay,
   unpackHealth,
 } from '../admin/files.ts';
 import { Catalog } from '../explore/catalog.ts';
@@ -114,6 +116,107 @@ function drawHistory(history: readonly HealthDay[]): void {
   });
   find('health-days').innerHTML = rows.slice(-DAYS).reverse().join('');
   find('health-history').hidden = false;
+}
+
+/** The filters are in the query, and the open tab after the #. */
+const keepAddress = (query: URLSearchParams) =>
+  history.replaceState(
+    null,
+    '',
+    (query.size > 0 ? `?${query}` : location.pathname) + location.hash,
+  );
+
+function showTab(): void {
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.tabbed nav a')];
+  const open = links.find(({ hash }) => hash === location.hash) ?? links[0];
+  for (const link of links) {
+    if (link === open) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  for (const part of document.querySelectorAll<HTMLElement>('[data-tab]')) {
+    part.hidden = !part.dataset.tab?.split(' ').includes(open?.hash.slice(1) ?? '');
+  }
+  scrollTo(0, 0);
+}
+
+/** The first round number that is at least `most`, for the top of a scale of four steps. */
+function roundUp(most: number): number {
+  const unit = 10 ** Math.max(0, Math.floor(Math.log10(most)) - 1);
+  return Math.ceil(most / unit / 4) * unit * 4;
+}
+
+function startAdded(meta: HealthMeta, columns: HealthColumns): void {
+  const menu = find<HTMLSelectElement>('added-field');
+  const sorted = meta.fields.toSorted((a, b) => a.name.localeCompare(b.name, 'en'));
+  menu.append(...sorted.map(({ id, name }) => new Option(name, id)));
+  const wanted = new URLSearchParams(location.search).get('added') ?? '';
+  menu.value = meta.fields.some(({ id }) => id === wanted) ? wanted : '';
+  const chart = find('added-chart');
+  let days = addedByDay(columns, toDay(meta.as_of));
+
+  // The chart starts at nothing, on the day before the first problem came.
+  const xOf = (i: number) => (100 * (i + 1)) / days.length;
+  function say(i: number): void {
+    const at = days[i];
+    if (!at) return;
+    find('added-total').textContent = count(at.total);
+    find('added-day').textContent = `on ${day(at.day)}, ${count(at.added)} added that day`;
+    chart.querySelector('.now')?.setAttribute('x1', `${xOf(i)}%`);
+    chart.querySelector('.now')?.setAttribute('x2', `${xOf(i)}%`);
+    const dot = chart.querySelector('circle');
+    dot?.setAttribute('cx', `${xOf(i)}%`);
+    dot?.setAttribute('cy', `${100 - (100 * at.total) / roundUp(days.at(-1)?.total ?? 1)}%`);
+  }
+
+  function draw(): void {
+    const field = meta.fields.findIndex(({ id }) => id === menu.value) + 1;
+    days = addedByDay(columns, toDay(meta.as_of), field);
+    const top = roundUp(days.at(-1)?.total ?? 1);
+    const points = days.map(({ total }, i) => `${xOf(i)} ${100 - (100 * total) / top}`);
+    const path = `M0 100L${points.join('L')}`;
+    const steps = [0, 1, 2, 3, 4].map((step) => {
+      const y = `${100 - 25 * step}%`;
+      return `<line class="grid" x2="100%" y1="${y}" y2="${y}"/><text class="percent" x="-10" y="${y}" dy="4">${count((top * step) / 4)}</text>`;
+    });
+    // At most six dates, so that they never touch on a phone, and always the newest.
+    const every = Math.ceil(days.length / 4);
+    const dates = days.flatMap(({ day: at }, i) => {
+      if ((days.length - 1 - i) % every !== 0) return [];
+      const text = new Date(fromDay(at)).toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        timeZone: 'UTC',
+      });
+      const end = i === days.length - 1 ? ' class="today"' : '';
+      return [`<text${end} x="${xOf(i)}%" y="100%" dy="22">${text}</text>`];
+    });
+    chart.innerHTML = `<svg class="growth" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="dated" d="${path}V100Z"/><path class="line" d="${path}"/></svg><svg class="overtime-axes" aria-hidden="true">${steps.join('')}${dates.join('')}<line class="now" y2="100%"/><circle r="6"/></svg>`;
+    find('added-days').innerHTML = days
+      .filter(({ added }) => added > 0)
+      .reverse()
+      .slice(0, 3 * DAYS)
+      .map(({ day: at, added, total }) =>
+        line(day(at), [cell(`<b>+${count(added)}</b>`, 'Added'), cell(count(total), 'Total')]),
+      )
+      .join('');
+    say(days.length - 1);
+  }
+  const point = ({ clientX }: PointerEvent) => {
+    const { left, width } = chart.getBoundingClientRect();
+    const i = Math.round(((clientX - left) / width) * days.length) - 1;
+    say(Math.min(days.length - 1, Math.max(0, i)));
+  };
+  chart.addEventListener('pointermove', point);
+  chart.addEventListener('pointerdown', point);
+  chart.addEventListener('pointerleave', () => say(days.length - 1));
+  menu.addEventListener('change', () => {
+    const query = new URLSearchParams(location.search);
+    if (menu.value) query.set('added', menu.value);
+    else query.delete('added');
+    keepAddress(query);
+    draw();
+  });
+  draw();
 }
 
 const chosen = () =>
@@ -224,7 +327,9 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
     const { q, type, state, missing, field, source, sort } = chosen();
     const rest = Object.entries(chosen()).filter(([, value]) => value);
     const address = new URLSearchParams(rest);
-    history.replaceState(null, '', address.size > 0 ? `?${address}` : location.pathname);
+    const { value: added } = find<HTMLSelectElement>('added-field');
+    if (added) address.set('added', added);
+    keepAddress(address);
 
     const fieldPlace = meta.fields.findIndex(({ id }) => id === field) + 1;
     const sourcePlace = meta.sources.findIndex(({ id }) => id === source) + 1;
@@ -266,7 +371,7 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
       page += by;
       asked += 1;
       await drawRows();
-      find('h-list').scrollIntoView();
+      scrollTo(0, 0);
     });
   form.addEventListener('input', guarded(update));
   form.addEventListener('submit', (event) => event.preventDefault());
@@ -279,14 +384,15 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
     if (!group || id === undefined) return;
     (form.elements.namedItem(group) as HTMLSelectElement).value = id;
     guarded(update)();
-    find('h-list').scrollIntoView();
+    location.hash = 'pages';
   });
   guarded(update)();
 }
 
 function fail(error: unknown): void {
   console.error(error);
-  find('health-summary').textContent =
+  find('admin-status').hidden = false;
+  find('admin-status').textContent =
     'The record could not be loaded. Reload the page, which also signs you in again.';
 }
 
@@ -302,11 +408,15 @@ async function open(): Promise<void> {
   const asOf = new Date(meta.as_of);
   find('health-dates').textContent =
     `Data of ${asOf.toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
+  find('admin-status').hidden = true;
   find('health').hidden = false;
+  startAdded(meta, columns);
   start(meta, columns, catalog);
   // The page is useful without it, and there is none before the first deploy has written it.
   const days = await read(HISTORY).then((response) => response.json() as Promise<HealthDay[]>);
   drawHistory(days);
 }
 
+addEventListener('hashchange', showTab);
+showTab();
 open().catch(fail);
