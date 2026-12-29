@@ -55,7 +55,7 @@ export const PROMPT_VERSIONS: readonly string[] = Object.values(PROMPTS).map(
   ({ version }) => version,
 );
 
-function packText(pack: Pack): string {
+export function packText(pack: Pack): string {
   const names = pack.names.length > 0 ? `\nAlso called: ${pack.names.join('; ')}` : '';
   const named = namedParts(
     pack.parts.map(({ statement }) => statement.id),

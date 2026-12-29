@@ -2,6 +2,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { findingCheckSchema, findingSchema } from './answers/schema.ts';
 import { checkableSchema, screenSchema } from './checkable/schema.ts';
+import { exactDraftSchema } from './exact/schema.ts';
 import {
   costOf,
   KEY,
@@ -71,6 +72,8 @@ const FORMATS = {
   draft: zodOutputFormat(draftSchema),
   'posed-draft': zodOutputFormat(posedDraftSchema),
   check: zodOutputFormat(checkSchema),
+  exact: zodOutputFormat(exactDraftSchema),
+  'exact-check': zodOutputFormat(checkSchema),
   question: zodOutputFormat(questionDraftSchema),
   'question-check': zodOutputFormat(questionCheckSchema),
   'checkable-screen': zodOutputFormat(screenSchema),

@@ -52,6 +52,7 @@ export const TYPICAL_USD = {
   outcome: 0.036,
   paper: 0.015,
   parts: 0.06,
+  exact: 0.05,
 };
 
 /**

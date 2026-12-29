@@ -22,6 +22,7 @@ const WRITING = [
   'news',
   'years',
   'parts',
+  'exact',
 ] as const;
 const READING = ['discover', 'scout'] as const;
 
