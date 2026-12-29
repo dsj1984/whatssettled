@@ -26,6 +26,7 @@
   "vars": {
     "ORIGIN": "https://my.whatssettled.com",
     "JOBS_URL": "https://whatssettled.com/data/jobs.json",
+    "SAMPLES_URL": "https://whatssettled.com/data/job-samples.json",
     // "no" closes it again to all but these accounts.
     "OPEN": "yes",
     "ALLOWED": "github:20933070"

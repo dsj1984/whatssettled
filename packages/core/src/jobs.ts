@@ -43,3 +43,15 @@ export const jobsFileSchema = z.strictObject({
   jobs: z.array(jobSchema),
 });
 export type JobsFile = z.infer<typeof jobsFileSchema>;
+
+/**
+ * Jobs with an answer that somebody else gave. apps/my picks some of them by chance and mixes them
+ * in, to see how careful an agent is. Which ones it picked is told to nobody.
+ */
+export const samplesFileSchema = z.strictObject({
+  license: z.string(),
+  years: z.array(z.strictObject({ job: jobSchema, year: z.int() })),
+  /** Proofs that Left to Solve may have compared with their question. It says how that came out. */
+  proofs: z.array(jobSchema),
+});
+export type SamplesFile = z.infer<typeof samplesFileSchema>;

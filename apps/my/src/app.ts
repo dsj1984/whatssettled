@@ -279,8 +279,8 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const results = (await c.get('setup').desk.results()).map(
       ({ job, answers, result, decided_at }) => ({
         job: job.id,
-        kind: job.kind,
         problem: job.problem,
+        kind: job.kind,
         ...result,
         answers,
         decided_at: decided_at && new Date(decided_at).toISOString(),
@@ -416,12 +416,13 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const { desk, now } = c.get('setup');
     const page = pageOf(c.req.query('page'));
     const user = me(c);
-    const [tally, work, agents, fields, accounts] = await Promise.all([
+    const [tally, work, agents, fields, accounts, isTrusted] = await Promise.all([
       desk.tally(user.id),
       desk.history(user.id, page),
       desk.agents(user.id),
       desk.fields(),
       desk.accounts(user.id),
+      desk.isTrusted(user.id),
     ]);
     const saved = c.req.query('saved') !== undefined;
     return show(
@@ -430,6 +431,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       yourPage({
         user,
         tally,
+        isTrusted,
         work,
         results: page === 1 ? resultsBy(accounts) : [],
         page,

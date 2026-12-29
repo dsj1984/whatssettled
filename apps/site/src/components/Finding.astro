@@ -9,13 +9,14 @@ import Section from './Section.astro';
 interface Props {
   finding: Finding;
   news: NewsLine | null;
+  found: readonly NewsLine[];
   /** What links to the statement lead to. */
   id: string | undefined;
 }
-const { finding, news, id } = Astro.props;
+const { finding, news, found, id } = Astro.props;
 const { words, notice, says, repeats } = finding;
 ---
-<Answer id={id} news={news} verdict={{ status: finding.status, text: finding.headline }}>
+<Answer id={id} news={news} found={found} verdict={{ status: finding.status, text: finding.headline }}>
   {notice && <p>{notice.text} <a href={notice.url}>Read the notice</a></p>}
 </Answer>
 {

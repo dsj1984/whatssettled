@@ -52,6 +52,12 @@ const STEPS: readonly (readonly string[])[] = [
     ) STRICT`,
     'CREATE INDEX agents_user ON agents (user_id)',
   ],
+  [
+    // The answer to a job in the state `known`, which only tests how careful an agent is.
+    'ALTER TABLE jobs ADD COLUMN known TEXT',
+    // How somebody did on such a job: `right`, `wrong` or `none`. Null for every real job.
+    'ALTER TABLE answers ADD COLUMN test TEXT',
+  ],
 ];
 
 export function migrate(store: Store): void {

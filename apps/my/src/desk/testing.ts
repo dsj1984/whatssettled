@@ -20,8 +20,9 @@ export function memoryStore(): Store {
   };
 }
 
-/** A desk in memory, for tests. */
-export const memoryDesk = (): Desk => new Desk(memoryStore());
+/** A desk in memory, for tests. It believes everybody and hands out no test jobs. */
+export const memoryDesk = (options?: ConstructorParameters<typeof Desk>[1]): Desk =>
+  new Desk(memoryStore(), { needed: 0, random: () => 1, ...options });
 
 /** Copies what goes in and out, as the way to another machine does. */
 export function remote(desk: Desk): RemoteDesk {

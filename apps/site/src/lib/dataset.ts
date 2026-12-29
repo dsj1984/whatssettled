@@ -7,6 +7,7 @@ import {
   medicalProblems,
   versionNumber,
 } from '@whatssettled/core';
+import { isShown, type VolunteerAnswer } from '@whatssettled/core/volunteer-answers';
 import { survivorOf } from './problem-paths.ts';
 
 export interface DataInfo {
@@ -14,6 +15,8 @@ export interface DataInfo {
   asOf: string;
   /** True for the hand-made sample. Pages then say so and ask not to be indexed. */
   sample: boolean;
+  /** What volunteers' agents agreed on, as the portal publishes it. */
+  volunteers?: readonly VolunteerAnswer[];
 }
 
 function keyed<T>(rows: readonly T[], key: (row: T) => string): Map<string, T> {
@@ -42,9 +45,13 @@ export function indexDataset(data: Dataset, info: DataInfo) {
   });
   const problems = keyed(data.problems, (p) => p.id);
   const papers = keyed(data.papers, (p) => p.id);
+  const volunteers = info.volunteers ?? [];
+  const shownAnswers = volunteers.filter(isShown);
   return {
     data,
     ...info,
+    volunteers,
+    volunteersByProblem: grouped(shownAnswers, (answer) => answer.problem),
     hasClaims: data.claims.length > 0,
     sources: keyed(data.sources, (s) => s.id),
     fields: keyed(data.fields, (f) => f.id),
@@ -101,11 +108,15 @@ export function indexDataset(data: Dataset, info: DataInfo) {
         .map((row) => [row.statement_id, row]),
     ),
     /** The year it was settled, by a guess that is good enough to count in a chart. */
-    guessedYearByProblem: new Map(
-      data.guesses
+    guessedYearByProblem: new Map([
+      ...data.guesses
         .filter((row) => row.kind === 'settled_year' && row.confidence >= ENOUGH_CONFIDENCE)
-        .map((row) => [row.problem_id, row.best]),
-    ),
+        .map((row) => [row.problem_id, row.best] as const),
+      // Later, so that a year that two people's agents found counts before a guess.
+      ...shownAnswers.flatMap((one) =>
+        one.kind === 'year' && one.year !== null ? [[one.problem, one.year] as const] : [],
+      ),
+    ]),
     newsByProblem: new Map(data.news.map((row) => [row.problem_id, row])),
     answered: answeredProblems(data),
     computerCheckByProblem: new Map(

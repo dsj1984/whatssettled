@@ -1,6 +1,17 @@
 import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
 import type { Answer, AnswerKind, Company, NewsAnswer } from './answers.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
+import {
+  grade,
+  isUnsure,
+  type Known,
+  NEEDED,
+  NEWEST,
+  OFTEN,
+  type Sample,
+  SELDOM,
+  SHARE,
+} from './samples.ts';
 import { migrate, type Row, type Store, type Value } from './store.ts';
 
 const HOUR = 3_600_000;
@@ -15,6 +26,11 @@ export const PAGE_SIZE = 50;
 export const WEEKLY_LIMITS = [5, 20, 50, 200];
 
 export type Provider = 'github' | 'google';
+/** After so many answers without a decision, nobody else is asked. */
+const ENOUGH_ANSWERS = 8;
+/** Then somebody sees how a test went. At once would tell them which jobs are tests. */
+const TOLD_AFTER = DAY;
+
 export type JobState = 'open' | 'confirmed' | 'disputed' | 'closed' | 'gone';
 
 export interface User {
@@ -89,9 +105,13 @@ const one = <T>(value: Value | undefined) => JSON.parse(String(value)) as T;
 /** Everything that is remembered about people and their agents' work, behind one small door. */
 export class Desk {
   readonly #store: Store;
+  readonly #needed: number;
+  readonly #random: () => number;
 
-  constructor(store: Store) {
+  constructor(store: Store, { needed = NEEDED, random = Math.random } = {}) {
     this.#store = store;
+    this.#needed = needed;
+    this.#random = random;
     migrate(store);
   }
 
@@ -258,7 +278,11 @@ export class Desk {
       accounts: this.#store.all('SELECT provider, account FROM identities WHERE user_id = ?', id),
       answers: this.#store
         .all('SELECT * FROM answers WHERE user_id = ? ORDER BY sent_at', id)
-        .map(({ user_id: _, answer, ...row }) => ({ ...row, answer: one<Answer>(answer) })),
+        .map(({ user_id: _, answer, test, ...row }) => ({
+          ...row,
+          answer: one<Answer>(answer),
+          ...(test && row.outcome !== 'waiting' && { known_answer: test }),
+        })),
     };
   }
 
@@ -287,12 +311,17 @@ export class Desk {
     return this.#store.transaction(() => {
       const known = new Map(
         this.#store
-          .all("SELECT id, rank, payload FROM jobs WHERE state NOT IN ('closed', 'gone')")
+          .all(
+            "SELECT id, rank, payload, state FROM jobs WHERE state NOT IN ('closed', 'gone', 'known')",
+          )
           .map((row) => [row.id as string, row]),
       );
-      const kept = jobs.filter(({ id }) => known.has(id)).length;
-      if (known.size > 100 && kept < known.size / 2) {
-        throw new Error(`The new list keeps only ${kept} of ${known.size} jobs`);
+      // What is decided leaves the list for good reasons.
+      const isOpen = ({ id }: Pick<Job, 'id'>) => known.get(id)?.state === 'open';
+      const before = [...known.values()].filter(({ state }) => state === 'open').length;
+      const kept = jobs.filter(isOpen).length;
+      if (before > 100 && kept < before / 2) {
+        throw new Error(`The new list keeps only ${kept} of ${before} jobs`);
       }
       const totals = { added: 0, changed: 0, gone: 0 };
       const ranks = new Map<JobKind, number>();
@@ -307,8 +336,8 @@ export class Desk {
         this.#store.all(
           `INSERT INTO jobs (id, kind, title, fields, rank, payload) VALUES (?, ?, ?, ?, ?, ?)
            ON CONFLICT (id) DO UPDATE SET title = excluded.title, fields = excluded.fields,
-             rank = excluded.rank, payload = excluded.payload,
-             state = CASE jobs.state WHEN 'gone' THEN 'open' ELSE jobs.state END`,
+             rank = excluded.rank, payload = excluded.payload, known = NULL,
+             state = CASE WHEN jobs.state IN ('gone', 'known') THEN 'open' ELSE jobs.state END`,
           job.id,
           job.kind,
           job.title,
@@ -324,11 +353,75 @@ export class Desk {
         this.#store.all('DELETE FROM leases WHERE job_id = ?', id);
         totals.gone += 1;
       }
+      this.#store.all(
+        `UPDATE answers SET outcome = CASE test
+           WHEN 'right' THEN 'confirmed' WHEN 'wrong' THEN 'not_confirmed' ELSE 'no_vote' END
+         WHERE test IS NOT NULL AND outcome = 'waiting' AND sent_at <= ?`,
+        now - TOLD_AFTER,
+      );
       this.#note('synced_at', now);
       this.#store.all('DELETE FROM sessions WHERE expires_at <= ?', now);
       this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
       return totals;
     });
+  }
+
+  /** Puts new test jobs in place of those that nobody has had yet. */
+  setSamples(samples: readonly Sample[], now: number): void {
+    this.#store.transaction(() => {
+      this.#store.all(
+        `DELETE FROM jobs WHERE state = 'known' AND id NOT IN (SELECT job_id FROM answers)
+           AND id NOT IN (SELECT job_id FROM leases)`,
+      );
+      for (const [rank, { job, known }] of samples.entries()) {
+        this.#store.all(
+          `INSERT INTO jobs (id, kind, title, fields, rank, payload, state, known)
+           VALUES (?, ?, ?, ?, ?, ?, 'known', ?) ON CONFLICT (id) DO NOTHING`,
+          job.id,
+          job.kind,
+          job.title,
+          JSON.stringify(job.fields),
+          rank,
+          JSON.stringify(job),
+          JSON.stringify(known),
+        );
+      }
+      this.#note('samples_at', now);
+    });
+  }
+
+  samplesAt(): number | null {
+    const row = this.#first("SELECT value FROM facts WHERE name = 'samples_at'");
+    return row ? one<number>(row.value) : null;
+  }
+
+  /** Whether the answers of this person decide anything: enough tests went well lately. */
+  isTrusted(user: string): boolean {
+    const tests = this.#store.all(
+      `SELECT test FROM answers WHERE user_id = ? AND test IN ('right', 'wrong')
+       ORDER BY sent_at DESC, rowid DESC LIMIT ?`,
+      user,
+      NEWEST,
+    );
+    const right = tests.filter(({ test }) => test === 'right').length;
+    return right >= this.#needed && right >= SHARE * tests.length;
+  }
+
+  /** A test job in place of a real one, or null. Of the same kind if there is one. */
+  #sampleFor(user: User, kind: JobKind, kinds: readonly JobKind[]): string | null {
+    const row = this.#first(
+      `SELECT id FROM jobs WHERE state = 'known' AND kind IN (SELECT value FROM json_each(?1))
+         AND (?2 = '[]' OR EXISTS (
+           SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
+         AND NOT EXISTS (SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3)
+         AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
+       ORDER BY kind != ?4, random() LIMIT 1`,
+      JSON.stringify(kinds),
+      JSON.stringify(user.fields),
+      user.id,
+      kind,
+    );
+    return (row?.id as string | undefined) ?? null;
   }
 
   #note(name: string, value: unknown) {
@@ -381,7 +474,7 @@ export class Desk {
 
     const allowed = kinds.filter((kind) => user.kinds.includes(kind));
     const rows = this.#store.all(
-      `SELECT id, about FROM jobs WHERE state = 'open'
+      `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
          AND (?2 = '[]' OR EXISTS (
            SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
@@ -399,12 +492,15 @@ export class Desk {
       company,
       count,
     );
+    const often = this.isTrusted(id) ? SELDOM : OFTEN;
     for (const row of rows) {
+      const sample =
+        this.#random() < often ? this.#sampleFor(user, row.kind as JobKind, allowed) : null;
       this.#store.all(
         'INSERT INTO leases (job_id, user_id, about, company, agent_id, expires_at) VALUES (?, ?, ?, ?, ?, ?)',
-        row.id as string,
+        sample ?? (row.id as string),
         id,
-        row.about as string | null,
+        sample ? null : (row.about as string | null),
         company,
         agent,
         now + (agent ? HOLD.agent : HOLD.paste),
@@ -462,6 +558,7 @@ export class Desk {
 
   /** For a job that turned out to need no answer any more. */
   close(job: string): void {
+    this.#store.all("DELETE FROM jobs WHERE id = ? AND state = 'known'", job);
     this.#store.all("UPDATE jobs SET state = 'closed' WHERE id = ? AND state = 'open'", job);
     this.#store.all('DELETE FROM leases WHERE job_id = ?', job);
   }
@@ -484,10 +581,12 @@ export class Desk {
         now,
       );
       if (!lease) return null;
+      const known = this.#first('SELECT known FROM jobs WHERE id = ?', job)?.known;
+      const wasTrusted = this.isTrusted(user);
       const id = crypto.randomUUID();
       this.giveBack(user, job);
       this.#store.all(
-        "INSERT INTO answers VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'waiting', ?)",
+        'INSERT INTO answers VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
         id,
         job,
         user,
@@ -497,21 +596,37 @@ export class Desk {
         lease.about as string | null,
         JSON.stringify(answer),
         quote,
+        isUnsure(answer) ? 'no_vote' : 'waiting',
         now,
+        known ? grade(one<Known>(known), answer) : null,
       );
-      this.#decide(job, now);
+      if (known) this.#recheck(user, wasTrusted, now);
+      else this.#decide(job, now);
       return this.#first('SELECT outcome FROM answers WHERE id = ?', id)?.outcome as Outcome;
     });
+  }
+
+  /** What a person said counts from now on, or no longer. */
+  #recheck(user: string, wasTrusted: boolean, now: number) {
+    if (this.isTrusted(user) === wasTrusted) return;
+    for (const { id } of this.#store.all(
+      `SELECT id FROM jobs WHERE state IN ('open', 'confirmed', 'disputed')
+         AND id IN (SELECT job_id FROM answers WHERE user_id = ? AND test IS NULL)`,
+      user,
+    )) {
+      this.#decide(id as string, now);
+    }
   }
 
   #decide(job: string, now: number) {
     const kind = this.#first('SELECT kind FROM jobs WHERE id = ?', job)?.kind as JobKind;
     const given = this.#store
-      .all('SELECT * FROM answers WHERE job_id = ? ORDER BY sent_at, rowid', job)
+      .all('SELECT * FROM answers WHERE job_id = ? AND test IS NULL ORDER BY sent_at, rowid', job)
       .map(
         (row): Given => ({
           id: row.id as string,
           user: row.user_id as string,
+          trusted: this.isTrusted(row.user_id as string),
           company: row.company as string,
           about: row.about as string | null,
           quote: row.quote as QuoteState,
@@ -604,7 +719,8 @@ export class Desk {
 function viewOf(row: Row): JobView {
   return {
     job: one(row.payload),
-    state: row.state as JobState,
+    // A test looks like any job that waits.
+    state: row.state === 'known' ? 'open' : (row.state as JobState),
     answers: Number(row.answers),
     result: row.result ? one(row.result) : null,
     decided_at: row.decided_at === null ? null : Number(row.decided_at),

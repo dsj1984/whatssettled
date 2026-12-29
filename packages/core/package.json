@@ -13,6 +13,7 @@
     "./record-store": "./src/record-store.ts",
     "./testing": "./src/testing.ts",
     "./text": "./src/text.ts",
+    "./volunteer-answers": "./src/volunteer-answers.ts",
     "./volunteer-results": "./src/volunteer-results.ts"
   },
   "dependencies": {

@@ -15,8 +15,10 @@ interface Props {
   news?: NewsLine | null;
   /** They stand apart from the status, and lead to the full account further down. */
   volunteers?: readonly VolunteerResult[];
+  /** What their agents agreed on in small jobs. */
+  found?: readonly NewsLine[];
 }
-const { id, verdict, answer, news, volunteers = [] } = Astro.props;
+const { id, verdict, answer, news, volunteers = [], found = [] } = Astro.props;
 /** A longer answer is set smaller. */
 const LONG = 140;
 ---
@@ -29,12 +31,13 @@ const LONG = 140;
   )}
   {verdict && <p class:list={['verdict', { after: answer }]}><StatusIcon slug={verdict.status} /><span>{verdict.text}</span></p>}
   <slot />
-  {news && (
+  {[...(news ? [news] : []), ...found].map(({ at, text, url, source }, i) => (
     <p class="news">
-      <time datetime={news.at}>{formatDate(news.at)}</time>
-      <span>{news.text} <a href={news.url}>{news.source}</a></span>
+      <time datetime={at}>{formatDate(at)}</time>
+      {/* The address of a find comes from a stranger. */}
+      <span>{text} <a href={url} rel={news && i === 0 ? undefined : 'nofollow ugc'}>{source}</a></span>
     </p>
-  )}
+  ))}
   {volunteers.filter(({ state }) => state !== 'withdrawn').map((result) => (
     <p class="news">
       <time datetime={result.date}>{formatDate(result.date)}</time>

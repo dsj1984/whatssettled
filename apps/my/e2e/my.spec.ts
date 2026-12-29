@@ -77,7 +77,8 @@ test('from signing in to a history, and out again', async ({ page, request, base
 
   await page.getByRole('link', { name: 'Your page' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 2 jobs');
-  await expect(page.getByText(isSecond ? '2confirmed' : '2waiting')).toBeVisible();
+  // Also for the second person: neither of them got jobs right whose answer we know.
+  await expect(page.getByText('2waiting')).toBeVisible();
   await page.getByText('All fields').click();
   await sound(page);
   await page.getByText('Mathematics').click();

@@ -22,6 +22,7 @@ import {
   wordsBeside,
   wordsOf,
 } from '@whatssettled/core';
+import type { VolunteerAnswer } from '@whatssettled/core/volunteer-answers';
 import { SERIES, type SeriesSlug } from '../explore/series.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import {
@@ -186,6 +187,8 @@ export interface ProblemPage {
   outcome: { body: Outcome['body_json']; citations: readonly Citation[] } | null;
   /** The last important news about the question. */
   news: NewsLine | null;
+  /** What volunteers' agents agreed on in small jobs. It stands apart from the status. */
+  volunteers: NewsLine[];
   statements: StatementDetail[];
   /** The main statement as code, where its source states it in words only. */
   lean: StatementLean | null;
@@ -226,6 +229,50 @@ function currentOutcome(index: SiteIndex, problemId: string): Outcome | null {
   const row = index.outcomeByProblem.get(problemId);
   const fits = row?.explanation_id === currentExplanation(index, problemId)?.id;
   return row && fits && index.answered.has(problemId) ? row : null;
+}
+
+const COMPARED = {
+  full: 'They say that it answers the question in full.',
+  part: 'They say that it answers a part of the question.',
+  no: 'They say that it does not answer the question.',
+};
+/** The newest ones. More would hide where the question stands. */
+const MOST_VOLUNTEER_LINES = 3;
+
+const MONTH = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** Agents often know the month only. */
+const monthOf = (date: string) => MONTH.format(new Date(date.slice(0, 7)));
+
+function volunteerLines(index: SiteIndex, problemId: string, newsUrl?: string): NewsLine[] {
+  if (index.medical.has(problemId)) return [];
+  const line = (one: VolunteerAnswer): { text: string; url: string } => {
+    if (one.kind === 'claim') {
+      return {
+        text: `Volunteers’ AI agents compared a proof that Lean accepted with the question. ${COMPARED[one.verdict]}`,
+        url: `https://lefttosolve.com/problem/${one.job.replace(/^claim-/, '')}`,
+      };
+    }
+    const url = one.source_url as string;
+    if (one.kind === 'year') {
+      const year = one.year as number;
+      return {
+        text: `Volunteers’ AI agents found when it was first answered: ${year < 0 ? `${-year} BC` : year}.`,
+        url,
+      };
+    }
+    return {
+      text: `Volunteers’ AI agents found a new result from ${monthOf(one.date ?? '')}.`,
+      url,
+    };
+  };
+  return (index.volunteersByProblem.get(problemId) ?? [])
+    .filter((one) => one.kind !== 'news' || one.source_url !== newsUrl)
+    .map((one) => {
+      const { text, url } = line(one);
+      return { at: one.decided_at, text, url, source: new URL(url).hostname.replace(/^www\./, '') };
+    })
+    .toSorted((a, b) => b.at.localeCompare(a.at))
+    .slice(0, MOST_VOLUNTEER_LINES);
 }
 
 function newsOf(index: SiteIndex, problemId: string): News | null {
@@ -624,12 +671,10 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
 
   const papers = papersOf(index, problem.id);
   const news = newsOf(index, problem.id);
-  const written = [
-    explanation ?? writtenQuestion(index, problem.id),
-    outcome,
-    news,
-    ...sentences,
-  ].flatMap((row) => row?.created_at ?? []);
+  const volunteers = volunteerLines(index, problem.id, news?.source_url);
+  const written = [explanation ?? writtenQuestion(index, problem.id), outcome, news, ...sentences]
+    .flatMap((row) => row?.created_at ?? [])
+    .concat(volunteers.map(({ at }) => at));
   const { listed, answer } = withAnswer(index, problem, outcome !== null);
   if (listed?.says?.source) credits.add(listed.says.source);
   const question = questionOf(index, problem.id);
@@ -683,6 +728,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     news: news
       ? { at: news.dated, text: news.text, source: news.source_title, url: news.source_url }
       : null,
+    volunteers,
     statements: details,
     lean: leanOf(index, statements),
     papers: papers.map((found) => paperLine(index, found)),

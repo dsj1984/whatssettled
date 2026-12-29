@@ -12,6 +12,7 @@ const vars = {
   GITHUB_API: STAND_IN,
   STATEMENTS: STAND_IN,
   JOBS_URL: `${STAND_IN}/data/jobs.json`,
+  SAMPLES_URL: `${STAND_IN}/data/job-samples.json`,
 };
 const flags = Object.entries(vars).map(([name, value]) => `--var ${name}:${value}`);
 

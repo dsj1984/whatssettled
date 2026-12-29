@@ -54,8 +54,11 @@ jobs:
           echo "data=$(git -C .data/records rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Build the database
         run: pnpm run build:db .data/records .data/site.sqlite
+      - name: Read what volunteers agreed on
+        run: node apps/site/scripts/fetch-volunteers.ts .data/volunteers.json
       - name: Build the site
         env:
+          VOLUNTEERS_FILE: ${{ github.workspace }}/.data/volunteers.json
           SITE_DATABASE: ${{ github.workspace }}/.data/site.sqlite
           CODE_COMMIT: ${{ steps.commits.outputs.code }}
           DATA_COMMIT: ${{ steps.commits.outputs.data }}
