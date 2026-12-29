@@ -13,6 +13,7 @@ import {
   plainShare,
   ringFile,
   settledText,
+  settledWithoutYear,
 } from './settled-share.ts';
 import { states } from './testing.ts';
 
@@ -258,6 +259,36 @@ it('puts an answer in the chart in its year, and one without a year below it', (
   if (!dated || !later || !undated) return expect.fail('no shares');
   expect(at2010(dated)).toBeGreaterThan(at2010(later));
   expect(undated.history.undated).toBeGreaterThan(later.history.undated);
+});
+
+it('puts a good guess at a year in the chart, and nowhere else', () => {
+  const plain = buildStates();
+  const [problem] = settledWithoutYear(indexAt(DAY, plain));
+  if (!problem) return expect.fail('every settled problem has a year');
+  const withGuess = (confidence: number) => {
+    const data = buildStates();
+    data.guesses.push({
+      problem_id: problem.id,
+      kind: 'settled_year',
+      best: 2026,
+      earliest: 2026,
+      latest: 2026,
+      confidence,
+      evidence: 'stated',
+      quotes_json: [],
+      model: 'test',
+      prompt_version: 'test',
+      created_at: DAY,
+    });
+    return indexAt(DAY, data);
+  };
+  const [none, weak, good] = [indexAt(DAY, plain), withGuess(69), withGuess(70)];
+  expect(everyShare(weak)).toEqual(everyShare(none));
+  expect(everyShare(good).history.undated).toBeLessThan(everyShare(none).history.undated);
+  expect(everyShare(good).parts).toEqual(everyShare(none).parts);
+  expect(ringFile(good)).toEqual(ringFile(none));
+  expect(settledWithoutYear(good)).not.toContainEqual(problem);
+  expect(settledWithoutYear(weak)).toContainEqual(problem);
 });
 
 it('takes no date from a day on which a list was filled in bulk', () => {

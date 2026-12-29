@@ -175,6 +175,24 @@ CREATE TABLE `fields` (
 	CONSTRAINT "fields_tier" CHECK("fields"."tier" IN ('formal', 'computational', 'empirical', 'interpretive', 'security'))
 );
 
+CREATE TABLE `guesses` (
+	`problem_id` text NOT NULL,
+	`kind` text NOT NULL,
+	`best` integer NOT NULL,
+	`earliest` integer NOT NULL,
+	`latest` integer NOT NULL,
+	`confidence` integer NOT NULL,
+	`evidence` text NOT NULL,
+	`quotes_json` text NOT NULL,
+	`model` text NOT NULL,
+	`prompt_version` text NOT NULL,
+	`created_at` text NOT NULL,
+	PRIMARY KEY(`problem_id`, `kind`),
+	FOREIGN KEY (`problem_id`) REFERENCES `problems`(`id`) ON UPDATE no action ON DELETE no action,
+	CONSTRAINT "guesses_kind" CHECK("guesses"."kind" IN ('settled_year')),
+	CONSTRAINT "guesses_evidence" CHECK("guesses"."evidence" IN ('two_sources', 'stated', 'paper_date', 'unconfirmed', 'hint', 'memory'))
+);
+
 CREATE TABLE `match_decisions` (
 	`id` text PRIMARY KEY NOT NULL,
 	`left_ref` text NOT NULL,

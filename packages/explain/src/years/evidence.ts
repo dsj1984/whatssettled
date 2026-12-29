@@ -1,5 +1,6 @@
+import type { GuessEvidence } from '@whatssettled/core';
 import type { YearReply } from './schema.ts';
-import type { Evidence, YearGuess } from './state.ts';
+import type { YearGuess } from './state.ts';
 
 export interface ReadText {
   readonly url: string;
@@ -36,7 +37,7 @@ function hostOf(url: string): string {
 export function evidenceOf(
   { best, basis }: Pick<YearReply, 'best' | 'basis'>,
   quotes: YearGuess['quotes'],
-): Evidence {
+): GuessEvidence {
   const confirmed = quotes.filter((each) => each.confirmed);
   if (confirmed.length === 0) return quotes.length > 0 ? 'unconfirmed' : 'memory';
   if (basis === 'memory' || basis === 'hint') return 'hint';

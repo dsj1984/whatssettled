@@ -5,9 +5,11 @@ import type { Charge } from '../money.ts';
 import type { PackReader } from '../pack.ts';
 import { toYearRequest, YearFinder } from './finder.ts';
 import { readPage } from './pages.ts';
+import { guessesFrom } from './record.ts';
 import { type YearState, yearState } from './state.ts';
 
 export const YEARS_USAGE = `  pnpm explain years run --problems P1,P2 [--blind P2] [--wait minutes]   finds when they were settled
+  pnpm explain years record                        brings the table of guesses up to date. Costs nothing
   pnpm explain years report                        what was found. Costs nothing
       --blind: we know the year of these, and the model is not told, to grade its answers`;
 
@@ -49,6 +51,14 @@ export async function yearsCommand(command: string | undefined, context: Context
   const { store, root, reader, problems, blind, otherCharges, keepGoing } = context;
   const data = await store.readAll();
   const state = await yearState.read(root);
+  const record = async () => {
+    const known = {
+      rows: data.guesses,
+      problems: new Set(data.problems.map(({ id }) => id)),
+      now: new Date(),
+    };
+    await store.write('guesses', guessesFrom(state, known));
+  };
   if (command === 'run' && problems) {
     const finder = new YearFinder({
       data,
@@ -63,6 +73,8 @@ export async function yearsCommand(command: string | undefined, context: Context
       save: () => yearState.write(root, state),
     });
     await keepGoing(() => finder.advance());
-  } else if (command !== 'report') throw new Error(`Usage:\n${YEARS_USAGE}`);
+    await record();
+  } else if (command === 'record') await record();
+  else if (command !== 'report') throw new Error(`Usage:\n${YEARS_USAGE}`);
   console.log(report(state, data));
 }

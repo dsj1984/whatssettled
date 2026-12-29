@@ -583,6 +583,30 @@ export const news = sqliteTable('news', {
   created_at: text().notNull(),
 });
 
+export const guesses = sqliteTable(
+  'guesses',
+  {
+    problem_id: text()
+      .notNull()
+      .references(() => problems.id),
+    kind: words(core.guess.shape.kind.options).notNull(),
+    best: integer().notNull(),
+    earliest: integer().notNull(),
+    latest: integer().notNull(),
+    confidence: integer().notNull(),
+    evidence: words(core.guess.shape.evidence.options).notNull(),
+    quotes_json: text({ mode: 'json' }).$type<core.Guess['quotes_json']>().notNull(),
+    model: text().notNull(),
+    prompt_version: text().notNull(),
+    created_at: text().notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.problem_id, t.kind] }),
+    oneOf('guesses_kind', t.kind, core.guess.shape.kind.options),
+    oneOf('guesses_evidence', t.evidence, core.guess.shape.evidence.options),
+  ],
+);
+
 export const corrections = sqliteTable('corrections', {
   id: text().primaryKey(),
   subject_ref: text().notNull(),
@@ -668,6 +692,7 @@ export const tables = {
   outcomes,
   part_sentences,
   news,
+  guesses,
   corrections,
   discrepancies,
   statement_status,
