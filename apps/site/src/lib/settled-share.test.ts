@@ -264,6 +264,25 @@ it('takes no date from a day on which a list was filled in bulk', () => {
   expect(solvedOn('2025-08-31', DAY).history.undated).toBe(solvedOn(null, DAY).history.undated);
 });
 
+it.each([
+  ['bird-lists', { authority: '(Vieillot, 1998)' }, { authority: 'Vieillot' }],
+  ['minerals', { year: null, approval: 'IMA2009-097' }, { year: null, approval: null }],
+])('dates an entry of %s by its description or approval', (source_id, dated, undated) => {
+  const undatedShare = (fields_json: Record<string, string | null>) => {
+    const { data } = withPlanets(1);
+    const position = data.positions.find(({ statement_id }) => statement_id === 'SP91000');
+    const [version] = data.source_record_versions;
+    const [source] = data.sources;
+    if (!position || !version || !source) return expect.fail('no copy');
+    data.sources.push({ ...source, id: source_id });
+    const id = `${source_id}:x@${'0'.repeat(16)}`;
+    data.source_record_versions.push({ ...version, id, fields_json });
+    Object.assign(position, { source_id, source_record_version_id: id });
+    return everyShare(indexAt(DAY, data)).history.undated;
+  };
+  expect(undatedShare(dated)).toBeLessThan(undatedShare(undated));
+});
+
 it('links the parts of the whole site to lists without a field', () => {
   const { href, parts } = everyShare(states);
   expect(href).toBe('/browse');

@@ -147,6 +147,8 @@ const scheduled = z.object({ on: z.string().nullable() });
 const inYear = z.object({ year: z.string().nullable() });
 const inYears = z.object({ years: z.string().nullable() });
 const opinion = z.object({ opinion: z.string().nullable() });
+const described = z.object({ authority: z.string().nullable() });
+const mineral = z.object({ year: z.string().nullable(), approval: z.string().nullable() });
 const rediscovery = z.object({ found: z.string().nullable() });
 
 type DateOf = (position: Position, fields: unknown) => string | null;
@@ -157,6 +159,13 @@ const yearIn = (text: string | null, at: 0 | -1 = 0) =>
   text?.match(/\b(?:1[5-9]|20)\d\d\b/g)?.at(at) ?? null;
 const itsYear: DateOf = (_, fields) => yearIn(inYear.parse(fields).year);
 const itsLastYear: DateOf = (_, fields) => yearIn(inYears.parse(fields).years, -1);
+/** When the species was first described. The lists do not say when they accepted it. */
+const itsDescription: DateOf = (_, fields) => yearIn(described.parse(fields).authority);
+/** Its first description, or else its approval by the association of mineralogists. */
+const itsApproval: DateOf = (_, fields) => {
+  const { year, approval } = mineral.parse(fields);
+  return yearIn(year) ?? /^IMA(\d{4})-/.exec(approval ?? '')?.[1] ?? null;
+};
 
 /**
  * The sources that say when a question was settled. The dates of the others are missing, or
@@ -192,12 +201,20 @@ const DATES: Readonly<Record<string, DateOf>> = {
   'deciphered-scripts': itsYear,
   'solved-conjectures': itsYear,
   'solved-games': itsYear,
-  'famous-lists': itsLastYear,
+  // The first counterexample settled Hilbert's 14th problem. The list goes on to later ones.
+  'famous-lists': (position, fields) =>
+    position.source_record_version_id?.startsWith('famous-lists:hilbert-14@')
+      ? '1958'
+      : itsLastYear(position, fields),
   'solved-physics': itsLastYear,
   'scheduling-theory': (_, fields) => scheduled.parse(fields).on,
   // The number of the opinion starts with its year.
   'eu-health-claims': (_, fields) => yearIn(opinion.parse(fields).opinion),
   'rediscovered-species': (_, fields) => yearIn(rediscovery.parse(fields).found),
+  'bird-lists': itsDescription,
+  'marine-species': itsDescription,
+  'mammal-diversity': itsYear,
+  minerals: itsApproval,
   // The day of the study, the report or the decision that answered the question.
   'accident-investigations': itsOwnDate,
   'body-reviews': itsOwnDate,

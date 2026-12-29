@@ -28,8 +28,11 @@ const SEARCH_RESERVED_USD = 0.12;
 /** So that a guess that was too low shows before most of the money is gone. */
 const SEARCHES_AT_ONCE = 25;
 const ROOM: PackRoom = { firstText: 10_000, otherText: 4_000, sourceFile: 6_000 };
-/** One site forbids programs. The other is ours, and would give the answer away. */
-const CLOSED = ['erdosproblems.com', 'whatssettled.com'];
+/**
+ * One site forbids programs, ours would give the answer away, and the last is written by a
+ * model, so it proves nothing.
+ */
+const CLOSED = ['erdosproblems.com', 'whatssettled.com', 'grokipedia.com'];
 
 export interface YearRequest {
   readonly id: string;
