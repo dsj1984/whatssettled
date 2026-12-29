@@ -5,7 +5,7 @@ import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
 import { MOST_WITHOUT_GROUPS } from '../lib/groups.ts';
 import { INTRO_LINE } from '../lib/intro.ts';
-import { REPOSITORY, reportUrl } from '../lib/links.ts';
+import { PORTAL_URL, REPOSITORY, reportUrl } from '../lib/links.ts';
 import { familyGroups } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
@@ -30,10 +30,14 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
       where. We do not judge who is right.
     </p>
     <p>
-      The site is run by <a href="https://github.com/dsj1984">Dan</a>. It has no accounts, no
-      advertising and no cookies. Visits are counted with
+      The site is run by <a href="https://github.com/dsj1984">Dan</a>. Reading it needs no account,
+      and it has no advertising and no cookies. Visits are counted with
       <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, which does not
       follow people from site to site.
+    </p>
+    <p>
+      You can help. In <a href={PORTAL_URL}>My portal</a> your own AI agent does short research jobs
+      on open questions. It has <a href={`${PORTAL_URL}/privacy`}>its own privacy page</a>.
     </p>
   </section>
   <Section title="What “settled” means" id="statuses" prose>

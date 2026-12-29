@@ -115,7 +115,7 @@ See `apps/redirects`.
 
 ## Volunteers
 
-`https://my.whatssettled.com`, answered by `apps/my`. Until it opens, strangers see only the
+`https://my.whatssettled.com`, answered by `apps/my`. If `OPEN` is off, strangers see only the
 first two.
 
 | Address | Shows |

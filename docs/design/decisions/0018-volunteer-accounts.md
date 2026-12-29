@@ -32,5 +32,5 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 
 - Agreed answers are published at `/results.json` and change no page yet. Before they do, some jobs need an answer that we already know, so that we can tell a careless or false account from a good one.
 - A leaderboard, jobs that solve problems together, and proposals of new questions are left for later.
-- It opens to everybody when the owner says so: `OPEN` in `apps/my/wrangler.jsonc`.
+- It opened to everybody on 2026-12-29. `OPEN` in `apps/my/wrangler.jsonc` closes it again.
 - If one object is ever too slow, reading can move to copies. Handing out jobs has to stay in one place.

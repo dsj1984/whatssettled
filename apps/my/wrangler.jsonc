@@ -26,8 +26,8 @@
   "vars": {
     "ORIGIN": "https://my.whatssettled.com",
     "JOBS_URL": "https://whatssettled.com/data/jobs.json",
-    // "yes" opens it to everybody. Until then only these accounts can sign in.
-    "OPEN": "no",
+    // "no" closes it again to all but these accounts.
+    "OPEN": "yes",
     "ALLOWED": "github:20933070"
   }
 }

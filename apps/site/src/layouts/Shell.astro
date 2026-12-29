@@ -5,7 +5,7 @@ import FieldsMenu from '../components/FieldsMenu.astro';
 import Logo from '../components/Logo.astro';
 import SearchForm from '../components/SearchForm.astro';
 import type { AreaSlug } from '../lib/area-names.ts';
-import { ANALYTICS_TOKEN, reportUrl } from '../lib/links.ts';
+import { ANALYTICS_TOKEN, PORTAL_URL, reportUrl } from '../lib/links.ts';
 import { NEW_TAB_NOTE } from '../lib/new-tabs.ts';
 import type { SiteInfo } from '../lib/site-info.ts';
 import { formatDate } from '../lib/text.ts';
@@ -109,7 +109,14 @@ const canonical = new URL(
             )
           }
         </nav>
-        {search && <SearchForm />}
+        {
+          !tabs && (
+            <div class="ends">
+              {search && <SearchForm />}
+              <a class="portal" href={PORTAL_URL}>My portal</a>
+            </div>
+          )
+        }
       </div>
     </header>
     {
