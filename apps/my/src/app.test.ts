@@ -198,7 +198,7 @@ describe('before it opens', () => {
 
   it('says whether the jobs still arrive', async () => {
     const health = await (await new Visitor().ask('/health.json')).json();
-    expect(health).toEqual({ open_jobs: 3, minutes_since_sync: 0 });
+    expect(health).toEqual({ open_jobs: 3, test_jobs: 0, minutes_since_sync: 0 });
   });
 
   it('keeps nothing about a stranger who signs in, and lets the owner in', async () => {
