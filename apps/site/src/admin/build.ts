@@ -45,6 +45,7 @@ export function buildHealth(index: SiteIndex, catalog: string): Map<string, stri
   const columns: HealthColumns = {
     updated: new Uint16Array(total),
     checked: new Uint16Array(total),
+    added: new Uint16Array(total),
     source: new Uint16Array(total),
     field: new Uint8Array(total),
     type: new Uint8Array(total),
@@ -55,6 +56,7 @@ export function buildHealth(index: SiteIndex, catalog: string): Map<string, stri
     const [first] = index.fieldsByProblem.get(problem.id) ?? [];
     columns.updated[row] = toDay(health.updated);
     columns.checked[row] = toDay(checksOf(checks, health.sources)[0]?.at);
+    columns.added[row] = toDay(problem.created_at);
     columns.source[row] = sources.of(health.source);
     columns.field[row] = fields.of(first?.field_id.split('/')[0]);
     columns.type[row] = PAGE_TYPES.findIndex(({ type }) => type === health.type);

@@ -2,21 +2,28 @@
 import Page from '../layouts/Page.astro';
 import { PAGE_TYPES, PARTS } from '../lib/page-health.ts';
 
+const TABS = [
+  { id: 'health', text: 'Health' },
+  { id: 'added', text: 'Added' },
+  { id: 'pages', text: 'Pages' },
+  { id: 'fields', text: 'Fields' },
+];
 // Only the frame. src/scripts/admin.ts fills it from the record that src/admin/build.ts makes.
 // The Worker shows this page to nobody that Cloudflare Access has not let in.
 const TYPE_COLUMNS = ['Type', 'Pages', 'Complete', ...PARTS.map(({ name }) => name)];
 const GROUP_COLUMNS = ['Pages', 'Complete', 'Partly', 'Nothing yet'];
 const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked'];
 ---
-<Page title="Page health | What’s Settled" description="What each page has and lacks." noindex search={false}>
-  <div class="band slim">
-    <h1>Page health</h1>
-    <p class="ask" id="health-summary" role="status">Loading…</p>
-    <p class="dates" id="health-dates"></p>
-  </div>
+<Page title="Admin | What’s Settled" description="What each page has and lacks, and what was added." noindex search={false} tabs={TABS}>
+  <p class="ask" id="admin-status" role="status">Loading…</p>
   <noscript><p>This page needs JavaScript.</p></noscript>
   <div id="health" hidden>
-    <section aria-labelledby="h-types">
+    <div data-tab="health" class="band slim">
+      <h1>Page health</h1>
+      <p class="ask" id="health-summary"></p>
+      <p class="dates" id="health-dates"></p>
+    </div>
+    <section data-tab="health" aria-labelledby="h-types">
       <h2 id="h-types">What pages have</h2>
       <table class="stack health-table" role="table">
         <caption class="vh">Each type of page and how many have each part</caption>
@@ -25,17 +32,34 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
       </table>
       <p class="fine dim">A page is complete when it has every part with a bar. The others are optional for that type.</p>
     </section>
-    <section aria-labelledby="h-days" id="health-history" hidden>
+    <div data-tab="health"><section aria-labelledby="h-days" id="health-history" hidden>
       <h2 id="h-days">Complete pages by day</h2>
       <table class="stack health-table" role="table">
         <caption class="vh">Complete pages at the end of each day</caption>
         <thead role="rowgroup"><tr role="row">{['Day', ...PAGE_TYPES.map(({ name }) => name), 'All'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
         <tbody role="rowgroup" id="health-days"></tbody>
       </table>
-    </section>
-    <section aria-labelledby="h-list">
-      <h2 id="h-list">Pages</h2>
-      <form id="health-tools" class="found-top" role="search" aria-label="Pages">
+    </section></div>
+    <div data-tab="added">
+      <div class="band slim">
+        <h1>Problems added</h1>
+      </div>
+      <div class="found-top admin-tools">
+        <label><span class="vh">Field</span><select id="added-field" autocomplete="off"><option value="">All fields</option></select></label>
+      </div>
+      <p class="added-says"><strong id="added-total"></strong> <span id="added-day"></span></p>
+      <div class="overtime-chart" id="added-chart"></div>
+      <table class="stack health-table" role="table">
+        <caption class="vh">Problems added on each day, newest first</caption>
+        <thead role="rowgroup"><tr role="row">{['Day', 'Added', 'Total'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+        <tbody role="rowgroup" id="added-days"></tbody>
+      </table>
+      <p class="fine dim">Counts the problems that have a page today, in their main field. Days are in UTC.</p>
+    </div>
+    <div data-tab="pages" class="band slim"><h1>Pages</h1></div>
+    <div data-tab="fields" class="band slim"><h1>Fields and sources</h1></div>
+    <div data-tab="pages fields">
+      <form id="health-tools" class="found-top admin-tools" role="search" aria-label="Pages">
         <label class="grow"><span class="vh">Search pages</span><input type="search" name="q" placeholder="Search by name or ID" autocomplete="off" spellcheck="false" /></label>
         <label><span class="vh">Type</span>
           <select name="type">
@@ -72,6 +96,8 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         <button type="reset" class="chip">Clear</button>
       </form>
       <p id="health-count" role="status" class="dim"></p>
+    </div>
+    <div data-tab="pages">
       <table class="stack health-table health-list" role="table">
         <caption class="vh">Pages, what they lack and when they last changed</caption>
         <thead role="rowgroup"><tr role="row">{LIST_COLUMNS.map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
@@ -82,10 +108,8 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         <span id="health-page"></span>
         <button type="button" class="chip" id="health-after">Next</button>
       </p>
-    </section>
-    <section aria-labelledby="h-groups">
-      <h2 id="h-groups">By field and source</h2>
-      <p class="dim">For the pages that the filters above show.</p>
+    </div>
+    <div data-tab="fields">
       {['field', 'source'].map((group) => (
         <table class="stack health-table" role="table">
           <caption class="vh">Pages by {group}</caption>
@@ -93,7 +117,7 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
           <tbody role="rowgroup" id={`health-by-${group}`}></tbody>
         </table>
       ))}
-    </section>
+    </div>
   </div>
   <script src="../scripts/admin.ts"></script>
 </Page>

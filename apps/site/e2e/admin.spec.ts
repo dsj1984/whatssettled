@@ -8,7 +8,7 @@ import { test } from './test.ts';
 test('nobody gets to /admin without Cloudflare Access, however they write it', async ({
   request,
 }) => {
-  const files = ['/admin/health.json', '/admin/health-1.gz', '/admin/today.json'];
+  const files = ['/admin/health.json', '/admin/health-2.gz', '/admin/today.json'];
   const others = ['/admin', '/admin/', '/admin.html', '/admin/index.html', '/admin/history.json'];
   const written = [
     '/%61dmin',
@@ -55,26 +55,44 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   const today = JSON.parse(await readFile(`${CLIENT}/admin/today.json`, 'utf8')) as HealthDay;
   await signIn(page, [{ ...today, date: '2026-12-22' }, today]);
   await page.goto('/admin?type=finding');
+  const tab = (name: string) =>
+    page.getByRole('navigation', { name: 'Parts of this page' }).getByRole('link', { name });
+  await expect(tab('Health')).toHaveAttribute('aria-current', 'page');
+  await expect(page.getByRole('link', { name: 'What’s Settled' })).toHaveAttribute('href', '/');
   const total = today.tallies.finding.pages;
   await expect(page.locator('#health-count')).toHaveText(new RegExp(`^${total} pages?$`));
   await expect(page.locator('#health-types tr')).toHaveCount(3);
   await expect(page.locator('#health-days tr')).toHaveCount(2);
 
+  await tab('Added').click();
+  await expect(page.locator('#health-types')).toBeHidden();
+  const all = Object.values(today.tallies).reduce((n, { pages }) => n + pages, 0);
+  await expect(page.locator('#added-total')).toHaveText(String(all));
+  await page.getByLabel('Field').first().selectOption({ label: 'Physics' });
+  await expect(page.locator('#added-total')).not.toHaveText(String(all));
+  await expect(page).toHaveURL(/added=physics#added$/);
+  await page.locator('#added-field').selectOption('');
+
+  await tab('Pages').click();
   await page.getByRole('searchbox').fill('taken back');
   await expect(page.locator('#health-rows tr')).toHaveCount(1);
   await expect(page).toHaveURL(/type=finding&q=|q=taken\+back/);
   await page.getByRole('button', { name: 'Clear' }).click();
-  await expect(page).toHaveURL(/\/admin$/);
+  await expect(page).toHaveURL(/\/admin#pages$/);
   await page.getByLabel('Missing part').selectOption('explained');
   await expect(page.locator('#health-rows tr').first()).toContainText('Plain explanation');
 
-  for (const colorScheme of ['light', 'dark'] as const) {
-    await page.emulateMedia({ colorScheme });
-    const { violations } = await new AxeBuilder({ page }).analyze();
-    expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+  for (const name of ['Health', 'Added', 'Pages', 'Fields']) {
+    await tab(name).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
+    for (const colorScheme of ['light', 'dark'] as const) {
+      await page.emulateMedia({ colorScheme });
+      const { violations } = await new AxeBuilder({ page }).analyze();
+      expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+    }
+    const { scrollWidth, clientWidth } = await page.evaluate(() => document.documentElement);
+    expect(scrollWidth, name).toBe(clientWidth);
   }
-  const { scrollWidth, clientWidth } = await page.evaluate(() => document.documentElement);
-  expect(scrollWidth).toBe(clientWidth);
   expect(errors).toEqual([]);
 });
 
@@ -82,5 +100,5 @@ test('/admin says so when the sign-in has run out', async ({ page }) => {
   await signIn(page, []);
   await page.route('**/admin/health.json', (route) => route.fulfill({ status: 404 }));
   await page.goto('/admin');
-  await expect(page.locator('#health-summary')).toContainText('could not be loaded');
+  await expect(page.locator('#admin-status')).toContainText('could not be loaded');
 });

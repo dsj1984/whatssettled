@@ -25,6 +25,8 @@ export interface Props {
   search?: boolean;
   /** Keep the page out of search engines and out of our own index. */
   noindex?: boolean;
+  /** Parts of this page, which take the place of the menu. A script shows the chosen one. */
+  tabs?: readonly { id: string; text: string }[];
   /** Path of the picture shown beside a link to the page. */
   preview?: string;
 }
@@ -35,6 +37,7 @@ const {
   area,
   search = true,
   noindex = false,
+  tabs,
   preview = DEFAULT_PREVIEW,
 } = Astro.props;
 const { asOf, sample, hasClaims, menu } = Astro.props.info;
@@ -78,11 +81,19 @@ const canonical = new URL(
   <body data-area={area ?? undefined}>
     <a class="skip" href="#main">Skip to content</a>
     <Fragment set:html={ICON_SHEET} />
-    <header class="top">
+    <header class:list={['top', { tabbed: tabs }]}>
       <div class="wrap">
         <a class="brand" href="/"><Logo />What’s Settled</a>
-        <nav aria-label="Main">
+        <nav aria-label={tabs ? 'Parts of this page' : 'Main'}>
           <span class="pane" aria-hidden="true"></span>
+          {
+            tabs ? (
+              <ul>
+                {tabs.map(({ id, text }) => (
+                  <li><a href={`#${id}`}>{text}</a></li>
+                ))}
+              </ul>
+            ) : (
           <ul>
             <li><FieldsMenu areas={menu} current={section === 'browse'} others={links} /></li>
             {
@@ -95,6 +106,8 @@ const canonical = new URL(
               ))
             }
           </ul>
+            )
+          }
         </nav>
         {search && <SearchForm />}
       </div>

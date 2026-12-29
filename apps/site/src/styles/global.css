@@ -1521,6 +1521,20 @@ body[data-area="all"] {
     gap: 0.5rem;
   }
   /* Only on /admin. */
+  .added-says strong {
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+  #added-field {
+    max-width: 20rem;
+  }
+  #added-chart {
+    --area: var(--link);
+    margin: 0.5rem 0.5rem 3rem 4rem;
+  }
+  #added-chart .dated {
+    fill: color-mix(in srgb, var(--area) 22%, var(--paper));
+  }
   .health-table {
     font-variant-numeric: tabular-nums;
   }
@@ -1564,13 +1578,13 @@ body[data-area="all"] {
   .health-list small {
     display: block;
   }
-  #health-tools label {
+  .admin-tools label {
     flex: 1 1 10rem;
   }
-  #health-tools label.grow {
+  .admin-tools label.grow {
     flex: 2 1 16rem;
   }
-  #health-tools :is(input, select) {
+  .admin-tools :is(input, select) {
     font: inherit;
     width: 100%;
     color: var(--ink);
@@ -3059,6 +3073,13 @@ body[data-area="all"] {
     }
     .top .wrap {
       padding-block: 0.625rem;
+    }
+    .tabbed .wrap {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.5rem;
+    }
+    .tabbed nav {
+      justify-self: start;
     }
     .brand {
       margin-left: -0.375rem;
