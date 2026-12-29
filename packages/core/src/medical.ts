@@ -42,6 +42,13 @@ const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
   'subfields/1309', // Developmental biology
 ]);
 
+/**
+ * Parts of such a field that hold pure mathematics, by our own ID. A proof settles their
+ * problems, which are about a model and never about a patient. The owner allowed texts for
+ * them on 2026-12-29, and for nothing else in neuroscience.
+ */
+const PURE_MATHEMATICS: ReadonlySet<string> = new Set(['neuroscience/mathematical-neuroscience']);
+
 /** Whether a field with this number, such as `fields/27`, is about health itself. */
 export function isMedicalSubject(openalexId: string | null): boolean {
   return openalexId !== null && MEDICAL_SUBJECTS.has(openalexId);
@@ -58,7 +65,8 @@ export function medicalProblems(
 ): ReadonlySet<string> {
   const fields = new Map(data.fields.map((row) => [row.id, row]));
   const isMedical = (id: string | null): boolean => {
-    const row = id === null ? undefined : fields.get(id);
+    if (id === null || PURE_MATHEMATICS.has(id)) return false;
+    const row = fields.get(id);
     return row !== undefined && (followsMedicalRules(row.openalex_id) || isMedical(row.parent_id));
   };
   const medical = new Set([...fields.keys()].filter(isMedical));
