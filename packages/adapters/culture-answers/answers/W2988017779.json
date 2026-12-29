@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2988017779",
+    "name": "Harrison and Pearce"
+  },
+  "list": "Simultaneous consonance in music perception and composition.",
+  "url": "https://doi.org/10.1037/rev0000169",
+  "topic": "Harmony",
+  "decided": "2020",
+  "subfield": "1210",
+  "answers": {
+    "chords": {
+      "title": "Does what we are used to shape which chords sound pleasant?",
+      "verdict": "argued",
+      "word": "cultural familiarity",
+      "quote": "We conclude that simultaneous consonance is a composite phenomenon that derives in large part from three phenomena: interference, periodicity/harmonicity, and cultural familiarity.",
+      "details": {
+        "What the paper says": "In part. How the tones blend matters as well.",
+        "Authors": "Harrison and Pearce"
+      }
+    }
+  }
+}

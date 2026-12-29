@@ -1,0 +1,19 @@
+{
+  "doi": "10.1155/2018/8547620",
+  "title": "Achievable Rates of Gaussian Interference Channel with Multi‐Layer Rate‐Splitting and Successive Simple Decoding",
+  "authors": "Yu and Fei",
+  "year": "2018",
+  "published": "2018-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Phones sharing the air",
+  "subfield": "1705",
+  "questions": {
+    "1": "How much data can several senders share on one radio channel?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Since the IC model consists of multiple transmitters and multiple receivers, its exact capacity region is generally unknown.",
+      "word": "generally unknown"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "doi": "10.1371/journal.pone.0028071",
+  "published": "2011-12-02",
+  "title": "A Systematic Review of Re-Identification Attacks on Health Data",
+  "authors": "El Emam et al. (2011)",
+  "results": {
+    "health-records": {
+      "title": "Does removing names keep health records anonymous?",
+      "topic": "Privacy",
+      "subfield": "3308",
+      "result": "inconclusive",
+      "word": "insufficient to draw conclusions",
+      "finding": "This evidence is insufficient to draw conclusions about the efficacy of de-identification methods."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1038/s41598-026-58485-z",
+  "title": "SteuerLLM: local specialized large language model for German tax law analysis",
+  "authors": "Wind and others",
+  "year": "2026",
+  "published": "2026-07-10",
+  "license": "CC-BY-4.0",
+  "topic": "Taxes",
+  "subfield": "3308",
+  "questions": {
+    "1": "Can AI answer tax law questions as well as a law student?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Nonetheless, the persistent gap to average student performance, and the particularly pronounced deficit in taxation of partnerships, underscore that exam-level tax law reasoning remains unsolved for current models.",
+      "word": "remains unsolved"
+    }
+  }
+}

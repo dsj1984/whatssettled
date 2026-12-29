@@ -1,0 +1,19 @@
+{
+  "doi": "10.3390/ani13050779",
+  "title": "Precision Livestock Farming: What Does It Contain and What Are the Perspectives?",
+  "authors": "Kleen and Guatteo",
+  "year": "2023",
+  "published": "2023-02-21",
+  "license": "CC-BY-4.0",
+  "topic": "Farm animals",
+  "subfield": "own:veterinary-medicine",
+  "questions": {
+    "1": "Do cameras and sensors on farms make animals healthier?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Various applications have been proposed or are available commercially, only a part of which has been evaluated scientifically; the actual impact on animal health, production and welfare therefore remains largely unknown.",
+      "word": "largely unknown"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w4392033650",
+    "name": "Martin and others"
+  },
+  "list": "A Universal Cognitive Bias in Word Order: Evidence From Speakers Whose Language Goes Against It",
+  "url": "https://doi.org/10.1177/09567976231222836",
+  "topic": "Word order",
+  "decided": "2024",
+  "subfield": "own:grammar",
+  "answers": {
+    "word-order": {
+      "title": "Do people share a natural way to order words?",
+      "verdict": "likely",
+      "word": "supporting the hypothesis",
+      "quote": "We find that they do, supporting the hypothesis that universal cognitive representations play a role in shaping word order.",
+      "details": {
+        "What the paper says": "Probably. Speakers of a language with an unusual order lean the same way.",
+        "Authors": "Martin and others"
+      }
+    }
+  }
+}

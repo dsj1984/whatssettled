@@ -1,0 +1,19 @@
+{
+  "doi": "10.1109/ojcsys.2022.3205863",
+  "title": "Neural Network Optimal Feedback Control With Guaranteed Local Stability",
+  "authors": "Nakamura-Zimmerer and others",
+  "year": "2022",
+  "published": "2022-01-01",
+  "license": "CC-BY-4.0",
+  "topic": "Controllers",
+  "subfield": "2207",
+  "questions": {
+    "1": "Will a machine run by a neural network stay stable?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "But the behavior of neural network controllers is still not well understood.",
+      "word": "still not well understood"
+    }
+  }
+}

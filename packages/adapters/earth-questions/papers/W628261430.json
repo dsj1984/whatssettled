@@ -1,0 +1,19 @@
+{
+  "doi": "10.5194/cp-11-1801-2015",
+  "title": "On the state dependency of the equilibrium climate sensitivity during the last 5 million years",
+  "authors": "Köhler and others",
+  "year": "2015",
+  "published": "2015-12-21",
+  "license": "CC-BY-3.0",
+  "topic": "Climate sensitivity",
+  "subfield": "own:climate-change",
+  "questions": {
+    "1": "Does the warming from doubled carbon dioxide depend on how warm the Earth already is?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "It is still an open question how equilibrium warming in response to increasing radiative forcing – the specific equilibrium climate sensitivity S – depends on background climate.",
+      "word": "still an open question"
+    }
+  }
+}

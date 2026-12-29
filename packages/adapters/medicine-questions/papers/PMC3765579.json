@@ -1,0 +1,19 @@
+{
+  "doi": "10.18632/aging.100581",
+  "title": "Will calorie restriction work in humans?",
+  "authors": "Cava and Fontana",
+  "year": "2013",
+  "published": "2013-07-23",
+  "license": "CC-BY-3.0",
+  "topic": "Eating less",
+  "subfield": "2916",
+  "questions": {
+    "1": "Would eating fewer calories lengthen human life?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Whether or not CR will extend lifespan in humans is not yet known, but accumulating data indicate that moderate CR with adequate nutrition has a powerful protective effect against obesity, type 2 diabetes, inflammation, hypertension, cardiovascular disease and reduces metabolic risk factors associated with cancer.",
+      "word": "not yet known"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "by": {
+    "id": "w2783221927",
+    "name": "Herschlag and others"
+  },
+  "list": "Quantifying Gerrymandering in North Carolina",
+  "url": "https://doi.org/10.1080/2330443x.2020.1796400",
+  "topic": "Voting maps",
+  "decided": "2020",
+  "subfield": "3312",
+  "answers": {
+    "north-carolina": {
+      "title": "Were North Carolina’s voting maps far from what fair rules would give?",
+      "verdict": "likely",
+      "word": "extreme outliers",
+      "quote": "We find the enacted plans are extreme outliers whereas the bipartisan judges’ plan does not give rise to extreme partisan outcomes.",
+      "details": {
+        "What the paper says": "Yes, two maps for Congress were, among many maps drawn by computer.",
+        "Authors": "Herschlag and others"
+      }
+    }
+  }
+}

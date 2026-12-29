@@ -1,0 +1,19 @@
+{
+  "doi": "10.1371/journal.pbio.3000883",
+  "title": "Neural speech restoration at the cocktail party: Auditory cortex recovers masked speech of both attended and ignored speakers",
+  "authors": "Brodbeck and others",
+  "year": "2020",
+  "published": "2020-10-22",
+  "license": "CC-BY-4.0",
+  "topic": "Voices in a crowd",
+  "subfield": "own:language-use",
+  "questions": {
+    "1": "How does the brain follow one voice when several others talk?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "An open question is how the auditory system deals with the presence of multiple background speakers.",
+      "word": "An open question"
+    }
+  }
+}

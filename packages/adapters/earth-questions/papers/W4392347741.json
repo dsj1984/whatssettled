@@ -1,0 +1,19 @@
+{
+  "doi": "10.1029/2023gl104895",
+  "title": "Geophysical Responses to an Environmentally‐Boosted Volcanic Unrest",
+  "authors": "De Siena and others",
+  "year": "2024",
+  "published": "2024-03-02",
+  "license": "CC-BY-4.0",
+  "topic": "Volcano warnings",
+  "subfield": "own:volcanoes",
+  "questions": {
+    "1": "How do the warning signs of a restless volcano fit together?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The spatiotemporal relationship between geophysical, environmental, and geochemical responses during volcanic unrest is essentially unknown, making their joint use and interpretation for eruption forecasting challenging.",
+      "word": "essentially unknown"
+    }
+  }
+}

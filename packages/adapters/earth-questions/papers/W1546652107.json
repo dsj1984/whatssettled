@@ -1,0 +1,19 @@
+{
+  "doi": "10.4401/ag-5350",
+  "title": "OPERATIONAL EARTHQUAKE FORECASTING. State of Knowledge and Guidelines for Utilization",
+  "authors": "Jordan and others",
+  "year": "2011",
+  "published": "2011-08-03",
+  "license": "CC-BY-4.0",
+  "topic": "Earthquake prediction",
+  "subfield": "own:earthquakes",
+  "questions": {
+    "1": "Can earthquakes be predicted?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "Earthquake predictability, the degree to which the future occurrence of earthquakes can be determined from the observable behavior of earthquake systems, is poorly understood.",
+      "word": "poorly understood"
+    }
+  }
+}

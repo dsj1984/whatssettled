@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.iswa.2021.200056",
+  "title": "Machine learning methods for sign language recognition: A critical review and analysis",
+  "authors": "Adeyanju and others",
+  "year": "2021",
+  "published": "2021-11-01",
+  "license": "CC-BY-4.0",
+  "topic": "Sign languages",
+  "subfield": "own:ai-language",
+  "questions": {
+    "1": "Can a computer reliably recognize sign language?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "The literature review presented in this paper shows the importance of incorporating intelligent solutions into the sign language recognition systems and reveals that perfect intelligent systems for sign language recognition are still an open problem.",
+      "word": "open problem"
+    }
+  }
+}

@@ -7,7 +7,7 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '4',
+  parserVersion: '5',
   keyPrefix: 'culture-answer',
   tier: 'by subject',
   speaks: false,

@@ -7,7 +7,7 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineQuestionPapers({
   manifest,
-  parserVersion: '2',
+  parserVersion: '3',
   keyPrefix: 'society-question',
   guards: { minRecords: 150, maxChangePct: 10, maxGonePct: 5 },
 });

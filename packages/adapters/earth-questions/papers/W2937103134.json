@@ -1,0 +1,19 @@
+{
+  "doi": "10.1088/1748-9326/ab1a5f",
+  "title": "Non-renewable groundwater use and groundwater depletion: a review",
+  "authors": "Bierkens and Wada",
+  "year": "2019",
+  "published": "2019-05-29",
+  "license": "CC-BY-3.0",
+  "topic": "Groundwater",
+  "subfield": "own:groundwater",
+  "questions": {
+    "1": "How much groundwater is left that rain will not replace?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "This review shows that both the estimates of current depletion rates and the future availability of non-renewable groundwater are highly uncertain and that considerable data and research challenges need to be overcome if we hope to reduce this uncertainty in the near future.",
+      "word": "highly uncertain"
+    }
+  }
+}
