@@ -140,6 +140,18 @@ the workflow "Name the parts" in the data repository.
   takes it off the page for good, and the name from code comes back.
 - **The statement changed:** the sentence goes out of date, and the next run writes a new one.
 
+## Full statements for older explanations
+
+Explanations from before December 28, 2026 leave out the full statement with its mathematics.
+Where the page has it nowhere else, `pnpm explain exact` writes that one field and adds it to
+the explanation. The version stays the same, because an answer belongs to one version. The
+money comes from the sum `full-details`. It runs only when somebody starts the workflow "Add
+exact statements" in the data repository.
+
+- **How many are left, and what it cost:** `pnpm explain exact plan` and
+  `pnpm explain exact status`, with `--data ../whatssettled-data`.
+- **A statement is wrong:** have the whole text written again with `pnpm explain rewrite`.
+
 ## Published answers to open questions
 
 Most open questions outside mathematics were copied once from a published list. A

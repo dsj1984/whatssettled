@@ -249,6 +249,14 @@ function exactProblems(
   ];
 }
 
+/** The faults of a statement that is added to a text on a page. */
+export function lintExact(
+  exact: NonNullable<Draft['exact_statement']>,
+  entries: readonly { readonly id: string }[],
+): string[] {
+  return exactProblems(exact, new Map(entries.map((entry) => [entry.id, entry])));
+}
+
 /**
  * What code can mend without a new draft: it leaves out a term that is explained at too great
  * a length, and sentences that speak of the pack.

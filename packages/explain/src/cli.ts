@@ -13,6 +13,7 @@ import { describeMoney, readOtherCharges } from './books.ts';
 import { createBriefReader } from './brief.ts';
 import { CHECKABLE_USAGE, checkableCommand } from './checkable/cli.ts';
 import { markReviewed, rewrite, withdraw } from './decide.ts';
+import { EXACT_USAGE, exactCommand } from './exact/cli.ts';
 import { ExtraReading, readExtraReading } from './extra-reading.ts';
 import { tellOwner } from './limits.ts';
 import { createAnthropicModel } from './model.ts';
@@ -47,6 +48,7 @@ ${CHECKABLE_USAGE}
 ${ANSWERS_USAGE}
 ${OUTCOMES_USAGE}
 ${PARTS_USAGE}
+${EXACT_USAGE}
 ${NEWS_USAGE}
 ${YEARS_USAGE}
 
@@ -284,6 +286,19 @@ async function main(): Promise<void> {
     ),
     ...createBriefReader(createHttpClient({ minIntervalMs: POSED_INTERVAL_MS })),
   };
+  if (command === 'exact') {
+    await exactCommand(subject, {
+      store,
+      root: values.data,
+      data,
+      extra,
+      reader,
+      limit: values.limit === undefined ? null : wholeNumber(values.limit, 'limit'),
+      otherCharges: await readOtherCharges(values.data, 'exact'),
+      keepGoing,
+    });
+    return;
+  }
   const limit = Math.min(MAX_EXPLAINED, wholeNumber(values.limit ?? `${MAX_EXPLAINED}`, 'limit'));
 
   if (command === 'plan') {

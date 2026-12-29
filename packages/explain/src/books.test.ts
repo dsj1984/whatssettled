@@ -8,6 +8,7 @@ import { orWarn } from './limits.ts';
 const WRITING = [
   'answers',
   'checkable',
+  'exact',
   'explanations',
   'news',
   'outcomes',
@@ -31,9 +32,9 @@ afterEach(() => rm(root, { recursive: true, force: true }));
 it('counts what every job that writes has spent, except its own', async () => {
   const total = (charges: readonly { reserved_usd: number }[]) =>
     charges.reduce((sum, each) => sum + each.reserved_usd, 0);
-  expect(total(await readWritingCharges(root))).toBe(36);
+  expect(total(await readWritingCharges(root))).toBe(45);
   for (const [i, name] of WRITING.entries()) {
-    expect(total((await readOtherCharges(root, name))())).toBe(36 - (i + 1));
+    expect(total((await readOtherCharges(root, name))())).toBe(45 - (i + 1));
   }
 });
 
