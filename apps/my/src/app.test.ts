@@ -1,4 +1,5 @@
 import type { AuthRequest } from '@cloudflare/workers-oauth-provider';
+import { VOLUNTEER_RESULTS } from '@whatssettled/core/volunteer-results';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, type Setup } from './app.ts';
 import type { Desk } from './desk/desk.ts';
@@ -234,6 +235,19 @@ describe('work by copy and paste', () => {
   const take = (someone: Visitor, company = 'openai') =>
     someone.ask('/work/take', { company, count: '3' });
 
+  it('shows a published result to the person it names, and to nobody else', async () => {
+    const [result] = VOLUNTEER_RESULTS;
+    const { account: named } = result?.person ?? {};
+    const theirs = await visitor(Number(named?.split(':')[1]));
+    const link = `https://whatssettled.com/p/${result?.problem}#volunteers`;
+    const page = await (await theirs.ask('/you')).text();
+    expect(page).toContain(link);
+    expect(page).toContain('Not confirmed by a mathematician');
+    const mine = await (await theirs.ask('/settings/data.json')).json();
+    expect(mine).toMatchObject({ published_results: [{ problem: result?.problem }] });
+    expect(await (await (await visitor(1)).ask('/you')).text()).not.toContain(link);
+  });
+
   it('goes from taking jobs to a confirmed result', async () => {
     const one = await visitor(1);
     await take(one);
@@ -249,6 +263,7 @@ describe('work by copy and paste', () => {
     const mine = await (await one.ask('/you')).text();
     expect(mine).toContain('Your agents did 3 jobs');
     expect(mine).toContain('<b>3</b>confirmed');
+    expect(mine).toContain('href="https://whatssettled.com/p/P2"');
     const { results } = (await (await one.ask('/results.json')).json()) as { results: object[] };
     expect(results).toHaveLength(3);
     expect(results).toContainEqual(

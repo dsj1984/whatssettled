@@ -11,6 +11,7 @@ on:
       - "packages/core/src/frame.ts"
       - "packages/core/src/jobs.ts"
       - "packages/core/src/quotes.ts"
+      - "packages/core/src/volunteer-results.ts"
       - ".github/workflows/my.yml"
   workflow_dispatch:
 
