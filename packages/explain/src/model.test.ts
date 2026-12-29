@@ -131,14 +131,14 @@ describe('createAnthropicModel', () => {
         new Response(lines.map((line) => `${JSON.stringify(line)}\n`).join('')),
     });
     expect(await model.submit([request])).toBe('b1');
-    const replies = await model.collect('b1', 'usual');
+    const replies = await model.collect('b1');
     expect(replies?.get('P1-check-1')?.json).toEqual({ issues: [] });
     expect(replies?.get('P2-check-1')).toMatchObject({ json: null, reason: 'expired' });
   });
 
   it('says when a batch is still running', async () => {
     expect(
-      await modelFor({ [`GET ${URL_ROOT}/b1`]: batch('in_progress') }).collect('b1', 'usual'),
+      await modelFor({ [`GET ${URL_ROOT}/b1`]: batch('in_progress') }).collect('b1'),
     ).toBeNull();
   });
 

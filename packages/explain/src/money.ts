@@ -20,15 +20,8 @@ export function pricedAs(name: string | undefined): ModelName {
   return names.find((each) => name?.startsWith(each)) ?? MODEL;
 }
 
-/**
- * The environment variables that hold a key. `extra` paid first until 2026-12-29. It pays for
- * nothing now, and is here to read the batches it sent.
- */
-export const KEYS = { usual: 'ANTHROPIC_API_KEY', extra: 'ANTHROPIC_API_KEY_DAN_ORG' } as const;
-export type Key = keyof typeof KEYS;
-
-/** The key that pays for everything. */
-export const PAYS: Key = 'usual';
+/** The environment variable that holds the key, which pays for everything. */
+export const KEY = 'ANTHROPIC_API_KEY';
 
 /** The most that all jobs together may cost in a calendar month (UTC), set by the owner on 2026-12-29. */
 export const MONTH_CAP_USD = 200;
@@ -126,7 +119,7 @@ export function leftInMonth(
   now: Date,
   job: 'writing' | 'reading' = 'writing',
 ): number {
-  const spent = since(charges, monthStart(now)).filter((each) => (each.key ?? 'usual') === PAYS);
+  const spent = since(charges, monthStart(now)).filter((each) => each.key !== 'extra');
   return MONTH_CAP_USD - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
 }
 
@@ -192,8 +185,8 @@ export interface Charge {
   readonly submitted_at: string;
   readonly reserved_usd: number;
   readonly settled: { readonly usd: number } | null;
-  /** The key that paid. Left out for the usual one before 2026-12-27. */
-  readonly key?: Key | undefined;
+  /** `extra` marks what a second key paid in December 2026. It had a limit of its own. */
+  readonly key?: 'usual' | 'extra' | undefined;
   /** Set when a round of its own paid for it, and no monthly cap. */
   readonly round?: Round | undefined;
 }

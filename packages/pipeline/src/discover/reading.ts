@@ -49,7 +49,7 @@ export function toBatchRequest(request: ReadRequest): Anthropic.Messages.BatchCr
   };
 }
 
-/** Reads the keys from the variables that `KEYS` names. */
+/** Reads the key from the variable that `KEY` names. */
 export function createPaperReader(): BatchModel<ReadRequest> {
   return createBatchModel(toBatchRequest);
 }
