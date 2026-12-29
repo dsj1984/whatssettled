@@ -5919,3 +5919,3222 @@
   read:
     - https://en.wikipedia.org/wiki/Toda's_theorem
 - id: P257
+# The second list, of the same day: questions from every field that many readers would ask, picked
+# by reading the titles, each with the articles on its subject. Every batch has all fields.
+- id: P183525
+  read:
+    - https://en.wikipedia.org/wiki/Radon
+    - https://en.wikipedia.org/wiki/Radon_mitigation
+- id: P91599
+  read:
+    - https://en.wikipedia.org/wiki/Venus
+    - https://en.wikipedia.org/wiki/Venus_zone
+- id: P92906
+  read:
+    - https://en.wikipedia.org/wiki/Antarctica
+    - https://en.wikipedia.org/wiki/Wildlife_of_Antarctica
+- id: P89800
+  read:
+    - https://en.wikipedia.org/wiki/Evolution
+    - https://en.wikipedia.org/wiki/Paleoclimatology
+- id: P89393
+  read:
+    - https://en.wikipedia.org/wiki/Ice
+    - https://en.wikipedia.org/wiki/Phases_of_ice
+- id: P181256
+  read:
+    - https://en.wikipedia.org/wiki/Creativity
+    - https://en.wikipedia.org/wiki/Aging_brain
+- id: P92196
+  read:
+    - https://en.wikipedia.org/wiki/Chatbot
+    - https://en.wikipedia.org/wiki/Trust_in_artificial_intelligence
+- id: P93100
+  read:
+    - https://en.wikipedia.org/wiki/Tropical_cyclone
+    - https://en.wikipedia.org/wiki/Wind_turbine
+- id: P99395
+  read:
+    - https://en.wikipedia.org/wiki/Mathematics
+    - https://en.wikipedia.org/wiki/Ethics_in_mathematics
+- id: P91622
+  read:
+    - https://en.wikipedia.org/wiki/Venus
+    - https://en.wikipedia.org/wiki/Habitable_zone
+- id: P92446
+  read:
+    - https://en.wikipedia.org/wiki/Black_Sea
+    - https://en.wikipedia.org/wiki/Meromictic_lake
+- id: P89751
+  read:
+    - https://en.wikipedia.org/wiki/Root
+    - https://en.wikipedia.org/wiki/Turgor_pressure
+- id: P90421
+  read:
+    - https://en.wikipedia.org/wiki/Ice
+    - https://en.wikipedia.org/wiki/Hardness
+- id: P93126
+  read:
+    - https://en.wikipedia.org/wiki/Tropical_cyclone
+    - https://en.wikipedia.org/wiki/Offshore_wind_power
+- id: P91663
+  read:
+    - https://en.wikipedia.org/wiki/Mercury_(planet)
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Mercury
+- id: P92543
+  read:
+    - https://en.wikipedia.org/wiki/Southern_Ocean
+    - https://en.wikipedia.org/wiki/Climate_change_in_Antarctica
+- id: P147018
+  read:
+    - https://en.wikipedia.org/wiki/Climate
+    - https://en.wikipedia.org/wiki/Vegetation
+- id: P181277
+  read:
+    - https://en.wikipedia.org/wiki/Conspiracy_theory
+- id: P93127
+  read:
+    - https://en.wikipedia.org/wiki/Concrete
+    - https://en.wikipedia.org/wiki/Strain_rate
+- id: P90070
+  read:
+    - https://en.wikipedia.org/wiki/Dew
+    - https://en.wikipedia.org/wiki/Stoma
+- id: P91684
+  read:
+    - https://en.wikipedia.org/wiki/Photosynthesis
+    - https://en.wikipedia.org/wiki/Purple_bacteria
+- id: P89365
+  read:
+    - https://en.wikipedia.org/wiki/Cellulose
+- id: P92581
+  read:
+    - https://en.wikipedia.org/wiki/Southern_Ocean
+    - https://en.wikipedia.org/wiki/Soundscape_ecology
+- id: P91951
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Context_window
+- id: P93170
+  read:
+    - https://en.wikipedia.org/wiki/Concrete
+    - https://en.wikipedia.org/wiki/Permeability_(materials_science)
+- id: P99398
+  read:
+    - https://en.wikipedia.org/wiki/Ludwig_van_Beethoven
+    - https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)
+- id: P91621
+  read:
+    - https://en.wikipedia.org/wiki/General_relativity
+    - https://en.wikipedia.org/wiki/Black_hole
+- id: P90112
+  read:
+    - https://en.wikipedia.org/wiki/Biodiversity
+    - https://en.wikipedia.org/wiki/History_of_life
+- id: P92736
+  read:
+    - https://en.wikipedia.org/wiki/Southern_Ocean
+    - https://en.wikipedia.org/wiki/Oceanic_carbon_cycle
+- id: P93204
+  read:
+    - https://en.wikipedia.org/wiki/Windmill
+    - https://en.wikipedia.org/wiki/Aeroelasticity
+- id: P89344
+  read:
+    - https://en.wikipedia.org/wiki/Methanol
+    - https://en.wikipedia.org/wiki/Heterogeneous_catalysis
+- id: P181290
+  read:
+    - https://en.wikipedia.org/wiki/Machine_translation
+    - https://en.wikipedia.org/wiki/Second-language_acquisition
+- id: P91369
+  read:
+    - https://en.wikipedia.org/wiki/Titan_(moon)
+    - https://en.wikipedia.org/wiki/Magnetosphere_of_Saturn
+- id: P24675
+  read:
+    - https://en.wikipedia.org/wiki/Scattering_theory
+- id: P183500
+  read:
+    - https://en.wikipedia.org/wiki/Tsunami
+    - https://en.wikipedia.org/wiki/Tsunami_warning_system
+- id: P89672
+  read:
+    - https://en.wikipedia.org/wiki/Extinction
+    - https://en.wikipedia.org/wiki/Ecosystem
+- id: P93198
+  read:
+    - https://en.wikipedia.org/wiki/Blockchain
+    - https://en.wikipedia.org/wiki/Peer-to-peer_energy_trading
+- id: P25341
+  read:
+    - https://en.wikipedia.org/wiki/Nucleon
+    - https://en.wikipedia.org/wiki/Robert_Hofstadter
+- id: P90461
+  read:
+    - https://en.wikipedia.org/wiki/Stainless_steel
+    - https://en.wikipedia.org/wiki/Austenitic_stainless_steel
+- id: P91385
+  read:
+    - https://en.wikipedia.org/wiki/Chlorophyll
+    - https://en.wikipedia.org/wiki/Evolution_of_photosynthesis
+- id: P92487
+  read:
+    - https://en.wikipedia.org/wiki/Tundra
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic
+- id: P92110
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Linguistics
+- id: P25439
+  read:
+    - https://en.wikipedia.org/wiki/Peter_Debye
+    - https://en.wikipedia.org/wiki/Dipole
+- id: P174477
+  read:
+    - https://en.wikipedia.org/wiki/Optical_fiber
+    - https://en.wikipedia.org/wiki/Thermal_fluctuations
+- id: P99378
+  read:
+    - https://en.wikipedia.org/wiki/Dance
+    - https://en.wikipedia.org/wiki/Neuroaesthetics
+- id: P181238
+  read:
+    - https://en.wikipedia.org/wiki/Curiosity
+- id: P89531
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+    - https://en.wikipedia.org/wiki/Climate_change_and_fisheries
+- id: P91582
+  read:
+    - https://en.wikipedia.org/wiki/Chlorophyll
+    - https://en.wikipedia.org/wiki/Photosynthesis
+- id: P92711
+  read:
+    - https://en.wikipedia.org/wiki/Tundra
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic
+- id: P174483
+  read:
+    - https://en.wikipedia.org/wiki/Optical_fiber
+    - https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem
+- id: P89293
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Cloud_condensation_nuclei
+- id: P147035
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_sulfide
+    - https://en.wikipedia.org/wiki/Plant_signaling
+- id: P25610
+  read:
+    - https://en.wikipedia.org/wiki/Information_theory
+    - https://en.wikipedia.org/wiki/Channel_capacity
+- id: P91641
+  read:
+    - https://en.wikipedia.org/wiki/Oort_cloud
+- id: P90302
+  read:
+    - https://en.wikipedia.org/wiki/Cell_wall
+- id: P93096
+  read:
+    - https://en.wikipedia.org/wiki/Friction
+- id: P92807
+  read:
+    - https://en.wikipedia.org/wiki/Tundra
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic
+- id: P184520
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Tax_law
+- id: P89382
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_peroxide
+    - https://en.wikipedia.org/wiki/Oxygen_reduction_reaction
+- id: P92381
+  read:
+    - https://en.wikipedia.org/wiki/Large_language_model
+    - https://en.wikipedia.org/wiki/Neural_scaling_law
+- id: P91448
+  read:
+    - https://en.wikipedia.org/wiki/Terrestrial_planet
+    - https://en.wikipedia.org/wiki/Exoplanet
+- id: P181023
+  read:
+    - https://en.wikipedia.org/wiki/Electric_car
+- id: P99375
+  read:
+    - https://en.wikipedia.org/wiki/Gospel_of_John
+    - https://en.wikipedia.org/wiki/Salvation_in_Christianity
+- id: P92883
+  read:
+    - https://en.wikipedia.org/wiki/Weed
+    - https://en.wikipedia.org/wiki/Ecosystem_service
+- id: P90303
+  read:
+    - https://en.wikipedia.org/wiki/Cell_wall
+    - https://en.wikipedia.org/wiki/Cellulose
+- id: P184499
+  read:
+    - https://en.wikipedia.org/wiki/Neural_network_(machine_learning)
+    - https://en.wikipedia.org/wiki/Lyapunov_stability
+- id: P91358
+  read:
+    - https://en.wikipedia.org/wiki/White_dwarf
+    - https://en.wikipedia.org/wiki/Astrophysical_jet
+- id: P90502
+  read:
+    - https://en.wikipedia.org/wiki/Zinc_oxide
+- id: P92457
+  read:
+    - https://en.wikipedia.org/wiki/Great_white_shark
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_oceans
+- id: P181308
+  read:
+    - https://en.wikipedia.org/wiki/Space_Race
+    - https://en.wikipedia.org/wiki/Technology_spin-off
+- id: P90356
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+    - https://en.wikipedia.org/wiki/Sea_turtle_migration
+- id: P64151
+  read:
+    - https://en.wikipedia.org/wiki/Depth-first_search
+    - https://en.wikipedia.org/wiki/NC_(complexity)
+- id: P93185
+  read:
+    - https://en.wikipedia.org/wiki/Wind_turbine
+    - https://en.wikipedia.org/wiki/Turbulence
+- id: P91623
+  read:
+    - https://en.wikipedia.org/wiki/White_dwarf
+    - https://en.wikipedia.org/wiki/Polluted_white_dwarf
+- id: P92647
+  read:
+    - https://en.wikipedia.org/wiki/Great_white_shark
+- id: P92288
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Four_color_theorem
+    - https://en.wikipedia.org/wiki/Independent_set_(graph_theory)
+- id: P90443
+  read:
+    - https://en.wikipedia.org/wiki/Lithium-ion_battery
+    - https://en.wikipedia.org/wiki/Cathode
+- id: P93092
+  read:
+    - https://en.wikipedia.org/wiki/Tire
+    - https://en.wikipedia.org/wiki/Rubber_pollution
+- id: P99365
+  read:
+    - https://en.wikipedia.org/wiki/Aesthetics
+    - https://en.wikipedia.org/wiki/Sexual_selection
+- id: P89475
+  read:
+    - https://en.wikipedia.org/wiki/Diatom
+    - https://en.wikipedia.org/wiki/Light-harvesting_complex
+- id: P91548
+  read:
+    - https://en.wikipedia.org/wiki/Gas_giant
+    - https://en.wikipedia.org/wiki/Jupiter
+- id: P92897
+  read:
+    - https://en.wikipedia.org/wiki/Great_white_shark
+- id: P177254
+  read:
+    - https://en.wikipedia.org/wiki/Prisoner's_dilemma
+    - https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation
+- id: P93140
+  read:
+    - https://en.wikipedia.org/wiki/Tire
+    - https://en.wikipedia.org/wiki/Contact_patch
+- id: P91704
+  read:
+    - https://en.wikipedia.org/wiki/Gas_giant
+    - https://en.wikipedia.org/wiki/Brown_dwarf
+- id: P147022
+  read:
+    - https://en.wikipedia.org/wiki/Graphene
+    - https://en.wikipedia.org/wiki/Hydrogen_storage
+- id: P90448
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_nanotube
+    - https://en.wikipedia.org/wiki/Optical_properties_of_carbon_nanotubes
+- id: P90037
+  read:
+    - https://en.wikipedia.org/wiki/Xylem
+    - https://en.wikipedia.org/wiki/Cavitation
+- id: P184486
+  read:
+    - https://en.wikipedia.org/wiki/Peat
+    - https://en.wikipedia.org/wiki/Smouldering
+- id: P93231
+  read:
+    - https://en.wikipedia.org/wiki/Seashell
+    - https://en.wikipedia.org/wiki/Concrete
+- id: P91408
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P92082
+  read:
+    - https://en.wikipedia.org/wiki/Software_development
+    - https://en.wikipedia.org/wiki/Generative_AI
+- id: P92795
+  read:
+    - https://en.wikipedia.org/wiki/Mount_St._Helens
+    - https://en.wikipedia.org/wiki/Prediction_of_volcanic_activity
+- id: P93051
+  read:
+    - https://en.wikipedia.org/wiki/3D_printing
+    - https://en.wikipedia.org/wiki/Life-cycle_assessment
+- id: P89483
+  read:
+    - https://en.wikipedia.org/wiki/Stoma
+    - https://en.wikipedia.org/wiki/Plant_cuticle
+- id: P89264
+  read:
+    - https://en.wikipedia.org/wiki/Nacre
+- id: P181248
+  read:
+    - https://en.wikipedia.org/wiki/Peer_review
+    - https://en.wikipedia.org/wiki/Grant_(money)
+- id: P99419
+  read:
+    - https://en.wikipedia.org/wiki/Aesthetics
+    - https://en.wikipedia.org/wiki/Beauty
+- id: P91576
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+    - https://en.wikipedia.org/wiki/Neutrino_astronomy
+- id: P93166
+  read:
+    - https://en.wikipedia.org/wiki/3D_printing
+    - https://en.wikipedia.org/wiki/Economies_of_scale
+- id: P92448
+  read:
+    - https://en.wikipedia.org/wiki/European_eel
+    - https://en.wikipedia.org/wiki/Eel
+- id: P89668
+  read:
+    - https://en.wikipedia.org/wiki/Extinction_event
+    - https://en.wikipedia.org/wiki/Extinction
+- id: P91591
+  read:
+    - https://en.wikipedia.org/wiki/Solar_wind
+- id: P89182
+  read:
+    - https://en.wikipedia.org/wiki/Zeolite
+- id: P24542
+  read:
+    - https://en.wikipedia.org/wiki/Brahmi_script
+    - https://en.wikipedia.org/wiki/James_Prinsep
+- id: P93247
+  read:
+    - https://en.wikipedia.org/wiki/Landfill
+    - https://en.wikipedia.org/wiki/Leachate
+- id: P24691
+  read:
+    - https://en.wikipedia.org/wiki/Thomas%E2%80%93Fermi_model
+- id: P92591
+  read:
+    - https://en.wikipedia.org/wiki/European_eel
+    - https://en.wikipedia.org/wiki/Hydropower
+- id: P177301
+  read:
+    - https://en.wikipedia.org/wiki/Opinion_poll
+    - https://en.wikipedia.org/wiki/Social_media_analytics
+- id: P91595
+  read:
+    - https://en.wikipedia.org/wiki/Solar_wind
+    - https://en.wikipedia.org/wiki/Stellar_corona
+- id: P92291
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Turbulence
+    - https://en.wikipedia.org/wiki/Periodic_orbit
+- id: P90113
+  read:
+    - https://en.wikipedia.org/wiki/Extinction_event
+    - https://en.wikipedia.org/wiki/Climate_variability_and_change
+- id: P174499
+  read:
+    - https://en.wikipedia.org/wiki/Fingerprint
+    - https://en.wikipedia.org/wiki/Automated_fingerprint_identification
+- id: P99412
+  read:
+    - https://en.wikipedia.org/wiki/Averroes
+    - https://en.wikipedia.org/wiki/De_plantis
+- id: P89378
+  read:
+    - https://en.wikipedia.org/wiki/Zeolite
+- id: P92696
+  read:
+    - https://en.wikipedia.org/wiki/European_eel
+    - https://en.wikipedia.org/wiki/Overfishing
+- id: P25390
+  read:
+    - https://en.wikipedia.org/wiki/Superconductivity
+    - https://en.wikipedia.org/wiki/Alexei_Abrikosov
+- id: P91632
+  read:
+    - https://en.wikipedia.org/wiki/Solar_wind
+    - https://en.wikipedia.org/wiki/Magnetohydrodynamic_turbulence
+- id: P93233
+  read:
+    - https://en.wikipedia.org/wiki/High-speed_rail
+    - https://en.wikipedia.org/wiki/Cathodic_protection
+- id: P183579
+  read:
+    - https://en.wikipedia.org/wiki/Perpetual_motion
+- id: P89794
+  read:
+    - https://en.wikipedia.org/wiki/Speciation
+    - https://en.wikipedia.org/wiki/Paleoclimatology
+- id: P92757
+  read:
+    - https://en.wikipedia.org/wiki/European_eel
+    - https://en.wikipedia.org/wiki/Water_pollution
+- id: P177285
+  read:
+    - https://en.wikipedia.org/wiki/Traffic_congestion
+    - https://en.wikipedia.org/wiki/Value_of_time
+- id: P89229
+  read:
+    - https://en.wikipedia.org/wiki/Microplastics
+    - https://en.wikipedia.org/wiki/Concrete
+- id: P91774
+  read:
+    - https://en.wikipedia.org/wiki/Binary_star
+    - https://en.wikipedia.org/wiki/Applegate_mechanism
+- id: P93138
+  read:
+    - https://en.wikipedia.org/wiki/Soot
+    - https://en.wikipedia.org/wiki/Nanoparticle
+- id: P92892
+  read:
+    - https://en.wikipedia.org/wiki/European_eel
+    - https://en.wikipedia.org/wiki/Sargasso_Sea
+- id: P91824
+  read:
+    - https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction
+    - https://en.wikipedia.org/wiki/Automation
+- id: P25435
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_chemistry
+    - https://en.wikipedia.org/wiki/Roald_Hoffmann
+- id: P90013
+  read:
+    - https://en.wikipedia.org/wiki/Speciation
+    - https://en.wikipedia.org/wiki/Animal_communication
+- id: P91532
+  read:
+    - https://en.wikipedia.org/wiki/Dark_energy
+    - https://en.wikipedia.org/wiki/Quantum_gravity
+- id: P174492
+  read:
+    - https://en.wikipedia.org/wiki/Remote_work
+    - https://en.wikipedia.org/wiki/Rebound_effect_(conservation)
+- id: P99392
+  read:
+    - https://en.wikipedia.org/wiki/Biodiversity
+    - https://en.wikipedia.org/wiki/Mechanistic_explanation
+- id: P89235
+  read:
+    - https://en.wikipedia.org/wiki/Computational_chemistry
+    - https://en.wikipedia.org/wiki/Catalysis
+- id: P92607
+  read:
+    - https://en.wikipedia.org/wiki/Pollination
+    - https://en.wikipedia.org/wiki/Speciation
+- id: P177298
+  read:
+    - https://en.wikipedia.org/wiki/Traffic_congestion
+    - https://en.wikipedia.org/wiki/Traffic_collision
+- id: P93122
+  read:
+    - https://en.wikipedia.org/wiki/Pedestrian
+    - https://en.wikipedia.org/wiki/Wayfinding
+- id: P91339
+  read:
+    - https://en.wikipedia.org/wiki/Interstellar_medium
+    - https://en.wikipedia.org/wiki/Cosmic_dust
+- id: P90295
+  read:
+    - https://en.wikipedia.org/wiki/Circadian_rhythm
+    - https://en.wikipedia.org/wiki/Plant_physiology
+- id: P92774
+  read:
+    - https://en.wikipedia.org/wiki/Pollination
+    - https://en.wikipedia.org/wiki/Pollinator_decline
+- id: P183464
+  read:
+    - https://en.wikipedia.org/wiki/Cultured_meat
+    - https://en.wikipedia.org/wiki/Greenhouse_gas_emissions_from_agriculture
+- id: P174446
+  read:
+    - https://en.wikipedia.org/wiki/Self-driving_car
+    - https://en.wikipedia.org/wiki/Vehicular_automation
+- id: P91669
+  read:
+    - https://en.wikipedia.org/wiki/Interstellar_medium
+    - https://en.wikipedia.org/wiki/Astrochemistry
+- id: P90413
+  read:
+    - https://en.wikipedia.org/wiki/Speciation
+- id: P91997
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_computing
+- id: P177274
+  read:
+    - https://en.wikipedia.org/wiki/Emergency_evacuation
+    - https://en.wikipedia.org/wiki/Tsunami_warning_system
+- id: P92877
+  read:
+    - https://en.wikipedia.org/wiki/Pollination
+    - https://en.wikipedia.org/wiki/Ecosystem_service
+- id: P93071
+  read:
+    - https://en.wikipedia.org/wiki/Self-driving_car
+    - https://en.wikipedia.org/wiki/Impact_of_self-driving_cars
+- id: P99404
+  read:
+    - https://en.wikipedia.org/wiki/Rhyme
+    - https://en.wikipedia.org/wiki/Rhyme-as-reason_effect
+- id: P91672
+  read:
+    - https://en.wikipedia.org/wiki/Interstellar_medium
+    - https://en.wikipedia.org/wiki/Turbulence
+- id: P183450
+  read:
+    - https://en.wikipedia.org/wiki/Polyurethane
+    - https://en.wikipedia.org/wiki/Plastic_recycling
+- id: P93172
+  read:
+    - https://en.wikipedia.org/wiki/Self-driving_car
+- id: P92464
+  read:
+    - https://en.wikipedia.org/wiki/Permafrost
+    - https://en.wikipedia.org/wiki/Permafrost_carbon_cycle
+- id: P90326
+  read:
+    - https://en.wikipedia.org/wiki/Extremophile
+    - https://en.wikipedia.org/wiki/Drosophila
+- id: P147013
+  read:
+    - https://en.wikipedia.org/wiki/Sexual_selection
+    - https://en.wikipedia.org/wiki/Plant_reproduction
+- id: P91465
+  read:
+    - https://en.wikipedia.org/wiki/Brown_dwarf
+- id: P93230
+  read:
+    - https://en.wikipedia.org/wiki/Self-driving_car
+    - https://en.wikipedia.org/wiki/Vehicular_automation
+- id: P89349
+  read:
+    - https://en.wikipedia.org/wiki/Aromaticity
+    - https://en.wikipedia.org/wiki/Antiaromaticity
+- id: P181276
+  read:
+    - https://en.wikipedia.org/wiki/Typeface
+    - https://en.wikipedia.org/wiki/Brand
+- id: P92586
+  read:
+    - https://en.wikipedia.org/wiki/Aerosol
+    - https://en.wikipedia.org/wiki/Cloud
+- id: P25832
+  read:
+    - https://en.wikipedia.org/wiki/Information_theory
+    - https://en.wikipedia.org/wiki/Channel_capacity
+- id: P91392
+  read:
+    - https://en.wikipedia.org/wiki/Galilean_moons
+    - https://en.wikipedia.org/wiki/Circumplanetary_disk
+- id: P90077
+  read:
+    - https://en.wikipedia.org/wiki/Seabird
+    - https://en.wikipedia.org/wiki/Bird_food
+- id: P92118
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations
+    - https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation
+- id: P93239
+  read:
+    - https://en.wikipedia.org/wiki/Prosthesis
+    - https://en.wikipedia.org/wiki/Myoelectric_prosthesis
+- id: P99357
+  read:
+    - https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms
+    - https://en.wikipedia.org/wiki/Sam_Kok
+- id: P92623
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_oceans
+- id: P91447
+  read:
+    - https://en.wikipedia.org/wiki/Galilean_moons
+- id: P90518
+  read:
+    - https://en.wikipedia.org/wiki/Triboelectric_effect
+- id: P89524
+  read:
+    - https://en.wikipedia.org/wiki/Hornwort
+- id: P174510
+  read:
+    - https://en.wikipedia.org/wiki/Tidal_power
+    - https://en.wikipedia.org/wiki/Tidal_range
+- id: P184524
+  read:
+    - https://en.wikipedia.org/wiki/Economic_bubble
+- id: P92791
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+- id: P91658
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_nebula
+    - https://en.wikipedia.org/wiki/Binary_star
+- id: P183524
+  read:
+    - https://en.wikipedia.org/wiki/Turbulence
+    - https://en.wikipedia.org/wiki/Microfluidics
+- id: P89224
+  read:
+    - https://en.wikipedia.org/wiki/Methane_clathrate
+- id: P24687
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert's_eighteenth_problem
+    - https://en.wikipedia.org/wiki/Anisohedral_tiling
+- id: P89498
+  read:
+    - https://en.wikipedia.org/wiki/Caenorhabditis_elegans
+- id: P92818
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+    - https://en.wikipedia.org/wiki/Natal_homing
+- id: P91941
+  read:
+    - https://en.wikipedia.org/wiki/Emergence
+    - https://en.wikipedia.org/wiki/Causality
+- id: P91780
+  read:
+    - https://en.wikipedia.org/wiki/Nova
+    - https://en.wikipedia.org/wiki/Accretion_disk
+- id: P93103
+  read:
+    - https://en.wikipedia.org/wiki/Electric_vehicle
+    - https://en.wikipedia.org/wiki/Electric_car_use_by_country
+- id: P99448
+  read:
+    - https://en.wikipedia.org/wiki/Eastern_Orthodoxy
+    - https://en.wikipedia.org/wiki/Phyletism
+- id: P177259
+  read:
+    - https://en.wikipedia.org/wiki/Demographic_transition
+    - https://en.wikipedia.org/wiki/Fertility_and_intelligence
+- id: P92819
+  read:
+    - https://en.wikipedia.org/wiki/Sea_turtle
+    - https://en.wikipedia.org/wiki/Marine_plastic_pollution
+- id: P89348
+  read:
+    - https://en.wikipedia.org/wiki/Methane_clathrate
+    - https://en.wikipedia.org/wiki/Nucleation
+- id: P89638
+  read:
+    - https://en.wikipedia.org/wiki/Drosophila
+    - https://en.wikipedia.org/wiki/Sperm_competition
+- id: P91417
+  read:
+    - https://en.wikipedia.org/wiki/Globular_cluster
+    - https://en.wikipedia.org/wiki/Initial_mass_function
+- id: P93134
+  read:
+    - https://en.wikipedia.org/wiki/Sea_ice
+    - https://en.wikipedia.org/wiki/Friction
+- id: P183585
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Monty_Hall_problem
+- id: P184492
+  read:
+    - https://en.wikipedia.org/wiki/Weather_forecasting
+    - https://en.wikipedia.org/wiki/Madden%E2%80%93Julian_oscillation
+- id: P91760
+  read:
+    - https://en.wikipedia.org/wiki/Globular_cluster
+- id: P93226
+  read:
+    - https://en.wikipedia.org/wiki/Asphalt_concrete
+    - https://en.wikipedia.org/wiki/Road_surface
+- id: P25401
+  read:
+    - https://en.wikipedia.org/wiki/Bohr_model
+    - https://en.wikipedia.org/wiki/Matrix_mechanics
+- id: P90379
+  read:
+    - https://en.wikipedia.org/wiki/Caenorhabditis_elegans
+- id: P89242
+  read:
+    - https://en.wikipedia.org/wiki/Properties_of_water
+    - https://en.wikipedia.org/wiki/Nanofluidics
+- id: P91879
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Knot_theory
+    - https://en.wikipedia.org/wiki/Stick_number
+- id: P181332
+  read:
+    - https://en.wikipedia.org/wiki/Blended_learning
+    - https://en.wikipedia.org/wiki/Educational_technology
+- id: P92509
+  read:
+    - https://en.wikipedia.org/wiki/Volcanology
+    - https://en.wikipedia.org/wiki/Types_of_volcanic_eruptions
+- id: P174504
+  read:
+    - https://en.wikipedia.org/wiki/Speech_recognition
+    - https://en.wikipedia.org/wiki/Cocktail_party_effect
+- id: P91539
+  read:
+    - https://en.wikipedia.org/wiki/Abiogenesis
+    - https://en.wikipedia.org/wiki/Habitability_of_natural_satellites
+- id: P184509
+  read:
+    - https://en.wikipedia.org/wiki/Endangered_language
+    - https://en.wikipedia.org/wiki/Speech_recognition
+- id: P89724
+  read:
+    - https://en.wikipedia.org/wiki/Food_web
+    - https://en.wikipedia.org/wiki/Ecological_network
+- id: P89394
+  read:
+    - https://en.wikipedia.org/wiki/Sintering
+- id: P174468
+  read:
+    - https://en.wikipedia.org/wiki/Wave_power
+- id: P92532
+  read:
+    - https://en.wikipedia.org/wiki/Fault_(geology)
+    - https://en.wikipedia.org/wiki/Slow_earthquake
+- id: P91474
+  read:
+    - https://en.wikipedia.org/wiki/Observable_universe
+    - https://en.wikipedia.org/wiki/Galaxy_filament
+- id: P181326
+  read:
+    - https://en.wikipedia.org/wiki/Massive_open_online_course
+- id: P174476
+  read:
+    - https://en.wikipedia.org/wiki/Wave_power
+- id: P89868
+  read:
+    - https://en.wikipedia.org/wiki/Ocean_acidification
+    - https://en.wikipedia.org/wiki/Mixotroph
+- id: P92907
+  read:
+    - https://en.wikipedia.org/wiki/Fault_(geology)
+    - https://en.wikipedia.org/wiki/Earthquake_cycle
+- id: P91636
+  read:
+    - https://en.wikipedia.org/wiki/Galaxy_cluster
+    - https://en.wikipedia.org/wiki/Intergalactic_medium
+- id: P90446
+  read:
+    - https://en.wikipedia.org/wiki/Quasicrystal
+- id: P92304
+  read:
+    - https://en.wikipedia.org/wiki/Data_set
+    - https://en.wikipedia.org/wiki/Membership_inference_attack
+- id: P64149
+  read:
+    - https://en.wikipedia.org/wiki/L_(complexity)
+    - https://en.wikipedia.org/wiki/RL_(complexity)
+- id: P25458
+  read:
+    - https://en.wikipedia.org/wiki/Chemical_kinetics
+    - https://en.wikipedia.org/wiki/Nikolay_Semyonov
+- id: P93119
+  read:
+    - https://en.wikipedia.org/wiki/Geotechnical_engineering
+    - https://en.wikipedia.org/wiki/Spatial_variability
+- id: P99368
+  read:
+    - https://en.wikipedia.org/wiki/Work_of_art
+    - https://en.wikipedia.org/wiki/Title_(publishing)
+- id: P91403
+  read:
+    - https://en.wikipedia.org/wiki/Dwarf_galaxy
+    - https://en.wikipedia.org/wiki/Intermediate-mass_black_hole
+- id: P184493
+  read:
+    - https://en.wikipedia.org/wiki/Wildfire
+    - https://en.wikipedia.org/wiki/Pyrocumulonimbus_cloud
+- id: P90183
+  read:
+    - https://en.wikipedia.org/wiki/Ocean_acidification
+    - https://en.wikipedia.org/wiki/Phytoplankton
+- id: P183440
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Maximum_likelihood_estimation
+    - https://en.wikipedia.org/wiki/Computational_phylogenetics
+- id: P93201
+  read:
+    - https://en.wikipedia.org/wiki/Thermal_insulation
+    - https://en.wikipedia.org/wiki/Building_insulation_material
+- id: P90492
+  read:
+    - https://en.wikipedia.org/wiki/Quasicrystal
+- id: P181284
+  read:
+    - https://en.wikipedia.org/wiki/Mirror_neuron
+    - https://en.wikipedia.org/wiki/Theory_of_mind
+- id: P91335
+  read:
+    - https://en.wikipedia.org/wiki/Van_Allen_radiation_belt
+- id: P92441
+  read:
+    - https://en.wikipedia.org/wiki/Invasive_species
+    - https://en.wikipedia.org/wiki/Evolution
+- id: P93147
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_economy
+    - https://en.wikipedia.org/wiki/Green_hydrogen
+- id: P90348
+  read:
+    - https://en.wikipedia.org/wiki/Transposable_element
+- id: P91812
+  read:
+    - https://en.wikipedia.org/wiki/AI_agent
+    - https://en.wikipedia.org/wiki/Computer_security
+- id: P91425
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_dust
+- id: P92501
+  read:
+    - https://en.wikipedia.org/wiki/Invasive_species
+- id: P90498
+  read:
+    - https://en.wikipedia.org/wiki/Sintering
+- id: P178854
+  read:
+    - https://en.wikipedia.org/wiki/Ethanol_fuel
+    - https://en.wikipedia.org/wiki/NOx
+- id: P99417
+  read:
+    - https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo
+    - https://en.wikipedia.org/wiki/Capriccio_(art)
+- id: P177294
+  read:
+    - https://en.wikipedia.org/wiki/Misinformation
+    - https://en.wikipedia.org/wiki/Dual_process_theory
+- id: P89997
+  read:
+    - https://en.wikipedia.org/wiki/Proteasome
+    - https://en.wikipedia.org/wiki/Plant_defense_against_herbivory
+- id: P91475
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_dust
+    - https://en.wikipedia.org/wiki/Supernova
+- id: P92561
+  read:
+    - https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae
+    - https://en.wikipedia.org/wiki/Baker's_yeast
+- id: P93129
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_capture_and_storage
+- id: P90526
+  read:
+    - https://en.wikipedia.org/wiki/Sintering
+- id: P91479
+  read:
+    - https://en.wikipedia.org/wiki/Van_Allen_radiation_belt
+- id: P92718
+  read:
+    - https://en.wikipedia.org/wiki/Invasive_species
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_biomes
+- id: P89614
+  read:
+    - https://en.wikipedia.org/wiki/Brood_parasitism
+- id: P174450
+  read:
+    - https://en.wikipedia.org/wiki/Energy_storage
+    - https://en.wikipedia.org/wiki/Grid_energy_storage
+- id: P92201
+  read:
+    - https://en.wikipedia.org/wiki/Digital_transformation
+- id: P177299
+  read:
+    - https://en.wikipedia.org/wiki/Misinformation
+    - https://en.wikipedia.org/wiki/Media_literacy
+- id: P24670
+  read:
+    - https://en.wikipedia.org/wiki/Tameness_theorem
+- id: P90544
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_recycling
+    - https://en.wikipedia.org/wiki/PETase
+- id: P91567
+  read:
+    - https://en.wikipedia.org/wiki/Molecular_cloud
+    - https://en.wikipedia.org/wiki/Star_formation
+- id: P92850
+  read:
+    - https://en.wikipedia.org/wiki/Invasive_species
+    - https://en.wikipedia.org/wiki/Weed
+- id: P93144
+  read:
+    - https://en.wikipedia.org/wiki/Building_information_modeling
+    - https://en.wikipedia.org/wiki/Digital_twin
+- id: P99431
+  read:
+    - https://en.wikipedia.org/wiki/Foreign_direct_investment
+    - https://en.wikipedia.org/wiki/Land_grabbing
+- id: P89684
+  read:
+    - https://en.wikipedia.org/wiki/Brood_parasitism
+- id: P91559
+  read:
+    - https://en.wikipedia.org/wiki/Magellanic_Clouds
+- id: P146999
+  read:
+    - https://en.wikipedia.org/wiki/Callus_(cell_biology)
+- id: P93057
+  read:
+    - https://en.wikipedia.org/wiki/Memristor
+    - https://en.wikipedia.org/wiki/Neuromorphic_computing
+- id: P92692
+  read:
+    - https://en.wikipedia.org/wiki/Light_pollution
+- id: P89374
+  read:
+    - https://en.wikipedia.org/wiki/Biochar
+    - https://en.wikipedia.org/wiki/Hydrothermal_carbonization
+- id: P90248
+  read:
+    - https://en.wikipedia.org/wiki/Brood_parasitism
+    - https://en.wikipedia.org/wiki/Molecular_clock
+- id: P177286
+  read:
+    - https://en.wikipedia.org/wiki/Randomized_controlled_trial
+    - https://en.wikipedia.org/wiki/Evidence-based_policy
+- id: P184469
+  read:
+    - https://en.wikipedia.org/wiki/Solar_flare
+    - https://en.wikipedia.org/wiki/Space_weather
+- id: P93118
+  read:
+    - https://en.wikipedia.org/wiki/Memristor
+- id: P92452
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_pollution
+    - https://en.wikipedia.org/wiki/Marine_plastic_pollution
+- id: P91907
+  read:
+    - https://en.wikipedia.org/wiki/Bayesian_statistics
+    - https://en.wikipedia.org/wiki/Foundation_model
+- id: P25879
+  read:
+    - https://en.wikipedia.org/wiki/Organic_synthesis
+    - https://en.wikipedia.org/wiki/On-water_reaction
+- id: P89173
+  read:
+    - https://en.wikipedia.org/wiki/Noble_gas_compound
+    - https://en.wikipedia.org/wiki/High-pressure_chemistry
+- id: P174472
+  read:
+    - https://en.wikipedia.org/wiki/District_heating
+    - https://en.wikipedia.org/wiki/Thermal_energy_storage
+- id: P91522
+  read:
+    - https://en.wikipedia.org/wiki/Solar_flare
+    - https://en.wikipedia.org/wiki/Stellar_corona
+- id: P89479
+  read:
+    - https://en.wikipedia.org/wiki/Bird_vocalization
+    - https://en.wikipedia.org/wiki/Vocal_learning
+- id: P99443
+  read:
+    - https://en.wikipedia.org/wiki/Atonality
+- id: P92571
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_pollution
+    - https://en.wikipedia.org/wiki/River
+- id: P25412
+  read:
+    - https://en.wikipedia.org/wiki/Graphene
+    - https://en.wikipedia.org/wiki/Discovery_of_graphene
+- id: P181251
+  read:
+    - https://en.wikipedia.org/wiki/The_Limits_to_Growth
+    - https://en.wikipedia.org/wiki/Planetary_boundaries
+- id: P174462
+  read:
+    - https://en.wikipedia.org/wiki/Powder_metallurgy
+- id: P91649
+  read:
+    - https://en.wikipedia.org/wiki/Heliosphere
+    - https://en.wikipedia.org/wiki/Galactic_cosmic_ray
+- id: P92700
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_pollution
+- id: P89272
+  read:
+    - https://en.wikipedia.org/wiki/Noble_gas_compound
+    - https://en.wikipedia.org/wiki/Oxidation_state
+- id: P90366
+  read:
+    - https://en.wikipedia.org/wiki/Bird_vocalization
+- id: P93151
+  read:
+    - https://en.wikipedia.org/wiki/Biomimetics
+    - https://en.wikipedia.org/wiki/Foundation_(engineering)
+- id: P91735
+  read:
+    - https://en.wikipedia.org/wiki/Heliosphere
+    - https://en.wikipedia.org/wiki/Bow_shock
+- id: P92282
+  read:
+    - https://en.wikipedia.org/wiki/Bayesian_statistics
+    - https://en.wikipedia.org/wiki/Bayesian_inference
+- id: P92890
+  read:
+    - https://en.wikipedia.org/wiki/Pest_(organism)
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_agriculture
+- id: P93161
+  read:
+    - https://en.wikipedia.org/wiki/Metamaterial
+    - https://en.wikipedia.org/wiki/Deep_learning
+- id: P89788
+  read:
+    - https://en.wikipedia.org/wiki/Morphogenesis
+    - https://en.wikipedia.org/wiki/Plant_morphology
+- id: P90435
+  read:
+    - https://en.wikipedia.org/wiki/Cubic_zirconia
+    - https://en.wikipedia.org/wiki/Zirconium_dioxide
+- id: P177297
+  read:
+    - https://en.wikipedia.org/wiki/Filter_bubble
+    - https://en.wikipedia.org/wiki/Social_media_as_a_news_source
+- id: P184505
+  read:
+    - https://en.wikipedia.org/wiki/Carmine
+    - https://en.wikipedia.org/wiki/Cochineal
+- id: P91602
+  read:
+    - https://en.wikipedia.org/wiki/Gamma-ray_burst
+- id: P92619
+  read:
+    - https://en.wikipedia.org/wiki/Food_security
+    - https://en.wikipedia.org/wiki/Critical_infrastructure
+- id: P146992
+  read:
+    - https://en.wikipedia.org/wiki/Metal%E2%80%93organic_framework
+- id: P93213
+  read:
+    - https://en.wikipedia.org/wiki/Biomimetics
+    - https://en.wikipedia.org/wiki/Root
+- id: P91365
+  read:
+    - https://en.wikipedia.org/wiki/Star_formation
+- id: P89408
+  read:
+    - https://en.wikipedia.org/wiki/Thylakoid
+    - https://en.wikipedia.org/wiki/Membrane_fluidity
+- id: P90543
+  read:
+    - https://en.wikipedia.org/wiki/Boron_carbide
+- id: P92902
+  read:
+    - https://en.wikipedia.org/wiki/Thermohaline_circulation
+    - https://en.wikipedia.org/wiki/Atlantic_meridional_overturning_circulation
+- id: P174480
+  read:
+    - https://en.wikipedia.org/wiki/Shipwreck
+    - https://en.wikipedia.org/wiki/Unexploded_ordnance
+- id: P92292
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)
+    - https://en.wikipedia.org/wiki/Vorticity
+- id: P25480
+  read:
+    - https://en.wikipedia.org/wiki/Gerhard_Herzberg
+    - https://en.wikipedia.org/wiki/Radical_(chemistry)
+- id: P184522
+  read:
+    - https://en.wikipedia.org/wiki/Color_temperature
+    - https://en.wikipedia.org/wiki/Color_theory
+- id: P91484
+  read:
+    - https://en.wikipedia.org/wiki/Star_formation
+    - https://en.wikipedia.org/wiki/Star_cluster
+- id: P184473
+  read:
+    - https://en.wikipedia.org/wiki/Colony_collapse_disorder
+    - https://en.wikipedia.org/wiki/Western_honey_bee
+- id: P174487
+  read:
+    - https://en.wikipedia.org/wiki/Carsharing
+- id: P92455
+  read:
+    - https://en.wikipedia.org/wiki/Hydrothermal_vent
+- id: P89206
+  read:
+    - https://en.wikipedia.org/wiki/Sodium-ion_battery
+    - https://en.wikipedia.org/wiki/Hard_carbon
+- id: P184506
+  read:
+    - https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
+- id: P91722
+  read:
+    - https://en.wikipedia.org/wiki/Star_formation
+    - https://en.wikipedia.org/wiki/Magnetohydrodynamics
+- id: P184500
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_recycling
+- id: P92585
+  read:
+    - https://en.wikipedia.org/wiki/Hydrothermal_vent
+    - https://en.wikipedia.org/wiki/Cold_seep
+- id: P90103
+  read:
+    - https://en.wikipedia.org/wiki/Plasmodesma
+- id: P181261
+  read:
+    - https://en.wikipedia.org/wiki/Driver's_education
+    - https://en.wikipedia.org/wiki/Traffic_collision
+- id: P91779
+  read:
+    - https://en.wikipedia.org/wiki/Star_formation
+    - https://en.wikipedia.org/wiki/Molecular_cloud
+- id: P90433
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_fiber_reinforced_polymer
+    - https://en.wikipedia.org/wiki/Carbon_fibers
+- id: P93062
+  read:
+    - https://en.wikipedia.org/wiki/Supercritical_fluid
+    - https://en.wikipedia.org/wiki/Heat_transfer
+- id: P91855
+  read:
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://en.wikipedia.org/wiki/Cascading_failure
+- id: P92749
+  read:
+    - https://en.wikipedia.org/wiki/Chemosynthesis
+    - https://en.wikipedia.org/wiki/Hydrothermal_vent
+- id: P90153
+  read:
+    - https://en.wikipedia.org/wiki/Seed_dispersal
+- id: P91544
+  read:
+    - https://en.wikipedia.org/wiki/Panspermia
+    - https://en.wikipedia.org/wiki/Abiogenesis
+- id: P24555
+  read:
+    - https://en.wikipedia.org/wiki/Pahlavi_scripts
+    - https://en.wikipedia.org/wiki/Antoine_Isaac_Silvestre_de_Sacy
+- id: P174503
+  read:
+    - https://en.wikipedia.org/wiki/Molybdenum_disulfide
+    - https://en.wikipedia.org/wiki/Friction_modifier
+- id: P24681
+  read:
+    - https://en.wikipedia.org/wiki/Almost_Mathieu_operator
+- id: P99352
+  read:
+    - https://en.wikipedia.org/wiki/Open_science
+    - https://en.wikipedia.org/wiki/Philosophy_of_science
+- id: P183446
+  read:
+    - https://en.wikipedia.org/wiki/Dust_explosion
+- id: P92449
+  read:
+    - https://en.wikipedia.org/wiki/Dike_(geology)
+    - https://en.wikipedia.org/wiki/Volcano
+- id: P183580
+  read:
+    - https://en.wikipedia.org/wiki/LK-99
+- id: P177264
+  read:
+    - https://en.wikipedia.org/wiki/Political_polarization
+    - https://en.wikipedia.org/wiki/Social_media_use_in_politics
+- id: P91709
+  read:
+    - https://en.wikipedia.org/wiki/Accretion_disk
+    - https://en.wikipedia.org/wiki/Magnetorotational_instability
+- id: P93078
+  read:
+    - https://en.wikipedia.org/wiki/Polylactic_acid
+- id: P90038
+  read:
+    - https://en.wikipedia.org/wiki/Aquaporin
+- id: P184490
+  read:
+    - https://en.wikipedia.org/wiki/Food_loss_and_waste
+    - https://en.wikipedia.org/wiki/Shelf_life
+- id: P89218
+  read:
+    - https://en.wikipedia.org/wiki/Solid-state_battery
+    - https://en.wikipedia.org/wiki/Dendrite_(metal)
+- id: P181022
+  read:
+    - https://en.wikipedia.org/wiki/Coal_mining
+    - https://en.wikipedia.org/wiki/Outburst_(mining)
+- id: P91337
+  read:
+    - https://en.wikipedia.org/wiki/Geomagnetic_storm
+    - https://en.wikipedia.org/wiki/Coronal_mass_ejection
+- id: P92180
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+- id: P92518
+  read:
+    - https://en.wikipedia.org/wiki/Food_loss_and_waste
+- id: P89594
+  read:
+    - https://en.wikipedia.org/wiki/Vernalization
+    - https://en.wikipedia.org/wiki/Acclimatization
+- id: P93251
+  read:
+    - https://en.wikipedia.org/wiki/Digital_twin
+- id: P184521
+  read:
+    - https://en.wikipedia.org/wiki/Tax_avoidance
+    - https://en.wikipedia.org/wiki/Tax_evasion
+- id: P91487
+  read:
+    - https://en.wikipedia.org/wiki/Protoplanetary_disk
+    - https://en.wikipedia.org/wiki/Planet
+- id: P184513
+  read:
+    - https://en.wikipedia.org/wiki/Universal_grammar
+- id: P89233
+  read:
+    - https://en.wikipedia.org/wiki/Enantioselective_synthesis
+- id: P92834
+  read:
+    - https://en.wikipedia.org/wiki/Food_loss_and_waste
+    - https://en.wikipedia.org/wiki/Land_use
+- id: P174514
+  read:
+    - https://en.wikipedia.org/wiki/Sustainable_architecture
+    - https://en.wikipedia.org/wiki/Green_building
+- id: P89597
+  read:
+    - https://en.wikipedia.org/wiki/Fish_migration
+- id: P91517
+  read:
+    - https://en.wikipedia.org/wiki/Protoplanetary_disk
+    - https://en.wikipedia.org/wiki/Accretion_disk
+- id: P92899
+  read:
+    - https://en.wikipedia.org/wiki/Food_loss_and_waste
+- id: P93195
+  read:
+    - https://en.wikipedia.org/wiki/Sodium-ion_battery
+    - https://en.wikipedia.org/wiki/Graphite_intercalation_compound
+- id: P25350
+  read:
+    - https://en.wikipedia.org/wiki/Physical_cosmology
+    - https://en.wikipedia.org/wiki/Jim_Peebles
+- id: P89364
+  read:
+    - https://en.wikipedia.org/wiki/Double_layer_(surface_science)
+- id: P92309
+  read:
+    - https://en.wikipedia.org/wiki/AI_alignment
+    - https://en.wikipedia.org/wiki/Deceptive_alignment
+- id: P181313
+  read:
+    - https://en.wikipedia.org/wiki/Working_memory
+    - https://en.wikipedia.org/wiki/Attention
+- id: P91716
+  read:
+    - https://en.wikipedia.org/wiki/Protoplanetary_disk
+    - https://en.wikipedia.org/wiki/Astrochemistry
+- id: P90299
+  read:
+    - https://en.wikipedia.org/wiki/Fish_migration
+- id: P93200
+  read:
+    - https://en.wikipedia.org/wiki/Sodium-ion_battery
+    - https://en.wikipedia.org/wiki/Hard_carbon
+- id: P92511
+  read:
+    - https://en.wikipedia.org/wiki/Bioplastic
+    - https://en.wikipedia.org/wiki/Biodegradable_plastic
+- id: P64165
+  read:
+    - https://en.wikipedia.org/wiki/Linear_logic
+- id: P178889
+  read:
+    - https://en.wikipedia.org/wiki/Votive_offering
+    - https://en.wikipedia.org/wiki/Christianization
+- id: P91738
+  read:
+    - https://en.wikipedia.org/wiki/Protoplanetary_disk
+    - https://en.wikipedia.org/wiki/Planetesimal
+- id: P147019
+  read:
+    - https://en.wikipedia.org/wiki/Neural_crest
+- id: P89350
+  read:
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Titan
+    - https://en.wikipedia.org/wiki/Haze
+- id: P174497
+  read:
+    - https://en.wikipedia.org/wiki/Track_ballast
+    - https://en.wikipedia.org/wiki/Discrete_element_method
+- id: P90350
+  read:
+    - https://en.wikipedia.org/wiki/Fish_migration
+- id: P92572
+  read:
+    - https://en.wikipedia.org/wiki/Bioplastic
+- id: P181314
+  read:
+    - https://en.wikipedia.org/wiki/Working_memory
+    - https://en.wikipedia.org/wiki/Executive_functions
+- id: P91357
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+    - https://en.wikipedia.org/wiki/Supernova
+- id: P93095
+  read:
+    - https://en.wikipedia.org/wiki/Reliability_engineering
+    - https://en.wikipedia.org/wiki/Factor_of_safety
+- id: P92336
+  read:
+    - https://en.wikipedia.org/wiki/AI_safety
+    - https://en.wikipedia.org/wiki/Formal_verification
+- id: P90425
+  read:
+    - https://en.wikipedia.org/wiki/Gallium(III)_oxide
+    - https://en.wikipedia.org/wiki/Wide-bandgap_semiconductor
+- id: P92582
+  read:
+    - https://en.wikipedia.org/wiki/Coevolution
+- id: P90409
+  read:
+    - https://en.wikipedia.org/wiki/Fish_migration
+    - https://en.wikipedia.org/wiki/Biological_pump
+- id: P91381
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+    - https://en.wikipedia.org/wiki/Accretion_disk
+- id: P93121
+  read:
+    - https://en.wikipedia.org/wiki/Unmanned_surface_vehicle
+    - https://en.wikipedia.org/wiki/Sailing
+- id: P25765
+  read:
+    - https://en.wikipedia.org/wiki/Diazonium_compound
+- id: P178897
+  read:
+    - https://en.wikipedia.org/wiki/Scientific_modelling
+- id: P92672
+  read:
+    - https://en.wikipedia.org/wiki/Biodiversity_loss
+    - https://en.wikipedia.org/wiki/Crop_diversity
+- id: P184525
+  read:
+    - https://en.wikipedia.org/wiki/Technological_unemployment
+    - https://en.wikipedia.org/wiki/Generative_AI
+- id: P91433
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+    - https://en.wikipedia.org/wiki/Supermassive_black_hole
+- id: P90424
+  read:
+    - https://en.wikipedia.org/wiki/Nucleation
+    - https://en.wikipedia.org/wiki/Crystallization
+- id: P184474
+  read:
+    - https://en.wikipedia.org/wiki/Deep-sea_fish
+    - https://en.wikipedia.org/wiki/Bottom_trawling
+- id: P174467
+  read:
+    - https://en.wikipedia.org/wiki/Inductive_charging
+    - https://en.wikipedia.org/wiki/Electric_road
+- id: P92588
+  read:
+    - https://en.wikipedia.org/wiki/Earth's_outer_core
+    - https://en.wikipedia.org/wiki/Core%E2%80%93mantle_boundary
+- id: P91442
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+    - https://en.wikipedia.org/wiki/Star_formation
+- id: P174464
+  read:
+    - https://en.wikipedia.org/wiki/Granular_material
+    - https://en.wikipedia.org/wiki/Robotics
+- id: P91842
+  read:
+    - https://en.wikipedia.org/wiki/Code_review
+    - https://en.wikipedia.org/wiki/Generative_AI
+- id: P25440
+  read:
+    - https://en.wikipedia.org/wiki/Third_law_of_thermodynamics
+    - https://en.wikipedia.org/wiki/William_Giauque
+- id: P89798
+  read:
+    - https://en.wikipedia.org/wiki/Fish_ladder
+    - https://en.wikipedia.org/wiki/Dam_removal
+- id: P90452
+  read:
+    - https://en.wikipedia.org/wiki/Nucleation
+    - https://en.wikipedia.org/wiki/Crystal_growth
+- id: P92445
+  read:
+    - https://en.wikipedia.org/wiki/Urban_agriculture
+- id: P177269
+  read:
+    - https://en.wikipedia.org/wiki/Redistribution_of_income_and_wealth
+    - https://en.wikipedia.org/wiki/Happiness_economics
+- id: P91533
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+    - https://en.wikipedia.org/wiki/Quasar
+- id: P174488
+  read:
+    - https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
+- id: P24683
+  read:
+    - https://en.wikipedia.org/wiki/Virtually_Haken_conjecture
+- id: P99409
+  read:
+    - https://en.wikipedia.org/wiki/Music_education
+    - https://en.wikipedia.org/wiki/Transfer_of_learning
+- id: P183584
+  read:
+    - https://en.wikipedia.org/wiki/Chimpanzee%E2%80%93human_last_common_ancestor
+- id: P90030
+  read:
+    - https://en.wikipedia.org/wiki/Urban_ecology
+    - https://en.wikipedia.org/wiki/Animal_cognition
+- id: P92547
+  read:
+    - https://en.wikipedia.org/wiki/Anemophily
+    - https://en.wikipedia.org/wiki/Pollination_syndrome
+- id: P90514
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_embrittlement
+    - https://en.wikipedia.org/wiki/Grain_boundary
+- id: P93208
+  read:
+    - https://en.wikipedia.org/wiki/Thermal_comfort
+- id: P91627
+  read:
+    - https://en.wikipedia.org/wiki/Active_galactic_nucleus
+- id: P92712
+  read:
+    - https://en.wikipedia.org/wiki/Anemophily
+- id: P183510
+  read:
+    - https://en.wikipedia.org/wiki/Anammox
+    - https://en.wikipedia.org/wiki/Denitrification
+- id: P91955
+  read:
+    - https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence
+    - https://en.wikipedia.org/wiki/Decentralized_computing
+- id: P177255
+  read:
+    - https://en.wikipedia.org/wiki/Modernization_theory
+    - https://en.wikipedia.org/wiki/Inglehart%E2%80%93Welzel_cultural_map_of_the_world
+- id: P91506
+  read:
+    - https://en.wikipedia.org/wiki/Solar_prominence
+- id: P89582
+  read:
+    - https://en.wikipedia.org/wiki/Feral
+    - https://en.wikipedia.org/wiki/Hybrid_(biology)
+- id: P90547
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_embrittlement
+- id: P174502
+  read:
+    - https://en.wikipedia.org/wiki/Synovial_joint
+    - https://en.wikipedia.org/wiki/Synovial_fluid
+- id: P92779
+  read:
+    - https://en.wikipedia.org/wiki/Vertical_farming
+    - https://en.wikipedia.org/wiki/Greenhouse
+- id: P91583
+  read:
+    - https://en.wikipedia.org/wiki/Solar_prominence
+    - https://en.wikipedia.org/wiki/Coronal_mass_ejection
+- id: P99441
+  read:
+    - https://en.wikipedia.org/wiki/Environmental,_social,_and_governance
+    - https://en.wikipedia.org/wiki/Corporate_social_responsibility
+- id: P89909
+  read:
+    - https://en.wikipedia.org/wiki/Feral
+    - https://en.wikipedia.org/wiki/Domestication_syndrome
+- id: P174445
+  read:
+    - https://en.wikipedia.org/wiki/Teleoperation
+    - https://en.wikipedia.org/wiki/Remote_surgery
+- id: P183462
+  read:
+    - https://en.wikipedia.org/wiki/Water%E2%80%93gas_shift_reaction
+- id: P183495
+  read:
+    - https://en.wikipedia.org/wiki/Emergency_management
+    - https://en.wikipedia.org/wiki/Disaster_risk_reduction
+- id: P181296
+  read:
+    - https://en.wikipedia.org/wiki/Influencer_marketing
+    - https://en.wikipedia.org/wiki/Materialism
+- id: P91775
+  read:
+    - https://en.wikipedia.org/wiki/10199_Chariklo
+    - https://en.wikipedia.org/wiki/Rings_of_Chariklo
+- id: P181024
+  read:
+    - https://en.wikipedia.org/wiki/Deep_geological_repository
+    - https://en.wikipedia.org/wiki/Bentonite
+- id: P92430
+  read:
+    - https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence
+    - https://en.wikipedia.org/wiki/AI_safety
+- id: P89968
+  read:
+    - https://en.wikipedia.org/wiki/Feral
+- id: P183501
+  read:
+    - https://en.wikipedia.org/wiki/Emergency_management
+    - https://en.wikipedia.org/wiki/Preparedness
+- id: P91384
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_black_hole
+    - https://en.wikipedia.org/wiki/Type_II_supernova
+- id: P90495
+  read:
+    - https://en.wikipedia.org/wiki/Fatigue_limit
+    - https://en.wikipedia.org/wiki/Fatigue_(material)
+- id: P93167
+  read:
+    - https://en.wikipedia.org/wiki/Lithium%E2%80%93sulfur_battery
+- id: P91640
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_black_hole
+    - https://en.wikipedia.org/wiki/Gravitational_wave
+- id: P89717
+  read:
+    - https://en.wikipedia.org/wiki/Callus_(cell_biology)
+    - https://en.wikipedia.org/wiki/Cell_potency
+- id: P92651
+  read:
+    - https://en.wikipedia.org/wiki/Subglacial_lake
+    - https://en.wikipedia.org/wiki/Ice-sheet_dynamics
+- id: P178887
+  read:
+    - https://en.wikipedia.org/wiki/Antonine_Itinerary
+    - https://en.wikipedia.org/wiki/Via_XIX
+- id: P25382
+  read:
+    - https://en.wikipedia.org/wiki/Electroweak_interaction
+    - https://en.wikipedia.org/wiki/Gerard_'t_Hooft
+- id: P147007
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogenase
+    - https://en.wikipedia.org/wiki/Iron%E2%80%93iron_hydrogenase
+- id: P184531
+  read:
+    - https://en.wikipedia.org/wiki/Strategic_voting
+- id: P24634
+  read:
+    - https://en.wikipedia.org/wiki/Sim_(game)
+- id: P174513
+  read:
+    - https://en.wikipedia.org/wiki/Ultrasonic_welding
+    - https://en.wikipedia.org/wiki/Plasticity_(physics)
+- id: P90513
+  read:
+    - https://en.wikipedia.org/wiki/Indium_tin_oxide
+    - https://en.wikipedia.org/wiki/Transparent_conducting_film
+- id: P91746
+  read:
+    - https://en.wikipedia.org/wiki/T_Tauri_star
+    - https://en.wikipedia.org/wiki/Balmer_series
+- id: P92490
+  read:
+    - https://en.wikipedia.org/wiki/Biochar
+- id: P89456
+  read:
+    - https://en.wikipedia.org/wiki/Dominance_hierarchy
+- id: P91785
+  read:
+    - https://en.wikipedia.org/wiki/Adversarial_machine_learning
+- id: P183513
+  read:
+    - https://en.wikipedia.org/wiki/Constructed_wetland
+    - https://en.wikipedia.org/wiki/Nitrous_oxide
+- id: P91734
+  read:
+    - https://en.wikipedia.org/wiki/Polycyclic_aromatic_hydrocarbon
+    - https://en.wikipedia.org/wiki/Diffuse_interstellar_bands
+- id: P181315
+  read:
+    - https://en.wikipedia.org/wiki/Product_differentiation
+    - https://en.wikipedia.org/wiki/Industrial_organization
+- id: P92878
+  read:
+    - https://en.wikipedia.org/wiki/Biochar
+    - https://en.wikipedia.org/wiki/Subsoil
+- id: P89270
+  read:
+    - https://en.wikipedia.org/wiki/Perovskite_solar_cell
+    - https://en.wikipedia.org/wiki/Ionic_conductivity_(solid_state)
+- id: P93060
+  read:
+    - https://en.wikipedia.org/wiki/Microgrid
+    - https://en.wikipedia.org/wiki/Power_system_protection
+- id: P90165
+  read:
+    - https://en.wikipedia.org/wiki/Dominance_hierarchy
+- id: P99361
+  read:
+    - https://en.wikipedia.org/wiki/Buddhism_in_Myanmar
+    - https://en.wikipedia.org/wiki/Burmese_folk_religion
+- id: P91393
+  read:
+    - https://en.wikipedia.org/wiki/Atmosphere_of_Venus
+    - https://en.wikipedia.org/wiki/Venus
+- id: P184494
+  read:
+    - https://en.wikipedia.org/wiki/Climate_sensitivity
+- id: P174437
+  read:
+    - https://en.wikipedia.org/wiki/Robotic_arm
+    - https://en.wikipedia.org/wiki/Visual_servoing
+- id: P90437
+  read:
+    - https://en.wikipedia.org/wiki/Perovskite_solar_cell
+- id: P89515
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_resilience
+    - https://en.wikipedia.org/wiki/Forest_ecology
+- id: P91613
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_star
+    - https://en.wikipedia.org/wiki/Cosmic_dust
+- id: P177284
+  read:
+    - https://en.wikipedia.org/wiki/Explainable_artificial_intelligence
+- id: P92129
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Non-negative_matrix_factorization
+- id: P93189
+  read:
+    - https://en.wikipedia.org/wiki/Perovskite_solar_cell
+    - https://en.wikipedia.org/wiki/Lead_poisoning
+- id: P184488
+  read:
+    - https://en.wikipedia.org/wiki/Fossil_water
+    - https://en.wikipedia.org/wiki/Groundwater
+- id: P91670
+  read:
+    - https://en.wikipedia.org/wiki/Asymptotic_giant_branch
+    - https://en.wikipedia.org/wiki/Cosmic_dust
+- id: P174501
+  read:
+    - https://en.wikipedia.org/wiki/Turbine_blade
+    - https://en.wikipedia.org/wiki/Single_crystal
+- id: P90455
+  read:
+    - https://en.wikipedia.org/wiki/Perovskite_solar_cell
+    - https://en.wikipedia.org/wiki/Perovskite_(structure)
+- id: P92553
+  read:
+    - https://en.wikipedia.org/wiki/Peatland
+    - https://en.wikipedia.org/wiki/Wetland_methane_emissions
+- id: P89406
+  read:
+    - https://en.wikipedia.org/wiki/Ripening
+    - https://en.wikipedia.org/wiki/Proteolysis
+- id: P183444
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Multiple_sequence_alignment
+- id: P184507
+  read:
+    - https://en.wikipedia.org/wiki/Consonance_and_dissonance
+- id: P24673
+  read:
+    - https://en.wikipedia.org/wiki/Stability_of_matter
+    - https://en.wikipedia.org/wiki/Ionization_energy
+- id: P174505
+  read:
+    - https://en.wikipedia.org/wiki/Resistive_random-access_memory
+- id: P91726
+  read:
+    - https://en.wikipedia.org/wiki/Ocean_world
+    - https://en.wikipedia.org/wiki/Europa_(moon)
+- id: P181220
+  read:
+    - https://en.wikipedia.org/wiki/Cognitive_development
+    - https://en.wikipedia.org/wiki/Transfer_of_learning
+- id: P92554
+  read:
+    - https://en.wikipedia.org/wiki/Peatland
+    - https://en.wikipedia.org/wiki/Nitrous_oxide
+- id: P90494
+  read:
+    - https://en.wikipedia.org/wiki/Osseointegration
+- id: P89758
+  read:
+    - https://en.wikipedia.org/wiki/Reproductive_isolation
+    - https://en.wikipedia.org/wiki/Bateson%E2%80%93Dobzhansky%E2%80%93Muller_model
+- id: P91990
+  read:
+    - https://en.wikipedia.org/wiki/Computational_creativity
+- id: P25474
+  read:
+    - https://en.wikipedia.org/wiki/Molecular_orbital
+    - https://en.wikipedia.org/wiki/Robert_S._Mulliken
+- id: P93146
+  read:
+    - https://en.wikipedia.org/wiki/Construction_3D_printing
+- id: P91729
+  read:
+    - https://en.wikipedia.org/wiki/Ocean_world
+    - https://en.wikipedia.org/wiki/Planetary_habitability
+- id: P92636
+  read:
+    - https://en.wikipedia.org/wiki/Peatland
+    - https://en.wikipedia.org/wiki/Mire
+- id: P93212
+  read:
+    - https://en.wikipedia.org/wiki/Construction_3D_printing
+- id: P90052
+  read:
+    - https://en.wikipedia.org/wiki/Lancelet
+- id: P183453
+  read:
+    - https://en.wikipedia.org/wiki/Mechanochemistry
+    - https://en.wikipedia.org/wiki/Ball_mill
+- id: P91754
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_star
+- id: P181309
+  read:
+    - https://en.wikipedia.org/wiki/Prediction_market
+    - https://en.wikipedia.org/wiki/Climate_change
+- id: P92683
+  read:
+    - https://en.wikipedia.org/wiki/Pollinator
+    - https://en.wikipedia.org/wiki/Bee_learning_and_communication
+- id: P99358
+  read:
+    - https://en.wikipedia.org/wiki/Kuznets_curve
+- id: P25733
+  read:
+    - https://en.wikipedia.org/wiki/Wireless_ad_hoc_network
+    - https://en.wikipedia.org/wiki/Channel_capacity
+- id: P174448
+  read:
+    - https://en.wikipedia.org/wiki/Nonlinear_control
+- id: P91696
+  read:
+    - https://en.wikipedia.org/wiki/Carrington_Event
+    - https://en.wikipedia.org/wiki/Solar_particle_event
+- id: P90057
+  read:
+    - https://en.wikipedia.org/wiki/Reproductive_isolation
+    - https://en.wikipedia.org/wiki/Speciation
+- id: P92772
+  read:
+    - https://en.wikipedia.org/wiki/Pollinator
+    - https://en.wikipedia.org/wiki/Coevolution
+- id: P89339
+  read:
+    - https://en.wikipedia.org/wiki/Membrane_technology
+    - https://en.wikipedia.org/wiki/Ion-selective_electrode
+- id: P91992
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Computational_creativity
+- id: P93074
+  read:
+    - https://en.wikipedia.org/wiki/Battery_energy_storage_system
+- id: P91589
+  read:
+    - https://en.wikipedia.org/wiki/Cosmological_principle
+- id: P181236
+  read:
+    - https://en.wikipedia.org/wiki/Birth_order
+    - https://en.wikipedia.org/wiki/Second-language_acquisition
+- id: P92773
+  read:
+    - https://en.wikipedia.org/wiki/Pollinator
+- id: P90240
+  read:
+    - https://en.wikipedia.org/wiki/Lancelet
+- id: P93194
+  read:
+    - https://en.wikipedia.org/wiki/Organic_solar_cell
+    - https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit
+- id: P90517
+  read:
+    - https://en.wikipedia.org/wiki/Nanocellulose
+    - https://en.wikipedia.org/wiki/Structural_coloration
+- id: P146993
+  read:
+    - https://en.wikipedia.org/wiki/Silicene
+- id: P91409
+  read:
+    - https://en.wikipedia.org/wiki/Astrophysical_jet
+    - https://en.wikipedia.org/wiki/Blandford%E2%80%93Znajek_process
+- id: P99416
+  read:
+    - https://en.wikipedia.org/wiki/Counterurbanization
+    - https://en.wikipedia.org/wiki/Remote_work
+- id: P64175
+  read:
+    - https://en.wikipedia.org/wiki/Clique-width
+- id: P92652
+  read:
+    - https://en.wikipedia.org/wiki/West_Antarctic_Ice_Sheet
+    - https://en.wikipedia.org/wiki/Last_Interglacial
+- id: P174496
+  read:
+    - https://en.wikipedia.org/wiki/Open_plan
+    - https://en.wikipedia.org/wiki/Sick_building_syndrome
+- id: P89942
+  read:
+    - https://en.wikipedia.org/wiki/Photosystem
+    - https://en.wikipedia.org/wiki/Evolution_of_photosynthesis
+- id: P91426
+  read:
+    - https://en.wikipedia.org/wiki/Satellite_galaxy
+    - https://en.wikipedia.org/wiki/Dwarf_galaxy_problem
+- id: P184528
+  read:
+    - https://en.wikipedia.org/wiki/Sub-replacement_fertility
+    - https://en.wikipedia.org/wiki/Demographic_transition
+- id: P92363
+  read:
+    - https://en.wikipedia.org/wiki/Inductive_bias
+- id: P90493
+  read:
+    - https://en.wikipedia.org/wiki/Strontium_aluminate
+    - https://en.wikipedia.org/wiki/Phosphorescence
+- id: P25355
+  read:
+    - https://en.wikipedia.org/wiki/Antiferromagnetism
+    - https://en.wikipedia.org/wiki/Louis_N%C3%A9el
+- id: P93081
+  read:
+    - https://en.wikipedia.org/wiki/Environmental_impact_of_bitcoin
+- id: P92840
+  read:
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic
+    - https://en.wikipedia.org/wiki/Snow
+- id: P91435
+  read:
+    - https://en.wikipedia.org/wiki/Astrophysical_jet
+    - https://en.wikipedia.org/wiki/Relativistic_beaming
+- id: P90337
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_sequestration
+    - https://en.wikipedia.org/wiki/Photosynthesis
+- id: P93177
+  read:
+    - https://en.wikipedia.org/wiki/Dunkelflaute
+    - https://en.wikipedia.org/wiki/Variable_renewable_energy
+- id: P92894
+  read:
+    - https://en.wikipedia.org/wiki/Marine_plastic_pollution
+- id: P89287
+  read:
+    - https://en.wikipedia.org/wiki/Chromate_conversion_coating
+    - https://en.wikipedia.org/wiki/Corrosion
+- id: P99390
+  read:
+    - https://en.wikipedia.org/wiki/Distributive_justice
+- id: P91490
+  read:
+    - https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution
+- id: P184532
+  read:
+    - https://en.wikipedia.org/wiki/Data_anonymization
+    - https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+- id: P174485
+  read:
+    - https://en.wikipedia.org/wiki/Legged_robot
+    - https://en.wikipedia.org/wiki/Motion_planning
+- id: P90290
+  read:
+    - https://en.wikipedia.org/wiki/Soil_compaction
+    - https://en.wikipedia.org/wiki/Root
+- id: P184483
+  read:
+    - https://en.wikipedia.org/wiki/Biodegradable_plastic
+    - https://en.wikipedia.org/wiki/Marine_plastic_pollution
+- id: P91809
+  read:
+    - https://en.wikipedia.org/wiki/Mechanistic_interpretability
+- id: P91499
+  read:
+    - https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution
+    - https://en.wikipedia.org/wiki/Dwarf_galaxy
+- id: P174493
+  read:
+    - https://en.wikipedia.org/wiki/Reversible_computing
+- id: P90472
+  read:
+    - https://en.wikipedia.org/wiki/Grain_boundary_strengthening
+    - https://en.wikipedia.org/wiki/Aluminium_alloy
+- id: P184489
+  read:
+    - https://en.wikipedia.org/wiki/Biodegradable_plastic
+    - https://en.wikipedia.org/wiki/Marine_plastic_pollution
+- id: P89439
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+    - https://en.wikipedia.org/wiki/Neanderthal
+- id: P93084
+  read:
+    - https://en.wikipedia.org/wiki/Urban_density
+    - https://en.wikipedia.org/wiki/Compact_city
+- id: P91453
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_magnetic_field
+    - https://en.wikipedia.org/wiki/Stellar_evolution
+- id: P177265
+  read:
+    - https://en.wikipedia.org/wiki/Automated_journalism
+- id: P183587
+  read:
+    - https://en.wikipedia.org/wiki/BICEP_and_Keck_Array
+    - https://en.wikipedia.org/wiki/Cosmic_inflation
+- id: P92559
+  read:
+    - https://en.wikipedia.org/wiki/Weed_control
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_agriculture
+- id: P90516
+  read:
+    - https://en.wikipedia.org/wiki/Slip_(materials_science)
+    - https://en.wikipedia.org/wiki/Dislocation
+- id: P99355
+  read:
+    - https://en.wikipedia.org/wiki/Historical_cost
+    - https://en.wikipedia.org/wiki/Mark-to-market_accounting
+- id: P24554
+  read:
+    - https://en.wikipedia.org/wiki/Old_Persian_cuneiform
+    - https://en.wikipedia.org/wiki/Decipherment_of_cuneiform
+- id: P93087
+  read:
+    - https://en.wikipedia.org/wiki/Crowd_simulation
+    - https://en.wikipedia.org/wiki/Emergency_evacuation
+- id: P24689
+  read:
+    - https://en.wikipedia.org/wiki/Hyperbolic_Dehn_surgery
+- id: P91528
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_magnetic_field
+    - https://en.wikipedia.org/wiki/Solar_dynamo
+- id: P89578
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+    - https://en.wikipedia.org/wiki/Neanderthal_genome_project
+- id: P92782
+  read:
+    - https://en.wikipedia.org/wiki/Carbon_sequestration
+    - https://en.wikipedia.org/wiki/Drylands
+- id: P91889
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Circle_packing
+    - https://en.wikipedia.org/wiki/Packing_problems
+- id: P93093
+  read:
+    - https://en.wikipedia.org/wiki/Cerebral_organoid
+    - https://en.wikipedia.org/wiki/Organoid_intelligence
+- id: P183459
+  read:
+    - https://en.wikipedia.org/wiki/Self-healing_material
+    - https://en.wikipedia.org/wiki/Adhesive
+- id: P91625
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_magnetic_field
+    - https://en.wikipedia.org/wiki/Tachocline
+- id: P181323
+  read:
+    - https://en.wikipedia.org/wiki/Implicit_stereotype
+    - https://en.wikipedia.org/wiki/Grading_in_education
+- id: P89834
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+- id: P92875
+  read:
+    - https://en.wikipedia.org/wiki/Accretionary_wedge
+    - https://en.wikipedia.org/wiki/Megathrust_earthquake
+- id: P93217
+  read:
+    - https://en.wikipedia.org/wiki/High-temperature_electrolysis
+    - https://en.wikipedia.org/wiki/Green_hydrogen
+- id: P91525
+  read:
+    - https://en.wikipedia.org/wiki/Luminous_blue_variable
+    - https://en.wikipedia.org/wiki/Supernova
+- id: P99362
+  read:
+    - https://en.wikipedia.org/wiki/Sugary_drink_tax
+- id: P89244
+  read:
+    - https://en.wikipedia.org/wiki/Molecular_knot
+- id: P184495
+  read:
+    - https://en.wikipedia.org/wiki/Earthquake_prediction
+- id: P174498
+  read:
+    - https://en.wikipedia.org/wiki/Demand_response
+- id: P89901
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+- id: P91542
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_rotation
+    - https://en.wikipedia.org/wiki/Gyrochronology
+- id: P177304
+  read:
+    - https://en.wikipedia.org/wiki/Community_Notes
+    - https://en.wikipedia.org/wiki/Fact-checking
+- id: P91929
+  read:
+    - https://en.wikipedia.org/wiki/Proof_without_words
+    - https://en.wikipedia.org/wiki/Graph_drawing
+- id: P25460
+  read:
+    - https://en.wikipedia.org/wiki/Relaxation_(physics)
+    - https://en.wikipedia.org/wiki/Flash_photolysis
+- id: P93117
+  read:
+    - https://en.wikipedia.org/wiki/Rock_burst
+- id: P92644
+  read:
+    - https://en.wikipedia.org/wiki/Bird_feeder
+    - https://en.wikipedia.org/wiki/Ecological_trap
+- id: P89315
+  read:
+    - https://en.wikipedia.org/wiki/High-entropy_alloy
+    - https://en.wikipedia.org/wiki/Corrosion
+- id: P90088
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+    - https://en.wikipedia.org/wiki/Archaic_humans
+- id: P91574
+  read:
+    - https://en.wikipedia.org/wiki/Stellar_rotation
+    - https://en.wikipedia.org/wiki/Asteroseismology
+- id: P93180
+  read:
+    - https://en.wikipedia.org/wiki/Biological_neuron_model
+    - https://en.wikipedia.org/wiki/Spiking_neural_network
+- id: P147009
+  read:
+    - https://en.wikipedia.org/wiki/Iodine%E2%80%93starch_test
+    - https://en.wikipedia.org/wiki/Starch
+- id: P92826
+  read:
+    - https://en.wikipedia.org/wiki/Bird_feeder
+    - https://en.wikipedia.org/wiki/Urban_ecology
+- id: P184470
+  read:
+    - https://en.wikipedia.org/wiki/Water_on_Mars
+- id: P99406
+  read:
+    - https://en.wikipedia.org/wiki/Cultural_evolution
+    - https://en.wikipedia.org/wiki/Dual_inheritance_theory
+- id: P181235
+  read:
+    - https://en.wikipedia.org/wiki/General-purpose_technology
+    - https://en.wikipedia.org/wiki/Generative_AI
+- id: P89334
+  read:
+    - https://en.wikipedia.org/wiki/High-entropy_alloy
+- id: P90206
+  read:
+    - https://en.wikipedia.org/wiki/Interbreeding_between_archaic_and_modern_humans
+- id: P174453
+  read:
+    - https://en.wikipedia.org/wiki/Neuromorphic_computing
+    - https://en.wikipedia.org/wiki/Spiking_neural_network
+- id: P92860
+  read:
+    - https://en.wikipedia.org/wiki/Bird_feeder
+    - https://en.wikipedia.org/wiki/Bird_food
+- id: P91958
+  read:
+    - https://en.wikipedia.org/wiki/Mechanistic_interpretability
+- id: P91655
+  read:
+    - https://en.wikipedia.org/wiki/Solar_spicule
+- id: P178853
+  read:
+    - https://en.wikipedia.org/wiki/Hydrotreated_vegetable_oil
+    - https://en.wikipedia.org/wiki/NOx
+- id: P184472
+  read:
+    - https://en.wikipedia.org/wiki/Hyperspectral_imaging
+    - https://en.wikipedia.org/wiki/Plant_pathology
+- id: P89337
+  read:
+    - https://en.wikipedia.org/wiki/Molecular_knot
+    - https://en.wikipedia.org/wiki/Knot_theory
+- id: P92861
+  read:
+    - https://en.wikipedia.org/wiki/Bird_feeder
+    - https://en.wikipedia.org/wiki/Sexual_selection
+- id: P91697
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_differentiation
+    - https://en.wikipedia.org/wiki/Nitrogen
+- id: P93049
+  read:
+    - https://en.wikipedia.org/wiki/Super_grid
+    - https://en.wikipedia.org/wiki/Electricity_market
+- id: P181304
+  read:
+    - https://en.wikipedia.org/wiki/Cognitive_reserve
+    - https://en.wikipedia.org/wiki/Education
+- id: P25386
+  read:
+    - https://en.wikipedia.org/wiki/Symmetry_(physics)
+    - https://en.wikipedia.org/wiki/Eugene_Wigner
+- id: P92507
+  read:
+    - https://en.wikipedia.org/wiki/Brine_pool
+- id: P99450
+  read:
+    - https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright
+    - https://en.wikipedia.org/wiki/Author
+- id: P89913
+  read:
+    - https://en.wikipedia.org/wiki/Rare_species
+    - https://en.wikipedia.org/wiki/Forest_ecology
+- id: P91472
+  read:
+    - https://en.wikipedia.org/wiki/Retinal
+    - https://en.wikipedia.org/wiki/Microbial_rhodopsin
+- id: P93110
+  read:
+    - https://en.wikipedia.org/wiki/Neuromorphic_computing
+- id: P89358
+  read:
+    - https://en.wikipedia.org/wiki/Water_splitting
+    - https://en.wikipedia.org/wiki/Magnetohydrodynamics
+- id: P25687
+  read:
+    - https://en.wikipedia.org/wiki/Fractional_quantum_Hall_effect
+    - https://en.wikipedia.org/wiki/Topological_quantum_computer
+- id: P92387
+  read:
+    - https://en.wikipedia.org/wiki/Mechanistic_interpretability
+- id: P92621
+  read:
+    - https://en.wikipedia.org/wiki/Anoxic_waters
+    - https://en.wikipedia.org/wiki/Oxygen_minimum_zone
+- id: P93162
+  read:
+    - https://en.wikipedia.org/wiki/Aircraft_noise_pollution
+- id: P91714
+  read:
+    - https://en.wikipedia.org/wiki/Blue_straggler
+- id: P181312
+  read:
+    - https://en.wikipedia.org/wiki/Numerical_cognition
+    - https://en.wikipedia.org/wiki/Number_sense_in_animals
+- id: P90310
+  read:
+    - https://en.wikipedia.org/wiki/Photosystem_I
+    - https://en.wikipedia.org/wiki/Photoinhibition
+- id: P90531
+  read:
+    - https://en.wikipedia.org/wiki/High-entropy_alloy
+    - https://en.wikipedia.org/wiki/High-entropy_oxide
+- id: P183497
+  read:
+    - https://en.wikipedia.org/wiki/Landslide_dam
+- id: P184497
+  read:
+    - https://en.wikipedia.org/wiki/Just-noticeable_difference
+    - https://en.wikipedia.org/wiki/Architectural_acoustics
+- id: P91388
+  read:
+    - https://en.wikipedia.org/wiki/Exocomet
+- id: P147024
+  read:
+    - https://en.wikipedia.org/wiki/Lymantria_dispar_dispar
+    - https://en.wikipedia.org/wiki/Lymantria_dispar
+- id: P89599
+  read:
+    - https://en.wikipedia.org/wiki/Underwater_acoustics
+    - https://en.wikipedia.org/wiki/Marine_mammals_and_sonar
+- id: P99456
+  read:
+    - https://en.wikipedia.org/wiki/Climate_migration
+- id: P93143
+  read:
+    - https://en.wikipedia.org/wiki/Airborne_wind_energy
+- id: P92798
+  read:
+    - https://en.wikipedia.org/wiki/Underwater_acoustics
+    - https://en.wikipedia.org/wiki/Marine_mammals_and_sonar
+- id: P91710
+  read:
+    - https://en.wikipedia.org/wiki/Disc_galaxy
+    - https://en.wikipedia.org/wiki/Galactic_disc
+- id: P183456
+  read:
+    - https://en.wikipedia.org/wiki/Dielectric_heating
+    - https://en.wikipedia.org/wiki/Pyrolysis
+- id: P24667
+  read:
+    - https://en.wikipedia.org/wiki/Ahlfors_measure_conjecture
+- id: P177291
+  read:
+    - https://en.wikipedia.org/wiki/Public_goods_game
+    - https://en.wikipedia.org/wiki/Third-party_punishment
+- id: P92317
+  read:
+    - https://en.wikipedia.org/wiki/Human-in-the-loop
+    - https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence
+- id: P174454
+  read:
+    - https://en.wikipedia.org/wiki/AC_power
+    - https://en.wikipedia.org/wiki/Power_factor
+- id: P89451
+  read:
+    - https://en.wikipedia.org/wiki/Forest_dieback
+    - https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system
+- id: P92720
+  read:
+    - https://en.wikipedia.org/wiki/Cat_communication
+    - https://en.wikipedia.org/wiki/Cat_behavior
+- id: P91770
+  read:
+    - https://en.wikipedia.org/wiki/Debris_disk
+- id: P90426
+  read:
+    - https://en.wikipedia.org/wiki/Bismuth_ferrite
+    - https://en.wikipedia.org/wiki/Photovoltaic_effect
+- id: P174511
+  read:
+    - https://en.wikipedia.org/wiki/AC_power
+    - https://en.wikipedia.org/wiki/Ancillary_services
+- id: P183499
+  read:
+    - https://en.wikipedia.org/wiki/Early_warning_system
+- id: P91439
+  read:
+    - https://en.wikipedia.org/wiki/Bacteriorhodopsin
+    - https://en.wikipedia.org/wiki/Evolution_of_photosynthesis
+- id: P89539
+  read:
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+    - https://en.wikipedia.org/wiki/Seagrass
+- id: P177300
+  read:
+    - https://en.wikipedia.org/wiki/Public_goods_game
+    - https://en.wikipedia.org/wiki/Third-party_punishment
+- id: P178888
+  read:
+    - https://en.wikipedia.org/wiki/Long_take
+    - https://en.wikipedia.org/wiki/Film_editing
+- id: P93063
+  read:
+    - https://en.wikipedia.org/wiki/Two-dimensional_semiconductor
+    - https://en.wikipedia.org/wiki/Three-dimensional_integrated_circuit
+- id: P183470
+  read:
+    - https://en.wikipedia.org/wiki/Nanofluid
+- id: P92849
+  read:
+    - https://en.wikipedia.org/wiki/Global_warming_hiatus
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_United_States
+- id: P91529
+  read:
+    - https://en.wikipedia.org/wiki/Alfv%C3%A9n_wave
+    - https://en.wikipedia.org/wiki/Stellar_corona
+- id: P91944
+  read:
+    - https://en.wikipedia.org/wiki/Double_descent
+    - https://en.wikipedia.org/wiki/Overfitting
+- id: P89866
+  read:
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+    - https://en.wikipedia.org/wiki/Seagrass
+- id: P93070
+  read:
+    - https://en.wikipedia.org/wiki/Zinc-ion_battery
+    - https://en.wikipedia.org/wiki/Manganese_dioxide
+- id: P92546
+  read:
+    - https://en.wikipedia.org/wiki/Ice%E2%80%93albedo_feedback
+    - https://en.wikipedia.org/wiki/Tundra
+- id: P91551
+  read:
+    - https://en.wikipedia.org/wiki/Reionization
+- id: P181237
+  read:
+    - https://en.wikipedia.org/wiki/Narcissistic_leadership
+- id: P89166
+  read:
+    - https://en.wikipedia.org/wiki/Nanofluid
+    - https://en.wikipedia.org/wiki/Boiling
+- id: P93075
+  read:
+    - https://en.wikipedia.org/wiki/Structural_health_monitoring
+- id: P147015
+  read:
+    - https://en.wikipedia.org/wiki/Thermally_activated_delayed_fluorescence
+- id: P90237
+  read:
+    - https://en.wikipedia.org/wiki/Seagrass_meadow
+    - https://en.wikipedia.org/wiki/Blue_carbon
+- id: P92789
+  read:
+    - https://en.wikipedia.org/wiki/Saccharomyces_pastorianus
+    - https://en.wikipedia.org/wiki/Hybrid_(biology)
+- id: P91604
+  read:
+    - https://en.wikipedia.org/wiki/Reionization
+    - https://en.wikipedia.org/wiki/Lyman_continuum_photons
+- id: P99434
+  read:
+    - https://en.wikipedia.org/wiki/Subvocalization
+    - https://en.wikipedia.org/wiki/Metre_(poetry)
+- id: P93098
+  read:
+    - https://en.wikipedia.org/wiki/Autonomous_cargo_ship
+    - https://en.wikipedia.org/wiki/Machine_learning
+- id: P89167
+  read:
+    - https://en.wikipedia.org/wiki/Crystallization_of_polymers
+- id: P92140
+  read:
+    - https://en.wikipedia.org/wiki/Deskilling
+    - https://en.wikipedia.org/wiki/Automation_bias
+- id: P64155
+  read:
+    - https://en.wikipedia.org/wiki/Simultaneous_embedding
+- id: P25438
+  read:
+    - https://en.wikipedia.org/wiki/Soai_reaction
+    - https://en.wikipedia.org/wiki/Autocatalysis
+- id: P91659
+  read:
+    - https://en.wikipedia.org/wiki/Reionization
+- id: P92677
+  read:
+    - https://en.wikipedia.org/wiki/Antarctic_sea_ice
+    - https://en.wikipedia.org/wiki/Wind_wave
+- id: P89839
+  read:
+    - https://en.wikipedia.org/wiki/Halotolerance
+    - https://en.wikipedia.org/wiki/Soil_salinity
+- id: P93104
+  read:
+    - https://en.wikipedia.org/wiki/Structural_health_monitoring
+- id: P181228
+  read:
+    - https://en.wikipedia.org/wiki/Implied_volatility
+    - https://en.wikipedia.org/wiki/Financial_market
+- id: P91483
+  read:
+    - https://en.wikipedia.org/wiki/Interplanetary_dust_cloud
+    - https://en.wikipedia.org/wiki/Exozodiacal_dust
+- id: P92708
+  read:
+    - https://en.wikipedia.org/wiki/Antarctic_sea_ice
+- id: P93156
+  read:
+    - https://en.wikipedia.org/wiki/Oxygen_evolution
+    - https://en.wikipedia.org/wiki/Water_splitting
+- id: P89184
+  read:
+    - https://en.wikipedia.org/wiki/Electrochemical_reduction_of_carbon_dioxide
+    - https://en.wikipedia.org/wiki/Copper
+- id: P90091
+  read:
+    - https://en.wikipedia.org/wiki/Halotolerance
+    - https://en.wikipedia.org/wiki/Potassium_in_biology
+- id: P99451
+  read:
+    - https://en.wikipedia.org/wiki/Cognitive_science_of_religion
+    - https://en.wikipedia.org/wiki/Agent_detection
+- id: P91647
+  read:
+    - https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry
+- id: P93238
+  read:
+    - https://en.wikipedia.org/wiki/Automation_bias
+    - https://en.wikipedia.org/wiki/Advanced_driver-assistance_system
+- id: P92810
+  read:
+    - https://en.wikipedia.org/wiki/Drylands
+    - https://en.wikipedia.org/wiki/Drought
+- id: P181288
+  read:
+    - https://en.wikipedia.org/wiki/Visual_search
+- id: P92087
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Visibility_graph
+- id: P90451
+  read:
+    - https://en.wikipedia.org/wiki/Thermoelectric_materials
+    - https://en.wikipedia.org/wiki/Copper_selenide
+- id: P90401
+  read:
+    - https://en.wikipedia.org/wiki/Cell_polarity
+- id: P25410
+  read:
+    - https://en.wikipedia.org/wiki/Resonance_(particle_physics)
+    - https://en.wikipedia.org/wiki/Luis_Walter_Alvarez
+- id: P93242
+  read:
+    - https://en.wikipedia.org/wiki/In-memory_processing
+    - https://en.wikipedia.org/wiki/Neuromorphic_computing
+- id: P91748
+  read:
+    - https://en.wikipedia.org/wiki/Be_star
+- id: P92836
+  read:
+    - https://en.wikipedia.org/wiki/Antarctic_oscillation
+    - https://en.wikipedia.org/wiki/Climate_of_Antarctica
+- id: P183441
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nucleic_acid_design
+    - https://en.wikipedia.org/wiki/Nucleic_acid_secondary_structure
+- id: P174444
+  read:
+    - https://en.wikipedia.org/wiki/Placement_(electronic_design_automation)
+    - https://en.wikipedia.org/wiki/Reinforcement_learning
+- id: P91338
+  read:
+    - https://en.wikipedia.org/wiki/Volcanism_on_Io
+    - https://en.wikipedia.org/wiki/Io_(moon)
+- id: P90397
+  read:
+    - https://en.wikipedia.org/wiki/Relative_species_abundance
+    - https://en.wikipedia.org/wiki/Rare_species
+- id: P90504
+  read:
+    - https://en.wikipedia.org/wiki/Spark_plasma_sintering
+- id: P183494
+  read:
+    - https://en.wikipedia.org/wiki/Earthquake_early_warning_system
+- id: P177293
+  read:
+    - https://en.wikipedia.org/wiki/Satellite_internet_constellation
+    - https://en.wikipedia.org/wiki/Starlink
+- id: P99372
+  read:
+    - https://en.wikipedia.org/wiki/Zhiguai_xiaoshuo
+    - https://en.wikipedia.org/wiki/Chuanqi_(short_story_and_novella)
+- id: P93114
+  read:
+    - https://en.wikipedia.org/wiki/Cascading_failure
+    - https://en.wikipedia.org/wiki/Power_outage
+- id: P91705
+  read:
+    - https://en.wikipedia.org/wiki/FU_Orionis_star
+    - https://en.wikipedia.org/wiki/T_Tauri_star
+- id: P92182
+  read:
+    - https://en.wikipedia.org/wiki/Machine_unlearning
+- id: P183496
+  read:
+    - https://en.wikipedia.org/wiki/Earthquake_early_warning_system
+    - https://en.wikipedia.org/wiki/Emergency_communication_system
+- id: P89416
+  read:
+    - https://en.wikipedia.org/wiki/Non-photochemical_quenching
+    - https://en.wikipedia.org/wiki/Carotenoid
+- id: P24680
+  read:
+    - https://en.wikipedia.org/wiki/Virtually_fibered_conjecture
+- id: P90550
+  read:
+    - https://en.wikipedia.org/wiki/Nanodiamond
+    - https://en.wikipedia.org/wiki/Zeta_potential
+- id: P93206
+  read:
+    - https://en.wikipedia.org/wiki/Cascading_failure
+    - https://en.wikipedia.org/wiki/Power_outage
+- id: P91781
+  read:
+    - https://en.wikipedia.org/wiki/Subdwarf_B_star
+    - https://en.wikipedia.org/wiki/Red_giant
+- id: P184484
+  read:
+    - https://en.wikipedia.org/wiki/Kiruna_mine
+    - https://en.wikipedia.org/wiki/Iron_ore
+- id: P177287
+  read:
+    - https://en.wikipedia.org/wiki/Third-party_punishment
+    - https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation
+- id: P183514
+  read:
+    - https://en.wikipedia.org/wiki/Aerobic_granulation
+    - https://en.wikipedia.org/wiki/Activated_sludge
+- id: P89715
+  read:
+    - https://en.wikipedia.org/wiki/Vocal_learning
+    - https://en.wikipedia.org/wiki/Animal_communication
+- id: P183445
+  read:
+    - https://en.wikipedia.org/wiki/Nucleate_boiling
+    - https://en.wikipedia.org/wiki/Boiling
+- id: P91534
+  read:
+    - https://en.wikipedia.org/wiki/Atmospheric_escape
+    - https://en.wikipedia.org/wiki/Habitability_of_red_dwarf_systems
+- id: P92548
+  read:
+    - https://en.wikipedia.org/wiki/Pollination_syndrome
+- id: P99405
+  read:
+    - https://en.wikipedia.org/wiki/Music_and_emotion
+- id: P93243
+  read:
+    - https://en.wikipedia.org/wiki/Lithium%E2%80%93silicon_battery
+    - https://en.wikipedia.org/wiki/Solid-state_battery
+- id: P92207
+  read:
+    - https://en.wikipedia.org/wiki/Data_and_information_visualization
+- id: P90139
+  read:
+    - https://en.wikipedia.org/wiki/Multisensory_integration
+- id: P91685
+  read:
+    - https://en.wikipedia.org/wiki/PDS_70
+    - https://en.wikipedia.org/wiki/Protoplanetary_disk
+- id: P25794
+  read:
+    - https://en.wikipedia.org/wiki/Langmuir_probe
+    - https://en.wikipedia.org/wiki/Plasma_(physics)
+- id: P183498
+  read:
+    - https://en.wikipedia.org/wiki/Rockslide
+    - https://en.wikipedia.org/wiki/Landslide
+- id: P181325
+  read:
+    - https://en.wikipedia.org/wiki/Infant_cognitive_development
+    - https://en.wikipedia.org/wiki/Logic
+- id: P89311
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_resonance_force_microscopy
+    - https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance
+- id: P174473
+  read:
+    - https://en.wikipedia.org/wiki/Rolling_contact_fatigue
+    - https://en.wikipedia.org/wiki/Gear
+- id: P91562
+  read:
+    - https://en.wikipedia.org/wiki/Magnetosphere_of_Saturn
+    - https://en.wikipedia.org/wiki/Van_Allen_radiation_belt
+- id: P183439
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Perfect_phylogeny
+- id: P89664
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_light_pollution
+- id: P92475
+  read:
+    - https://en.wikipedia.org/wiki/Cat_intelligence
+- id: P93086
+  read:
+    - https://en.wikipedia.org/wiki/Electric_road
+- id: P90450
+  read:
+    - https://en.wikipedia.org/wiki/Grain_growth
+    - https://en.wikipedia.org/wiki/Abnormal_grain_growth
+- id: P91635
+  read:
+    - https://en.wikipedia.org/wiki/Baryon_acoustic_oscillations
+    - https://en.wikipedia.org/wiki/Cosmic_microwave_background
+- id: P99407
+  read:
+    - https://en.wikipedia.org/wiki/Wittgenstein_on_Rules_and_Private_Language
+    - https://en.wikipedia.org/wiki/Normativity
+- id: P93222
+  read:
+    - https://en.wikipedia.org/wiki/Wind_power_forecasting
+    - https://en.wikipedia.org/wiki/Wind_resource_assessment
+- id: P92541
+  read:
+    - https://en.wikipedia.org/wiki/Environmental_impact_of_wind_power
+    - https://en.wikipedia.org/wiki/Seabird
+- id: P181265
+  read:
+    - https://en.wikipedia.org/wiki/Class_size
+- id: P92345
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Word_problem_(mathematics)
+    - https://en.wikipedia.org/wiki/Monoid
+- id: P90046
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_light_pollution
+    - https://en.wikipedia.org/wiki/Evolution
+- id: P91383
+  read:
+    - https://en.wikipedia.org/wiki/Exoplanet_orbital_and_physical_parameters
+    - https://en.wikipedia.org/wiki/Rossiter%E2%80%93McLaughlin_effect
+- id: P174506
+  read:
+    - https://en.wikipedia.org/wiki/Multi-agent_pathfinding
+- id: P89301
+  read:
+    - https://en.wikipedia.org/wiki/Singlet_fission
+- id: P92565
+  read:
+    - https://en.wikipedia.org/wiki/Cat_intelligence
+- id: P90182
+  read:
+    - https://en.wikipedia.org/wiki/Shade_avoidance
+- id: P91412
+  read:
+    - https://en.wikipedia.org/wiki/Ram_pressure
+    - https://en.wikipedia.org/wiki/Galaxy_cluster
+- id: P184498
+  read:
+    - https://en.wikipedia.org/wiki/Sign_language_recognition
+    - https://en.wikipedia.org/wiki/Sign_language
+- id: P177267
+  read:
+    - https://en.wikipedia.org/wiki/Ethics_of_philanthropy
+    - https://en.wikipedia.org/wiki/Trolley_problem
+- id: P92654
+  read:
+    - https://en.wikipedia.org/wiki/Hybrid_speciation
+    - https://en.wikipedia.org/wiki/Plant_evolution
+- id: P90416
+  read:
+    - https://en.wikipedia.org/wiki/White_etching_cracks
+    - https://en.wikipedia.org/wiki/Bearing_(mechanical)
+- id: P178883
+  read:
+    - https://en.wikipedia.org/wiki/Grotta_del_Genovese
+    - https://en.wikipedia.org/wiki/Levanzo
+- id: P184501
+  read:
+    - https://en.wikipedia.org/wiki/Interference_channel
+    - https://en.wikipedia.org/wiki/Channel_capacity
+- id: P91679
+  read:
+    - https://en.wikipedia.org/wiki/Intermediate_polar
+    - https://en.wikipedia.org/wiki/Dwarf_nova
+- id: P90223
+  read:
+    - https://en.wikipedia.org/wiki/Plant_stem_cell
+    - https://en.wikipedia.org/wiki/Mechanobiology
+- id: P92146
+  read:
+    - https://en.wikipedia.org/wiki/Computational_humor
+- id: P25488
+  read:
+    - https://en.wikipedia.org/wiki/Inner_sphere_electron_transfer
+    - https://en.wikipedia.org/wiki/Henry_Taube
+- id: P92824
+  read:
+    - https://en.wikipedia.org/wiki/Freshwater_biology
+    - https://en.wikipedia.org/wiki/River
+- id: P93181
+  read:
+    - https://en.wikipedia.org/wiki/Combustion_instability
+    - https://en.wikipedia.org/wiki/Aircraft_noise_pollution
+- id: P91377
+  read:
+    - https://en.wikipedia.org/wiki/Aluminium-26
+    - https://en.wikipedia.org/wiki/Formation_and_evolution_of_the_Solar_System
+- id: P90506
+  read:
+    - https://en.wikipedia.org/wiki/Hydrogen_spillover
+    - https://en.wikipedia.org/wiki/Hydrogen_storage
+- id: P184527
+  read:
+    - https://en.wikipedia.org/wiki/Multiunit_auction
+    - https://en.wikipedia.org/wiki/Uniform_price_auction
+- id: P184487
+  read:
+    - https://en.wikipedia.org/wiki/Prediction_of_volcanic_activity
+    - https://en.wikipedia.org/wiki/Volcanology
+- id: P90227
+  read:
+    - https://en.wikipedia.org/wiki/Key_innovation
+- id: P147037
+  read:
+    - https://en.wikipedia.org/wiki/Silylium_ion
+    - https://en.wikipedia.org/wiki/Silicon
+- id: P174443
+  read:
+    - https://en.wikipedia.org/wiki/Robotic_grasping
+    - https://en.wikipedia.org/wiki/Robot_end_effector
+- id: P91382
+  read:
+    - https://en.wikipedia.org/wiki/Superflare
+    - https://en.wikipedia.org/wiki/Solar_flare
+- id: P25331
+  read:
+    - https://en.wikipedia.org/wiki/Characteristic_X-ray
+    - https://en.wikipedia.org/wiki/Moseley's_law
+- id: P92671
+  read:
+    - https://en.wikipedia.org/wiki/Crop_diversity
+    - https://en.wikipedia.org/wiki/Smallholding
+- id: P90545
+  read:
+    - https://en.wikipedia.org/wiki/Self-healing_hydrogels
+- id: P99426
+  read:
+    - https://en.wikipedia.org/wiki/Conditional_cash_transfer
+    - https://en.wikipedia.org/wiki/Poverty_reduction
+- id: P174456
+  read:
+    - https://en.wikipedia.org/wiki/Robot_hand
+    - https://en.wikipedia.org/wiki/Tactile_sensor
+- id: P90351
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_light_pollution
+    - https://en.wikipedia.org/wiki/Fish_migration
+- id: P92389
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tensor_rank_decomposition
+    - https://en.wikipedia.org/wiki/NP-hardness
+- id: P91749
+  read:
+    - https://en.wikipedia.org/wiki/High-velocity_cloud
+    - https://en.wikipedia.org/wiki/Dark_galaxy
+- id: P177277
+  read:
+    - https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation
+    - https://en.wikipedia.org/wiki/Reciprocity_(evolution)
+- id: P92766
+  read:
+    - https://en.wikipedia.org/wiki/Deep_biosphere
+    - https://en.wikipedia.org/wiki/Quorum_sensing
+- id: P24536
+  read:
+    - https://en.wikipedia.org/wiki/Caucasian_Albanian_script
+- id: P174459
+  read:
+    - https://en.wikipedia.org/wiki/Rail_adhesion
+- id: P24694
+  read:
+    - https://en.wikipedia.org/wiki/Cannon%E2%80%93Thurston_map
+- id: P89164
+  read:
+    - https://en.wikipedia.org/wiki/Heterogeneous_gold_catalysis
+- id: P91364
+  read:
+    - https://en.wikipedia.org/wiki/Substorm
+- id: P90354
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_light_pollution
+- id: P92887
+  read:
+    - https://en.wikipedia.org/wiki/Crop_diversity
+    - https://en.wikipedia.org/wiki/Polyculture
+- id: P174460
+  read:
+    - https://en.wikipedia.org/wiki/Semantic_communication
+    - https://en.wikipedia.org/wiki/Information_theory
+- id: P91617
+  read:
+    - https://en.wikipedia.org/wiki/Kennicutt%E2%80%93Schmidt_law
+    - https://en.wikipedia.org/wiki/Star_formation
+- id: P184511
+  read:
+    - https://en.wikipedia.org/wiki/Violin_acoustics
+    - https://en.wikipedia.org/wiki/Stradivarius
+- id: P177279
+  read:
+    - https://en.wikipedia.org/wiki/Gender_gap
+    - https://en.wikipedia.org/wiki/Redistribution_of_income_and_wealth
+- id: P89191
+  read:
+    - https://en.wikipedia.org/wiki/Solid_electrolyte_interphase
+    - https://en.wikipedia.org/wiki/Lithium-ion_battery
+- id: P89606
+  read:
+    - https://en.wikipedia.org/wiki/Tail_wagging_by_dogs
+    - https://en.wikipedia.org/wiki/Rhythm
+- id: P174469
+  read:
+    - https://en.wikipedia.org/wiki/Antenna_(radio)
+    - https://en.wikipedia.org/wiki/6G
+- id: P92669
+  read:
+    - https://en.wikipedia.org/wiki/Saccharomyces_eubayanus
+    - https://en.wikipedia.org/wiki/Lager
+- id: P92054
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/One-relator_group
+    - https://en.wikipedia.org/wiki/Word_problem_for_groups
+- id: P91671
+  read:
+    - https://en.wikipedia.org/wiki/Mass_segregation_(astronomy)
+    - https://en.wikipedia.org/wiki/Star_cluster
+- id: P174471
+  read:
+    - https://en.wikipedia.org/wiki/Rail_adhesion
+    - https://en.wikipedia.org/wiki/Sandbox_(locomotive)
+- id: P92466
+  read:
+    - https://en.wikipedia.org/wiki/Pollinator_decline
+- id: P89870
+  read:
+    - https://en.wikipedia.org/wiki/Tail_wagging_by_dogs
+- id: P89199
+  read:
+    - https://en.wikipedia.org/wiki/Disappearing_polymorph
+    - https://en.wikipedia.org/wiki/Polymorphism_(materials_science)
+- id: P91701
+  read:
+    - https://en.wikipedia.org/wiki/Superhump
+- id: P147039
+  read:
+    - https://en.wikipedia.org/wiki/Markovnikov's_rule
+    - https://en.wikipedia.org/wiki/Free-radical_addition
+- id: P174478
+  read:
+    - https://en.wikipedia.org/wiki/Fast_ion_conductor
+    - https://en.wikipedia.org/wiki/Solid-state_electrolyte
+- id: P181232
+  read:
+    - https://en.wikipedia.org/wiki/Artificial_intelligence
+    - https://en.wikipedia.org/wiki/Technology_transfer
+- id: P92661
+  read:
+    - https://en.wikipedia.org/wiki/Ocean_deoxygenation
+- id: P91739
+  read:
+    - https://en.wikipedia.org/wiki/Solar_particle_event
+    - https://en.wikipedia.org/wiki/Magnetic_reconnection
+- id: P89647
+  read:
+    - https://en.wikipedia.org/wiki/Urban_evolution
+- id: P99353
+  read:
+    - https://en.wikipedia.org/wiki/Entrainment_(biomusicology)
+    - https://en.wikipedia.org/wiki/Tempo
+- id: P174479
+  read:
+    - https://en.wikipedia.org/wiki/Light-induced_degradation
+    - https://en.wikipedia.org/wiki/Solar_cell
+- id: P183460
+  read:
+    - https://en.wikipedia.org/wiki/Metal_hydride
+    - https://en.wikipedia.org/wiki/Mechanochemistry
+- id: P91810
+  read:
+    - https://en.wikipedia.org/wiki/Artificial_intelligence_arms_race
+    - https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence
+- id: P184485
+  read:
+    - https://en.wikipedia.org/wiki/Soil_carbon
+    - https://en.wikipedia.org/wiki/Carbon_farming
+- id: P184471
+  read:
+    - https://en.wikipedia.org/wiki/Dark_comet
+    - https://en.wikipedia.org/wiki/Comet
+- id: P174481
+  read:
+    - https://en.wikipedia.org/wiki/Energy_management
+    - https://en.wikipedia.org/wiki/Smart_grid
+- id: P64178
+  read:
+    - https://en.wikipedia.org/wiki/Leaf_power
+- id: P89846
+  read:
+    - https://en.wikipedia.org/wiki/Urban_evolution
+    - https://en.wikipedia.org/wiki/Animal_cognition
+- id: P181240
+  read:
+    - https://en.wikipedia.org/wiki/Social_emotional_development
+    - https://en.wikipedia.org/wiki/Emotion
+- id: P92443
+  read:
+    - https://en.wikipedia.org/wiki/Ecological_light_pollution
+    - https://en.wikipedia.org/wiki/Light_pollution
+- id: P89165
+  read:
+    - https://en.wikipedia.org/wiki/Single-atom_catalysis
+    - https://en.wikipedia.org/wiki/Heterogeneous_catalysis
+- id: P91526
+  read:
+    - https://en.wikipedia.org/wiki/X-ray_transient
+    - https://en.wikipedia.org/wiki/Gamma-ray_burst
+- id: P93053
+  read:
+    - https://en.wikipedia.org/wiki/Solar_farm
+    - https://en.wikipedia.org/wiki/Grassland
+- id: P89534
+  read:
+    - https://en.wikipedia.org/wiki/Reef_shark
+    - https://en.wikipedia.org/wiki/Trophic_level
+- id: P92812
+  read:
+    - https://en.wikipedia.org/wiki/Air_pollution_in_the_United_States
+    - https://en.wikipedia.org/wiki/Particulates
+- id: P184508
+  read:
+    - https://en.wikipedia.org/wiki/Altar_Stone_(Stonehenge)
+    - https://en.wikipedia.org/wiki/Stonehenge
+- id: P93072
+  read:
+    - https://en.wikipedia.org/wiki/Floating_offshore_wind
+    - https://en.wikipedia.org/wiki/Wake_turbulence
+- id: P91740
+  read:
+    - https://en.wikipedia.org/wiki/Radio_halo
+    - https://en.wikipedia.org/wiki/Galaxy_cluster
+- id: P92175
+  read:
+    - https://en.wikipedia.org/wiki/Intuitive_physics
+    - https://en.wikipedia.org/wiki/Machine_learning
+- id: P89232
+  read:
+    - https://en.wikipedia.org/wiki/Polymorphism_(materials_science)
+- id: P181246
+  read:
+    - https://en.wikipedia.org/wiki/Memory_consolidation
+    - https://en.wikipedia.org/wiki/Episodic_memory
+- id: P92830
+  read:
+    - https://en.wikipedia.org/wiki/Marine_mammals_and_sonar
+- id: P93099
+  read:
+    - https://en.wikipedia.org/wiki/Transonic_buffet
+    - https://en.wikipedia.org/wiki/Transonic
+- id: P89616
+  read:
+    - https://en.wikipedia.org/wiki/Highland_agriculture
+    - https://en.wikipedia.org/wiki/Hypoxia_(environmental)
+- id: P91401
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-compact_dwarf_galaxy
+    - https://en.wikipedia.org/wiki/Dwarf_galaxy
+- id: P68325
+  read:
+    - https://en.wikipedia.org/wiki/Photon_underproduction_crisis
+    - https://en.wikipedia.org/wiki/Intergalactic_medium
+- id: P183436
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sorting_by_transpositions
+    - https://en.wikipedia.org/wiki/NP-hardness
+- id: P89321
+  read:
+    - https://en.wikipedia.org/wiki/Polymorphism_(materials_science)
+- id: P93111
+  read:
+    - https://en.wikipedia.org/wiki/Selective_laser_melting
+    - https://en.wikipedia.org/wiki/Texture_(crystalline)
+- id: P92888
+  read:
+    - https://en.wikipedia.org/wiki/Multiple_breadbasket_failure
+    - https://en.wikipedia.org/wiki/Food_security
+- id: P91432
+  read:
+    - https://en.wikipedia.org/wiki/S-star_cluster
+    - https://en.wikipedia.org/wiki/Sagittarius_A*
+- id: P89714
+  read:
+    - https://en.wikipedia.org/wiki/Domestication_of_vertebrates
+    - https://en.wikipedia.org/wiki/Aquaculture
+- id: P181250
+  read:
+    - https://en.wikipedia.org/wiki/International_use_of_the_euro
+    - https://en.wikipedia.org/wiki/Reserve_currency
+- id: P184512
+  read:
+    - https://en.wikipedia.org/wiki/Metal_soap
+    - https://en.wikipedia.org/wiki/Conservation_and_restoration_of_paintings
+- id: P93123
+  read:
+    - https://en.wikipedia.org/wiki/Transonic_buffet
+    - https://en.wikipedia.org/wiki/Shock_wave
+- id: P92283
+  read:
+    - https://en.wikipedia.org/wiki/AI_art
+    - https://en.wikipedia.org/wiki/Computational_creativity
+- id: P25444
+  read:
+    - https://en.wikipedia.org/wiki/Crossed_molecular_beam
+    - https://en.wikipedia.org/wiki/Chemical_kinetics
+- id: P92702
+  read:
+    - https://en.wikipedia.org/wiki/Ambient_noise_level
+    - https://en.wikipedia.org/wiki/Underwater_acoustics
+- id: P91455
+  read:
+    - https://en.wikipedia.org/wiki/Warm%E2%80%93hot_intergalactic_medium
+    - https://en.wikipedia.org/wiki/Missing_baryon_problem
+- id: P89369
+  read:
+    - https://en.wikipedia.org/wiki/Polymorphism_(materials_science)
+    - https://en.wikipedia.org/wiki/Crystal_structure_prediction
+- id: P25361
+  read:
+    - https://en.wikipedia.org/wiki/Nucleon_magnetic_moment
+    - https://en.wikipedia.org/wiki/Otto_Stern
+- id: P93125
+  read:
+    - https://en.wikipedia.org/wiki/Porous_electrode
+    - https://en.wikipedia.org/wiki/Electrode
+- id: P89925
+  read:
+    - https://en.wikipedia.org/wiki/Reef_shark
+    - https://en.wikipedia.org/wiki/Coral_reef
+- id: P184491
+  read:
+    - https://en.wikipedia.org/wiki/Per-_and_polyfluoroalkyl_substances
+    - https://en.wikipedia.org/wiki/Sewage_sludge_treatment
+- id: P24697
+  read:
+    - https://en.wikipedia.org/wiki/Ending_lamination_theorem
+- id: P91459
+  read:
+    - https://en.wikipedia.org/wiki/Quasi-periodic_eruption
+    - https://en.wikipedia.org/wiki/Supermassive_black_hole
+- id: P181271
+  read:
+    - https://en.wikipedia.org/wiki/Women_in_STEM_fields
+- id: P90479
+  read:
+    - https://en.wikipedia.org/wiki/Selective_laser_melting
+    - https://en.wikipedia.org/wiki/Fatigue_(material)
+- id: P93141
+  read:
+    - https://en.wikipedia.org/wiki/Ultra-high-performance_concrete
+    - https://en.wikipedia.org/wiki/Creep_and_shrinkage_of_concrete
+- id: P92474
+  read:
+    - https://en.wikipedia.org/wiki/Warming_hole
+    - https://en.wikipedia.org/wiki/Climate_change_in_the_United_States
+- id: P89989
+  read:
+    - https://en.wikipedia.org/wiki/Reef_shark
+    - https://en.wikipedia.org/wiki/Animal_migration_tracking
+- id: P91501
+  read:
+    - https://en.wikipedia.org/wiki/Magnetosphere_of_Uranus
+    - https://en.wikipedia.org/wiki/Uranus
+- id: P99376
+  read:
+    - https://en.wikipedia.org/wiki/Purity_and_danger
+    - https://en.wikipedia.org/wiki/Taboo
+- id: P93148
+  read:
+    - https://en.wikipedia.org/wiki/Solar_farm
+    - https://en.wikipedia.org/wiki/Environmental_impact_of_electricity_generation
+- id: P92301
+  read:
+    - https://en.wikipedia.org/wiki/Generative_AI
+    - https://en.wikipedia.org/wiki/Programming_productivity
+- id: P92787
+  read:
+    - https://en.wikipedia.org/wiki/Herbicide
+    - https://en.wikipedia.org/wiki/Weed_control
+- id: P90530
+  read:
+    - https://en.wikipedia.org/wiki/Graphite_oxide
+    - https://en.wikipedia.org/wiki/Cement
+- id: P91511
+  read:
+    - https://en.wikipedia.org/wiki/Magnetic_chemically_peculiar_star
+    - https://en.wikipedia.org/wiki/Chemically_peculiar_star
+- id: P90217
+  read:
+    - https://en.wikipedia.org/wiki/Domestication_of_vertebrates
+    - https://en.wikipedia.org/wiki/Fish_farming
+- id: P93157
+  read:
+    - https://en.wikipedia.org/wiki/Recycled_aggregate
+    - https://en.wikipedia.org/wiki/Carbonation
+- id: P181280
+  read:
+    - https://en.wikipedia.org/wiki/Cognitive_load
+    - https://en.wikipedia.org/wiki/Prospective_memory
+- id: P183442
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Maximum_parsimony_(phylogenetics)
+- id: P92799
+  read:
+    - https://en.wikipedia.org/wiki/Sea_snake
+    - https://en.wikipedia.org/wiki/Cetacean_stranding
+- id: P91552
+  read:
+    - https://en.wikipedia.org/wiki/Planetary_engulfment
+    - https://en.wikipedia.org/wiki/Metallicity
+- id: P93179
+  read:
+    - https://en.wikipedia.org/wiki/Powered_exoskeleton
+- id: P90535
+  read:
+    - https://en.wikipedia.org/wiki/Boron_nitride
+    - https://en.wikipedia.org/wiki/Single-photon_source
+- id: P90410
+  read:
+    - https://en.wikipedia.org/wiki/Reef_shark
+    - https://en.wikipedia.org/wiki/Shark_finning
+- id: P92831
+  read:
+    - https://en.wikipedia.org/wiki/Sea_snake
+- id: P91708
+  read:
+    - https://en.wikipedia.org/wiki/Galactic_superwind
+    - https://en.wikipedia.org/wiki/Warm%E2%80%93hot_intergalactic_medium
+- id: P99393
+  read:
+    - https://en.wikipedia.org/wiki/Musical_aptitude
+    - https://en.wikipedia.org/wiki/Music_and_intelligence
+- id: P93205
+  read:
+    - https://en.wikipedia.org/wiki/Powered_prosthesis
+    - https://en.wikipedia.org/wiki/Prosthesis
+- id: P92378
+  read:
+    - https://en.wikipedia.org/wiki/Generative_AI
+    - https://en.wikipedia.org/wiki/Skill_gap
+- id: P184523
+  read:
+    - https://en.wikipedia.org/wiki/Pharmaceutical_patent
+    - https://en.wikipedia.org/wiki/Drug_development
+- id: P90549
+  read:
+    - https://en.wikipedia.org/wiki/Ring_polymer
+    - https://en.wikipedia.org/wiki/Polymer_physics
+- id: P90411
+  read:
+    - https://en.wikipedia.org/wiki/Reef_shark
+    - https://en.wikipedia.org/wiki/Effects_of_climate_change_on_oceans
+- id: P92832
+  read:
+    - https://en.wikipedia.org/wiki/Sea_snake
+- id: P91751
+  read:
+    - https://en.wikipedia.org/wiki/Habitable_zone
+    - https://en.wikipedia.org/wiki/Photosynthesis
+- id: P93249
+  read:
+    - https://en.wikipedia.org/wiki/Selective_laser_melting
+    - https://en.wikipedia.org/wiki/Stress_corrosion_cracking
