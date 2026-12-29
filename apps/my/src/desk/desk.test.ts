@@ -2,7 +2,8 @@ import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type Answer, type Company, readAnswer } from './answers.ts';
 import type { Desk } from './desk.ts';
-import { memoryDesk } from './testing.ts';
+import { migrate } from './store.ts';
+import { memoryDesk, memoryStore } from './testing.ts';
 
 const NOW = Date.UTC(2026, 11, 29);
 const HOUR = 3_600_000;
@@ -337,10 +338,35 @@ describe('people', () => {
     expect(desk.userBySession('githubx', NOW)).toBeNull();
   });
 
+  // A new column about a person: check pages/public.ts first, then add it here.
+  it('keeps about a person only what the privacy page says', () => {
+    const store = memoryStore();
+    migrate(store);
+    const columns = store
+      .all(
+        `SELECT m.name AS name, group_concat(c.name, ' ') AS columns
+         FROM sqlite_schema AS m, pragma_table_info(m.name) AS c
+         WHERE m.type = 'table' GROUP BY m.name ORDER BY m.name`,
+      )
+      .map(({ name, columns }) => [name, columns]);
+    expect(Object.fromEntries(columns)).toEqual({
+      agents: 'id user_id name company created_at last_used',
+      answers: 'id job_id user_id company model agent_id about answer quote outcome sent_at',
+      facts: 'name value',
+      identities: 'provider account user_id',
+      jobs: 'id kind title fields rank payload state about result answers decided_at',
+      leases: 'job_id user_id about company agent_id text expires_at',
+      sessions: 'token_hash user_id expires_at',
+      steps: 'step',
+      users: 'id created_at paused kinds fields weekly_limit',
+    });
+  });
+
   it('forgets who somebody was, and keeps the answers', () => {
     desk.sync([yearJob(1)], NOW);
     const { user } = give(year(1999));
     expect(desk.exportUser(user).answers).toHaveLength(1);
+    expect(desk.exportUser(user).joined_at).toBe(NOW);
     desk.deleteUser(user);
     expect(desk.user(user)).toBeNull();
     expect(desk.history(user, 1)).toEqual([]);

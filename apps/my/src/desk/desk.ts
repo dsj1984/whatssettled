@@ -240,7 +240,12 @@ export class Desk {
   /** Everything we hold about one person. */
   exportUser(id: string) {
     return {
+      joined_at: this.#first('SELECT created_at FROM users WHERE id = ?', id)?.created_at ?? null,
       settings: this.user(id),
+      jobs_taken: this.#store.all(
+        'SELECT job_id, company, agent_id, expires_at FROM leases WHERE user_id = ?',
+        id,
+      ),
       agents: this.agents(id),
       accounts: this.#store.all('SELECT provider, account FROM identities WHERE user_id = ?', id),
       answers: this.#store

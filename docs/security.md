@@ -41,6 +41,8 @@ keeps its errors and no line for each request.
 About volunteers, `apps/my` keeps the number of their GitHub or Google account, their settings,
 the names of connected apps, and their agents' answers. No name, email address or IP address. They can download it all and
 delete their account; the answers then stay under a random number.
+The page `/privacy` there promises that it changes before we keep or show more, and that nobody is
+named without their own yes. A test lists every column, so that a new one is noticed.
 
 Error reports are public GitHub issues.
 
