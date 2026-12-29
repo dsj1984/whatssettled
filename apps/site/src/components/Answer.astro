@@ -1,4 +1,5 @@
 ---
+import type { VolunteerResult } from '@whatssettled/core/volunteer-results';
 import type { ListedAnswer } from '../lib/listed-answer.ts';
 import type { NewsLine } from '../lib/problem-page.ts';
 import { formatDate } from '../lib/text.ts';
@@ -12,8 +13,10 @@ interface Props {
   /** What the source answers, above who says so. */
   answer?: ListedAnswer | null;
   news?: NewsLine | null;
+  /** They stand apart from the status, and lead to the full account further down. */
+  volunteers?: readonly VolunteerResult[];
 }
-const { id, verdict, answer, news } = Astro.props;
+const { id, verdict, answer, news, volunteers = [] } = Astro.props;
 /** A longer answer is set smaller. */
 const LONG = 140;
 ---
@@ -32,4 +35,13 @@ const LONG = 140;
       <span>{news.text} <a href={news.url}>{news.source}</a></span>
     </p>
   )}
+  {volunteers.filter(({ state }) => state !== 'withdrawn').map((result) => (
+    <p class="news">
+      <time datetime={result.date}>{formatDate(result.date)}</time>
+      <span>
+        {result.state === 'accepted' ? 'Found by volunteers' : 'Claimed by volunteers, not confirmed yet'}:
+        <a href="#volunteers">{result.title}</a>
+      </span>
+    </p>
+  ))}
 </div>

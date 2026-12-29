@@ -1,4 +1,5 @@
 ---
+import type { VolunteerResult } from '@whatssettled/core/volunteer-results';
 import type { Listed } from '../lib/listed.ts';
 import type { ListedAnswer } from '../lib/listed-answer.ts';
 import type { NewsLine } from '../lib/problem-page.ts';
@@ -17,12 +18,13 @@ interface Props {
   id: string | undefined;
   /** The page states the question in full further down. */
   hasStatement: boolean;
+  volunteers: readonly VolunteerResult[];
 }
-const { listed, answer, news, id, hasStatement } = Astro.props;
+const { listed, answer, news, id, hasStatement, volunteers } = Astro.props;
 const { says, abstract, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
 ---
-<Answer id={id} answer={answer} news={news} verdict={{ status: listed.status, text: listed.headline }} />
+<Answer id={id} answer={answer} news={news} volunteers={volunteers} verdict={{ status: listed.status, text: listed.headline }} />
 {/* The answer in our own words, for a settled question. */}
 <slot />
 {
@@ -50,6 +52,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
     </Section>
   )
 }
+<slot name="volunteers" />
 {
   answers.length > 0 && (
     <Section title="What is known">
