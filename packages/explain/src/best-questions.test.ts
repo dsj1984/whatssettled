@@ -6,7 +6,7 @@ import { ExtraReading } from './extra-reading.ts';
 import type { BatchModel, ModelRequest } from './model.ts';
 import { PROMPTS } from './prompts.ts';
 import { emptyState } from './state.ts';
-import { fakeReader, putInWords, sampleData } from './testing.ts';
+import { ARTICLE, fakeReader, putInWords, sampleData } from './testing.ts';
 
 const FILE = [
   { id: 'P1', exact: true, read: [] },
@@ -45,7 +45,10 @@ it('has a list that names each problem once', async () => {
   expect(new Set(file.map(({ id }) => id)).size).toBe(file.length);
 });
 
-it('does not pay for a theorem of which it can read nothing but the name', async () => {
+it.each([
+  ['nothing', null],
+  ['a list of meanings', 'Rosser theorem may refer to: a theorem on primes, or one on logic.'],
+])('does not pay for a theorem of which it can read only %s', async (_, article) => {
   const data = sampleData(1);
   putInWords(data, 'P1');
   for (const row of data.statement_versions) row.body = null;
@@ -55,7 +58,7 @@ it('does not pay for a theorem of which it can read nothing but the name', async
     state,
     model: { submit: async () => 'batch_1', collect: async () => null },
     extra: new ExtraReading([], data),
-    reader: fakeReader({ read: async () => null }),
+    reader: fakeReader({ read: async () => (article ? { ...ARTICLE, text: article } : null) }),
     best: pickBest(FILE, '1', data, state),
     rounds: { best: 'best-questions' },
     save: async () => {},
@@ -94,7 +97,7 @@ it('asks for the full statement only where the page lacks it, and pays from its 
     extra: new ExtraReading([], data),
     reader: {
       ...fakeReader({
-        readAsked: async (id) => `Question ${id} about curves. ${'Is it so? '.repeat(80)}`,
+        readAsked: async (id) => `Question ${id} about curves`,
         linksIn: async () => ['https://arxiv.org/abs/2007.03528'],
       }),
       read: async (url) => {
