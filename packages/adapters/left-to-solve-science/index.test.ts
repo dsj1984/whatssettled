@@ -6,7 +6,7 @@ import { expect, it } from 'vitest';
 import { adapter } from './index.ts';
 
 // Real entries of 2026-12-28. Descriptions and the names of contributors were removed.
-const items = ['physics', 'biology', 'cs', 'chemistry'].map((name) => ({
+const items = ['physics', 'biology', 'cs', 'chemistry', 'neurology'].map((name) => ({
   name,
   url: `https://lefttosolve.com/api/${name}`,
   body: readFileSync(path.join(import.meta.dirname, 'fixtures', `${name}.json`), 'utf8'),
@@ -125,12 +125,33 @@ it('keeps the statement in Lean beside the entry, and none where there is none',
   ).toBeUndefined();
 });
 
-it.each(['bb6-tape-1e64', 'lucys-moonlight-bb6', 'fractran-23-no47'])(
-  'opens no page for the single machine %s',
-  (id) => {
-    expect(emitFacts(adapter, recordOf(id)).page).toBeNull();
-  },
-);
+it('opens a page for a single machine too', () => {
+  expect(emitFacts(adapter, recordOf('bb6-tape-1e64')).page).toMatchObject({
+    key: 'left-to-solve:bb6-tape-1e64',
+    subfields: ['own:theory', 'msc:03'],
+  });
+});
+
+it('reads neurology from the main list, which says the status in other words', () => {
+  const { page, positions, statements } = emitFacts(adapter, recordOf('ctln-proper-sources-die'));
+  expect(page?.subfields).toEqual(['own:mathematical-neuroscience', 'msc:92', 'msc:37']);
+  expect(positions).toMatchObject([
+    { value: 'claimed', source_url: 'https://lefttosolve.com/neurology/p/ctln-proper-sources-die' },
+  ]);
+  expect(statements[0]?.context_json.facts).toContainEqual({
+    name: 'What counts as an answer',
+    value: 'A proof that the program Lean accepts',
+  });
+  const [open] = emitFacts(adapter, recordOf('ctln-clique-rule-threshold-linear')).positions;
+  expect(open?.value).toBe('open');
+});
+
+it('refuses a neurology list that goes on after its first page', () => {
+  const list = items.find(({ name }) => name === 'neurology');
+  if (!list) throw new Error('No fixture');
+  const body = JSON.stringify({ ...JSON.parse(list.body), total: 201 });
+  expect(() => readItem(adapter, { ...list, body })).toThrow('goes on');
+});
 
 it('writes a power in a title without braces', () => {
   expect(emitFacts(adapter, recordOf('quadratic-uncertainty-principle')).page?.title).toBe(
