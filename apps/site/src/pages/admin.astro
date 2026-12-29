@@ -23,7 +23,7 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         <thead role="rowgroup"><tr role="row">{TYPE_COLUMNS.map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
         <tbody role="rowgroup" id="health-types"></tbody>
       </table>
-      <p class="fine dim">A page is complete when it has every part that is not in gray. The gray ones are not needed for that type.</p>
+      <p class="fine dim">A page is complete when it has every part with a bar. The others are optional for that type.</p>
     </section>
     <section aria-labelledby="h-days" id="health-history" hidden>
       <h2 id="h-days">Complete pages by day</h2>

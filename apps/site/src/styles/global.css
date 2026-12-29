@@ -1524,7 +1524,36 @@ body[data-area="all"] {
   .health-table {
     font-variant-numeric: tabular-nums;
   }
+  .health-share b {
+    display: inline-block;
+    min-width: 3.75rem;
+    font-weight: 700;
+  }
+  .health-share .dim {
+    font-size: 0.8125rem;
+  }
+  .dim > .health-share b {
+    font-weight: 400;
+  }
+  .health-bar {
+    display: block;
+    width: 100%;
+    max-width: 7rem;
+    height: 0.25rem;
+    margin-top: 0.375rem;
+    border-radius: 999px;
+    background: var(--line);
+  }
+  .health-bar rect {
+    fill: var(--link);
+  }
   @media (min-width: 60rem) {
+    #health-types td {
+      vertical-align: top;
+    }
+    #health-types .health-share > * {
+      display: block;
+    }
     .health-list tbody th {
       width: 36%;
     }
