@@ -1,11 +1,9 @@
 import { z } from 'zod';
 import {
   type Charge,
-  KEY_CAP_USD,
-  KEYS,
+  leftInMonth,
   leftInRound,
-  leftOnKey,
-  POOL,
+  MONTH_CAP_USD,
   READING_CAP_USD,
   RECENT_CAP_USD,
   ROUNDS,
@@ -56,17 +54,13 @@ export async function readOtherCharges(
   return () => charges;
 }
 
-/** What every job and both keys have spent, and what is left. */
+/** What every job has spent, and what is left. */
 export async function describeMoney(root: string, now = new Date()): Promise<string> {
   const writing = await readCharges(root, WRITING);
   const reading = await readCharges(root, READING);
   const spent = (usd: number, cap: number) => `$${usd.toFixed(2)} of $${cap}`;
   return [
-    'Keys, this month:',
-    ...POOL.map((key) => {
-      const left = leftOnKey(key, [...writing, ...reading], now, 'reading');
-      return `  ${KEYS[key]}: ${spent(KEY_CAP_USD - left, KEY_CAP_USD)}`;
-    }),
+    `Everything, this month: ${spent(MONTH_CAP_USD - leftInMonth([...writing, ...reading], now, 'reading'), MONTH_CAP_USD)}`,
     'Jobs:',
     `  New and newly settled problems, this week: ${spent(RECENT_CAP_USD - leftInRound(writing, 'recent', now), RECENT_CAP_USD)}`,
     `  Daily writing, this month: ${spent(spentInMonth(writing, now), WRITING_CAP_USD)}`,

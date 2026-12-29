@@ -22,8 +22,7 @@ Pull requests from forks get no preview, because they get no secrets.
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones, with **Account Analytics: Read** added for counting requests | Actions secret, in the code and the data repository |
 | `CLOUDFLARE_ACCOUNT_ID` | Names the account | Same |
-| `ANTHROPIC_API_KEY_DAN_ORG` | Pays first for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Actions secret, in the data repository only |
-| `ANTHROPIC_API_KEY` | A key of another account, which pays when the first one cannot, also up to $200 a month | Same |
+| `ANTHROPIC_API_KEY` | Pays for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Actions secret, in the data repository only |
 | `ALERTS_TOKEN` | The token that GitHub gives each job, for opening and closing `alert` issues | Set by the jobs in the data repository |
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |

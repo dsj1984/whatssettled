@@ -2,7 +2,6 @@ import type { Dataset } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { ExtraReading } from '../extra-reading.ts';
 import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
-import type { Key } from '../money.ts';
 import { ReferenceUnavailable } from '../references.ts';
 import { ARTICLE, fakeReader, goodDraft, putInWords, sampleData } from '../testing.ts';
 import { emptyOutcomeState } from './state.ts';
@@ -25,22 +24,22 @@ const FINE = reply({ issues: [] });
 const WRONG = reply({ issues: [{ type: 'wrong_answer', reason: 'It was cold.' }] });
 
 class FakeModel implements BatchModel {
-  readonly sent: { request: ModelRequest; key: Key }[][] = [];
+  readonly sent: ModelRequest[][] = [];
   readonly #script: Record<string, ModelReply>;
 
   constructor(script: Record<string, ModelReply>) {
     this.#script = script;
   }
 
-  async submit(requests: readonly ModelRequest[], key: Key): Promise<string> {
-    this.sent.push(requests.map((request) => ({ request, key })));
+  async submit(requests: readonly ModelRequest[]): Promise<string> {
+    this.sent.push([...requests]);
     return `batch_${this.sent.length}`;
   }
 
   async collect(batchId: string): Promise<ReadonlyMap<string, ModelReply>> {
     const batch = this.sent[Number(batchId.slice(6)) - 1] ?? [];
     return new Map(
-      batch.flatMap(({ request: { id } }) => {
+      batch.flatMap(({ id }) => {
         const found = this.#script[id];
         return found ? [[id, found] as const] : [];
       }),
@@ -48,7 +47,7 @@ class FakeModel implements BatchModel {
   }
 
   request(id: string): string {
-    return this.sent.flat().find(({ request }) => request.id === id)?.request.user ?? '';
+    return this.sent.flat().find((request) => request.id === id)?.user ?? '';
   }
 }
 
@@ -108,9 +107,9 @@ function setup(
 }
 
 describe('answers to settled questions', () => {
-  it('publishes an answer that passes the check, on the extra key', async () => {
+  it('publishes an answer that passes the check', async () => {
     const data = settled();
-    const { model, state, finish } = setup(data, {
+    const { state, finish } = setup(data, {
       'P1-outcome-1': draft(),
       'P1-outcome-check-1': FINE,
     });
@@ -124,7 +123,6 @@ describe('answers to settled questions', () => {
       },
     ]);
     expect(state.items).toEqual([]);
-    expect(model.sent.flat().map(({ key }) => key)).toEqual(['extra', 'extra']);
   });
 
   it('shows the checker the text around the quote, and not the whole article', async () => {

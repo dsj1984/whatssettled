@@ -2,10 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { Batches, type BatchesOptions } from './batches.ts';
 import { announce } from './limits.ts';
 import { type BatchModel, BatchRejected } from './model.ts';
-import { type Charge, KEY_CAP_USD, type Key, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
+import { type Charge, type Key, MONTH_CAP_USD, READING_CAP_USD, WRITING_CAP_USD } from './money.ts';
+import type { BatchRecord } from './state.ts';
 
 const NOW = new Date('2027-01-20T09:00:00Z');
-const WRITERS_CAP = KEY_CAP_USD - READING_CAP_USD;
+const WRITERS_CAP = MONTH_CAP_USD - READING_CAP_USD;
 
 function charge(usd: number, key: Key, more: Partial<Charge> = {}): Charge {
   return {
@@ -19,16 +20,12 @@ function charge(usd: number, key: Key, more: Partial<Charge> = {}): Charge {
 }
 
 function setup(spent: readonly Charge[], more: Partial<BatchesOptions<string>> = {}) {
-  const asked: Key[] = [];
-  const refused = new Set<Key>();
+  const asked: string[] = [];
+  let sent = 0;
   const model: BatchModel<string> = {
-    submit: async (_requests, key) => {
-      asked.push(key);
-      if (refused.has(key)) throw new BatchRejected('no credit');
-      return `batch-${asked.length}`;
-    },
-    collect: async (_id, key) => {
-      asked.push(key);
+    submit: async () => `batch-${++sent}`,
+    collect: async (id, key) => {
+      asked.push(`${id} with ${key}`);
       return new Map();
     },
   };
@@ -40,78 +37,74 @@ function setup(spent: readonly Charge[], more: Partial<BatchesOptions<string>> =
     now: () => NOW,
     ...more,
   });
-  return { asked, refused, batches, send: () => batches.send(['a'], 1, () => {}) };
+  return { asked, batches, send: () => batches.send(['a'], 1, () => {}) };
 }
 
-describe('the pool of two keys', () => {
-  it('uses the first key until its limit is reached, then the second, and says so', async () => {
-    const first = setup([charge(WRITERS_CAP - 1, 'extra')]);
-    await first.send();
-    expect(first.asked).toEqual(['extra']);
-    expect(first.batches.notices).toEqual([]);
-
-    const second = setup([charge(WRITERS_CAP - 0.5, 'extra')]);
-    await second.send();
-    // The key that sent a batch is the one that reads it.
-    await second.batches.collect(() => {});
-    expect(second.asked).toEqual(['usual', 'usual']);
-    expect(second.batches.notices.map((each) => each.title)).toEqual([
-      'Spending limit reached: ANTHROPIC_API_KEY_DAN_ORG, January 2027',
-    ]);
-  });
-
-  it('stops when both limits are reached, and starts again the next month', () => {
-    const spent = [charge(WRITERS_CAP, 'extra'), charge(WRITERS_CAP, 'usual')];
+describe('the monthly limit on everything', () => {
+  it('stops the work when it is reached, and lets it start again the next month', () => {
+    const spent = [charge(WRITERS_CAP - 0.5, 'usual')];
     const { batches } = setup(spent);
+    expect(batches.hasRoomFor(0.5)).toBe(true);
     expect(batches.hasRoomFor(1)).toBe(false);
     batches.hold(3, 0.1);
     expect(batches.notices).toMatchObject([
-      { title: 'Spending limit reached: both keys, January 2027', waiting: 3 },
+      { title: 'Spending limit reached: everything, January 2027', waiting: 3 },
     ]);
     const later = setup(spent, { now: () => new Date('2027-02-01T00:00:00Z') });
     expect(later.batches.hasRoomFor(1)).toBe(true);
   });
 
-  it('leaves out what was spent before the pool began', () => {
-    const now = () => new Date('2026-12-28T00:00:00Z');
-    const before = (key: Key) => charge(230, key, { submitted_at: '2026-12-26T00:00:00Z' });
-    expect(setup([before('extra'), before('usual')], { now }).batches.hasRoomFor(1)).toBe(true);
+  it('leaves out what the old key paid, and what was spent before the limits began', () => {
+    const now = () => new Date('2026-12-30T00:00:00Z');
+    const spent = [
+      charge(230, 'usual', { submitted_at: '2026-12-26T00:00:00Z' }),
+      charge(230, 'extra', { submitted_at: '2026-12-28T00:00:00Z' }),
+    ];
+    expect(setup(spent, { now }).batches.hasRoomFor(1)).toBe(true);
   });
 
-  it('keeps room on each key for the jobs that read, which count everything', () => {
-    const writing = () => [charge(WRITERS_CAP, 'extra'), charge(WRITERS_CAP, 'usual')];
+  it('keeps room for the jobs that read, which count everything', () => {
+    const writing = () => [charge(WRITERS_CAP, 'usual')];
     const reader = setup([], { writing, capUsd: READING_CAP_USD });
     expect(reader.batches.hasRoomFor(READING_CAP_USD)).toBe(true);
-    expect(reader.batches.hasRoomFor(READING_CAP_USD + 0.01)).toBe(false);
+    expect(setup([], { writing, capUsd: 100 }).batches.hasRoomFor(READING_CAP_USD + 1)).toBe(false);
+  });
+});
+
+describe('the key', () => {
+  it('reads a batch with the key that sent it', async () => {
+    const old = { ...charge(1, 'extra'), id: 'old', settled: null };
+    const { asked, batches, send } = setup([], { batches: [old] });
+    await send();
+    await batches.collect(() => {});
+    expect(asked).toEqual(['old with extra', 'batch-1 with usual']);
   });
 
-  it('goes on with the other key when one is refused, and fails when both are', async () => {
-    const { asked, refused, batches, send } = setup([]);
-    refused.add('extra');
-    await send();
-    await send();
-    expect(asked).toEqual(['extra', 'usual', 'usual']);
-    expect(batches.notices.map((each) => each.title)).toEqual([
-      'Key refused: ANTHROPIC_API_KEY_DAN_ORG, January 2027',
-    ]);
-    refused.add('usual');
+  it('fails when it is refused, and counts nothing', async () => {
+    const records: BatchRecord[] = [];
+    const { send } = setup([], {
+      batches: records,
+      model: {
+        submit: () => Promise.reject(new BatchRejected('no credit')),
+        collect: async () => null,
+      },
+    });
     await expect(send()).rejects.toThrow('no credit');
+    expect(records).toEqual([]);
   });
 
-  it('waits without a notice when there is no key', () => {
-    const { batches } = setup([]);
-    const without = setup([], {
+  it('is waited for without a notice when it is missing', () => {
+    const { batches } = setup([], {
       model: { submit: async () => '', collect: async () => null, has: () => false },
     });
-    expect(batches.hasRoomFor(1)).toBe(true);
-    expect(without.batches.hasRoomFor(1)).toBe(false);
-    without.batches.hold(1, 1);
-    expect(without.batches.notices).toEqual([]);
+    expect(batches.hasRoomFor(1)).toBe(false);
+    batches.hold(1, 1);
+    expect(batches.notices).toEqual([]);
   });
 });
 
 describe('notices', () => {
-  const full = [charge(WRITING_CAP_USD - 0.5, 'extra', { round: undefined })];
+  const full = [charge(WRITING_CAP_USD - 0.5, 'usual', { round: undefined })];
 
   it('counts what waits only when no batch is running, whose price could still fall', async () => {
     const { batches, send } = setup(full);

@@ -35,7 +35,7 @@ owner. Each cause has one issue, and it closes by itself when the cause is gone.
 | Search does not find famous problems | Too few of the famous questions lead to their page in the first five results | [Testing strategy](testing-strategy.md#search) |
 | The source is `arxiv`, a website or `paper-reader` | The search for new papers and posts, or the model that reads them, failed. A website has to fail four times in a row | [New papers](runbooks/new-papers.md) |
 | The source is `source-scout` | The monthly search for new sources failed. It tries again in the next run | Look at the message. The key and the limit are the same as for `paper-reader` |
-| Spending limit reached, or a key refused. The label is `spending-limit` | A job stopped at a limit, or a key no longer works | [Scheduled jobs](scheduled-jobs.md#when-a-limit-is-reached) |
+| Spending limit reached. The label is `spending-limit` | A job stopped at a limit | [Scheduled jobs](scheduled-jobs.md#when-a-limit-is-reached) |
 | Many Worker requests today | All Workers of the Cloudflare account answered more requests since midnight UTC than `ALERT_AT` in `scripts/ci/worker-requests.ts` | Usually nothing. The plan includes 10 million a month, and each million more costs $0.30 |
 | Worker requests cannot be counted | Cloudflare refused the count or did not answer | The link in the issue |
 | The data update fails | A whole run failed, so nothing of it was published. The next run tries again | The link in the issue. If it fails each time, the message there says which step |

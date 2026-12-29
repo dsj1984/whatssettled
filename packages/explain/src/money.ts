@@ -20,18 +20,21 @@ export function pricedAs(name: string | undefined): ModelName {
   return names.find((each) => name?.startsWith(each)) ?? MODEL;
 }
 
-/** The environment variables that hold the keys. Every key is billed to its own account. */
-export const KEYS = { extra: 'ANTHROPIC_API_KEY_DAN_ORG', usual: 'ANTHROPIC_API_KEY' } as const;
+/**
+ * The environment variables that hold a key. `extra` paid first until 2026-12-29. It pays for
+ * nothing now, and is here to read the batches it sent.
+ */
+export const KEYS = { usual: 'ANTHROPIC_API_KEY', extra: 'ANTHROPIC_API_KEY_DAN_ORG' } as const;
 export type Key = keyof typeof KEYS;
 
-/** Both keys are one pool. The first pays until its limit is reached, and then the second. */
-export const POOL: readonly Key[] = ['extra', 'usual'];
+/** The key that pays for everything. */
+export const PAYS: Key = 'usual';
 
-/** The most that each key may cost in a calendar month (UTC), set by the owner on 2026-12-27. */
-export const KEY_CAP_USD = 200;
+/** The most that all jobs together may cost in a calendar month (UTC), set by the owner on 2026-12-29. */
+export const MONTH_CAP_USD = 200;
 
-/** Every monthly limit began again when the pool did, so what was spent before is left out. */
-const POOL_START = '2026-12-27T12:13:00Z';
+/** The monthly limits began here, so what was spent before is left out. */
+const LIMITS_START = '2026-12-27T12:13:00Z';
 
 /** The most that explanations and one-line questions may cost in a calendar month (UTC). */
 export const WRITING_CAP_USD = 40;
@@ -93,11 +96,11 @@ function totalOf(charges: readonly Charge[]): number {
   return charges.reduce((sum, charge) => sum + (charge.settled?.usd ?? charge.reserved_usd), 0);
 }
 
-/** The first moment of the month of `now`, or the start of the pool if that came later. */
+/** The first moment of the month of `now`, or the start of the limits if that came later. */
 function monthStart(now: Date): number {
   const month = Date.UTC(now.getUTCFullYear(), now.getUTCMonth());
-  const pool = Date.parse(POOL_START);
-  return now.getTime() >= pool ? Math.max(month, pool) : month;
+  const start = Date.parse(LIMITS_START);
+  return now.getTime() >= start ? Math.max(month, start) : month;
 }
 
 /** Monday, 00:00 UTC. */
@@ -113,18 +116,17 @@ function since(charges: readonly Charge[], start: number): Charge[] {
 }
 
 /**
- * What a key may still cost this month. The jobs that read run beside those that write, and
+ * What the key may still cost this month. The jobs that read run beside those that write, and
  * neither sees what the other is spending. So the writers leave the whole reading limit alone,
  * and `charges` needs those of the reading jobs only when a reading job asks.
  */
-export function leftOnKey(
-  key: Key,
+export function leftInMonth(
   charges: readonly Charge[],
   now: Date,
   job: 'writing' | 'reading' = 'writing',
 ): number {
-  const spent = since(charges, monthStart(now)).filter((each) => (each.key ?? 'usual') === key);
-  return KEY_CAP_USD - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
+  const spent = since(charges, monthStart(now)).filter((each) => (each.key ?? 'usual') === PAYS);
+  return MONTH_CAP_USD - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
 }
 
 /** What is left of a round's money, counting what running batches can still cost. */
@@ -189,7 +191,7 @@ export interface Charge {
   readonly submitted_at: string;
   readonly reserved_usd: number;
   readonly settled: { readonly usd: number } | null;
-  /** The key that paid. Left out for the usual key, in the time before both were one pool. */
+  /** The key that paid. Left out for the usual one before 2026-12-27. */
   readonly key?: Key | undefined;
   /** Set when a round of its own paid for it, and no monthly cap. */
   readonly round?: Round | undefined;

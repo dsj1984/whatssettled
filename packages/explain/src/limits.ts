@@ -1,5 +1,5 @@
 import { GitHubIssues } from '@whatssettled/adapter-kit';
-import { KEY_CAP_USD, KEYS, type Key, RECENT_CAP_USD, type Round, weekStart } from './money.ts';
+import { MONTH_CAP_USD, RECENT_CAP_USD, type Round, weekStart } from './money.ts';
 
 /** Someone looks for open issues with this label every day and asks the owner about them. */
 const LABEL = 'spending-limit';
@@ -21,7 +21,7 @@ function monthOf(now: Date): string {
 }
 
 export function limitOf(
-  what: Round | Key | 'writing' | 'reading' | 'keys',
+  what: Round | 'writing' | 'reading' | 'month',
   now: Date,
   capUsd = 0,
 ): Limit {
@@ -45,16 +45,10 @@ export function limitOf(
         `new and newly settled problems, week of ${weekStart(now).toISOString().slice(0, 10)}`,
         `The weekly run may cost $${RECENT_CAP_USD} a week. The limit is \`RECENT_CAP_USD\`.`,
       );
-    case 'keys':
+    case 'month':
       return reached(
-        `both keys, ${monthOf(now)}`,
-        `Each key may cost $${KEY_CAP_USD} a month. The limit is \`KEY_CAP_USD\`.`,
-      );
-    case 'extra':
-    case 'usual':
-      return reached(
-        `${KEYS[what]}, ${monthOf(now)}`,
-        `This key may cost $${KEY_CAP_USD} a month. The other key pays now. The limit is \`KEY_CAP_USD\`.`,
+        `everything, ${monthOf(now)}`,
+        `All jobs together may cost $${MONTH_CAP_USD} a month. The limit is \`MONTH_CAP_USD\`.`,
       );
     default:
       return reached(
@@ -62,16 +56,6 @@ export function limitOf(
         'This sum was approved once. It is in `ROUNDS_USD`.',
       );
   }
-}
-
-export function refusalOf(key: Key, now: Date): Notice {
-  return {
-    title: `Key refused: ${KEYS[key]}, ${monthOf(now)}`,
-    about:
-      'The provider turned this key down, so the other key pays. Its credits may be used up, or the key may have expired.',
-    waiting: 0,
-    usd: 0,
-  };
 }
 
 /** Opens one issue for each limit and period, even if the first one was closed since. */

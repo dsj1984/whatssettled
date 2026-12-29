@@ -1,7 +1,6 @@
 import type { Dataset } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import type { BatchModel, ModelReply, ModelRequest } from '../model.ts';
-import type { Key } from '../money.ts';
 import { fakeReader, putInWords, sampleData } from '../testing.ts';
 import { CheckableSorter } from './sorter.ts';
 import { type CheckableState, emptyCheckableState } from './state.ts';
@@ -25,23 +24,21 @@ const NOTHING: ModelReply = {
 };
 
 class FakeModel implements BatchModel {
-  readonly sent: { request: ModelRequest; key: Key }[][] = [];
+  readonly sent: ModelRequest[][] = [];
   readonly #script: Record<string, ModelReply[]>;
 
   constructor(script: Record<string, ModelReply[]>) {
     this.#script = script;
   }
 
-  async submit(requests: readonly ModelRequest[], key: Key): Promise<string> {
-    this.sent.push(requests.map((request) => ({ request, key })));
+  async submit(requests: readonly ModelRequest[]): Promise<string> {
+    this.sent.push([...requests]);
     return `batch_${this.sent.length}`;
   }
 
   async collect(batchId: string): Promise<ReadonlyMap<string, ModelReply>> {
     const batch = this.sent[Number(batchId.slice(6)) - 1] ?? [];
-    return new Map(
-      batch.map(({ request: { id } }) => [id, this.#script[id]?.shift() ?? NOTHING] as const),
-    );
+    return new Map(batch.map(({ id }) => [id, this.#script[id]?.shift() ?? NOTHING] as const));
   }
 }
 
@@ -94,8 +91,7 @@ describe('sorting problems that a computer could settle', () => {
       { problem_id: 'P1', kind: 'example', state: 'ai_checked', model: 'claude-opus-5-6' },
     ]);
     expect(state.items).toEqual([]);
-    expect(model.sent.flat().map(({ key }) => key)).toEqual(['extra', 'extra', 'extra']);
-    expect(model.sent[0]?.[0]?.request.settings?.model).toBe('claude-haiku-5-5');
+    expect(model.sent[0]?.[0]?.settings?.model).toBe('claude-haiku-5-5');
   });
 
   it('claims the weaker kind when the two differ', async () => {
