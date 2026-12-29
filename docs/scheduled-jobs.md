@@ -98,5 +98,6 @@ of a finished one is for rewriting its texts.
 | `parts` | $43 | Sentences for the parts of problems that only had a name from code, best-known problems first | 2026-12-28 |
 | `posed-texts` | $88 | Explanations of about 650 problems from the science lists of Left to Solve, with the exact question in our own words. $8 of it is for the 63 neurology ones | 2026-12-28 and 2026-12-29 |
 | `best-questions` | $250 | Explanations of about 1,900 of the best-known questions without one, listed in `curation/best-questions.yaml`, with the full statement where the page had none | 2026-12-29 |
+| `full-details` | $175 | The other 400 or so problems of `posed-texts`, then more well-known questions, with the full statement. The owner bought credit for it, so it does not count toward the monthly limit | 2026-12-29 |
 | `years-trial` | $5 | A trial that finds the year in which 100 questions were settled. The years of half of them are known, to grade the rest. No page shows what it finds | 2026-12-28 |
 | `years` | $40 | The same for the other settled questions without a year, best-known first. The first slice: it grows month by month from what is left over, to at most $175 | 2026-12-28 |

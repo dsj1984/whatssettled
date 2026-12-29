@@ -78,9 +78,17 @@ const ROUNDS_USD = {
   parts: 43,
   'posed-texts': 88,
   'best-questions': 250,
+  'full-details': 175,
   'years-trial': 5,
   years: 40,
 } as const;
+
+/** Paid with credit the owner bought for it, so it takes nothing from the month of the others. */
+const OUTSIDE_THE_MONTH: ReadonlySet<string | undefined> = new Set(['full-details']);
+
+export function isOutsideTheMonth(round: string | undefined): boolean {
+  return OUTSIDE_THE_MONTH.has(round);
+}
 
 /**
  * `recent` is no single sum. It explains notable new problems and newly settled ones, and says
@@ -126,7 +134,9 @@ export function leftInMonth(
   now: Date,
   job: 'writing' | 'reading' = 'writing',
 ): number {
-  const spent = since(charges, monthStart(now)).filter((each) => each.key !== 'extra');
+  const spent = since(charges, monthStart(now)).filter(
+    ({ key, round }) => key !== 'extra' && !isOutsideTheMonth(round),
+  );
   return monthCapUsd(now) - (job === 'writing' ? READING_CAP_USD : 0) - totalOf(spent);
 }
 
