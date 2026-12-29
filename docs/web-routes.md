@@ -52,7 +52,8 @@ and needs JavaScript to load it. It never shows all problems as if they were the
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so
 is a picture for each of the first 3,000 problems at `/social/{id}.png`, which other sites show beside a link. It never says a status,
 because they keep it after the status has changed. Everything in `/data/`
-is internal and may change.
+is internal and may change. That includes `/data/jobs.json`, the small jobs that
+volunteers' agents can take on, which `apps/site/src/jobs/build.ts` picks by rule.
 
 ### Anchors on a problem page
 
@@ -88,7 +89,7 @@ field. Both are made from the code in `apps/site/src/api/`.
 | `/api/v1/sources` | Sources, last run, license |
 
 `POST /mcp` gives AI agents the same answers, and search, over the Model Context
-Protocol. The code is `apps/site/src/api/mcp.ts`, and
+Protocol. The tools are in `apps/site/src/api/mcp.ts`, the protocol is in `packages/mcp`, and
 [ADR 0017](design/decisions/0017-agent-endpoint.md) says why it has no SDK. Tools
 may be added. Do not rename one, because people list them in their settings.
 

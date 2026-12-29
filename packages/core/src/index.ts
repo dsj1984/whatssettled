@@ -10,6 +10,7 @@ export * from './hash.ts';
 export * from './headline.ts';
 export * from './ids.ts';
 export * from './interpretive-headline.ts';
+export * from './jobs.ts';
 export * from './json.ts';
 export * from './ledger.ts';
 export * from './listed-headline.ts';

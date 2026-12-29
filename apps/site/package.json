@@ -19,6 +19,7 @@
     "@whatssettled/adapter-kit": "workspace:*",
     "@whatssettled/core": "workspace:*",
     "@whatssettled/db": "workspace:*",
+    "@whatssettled/mcp": "workspace:*",
     "@whatssettled/pipeline": "workspace:*",
     "astro": "7.5.2",
     "hono": "5.0.3",

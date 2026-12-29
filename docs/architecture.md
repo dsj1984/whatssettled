@@ -30,6 +30,7 @@ flowchart LR
 | `packages/adapter-kit` | What every source adapter is built from: fetching, manifests, facts, guards | `core` |
 | `packages/adapters` | One folder for each source | `adapter-kit`, `core` |
 | `packages/pipeline` | The steps of a run: read the sources, match, find new papers, derive | `core`, `adapter-kit`, `adapters`, and `explain` for its model client and spending books |
+| `packages/mcp` | The Model Context Protocol for AI agents, without any tools of its own | Nothing here |
 | `packages/db` | Builds the SQLite file and reads it back | `core` |
 | `packages/explain` | Writes the plain-language explanations and one-line questions with a model, checks them, and keeps the spending cap | `core`, `adapter-kit` |
 | `apps/site` | Pages, and the Worker for the API, downloads and redirects | `core`, `db`, `adapter-kit` and `pipeline`. In the Worker, only `core/hash`, `core/text` and `adapter-kit/refs` |
