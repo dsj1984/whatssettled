@@ -502,3 +502,31 @@ test('the old addresses of disagreements lead to the filter', async ({ page }) =
   await expect(page).toHaveURL('/browse/with/a-disagreement');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sources disagree');
 });
+
+test('the charts on Progress move through the years and lead to every list', async ({ page }) => {
+  await page.goto(PAGES.progress);
+  const charts = page.locator('#over-time');
+  const share = charts.locator('.overtime-share');
+  await expect(share).toContainText('settled today');
+  const today = await share.locator('strong').textContent();
+  await charts.getByRole('slider').fill('2001');
+  await expect(share).toContainText('settled by 2001');
+  await charts.getByRole('slider').press('End');
+  await expect(share.locator('strong')).toHaveText(today ?? '');
+
+  // A domain opens its fields, a field its chart, and the way back stays open.
+  await charts.getByRole('link', { name: 'Mathematics and Computing', exact: true }).click();
+  await expect(page).toHaveURL(/#math$/);
+  await charts.getByRole('link', { name: 'Mathematics', exact: true }).click();
+  const says = charts.locator('.overtime-says');
+  await expect(says.getByRole('heading')).toHaveText('Mathematics');
+  await page.goBack();
+  await expect(says.getByRole('heading')).toHaveText('Mathematics and Computing');
+  await page.goForward();
+  await says.getByRole('link', { name: /not settled/ }).click();
+  await expect(page).toHaveURL(/field=mathematics&ring=open$/);
+  await page.goBack();
+  await expect(says.getByRole('heading')).toHaveText('Mathematics');
+  await says.getByRole('link', { name: /\d problems$/ }).click();
+  await expect(page).toHaveURL(/browse\/field\/mathematics$/);
+});

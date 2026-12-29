@@ -29,6 +29,7 @@ export interface SettledShare {
   total: number;
   /** How many problems there really are, in words. */
   problems: string;
+  count: number;
   /** What "recently" means here, such as "in 2026". */
   period: string;
   /** The list of everything it counts. */
@@ -37,8 +38,21 @@ export interface SettledShare {
   settledHref: string;
   /** The parts of the ring, in the same words everywhere. */
   parts: { part: Part; text: string; count: number; href: string | null }[];
+  /** How the share grew, for the charts on Progress. */
+  history: History;
   /** Some problems are about health, so the page has to say that it gives no advice. */
   medical: boolean;
+}
+
+/** The first year of the charts. Few answers have an earlier date. */
+export const FIRST_YEAR = 2000;
+
+/** In percent of today's problems, because few sources say when a question was asked. */
+export interface History {
+  /** Settled in a year that nobody gives. It counts from the start. */
+  undated: number;
+  /** Settled by the end of each year since `FIRST_YEAR`, without `undated`. The last is today. */
+  years: number[];
 }
 
 export interface AreaShare extends SettledShare {
@@ -84,6 +98,8 @@ interface Period {
   text: string;
   /** What came earlier, in words. */
   before: string;
+  /** The year of the data. */
+  thisYear: number;
 }
 
 /** The families of statuses that mean a clear answer, yes or no. */
@@ -127,9 +143,20 @@ const notebook = z.object({ solution: z.string().nullable() });
 const approval = z.object({ decided_on: z.iso.date().nullable() });
 const ceramic = z.object({ tried: z.string() });
 const SOLVED_IN = /\b(\d{4})$/;
+const scheduled = z.object({ on: z.string().nullable() });
+const inYear = z.object({ year: z.string().nullable() });
+const inYears = z.object({ years: z.string().nullable() });
+const opinion = z.object({ opinion: z.string().nullable() });
+const rediscovery = z.object({ found: z.string().nullable() });
 
 type DateOf = (position: Position, fields: unknown) => string | null;
 const itsOwnDate: DateOf = ({ asserted_at }) => asserted_at?.slice(0, 10) ?? null;
+
+/** The first or the last year in a text, such as 2001 in "1968–2001". */
+const yearIn = (text: string | null, at: 0 | -1 = 0) =>
+  text?.match(/\b(?:1[5-9]|20)\d\d\b/g)?.at(at) ?? null;
+const itsYear: DateOf = (_, fields) => yearIn(inYear.parse(fields).year);
+const itsLastYear: DateOf = (_, fields) => yearIn(inYears.parse(fields).years, -1);
 
 /**
  * The sources that say when a question was settled. The dates of the others are missing, or
@@ -160,7 +187,67 @@ const DATES: Readonly<Record<string, DateOf>> = {
     ceramic.parse(fields).tried === 'this paper' ? itsOwnDate(position, fields) : null,
   'exoplanet-eu': ({ value }, fields) => (value === 'confirmed' ? planet.parse(fields).year : null),
   'fda-early-approvals': (_, fields) => approval.parse(fields).decided_on,
+  'nasa-exoplanets': ({ value }, fields) =>
+    value === 'confirmed' ? (planet.safeParse(fields).data?.year ?? null) : null,
+  'chemistry-lists': itsYear,
+  'deciphered-scripts': itsYear,
+  'solved-conjectures': itsYear,
+  'solved-games': itsYear,
+  'famous-lists': itsLastYear,
+  'solved-physics': itsLastYear,
+  'scheduling-theory': (_, fields) => scheduled.parse(fields).on,
+  // The number of the opinion starts with its year.
+  'eu-health-claims': (_, fields) => yearIn(opinion.parse(fields).opinion),
+  'rediscovered-species': (_, fields) => yearIn(rediscovery.parse(fields).found),
+  // The day of the study, the report or the decision that answered the question.
+  'accident-investigations': itsOwnDate,
+  'body-reviews': itsOwnDate,
+  'chemical-accidents': itsOwnDate,
+  civic: itsOwnDate,
+  'clingen-variants': itsOwnDate,
+  'community-guide': itsOwnDate,
+  'computing-reviews': itsOwnDate,
+  'culture-answers': itsOwnDate,
+  'earth-answers': itsOwnDate,
+  'earth-reviews': itsOwnDate,
+  'ema-decisions': itsOwnDate,
+  'engineering-answers': itsOwnDate,
+  'engineering-reviews': itsOwnDate,
+  'environment-reviews': itsOwnDate,
+  'forensic-methods': itsOwnDate,
+  'grammar-universals': itsOwnDate,
+  'health-reviews': itsOwnDate,
+  'life-reviews': itsOwnDate,
+  'looted-art': itsOwnDate,
+  'medical-reversals': itsOwnDate,
+  'nasa-sentry': itsOwnDate,
+  'physical-reviews': itsOwnDate,
+  'policy-reviews': itsOwnDate,
+  'power-failures': itsOwnDate,
+  'rebuilt-models': itsOwnDate,
+  'research-methods': itsOwnDate,
+  'road-safety': itsOwnDate,
+  'settled-debates': itsOwnDate,
+  'society-reviews': itsOwnDate,
+  'solar-cells': itsOwnDate,
+  'solid-reactions': itsOwnDate,
+  'spoliation-panel': itsOwnDate,
+  uspstf: itsOwnDate,
+  'va-dod-guidelines': itsOwnDate,
+  'verified-programs': itsOwnDate,
+  vibemathed: itsOwnDate,
+  'weather-attribution': itsOwnDate,
+  'world-bank-projects': itsOwnDate,
+  'wwc-guides': itsOwnDate,
   kourovka: (_, fields) => SOLVED_IN.exec(notebook.parse(fields).solution ?? '')?.[1] ?? null,
+};
+
+/** Days on which a source was filled in bulk. They say nothing about when a question was settled. */
+const BULK_DAYS: Readonly<Record<string, readonly string[]>> = {
+  'erdos-db': ['2025-08-31'],
+  gencc: ['2015-07-22', '2025-01-17'],
+  // It copies the day from the Erdős list.
+  vibemathed: ['2025-08-31'],
 };
 
 /** The first of some dates. Without all of them we cannot tell which came first. */
@@ -185,14 +272,15 @@ function datesInLists(index: SiteIndex, statement: Statement): string[] {
   );
   return [...Map.groupBy(settling, ({ source_id }) => source_id)].flatMap(([source, positions]) => {
     const dateOf = DATES[source];
-    const dates = positions.map((position) =>
-      dateOf
+    const dates = positions.map((position) => {
+      const date = dateOf
         ? dateOf(
             position,
             index.recordVersions.get(position.source_record_version_id ?? '')?.fields_json,
           )
-        : daySeen(index, position),
-    );
+        : daySeen(index, position);
+      return date && BULK_DAYS[source]?.includes(date) ? null : date;
+    });
     return firstOf(dates) ?? [];
   });
 }
@@ -283,18 +371,38 @@ const allEntries = perIndex((index): Entry[] => {
   return entries;
 });
 
-/** A group is settled when all its entries are, and was so on the last day that anybody gives. */
+/**
+ * A group is settled when all its entries are, and was so on the last of their dates. With fewer
+ * dates than this share of its entries, that day would be a guess.
+ */
+const DATED = 0.9;
 function unitsOf(entries: readonly Entry[]): Unit[] {
   const groups = Map.groupBy(entries, ({ group }) => group);
   return [...groups].flatMap(([group, members]) => {
     if (group === null) return members;
     const isSettled = members.every((entry) => entry.isSettled);
     const days = members.flatMap(({ on }) => on ?? []).toSorted();
-    return { isSettled, on: isSettled ? (days.at(-1) ?? null) : null, weight: 1 };
+    const isDated = isSettled && days.length >= DATED * members.length;
+    return { isSettled, on: isDated ? (days.at(-1) ?? null) : null, weight: 1 };
   });
 }
 
 const weigh = (units: readonly Unit[]) => units.reduce((sum, { weight }) => sum + weight, 0);
+
+/** Every problem in the last year is settled by today, also when a source dates it later. */
+function historyOf(units: readonly Unit[], thisYear: number): History {
+  const total = weigh(units);
+  const percent = (some: readonly Unit[]) => Math.round((1000 * weigh(some)) / total) / 10;
+  const settled = units.filter(({ isSettled }) => isSettled);
+  const dated = settled.filter(({ on }) => on);
+  const years = Array.from({ length: thisYear - FIRST_YEAR + 1 }, (_, i) => FIRST_YEAR + i);
+  return {
+    undated: percent(settled.filter(({ on }) => !on)),
+    years: years.map((year) =>
+      percent(dated.filter(({ on }) => year === thisYear || Number(on?.slice(0, 4)) <= year)),
+    ),
+  };
+}
 
 const isRecent = ({ on }: Unit, { from }: Period) => !!on && on >= from.slice(0, on.length);
 
@@ -303,6 +411,7 @@ function daysOf(index: SiteIndex): Period {
     from: new Date(Date.parse(index.asOf) - RECENT_DAYS * DAY).toISOString().slice(0, 10),
     text: `in the last ${RECENT_DAYS} days`,
     before: `more than ${RECENT_DAYS} days ago`,
+    thisYear: Number(index.asOf.slice(0, 4)),
   };
 }
 
@@ -317,6 +426,7 @@ function yearOf(index: SiteIndex): Period {
     from: `${year}-01-01`,
     text: isThisYear ? `in ${year}` : `since January ${year}`,
     before: `before ${year}`,
+    thisYear: Number(index.asOf.slice(0, 4)),
   };
 }
 
@@ -352,12 +462,12 @@ export function ringFile(index: SiteIndex): RingFile {
 function shareOf(
   entries: readonly Entry[],
   period: Period,
-  place: { field: string; kind?: SeriesSlug } | { area: AreaSlug },
+  place: { field: string; kind?: SeriesSlug } | { area: AreaSlug } | 'everything',
 ): SettledShare {
   const settled = entries.filter(({ isSettled }) => isSettled);
   const fresh = settled.filter((entry) => isRecent(entry, period));
   // The ring of one collection is about its entries, so there each of them counts.
-  const isCollection = 'kind' in place;
+  const isCollection = place !== 'everything' && 'kind' in place;
   const units = isCollection ? entries.map((entry) => ({ ...entry, weight: 1 })) : unitsOf(entries);
   const settledUnits = units.filter(({ isSettled }) => isSettled);
   const share = {
@@ -365,12 +475,9 @@ function shareOf(
     fresh: weigh(settledUnits.filter((unit) => isRecent(unit, period))),
     total: weigh(units),
   };
-  const to = (part: string) =>
-    hrefOf({
-      ...EVERYTHING,
-      ...('field' in place ? place : {}),
-      ring: 'area' in place ? `${part}.${place.area}` : part,
-    });
+  const field = place !== 'everything' && 'field' in place ? place : null;
+  const area = place !== 'everything' && 'area' in place ? `.${place.area}` : '';
+  const to = (part: string) => hrefOf({ ...EVERYTHING, ...field, ring: `${part}${area}` });
   const days = period.text.includes('days') ? '90' : '';
   const parts = [
     ['done', settled.length - fresh.length, 'previously settled', `earlier${days}`],
@@ -384,10 +491,12 @@ function shareOf(
     rest: share.total - share.settled,
   };
   return {
-    href: 'field' in place ? hrefOf({ ...EVERYTHING, ...place }) : to('all'),
+    href: area ? to('all') : hrefOf({ ...EVERYTHING, ...field }),
     settledHref: to('settled'),
     ...share,
     problems: inProblems(entries.length),
+    count: entries.length,
+    history: historyOf(units, period.thisYear),
     period: period.text,
     parts: parts.map(([part, n, words, slug]) => ({
       part,
@@ -415,6 +524,12 @@ export const areaShares = perIndex((index): AreaShare[] => {
 export const overallShare = perIndex((index): Pick<SettledShare, 'settled' | 'total'> => {
   const units = unitsOf(allEntries(index));
   return { settled: weigh(units.filter(({ isSettled }) => isSettled)), total: weigh(units) };
+});
+
+/** Every problem on the site, with the period of the other shares on Progress. */
+export const everyShare = perIndex((index): SettledShare => {
+  const entries = allEntries(index);
+  return shareOf(entries, periodFor(index, entries), 'everything');
 });
 
 /** The same without groups, where a collection of thousands counts thousands of times. */
