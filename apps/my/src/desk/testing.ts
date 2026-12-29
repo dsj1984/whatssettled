@@ -2,10 +2,9 @@ import { DatabaseSync } from 'node:sqlite';
 import { Desk, type RemoteDesk } from './desk.ts';
 import type { Row, Store } from './store.ts';
 
-/** A desk in memory, for tests. */
-export function memoryDesk(): Desk {
+export function memoryStore(): Store {
   const db = new DatabaseSync(':memory:');
-  const store: Store = {
+  return {
     all: (query, ...values) => db.prepare(query).all(...values) as Row[],
     transaction(run) {
       db.exec('BEGIN');
@@ -19,8 +18,10 @@ export function memoryDesk(): Desk {
       }
     },
   };
-  return new Desk(store);
 }
+
+/** A desk in memory, for tests. */
+export const memoryDesk = (): Desk => new Desk(memoryStore());
 
 /** Copies what goes in and out, as the way to another machine does. */
 export function remote(desk: Desk): RemoteDesk {
