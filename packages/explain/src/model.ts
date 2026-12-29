@@ -51,6 +51,8 @@ export interface ModelReply {
   readonly usd: number;
   /** Where the provider says it ran. It can change the price. */
   readonly region?: string | undefined;
+  /** The pages it opened and the passages it cites, for replies that used the web. */
+  readonly read?: readonly { readonly url: string; readonly text: string }[];
 }
 
 export interface BatchModel<R = ModelRequest> {
@@ -112,8 +114,22 @@ function answerIn({ content }: Anthropic.Message): string {
   return lastTool < 0 ? text : text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1);
 }
 
+function pagesIn({ content }: Anthropic.Message): { url: string; text: string }[] {
+  return content.flatMap((block) => {
+    if (block.type === 'web_fetch_tool_result' && block.content.type === 'web_fetch_result') {
+      const { url, content: page } = block.content;
+      return page.source.type === 'text' ? [{ url, text: page.source.data }] : [];
+    }
+    if (block.type !== 'text') return [];
+    return (block.citations ?? []).flatMap((each) =>
+      each.type === 'web_search_result_location' ? [{ url: each.url, text: each.cited_text }] : [],
+    );
+  });
+}
+
 export function readMessage(message: Anthropic.Message): ModelReply {
   const { usage } = message;
+  const read = pagesIn(message);
   const spent: Usage = {
     // Nothing is cached, so these should be zero. Counted in full if they are not.
     input_tokens:
@@ -130,7 +146,8 @@ export function readMessage(message: Anthropic.Message): ModelReply {
     return { json: null, reason: `stopped with ${message.stop_reason}`, usage: spent, usd, region };
   }
   try {
-    return { json: JSON.parse(answerIn(message)), reason: null, usage: spent, usd, region };
+    const json = JSON.parse(answerIn(message));
+    return { json, reason: null, usage: spent, usd, region, ...(read.length > 0 && { read }) };
   } catch {
     return { json: null, reason: 'the reply was not JSON', usage: spent, usd, region };
   }
