@@ -1,5 +1,5 @@
 import { GitHubIssues } from '@whatssettled/adapter-kit';
-import { MONTH_CAP_USD, RECENT_CAP_USD, type Round, weekStart } from './money.ts';
+import { monthCapUsd, RECENT_CAP_USD, type Round, weekStart } from './money.ts';
 
 /** Someone looks for open issues with this label every day and asks the owner about them. */
 const LABEL = 'spending-limit';
@@ -48,7 +48,7 @@ export function limitOf(
     case 'month':
       return reached(
         `everything, ${monthOf(now)}`,
-        `All jobs together may cost $${MONTH_CAP_USD} a month. The limit is \`MONTH_CAP_USD\`.`,
+        `All jobs together may cost $${monthCapUsd(now)} this month. The limit is in \`monthCapUsd\`.`,
       );
     default:
       return reached(
