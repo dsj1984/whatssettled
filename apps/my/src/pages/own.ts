@@ -106,7 +106,8 @@ function keepGoing(origin: string): Html {
   return html`<section class="card" id="connect"><h2>Let your AI keep going</h2>
 <p>Connect it once. It then fetches jobs and sends each answer by itself, until you stop it.</p>
 <h3>1. Connect</h3>
-<details name="app"><summary>Codex</summary><p>In a terminal:</p>${copied('codex', 'The commands for Codex', `codex mcp add whatssettled --url ${address}\ncodex mcp login whatssettled\ncodex --search`, 3)}<p class="dim">In the Codex app: Settings, MCP servers, Add server, Streamable HTTP, with the address below.</p></details>
+<details name="app"><summary>ChatGPT desktop app</summary><p>Settings, MCP servers, Add server, Streamable HTTP. Paste the address, save, press Restart, then Authenticate.</p>${copied('chatgpt', 'The address for ChatGPT', address)}</details>
+<details name="app"><summary>Codex in a terminal</summary><p>The first line installs Codex. Skip it if you have it.</p>${copied('codex', 'The commands for Codex', `curl -fsSL https://chatgpt.com/codex/install.sh | sh\ncodex mcp add whatssettled --url ${address}\ncodex mcp login whatssettled\ncodex --search`, 4)}</details>
 <details name="app"><summary>Claude Code</summary><p>In a terminal. Then type /mcp there and sign in.</p>${copied('claude', 'The commands for Claude Code', `claude mcp add --transport http whatssettled ${address}\nclaude`, 2)}</details>
 <details name="app" open><summary>Any other app</summary><p>Add this address where the app lists connectors or MCP servers.</p>${copied('address', 'The address', address)}</details>
 <h3>2. Start</h3>
