@@ -79,7 +79,7 @@ export interface UserFilter {
 }
 
 const PROVIDERS: Record<string, string> = { github: 'GitHub', google: 'Google' };
-const nameOf = ({ name, accounts }: Volunteer) =>
+export const nameOf = ({ name, accounts }: Volunteer) =>
   name ??
   accounts
     .map((account) => {

@@ -21,6 +21,7 @@ import { Catalog } from '../explore/catalog.ts';
 import { count, escapeHtml } from '../explore/view.ts';
 import { type HealthState, missingParts, PAGE_TYPES, PARTS } from '../lib/page-health.ts';
 import {
+  bar,
   cell,
   day,
   fillFromAddress,
@@ -30,6 +31,7 @@ import {
   read,
   valuesOf,
 } from './admin-dom.ts';
+import { startJobs } from './admin-jobs.ts';
 import { failUsers, startUsers } from './admin-users.ts';
 
 const PAGE = 50;
@@ -54,10 +56,6 @@ function percent(n: number, of: number): string {
 /** The percentage leads, because it is what can be compared between rows of any size. */
 const share = (n: number, of: number) =>
   `<span class="health-share"><b>${percent(n, of)}</b> <span class="dim">${count(n)}</span></span>`;
-/** An attribute sets the width, because the content security policy allows no inline style. */
-const bar = (n: number, of: number) =>
-  `<svg class="health-bar" viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="${of === 0 ? 0 : (100 * n) / of}" height="1"/></svg>`;
-
 async function columnsOf(total: number): Promise<HealthColumns> {
   const { body } = await read(HEALTH_COLUMNS);
   const stream = body?.pipeThrough(new DecompressionStream('gzip'));
@@ -378,7 +376,9 @@ async function open(): Promise<void> {
   find('health').hidden = false;
   startAdded(meta, columns);
   start(meta, columns, catalog);
-  startUsers().catch(failUsers);
+  const users = startUsers();
+  users.catch(failUsers);
+  startJobs(users);
   // The page is useful without it, and there is none before the first deploy has written it.
   const days = await read(HISTORY).then((response) => response.json() as Promise<HealthDay[]>);
   drawHistory(days);

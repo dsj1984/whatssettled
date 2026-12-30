@@ -19,12 +19,12 @@ import { healthOfPage } from '../problem-pages/build.ts';
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
 /** So many well-known questions are searched for news. The rest have none worth an hour. */
-const WATCHED = 300;
+export const WATCHED = 300;
 /** Older news is on the pages already, or was not important. */
 const NEWS_SINCE = '2025-01-01';
 
 /** So many missing explanations are on offer at a time. A published one makes room for the next. */
-const TO_EXPLAIN = 4000;
+export const TO_EXPLAIN = 4000;
 /** Its texts may not be copied or fetched, so an agent has nothing to go by without a wording. */
 const CLOSED_SOURCES = ['erdos-db'];
 

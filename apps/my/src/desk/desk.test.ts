@@ -397,6 +397,62 @@ describe('people', () => {
   });
 });
 
+describe('the overview of jobs', () => {
+  it('counts what is left, who has some now, and what each day brought', () => {
+    desk.sync([claimJob(1), claimJob(2), yearJob(1)], NOW);
+    const first = person();
+    take(first, 'openai', { kinds: ['year'] });
+    send(first, 'year-P1', year(1999));
+    const second = person();
+    const later = { now: NOW + DAY };
+    take(second, 'google', { kinds: ['year'], ...later });
+    send(second, 'year-P1', year(1999), later.now);
+    take(second, 'google', { kinds: ['claim'], count: 2, ...later });
+
+    const during = desk.jobsOverview(later.now);
+    const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+    expect(during.kinds).toEqual([
+      { ...none, kind: 'claim', left: 2, out: 2 },
+      { ...none, kind: 'year', done: 1 },
+      { ...none, kind: 'news' },
+      { ...none, kind: 'explain' },
+    ]);
+    expect(during.out).toEqual([
+      { user: second, app: null, company: 'google', kind: 'claim', n: 2, until: NOW + 2 * DAY },
+    ]);
+    expect(during.days).toEqual([
+      { date: '2026-12-29', kind: 'year', answers: 1, done: 0 },
+      { date: '2026-12-30', kind: 'year', answers: 1, done: 1 },
+    ]);
+    expect(during.left).toEqual({ '2026-12-29': { claim: 2, year: 1 } });
+    desk.sync([claimJob(1), claimJob(2)], NOW + DAY);
+    expect(desk.jobsOverview(NOW).left).toEqual({
+      '2026-12-29': { claim: 2, year: 1 },
+      '2026-12-30': { claim: 2 },
+    });
+  });
+
+  it('leaves out test jobs, and jobs whose time is over', () => {
+    desk.sync([claimJob(1)], NOW);
+    const user = person();
+    const agent = desk.addAgent(user, 'Codex', 'openai', NOW);
+    take(user, 'openai', { agent });
+    expect(desk.jobsOverview(NOW).out).toEqual([
+      { user, app: 'Codex', company: 'openai', kind: 'claim', n: 1, until: NOW + 2 * HOUR },
+    ]);
+    expect(desk.jobsOverview(NOW + 2 * HOUR).out).toEqual([]);
+    desk = memoryDesk({ random: () => 0 });
+    desk.sync([claimJob(1)], NOW);
+    desk.setSamples([{ job: claimJob(2), known: { verdict: 'full' } }], NOW);
+    const tested = person();
+    expect(ids(take(tested))).toEqual(['claim-P2']);
+    send(tested, 'claim-P2', verdict('full'));
+    const { kinds, out, days } = desk.jobsOverview(NOW);
+    expect(kinds[0]).toMatchObject({ left: 1, begun: 0, out: 0 });
+    expect([out, days]).toEqual([[], []]);
+  });
+});
+
 describe('reading an answer', () => {
   const ok = {
     result: 'year',
