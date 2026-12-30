@@ -22,6 +22,8 @@ export function sitemapParts(index: SiteIndex): string[][] {
     '/about',
     '/about/corrections',
     '/donate',
+    '/privacy',
+    '/terms',
     ...[
       ...fieldGroups(index),
       ...familyGroups(index),

@@ -1,4 +1,5 @@
 import type { OAuthHelpers } from '@cloudflare/workers-oauth-provider';
+import { POLICIES } from '@whatssettled/core/frame';
 import { JOB_KINDS, type JobKind } from '@whatssettled/core/jobs';
 import { resultsBy } from '@whatssettled/core/volunteer-results';
 import { type Context, Hono, type MiddlewareHandler } from 'hono';
@@ -21,7 +22,7 @@ import { companySchema } from './desk/answers.ts';
 import { type JobState, type Provider, type User, WEEKLY_LIMITS } from './desk/desk.ts';
 import { connectPage, signInFirst } from './pages/connect.ts';
 import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
-import { closed, front, jobList, jobPage, message, privacy } from './pages/public.ts';
+import { closed, front, jobList, jobPage, message } from './pages/public.ts';
 import { type Html, shell } from './pages/shell.ts';
 import { SITE } from './words.ts';
 import { parseReply, sendAnswers, type Tools, takeJobs } from './work.ts';
@@ -157,7 +158,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     return show(c, 'Something broke', message('Something broke', 'Please try again.'), 500);
   });
 
-  /** While we are closed, a stranger sees the front page, the privacy page and nothing else. */
+  /** While we are closed, a stranger sees the front page and nothing else. */
   const whenOpen: MiddlewareHandler<AppEnv> = async (c, next) => {
     if (!c.get('setup').open && !c.get('user')) return c.redirect('/');
     await next();
@@ -183,7 +184,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const minutes = synced_at === null ? null : Math.round((now() - synced_at) / 60_000);
     return c.json({ open_jobs, test_jobs, minutes_since_sync: minutes });
   });
-  app.get('/privacy', (c) => show(c, 'Privacy', privacy()));
+  for (const { path } of POLICIES) app.get(path, (c) => c.redirect(SITE + path, 301));
 
   // Signing in
 

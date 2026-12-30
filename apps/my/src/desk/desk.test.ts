@@ -361,7 +361,7 @@ describe('people', () => {
   });
 
   // A new column about a person: check pages/public.ts first, then add it here.
-  it('keeps about a person only what the privacy page says', () => {
+  it('keeps about a person only what the privacy policy says', () => {
     const store = memoryStore();
     migrate(store);
     const columns = store

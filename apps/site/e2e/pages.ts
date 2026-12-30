@@ -44,6 +44,8 @@ export const PAGES = {
   api: '/api',
   about: '/about',
   donate: '/donate',
+  privacy: '/privacy',
+  terms: '/terms',
   notFound: '/not-a-page',
 } as const;
 

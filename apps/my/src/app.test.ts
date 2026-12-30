@@ -187,7 +187,7 @@ describe('before it opens', () => {
     setup.open = false;
   });
 
-  it('shows strangers only the front and the privacy page', async () => {
+  it('shows strangers only the front page', async () => {
     const someone = new Visitor();
     for (const path of [
       '/jobs',
@@ -202,7 +202,9 @@ describe('before it opens', () => {
     const front = await someone.ask('/');
     expect(front.headers.get('X-Robots-Tag')).toBe('noindex');
     expect(await front.text()).toContain('Not open yet');
-    expect((await someone.ask('/privacy')).status).toBe(200);
+    expect((await someone.ask('/privacy')).headers.get('Location')).toBe(
+      'https://whatssettled.com/privacy',
+    );
   });
 
   it('says whether the jobs still arrive', async () => {
