@@ -1,5 +1,6 @@
 import type { AnswerKind } from './desk/answers.ts';
 import type { Task } from './desk/desk.ts';
+import { withLine } from './drafts.ts';
 
 // What an agent is told. Shaped by a private trial: most mistakes there were a side question that
 // lowered "full" to "part", and a year forced on an answer that grew over many years.
@@ -36,7 +37,7 @@ const HOW: Record<AnswerKind, string> = {
   Never say or hint whether the question is answered, open, unknown or a mystery, which idea is accepted or leading, or that people still work on it. The page shows that next to your text, and it changes. Say what was found, by whom and in which year. Describe ideas as ideas. Leave out records, "so far", "recently" and "today".
 
   "body" has these fields. Every {"text", "cites"} lists in "cites" the ids of the sources that state its facts, or "question" for the question itself.
-  - "one_line": the question in at most 20 everyday words, ending in a question mark. Someone who reads it once should know what it is about. No term that a reader has to look up, and no hint of an answer.
+  - "one_line": if the job says that it is given, copy the line after "Question:" and go on. Otherwise the gist of the question in 15 to 25 everyday words, ending in a question mark. Many readers see only this line, so it must make sense alone: say what kind of thing it is about ("a network of waiting lines", not "a network"; "adding up the powers", not "a pattern"). Leave out conditions and exceptions, except one without which the answer would plainly be yes or no, or the question would be another one. For a least or greatest number, say "at least" or "at most". No term that a reader has to look up: say what the thing is or does. A small example often says more than a definition. No hint of an answer. Read it once more as a stranger would, and rewrite it if you stumble. Good: "Do pairs of prime numbers that are 2 apart, like 11 and 13, keep appearing forever?"
   - "what_is_asked": 80 to 150 words in two or three paragraphs. Start with something concrete that a reader can picture, then say what exactly is asked.
   - "why_it_matters": 60 to 120 words in one or two paragraphs. What an answer would explain or connect.
   - "real_world": 40 to 100 words. "kind" is "direct" if a source documents a use that depends on this answer, "indirect" if the subject is used but this answer would not change that, or "none_known". When unsure, "none_known", and say what people study it for. A "direct" or "indirect" text cites a source, not only "question".
@@ -57,7 +58,8 @@ const HOW: Record<AnswerKind, string> = {
   - "overclaim": importance or certainty beyond the sources, or an idea told as fact.
   - "status_leak": it says or hints whether the question is answered, what is accepted, that something is unknown, or anything else that a new result would make false. A finding with its year is fine.
   - "invented_application": a practical use that no source documents.
-  - "unclear_question": "one_line" needs a second reading, uses a term that an untrained reader would look up, or hints at the answer.
+  - "unclear_question": after one reading of "one_line", an untrained reader could not say what it is about, would have to look up a term, or is given the answer.
+  "one_line" gives only the gist, and the longer text gives the rest. A condition that it leaves out, a loose word or a better wording that you can think of is no problem. It is a "wrong_statement" only if a reader would come away with the wrong idea: it asks about something else, or what it leaves out makes the answer plainly yes or no. If the job says that it is given, it was checked before and is on the page already, so do not report it. If it is the only thing wrong, put a line of at most 25 words that would be right into "reason".
   - "copied": more than about 14 words in a row from a page.
   "holds": "yes" if you found no such problem, "no" if you found one, "unsure" if you could not open enough to tell.
   "issues": for "no", a list of {"type", "quote", "reason"}. "quote" is the exact words from the explanation, "reason" says what is wrong and what is right.
@@ -120,10 +122,13 @@ function describe({ job, asks, find, text, draft, refused }: Task): string {
       `Where it comes from: ${job.source.name}, ${job.source.url}`,
       `Its wording there:\n${job.wording}`,
       `Parts to describe: ${job.parts.join(', ') || 'none'}`,
+      `"one_line": ${job.question ? 'given, it is the question above' : 'not given, the page has none yet'}`,
       `"exact_statement": ${job.exact ? 'needed, because the page has only a name or code' : 'not needed, leave it out'}`,
     );
   }
-  if (draft) lines.push('', `The explanation to check:\n${JSON.stringify(draft, null, 1)}`);
+  if (draft && job.kind === 'explain') {
+    lines.push('', `The explanation to check:\n${JSON.stringify(withLine(job, draft), null, 1)}`);
+  }
   if (refused) {
     lines.push(
       '',

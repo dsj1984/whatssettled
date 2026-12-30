@@ -106,11 +106,14 @@ function explainJobs(index: SiteIndex, problems: readonly Problem[]): Job[] {
     if (!isAsked && CLOSED_SOURCES.includes(health.source ?? '')) continue;
     const wording = wordings.of(problem.id);
     if (!wording) continue;
+    const line = index.questionByProblem.get(problem.id);
     jobs.push({
       // Another wording is another job, so that no old answer counts for it.
       id: `explain-${problem.id}-${shortHash(wording.based_on.join(' ')).slice(0, 8)}`,
       kind: 'explain',
       ...describe(index, problem),
+      // Whoever explains it keeps this line, so only one that was checked and still fits.
+      question: line?.state === 'ai_checked' ? inlineToText(line.text) : null,
       ...wording,
       exact: !isAsked,
     });

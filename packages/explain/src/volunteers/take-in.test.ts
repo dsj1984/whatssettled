@@ -31,6 +31,30 @@ describe('takeIn', () => {
     expect(data.explanations).toHaveLength(1);
   });
 
+  it.each([
+    ['ai_checked', true],
+    ['withdrawn', false],
+    ['out_of_date', false],
+  ] as const)('keeps a question on the page that is %s: %s', (state, isKept) => {
+    const data = sampleData();
+    const draft = draftOf(data);
+    const text = `Is it ${'very '.repeat(26)}even?`;
+    data.questions = [
+      {
+        problem_id: 'P1',
+        language: 'en',
+        text,
+        based_on_json: ['S11.v1'],
+        state,
+        model: 'm',
+        prompt_version: 'p',
+        created_at: AT,
+      },
+    ];
+    const [row] = takeIn(data, [draft]);
+    expect(row?.body_json.one_line.text).toBe(isKept ? text : draft.body.one_line.text);
+  });
+
   it('leaves out what no longer fits', () => {
     const lines: string[] = [];
     const log = (line: string) => void lines.push(line);

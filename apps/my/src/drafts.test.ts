@@ -3,7 +3,7 @@ import { volunteerDraftSchema } from '@whatssettled/core/volunteer-drafts';
 import { describe, expect, it } from 'vitest';
 import type { Draft } from './desk/answers.ts';
 import { ANSWERS, readAnswer } from './desk/answers.ts';
-import { draftProblems, published, reviewProblem } from './drafts.ts';
+import { draftProblems, published, reviewProblem, withLine } from './drafts.ts';
 import { brief } from './prompt.ts';
 import { EXPLAIN_JOB, SAMPLE_DRAFT, SAMPLE_SOURCE } from './testing.ts';
 
@@ -58,6 +58,27 @@ describe('draftProblems', () => {
   });
 });
 
+describe('a question that the page has already', () => {
+  const question = `Is there ${'really '.repeat(25)}an odd perfect number?`;
+  const job = { ...EXPLAIN_JOB, question };
+
+  it('stays, however long it is', async () => {
+    const own = change({ one_line: { text: question, cites: ['question'] } });
+    expect(await problems(own)).not.toEqual([]);
+    expect(await problems(own, source, job)).toEqual([]);
+    expect(withLine(job, SAMPLE_DRAFT).body.one_line.text).toBe(question);
+    expect(withLine(EXPLAIN_JOB, SAMPLE_DRAFT)).toBe(SAMPLE_DRAFT);
+  });
+
+  it('is no reason to refuse the rest', () => {
+    const quote = SAMPLE_DRAFT.body.one_line.text;
+    const issues = [{ type: 'unclear_question' as const, quote, reason: 'x' }];
+    const review = { holds: 'no' as const, issues, looked_at: [], reason: 'x' };
+    expect(reviewProblem(EXPLAIN_JOB, SAMPLE_DRAFT, review)).toBeNull();
+    expect(reviewProblem(job, SAMPLE_DRAFT, review)).toContain('not yours to check');
+  });
+});
+
 it('wants a reviewer to quote the text', () => {
   const review = (quote: string) => ({
     holds: 'no' as const,
@@ -65,8 +86,12 @@ it('wants a reviewer to quote the text', () => {
     looked_at: [],
     reason: 'x',
   });
-  expect(reviewProblem(SAMPLE_DRAFT, review('The question asks for\n an odd one.'))).toBeNull();
-  expect(reviewProblem(SAMPLE_DRAFT, review('words of nobody'))).toContain('Copy the words');
+  expect(
+    reviewProblem(EXPLAIN_JOB, SAMPLE_DRAFT, review('The question asks for\n an odd one.')),
+  ).toBeNull();
+  expect(reviewProblem(EXPLAIN_JOB, SAMPLE_DRAFT, review('words of nobody'))).toContain(
+    'Copy the words',
+  );
   expect(readAnswer('check', { holds: 'yes', reason: 'x' })).toMatchObject({ ok: false });
   expect(readAnswer('check', { holds: 'no', reason: 'x' })).toMatchObject({ ok: false });
 });

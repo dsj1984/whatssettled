@@ -1,7 +1,7 @@
 import { type Answer, envelopeSchema, quoteOf, readAnswer } from './desk/answers.ts';
 import type { Refusal, RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
 import type { Outcome, QuoteState } from './desk/rules.ts';
-import { draftProblems, reviewProblem } from './drafts.ts';
+import { draftProblems, reviewProblem, withLine } from './drafts.ts';
 import { checkQuote } from './quotes.ts';
 import { readStatement } from './statements.ts';
 
@@ -81,11 +81,14 @@ export async function sendAnswers(
       const read = readAnswer(task.asks, value);
       if (!read.ok) return { job, problem: read.problem };
       if (task.job.kind === 'explain') {
-        const { answer } = read;
-        const problem =
-          'result' in answer && answer.result === 'draft'
-            ? (await draftProblems(fetch, task.job, answer)).join(' | ')
-            : task.draft && 'issues' in answer && reviewProblem(task.draft, answer);
+        let { answer } = read;
+        let problem: string | null = null;
+        if ('result' in answer && answer.result === 'draft') {
+          answer = withLine(task.job, answer);
+          problem = (await draftProblems(fetch, task.job, answer)).join(' | ');
+        } else if (task.draft && 'issues' in answer) {
+          problem = reviewProblem(task.job, task.draft, answer);
+        }
         if (problem) return { job, problem };
         // Only a draft whose quotes hold gets this far.
         return { job, model: model ?? null, answer, quote: 'none' };

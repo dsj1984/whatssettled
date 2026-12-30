@@ -68,6 +68,11 @@ const STEPS: readonly (readonly string[])[] = [
      WHERE json_array_length(kinds) = 3`,
     'CREATE INDEX answers_about ON answers (about)',
   ],
+  // Most of these failed over their one-line question, whose rule was too strict. One more try each.
+  [
+    `UPDATE jobs SET state = 'open', about = NULL, decided_at = NULL
+     WHERE kind = 'explain' AND state = 'disputed'`,
+  ],
 ];
 
 export function migrate(store: Store): void {
