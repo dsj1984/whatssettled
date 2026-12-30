@@ -11,21 +11,20 @@ const agent = (name: string, minutes: number | null): Agent => ({
   created_at: 0,
   last_used: minutes === null ? null : NOW - minutes * MINUTE,
 });
-const shown = (agents: Agent[], paused = false) =>
-  String(status({ paused }, agents, NOW)).replace(/<[^>]*>/g, '');
+const shown = (agents: Agent[], paused = false) => String(status({ paused }, agents, NOW));
 
 describe('who is at work', () => {
   it('tells those at work from those that have stopped', () => {
     const text = shown([agent('Google', 27), agent('Claude', 11), agent('Codex', 1)]);
-    expect(text).toContain('Codex is at work.');
-    expect(text).toContain('Claude has stopped. It last worked 11 min ago.');
-    expect(text).toContain('Google has stopped. It last worked 27 min ago.');
+    expect(text).toContain('<b>Codex</b> is at work.');
+    expect(text).toContain('<b>Claude</b> has stopped. It last worked 11 min ago.');
+    expect(text).toContain('<b>Google</b> has stopped. It last worked 27 min ago.');
     expect(text).toContain('Stop all agents');
   });
 
   it('names an app once, by its latest use, and leaves out what was never used', () => {
     const text = shown([agent('Google', null), agent('Google', 50), agent('Google', 2)]);
-    expect(text).toContain('Google is at work.');
+    expect(text).toContain('<b>Google</b> is at work.');
     expect(text).not.toContain('has stopped');
   });
 
