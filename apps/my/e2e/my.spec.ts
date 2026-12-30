@@ -5,6 +5,8 @@ import { expect, type Page, test } from '@playwright/test';
 async function sound(page: Page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations).toEqual([]);
+  const ids = await page.locator('[id]').evaluateAll((all) => all.map(({ id }) => id));
+  expect(ids).toEqual([...new Set(ids)]);
   const width = await page.evaluate<[number, number]>('[document.body.scrollWidth, innerWidth]');
   expect(width[0]).toBeLessThanOrEqual(width[1]);
   if (process.env.SHOTS) {
@@ -36,7 +38,7 @@ test('a page has the frame of the main site', async ({ page }) => {
   );
 });
 
-test('from signing in to a history, and out again', async ({ page, request, baseURL }, {
+test('from signing in to a history, and out again', async ({ page, context, request, baseURL }, {
   project,
 }) => {
   const errors: string[] = [];
@@ -47,6 +49,17 @@ test('from signing in to a history, and out again', async ({ page, request, base
   await page.goto('/');
   await page.getByRole('link', { name: 'Continue with GitHub' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Put your AI to work');
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const copies = page.locator('[data-copy]');
+  expect(await copies.count()).toBeGreaterThan(4);
+  for (const copy of await copies.all()) {
+    // Each is in a closed part of the page or not, and works the same.
+    await copy.dispatchEvent('click');
+    await expect(copy).toHaveText('Copied');
+    const id = await copy.getAttribute('data-copy');
+    const copiedText = await page.evaluate<string>('navigator.clipboard.readText()');
+    expect(copiedText).toBe(await page.locator(`#${id}`).inputValue());
+  }
   await sound(page);
 
   await page.getByRole('link', { name: 'See all jobs' }).click();

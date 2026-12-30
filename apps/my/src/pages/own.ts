@@ -61,7 +61,7 @@ function keepGoing(origin: string): Html {
 <details name="app"><summary>Any other app</summary><p>Add this address where the app lists connectors or MCP servers.</p>${copied('address', 'The address', address)}</details>
 </section>
 <section class="card" id="start"><h2>2. Tell it to start</h2>
-${copied('start', 'What to tell your AI', START, 5)}
+${copied('start-text', 'What to tell your AI', START, 5)}
 <p class="dim">It fetches jobs and sends each answer by itself. If your app has no /goal, leave that word out. If it ends early there, make it a scheduled task.</p></section>
 <section class="card" id="stop"><h2>3. Stop it any time</h2>
 <p>Stop it in its app, or with the button that shows here while it works. The answer it is writing then still counts.</p></section>
