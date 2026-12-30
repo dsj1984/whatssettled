@@ -61,6 +61,20 @@ test('from signing in to a history, and out again', async ({ page, context, requ
     expect(copiedText).toBe(await page.locator(`#${id}`).inputValue());
   }
   await sound(page);
+  // The text to paste follows the two choices.
+  const start = page.getByLabel('What to tell your AI').filter({ visible: true });
+  await expect(start).toHaveValue(/^\/goal .*do that one job/);
+  await page.getByRole('radio', { name: 'In parallel' }).first().check();
+  await expect(start).toHaveValue(/^\/goal .*its own subagent/);
+  await page.getByRole('radio', { name: 'Gemini' }).check();
+  await expect(start).toHaveValue(/^\/goal .*do that one job/);
+  await expect(page.getByText('type @ and choose the app')).toBeVisible();
+  await expect(
+    page.getByRole('radio', { name: 'In parallel' }).filter({ visible: true }),
+  ).toHaveCount(0);
+  await page.getByRole('radio', { name: 'Another' }).check();
+  await expect(start).toHaveValue(/^Keep doing jobs/);
+  await sound(page);
 
   await page.getByRole('link', { name: 'See all jobs' }).click();
   await expect(page.getByText('3 jobs')).toBeVisible();

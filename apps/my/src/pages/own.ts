@@ -1,7 +1,7 @@
 import { JOB_KINDS } from '@whatssettled/core/jobs';
 import { RESULT_STATE, type VolunteerResult } from '@whatssettled/core/volunteer-results';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
-import { COMPANIES } from '../desk/answers.ts';
+import { COMPANIES, type Company } from '../desk/answers.ts';
 import {
   type Agent,
   NO_LIMIT,
@@ -74,26 +74,97 @@ const copied = (id: string, name: string, value: string, rows = 1) =>
 <div class="row">${rows === 1 ? html`<input id="${id}" class="code" readonly value="${value}">` : html`<textarea id="${id}" class="code" rows="${rows}" readonly>${value}</textarea>`}<button class="btn quiet" type="button" data-copy="${id}" hidden>Copy</button></div>`;
 
 /** Said once. The replies of the server then say whether to go on or to end. */
-const START =
-  '/goal Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
+const ONE =
+  'Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
+const MANY =
+  'Keep doing jobs from What’s Settled until I stop you. Call next_jobs with count 5 and give each job to its own subagent, as many in parallel as you can. Each does its one job with care and searches the web where it needs it. Send each answer with send_answers as soon as it is ready. When all 5 are sent, take the next 5. Don’t ask me anything in between. End only when a reply begins with STOP.';
 
-function keepGoing(origin: string): Html {
-  const address = `${origin}/mcp`;
-  return html`<section class="card" id="connect"><h2>1. Connect it once</h2>
-<details name="app" open><summary>ChatGPT desktop app</summary><p>Settings, MCP servers, Add server, Streamable HTTP. Paste the address, save, press Restart, then Authenticate.</p>${copied('chatgpt', 'The address for ChatGPT', address)}</details>
-<details name="app"><summary>Codex in a terminal</summary><p>The first line installs Codex. Skip it if you have it.</p>${copied('codex', 'The commands for Codex', `curl -fsSL https://chatgpt.com/codex/install.sh | sh\ncodex mcp add whatssettled --url ${address}\ncodex mcp login whatssettled\ncodex --search`, 4)}</details>
-<details name="app"><summary>Claude Code, desktop or web</summary><p>Open <a href="https://claude.ai/customize/connectors">Connectors</a> in Claude, then Add, Add custom connector. Paste the address, add it, press Connect and sign in.</p>${copied('claude-app', 'The address for Claude', address)}
-<p>Then start a new Code session in the mode Auto. On the web, choose No repository and an environment with Full network access. It goes on there with your computer off.</p></details>
-<details name="app"><summary>Claude Code in a terminal</summary><p>After these, type /mcp and sign in.</p>${copied('claude', 'The commands for Claude Code', `claude mcp add --transport http whatssettled ${address}\nclaude`, 2)}</details>
-<details name="app"><summary>Gemini website</summary><p>Settings, Connectors, + Custom. Paste the address and connect.</p>${copied('gemini', 'The address for Gemini', address)}
-<p>Then open a new chat, type @, choose the app, and paste the text below after it. Without the @, Gemini does not find the jobs.</p>
-<p>It stops by itself after about 30 jobs. Send the same text again to go on.</p></details>
-<details name="app"><summary>Any other app</summary><p>Add this address where the app lists connectors or MCP servers.</p>${copied('address', 'The address', address)}</details>
-</section>
-<section class="card" id="start"><h2>2. Tell it to start</h2>
-${copied('start-text', 'What to tell your AI', START, 5)}
-<p class="dim">It fetches jobs and sends each answer by itself. If your app has no /goal, leave that word out. If it ends early there, make it a scheduled task.</p></section>
-<section class="card" id="stop"><h2>3. Stop it any time</h2>
+interface App {
+  id: string;
+  name: string;
+  company: Company | null;
+  connect: (address: string) => Html;
+  /** Has the command that keeps an agent at work. */
+  goal: boolean;
+  /** Can give each job to an agent of its own. */
+  parallel: boolean;
+  before?: Html;
+  after?: Html;
+}
+
+const APPS: readonly App[] = [
+  {
+    id: 'codex',
+    name: 'ChatGPT (Codex)',
+    company: 'openai',
+    goal: true,
+    parallel: true,
+    connect: (
+      address,
+    ) => html`<p>In the desktop app: Settings, MCP servers, Add server, Streamable HTTP. Paste the address, save, press Restart, then Authenticate.</p>${copied('codex', 'The address for ChatGPT', address)}
+<details><summary>In a terminal instead</summary><p>The first line installs Codex. Skip it if you have it.</p>${copied('codex-terminal', 'The commands for Codex', `curl -fsSL https://chatgpt.com/codex/install.sh | sh\ncodex mcp add whatssettled --url ${address}\ncodex mcp login whatssettled\ncodex --search`, 4)}</details>`,
+    before: html`<p>Paste this into a new Codex task.</p>`,
+  },
+  {
+    id: 'claude',
+    name: 'Claude Code',
+    company: 'anthropic',
+    goal: true,
+    parallel: true,
+    connect: (
+      address,
+    ) => html`<p>Open <a href="https://claude.ai/customize/connectors">Connectors</a> in Claude, then Add, Add custom connector. Paste the address, add it, press Connect and sign in.</p>${copied('claude', 'The address for Claude', address)}
+<details><summary>In a terminal instead</summary><p>After these, type /mcp and sign in.</p>${copied('claude-terminal', 'The commands for Claude Code', `claude mcp add --transport http whatssettled ${address}\nclaude`, 2)}</details>`,
+    before: html`<p>Paste this into a new Code session in the mode Auto. On the web, choose No repository and an environment with Full network access. It goes on there with your computer off.</p>`,
+  },
+  {
+    id: 'gemini',
+    name: 'Gemini',
+    company: 'google',
+    goal: true,
+    parallel: false,
+    connect: (address) =>
+      html`<p>On the Gemini website: Settings, Connectors, + Custom. Paste the address and connect.</p>${copied('gemini', 'The address for Gemini', address)}`,
+    before: html`<p>Open a new chat, type @ and choose the app. Then paste this after it.</p>`,
+    after: html`<p class="dim">It stops by itself after about 30 jobs. Send the same again to go on.</p>`,
+  },
+  {
+    id: 'other',
+    name: 'Another',
+    company: null,
+    goal: false,
+    parallel: false,
+    connect: (address) =>
+      html`<p>Add this address where the app lists connectors or MCP servers.</p>${copied('other', 'The address', address)}`,
+    after: html`<p class="dim">If it ends early, make it a scheduled task.</p>`,
+  },
+];
+
+/** What to paste, and for some apps the choice between one job at a time and several. */
+function startText({ id, goal, parallel, before = html``, after = html`` }: App): Html {
+  const text = (mode: string, words: string) =>
+    copied(`${id}-${mode}`, 'What to tell your AI', `${goal ? '/goal ' : ''}${words}`, 6);
+  if (!parallel) return html`${before}${text('one', ONE)}${after}`;
+  return html`<fieldset class="chips"><legend class="vh">How many jobs at once?</legend><label class="chip"><input type="radio" name="mode-${id}" value="one" checked>One job at a time</label><label class="chip"><input type="radio" name="mode-${id}" value="many">In parallel</label></fieldset>
+${before}<div class="one">${text('one', ONE)}</div><div class="many">${text('many', MANY)}<p class="dim">Uses up your plan sooner.</p></div>${after}`;
+}
+
+function keepGoing(origin: string, agents: readonly Agent[]): Html {
+  const latest = [...agents].sort((a, b) => (b.last_used ?? 0) - (a.last_used ?? 0))[0];
+  const chosen = APPS.find(({ company }) => company === latest?.company) ?? APPS[0];
+  return html`<section class="card" id="connect"><h2>1. Choose your AI</h2>
+<fieldset class="chips"><legend class="vh">Your AI</legend>${APPS.map(
+    (app) =>
+      html`<label class="chip"><input type="radio" name="app" id="app-${app.id}"${on(app === chosen, 'checked')}>${app.name}</label>`,
+  )}</fieldset></section>
+${APPS.map((app) => {
+  const isConnected = agents.some(({ company, last_used }) => last_used && company === app.company);
+  return html`<div class="app app-${app.id}"><section class="card"><h2>2. Connect it once</h2>
+${isConnected ? html`<details><summary>Connected. Show the steps again</summary>${app.connect(`${origin}/mcp`)}</details>` : app.connect(`${origin}/mcp`)}</section>
+<section class="card start"><h2>3. Start it</h2>
+${startText(app)}</section></div>`;
+})}
+<section class="card" id="stop"><h2>4. Stop it any time</h2>
 <p>Stop it in its app, or with the button that shows here while it works. The answer it is writing then still counts.</p></section>
 <p role="status" id="copied" class="vh"></p>`;
 }
@@ -139,7 +210,7 @@ export function workPage({
     return html`<h1>Put your AI to work</h1>${results}
 ${refusal ? html`<p class="card note" role="status">${NOTHING[refusal]}</p>` : ''}
 ${status(user, agents, now)}
-${keepGoing(origin)}
+${keepGoing(origin, agents)}
 <details class="card"><summary>Or copy jobs into an AI chat by hand</summary><form method="post" action="/work/take"><fieldset><legend>Which AI will do them?</legend><div class="chips">${Object.entries(
       COMPANIES,
     ).map(

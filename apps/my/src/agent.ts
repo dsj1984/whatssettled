@@ -51,7 +51,7 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
   next_jobs: {
     title: 'Get the next jobs',
     description:
-      'Hands out short research jobs, with all you need to know to do them. Take one at a time and send its answer before you take the next. Returns the same jobs until they are answered or two hours have passed.',
+      'Hands out short research jobs, with all you need to know to do them. Take one at a time and send its answer before you take the next. Or, to work in parallel, take up to 5 with count and give each to an agent of its own. Returns the same jobs until all are answered or two hours have passed.',
     properties: { count: { type: 'integer', minimum: 1, maximum: 5, default: 1 } },
     required: [],
     readOnly: false,
@@ -68,7 +68,7 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
         agent,
       });
       if (tasks.length === 0) return WHY[refusal ?? 'none'];
-      return `${RULES}\n\n${brief(tasks)}\n\n==========\n\nSend all answers together with send_answers.`;
+      return `${RULES}\n\n${brief(tasks)}\n\n==========\n\n${tasks.length > 1 ? 'Send each answer with send_answers as soon as it is ready.' : 'Send the answer with send_answers.'}`;
     },
   },
   send_answers: {
@@ -99,7 +99,10 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
           return `${job}: kept. ${OUTCOME[one.outcome]}.${note}`;
         })
         .join('\n');
-      return sent.some(({ ok }) => ok) ? `${lines}\n\n${GO_ON}` : lines;
+      if (!sent.some(({ ok }) => ok)) return lines;
+      const { desk, now } = c.env.setup;
+      const left = (await desk.held(user, agent, now())).map(({ job }) => job.id);
+      return `${lines}\n\nIf another agent gave you this job, end here and report to it. ${left.length > 0 ? `Not answered yet: ${left.join(', ')}. New jobs come when these are sent.` : GO_ON}`;
     },
   },
 };
