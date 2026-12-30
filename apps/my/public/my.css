@@ -276,9 +276,22 @@ input.code {
 textarea.code {
   margin-bottom: 0;
 }
-#connect .row,
-#start .row {
+.app .row {
   margin-bottom: 0.875rem;
+}
+#connect .chips {
+  margin-bottom: 0;
+}
+/* The choices show their part without a script. An old browser shows every part. */
+@supports selector(:has(a)) {
+  main:not(:has(#app-codex:checked)) .app-codex,
+  main:not(:has(#app-claude:checked)) .app-claude,
+  main:not(:has(#app-gemini:checked)) .app-gemini,
+  main:not(:has(#app-other:checked)) .app-other,
+  .start:has([value="many"]:checked) .one,
+  .start:has([value="one"]:checked) .many {
+    display: none;
+  }
 }
 textarea {
   display: block;
