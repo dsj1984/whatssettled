@@ -26,7 +26,7 @@ async function connected(c: Context<AgentEnv>): Promise<Caller & { company: Agen
   const agent = await setup.desk.useAgent(caller.user, caller.agent, setup.now());
   if (!agent) {
     throw new ToolError(
-      `This connection was removed. Its owner can connect again at ${setup.origin}/you`,
+      `This connection was removed. Its owner can connect again at ${setup.origin}/work`,
     );
   }
   return { ...caller, company: agent.company };
@@ -37,7 +37,7 @@ const WHY: Record<Refusal | 'none', string> = {
   paused:
     'STOP. The owner of this connection pressed "Stop all agents". End here, also if you were told to keep going, and say how many jobs you did.',
   limit:
-    'STOP. The weekly limit that the owner set is reached. End here and say so. It can be changed at https://my.whatssettled.com/you',
+    'STOP. The weekly limit that the owner set is reached. End here and say so. It can be changed at https://my.whatssettled.com/settings',
   today:
     'STOP for today. These are all the jobs that one person gets in 24 hours. New people get fewer, until their answers proved right. End here and say so. A run tomorrow goes on.',
   careless:

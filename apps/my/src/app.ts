@@ -20,7 +20,7 @@ import { randomToken, sha256 } from './auth/secrets.ts';
 import { companySchema } from './desk/answers.ts';
 import { type JobState, type Provider, type User, WEEKLY_LIMITS } from './desk/desk.ts';
 import { connectPage, signInFirst } from './pages/connect.ts';
-import { settingsPage, workPage, yourPage } from './pages/own.ts';
+import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message, privacy } from './pages/public.ts';
 import { type Html, shell } from './pages/shell.ts';
 import { SITE } from './words.ts';
@@ -52,6 +52,12 @@ type AppEnv = {
   Bindings: object;
   Variables: { setup: Setup; user: User | null; formTarget?: string };
 };
+
+/** What Settings says after a change, by the word in its address. */
+const NOTICES = new Map([
+  ['saved', 'Saved.'],
+  ['taken', 'That account already belongs to another person here.'],
+]);
 
 const SESSION = '__Host-session';
 const SIGN_IN = '__Host-signin';
@@ -311,14 +317,22 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   // Work by copy and paste
 
   app.use('/work/*', signedIn);
-  app.get('/work', signedIn, async (c) => {
-    const { desk, now } = c.get('setup');
-    const [tasks, work] = await Promise.all([
-      desk.held(me(c).id, null, now()),
-      desk.history(me(c).id, 1),
+  const showWork = async (
+    c: C,
+    more: Pick<Parameters<typeof workPage>[0], 'refusal' | 'sent' | 'reply'> = {},
+  ) => {
+    const { desk, now, auth } = c.get('setup');
+    const user = me(c);
+    const [tasks, work, agents] = await Promise.all([
+      desk.held(user.id, null, now()),
+      desk.history(user.id, 1),
+      desk.agents(user.id),
     ]);
-    return show(c, 'Work', workPage({ tasks, company: work[0]?.company ?? null }));
-  });
+    const company = work[0]?.company ?? null;
+    const { origin } = auth;
+    return show(c, 'Work', workPage({ ...more, tasks, company, user, agents, origin, now: now() }));
+  };
+  app.get('/work', signedIn, (c) => showWork(c));
   app.post('/work/take', async (c) => {
     const form = await c.req.formData();
     const company = companySchema.safeParse(form.get('company'));
@@ -331,15 +345,18 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       agent: null,
     });
     if (tasks.length > 0) return c.redirect('/work', 303);
-    return show(c, 'Work', workPage({ tasks, company: company.data, refusal: refusal ?? 'none' }));
+    return showWork(c, { refusal: refusal ?? 'none' });
   });
   app.post('/work/send', async (c) => {
     const reply = String((await c.req.formData()).get('reply') ?? '').slice(0, 60_000);
     const values = parseReply(reply);
-    const setup = c.get('setup');
-    const sent = values ? await sendAnswers(setup, me(c).id, null, values) : 'unreadable';
-    const tasks = await setup.desk.held(me(c).id, null, setup.now());
-    return show(c, 'Work', workPage({ tasks, company: null, sent, reply }));
+    const sent = values ? await sendAnswers(c.get('setup'), me(c).id, null, values) : 'unreadable';
+    return showWork(c, { sent, reply });
+  });
+  app.post('/work/pause', async (c) => {
+    const isPaused = (await c.req.formData()).get('paused') === 'yes';
+    await c.get('setup').desk.setPaused(me(c).id, isPaused);
+    return c.redirect('/work', 303);
   });
   app.post('/work/return', async (c) => {
     const { desk, now } = c.get('setup');
@@ -428,41 +445,47 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     } while (cursor);
   };
 
-  // The dashboard and its history
+  // What came of it
 
-  app.use('/you/*', signedIn);
-  app.get('/you', signedIn, async (c) => {
+  app.get('/you', (c) => c.redirect('/contributions', 301));
+  app.get('/contributions', signedIn, async (c) => {
     const { desk, now } = c.get('setup');
     const page = pageOf(c.req.query('page'));
-    const user = me(c);
-    const [tally, work, agents, fields, accounts, isTrusted] = await Promise.all([
-      desk.tally(user.id),
-      desk.history(user.id, page),
-      desk.agents(user.id),
-      desk.fields(),
-      desk.accounts(user.id),
-      desk.isTrusted(user.id),
+    const { id } = me(c);
+    const [tally, work, accounts, isTrusted] = await Promise.all([
+      desk.tally(id),
+      desk.history(id, page),
+      desk.accounts(id),
+      desk.isTrusted(id),
     ]);
-    const saved = c.req.query('saved') !== undefined;
+    const results = page === 1 ? resultsBy(accounts) : [];
     return show(
       c,
-      'Your page',
-      yourPage({
-        user,
-        tally,
-        isTrusted,
-        work,
-        results: page === 1 ? resultsBy(accounts) : [],
-        page,
+      'Contributions',
+      contributionsPage({ tally, isTrusted, work, results, page, now: now() }),
+    );
+  });
+
+  // The account
+
+  app.use('/settings/*', signedIn);
+  app.get('/settings', signedIn, async (c) => {
+    const { desk, now } = c.get('setup');
+    const [agents, fields] = await Promise.all([desk.agents(me(c).id), desk.fields()]);
+    return show(
+      c,
+      'Settings',
+      settingsPage({
+        user: me(c),
         agents,
-        origin: c.get('setup').auth.origin,
         fields,
+        available: providers(c.get('setup')) satisfies Provider[],
+        notice: NOTICES.get(c.req.query('notice') ?? '') ?? null,
         now: now(),
-        saved,
       }),
     );
   });
-  app.post('/you/settings', async (c) => {
+  app.post('/settings/work', async (c) => {
     const form = await c.req.formData();
     const { desk } = c.get('setup');
     const known = await desk.fields();
@@ -475,39 +498,15 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const limit = Number(form.get('weekly_limit'));
     const weekly_limit = WEEKLY_LIMITS.find((each) => each === limit) ?? me(c).weekly_limit;
     await desk.saveSettings(me(c).id, { kinds, fields, weekly_limit });
-    return c.redirect('/you?saved', 303);
+    return c.redirect('/settings?notice=saved', 303);
   });
-  app.post('/you/pause', async (c) => {
-    const isPaused = (await c.req.formData()).get('paused') === 'yes';
-    await c.get('setup').desk.setPaused(me(c).id, isPaused);
-    return c.redirect('/you', 303);
-  });
-
-  app.post('/you/agents/remove', async (c) => {
+  app.post('/settings/agents/remove', async (c) => {
     const agent = String((await c.req.formData()).get('agent'));
     const setup = c.get('setup');
     await setup.desk.removeAgent(me(c).id, agent);
     await revoke(setup, me(c).id, agent);
-    return c.redirect('/you', 303);
+    return c.redirect('/settings', 303);
   });
-
-  // The account
-
-  app.use('/settings/*', signedIn);
-  app.get('/settings', signedIn, (c) =>
-    show(
-      c,
-      'Settings',
-      settingsPage({
-        user: me(c),
-        available: providers(c.get('setup')) satisfies Provider[],
-        notice:
-          c.req.query('notice') === 'taken'
-            ? 'That account already belongs to another person here.'
-            : null,
-      }),
-    ),
-  );
   app.get('/settings/data.json', async (c) => {
     c.header('Content-Disposition', 'attachment; filename="whatssettled-my-data.json"');
     const { desk } = c.get('setup');
