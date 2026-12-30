@@ -58,6 +58,9 @@ importers:
       '@whatssettled/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@whatssettled/explain':
+        specifier: workspace:*
+        version: link:../../packages/explain
       '@whatssettled/mcp':
         specifier: workspace:*
         version: link:../../packages/mcp
@@ -101,6 +104,9 @@ importers:
       '@whatssettled/db':
         specifier: workspace:*
         version: link:../../packages/db
+      '@whatssettled/explain':
+        specifier: workspace:*
+        version: link:../../packages/explain
       '@whatssettled/mcp':
         specifier: workspace:*
         version: link:../../packages/mcp

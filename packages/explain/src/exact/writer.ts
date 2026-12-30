@@ -1,6 +1,6 @@
 import { type Dataset, type Explanation, medicalProblems, parseId } from '@whatssettled/core';
 import { Batches, MISSING } from '../batches.ts';
-import { copiedFrom } from '../brief.ts';
+import { copiedFrom } from '../copied.ts';
 import type { ExtraReading } from '../extra-reading.ts';
 import type { Notice } from '../limits.ts';
 import { lintExact } from '../lint.ts';

@@ -13,7 +13,7 @@ interface SqlState {
 export class DeskObject extends DurableObject {
   readonly #desk: Desk;
 
-  constructor(state: SqlState, env: { TOP_PACE: string }) {
+  constructor(state: SqlState, env: { TOP_PACE: string; CHECKS_OWN: string }) {
     super(state, env);
     const { sql, transactionSync } = state.storage;
     this.#desk = new Desk(
@@ -21,7 +21,7 @@ export class DeskObject extends DurableObject {
         all: (query, ...values) => sql.exec(query, ...values).toArray(),
         transaction: (run) => transactionSync.call(state.storage, run) as ReturnType<typeof run>,
       },
-      { top: env.TOP_PACE.split(' ') },
+      { top: env.TOP_PACE.split(' '), checksOwn: env.CHECKS_OWN.split(' ') },
     );
   }
 

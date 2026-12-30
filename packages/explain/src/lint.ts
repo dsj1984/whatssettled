@@ -1,4 +1,4 @@
-import { explanationBody } from '@whatssettled/core';
+import { explanationBody } from '@whatssettled/core/records';
 import katex from 'katex';
 import type { PackEntry } from './pack.ts';
 import { readingGrade, sentencesOf, wordsOf } from './reading-level.ts';

@@ -1,6 +1,7 @@
 import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
 import type { TestGrade, Volunteer, VolunteerWork, WorkCount } from '@whatssettled/core/volunteers';
-import type { Answer, AnswerKind, Company, NewsAnswer } from './answers.ts';
+import type { PassedDraft } from '../drafts.ts';
+import type { Answer, AnswerKind, Company, Draft, DraftReview, NewsAnswer } from './answers.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
 import {
   ENOUGH_TESTS,
@@ -39,6 +40,9 @@ export const PACE = {
 /** The share of all tests of a person that must be right for more than the first step. */
 const NEARLY_ALL = 0.9;
 export const PAGE_SIZE = 50;
+export const EXPORT_SIZE = 500;
+/** Drafts in one answer of `passedDrafts`. */
+export const DRAFTS_SIZE = 100;
 /** Jobs a week that connected agents may take. The last is more than PACE allows, so no limit. */
 export const WEEKLY_LIMITS = [20, 50, 200, 100_000];
 export const NO_LIMIT = 100_000;
@@ -70,6 +74,10 @@ export interface Task {
   company: Company;
   /** The find to look at. Its quote only if a program saw it on that page. */
   find: { url: string; date: string; quote: string | null } | null;
+  /** The explanation to check. */
+  draft: Draft | null;
+  /** One that was refused, and why, for whoever writes the next. */
+  refused: { draft: Draft; issues: DraftReview['issues'] } | null;
   /** The texts of a proof, kept only while somebody holds the job. */
   text: string | null;
   expires_at: number;
@@ -132,12 +140,20 @@ export class Desk {
   readonly #random: () => number;
   /** Accounts that get the most jobs as soon as they are trusted, such as `github:1`. */
   readonly #top: readonly string[];
+  /** Accounts whose AI of one company may check an explanation by their AI of another. */
+  readonly #checksOwn: readonly string[];
 
   constructor(
     store: Store,
-    { needed = NEEDED, random = Math.random, top = [] as readonly string[] } = {},
+    {
+      needed = NEEDED,
+      random = Math.random,
+      top = [] as readonly string[],
+      checksOwn = [] as readonly string[],
+    } = {},
   ) {
     this.#top = top;
+    this.#checksOwn = checksOwn;
     this.#store = store;
     this.#needed = needed;
     this.#random = random;
@@ -294,7 +310,11 @@ export class Desk {
       .map(({ provider, account }) => `${provider}:${account}`);
   }
 
-  /** Everything we hold about one person. */
+  #mayCheckOwn(user: string): boolean {
+    return this.accounts(user).some((account) => this.#checksOwn.includes(account));
+  }
+
+  /** Everything we hold about one person, but for the answers. */
   exportUser(id: string) {
     return {
       joined_at: this.#first('SELECT created_at FROM users WHERE id = ?', id)?.created_at ?? null,
@@ -305,14 +325,23 @@ export class Desk {
       ),
       agents: this.agents(id),
       accounts: this.#store.all('SELECT provider, account FROM identities WHERE user_id = ?', id),
-      answers: this.#store
-        .all('SELECT * FROM answers WHERE user_id = ? ORDER BY sent_at', id)
-        .map(({ user_id: _, answer, test, ...row }) => ({
-          ...row,
-          answer: one<Answer>(answer),
-          ...(test && row.outcome !== 'waiting' && { known_answer: test }),
-        })),
     };
+  }
+
+  /** The answers of one person, a page at a time, because explanations are long. */
+  exportAnswers(id: string, page: number) {
+    return this.#store
+      .all(
+        'SELECT * FROM answers WHERE user_id = ? ORDER BY sent_at, rowid LIMIT ? OFFSET ?',
+        id,
+        EXPORT_SIZE,
+        (page - 1) * EXPORT_SIZE,
+      )
+      .map(({ user_id: _, answer, test, ...row }) => ({
+        ...row,
+        answer: one<Answer>(answer),
+        ...(test && row.outcome !== 'waiting' && { known_answer: test }),
+      }));
   }
 
   /** The answers stay, because others were checked against them, under a name that leads nowhere. */
@@ -531,16 +560,26 @@ export class Desk {
       if (week + out >= user.weekly_limit) return { ok: false, why: 'limit' };
     }
 
-    const allowed = kinds.filter((kind) => user.kinds.includes(kind));
+    // No test tells whether an explanation is good, so only who did well elsewhere writes one.
+    const allowed = kinds.filter(
+      (kind) => user.kinds.includes(kind) && (kind !== 'explain' || isTrusted),
+    );
     const rows = this.#store.all(
       `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
          AND (?2 = '[]' OR EXISTS (
            SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
-         AND NOT EXISTS (SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3)
+         AND NOT EXISTS (
+           SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
+             jobs.kind != 'explain'
+             -- Nobody checks their own draft, or says twice that they cannot tell. Whoever wrote
+             -- one that was refused may write it again.
+             OR (id = jobs.about AND NOT (?6 AND company != ?4))
+             OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
+         -- An explanation is long work, so two people never write the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
-           < CASE WHEN answers = 0 THEN 2 ELSE 1 END
+           < CASE WHEN answers = 0 AND kind != 'explain' THEN 2 ELSE 1 END
          -- A proof needs a second company, so one more answer from the only company is no help.
          AND (kind != 'claim' OR answers = 0 OR EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
@@ -550,6 +589,7 @@ export class Desk {
       id,
       company,
       Math.min(count, left - allOut),
+      this.#mayCheckOwn(id) ? 1 : 0,
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
@@ -583,20 +623,37 @@ export class Desk {
       )
       .map((row) => {
         const job = one<Job>(row.payload);
-        const find = row.find ? one<NewsAnswer>(row.find) : null;
+        const isExplain = job.kind === 'explain';
+        const find = row.find && !isExplain ? one<NewsAnswer>(row.find) : null;
         return {
           job,
-          asks: row.about ? 'review' : job.kind,
+          asks: row.about ? (isExplain ? 'check' : 'review') : job.kind,
           company: row.company as Company,
           find: find && {
             url: find.source_url as string,
             date: find.date as string,
             quote: row.find_quote === 'found' ? (find.quote ?? null) : null,
           },
+          draft: row.find && isExplain ? one<Draft>(row.find) : null,
+          refused: isExplain && !row.about ? this.#refusedDraft(job.id) : null,
           text: row.text as string | null,
           expires_at: Number(row.expires_at),
         };
       });
+  }
+
+  /** The last explanation of a job that a check refused, with what it found. */
+  #refusedDraft(job: string): Task['refused'] {
+    const row = this.#first(
+      `SELECT id, answer FROM answers WHERE job_id = ? AND about IS NULL
+         AND outcome = 'not_confirmed' ORDER BY sent_at DESC, rowid DESC LIMIT 1`,
+      job,
+    );
+    if (!row) return null;
+    const issues = this.#store
+      .all("SELECT answer FROM answers WHERE about = ? AND outcome = 'confirmed'", row.id as string)
+      .flatMap(({ answer }) => one<DraftReview>(answer).issues);
+    return { draft: one<Draft>(row.answer), issues };
   }
 
   keepText(user: string, job: string, text: string): void {
@@ -687,6 +744,7 @@ export class Desk {
           user: row.user_id as string,
           trusted: this.isTrusted(row.user_id as string),
           company: row.company as string,
+          checks_own: kind === 'explain' && this.#mayCheckOwn(row.user_id as string),
           about: row.about as string | null,
           quote: row.quote as QuoteState,
           answer: one(row.answer),
@@ -735,8 +793,31 @@ export class Desk {
   /** For the results file: only facts, never an agent's own words. */
   results(): JobView[] {
     return this.#store
-      .all('SELECT * FROM jobs WHERE result IS NOT NULL ORDER BY decided_at DESC, id LIMIT 20000')
+      .all(
+        `SELECT * FROM jobs WHERE result IS NOT NULL AND kind != 'explain'
+         ORDER BY decided_at DESC, id LIMIT 20000`,
+      )
       .map(viewOf);
+  }
+
+  /** Explanations that passed their check since a moment, the first decided first. */
+  passedDrafts(since: number, page: number): PassedDraft[] {
+    return this.#store
+      .all(
+        `SELECT jobs.payload, jobs.decided_at, answers.answer, answers.company
+         FROM jobs JOIN answers ON answers.id = json_extract(jobs.result, '$.draft')
+         WHERE jobs.kind = 'explain' AND jobs.state = 'confirmed' AND jobs.decided_at >= ?
+         ORDER BY jobs.decided_at, jobs.id LIMIT ? OFFSET ?`,
+        since,
+        DRAFTS_SIZE,
+        (page - 1) * DRAFTS_SIZE,
+      )
+      .map((row) => ({
+        job: one<PassedDraft['job']>(row.payload),
+        draft: one<Draft>(row.answer),
+        company: row.company as string,
+        decided_at: Number(row.decided_at),
+      }));
   }
 
   tally(user: string): Record<Outcome, number> {

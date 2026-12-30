@@ -4,11 +4,11 @@ import { ID_PATTERNS } from './ids.ts';
 // The small jobs that volunteers' agents can do. The site's build picks them from the record
 // and publishes them at /data/jobs.json. apps/my reads that file and hands them out.
 
-export const JOB_KINDS = ['claim', 'year', 'news'] as const;
+export const JOB_KINDS = ['claim', 'year', 'news', 'explain'] as const;
 export type JobKind = (typeof JOB_KINDS)[number];
 
 const shared = {
-  id: z.string().regex(/^(?:claim|year|news)-[A-Za-z0-9.-]{1,120}$/),
+  id: z.string().regex(/^(?:claim|year|news|explain)-[A-Za-z0-9.-]{1,120}$/),
   problem: z.string().regex(ID_PATTERNS.problem),
   title: z.string().min(1),
   /** The question in one plain line, where we have one. */
@@ -30,6 +30,20 @@ export const jobSchema = z.discriminatedUnion('kind', [
     kind: z.literal('news'),
     /** The first day that counts. */
     since: z.iso.date(),
+  }),
+  z.strictObject({
+    ...shared,
+    kind: z.literal('explain'),
+    /** The wordings that the text will explain. When one changes, it is another job. */
+    based_on: z.array(z.string().regex(ID_PATTERNS.statementVersion)).min(1),
+    /** Where the question comes from. */
+    source: z.strictObject({ name: z.string().min(1), url: z.url({ protocol: /^https?$/ }) }),
+    /** The question as its source words it, or its name where we may not copy the wording. */
+    wording: z.string().min(1),
+    /** Parts that need a sentence of their own, by statement ID. */
+    parts: z.array(z.string().regex(ID_PATTERNS.statement)),
+    /** Whether the page has no exact question yet, so that the text must state it too. */
+    exact: z.boolean(),
   }),
 ]);
 export type Job = z.infer<typeof jobSchema>;

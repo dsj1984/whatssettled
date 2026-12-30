@@ -8,6 +8,15 @@ when every chosen problem has a text or the money of the month is spent. The com
 below run from a checkout of this repository, with the data repository beside
 it. Commit what they change in the data repository, then run its deploy.
 
+## Texts by volunteers
+
+Volunteers' agents write most of the missing ones, for free: see
+[ADR 0018](../design/decisions/0018-volunteer-accounts.md). The same daily workflow adds what
+passed, with `pnpm explain volunteers --data ../whatssettled-data`, and prints what it did not
+take and why. Their rows have a `prompt_version` that starts with `volunteers-`. Read a sample
+now and then. The commands below work for them too, except `rewrite`, which hands
+the question back to volunteers.
+
 ## A text is wrong
 
 1. `pnpm explain withdraw P7.en.v1 --data ../whatssettled-data` takes it off the

@@ -1,0 +1,78 @@
+import {
+  type Dataset,
+  type Explanation,
+  medicalProblems,
+  VOLUNTEER_PROMPT_VERSION,
+  type VolunteerDraft,
+} from '@whatssettled/core';
+import { lintDraft } from '../lint.ts';
+import { Wordings } from './wording.ts';
+
+/**
+ * Adds the drafts that passed to the explanations. The portal checked each of them before, but it
+ * is another machine that takes in what strangers send, so the rules are checked again.
+ */
+export function takeIn(
+  data: Dataset,
+  drafts: readonly VolunteerDraft[],
+  /** Problems that a paid job is at work on. */
+  busy: ReadonlySet<string> = new Set(),
+  log: (line: string) => void = () => {},
+): Explanation[] {
+  const wordings = new Wordings(data);
+  const medical = medicalProblems(data);
+  const active = new Set(
+    data.problems.flatMap(({ id, lifecycle }) => (lifecycle === 'active' ? [id] : [])),
+  );
+  const earlier = new Map<string, Explanation[]>();
+  for (const row of data.explanations) {
+    if (row.language !== 'en') continue;
+    earlier.set(row.problem_id, [...(earlier.get(row.problem_id) ?? []), row]);
+  }
+
+  const refusalOf = (draft: VolunteerDraft): string | null => {
+    const { problem, based_on, body, citations } = draft;
+    if (!active.has(problem) || medical.has(problem)) return 'the problem takes no such text';
+    if (busy.has(problem)) return 'a text is being written';
+    // A withdrawn text stays withdrawn until someone decides otherwise.
+    const rows = earlier.get(problem) ?? [];
+    if (rows.some(({ state }) => state !== 'out_of_date')) return 'it has a text, or had one';
+    if (wordings.basedOn(problem).join(' ') !== based_on.join(' ')) return 'the wording changed';
+    const parts = wordings.of(problem)?.parts;
+    if (!parts) return 'there is nothing to explain';
+    const entries = citations.map(({ id }) => ({
+      id,
+      kind: id === 'question' ? ('question' as const) : ('reference' as const),
+    }));
+    return lintDraft(body, entries, parts, body.exact_statement !== undefined)[0] ?? null;
+  };
+
+  const added: Explanation[] = [];
+  for (const draft of drafts) {
+    const refusal = refusalOf(draft);
+    if (refusal) {
+      log(`${draft.problem} not taken: ${refusal}`);
+      continue;
+    }
+    const rows = earlier.get(draft.problem) ?? [];
+    const version = Math.max(0, ...rows.map((row) => row.version)) + 1;
+    const row: Explanation = {
+      id: `${draft.problem}.en.v${version}`,
+      problem_id: draft.problem,
+      language: 'en',
+      version,
+      body_json: draft.body,
+      citations_json: draft.citations,
+      based_on_json: draft.based_on,
+      state: 'ai_checked',
+      model: draft.company,
+      prompt_version: VOLUNTEER_PROMPT_VERSION,
+      reviewer_id: null,
+      created_at: draft.decided_at,
+    };
+    data.explanations.push(row);
+    earlier.set(draft.problem, [...rows, row]);
+    added.push(row);
+  }
+  return added;
+}

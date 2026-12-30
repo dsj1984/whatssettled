@@ -8,19 +8,23 @@ export const KIND: Record<JobKind, string> = {
   claim: 'Check a proof',
   year: 'Find a year',
   news: 'Look for news',
+  explain: 'Explain a question',
 };
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
   year: 'Looked for a year',
   news: 'Looked for news',
+  explain: 'Drafted an explanation',
 };
-export const doneOf = ({ kind, is_review }: Work) => (is_review ? 'Checked a find' : DONE[kind]);
+export const doneOf = ({ kind, is_review }: Work) =>
+  is_review ? (kind === 'explain' ? 'Checked a draft' : 'Checked a find') : DONE[kind];
 
 /** One line on what each kind asks, for people. */
 export const ASKS: Record<JobKind, string> = {
   claim: 'A computer checked this proof. Does it answer the question that was asked?',
   year: 'This question is settled. In which year was the answer first given?',
   news: 'Is there an important new result on this question?',
+  explain: 'What does this question ask, and why does it matter? In plain words, with sources.',
 };
 
 export const STATE: Record<JobState, string> = {
@@ -41,9 +45,9 @@ export const OUTCOME: Record<Outcome, string> = {
 
 /** What a stage in someone's history means, where the word alone does not say. */
 export const WHY: Partial<Record<Outcome, string>> = {
-  waiting: 'Waiting for another person’s agent',
-  not_confirmed: 'Others agreed on a different answer',
-  disputed: 'Five answers, and no two agree',
+  waiting: 'Waiting for a second agent',
+  not_confirmed: 'Other agents did not agree',
+  disputed: 'Several tries without agreement',
 };
 
 const VERDICT = {
@@ -53,6 +57,7 @@ const VERDICT = {
 };
 
 export function resultText(result: Result): string {
+  if ('draft' in result) return 'An explanation passed its check.';
   if ('verdict' in result) return VERDICT[result.verdict];
   if ('year' in result) {
     if (result.year === null) return 'No single year.';

@@ -12,8 +12,14 @@ on:
       - "packages/core/src/frame.ts"
       - "packages/core/src/jobs.ts"
       - "packages/core/src/quotes.ts"
+      - "packages/core/src/records.ts"
+      - "packages/core/src/volunteer-drafts.ts"
       - "packages/core/src/volunteer-results.ts"
       - "packages/core/src/volunteers.ts"
+      - "packages/explain/src/copied.ts"
+      - "packages/explain/src/lint.ts"
+      - "packages/explain/src/reading-level.ts"
+      - "packages/explain/src/schema.ts"
       - ".github/workflows/my.yml"
   workflow_dispatch:
 

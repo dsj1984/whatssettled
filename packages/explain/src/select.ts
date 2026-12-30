@@ -1,6 +1,7 @@
 import {
   compareText,
   type Dataset,
+  isByVolunteer,
   medicalProblems,
   parseId,
   type Statement,
@@ -138,6 +139,8 @@ export function selectProblems(
     if (medical.has(problem.id)) continue;
     // A withdrawn text stays withdrawn until someone decides otherwise.
     if (written && written.state !== 'out_of_date') continue;
+    // Volunteers' agents write the next version too, so no money goes there.
+    if (written && isByVolunteer(written)) continue;
     const parts = partsFor(problem.id);
     const basedOn = parts.map((part) => part.version.id);
     if (parts.length === 0) continue;
@@ -202,7 +205,10 @@ export function selectProblems(
     best.all.has(id) ||
     (recent.all.has(id) && !fame.has(id)) ||
     wordingOf(partsFor(id)) === 'posed';
-  const taken = [...new Set([...newest.keys(), ...busy])].filter((id) => !isApart(id));
+  const paidFor = [...newest.values()].filter((row) => !isByVolunteer(row));
+  const taken = [...new Set([...paidFor.map((row) => row.problem_id), ...busy])].filter(
+    (id) => !isApart(id),
+  );
   let room = limit - taken.length;
   const roomFor = { ...MAX_BY_GROUP };
   const groupOf = (id: string, wording: Wording) => (more.has(id) ? 'more' : wording);

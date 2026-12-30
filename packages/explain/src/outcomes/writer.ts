@@ -2,6 +2,7 @@ import {
   answeredProblems,
   type Dataset,
   type Explanation,
+  isByVolunteer,
   medicalProblems,
   type Outcome,
   shortHash,
@@ -106,9 +107,14 @@ export class OutcomeWriter {
       data.statements.filter((row) => proved.has(row.id)).map((row) => row.problem_id),
     );
     const rank = (id: string) => `${theorems.has(id) ? 1 : 0} ${shortHash(`outcome ${id}`)}`;
-    return [...this.#explanations.keys()]
-      .filter((id) => this.#answered.has(id) && !medical.has(id) && !have.has(id))
-      .sort((a, b) => (rank(a) < rank(b) ? -1 : 1));
+    return (
+      [...this.#explanations.values()]
+        // Thousands of them would use up the money for the answers that were approved.
+        .filter((row) => !isByVolunteer(row))
+        .map((row) => row.problem_id)
+        .filter((id) => this.#answered.has(id) && !medical.has(id) && !have.has(id))
+        .sort((a, b) => (rank(a) < rank(b) ? -1 : 1))
+    );
   }
 
   #isCurrent(row: Pick<Outcome, 'problem_id' | 'explanation_id'>): boolean {

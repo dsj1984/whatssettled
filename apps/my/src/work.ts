@@ -1,6 +1,7 @@
 import { type Answer, envelopeSchema, quoteOf, readAnswer } from './desk/answers.ts';
 import type { Refusal, RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
 import type { Outcome, QuoteState } from './desk/rules.ts';
+import { draftProblems, reviewProblem } from './drafts.ts';
 import { checkQuote } from './quotes.ts';
 import { readStatement } from './statements.ts';
 
@@ -90,6 +91,16 @@ export async function sendAnswers(
       if (!task) return { job, problem: 'You do not have this job, or no longer' };
       const read = readAnswer(task.asks, value);
       if (!read.ok) return { job, problem: read.problem };
+      if (task.job.kind === 'explain') {
+        const { answer } = read;
+        const problem =
+          'result' in answer && answer.result === 'draft'
+            ? (await draftProblems(fetch, task.job, answer)).join(' | ')
+            : task.draft && 'issues' in answer && reviewProblem(task.draft, answer);
+        if (problem) return { job, problem };
+        // Only a draft whose quotes hold gets this far.
+        return { job, model: model ?? null, answer, quote: 'none' };
+      }
       const source = quoteOf(read.answer);
       const quote = source ? await checkQuote(fetch, source.url, source.quote) : 'none';
       if (quote === 'no_page') {

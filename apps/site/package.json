@@ -20,6 +20,7 @@
     "@whatssettled/access": "workspace:*",
     "@whatssettled/core": "workspace:*",
     "@whatssettled/db": "workspace:*",
+    "@whatssettled/explain": "workspace:*",
     "@whatssettled/mcp": "workspace:*",
     "@whatssettled/pipeline": "workspace:*",
     "astro": "7.5.2",

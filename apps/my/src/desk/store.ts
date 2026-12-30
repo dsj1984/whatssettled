@@ -62,6 +62,12 @@ const STEPS: readonly (readonly string[])[] = [
   ['UPDATE users SET weekly_limit = 2000 WHERE weekly_limit = 20'],
   ['UPDATE users SET weekly_limit = 10000 WHERE weekly_limit = 2000'],
   ['UPDATE users SET weekly_limit = 100000 WHERE weekly_limit = 10000'],
+  // Whoever allowed every kind of job allows the new one too.
+  [
+    `UPDATE users SET kinds = json_insert(kinds, '$[#]', 'explain')
+     WHERE json_array_length(kinds) = 3`,
+    'CREATE INDEX answers_about ON answers (about)',
+  ],
 ];
 
 export function migrate(store: Store): void {

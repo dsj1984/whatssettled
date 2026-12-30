@@ -387,7 +387,7 @@ describe('people', () => {
   it('forgets who somebody was, and keeps the answers', () => {
     desk.sync([yearJob(1)], NOW);
     const { user } = give(year(1999));
-    expect(desk.exportUser(user).answers).toHaveLength(1);
+    expect(desk.exportAnswers(user, 1)).toHaveLength(1);
     expect(desk.exportUser(user).joined_at).toBe(NOW);
     desk.deleteUser(user);
     expect(desk.user(user)).toBeNull();
@@ -530,11 +530,11 @@ describe('jobs whose answer we know', () => {
     const { id, outcome } = test(user, 1900);
     expect(outcome).toBe('waiting');
     expect(desk.job(id)).toMatchObject({ state: 'open', result: null });
-    expect(JSON.stringify(desk.exportUser(user))).not.toContain('right');
+    expect(JSON.stringify(desk.exportAnswers(user, 1))).not.toContain('right');
     expect(desk.listJobs({ kind: null, state: 'open', page: 1 }).total).toBe(REAL.length);
     desk.sync(REAL, NOW + DAY);
     expect(outcomeOf(user)).toBe('confirmed');
-    expect(desk.exportUser(user).answers[0]).toMatchObject({ known_answer: 'right' });
+    expect(desk.exportAnswers(user, 1)[0]).toMatchObject({ known_answer: 'right' });
   });
 
   it('gives nobody the same one twice, and real jobs when none is left', () => {

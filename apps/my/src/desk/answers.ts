@@ -1,3 +1,4 @@
+import { anyDraftSchema, ISSUE_TYPES } from '@whatssettled/explain/schema';
 import { z } from 'zod';
 
 // What an agent may answer. Fields that are not asked for are dropped, so nothing else is kept.
@@ -83,14 +84,71 @@ const news = z
 /** A second look at what another agent found. */
 const review = z.object({ holds: z.enum(['yes', 'no', 'unsure']), reason });
 
-export const ANSWERS = { claim, year, news, review };
+/** Much more than the rules on length allow, so only a flood meets it. */
+const MOST_CHARACTERS = 20_000;
+const source = z.object({
+  /** What `cites` refers to. */
+  id: z.string().regex(/^[a-z][a-z0-9-]{0,30}$/, 'An id is a short word such as "s1"'),
+  title: text(200),
+  url: sourceUrl,
+  quote,
+});
+/** An explanation of a question, with the pages that it rests on. */
+const explain = z.discriminatedUnion('result', [
+  z
+    .object({
+      result: z.literal('draft'),
+      body: anyDraftSchema,
+      sources: z.array(source).min(1).max(6),
+    })
+    .refine(
+      (answer) => JSON.stringify(answer).length <= MOST_CHARACTERS,
+      'The answer is far too long',
+    ),
+  z.object({ result: z.literal('cannot'), reason }),
+]);
+
+/** Somebody else's try to prove an explanation wrong. */
+const check = z
+  .object({
+    holds: z.enum(['yes', 'no', 'unsure']),
+    issues: z
+      .array(
+        z.object({
+          type: z.enum([...ISSUE_TYPES.filter((type) => type !== 'reading_level'), 'copied']),
+          quote: text(1000),
+          reason: text(600),
+        }),
+      )
+      .max(10)
+      .default([]),
+    looked_at: z
+      .array(z.url({ protocol: /^https?$/ }).max(1000))
+      .max(20)
+      .default([]),
+    reason,
+  })
+  .refine(
+    (answer) => answer.holds !== 'no' || answer.issues.length > 0,
+    'If it does not hold, issues says what is wrong',
+  )
+  .refine(
+    (answer) => answer.holds !== 'yes' || answer.looked_at.length > 0,
+    'If it holds, list the pages that you compared it with in looked_at',
+  );
+
+export const ANSWERS = { claim, year, news, review, explain, check };
 export type AnswerKind = keyof typeof ANSWERS;
 
 export type ClaimAnswer = z.infer<typeof claim>;
 export type YearAnswer = z.infer<typeof year>;
 export type NewsAnswer = z.infer<typeof news>;
 export type ReviewAnswer = z.infer<typeof review>;
-export type Answer = ClaimAnswer | YearAnswer | NewsAnswer | ReviewAnswer;
+export type ExplainAnswer = z.infer<typeof explain>;
+export type Draft = Extract<ExplainAnswer, { result: 'draft' }>;
+export type DraftReview = z.infer<typeof check>;
+export type Answer =
+  ClaimAnswer | YearAnswer | NewsAnswer | ReviewAnswer | ExplainAnswer | DraftReview;
 
 /** The fields that go around every answer. */
 export const envelopeSchema = z.object({

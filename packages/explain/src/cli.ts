@@ -31,6 +31,7 @@ import { createReferenceReader } from './references.ts';
 import { MAX_EXPLAINED, selectProblems } from './select.ts';
 import { type ExplainState, explainState } from './state.ts';
 import { CurrentVersions } from './versions.ts';
+import { VOLUNTEERS_USAGE, volunteersCommand } from './volunteers/cli.ts';
 import { findWellKnown, readWellKnown } from './well-known.ts';
 import { YEARS_USAGE, yearsCommand } from './years/cli.ts';
 
@@ -51,6 +52,7 @@ ${PARTS_USAGE}
 ${EXACT_USAGE}
 ${NEWS_USAGE}
 ${YEARS_USAGE}
+${VOLUNTEERS_USAGE}
 
 --data defaults to ./data. "run" needs an API key and spends money, up to
 $${WRITING_CAP_USD} a month. --limit is how many problems may have an explanation, at most ${MAX_EXPLAINED}.
@@ -158,6 +160,10 @@ async function main(): Promise<void> {
       otherCharges: await readOtherCharges(values.data, 'answers'),
       keepGoing,
     });
+    return;
+  }
+  if (command === 'volunteers') {
+    await volunteersCommand(store, values.data);
     return;
   }
   if (command === 'news') {

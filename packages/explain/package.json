@@ -5,7 +5,11 @@
   "license": "AGPL-3.0-only",
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./copied": "./src/copied.ts",
+    "./lint": "./src/lint.ts",
+    "./schema": "./src/schema.ts",
+    "./volunteers": "./src/volunteers/wording.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.22.0",

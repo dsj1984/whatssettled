@@ -100,12 +100,10 @@ async function readSome(response: Response): Promise<string> {
   return text;
 }
 
-/** `missing` when we could read the page and the words are not there, `no_page` when it is gone. */
-export async function checkQuote(
-  fetcher: typeof fetch,
-  address: string,
-  quote: string,
-): Promise<Exclude<QuoteState, 'none'> | 'no_page'> {
+/** The words of a page, or why we have none. */
+export type Page = { text: string } | 'no_page' | 'not_checked';
+
+export async function readPage(fetcher: typeof fetch, address: string): Promise<Page> {
   try {
     const signal = AbortSignal.timeout(10_000);
     let url = new URL(address);
@@ -131,11 +129,7 @@ export async function checkQuote(
         return response.status === 404 || response.status === 410 ? 'no_page' : 'not_checked';
       }
       const raw = await readSome(response);
-      const text = /plain/i.test(type) ? raw : textOf(raw);
-      if (stands(quote, text)) return 'found';
-      // Formulas are written in many ways, so words around one cannot be compared.
-      const hasFormula = /[$\\^_{}=]|[^\p{Script=Latin}\p{P}\p{N}\s]/u.test(quote);
-      return text.trim().length < LEAST_TEXT || hasFormula ? 'not_checked' : 'missing';
+      return { text: /plain/i.test(type) ? raw : textOf(raw) };
     }
     return 'not_checked';
   } catch {
@@ -143,3 +137,15 @@ export async function checkQuote(
     return 'not_checked';
   }
 }
+
+/** `missing` when we could read the page and the words are not there, `no_page` when it is gone. */
+export function compareQuote(page: Page, quote: string): Exclude<QuoteState, 'none'> | 'no_page' {
+  if (typeof page === 'string') return page;
+  if (stands(quote, page.text)) return 'found';
+  // Formulas are written in many ways, so words around one cannot be compared.
+  const hasFormula = /[$\\^_{}=]|[^\p{Script=Latin}\p{P}\p{N}\s]/u.test(quote);
+  return page.text.trim().length < LEAST_TEXT || hasFormula ? 'not_checked' : 'missing';
+}
+
+export const checkQuote = async (fetcher: typeof fetch, address: string, quote: string) =>
+  compareQuote(await readPage(fetcher, address), quote);

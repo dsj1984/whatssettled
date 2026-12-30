@@ -1,6 +1,7 @@
 import { HttpError } from '@whatssettled/adapter-kit';
 import { expect, it } from 'vitest';
-import { briefIn, copiedFrom, createBriefReader } from './brief.ts';
+import { briefIn, createBriefReader } from './brief.ts';
+import { copiedFrom } from './copied.ts';
 import { ReferenceUnavailable } from './references.ts';
 
 const PAGE = `PHYSICS PROBLEM two-electrons
