@@ -15,13 +15,20 @@ export interface Tools {
 
 const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
+/** Tries at jobs that need a text from elsewhere, before only the others are handed out. */
+const TRIES = 5;
+
 /** Takes jobs, and reads the texts of proofs from their owner, one at a time and not in a hurry. */
 export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
   const { desk } = tools;
   let refusal: Refusal | null = null;
-  // Another round when none of the jobs could be used.
-  for (let round = 0; round < 3; round++) {
-    const taken = await desk.take({ ...ask, now: tools.now() });
+  // Another round when none of the jobs could be used. Proofs that cannot be read gather at the
+  // front of the line, since the others get done, so after some tries it goes on without proofs.
+  let failed = 0;
+  while (true) {
+    const withProofs = failed < TRIES;
+    const kinds = withProofs ? ask.kinds : ask.kinds.filter((kind) => kind !== 'claim');
+    const taken = await desk.take({ ...ask, kinds, now: tools.now() });
     if (!taken.ok) {
       refusal = taken.why;
       break;
@@ -42,7 +49,9 @@ export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
         ready.push({ ...task, text: statement.text });
       }
     }
-    if (ready.length > 0 || taken.tasks.length === 0) return { tasks: ready, refusal };
+    if (ready.length > 0 || taken.tasks.length === 0 || !withProofs)
+      return { tasks: ready, refusal };
+    failed += taken.tasks.length;
   }
   return { tasks: [] as Task[], refusal };
 }
