@@ -5,7 +5,14 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, type Setup } from './app.ts';
 import type { Desk } from './desk/desk.ts';
 import { memoryDesk, remote } from './desk/testing.ts';
-import { EXPLAIN_JOB, SAMPLE_DRAFT, SAMPLE_ENTRY, SAMPLE_JOBS, SAMPLE_SOURCE } from './testing.ts';
+import {
+  callTool,
+  EXPLAIN_JOB,
+  SAMPLE_DRAFT,
+  SAMPLE_ENTRY,
+  SAMPLE_JOBS,
+  SAMPLE_SOURCE,
+} from './testing.ts';
 
 const ORIGIN = 'https://my.example.com';
 const NOW = Date.UTC(2026, 11, 29);
@@ -15,6 +22,7 @@ let desk: Desk;
 let setup: Setup;
 let account: number;
 let grants: string[];
+let connected: string;
 let web: Record<string, () => Response>;
 
 beforeEach(() => {
@@ -48,7 +56,8 @@ beforeEach(() => {
       beginConsent: async () => ({ handle: 'handle', headers }),
       approveConsent: async () => ({ request, headers }),
       denyConsent: async () => ({ request, headers, redirectTo: 'https://claude.ai/back?error=1' }),
-      completeAuthorization: async ({ metadata }) => {
+      completeAuthorization: async ({ metadata, userId }) => {
+        connected = userId;
         grants.push(metadata.agent);
         return { redirectTo: 'https://claude.ai/back?code=1' };
       },
@@ -118,6 +127,17 @@ const visitor = async (number: number) => {
   const someone = new Visitor();
   expect((await someone.signIn()).headers.get('Location')).toBe('/work');
   return someone;
+};
+
+/** An AI app of this person, connected as they would do it. */
+const agentOf = async (someone: Visitor, company = 'openai') => {
+  await someone.ask('/authorize', { handle: 'handle', decision: 'approve', company });
+  const caller = { user: connected, agent: grants.at(-1) as string };
+  const tools = { ...setup, origin: ORIGIN };
+  return {
+    take: (count = 3) => callTool(tools, caller, 'next_jobs', { count }),
+    send: (answers: object[]) => callTool(tools, caller, 'send_answers', { answers }),
+  };
 };
 
 describe('signing in', () => {
@@ -237,29 +257,29 @@ describe('before it opens', () => {
   });
 });
 
-describe('work by copy and paste', () => {
-  const reply = (year = 1976, quote = 'announced in 1976 by two people') =>
-    `Here you go:\n\`\`\`json\n${JSON.stringify([
-      { job: 'claim-P1', model: 'gpt-6', verdict: 'full', reason: 'Same question.' },
-      {
-        job: 'year-P2',
-        model: 'gpt-6',
-        result: 'year',
-        year_announced: year,
-        year_published: 1977,
-        source_url: 'https://news.example/four',
-        quote,
-        reason: 'It says so.',
-      },
-      {
-        job: 'news-P3-2026-12',
-        found: false,
-        looked_at: ['https://a.example/1', 'https://a.example/2'],
-        reason: 'Nothing.',
-      },
-    ])}\n\`\`\``;
-  const take = (someone: Visitor, company = 'openai') =>
-    someone.ask('/work/take', { company, count: '3' });
+describe('work', () => {
+  const answers = (
+    source = 'https://news.example/four',
+    quote = 'announced in 1976 by two people',
+  ) => [
+    { job: 'claim-P1', model: 'gpt-6', verdict: 'full', reason: 'Same question.' },
+    {
+      job: 'year-P2',
+      model: 'gpt-6',
+      result: 'year',
+      year_announced: 1976,
+      year_published: 1977,
+      source_url: source,
+      quote,
+      reason: 'It says so.',
+    },
+    {
+      job: 'news-P3-2026-12',
+      found: false,
+      looked_at: ['https://a.example/1', 'https://a.example/2'],
+      reason: 'Nothing.',
+    },
+  ];
 
   it('shows a published result to the person it names, and to nobody else', async () => {
     const [result] = VOLUNTEER_RESULTS;
@@ -276,16 +296,15 @@ describe('work by copy and paste', () => {
 
   it('goes from taking jobs to a confirmed result', async () => {
     const one = await visitor(1);
-    await take(one);
-    const page = await (await one.ask('/work')).text();
-    expect(page).toContain('3 jobs for your AI');
-    expect(page).toContain('Is the sum of two odd integers always even?');
-    expect(page).toContain('The proof shows that the Lean statement is TRUE.');
-    expect(await (await one.ask('/work/send', { reply: reply() })).text()).toContain('3 jobs sent');
+    const agent = await agentOf(one);
+    const text = await agent.take();
+    expect(text).toContain('Is the sum of two odd integers always even?');
+    expect(text).toContain('The proof shows that the Lean statement is TRUE.');
+    expect((await agent.send(answers())).match(/: kept\./g)).toHaveLength(3);
 
-    const two = await visitor(2);
-    await take(two, 'google');
-    await two.ask('/work/send', { reply: reply() });
+    const second = await agentOf(await visitor(2), 'google');
+    await second.take();
+    await second.send(answers());
     const mine = await (await one.ask('/contributions')).text();
     expect(mine).toContain('Your agents did 3 jobs');
     expect(mine).toContain('<b>3</b>confirmed');
@@ -301,49 +320,45 @@ describe('work by copy and paste', () => {
     );
   });
 
-  it('keeps a job whose answer has to be fixed, and what was pasted', async () => {
-    const one = await visitor(1);
-    await take(one);
-    const page = await (
-      await one.ask('/work/send', { reply: reply(1976).replace('news.example', 'gone.example') })
-    ).text();
-    expect(page).toContain('2 jobs sent');
-    expect(page).toContain('There is no page at https://gone.example/four');
-    expect(page).toContain('1 job for your AI');
+  it('keeps a job whose answer has to be fixed', async () => {
+    const agent = await agentOf(await visitor(1));
+    await agent.take();
+    const sent = await agent.send(answers('https://gone.example/four'));
+    expect(sent.match(/: kept\./g)).toHaveLength(2);
+    expect(sent).toContain('year-P2: NOT KEPT. There is no page at https://gone.example/four');
+    const left = await agent.take();
+    expect(left).toContain('year-P2');
+    expect(left).not.toContain('claim-P1');
   });
 
   it('says when a quote is not on its page, and keeps the answer', async () => {
-    const one = await visitor(1);
-    await take(one);
-    const page = await (
-      await one.ask('/work/send', { reply: reply(1976, 'words that nobody wrote') })
-    ).text();
-    expect(page).toContain('The quote is not on that page');
+    const agent = await agentOf(await visitor(1));
+    await agent.take();
+    expect(await agent.send(answers(undefined, 'words that nobody wrote'))).toContain(
+      'The quoted words are not on that page',
+    );
     expect(desk.job('year-P2')?.answers).toBe(1);
   });
 
   it('leads to the question where its text may not be copied', async () => {
     const entry = { ...SAMPLE_ENTRY, statement: '', ref: 'https://www.erdosproblems.com/172' };
     web['https://left.test/api/problems/odd-sum'] = () => Response.json(entry);
-    const one = await visitor(1);
-    await take(one);
-    const page = await (await one.ask('/work')).text();
-    expect(page).toContain('Read it at https://www.erdosproblems.com/172');
+    expect(await (await agentOf(await visitor(1))).take()).toContain(
+      'Read it at https://www.erdosproblems.com/172',
+    );
   });
 
   it('closes a proof that nobody has to check any more', async () => {
     web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 410 });
-    const one = await visitor(1);
-    await take(one);
-    expect(await (await one.ask('/work')).text()).toContain('2 jobs for your AI');
+    const text = await (await agentOf(await visitor(1))).take();
+    expect(text).toContain('year-P2');
+    expect(text).not.toContain('claim-P1');
     expect(desk.job('claim-P1')?.state).toBe('closed');
   });
 
   it('gives a proof back when its texts cannot be read now', async () => {
     web['https://left.test/api/problems/odd-sum'] = () => new Response('', { status: 500 });
-    const one = await visitor(1);
-    await one.ask('/work/take', { company: 'openai', count: '1' });
-    expect(await (await one.ask('/work')).text()).toContain('news-P3-2026-12');
+    expect(await (await agentOf(await visitor(1))).take(1)).toContain('news-P3-2026-12');
     expect(desk.job('claim-P1')?.state).toBe('open');
   });
 
@@ -363,17 +378,7 @@ describe('work by copy and paste', () => {
     for (const { id } of done) desk.close(id);
     for (const { entry } of unread as { entry: string }[])
       web[`https://left.test/api/problems/${entry}`] = () => new Response('', { status: 500 });
-    const one = await visitor(1);
-    await one.ask('/work/take', { company: 'openai', count: '1' });
-    expect(await (await one.ask('/work')).text()).toContain('1 job for your AI');
-  });
-
-  it('says when it cannot read a reply', async () => {
-    const one = await visitor(1);
-    await take(one);
-    expect(await (await one.ask('/work/send', { reply: 'Sorry.' })).text()).toContain(
-      'We could not read that',
-    );
+    expect(await (await agentOf(await visitor(1))).take(1)).toMatch(/year-P2|news-P3/);
   });
 });
 
@@ -382,23 +387,21 @@ it('takes an explanation, has it checked, and publishes it', async () => {
   desk.sync([EXPLAIN_JOB], NOW);
   setup.desk = remote(desk);
   const { id } = EXPLAIN_JOB;
-  const send = (one: Visitor, answer: object) =>
-    one.ask('/work/send', { reply: JSON.stringify([{ job: id, ...answer }]) });
   const one = await visitor(1);
-  await one.ask('/work/take', { company: 'openai', count: '1' });
-  expect(await (await one.ask('/work')).text()).toContain('Is there an odd perfect number?');
-  expect(await (await send(one, SAMPLE_DRAFT)).text()).toContain('There is no page at');
+  const writer = await agentOf(one);
+  expect(await writer.take(1)).toContain('Is there an odd perfect number?');
+  const draft = [{ job: id, ...SAMPLE_DRAFT }];
+  expect(await writer.send(draft)).toContain('There is no page at');
   web['https://numbers.example/perfect'] = () =>
     new Response(SAMPLE_SOURCE, { headers: { 'Content-Type': 'text/html' } });
-  expect(await (await send(one, SAMPLE_DRAFT)).text()).toContain('1 job sent');
+  expect(await writer.send(draft)).toContain(`${id}: kept.`);
   const drafts = async () => (await (await one.ask('/drafts.json')).json()) as object;
   expect(await drafts()).toMatchObject({ drafts: [], next: null });
 
-  const two = await visitor(2);
-  await two.ask('/work/take', { company: 'google', count: '1' });
-  expect(await (await two.ask('/work')).text()).toContain('The explanation to check');
+  const checker = await agentOf(await visitor(2), 'google');
+  expect(await checker.take(1)).toContain('The explanation to check');
   const checked = { holds: 'yes', looked_at: ['https://numbers.example/perfect'], reason: 'x' };
-  expect(await (await send(two, checked)).text()).toContain('Confirmed');
+  expect(await checker.send([{ job: id, ...checked }])).toContain('Confirmed');
   expect(await drafts()).toMatchObject({
     drafts: [{ problem: 'P4', company: 'openai', citations: [{ id: 'question' }, { id: 's1' }] }],
   });
@@ -472,11 +475,15 @@ describe('the pages', () => {
   it('escapes what comes from elsewhere', async () => {
     const page = await (await new Visitor().ask('/jobs')).text();
     expect(page).toContain('Are there infinitely many twin primes?');
-    const one = await visitor(1);
-    await one.ask('/work/take', { company: 'openai', count: '5' });
-    const work = await (await one.ask('/work')).text();
-    expect(work).toContain('Twin primes &lt;script&gt;');
-    expect(work).not.toContain('primes <script>');
+    desk.sync(SAMPLE_JOBS.map((job) => ({ ...job, question: null })) as Job[], NOW);
+    const titles = await (await new Visitor().ask('/jobs')).text();
+    expect(titles).toContain('Twin primes &lt;script&gt;');
+    expect(titles).not.toContain('primes <script>');
+  });
+
+  it('lets nobody stop agents without a sign-in', async () => {
+    const response = await new Visitor().ask('/work/pause', { paused: 'yes' });
+    expect(response.status).toBe(302);
   });
 
   it('saves settings, pauses, and deletes the account', async () => {
@@ -490,9 +497,7 @@ describe('the pages', () => {
       /value="year" checked[\s\S]*value="mathematics" checked/,
     );
     await one.ask('/work/pause', { paused: 'yes' });
-    expect(await (await one.ask('/work/take', { company: 'openai' })).text()).toContain(
-      'You stopped everything',
-    );
+    expect(await (await one.ask('/work')).text()).toContain('All agents are stopped');
     expect(await (await one.ask('/settings/delete', { sure: 'yes' })).text()).toContain(
       'Your account is deleted',
     );

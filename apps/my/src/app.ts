@@ -33,7 +33,7 @@ import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message } from './pages/public.ts';
 import { type Html, shell } from './pages/shell.ts';
 import { SITE } from './words.ts';
-import { parseReply, sendAnswers, type Tools, takeJobs } from './work.ts';
+import type { Tools } from './work.ts';
 
 /** What the app works with. Tests hand it a desk in memory and a stand-in for the web. */
 export interface Setup extends Tools {
@@ -348,58 +348,20 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     });
   });
 
-  // Work by copy and paste
+  // Work
 
   app.use('/work/*', signedIn);
-  const showWork = async (
-    c: C,
-    more: Pick<Parameters<typeof workPage>[0], 'refusal' | 'sent' | 'reply'> = {},
-  ) => {
+  app.get('/work', signedIn, async (c) => {
     const { desk, now, auth } = c.get('setup');
     const user = me(c);
-    const [tasks, work, agents] = await Promise.all([
-      desk.held(user.id, null, now()),
-      desk.history(user.id, 1),
-      desk.agents(user.id),
-    ]);
-    const company = work[0]?.company ?? null;
-    const { origin } = auth;
-    return show(c, 'Work', workPage({ ...more, tasks, company, user, agents, origin, now: now() }));
-  };
-  app.get('/work', signedIn, (c) => showWork(c));
-  app.post('/work/take', async (c) => {
-    const form = await c.req.formData();
-    const company = companySchema.safeParse(form.get('company'));
-    if (!company.success) return c.redirect('/work', 303);
-    const { tasks, refusal } = await takeJobs(c.get('setup'), {
-      user: me(c).id,
-      company: company.data,
-      kinds: [...JOB_KINDS],
-      count: Math.min(5, Math.max(1, Number(form.get('count')) || 3)),
-      agent: null,
-    });
-    if (tasks.length > 0) return c.redirect('/work', 303);
-    return showWork(c, { refusal: refusal ?? 'none' });
-  });
-  app.post('/work/send', async (c) => {
-    const reply = String((await c.req.formData()).get('reply') ?? '').slice(0, 60_000);
-    const values = parseReply(reply);
-    const sent = values ? await sendAnswers(c.get('setup'), me(c).id, null, values) : 'unreadable';
-    return showWork(c, { sent, reply });
+    const agents = await desk.agents(user.id);
+    return show(c, 'Work', workPage({ user, agents, origin: auth.origin, now: now() }));
   });
   app.post('/work/pause', async (c) => {
     const isPaused = (await c.req.formData()).get('paused') === 'yes';
     await c.get('setup').desk.setPaused(me(c).id, isPaused);
     return c.redirect('/work', 303);
   });
-  app.post('/work/return', async (c) => {
-    const { desk, now } = c.get('setup');
-    for (const { job } of await desk.held(me(c).id, null, now())) {
-      await desk.giveBack(me(c).id, job.id);
-    }
-    return c.redirect('/work', 303);
-  });
-
   // Connecting an AI app, so that it fetches jobs and sends answers by itself
 
   const refused = (c: C, error: unknown) => {

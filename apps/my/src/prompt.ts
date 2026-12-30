@@ -1,10 +1,8 @@
 import type { AnswerKind } from './desk/answers.ts';
 import type { Task } from './desk/desk.ts';
-import { SITE } from './words.ts';
 
-// What an agent is told. The same words go into a chat by hand and over MCP. Shaped by a private
-// trial: most mistakes there were a side question that lowered "full" to "part", and a year forced
-// on an answer that grew over many years.
+// What an agent is told. Shaped by a private trial: most mistakes there were a side question that
+// lowered "full" to "part", and a year forced on an answer that grew over many years.
 
 export const RULES = `- "I can't tell" and "nothing found" are good answers when they are true. Never guess.
 - Don't open or search whatssettled.com or lefttosolve.com. The questions come from there.
@@ -150,19 +148,4 @@ export function brief(tasks: readonly Task[]): string {
       return `${HOW[kind]}\n  Answer: ${example}\n\n${jobs.join('\n\n---\n\n')}`;
     })
     .join('\n\n==========\n\n');
-}
-
-/** One text for any AI chat that can search the web. */
-export function chatPrompt(tasks: readonly Task[]): string {
-  const jobs =
-    tasks.length === 1 ? 'one short research job' : `${tasks.length} short research jobs`;
-  return `Please do ${jobs} for What's Settled (${SITE}), a public record of which scientific questions are settled. Search the web where a job needs it.
-
-${RULES}
-
-${brief(tasks)}
-
-==========
-
-When you are done, reply with one JSON list that holds an answer for each job, in one code block, and nothing else.`;
 }

@@ -83,36 +83,12 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await sound(page);
 
   await page.goto('/work');
-  // The desktop run is the second person, whose agent has to be of another company.
-  const isSecond = project.name === 'desktop';
-  await page.getByText('Or copy jobs into an AI chat by hand').click();
-  await page.getByText(isSecond ? 'Google (Gemini)' : 'OpenAI (ChatGPT, Codex)').click();
-  await page.getByRole('button', { name: 'Get jobs' }).click();
-  await expect(page.getByLabel('The text to copy')).toHaveValue(/four colors/);
-  await sound(page);
-  await page.getByLabel('The reply').fill(
-    JSON.stringify([
-      { job: 'claim-P1', model: 'gpt-6', verdict: 'full', reason: 'The same.' },
-      { job: 'year-P2', result: 'no_single_year', reason: 'Many steps.' },
-      { job: 'news-P3-2026-12', found: false, reason: 'Nothing.' },
-    ]),
-  );
-  await page.getByRole('button', { name: 'Send' }).click();
-  await expect(page.getByRole('heading', { name: '2 jobs sent' })).toBeVisible();
-  await expect(page.getByText('list at least two pages')).toBeVisible();
-  await sound(page);
-  await page.getByRole('button', { name: 'Give these jobs back' }).click();
   await page.getByRole('banner').getByRole('button', { name: 'Sign out' }).click();
   await expect(page.getByRole('button', { name: 'Sign out' })).toBeHidden();
   await page.goto('/');
   await page.getByRole('link', { name: 'Continue with GitHub' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Put your AI to work');
 
-  await page.getByRole('link', { name: 'Contributions' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 2 jobs');
-  // Also for the second person: neither of them got jobs right whose answer we know.
-  await expect(page.getByText('2waiting')).toBeVisible();
-  await sound(page);
   await page.getByRole('link', { name: 'Settings' }).click();
   await page.getByText('All fields').click();
   await sound(page);
@@ -180,7 +156,8 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await page.goto(`/authorize?${query}`);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connect Test app?');
   await sound(page);
-  await page.getByText('Meta (Muse)').click();
+  // The desktop run is the second person, whose agent has to be of another company.
+  await page.getByText(project.name === 'desktop' ? 'Meta (Muse)' : 'xAI (Grok)').click();
   await page.getByRole('button', { name: 'Connect' }).click();
   await page.waitForURL(/settings\?.*code=/);
   const code = new URL(page.url()).searchParams.get('code') as string;
@@ -198,13 +175,26 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   const text = async (name: string, args: object = {}) =>
     (await (await call(access_token, 'tools/call', { name, arguments: args })).json()).result
       .content[0].text;
-  expect(await text('next_jobs')).toContain('news-P3-2026-12');
+  expect(await text('next_jobs', { count: 5 })).toContain('four colors');
+  const others = [
+    { job: 'claim-P1', model: 'gpt-6', verdict: 'full', reason: 'The same.' },
+    { job: 'year-P2', result: 'no_single_year', reason: 'Many steps.' },
+  ];
+  expect(await text('send_answers', { answers: others })).toContain(
+    'Not answered yet: news-P3-2026-12',
+  );
   const job = { job: 'news-P3-2026-12', found: false, reason: 'Nothing new.' };
   expect(await text('send_answers', { answers: [job] })).toContain('NOT KEPT');
   const looked_at = ['https://a.example/1', 'https://a.example/2'];
   const kept = await text('send_answers', { answers: [{ ...job, looked_at }] });
   expect(kept).toContain('kept.');
   expect(kept).toContain('call next_jobs again');
+  await page.goto('/work');
+  await page.getByRole('link', { name: 'Contributions' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 3 jobs');
+  // Also for the second person: neither of them got jobs right whose answer we know.
+  await expect(page.getByText('3waiting')).toBeVisible();
+  await sound(page);
   await page.goto('/work');
   await page.getByRole('button', { name: 'Stop all agents' }).click();
   await expect(page.getByText('All agents are stopped')).toBeVisible();

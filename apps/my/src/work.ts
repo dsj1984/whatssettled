@@ -60,26 +60,6 @@ export type Sent =
   | { title: string; ok: true; outcome: Outcome; quote: QuoteState }
   | { title: string; ok: false; problem: string };
 
-/** The JSON inside whatever a chat wrote around it. */
-export function parseReply(reply: string): unknown[] | null {
-  const pieces = [...reply.matchAll(/```(?:json)?\s*([\s\S]*?)```/gi)].map(
-    (match) => match[1] ?? '',
-  );
-  const from = Math.min(...['[', '{'].map((sign) => reply.indexOf(sign)).filter((at) => at >= 0));
-  const to = Math.max(reply.lastIndexOf(']'), reply.lastIndexOf('}'));
-  if (Number.isFinite(from) && to > from) pieces.push(reply.slice(from, to + 1));
-  for (const piece of pieces) {
-    try {
-      const value: unknown = JSON.parse(piece);
-      if (Array.isArray(value)) return value;
-      if (value && typeof value === 'object') return [value];
-    } catch {
-      // The next piece may be the one.
-    }
-  }
-  return null;
-}
-
 /** Keeps the answers that can be read and whose quotes hold. The others stay with their sender. */
 export async function sendAnswers(
   { desk, fetch, now }: Tools,
