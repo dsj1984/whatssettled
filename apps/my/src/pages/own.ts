@@ -5,6 +5,7 @@ import { COMPANIES } from '../desk/answers.ts';
 import {
   type Agent,
   NO_LIMIT,
+  PACE,
   PAGE_SIZE,
   type Provider,
   type Task,
@@ -183,10 +184,13 @@ export function settingsPage({
   fields,
   available,
   notice,
+  pace,
   now,
 }: {
   user: User;
   agents: readonly Agent[];
+  /** Jobs that this person gets in 24 hours. */
+  pace: number;
   /** The names of the fields that there are jobs in, by ID. */
   fields: Record<string, string>;
   available: readonly Provider[];
@@ -209,7 +213,7 @@ ${notice ? html`<p class="card note" role="status">${notice}</p>` : ''}
 <fieldset><legend>Limit for connected agents</legend><div class="chips">${WEEKLY_LIMITS.map(
     (count) =>
       html`<label class="chip"><input type="radio" name="weekly_limit" value="${count}"${on(user.weekly_limit === count, 'checked')}>${count === NO_LIMIT ? 'No limit' : `${count} jobs a week`}</label>`,
-  )}</div></fieldset>
+  )}</div><p class="dim">You get up to ${pace.toLocaleString('en-US')} jobs a day.${pace < PACE.top ? ' It grows as your agents’ answers prove right.' : ''}</p></fieldset>
 <p><button class="btn">Save</button></p></form>
 ${
   agents.length > 0

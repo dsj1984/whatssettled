@@ -457,6 +457,44 @@ describe('jobs whose answer we know', () => {
     for (let n = 0; n < 3; n++) test(user, 1900);
   };
 
+  it('gives more jobs a day with every step of right answers, unless too many were wrong', () => {
+    desk.setSamples(samples(100), NOW);
+    const [steady, mixed] = [person(), person()];
+    expect(desk.pace(steady)).toBe(PACE.new);
+    const tests = (user: string, count: number, value: number) => {
+      for (let n = 0; n < count; n++) {
+        const now = NOW + n * DAY;
+        const [id = ''] = ids(take(user, 'openai', { now })) as string[];
+        send(user, id, year(value), now);
+      }
+    };
+    tests(steady, 3, 1900);
+    expect(desk.pace(steady)).toBe(1000);
+    tests(steady, 72, 1900);
+    expect(desk.pace(steady)).toBe(2500);
+    tests(mixed, 10, 1900);
+    tests(mixed, 10, 1700);
+    tests(mixed, 70, 1900);
+    expect(desk.pace(mixed)).toBe(1000);
+  });
+
+  it('gives a named account the most, but only once it is trusted', () => {
+    desk = memoryDesk({ needed: 3, random: () => chance, top: ['github:boss'] });
+    desk.sync(REAL, NOW);
+    desk.setSamples(samples(8), NOW);
+    const { user } = desk.signIn({
+      provider: 'github',
+      account: 'boss',
+      current: null,
+      token_hash: 'boss',
+      expires_at: NOW + DAY,
+      now: NOW,
+    });
+    expect(desk.pace(user)).toBe(PACE.new);
+    pass(user);
+    expect(desk.pace(user)).toBe(PACE.top);
+  });
+
   it('decides a real job only with people who got three right, also afterwards', () => {
     const [early, late] = [person(), person()];
     expect(real(early, 1999)).toBe('waiting');

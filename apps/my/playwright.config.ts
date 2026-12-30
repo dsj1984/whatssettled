@@ -6,6 +6,7 @@ const vars = {
   ORIGIN,
   OPEN: 'no',
   ALLOWED: 'github:1',
+  TOP_PACE: 'github:1',
   GITHUB_ID: 'id',
   GITHUB_SECRET: 'secret',
   GITHUB_SITE: STAND_IN,
