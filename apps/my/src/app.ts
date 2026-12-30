@@ -86,6 +86,18 @@ const refusalOf = (error: unknown): { redirectTo?: string } | null =>
     ? (error as { redirectTo?: string })
     : null;
 
+/** What the library says is wrong with the app's request. */
+const reasonOf = (error: unknown): string => {
+  const { detail, message: what } = error as Error & { detail?: string };
+  return (detail ?? what).slice(0, 300);
+};
+
+/** Google hands the answer on from this host to its own pages, and a browser checks each step. */
+const formTargets = (redirectUri: string): string => {
+  const { origin, hostname } = new URL(redirectUri);
+  return hostname.endsWith('.googleusercontent.com') ? `${origin} https://*.google.com` : origin;
+};
+
 const pageOf = (text: string | undefined) => {
   const page = Number(text ?? 1);
   return Number.isInteger(page) && page > 0 && page < 10_000 ? page : 1;
@@ -394,8 +406,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const refusal = refusalOf(error);
     if (!refusal) throw error;
     if (refusal.redirectTo) return c.redirect(refusal.redirectTo);
-    const text =
-      'The app’s request was not valid, or this page was open too long. Start again there.';
+    const text = `Start again in the app. If this page comes back, send us this reason: ${reasonOf(error)}`;
     return show(c, 'Not connected', message('Not connected', text), 400);
   };
   const copyHeaders = (c: C, headers: Headers) => {
@@ -416,7 +427,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       const { handle, headers } = await oauth.beginConsent(request);
       copyHeaders(c, headers);
       // The answer to the form leads back to the app, which a browser refuses without this.
-      c.set('formTarget', new URL(details.redirectUri).origin);
+      c.set('formTarget', formTargets(details.redirectUri));
       return show(c, 'Connect', connectPage(details, handle));
     } catch (error) {
       return refused(c, error);

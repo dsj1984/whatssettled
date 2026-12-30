@@ -428,7 +428,21 @@ describe('connecting an AI app', () => {
     setup.oauth.parseAuthRequest = async () => {
       throw Object.assign(new Error('bad client'), { name: 'AuthorizationError' });
     };
-    expect((await one.ask(ADDRESS)).status).toBe(400);
+    const refused = await one.ask(ADDRESS);
+    expect(refused.status).toBe(400);
+    expect(await refused.text()).toContain('bad client');
+  });
+
+  it('lets the form lead on to Google’s own pages, for Gemini', async () => {
+    const { describeConsent } = setup.oauth;
+    setup.oauth.describeConsent = async (request) => ({
+      ...(await describeConsent(request)),
+      redirectUri: 'https://oauth-redirect.googleusercontent.com/r/user_bound_custom-mcp-1',
+    });
+    const policy = (await (await visitor(1)).ask(ADDRESS)).headers.get('Content-Security-Policy');
+    expect(policy).toContain(
+      "form-action 'self' https://oauth-redirect.googleusercontent.com https://*.google.com",
+    );
   });
 });
 

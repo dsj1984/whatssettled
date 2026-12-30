@@ -117,6 +117,41 @@ test('from signing in to a history, and out again', async ({ page, request, base
     code_challenge: createHash('sha256').update(verifier).digest('base64url'),
     code_challenge_method: 'S256',
   });
+  // How Gemini registers: six addresses, here with one of ours, and a secret. It may ask for other scopes, or for none.
+  const about = await (await request.get('/.well-known/oauth-authorization-server')).json();
+  expect(about.client_id_metadata_document_supported).toBeUndefined();
+  expect(about.registration_endpoint).toBe(`${baseURL}/oauth/register`);
+  const gemini = await request.post('/oauth/register', {
+    data: {
+      client_name: 'Google',
+      redirect_uris: [
+        back,
+        ...['', '-sandbox', '-test'].flatMap((kind) =>
+          ['r', 'a'].map((path) => `https://oauth-redirect${kind}.googleusercontent.com/${path}/1`),
+        ),
+      ],
+      grant_types: ['authorization_code', 'refresh_token'],
+      token_endpoint_auth_method: 'client_secret_post',
+    },
+  });
+  const { client_id: gemini_id, client_secret } = await gemini.json();
+  for (const scope of ['', 'offline_access jobs', 'offline_access']) {
+    const asked = { client_id: gemini_id, redirect_uri: back, response_type: 'code', scope };
+    await page.goto(`/authorize?${new URLSearchParams({ ...asked, state: 'state' })}`);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connect Google?');
+    await page.getByRole('button', { name: 'Connect' }).click();
+    await page.waitForURL(/code=/);
+    const token = await request.post('/oauth/token', {
+      form: {
+        grant_type: 'authorization_code',
+        code: new URL(page.url()).searchParams.get('code') as string,
+        redirect_uri: back,
+        client_id: gemini_id,
+        client_secret,
+      },
+    });
+    expect((await call((await token.json()).access_token, 'tools/list')).status()).toBe(200);
+  }
   await page.goto(`/authorize?${query}`);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connect Test app?');
   await sound(page);
