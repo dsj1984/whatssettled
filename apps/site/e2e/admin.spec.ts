@@ -45,7 +45,7 @@ const USER: Volunteer = {
   joined_at: Date.UTC(2026, 11, 28),
   paused: false,
   trusted: true,
-  agents: ['<b>Codex</b>'],
+  agents: ['<b>Codex</b>', '<b>Codex</b>'],
   results: 0,
   work: [
     {
@@ -134,7 +134,7 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   await tab('Users').click();
   const rows = page.locator('#users-rows tr');
   await expect(rows.first()).toContainText('GitHub 11');
-  await expect(rows.first()).toContainText('<b>Codex</b>');
+  await expect(rows.first().locator('small')).toHaveText('<b>Codex</b>');
   await page.getByRole('button', { name: 'Reverse' }).click();
   await expect(rows.first()).toContainText('Google 22');
   await page.locator('#users-tools [name=job]').selectOption('year');

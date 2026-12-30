@@ -6,6 +6,8 @@ export interface UserRow {
   user: Volunteer;
   name: string;
   status: UserStatus;
+  /** Each name once: an app that was connected again has the same one. */
+  apps: string[];
   answers: number;
   confirmed: number;
   not_confirmed: number;
@@ -97,6 +99,7 @@ function rowOf(user: Volunteer, { kind, ai }: UserFilter): UserRow {
     user,
     name: nameOf(user),
     status: user.paused ? 'paused' : user.trusted ? 'trusted' : 'new',
+    apps: [...new Set(user.agents)],
     answers: sum(({ test }) => !test),
     confirmed: real('confirmed'),
     not_confirmed: real('not_confirmed'),

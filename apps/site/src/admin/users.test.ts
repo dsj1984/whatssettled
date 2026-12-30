@@ -42,6 +42,11 @@ it('keeps test jobs apart from answers', () => {
   });
 });
 
+it('names an app once, however often it was connected', () => {
+  const [row] = usersFor([user('1', { agents: ['Google', 'Claude', 'Google'] })], {});
+  expect(row?.apps).toEqual(['Google', 'Claude']);
+});
+
 it('filters people, and counts only the work that fits', () => {
   expect(names(usersFor(users, { text: 'codex' }))).toEqual(['GitHub 11']);
   expect(names(usersFor(users, { text: 'github:10' }))).toEqual(['Ada']);
