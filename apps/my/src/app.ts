@@ -13,6 +13,7 @@ import {
   accountOf,
   isProvider,
   PROVIDER_NAMES,
+  SignInError,
   signInAddress,
 } from './auth/providers.ts';
 import { randomToken, sha256 } from './auth/secrets.ts';
@@ -217,7 +218,9 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       account = await accountOf(setup.fetch, auth, provider, code, verifier);
     } catch (error) {
       console.error(`Sign-in: ${error instanceof Error ? error.message : 'unknown'}`);
-      return again(`${PROVIDER_NAMES[provider]} did not answer as expected.`);
+      return again(
+        `${PROVIDER_NAMES[provider]} did not answer as expected${error instanceof SignInError ? `: ${error.message}` : ''}.`,
+      );
     }
     const current = c.get('user')?.id ?? null;
     // Before anything is kept about a person who may not come in yet.
