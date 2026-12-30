@@ -6,5 +6,9 @@ for (const button of document.querySelectorAll('[data-copy]')) {
     field.select();
     await navigator.clipboard.writeText(field.value);
     document.getElementById('copied').textContent = 'Copied';
+    button.textContent = 'Copied';
+    setTimeout(() => {
+      button.textContent = 'Copy';
+    }, 2000);
   });
 }

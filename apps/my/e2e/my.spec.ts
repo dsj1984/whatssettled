@@ -141,8 +141,16 @@ test('from signing in to a history, and out again', async ({ page, request, base
   const job = { job: 'news-P3-2026-12', found: false, reason: 'Nothing new.' };
   expect(await text('send_answers', { answers: [job] })).toContain('NOT KEPT');
   const looked_at = ['https://a.example/1', 'https://a.example/2'];
-  expect(await text('send_answers', { answers: [{ ...job, looked_at }] })).toContain('kept.');
+  const kept = await text('send_answers', { answers: [{ ...job, looked_at }] });
+  expect(kept).toContain('kept.');
+  expect(kept).toContain('call next_jobs again');
   await page.goto('/you');
+  await page.getByRole('button', { name: 'Stop all agents' }).first().click();
+  await expect(page.getByText('All agents are stopped')).toBeVisible();
+  expect(await text('next_jobs')).toMatch(/^STOP/);
+  await page.getByRole('button', { name: 'Allow agents again' }).click();
+  await expect(page.getByText('is at work')).toBeVisible();
+  expect(await text('next_jobs')).not.toContain('pressed "Stop all agents"');
   await expect(page.getByText('used 1 min ago')).toBeVisible();
   await sound(page);
   await page.getByRole('button', { name: 'Remove Test app' }).click();

@@ -214,8 +214,15 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const setup = c.get('setup');
     const { desk, auth, open, allowed } = setup;
     let account: string;
+    let isNew: boolean;
     try {
-      account = await accountOf(setup.fetch, auth, provider, code, verifier);
+      ({ id: account, is_new: isNew } = await accountOf(
+        setup.fetch,
+        auth,
+        provider,
+        code,
+        verifier,
+      ));
     } catch (error) {
       console.error(`Sign-in: ${error instanceof Error ? error.message : 'unknown'}`);
       return again(
@@ -224,11 +231,20 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     }
     const current = c.get('user')?.id ?? null;
     // Before anything is kept about a person who may not come in yet.
-    const mayEnter =
-      open ||
+    const isKnown =
       current ||
       allowed.includes(`${provider}:${account}`) ||
       (await desk.knows(provider, account));
+    if (isNew && !isKnown) {
+      const text = `Your ${PROVIDER_NAMES[provider]} account is less than 30 days old. That keeps out accounts made for spam. We kept nothing about you.`;
+      return show(
+        c,
+        'Not yet',
+        message('Please come back later', text, [SITE, 'whatssettled.com']),
+        403,
+      );
+    }
+    const mayEnter = open || isKnown;
     if (!mayEnter) {
       return show(
         c,

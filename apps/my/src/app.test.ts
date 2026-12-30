@@ -211,6 +211,20 @@ describe('before it opens', () => {
     expect(desk.knows('github', '2')).toBe(false);
     await visitor(1);
   });
+
+  it('turns away an account made for the occasion, and nobody who came before', async () => {
+    const made = (days: number) => () =>
+      Response.json({ id: account, created_at: new Date(Date.now() - days * 86_400_000) });
+    setup.open = true;
+    account = 7;
+    web['https://api.github.test/user'] = made(40);
+    expect((await new Visitor().signIn()).status).toBe(302);
+    web['https://api.github.test/user'] = made(3);
+    expect((await new Visitor().signIn()).status).toBe(302);
+    account = 8;
+    expect((await new Visitor().signIn()).status).toBe(403);
+    expect(desk.knows('github', '8')).toBe(false);
+  });
 });
 
 describe('work by copy and paste', () => {
@@ -399,7 +413,7 @@ describe('the pages', () => {
     );
     await one.ask('/you/pause', { paused: 'yes' });
     expect(await (await one.ask('/work/take', { company: 'openai' })).text()).toContain(
-      'You paused everything',
+      'You stopped everything',
     );
     expect(await (await one.ask('/settings/delete', { sure: 'yes' })).text()).toContain(
       'Your account is deleted',

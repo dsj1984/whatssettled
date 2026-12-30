@@ -1,6 +1,7 @@
 import { jobsFileSchema, samplesFileSchema } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { indexDataset } from '../lib/dataset.ts';
+import { newestKnown } from '../lib/known-news.ts';
 import { isSettledProblem } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { states } from '../lib/testing.ts';
@@ -101,4 +102,14 @@ describe('the jobs whose answer we know', () => {
     const all = { ...states, medical: new Set(states.problems.keys()) };
     expect(samplesFile(all)).toMatchObject({ years: [], proofs: [] });
   });
+});
+
+it('asks for news only from after what the page tells already', () => {
+  const since = new Map(of('news').map((job) => [job.problem, 'since' in job ? job.since : '']));
+  const told = [...since.keys()].flatMap((id) => {
+    const day = newestKnown(states, id);
+    return day && day >= '2025-01-01' ? [[id, day] as const] : [];
+  });
+  expect(told).not.toEqual([]);
+  for (const [id, day] of told) expect((since.get(id) ?? '') > day).toBe(true);
 });

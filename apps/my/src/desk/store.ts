@@ -58,6 +58,8 @@ const STEPS: readonly (readonly string[])[] = [
     // How somebody did on such a job: `right`, `wrong` or `none`. Null for every real job.
     'ALTER TABLE answers ADD COLUMN test TEXT',
   ],
+  // It was 20 for everybody who never chose, and stopped an agent that should go on by itself.
+  ['UPDATE users SET weekly_limit = 2000 WHERE weekly_limit = 20'],
 ];
 
 export function migrate(store: Store): void {

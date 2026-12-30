@@ -273,6 +273,12 @@ input.code {
     Consolas,
     monospace;
 }
+textarea.code {
+  margin-bottom: 0;
+}
+#connect .row {
+  margin-bottom: 0.875rem;
+}
 textarea {
   display: block;
   width: 100%;

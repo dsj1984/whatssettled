@@ -1,5 +1,6 @@
 import type { Job, JobsFile, Problem, SamplesFile } from '@whatssettled/core';
 import { must, type SiteIndex } from '../lib/dataset.ts';
+import { newestKnown } from '../lib/known-news.ts';
 import { activeProblems } from '../lib/lists.ts';
 import { questionOf } from '../lib/problem-page.ts';
 import { seriesOf } from '../lib/series.ts';
@@ -60,6 +61,13 @@ const yearJob = (index: SiteIndex, problem: Problem): Job => ({
 const allowedProblems = (index: SiteIndex) =>
   activeProblems(index).filter(({ id }) => !index.medical.has(id));
 
+/** An agent that finds what the page tells already did its work for nothing. */
+function dayAfter(day: string | null): string {
+  if (!day) return NEWS_SINCE;
+  const next = new Date(Date.parse(day) + 86_400_000).toISOString().slice(0, 10);
+  return next > NEWS_SINCE ? next : NEWS_SINCE;
+}
+
 function isWatched(index: SiteIndex, problem: Problem): boolean {
   return (
     questionOf(index, problem.id) !== null &&
@@ -85,7 +93,7 @@ export function jobsFile(index: SiteIndex): JobsFile {
           id: `news-${problem.id}-${month}`,
           kind: 'news',
           ...describe(index, problem),
-          since: index.newsByProblem.get(problem.id)?.dated.slice(0, 10) ?? NEWS_SINCE,
+          since: dayAfter(newestKnown(index, problem.id)),
         }),
       ),
   ];

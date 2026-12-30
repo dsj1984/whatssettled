@@ -1,5 +1,5 @@
 import { type Answer, envelopeSchema, quoteOf, readAnswer } from './desk/answers.ts';
-import type { RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
+import type { Refusal, RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
 import type { Outcome, QuoteState } from './desk/rules.ts';
 import { checkQuote } from './quotes.ts';
 import { readStatement } from './statements.ts';
@@ -17,7 +17,7 @@ const pause = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 /** Takes jobs, and reads the texts of proofs from their owner, one at a time and not in a hurry. */
 export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
   const { desk } = tools;
-  let refusal: 'paused' | 'limit' | null = null;
+  let refusal: Refusal | null = null;
   // Another round when none of the jobs could be used.
   for (let round = 0; round < 3; round++) {
     const taken = await desk.take({ ...ask, now: tools.now() });

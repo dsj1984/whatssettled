@@ -16,6 +16,8 @@ export type Grade = 'right' | 'wrong' | 'none';
 export const NEEDED = 3;
 export const SHARE = 0.75;
 export const NEWEST = 20;
+/** After so many tests with most of them wrong, somebody gets no jobs for a week. */
+export const ENOUGH_TESTS = 6;
 /** How often a job is one of these, before somebody is believed and after. */
 export const OFTEN = 0.5;
 export const SELDOM = 0.1;

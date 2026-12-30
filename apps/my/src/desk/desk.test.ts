@@ -1,7 +1,7 @@
 import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type Answer, type Company, readAnswer } from './answers.ts';
-import type { Desk } from './desk.ts';
+import { type Desk, PACE } from './desk.ts';
 import { grade, type Known, type Sample } from './samples.ts';
 import { migrate } from './store.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
@@ -270,9 +270,28 @@ describe('handing out jobs', () => {
     send(user, 'year-P1', year(1999));
     expect(take(user, 'openai', { agent: 'a' })).toBe('limit');
     expect(ids(take(user))).toEqual(['year-P2']);
+  });
+
+  it('hands out nothing after a stop, and still takes the answer that was being written', () => {
+    desk.sync([yearJob(1), yearJob(2)], NOW);
+    const user = person();
+    take(user, 'openai', { agent: 'a' });
     desk.setPaused(user, true);
-    expect(desk.held(user, null, NOW)).toEqual([]);
-    expect(take(user)).toBe('paused');
+    expect(take(user, 'openai', { agent: 'a' })).toBe('paused');
+    expect(send(user, 'year-P1', year(1999))).not.toBeNull();
+  });
+
+  it('gives a new person fewer jobs a day', () => {
+    const many = Array.from({ length: PACE.new + 5 }, (_, n) => yearJob(n + 1));
+    desk = memoryDesk({ needed: 1 });
+    desk.sync(many, NOW);
+    const user = person();
+    for (let n = 1; n <= PACE.new; n++) {
+      expect(ids(take(user))).toHaveLength(1);
+      send(user, `year-P${n}`, year(1999));
+    }
+    expect(take(user)).toBe('today');
+    expect(take(user, 'openai', { now: NOW + DAY + 1 })).toHaveLength(1);
   });
 });
 
@@ -459,6 +478,13 @@ describe('jobs whose answer we know', () => {
     expect(desk.job('year-P1')?.state).toBe('confirmed');
     test(one, 1700);
     expect(desk.job('year-P1')).toMatchObject({ state: 'open', result: null });
+  });
+
+  it('gives no jobs for a week to somebody who gets most of them wrong', () => {
+    const user = person();
+    for (let n = 0; n < 6; n++) test(user, n < 2 ? 1900 : 1700);
+    expect(take(user)).toBe('careless');
+    expect(ids(take(user, 'openai', { now: NOW + 7 * DAY + 1 }))).toHaveLength(1);
   });
 
   it('looks like any other job, and says a day later how it went', () => {
