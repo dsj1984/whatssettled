@@ -32,12 +32,39 @@ const NOTHING = {
   none: 'No job fits your settings right now. Try more kinds or fields in Settings.',
 };
 
-/** An agent that asked for something this recently may still be at work on it. */
+/** Even a long job takes an agent less than this, so one that was silent for longer has stopped. */
+const SILENT = 600_000;
 const HOUR = 3_600_000;
 
-function status(user: User, agents: readonly Agent[], now: number): Html {
-  const working = agents.filter(({ last_used }) => last_used && now - last_used < HOUR);
-  return html`${user.paused ? html`<form class="card note" method="post" action="/work/pause"><p>All agents are stopped. To go on, press this and start your agent again.</p><button class="btn" name="paused" value="no">Allow agents again</button></form>` : working.length > 0 ? html`<form class="card note" method="post" action="/work/pause"><p><b>${working.map(({ name }) => name).join(', ')}</b> ${working.length === 1 ? 'is' : 'are'} at work. All that was sent is kept.</p><button class="btn" name="paused" value="yes">Stop all agents</button></form>` : ''}`;
+/** Each app once, with the last time it asked for a job or sent an answer. */
+function lastUses(agents: readonly Agent[], since: number): [name: string, last: number][] {
+  const uses = new Map<string, number>();
+  for (const { name, last_used } of agents)
+    if (last_used && last_used > since) uses.set(name, Math.max(last_used, uses.get(name) ?? 0));
+  return [...uses].sort(([, a], [, b]) => b - a);
+}
+
+export function status(
+  user: Pick<User, 'paused'>,
+  agents: readonly Agent[],
+  now: number,
+): Html | '' {
+  if (user.paused)
+    return html`<form class="card note" method="post" action="/work/pause"><p>All agents are stopped. To go on, press this and start your agent again.</p><button class="btn" name="paused" value="no">Allow agents again</button></form>`;
+  const uses = lastUses(agents, now - 24 * HOUR);
+  const working = uses.filter(([, last]) => now - last < SILENT).map(([name]) => name);
+  const silent = uses.filter(([, last]) => now - last >= SILENT);
+  if (uses.length === 0) return '';
+  // One that is silent for less than an hour could still come back, so it can be stopped here too.
+  const canStop = uses.some(([, last]) => now - last < HOUR);
+  return html`<form class="card note" method="post" action="/work/pause">${
+    working.length > 0
+      ? html`<p><b>${working.join(', ')}</b> ${working.length === 1 ? 'is' : 'are'} at work. All that was sent is kept.</p>`
+      : ''
+  }${silent.map(
+    ([name, last]) =>
+      html`<p><b>${name}</b> has stopped. It last worked ${day(last, now)}. To go on, start it again in its app.</p>`,
+  )}${canStop ? html`<button class="btn" name="paused" value="yes">Stop all agents</button>` : ''}</form>`;
 }
 
 const tile = (count: number, name: string) => html`<li class="card"><b>${count}</b>${name}</li>`;
