@@ -122,28 +122,10 @@ export class Admin extends WorkerEntrypoint<Bindings> {
   }
 }
 
-/**
- * Apps that can do both should register, rather than point to a document about themselves. The
- * library refuses such a document for small faults, and every app we know of can register. Apps
- * that connected with a document keep working.
- */
-async function askToRegister(response: Response): Promise<Response> {
-  if (!response.ok) return response;
-  const { client_id_metadata_document_supported: _, ...metadata } = (await response.json()) as {
-    client_id_metadata_document_supported?: boolean;
-  };
-  const headers = new Headers(response.headers);
-  headers.delete('content-length');
-  return new Response(JSON.stringify(metadata), { status: response.status, headers });
-}
-
 export default {
-  async fetch(request: Request, env: Bindings, context: Context) {
+  fetch(request: Request, env: Bindings, context: Context) {
     provider ??= providerOf(env);
-    const response = await provider.fetch(request, env, context);
-    return new URL(request.url).pathname.startsWith('/.well-known/oauth-authorization-server')
-      ? askToRegister(response)
-      : response;
+    return provider.fetch(request, env, context);
   },
   scheduled: (_event: unknown, env: Bindings) => syncJobs(env),
 };

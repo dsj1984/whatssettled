@@ -117,10 +117,8 @@ test('from signing in to a history, and out again', async ({ page, request, base
     code_challenge: createHash('sha256').update(verifier).digest('base64url'),
     code_challenge_method: 'S256',
   });
-  // How Gemini registers: six addresses, here with one of ours, and a secret. It may ask for other scopes, or for none.
-  const about = await (await request.get('/.well-known/oauth-authorization-server')).json();
-  expect(about.client_id_metadata_document_supported).toBeUndefined();
-  expect(about.registration_endpoint).toBe(`${baseURL}/oauth/register`);
+  // How Gemini may register: six addresses, here with one of ours, and a secret.
+  // It may ask for other scopes, or for none.
   const gemini = await request.post('/oauth/register', {
     data: {
       client_name: 'Google',
