@@ -472,12 +472,18 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   app.use('/settings/*', signedIn);
   app.get('/settings', signedIn, async (c) => {
     const { desk, now } = c.get('setup');
-    const [agents, fields] = await Promise.all([desk.agents(me(c).id), desk.fields()]);
+    const { id } = me(c);
+    const [agents, fields, pace] = await Promise.all([
+      desk.agents(id),
+      desk.fields(),
+      desk.pace(id),
+    ]);
     return show(
       c,
       'Settings',
       settingsPage({
         user: me(c),
+        pace,
         agents,
         fields,
         available: providers(c.get('setup')) satisfies Provider[],

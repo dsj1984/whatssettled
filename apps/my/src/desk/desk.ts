@@ -23,13 +23,25 @@ const WEEK = 7 * DAY;
 const HOLD = { paste: DAY, agent: 2 * HOUR };
 /**
  * Jobs in 24 hours. Few until somebody got enough tests right, so that a flood of careless or
- * false answers stays small however many agents run.
+ * false answers stays small however many agents run. Then more with every step of right tests, as
+ * long as nearly all of them were right.
  */
-export const PACE = { new: 30, trusted: 1000 };
+export const PACE = {
+  new: 30,
+  trusted: [
+    { right: 0, jobs: 1000 },
+    { right: 75, jobs: 2500 },
+    { right: 150, jobs: 5000 },
+    { right: 225, jobs: 10_000 },
+  ],
+  top: 10_000,
+};
+/** The share of all tests of a person that must be right for more than the first step. */
+const NEARLY_ALL = 0.9;
 export const PAGE_SIZE = 50;
 /** Jobs a week that connected agents may take. The last is more than PACE allows, so no limit. */
-export const WEEKLY_LIMITS = [20, 50, 200, 10_000];
-export const NO_LIMIT = 10_000;
+export const WEEKLY_LIMITS = [20, 50, 200, 100_000];
+export const NO_LIMIT = 100_000;
 
 export type Provider = 'github' | 'google';
 /** After so many answers without a decision, nobody else is asked. */
@@ -118,8 +130,14 @@ export class Desk {
   readonly #store: Store;
   readonly #needed: number;
   readonly #random: () => number;
+  /** Accounts that get the most jobs as soon as they are trusted, such as `github:1`. */
+  readonly #top: readonly string[];
 
-  constructor(store: Store, { needed = NEEDED, random = Math.random } = {}) {
+  constructor(
+    store: Store,
+    { needed = NEEDED, random = Math.random, top = [] as readonly string[] } = {},
+  ) {
+    this.#top = top;
     this.#store = store;
     this.#needed = needed;
     this.#random = random;
@@ -424,6 +442,19 @@ export class Desk {
     return right >= this.#needed && right >= SHARE * all;
   }
 
+  /** How many jobs this person gets in 24 hours. */
+  pace(user: string): number {
+    if (!this.isTrusted(user)) return PACE.new;
+    if (this.accounts(user).some((account) => this.#top.includes(account))) return PACE.top;
+    const count = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND test = ?';
+    const right = this.#count(count, user, 'right');
+    const isSteady = right >= NEARLY_ALL * (right + this.#count(count, user, 'wrong'));
+    const steps = PACE.trusted.filter(
+      (step) => step.right === 0 || (isSteady && right >= step.right),
+    );
+    return Math.max(...steps.map(({ jobs }) => jobs));
+  }
+
   /** Whether so many tests went wrong that no more jobs go out until a week has passed. */
   isCareless(user: string, now: number): boolean {
     const { right, all, last_at } = this.#tests(user);
@@ -488,7 +519,7 @@ export class Desk {
     const sent = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND sent_at > ?';
     if (this.isCareless(id, now)) return { ok: false, why: 'careless' };
     const isTrusted = this.isTrusted(id);
-    const left = PACE[isTrusted ? 'trusted' : 'new'] - this.#count(sent, id, now - DAY);
+    const left = this.pace(id) - this.#count(sent, id, now - DAY);
     const allOut = this.#count('SELECT count(*) AS n FROM leases WHERE user_id = ?', id);
     if (left - allOut <= 0) return { ok: false, why: 'today' };
     if (agent) {

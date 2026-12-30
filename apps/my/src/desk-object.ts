@@ -13,13 +13,16 @@ interface SqlState {
 export class DeskObject extends DurableObject {
   readonly #desk: Desk;
 
-  constructor(state: SqlState, env: unknown) {
+  constructor(state: SqlState, env: { TOP_PACE: string }) {
     super(state, env);
     const { sql, transactionSync } = state.storage;
-    this.#desk = new Desk({
-      all: (query, ...values) => sql.exec(query, ...values).toArray(),
-      transaction: (run) => transactionSync.call(state.storage, run) as ReturnType<typeof run>,
-    });
+    this.#desk = new Desk(
+      {
+        all: (query, ...values) => sql.exec(query, ...values).toArray(),
+        transaction: (run) => transactionSync.call(state.storage, run) as ReturnType<typeof run>,
+      },
+      { top: env.TOP_PACE.split(' ') },
+    );
   }
 
   /** One door for every method, so that there is no list of them to keep. */

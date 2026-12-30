@@ -61,6 +61,7 @@ const STEPS: readonly (readonly string[])[] = [
   // It was 20 for everybody who never chose, and stopped an agent that should go on by itself.
   ['UPDATE users SET weekly_limit = 2000 WHERE weekly_limit = 20'],
   ['UPDATE users SET weekly_limit = 10000 WHERE weekly_limit = 2000'],
+  ['UPDATE users SET weekly_limit = 100000 WHERE weekly_limit = 10000'],
 ];
 
 export function migrate(store: Store): void {
