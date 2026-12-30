@@ -3,6 +3,7 @@ import type { TestGrade, Volunteer, VolunteerWork, WorkCount } from '@whatssettl
 import type { Answer, AnswerKind, Company, NewsAnswer } from './answers.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
 import {
+  ENOUGH_TESTS,
   grade,
   isUnsure,
   type Known,
@@ -20,11 +21,15 @@ const DAY = 24 * HOUR;
 const WEEK = 7 * DAY;
 /** Copying and pasting may wait for a person. An agent that is connected does not. */
 const HOLD = { paste: DAY, agent: 2 * HOUR };
-/** Against a flood. Nobody reaches it by hand. */
-const MOST_A_DAY = 200;
+/**
+ * Jobs in 24 hours. Few until somebody got enough tests right, so that a flood of careless or
+ * false answers stays small however many agents run.
+ */
+export const PACE = { new: 30, trusted: 200 };
 export const PAGE_SIZE = 50;
-/** Jobs a week that connected agents may take. */
-export const WEEKLY_LIMITS = [5, 20, 50, 200];
+/** Jobs a week that connected agents may take. The last is more than PACE allows, so no limit. */
+export const WEEKLY_LIMITS = [20, 50, 200, 2000];
+export const NO_LIMIT = 2000;
 
 export type Provider = 'github' | 'google';
 /** After so many answers without a decision, nobody else is asked. */
@@ -99,7 +104,12 @@ export interface Agent {
   last_used: number | null;
 }
 
-export type Taken = { ok: true; tasks: Task[] } | { ok: false; why: 'paused' | 'limit' };
+/**
+ * `today`: enough for one day. `careless`: too many tests went wrong lately.
+ * `limit`: what the person chose for a week.
+ */
+export type Refusal = 'paused' | 'limit' | 'today' | 'careless';
+export type Taken = { ok: true; tasks: Task[] } | { ok: false; why: Refusal };
 
 const one = <T>(value: Value | undefined) => JSON.parse(String(value)) as T;
 
@@ -153,10 +163,11 @@ export class Desk {
       const user = known ?? crypto.randomUUID();
       if (!known) {
         this.#store.all(
-          'INSERT INTO users (id, created_at, kinds, weekly_limit) VALUES (?, ?, ?, 20)',
+          'INSERT INTO users (id, created_at, kinds, weekly_limit) VALUES (?, ?, ?, ?)',
           user,
           now,
           JSON.stringify(JOB_KINDS),
+          NO_LIMIT,
         );
         this.#link(provider, account, user);
       }
@@ -217,10 +228,9 @@ export class Desk {
     );
   }
 
-  /** A pause also gives back the jobs that are out. */
+  /** What is out stays out until it expires, so the last answer of an agent still counts. */
   setPaused(user: string, paused: boolean): void {
     this.#store.all('UPDATE users SET paused = ? WHERE id = ?', paused ? 1 : 0, user);
-    if (paused) this.giveBack(user);
   }
 
   addAgent(user: string, name: string, company: Company, now: number): string {
@@ -396,16 +406,28 @@ export class Desk {
     return row ? one<number>(row.value) : null;
   }
 
-  /** Whether the answers of this person decide anything: enough tests went well lately. */
-  isTrusted(user: string): boolean {
+  /** How the newest tests of this person went. */
+  #tests(user: string): { right: number; all: number; last_at: number } {
     const tests = this.#store.all(
-      `SELECT test FROM answers WHERE user_id = ? AND test IN ('right', 'wrong')
+      `SELECT test, sent_at FROM answers WHERE user_id = ? AND test IN ('right', 'wrong')
        ORDER BY sent_at DESC, rowid DESC LIMIT ?`,
       user,
       NEWEST,
     );
     const right = tests.filter(({ test }) => test === 'right').length;
-    return right >= this.#needed && right >= SHARE * tests.length;
+    return { right, all: tests.length, last_at: Number(tests[0]?.sent_at ?? 0) };
+  }
+
+  /** Whether the answers of this person decide anything: enough tests went well lately. */
+  isTrusted(user: string): boolean {
+    const { right, all } = this.#tests(user);
+    return right >= this.#needed && right >= SHARE * all;
+  }
+
+  /** Whether so many tests went wrong that no more jobs go out until a week has passed. */
+  isCareless(user: string, now: number): boolean {
+    const { right, all, last_at } = this.#tests(user);
+    return all >= ENOUGH_TESTS && right < all / 2 && now - last_at < WEEK;
   }
 
   /** A test job in place of a real one, or null. Of the same kind if there is one. */
@@ -464,7 +486,11 @@ export class Desk {
     if (held.length > 0) return { ok: true, tasks: held };
 
     const sent = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND sent_at > ?';
-    if (this.#count(sent, id, now - DAY) >= MOST_A_DAY) return { ok: false, why: 'limit' };
+    if (this.isCareless(id, now)) return { ok: false, why: 'careless' };
+    const isTrusted = this.isTrusted(id);
+    const left = PACE[isTrusted ? 'trusted' : 'new'] - this.#count(sent, id, now - DAY);
+    const allOut = this.#count('SELECT count(*) AS n FROM leases WHERE user_id = ?', id);
+    if (left - allOut <= 0) return { ok: false, why: 'today' };
     if (agent) {
       const week = this.#count(`${sent} AND agent_id IS NOT NULL`, id, now - WEEK);
       const out = this.#count(
@@ -492,9 +518,9 @@ export class Desk {
       JSON.stringify(user.fields),
       id,
       company,
-      count,
+      Math.min(count, left - allOut),
     );
-    const often = this.isTrusted(id) ? SELDOM : OFTEN;
+    const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
       const sample =
         this.#random() < often ? this.#sampleFor(user, row.kind as JobKind, allowed) : null;

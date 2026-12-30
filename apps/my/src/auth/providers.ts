@@ -45,14 +45,21 @@ const HEADERS = { Accept: 'application/json', 'User-Agent': 'WhatsSettled' };
 /** What went wrong with a provider, in a few words that may be shown. */
 export class SignInError extends Error {}
 
-/** The number of the account that a code stands for. Throws when the provider refuses. */
+export interface Account {
+  id: string;
+  /** Made in the last month, as far as the provider says. Accounts made for spam are. */
+  is_new: boolean;
+}
+const MONTH = 30 * 86_400_000;
+
+/** The account that a code stands for. Throws when the provider refuses. */
 export async function accountOf(
   fetcher: typeof fetch,
   settings: AuthSettings,
   provider: Provider,
   code: string,
   verifier: string,
-): Promise<string> {
+): Promise<Account> {
   const client = settings[provider];
   if (!client) throw new Error(`${provider} is not set up`);
   const ask = async (address: string, init: RequestInit) => {
@@ -88,12 +95,15 @@ export async function accountOf(
         headers: HEADERS,
       }),
     );
-    const { id } = z.object({ id: z.int().positive() }).parse(
-      await ask(`${settings.github_api}/user`, {
-        headers: { ...HEADERS, Authorization: `Bearer ${token.access_token}` },
-      }),
-    );
-    return String(id);
+    const { id, created_at } = z
+      .object({ id: z.int().positive(), created_at: z.iso.datetime().optional() })
+      .parse(
+        await ask(`${settings.github_api}/user`, {
+          headers: { ...HEADERS, Authorization: `Bearer ${token.access_token}` },
+        }),
+      );
+    const is_new = created_at !== undefined && Date.now() - Date.parse(created_at) < MONTH;
+    return { id: String(id), is_new };
   }
   const { id_token } = z
     .object({ id_token: z.string() })
@@ -110,5 +120,5 @@ export async function accountOf(
       iss: z.enum(['https://accounts.google.com', 'accounts.google.com']),
     })
     .parse(claims);
-  return sub;
+  return { id: sub, is_new: false };
 }

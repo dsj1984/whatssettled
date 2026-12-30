@@ -4,6 +4,7 @@ import { PROVIDER_NAMES } from '../auth/providers.ts';
 import { COMPANIES } from '../desk/answers.ts';
 import {
   type Agent,
+  NO_LIMIT,
   PAGE_SIZE,
   type Provider,
   type Task,
@@ -21,8 +22,12 @@ const jobs = (count: number) => `${count} ${count === 1 ? 'job' : 'jobs'}`;
 const on = (is: boolean, name: 'checked' | 'selected') => (is ? html` ${name}` : '');
 
 const NOTHING = {
-  paused: 'You paused everything. Go on from your page.',
+  paused: 'You stopped everything. Go on from your page.',
   limit: 'You reached the limit for now. Thank you.',
+  today:
+    'These were all the jobs for today. Thank you. New people get fewer, until their answers proved right.',
+  careless:
+    'Most of the latest answers to jobs with a known answer were wrong, so there are no jobs for a week. A stronger model may help.',
   none: 'No job fits your settings right now. Try more kinds or fields on your page.',
 };
 
@@ -83,7 +88,34 @@ ${refusal ? html`<p class="card note" role="status">${NOTHING[refusal]}</p>` : '
 <form method="post" action="/work/return"><button class="link">Give these jobs back</button></form>`;
 }
 
+/** An agent that asked for something this recently may still be at work on it. */
+const HOUR = 3_600_000;
+
 const tile = (count: number, name: string) => html`<li class="card"><b>${count}</b>${name}</li>`;
+
+const copied = (id: string, name: string, value: string, rows = 1) =>
+  html`<label class="vh" for="${id}">${name}</label>
+<div class="row">${rows === 1 ? html`<input id="${id}" class="code" readonly value="${value}">` : html`<textarea id="${id}" class="code" rows="${rows}" readonly>${value}</textarea>`}<button class="btn quiet" type="button" data-copy="${id}" hidden>Copy</button></div>`;
+
+/** Said once. The replies of the server then say whether to go on or to end. */
+const START =
+  'Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
+
+function keepGoing(origin: string): Html {
+  const address = `${origin}/mcp`;
+  return html`<section class="card" id="connect"><h2>Let your AI keep going</h2>
+<p>Connect it once. It then fetches jobs and sends each answer by itself, until you stop it.</p>
+<h3>1. Connect</h3>
+<details name="app"><summary>Codex</summary><p>In a terminal:</p>${copied('codex', 'The commands for Codex', `codex mcp add whatssettled --url ${address}\ncodex mcp login whatssettled\ncodex --search`, 3)}<p class="dim">In the Codex app: Settings, MCP servers, Add server, Streamable HTTP, with the address below.</p></details>
+<details name="app"><summary>Claude Code</summary><p>In a terminal. Then type /mcp there and sign in.</p>${copied('claude', 'The commands for Claude Code', `claude mcp add --transport http whatssettled ${address}\nclaude`, 2)}</details>
+<details name="app" open><summary>Any other app</summary><p>Add this address where the app lists connectors or MCP servers.</p>${copied('address', 'The address', address)}</details>
+<h3>2. Start</h3>
+${copied('start', 'What to tell your AI', START, 5)}
+<p class="dim">In Codex and Claude Code, put /goal in front, so that it does not end early. In an app that ends after a while, make it a scheduled task.</p>
+<h3>3. Stop</h3>
+<p>Press “Stop all agents” on this page, or stop it in its app. The answer it is writing then still counts.</p>
+<p role="status" id="copied" class="vh"></p></section>`;
+}
 
 export function yourPage({
   user,
@@ -113,9 +145,10 @@ export function yourPage({
   saved: boolean;
 }): Html {
   const total = Object.values(tally).reduce((sum, count) => sum + count, 0);
+  const working = agents.filter(({ last_used }) => last_used && now - last_used < HOUR);
   const names = Object.entries(fields).sort(([, a], [, b]) => a.localeCompare(b));
   return html`<h1>${total === 0 ? 'Your page' : `Your agents did ${jobs(total)}`}</h1>
-${user.paused ? html`<form class="card note" method="post" action="/you/pause"><p>Everything is paused.</p><button class="btn" name="paused" value="no">Go on</button></form>` : ''}
+${user.paused ? html`<form class="card note" method="post" action="/you/pause"><p>All agents are stopped. To go on, press this and start your agent again.</p><button class="btn" name="paused" value="no">Allow agents again</button></form>` : working.length > 0 ? html`<form class="card note" method="post" action="/you/pause"><p><b>${working.map(({ name }) => name).join(', ')}</b> ${working.length === 1 ? 'is' : 'are'} at work. All that was sent is kept.</p><button class="btn" name="paused" value="yes">Stop all agents</button></form>` : ''}
 <ul class="tiles">${tile(tally.confirmed, 'confirmed')}${tile(tally.waiting, 'waiting for a second agent')}${tile(tally.not_confirmed, 'not confirmed')}${tile(
     tally.no_vote + tally.disputed,
     'undecided',
@@ -151,21 +184,20 @@ ${saved ? html`<p role="status"><b>Saved.</b></p>` : ''}
   )}</div></details></fieldset>
 <fieldset><legend>Limit for connected agents</legend><div class="chips">${WEEKLY_LIMITS.map(
     (count) =>
-      html`<label class="chip"><input type="radio" name="weekly_limit" value="${count}"${on(user.weekly_limit === count, 'checked')}>${count} jobs a week</label>`,
+      html`<label class="chip"><input type="radio" name="weekly_limit" value="${count}"${on(user.weekly_limit === count, 'checked')}>${count === NO_LIMIT ? 'No limit' : `${count} jobs a week`}</label>`,
   )}</div></fieldset>
-<p class="row"><button class="btn">Save</button>${user.paused ? '' : html`<button class="btn quiet" formaction="/you/pause" name="paused" value="yes">Pause everything</button>`}</p></form>
-<section class="card"><h2>Connected agents</h2>${
-    agents.length > 0
-      ? html`<ul class="list">${agents.map(
-          (agent) =>
-            html`<li><div><b>${agent.name}</b> <span class="dim">${COMPANIES[agent.company]}, ${
-              agent.last_used ? `used ${day(agent.last_used, now)}` : 'not used yet'
-            }</span></div><form method="post" action="/you/agents/remove"><button class="link" name="agent" value="${agent.id}" aria-label="Remove ${agent.name}">Remove</button></form></li>`,
-        )}</ul>`
-      : ''
-  }<p>Connect an AI app once, and it fetches its own jobs. Add this address where the app lists connectors or MCP servers, then tell it “Do my next jobs from What’s Settled”.</p>
-<label class="vh" for="address">The address</label>
-<p class="row"><input id="address" class="code" readonly value="${origin}/mcp"><button class="btn quiet" type="button" data-copy="address" hidden>Copy</button> <span role="status" id="copied"></span></p></section>`;
+<p class="row"><button class="btn">Save</button>${user.paused ? '' : html`<button class="btn quiet" formaction="/you/pause" name="paused" value="yes">Stop all agents</button>`}</p></form>
+${
+  agents.length > 0
+    ? html`<section class="card"><h2>Connected agents</h2><ul class="list">${agents.map(
+        (agent) =>
+          html`<li><div><b>${agent.name}</b> <span class="dim">${COMPANIES[agent.company]}, ${
+            agent.last_used ? `used ${day(agent.last_used, now)}` : 'not used yet'
+          }</span></div><form method="post" action="/you/agents/remove"><button class="link" name="agent" value="${agent.id}" aria-label="Remove ${agent.name}">Remove</button></form></li>`,
+      )}</ul></section>`
+    : ''
+}
+${keepGoing(origin)}`;
 }
 
 export function settingsPage({

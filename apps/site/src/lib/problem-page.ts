@@ -34,6 +34,7 @@ import {
   speakerName,
 } from './disagreements.ts';
 import { buildFinding, evidenceNotice, type Finding, type Notice } from './finding.ts';
+import { newestKnown } from './known-news.ts';
 import { buildListed, type Listed } from './listed.ts';
 import { type ListedAnswer, tellAnswer } from './listed-answer.ts';
 import { mainPart, opensWithOpen } from './main-part.ts';
@@ -245,6 +246,8 @@ const monthOf = (date: string) => MONTH.format(new Date(date.slice(0, 7)));
 
 function volunteerLines(index: SiteIndex, problemId: string, newsUrl?: string): NewsLine[] {
   if (index.medical.has(problemId)) return [];
+  // A find from the same month or earlier is most likely what the page tells already.
+  const known = newestKnown(index, problemId)?.slice(0, 7);
   const line = (one: VolunteerAnswer): { text: string; url: string } => {
     if (one.kind === 'claim') {
       return {
@@ -266,7 +269,11 @@ function volunteerLines(index: SiteIndex, problemId: string, newsUrl?: string): 
     };
   };
   return (index.volunteersByProblem.get(problemId) ?? [])
-    .filter((one) => one.kind !== 'news' || one.source_url !== newsUrl)
+    .filter(
+      (one) =>
+        one.kind !== 'news' ||
+        (one.source_url !== newsUrl && (one.date ?? '').slice(0, 7) > (known ?? '')),
+    )
     .map((one) => {
       const { text, url } = line(one);
       return { at: one.decided_at, text, url, source: new URL(url).hostname.replace(/^www\./, '') };

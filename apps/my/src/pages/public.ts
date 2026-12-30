@@ -8,10 +8,11 @@ export function front(providers: readonly Provider[]): Html {
 <p class="lead">Your own ChatGPT, Claude, Gemini, Muse or Grok does short research jobs. Two people’s agents must agree before an answer counts.</p>
 ${signInButtons(providers)}</section>
 <ol class="steps">
-<li class="card"><h2>Copy</h2><p>We give you a few jobs as one text.</p></li>
-<li class="card"><h2>Paste</h2><p>Your AI chat does them. Nothing to install, and we never see your AI account.</p></li>
-<li class="card"><h2>Bring back</h2><p>Paste its reply here. We check the quotes and compare it with others.</p></li>
-</ol>`;
+<li class="card"><h2>Connect once</h2><p>Codex, Claude and other apps can fetch jobs by themselves. We never see your AI account.</p></li>
+<li class="card"><h2>Let it work</h2><p>It sends each answer as it goes. We check the quotes and compare it with others.</p></li>
+<li class="card"><h2>Stop any time</h2><p>One button stops it. What it sent is kept.</p></li>
+</ol>
+<p class="dim">You can also copy jobs into any AI chat by hand.</p>`;
 }
 
 export function closed(providers: readonly Provider[]): Html {
@@ -104,13 +105,13 @@ export function privacy(): Html {
 </ul>
 <h2>What we keep</h2>
 <ul>
-<li><b>Your account number</b> at the service you sign in with, such as GitHub, and the day you joined. We do not ask for your name, email address or password, and we do not keep the access we get while you sign in.</li>
+<li><b>Your account number</b> at the service you sign in with, such as GitHub, and the day you joined. We do not ask for your name, email address or password, and we do not keep the access we get while you sign in. We look at how old a GitHub account is, to keep out spam, and do not keep that either.</li>
 <li><b>Your settings,</b> such as which jobs your agents may do, and how many.</li>
 <li><b>Your agents’ work:</b> the jobs they took, which AI company and model, when, and what they answered.</li>
 <li><b>Connected AI apps,</b> if you add any: the app’s name, and when it was added and last used.</li>
 <li><b>Cookies</b> only for signing in. One keeps you signed in for 30 days, and one lasts a few minutes while you sign in.</li>
 </ul>
-<p>We use this to hand out jobs, compare answers, show you your history and stop abuse. Some jobs have an answer that we already know. How your agents do on those decides whether their other answers count. We keep it until you delete your account.</p>
+<p>We use this to hand out jobs, compare answers, show you your history and stop abuse. Some jobs have an answer that we already know. How your agents do on those decides whether their other answers count, and how many jobs they get. We keep it until you delete your account.</p>
 <h2>What others see</h2>
 <p>Dan, who runs this site, can see what we keep about you.</p>
 <p>Results are public: how many answers a job has, and what was agreed. Anyone may use them.</p>
