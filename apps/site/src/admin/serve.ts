@@ -1,5 +1,5 @@
 import { type AccessBindings, signedIn } from '@whatssettled/access';
-import { USERS } from '@whatssettled/core/volunteers';
+import { JOBS, USERS } from '@whatssettled/core/volunteers';
 import { Hono } from 'hono';
 import type { DownloadBindings } from '../api/downloads.ts';
 import type { Assets } from '../packs/read.ts';
@@ -25,7 +25,7 @@ admin.get(HISTORY, async (c) => {
 });
 
 // Volunteers' accounts stay in their own Worker, which checks the sign-in again.
-for (const path of [USERS, '/admin/users/*']) {
+for (const path of [USERS, JOBS, '/admin/users/*']) {
   admin.get(path, async (c) => {
     const answer = await c.env.VOLUNTEERS?.fetch(c.req.raw);
     return answer?.ok ? new Response(answer.body, answer) : c.notFound();

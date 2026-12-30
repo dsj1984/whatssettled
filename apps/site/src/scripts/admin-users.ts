@@ -27,7 +27,7 @@ const PAGE = 50;
 const dayOf = (time: number) => (time ? day(toDay(new Date(time).toISOString())) : '–');
 
 /** Who volunteers and what they did. It comes from the portal each time, and is in no file. */
-export async function startUsers(): Promise<void> {
+export async function startUsers(): Promise<Volunteer[]> {
   const users = (await (await read(USERS)).json()) as Volunteer[];
   const form = find<HTMLFormElement>('users-tools');
   const turn = find<HTMLButtonElement>('users-turn');
@@ -149,6 +149,7 @@ export async function startUsers(): Promise<void> {
   draw();
   await open();
   find('users-status').hidden = true;
+  return users;
 }
 
 export function failUsers(error: unknown): void {

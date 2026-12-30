@@ -1,6 +1,12 @@
 import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testing';
 import type { Job } from '@whatssettled/core/jobs';
-import { USERS, type Volunteer, workPath } from '@whatssettled/core/volunteers';
+import {
+  JOBS,
+  type JobsOverview,
+  USERS,
+  type Volunteer,
+  workPath,
+} from '@whatssettled/core/volunteers';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { createAdmin } from './admin.ts';
 import { memoryDesk, remote } from './desk/testing.ts';
@@ -89,9 +95,14 @@ it('lists the work of one person', async () => {
   expect((await get(`/admin/users/${worker}.json?page=x`, access.good)).status).toBe(404);
 });
 
+it('gives an overview of the jobs', async () => {
+  const overview = (await (await get(JOBS, access.good)).json()) as JobsOverview;
+  expect(overview.kinds[0]).toMatchObject({ kind: 'claim', left: 1, begun: 1 });
+});
+
 it('has nothing for anybody else, or without the settings', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {});
-  for (const path of [USERS, workPath(worker, 1)]) {
+  for (const path of [USERS, JOBS, workPath(worker, 1)]) {
     for (const [name, token] of Object.entries(access.bad)) {
       expect((await get(path, token)).status, `${name}: ${path}`).toBe(404);
     }

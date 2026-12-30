@@ -1,5 +1,14 @@
 import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
-import type { TestGrade, Volunteer, VolunteerWork, WorkCount } from '@whatssettled/core/volunteers';
+import type {
+  JobCount,
+  JobDay,
+  JobsOut,
+  JobsOverview,
+  TestGrade,
+  Volunteer,
+  VolunteerWork,
+  WorkCount,
+} from '@whatssettled/core/volunteers';
 import type { PassedDraft } from '../drafts.ts';
 import type { Answer, AnswerKind, Company, Draft, DraftReview, NewsAnswer } from './answers.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
@@ -418,6 +427,7 @@ export class Desk {
         now - TOLD_AFTER,
       );
       this.#note('synced_at', now);
+      this.#noteLeft(now);
       this.#store.all('DELETE FROM sessions WHERE expires_at <= ?', now);
       this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
       return totals;
@@ -856,6 +866,57 @@ export class Desk {
         ) as unknown as WorkCount[],
       };
     });
+  }
+
+  /** How many jobs are left, who has some now, and what was done on each day. */
+  jobsOverview(now: number): JobsOverview {
+    const counts = this.#store.all(
+      `SELECT kind, sum(state = 'open') AS left, sum(state = 'open' AND answers > 0) AS begun,
+         sum(state = 'open' AND id IN (SELECT job_id FROM leases WHERE expires_at > ?)) AS out,
+         sum(state = 'confirmed') AS done, sum(state = 'disputed') AS disputed
+       FROM jobs WHERE state != 'known' GROUP BY kind`,
+      now,
+    ) as unknown as JobCount[];
+    const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+    return {
+      synced_at: this.health().synced_at,
+      kinds: JOB_KINDS.map(
+        (kind) => counts.find((each) => each.kind === kind) ?? { kind, ...none },
+      ),
+      out: this.#store.all(
+        `SELECT leases.user_id AS user, agents.name AS app, leases.company, jobs.kind,
+           count(*) AS n, max(expires_at) AS until
+         FROM leases JOIN jobs ON jobs.id = leases.job_id
+         LEFT JOIN agents ON agents.id = leases.agent_id
+         WHERE expires_at > ? AND jobs.state = 'open'
+         GROUP BY leases.user_id, leases.agent_id, leases.company, jobs.kind
+         ORDER BY n DESC, user, app, jobs.kind`,
+        now,
+      ) as unknown as JobsOut[],
+      days: this.#store.all(
+        `SELECT date, kind, sum(answers) AS answers, sum(done) AS done FROM (
+           SELECT date(sent_at / 1000, 'unixepoch') AS date, kind, 1 AS answers, 0 AS done
+           FROM answers JOIN jobs ON jobs.id = answers.job_id WHERE test IS NULL
+           UNION ALL
+           SELECT date(decided_at / 1000, 'unixepoch'), kind, 0, 1
+           FROM jobs WHERE state = 'confirmed' AND decided_at IS NOT NULL)
+         GROUP BY date, kind ORDER BY date, kind`,
+      ) as unknown as JobDay[],
+      left: this.#left(),
+    };
+  }
+
+  #left(): JobsOverview['left'] {
+    return one(this.#first("SELECT value FROM facts WHERE name = 'left'")?.value ?? '{}');
+  }
+
+  /** The last count of a day stays, because what was left cannot be worked out later. */
+  #noteLeft(now: number) {
+    const rows = this.#store.all(
+      "SELECT kind, count(*) AS n FROM jobs WHERE state = 'open' GROUP BY kind",
+    );
+    const today = Object.fromEntries(rows.map(({ kind, n }) => [kind, n]));
+    this.#note('left', { ...this.#left(), [new Date(now).toISOString().slice(0, 10)]: today });
   }
 
   /** The history of one person, and which jobs were tests. */

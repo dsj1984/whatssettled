@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page } from '@playwright/test';
-import type { Volunteer, VolunteerWork } from '@whatssettled/core/volunteers';
+import type { JobsOverview, Volunteer, VolunteerWork } from '@whatssettled/core/volunteers';
 import { CLIENT } from '../scripts/dist.ts';
 import type { HealthDay } from '../src/admin/files.ts';
 import { test } from './test.ts';
@@ -17,6 +17,7 @@ test('nobody gets to /admin without Cloudflare Access, however they write it', a
     '/admin/index.html',
     '/admin/history.json',
     '/admin/users.json',
+    '/admin/jobs.json',
   ];
   const written = [
     '/%61dmin',
@@ -76,6 +77,30 @@ const WORK: VolunteerWork[] = [
   },
 ];
 
+const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+const JOBS: JobsOverview = {
+  synced_at: Date.UTC(2026, 11, 30),
+  kinds: [
+    { ...none, kind: 'claim', left: 1500, begun: 12, out: 3, done: 40, disputed: 1 },
+    { ...none, kind: 'year', left: 2800 },
+  ],
+  out: [
+    {
+      user: 'a-1',
+      app: '<b>Codex</b>',
+      company: 'openai',
+      kind: 'claim',
+      n: 3,
+      until: Date.UTC(2026, 11, 30, 2),
+    },
+  ],
+  days: [
+    { date: '2026-12-29', kind: 'claim', answers: 80, done: 40 },
+    { date: '2026-12-29', kind: 'year', answers: 5, done: 0 },
+  ],
+  left: { '2026-12-30': { claim: 1500, year: 2800 } },
+};
+
 /** Shows the files of the build as the Worker does to whom Access let in. */
 async function signIn(page: Page, history: HealthDay[]) {
   const { headers } = await fetch('http://localhost:8788/about');
@@ -83,6 +108,7 @@ async function signIn(page: Page, history: HealthDay[]) {
   await page.route(/\/admin(\/|\?|$)/, async (route) => {
     const { pathname } = new URL(route.request().url());
     if (pathname === '/admin/history.json') return route.fulfill({ json: history });
+    if (pathname === '/admin/jobs.json') return route.fulfill({ json: JOBS });
     if (pathname === '/admin/users.json') return route.fulfill({ json: USERS });
     if (pathname === '/admin/users/a-1.json') return route.fulfill({ json: WORK });
     const file = pathname === '/admin' ? 'admin.html' : pathname.slice(1);
@@ -148,7 +174,18 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   await page.getByRole('button', { name: 'All users' }).click();
   await expect(rows).toHaveCount(2);
 
-  for (const name of ['Health', 'Added', 'Pages', 'Fields', 'Users']) {
+  await tab('Jobs').click();
+  await expect(page.locator('#jobs-summary')).toHaveText(
+    '4,300 jobs are left, 3 of them are being worked on now, and 40 are done.',
+  );
+  await expect(page.locator('#jobs-out')).toContainText('GitHub 11');
+  await expect(page.locator('#jobs-out')).toContainText('<b>Codex</b>');
+  await expect(page.locator('#jobs-days tr').nth(1)).toContainText('85');
+  await page.locator('#jobs-kind').selectOption('year');
+  await expect(page.locator('#jobs-days tr').nth(1)).not.toContainText('85');
+  await expect(page).toHaveURL(/kind=year#jobs$/);
+
+  for (const name of ['Health', 'Added', 'Pages', 'Fields', 'Users', 'Jobs']) {
     await tab(name).click();
     await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
     for (const colorScheme of ['light', 'dark'] as const) {

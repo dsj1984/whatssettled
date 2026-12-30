@@ -1,6 +1,6 @@
 import { gunzipSync } from 'node:zlib';
 import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testing';
-import { USERS } from '@whatssettled/core/volunteers';
+import { JOBS, USERS } from '@whatssettled/core/volunteers';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { activeProblems } from '../lib/lists.ts';
 import { pageHealth, stateOf } from '../lib/page-health.ts';
@@ -117,6 +117,8 @@ it('hands on what the portal says about volunteers, with the signature that it c
         ? Response.json([new URL(request.url).pathname])
         : new Response(null, { status: 404 }),
   };
+  const jobs = await get(JOBS, access.good, { ...env, VOLUNTEERS });
+  expect(await jobs.json()).toEqual([JOBS]);
   const asked = await get(USERS, access.good, { ...env, VOLUNTEERS });
   expect(await asked.json()).toEqual([USERS]);
   expect(asked.headers.get('Cache-Control')).toBe('private, no-store');
