@@ -9,8 +9,7 @@ export { html };
 
 const LINKS = [
   ['/work', 'Work'],
-  ['/you', 'Your page'],
-  ['/jobs', 'Jobs'],
+  ['/contributions', 'Contributions'],
   ['/settings', 'Settings'],
 ] as const;
 const STRANGERS = [['/jobs', 'Jobs']] as const;

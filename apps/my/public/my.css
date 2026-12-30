@@ -276,7 +276,8 @@ input.code {
 textarea.code {
   margin-bottom: 0;
 }
-#connect .row {
+#connect .row,
+#start .row {
   margin-bottom: 0.875rem;
 }
 textarea {

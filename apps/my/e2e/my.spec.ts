@@ -48,10 +48,10 @@ test('from signing in to a history, and out again', async ({ page, request, base
 
   await page.goto('/');
   await page.getByRole('link', { name: 'Continue with GitHub' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Take some jobs');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Put your AI to work');
   await sound(page);
 
-  await page.getByRole('link', { name: 'Jobs', exact: true }).click();
+  await page.getByRole('link', { name: 'See all jobs' }).click();
   await expect(page.getByText('3 jobs')).toBeVisible();
   await sound(page);
   await page.getByRole('link', { name: 'Are four colors enough for every map?' }).click();
@@ -60,6 +60,7 @@ test('from signing in to a history, and out again', async ({ page, request, base
   await page.goto('/work');
   // The desktop run is the second person, whose agent has to be of another company.
   const isSecond = project.name === 'desktop';
+  await page.getByText('Or copy jobs into an AI chat by hand').click();
   await page.getByText(isSecond ? 'Google (Gemini)' : 'OpenAI (ChatGPT, Codex)').click();
   await page.getByRole('button', { name: 'Get jobs' }).click();
   await expect(page.getByLabel('The text to copy')).toHaveValue(/four colors/);
@@ -80,12 +81,14 @@ test('from signing in to a history, and out again', async ({ page, request, base
   await expect(page.getByRole('button', { name: 'Sign out' })).toBeHidden();
   await page.goto('/');
   await page.getByRole('link', { name: 'Continue with GitHub' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Take some jobs');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Put your AI to work');
 
-  await page.getByRole('link', { name: 'Your page' }).click();
+  await page.getByRole('link', { name: 'Contributions' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 2 jobs');
   // Also for the second person: neither of them got jobs right whose answer we know.
   await expect(page.getByText('2waiting')).toBeVisible();
+  await sound(page);
+  await page.getByRole('link', { name: 'Settings' }).click();
   await page.getByText('All fields').click();
   await sound(page);
   await page.getByText('Mathematics').click();
@@ -144,13 +147,15 @@ test('from signing in to a history, and out again', async ({ page, request, base
   const kept = await text('send_answers', { answers: [{ ...job, looked_at }] });
   expect(kept).toContain('kept.');
   expect(kept).toContain('call next_jobs again');
-  await page.goto('/you');
-  await page.getByRole('button', { name: 'Stop all agents' }).first().click();
+  await page.goto('/work');
+  await page.getByRole('button', { name: 'Stop all agents' }).click();
   await expect(page.getByText('All agents are stopped')).toBeVisible();
   expect(await text('next_jobs')).toMatch(/^STOP/);
   await page.getByRole('button', { name: 'Allow agents again' }).click();
   await expect(page.getByText('is at work')).toBeVisible();
   expect(await text('next_jobs')).not.toContain('pressed "Stop all agents"');
+  await sound(page);
+  await page.goto('/settings');
   await expect(page.getByText('used 1 min ago')).toBeVisible();
   await sound(page);
   await page.getByRole('button', { name: 'Remove Test app' }).click();

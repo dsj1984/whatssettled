@@ -25,11 +25,11 @@ const HOLD = { paste: DAY, agent: 2 * HOUR };
  * Jobs in 24 hours. Few until somebody got enough tests right, so that a flood of careless or
  * false answers stays small however many agents run.
  */
-export const PACE = { new: 30, trusted: 200 };
+export const PACE = { new: 30, trusted: 1000 };
 export const PAGE_SIZE = 50;
 /** Jobs a week that connected agents may take. The last is more than PACE allows, so no limit. */
-export const WEEKLY_LIMITS = [20, 50, 200, 2000];
-export const NO_LIMIT = 2000;
+export const WEEKLY_LIMITS = [20, 50, 200, 10_000];
+export const NO_LIMIT = 10_000;
 
 export type Provider = 'github' | 'google';
 /** After so many answers without a decision, nobody else is asked. */

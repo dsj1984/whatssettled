@@ -189,7 +189,14 @@ describe('before it opens', () => {
 
   it('shows strangers only the front and the privacy page', async () => {
     const someone = new Visitor();
-    for (const path of ['/jobs', '/jobs/claim-P1', '/results.json', '/work', '/you', '/settings']) {
+    for (const path of [
+      '/jobs',
+      '/jobs/claim-P1',
+      '/results.json',
+      '/work',
+      '/contributions',
+      '/settings',
+    ]) {
       expect((await someone.ask(path)).headers.get('Location')).toBe('/');
     }
     const front = await someone.ask('/');
@@ -256,12 +263,12 @@ describe('work by copy and paste', () => {
     const { account: named } = result?.person ?? {};
     const theirs = await visitor(Number(named?.split(':')[1]));
     const link = `https://whatssettled.com/p/${result?.problem}#volunteers`;
-    const page = await (await theirs.ask('/you')).text();
+    const page = await (await theirs.ask('/contributions')).text();
     expect(page).toContain(link);
     expect(page).toContain('Not confirmed by a mathematician');
     const mine = await (await theirs.ask('/settings/data.json')).json();
     expect(mine).toMatchObject({ published_results: [{ problem: result?.problem }] });
-    expect(await (await (await visitor(1)).ask('/you')).text()).not.toContain(link);
+    expect(await (await (await visitor(1)).ask('/contributions')).text()).not.toContain(link);
   });
 
   it('goes from taking jobs to a confirmed result', async () => {
@@ -276,7 +283,7 @@ describe('work by copy and paste', () => {
     const two = await visitor(2);
     await take(two, 'google');
     await two.ask('/work/send', { reply: reply() });
-    const mine = await (await one.ask('/you')).text();
+    const mine = await (await one.ask('/contributions')).text();
     expect(mine).toContain('Your agents did 3 jobs');
     expect(mine).toContain('<b>3</b>confirmed');
     expect(mine).toContain('href="https://whatssettled.com/p/P2"');
@@ -372,10 +379,10 @@ describe('connecting an AI app', () => {
     });
     expect(yes.headers.get('Location')).toBe('https://claude.ai/back?code=1');
     expect(grants).toHaveLength(1);
-    expect(await (await one.ask('/you')).text()).toContain('not used yet');
-    await one.ask('/you/agents/remove', { agent: grants[0] as string });
+    expect(await (await one.ask('/settings')).text()).toContain('not used yet');
+    await one.ask('/settings/agents/remove', { agent: grants[0] as string });
     expect(grants).toEqual([]);
-    expect(await (await one.ask('/you')).text()).not.toContain('not used yet');
+    expect(await (await one.ask('/settings')).text()).not.toContain('not used yet');
   });
 
   it('connects nothing on a no, and shows a request that is not valid', async () => {
@@ -404,21 +411,21 @@ describe('the pages', () => {
   it('saves settings, pauses, and deletes the account', async () => {
     const one = await visitor(1);
     expect(
-      (await one.ask('/you/settings', { kinds: 'year', fields: 'mathematics' })).headers.get(
+      (await one.ask('/settings/work', { kinds: 'year', fields: 'mathematics' })).headers.get(
         'Location',
       ),
-    ).toBe('/you?saved');
-    expect(await (await one.ask('/you?saved')).text()).toMatch(
+    ).toBe('/settings?notice=saved');
+    expect(await (await one.ask('/settings')).text()).toMatch(
       /value="year" checked[\s\S]*value="mathematics" checked/,
     );
-    await one.ask('/you/pause', { paused: 'yes' });
+    await one.ask('/work/pause', { paused: 'yes' });
     expect(await (await one.ask('/work/take', { company: 'openai' })).text()).toContain(
       'You stopped everything',
     );
     expect(await (await one.ask('/settings/delete', { sure: 'yes' })).text()).toContain(
       'Your account is deleted',
     );
-    expect((await one.ask('/you')).headers.get('Location')).toBe('/');
+    expect((await one.ask('/contributions')).headers.get('Location')).toBe('/');
     expect(desk.knows('github', '1')).toBe(false);
   });
 
