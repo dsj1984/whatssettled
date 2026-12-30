@@ -1,7 +1,7 @@
 import type { Job } from '@whatssettled/core/jobs';
 import type { VolunteerDraft } from '@whatssettled/core/volunteer-drafts';
 import { copiedFrom } from '@whatssettled/explain/copied';
-import { lintDraft } from '@whatssettled/explain/lint';
+import { lintDraft, withoutLine } from '@whatssettled/explain/lint';
 import type { Draft, DraftReview } from './desk/answers.ts';
 import { compareQuote, readPage } from './quotes.ts';
 
@@ -19,6 +19,18 @@ function textsOf({ body }: Draft): string[] {
   );
 }
 
+/**
+ * Where the page has a question in one line, that one stays. It passed a check of its own, and
+ * agents who had to write another refused each other's over it.
+ */
+export const withLine = (job: ExplainJob, draft: Draft): Draft =>
+  job.question
+    ? {
+        ...draft,
+        body: { ...draft.body, one_line: { ...draft.body.one_line, text: job.question } },
+      }
+    : draft;
+
 /** Everything that has to change before we keep it. Empty when nothing does. */
 export async function draftProblems(
   fetcher: typeof fetch,
@@ -34,7 +46,7 @@ export async function draftProblems(
     { id: 'question', kind: 'question' as const },
     ...ids.map((id) => ({ id, kind: 'reference' as const })),
   ];
-  const faults = lintDraft(body, entries, job.parts, job.exact);
+  const faults = lintDraft(job.question ? withoutLine(body) : body, entries, job.parts, job.exact);
   // Reading the pages takes a while, so only for a text that keeps the rules.
   if (faults.length > 0) return faults.slice(0, MOST_PROBLEMS);
 
@@ -69,12 +81,16 @@ export async function draftProblems(
 const flat = (text: string) => text.replace(/\s+/g, ' ').trim();
 
 /** Somebody who finds fault has to point at words that are there. */
-export function reviewProblem(draft: Draft, { holds, issues }: DraftReview): string | null {
+export function reviewProblem(
+  job: ExplainJob,
+  draft: Draft,
+  { holds, issues }: DraftReview,
+): string | null {
   if (holds !== 'no') return null;
   const { body } = draft;
   const all = flat(
     [
-      body.one_line.text,
+      ...(job.question ? [] : [body.one_line.text]),
       ...textsOf(draft),
       ...body.parts.map(({ plain }) => plain.text),
       ...body.terms.map(({ term, meaning }) => `${term}: ${meaning}\n${meaning}`),
@@ -83,7 +99,7 @@ export function reviewProblem(draft: Draft, { holds, issues }: DraftReview): str
   );
   return issues.some(({ quote }) => all.includes(flat(quote)))
     ? null
-    : 'None of the quotes in "issues" is in the text. Copy the words exactly';
+    : `None of the quotes in "issues" is in the text${job.question ? ' outside "one_line", which is given and not yours to check' : ''}. Copy the words exactly`;
 }
 
 /** What we publish: the text with the sources that it cites, and nothing about its writer. */

@@ -165,6 +165,12 @@ export function lintPart(text: string): string[] {
   ];
 }
 
+/** For a text whose first line was checked before, and may be longer than a new one. */
+export const withoutLine = (draft: Draft): Draft => ({
+  ...draft,
+  one_line: { ...draft.one_line, text: 'Is it so?' },
+});
+
 function sizeProblems(draft: Draft): string[] {
   const problems: string[] = [];
   if (wordsOf(readable(draft.one_line.text)).length > MAX_ONE_LINE_WORDS) {
