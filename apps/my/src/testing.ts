@@ -1,4 +1,5 @@
 import type { Job } from '@whatssettled/core/jobs';
+import { type AgentSetup, answerAgent, type Caller } from './agent.ts';
 import type { Draft } from './desk/answers.ts';
 
 // Stand-ins for the web, for unit tests and for the browser tests.
@@ -102,3 +103,28 @@ export const SAMPLE_DRAFT: Draft = {
   ],
 };
 export const SAMPLE_SOURCE = `<html><body><p>${'About numbers. '.repeat(50)}</p><p>Euler proved that the rule of Euclid gives all even perfect numbers.</p></body></html>`;
+
+/** Calls a tool as a connected agent does, and returns what the agent reads. */
+export async function callTool(
+  setup: AgentSetup,
+  caller: Caller,
+  name: 'next_jobs' | 'send_answers',
+  args: object,
+): Promise<string> {
+  const request = new Request('https://my.example.com/mcp', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json, text/event-stream',
+    },
+    body: JSON.stringify({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'tools/call',
+      params: { name, arguments: args },
+    }),
+  });
+  const reply = await answerAgent(request, setup, caller);
+  const { result } = (await reply.json()) as { result: { content: [{ text: string }] } };
+  return result.content[0].text;
+}

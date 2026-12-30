@@ -8,29 +8,16 @@ import {
   PACE,
   PAGE_SIZE,
   type Provider,
-  type Task,
   type User,
   WEEKLY_LIMITS,
   type Work,
 } from '../desk/desk.ts';
 import type { Outcome } from '../desk/rules.ts';
-import { chatPrompt } from '../prompt.ts';
 import { doneOf, KIND, OUTCOME, SITE, WHY } from '../words.ts';
-import type { Sent } from '../work.ts';
 import { day, type Html, html, pager } from './shell.ts';
 
 const jobs = (count: number) => `${count} ${count === 1 ? 'job' : 'jobs'}`;
 const on = (is: boolean, name: 'checked' | 'selected') => (is ? html` ${name}` : '');
-
-const NOTHING = {
-  paused: 'You stopped everything. Allow agents again below.',
-  limit: 'You reached the limit for now. Thank you.',
-  today:
-    'These were all the jobs for today. Thank you. New people get fewer, until their answers proved right.',
-  careless:
-    'Most of the latest answers to jobs with a known answer were wrong, so there are no jobs for a week. A stronger model may help.',
-  none: 'No job fits your settings right now. Try more kinds or fields in Settings.',
-};
 
 /** Even a long job takes an agent less than this, so one that was silent for longer has stopped. */
 const SILENT = 600_000;
@@ -170,71 +157,20 @@ ${startText(app)}</section></div>`;
 }
 
 export function workPage({
-  tasks,
-  company,
-  refusal,
-  sent,
-  reply = '',
   user,
   agents,
   origin,
   now,
 }: {
-  tasks: readonly Task[];
-  company: string | null;
-  refusal?: keyof typeof NOTHING | null;
-  sent?: readonly Sent[] | 'unreadable';
-  /** What was pasted, kept when some of it has to be fixed. */
-  reply?: string;
   user: User;
   agents: readonly Agent[];
   origin: string;
   now: number;
 }): Html {
-  const problems = Array.isArray(sent) ? (sent as Sent[]).filter(({ ok }) => !ok) : [];
-  const results = html`${
-    sent === 'unreadable'
-      ? html`<div class="card note" role="alert"><h2>We could not read that</h2><p>Paste the whole reply, with the list in it.</p></div>`
-      : sent
-        ? html`<div class="card note" role="status"><h2>${jobs(sent.length - problems.length)} sent</h2><ul class="list">${sent.map(
-            (one) =>
-              html`<li><span>${one.title}</span><span>${
-                one.ok
-                  ? `${OUTCOME[one.outcome]}${one.quote === 'missing' ? '. The quote is not on that page' : ''}`
-                  : one.problem
-              }</span></li>`,
-          )}</ul></div>`
-        : ''
-  }`;
-  if (tasks.length === 0) {
-    return html`<h1>Put your AI to work</h1>${results}
-${refusal ? html`<p class="card note" role="status">${NOTHING[refusal]}</p>` : ''}
+  return html`<h1>Put your AI to work</h1>
 ${status(user, agents, now)}
 ${keepGoing(origin, agents)}
-<details class="card"><summary>Or copy jobs into an AI chat by hand</summary><form method="post" action="/work/take"><fieldset><legend>Which AI will do them?</legend><div class="chips">${Object.entries(
-      COMPANIES,
-    ).map(
-      ([id, name]) =>
-        html`<label class="chip"><input type="radio" name="company" value="${id}" required${on(id === company, 'checked')}>${name}</label>`,
-    )}</div></fieldset>
-<fieldset><legend>How many?</legend><div class="chips">${[1, 3, 5].map(
-      (count) =>
-        html`<label class="chip"><input type="radio" name="count" value="${count}"${on(count === 3, 'checked')}>${count}</label>`,
-    )}</div></fieldset>
-<button class="btn">Get jobs</button></form></details>
 <p class="dim"><a href="/jobs">See all jobs</a></p>`;
-  }
-  return html`<h1>${jobs(tasks.length)} for your AI</h1>${results}
-<div class="card"><h2>1. Copy this into a new chat</h2>
-<p class="dim">Any AI chat that can search the web.</p>
-<label class="vh" for="prompt">The text to copy</label>
-<textarea id="prompt" class="code" rows="12" readonly>${chatPrompt(tasks)}</textarea>
-<p><button class="btn" type="button" data-copy="prompt" hidden>Copy</button> <span role="status" id="copied"></span></p></div>
-<form class="card" method="post" action="/work/send"><h2>2. Paste its reply</h2>
-<label class="vh" for="reply">The reply</label>
-<textarea id="reply" name="reply" class="code" rows="8" required maxlength="60000">${problems.length > 0 || sent === 'unreadable' ? reply : ''}</textarea>
-<p><button class="btn">Send</button></p></form>
-<form method="post" action="/work/return"><button class="link">Give these jobs back</button></form>`;
 }
 
 export function contributionsPage({

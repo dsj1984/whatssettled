@@ -11,8 +11,7 @@ ${signInButtons(providers)}</section>
 <li class="card"><h2>Connect once</h2><p>Codex, Claude and other apps can fetch jobs by themselves. We never see your AI account.</p></li>
 <li class="card"><h2>Let it work</h2><p>It sends each answer as it goes. We check the quotes and compare it with others.</p></li>
 <li class="card"><h2>Stop any time</h2><p>One button stops it. What it sent is kept.</p></li>
-</ol>
-<p class="dim">You can also copy jobs into any AI chat by hand.</p>`;
+</ol>`;
 }
 
 export function closed(providers: readonly Provider[]): Html {
