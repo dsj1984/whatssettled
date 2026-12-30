@@ -6905,7 +6905,7 @@
     - https://en.wikipedia.org/wiki/Neuromorphic_computing
 - id: P92692
   read:
-    - https://en.wikipedia.org/wiki/Light_pollution
+    - https://en.wikipedia.org/wiki/Green_infrastructure
 - id: P89374
   read:
     - https://en.wikipedia.org/wiki/Biochar
@@ -7759,7 +7759,8 @@
 - id: P91992
   exact: true
   read:
-    - https://en.wikipedia.org/wiki/Computational_creativity
+    - https://en.wikipedia.org/wiki/Graph_partition
+    - https://en.wikipedia.org/wiki/Parameterized_complexity
 - id: P93074
   read:
     - https://en.wikipedia.org/wiki/Battery_energy_storage_system
@@ -9138,3 +9139,599 @@
   read:
     - https://en.wikipedia.org/wiki/Selective_laser_melting
     - https://en.wikipedia.org/wiki/Stress_corrosion_cracking
+# The third list, of 2026-12-30: named conjectures from the Open Problem Garden, solved conjectures,
+# and well-known questions of physics, language and codes.
+- id: P184537
+  read:
+    - https://en.wikipedia.org/wiki/Nowhere-zero_flow
+- id: P184560
+  read:
+    - https://en.wikipedia.org/wiki/Cycle_double_cover
+    - https://arxiv.org/abs/2607.15399
+    - https://arxiv.org/abs/2607.16356
+- id: P184549
+  read:
+    - https://en.wikipedia.org/wiki/Girth_(graph_theory)
+    - https://arxiv.org/abs/2612.37087
+- id: P184565
+  read:
+    - https://en.wikipedia.org/wiki/Nowhere-zero_flow
+    - https://arxiv.org/abs/2612.40533
+- id: P184583
+  read:
+    - https://en.wikipedia.org/wiki/Nowhere-zero_flow
+    - https://arxiv.org/abs/2505.07002
+- id: P184555
+  read:
+    - https://en.wikipedia.org/wiki/Barnette's_conjecture
+    - https://arxiv.org/abs/2610.30490
+- id: P184540
+  read:
+    - https://en.wikipedia.org/wiki/List_edge-coloring
+    - https://arxiv.org/abs/2608.22895
+- id: P184564
+  read:
+    - https://en.wikipedia.org/wiki/Shannon_capacity_of_a_graph
+    - https://arxiv.org/abs/2608.30273
+- id: P184561
+  read:
+    - https://en.wikipedia.org/wiki/Earth%E2%80%93Moon_problem
+    - https://en.wikipedia.org/wiki/Thickness_(graph_theory)
+- id: P184575
+  read:
+    - https://en.wikipedia.org/wiki/Tur%C3%A1n's_brick_factory_problem
+    - https://en.wikipedia.org/wiki/Crossing_number_(graph_theory)
+    - https://arxiv.org/abs/2611.21516
+- id: P184554
+  read:
+    - https://en.wikipedia.org/wiki/Unfriendly_partition
+    - https://arxiv.org/abs/2612.22819
+- id: P184585
+  read:
+    - https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem
+- id: P184539
+  read:
+    - https://en.wikipedia.org/wiki/Ham_sandwich_theorem
+- id: P184589
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Baillie%E2%80%93PSW_primality_test
+- id: P184536
+  exact: true
+- id: P184556
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Nowhere-zero_flow
+    - https://en.wikipedia.org/wiki/Signed_graph
+- id: P184559
+  read:
+    - https://en.wikipedia.org/wiki/Graph_coloring
+    - https://arxiv.org/abs/2612.15150
+- id: P184569
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ryser's_conjecture
+- id: P184566
+  read:
+    - https://en.wikipedia.org/wiki/Edge_coloring
+    - https://en.wikipedia.org/wiki/Vizing's_theorem
+    - https://arxiv.org/abs/2407.09403
+- id: P184570
+  read:
+    - https://en.wikipedia.org/wiki/Crossing_number_(graph_theory)
+    - https://en.wikipedia.org/wiki/Hypercube_graph
+- id: P184548
+  read:
+    - https://en.wikipedia.org/wiki/Crossing_number_(graph_theory)
+    - https://en.wikipedia.org/wiki/Complete_graph
+    - https://arxiv.org/abs/2611.03515
+    - https://arxiv.org/abs/2610.34444
+- id: P184538
+  read:
+    - https://en.wikipedia.org/wiki/Spectral_graph_theory
+- id: P184579
+  read:
+    - https://en.wikipedia.org/wiki/3-manifold
+    - https://en.wikipedia.org/wiki/4-manifold
+    - https://arxiv.org/abs/2506.11941
+- id: P184544
+  read:
+    - https://en.wikipedia.org/wiki/Rendezvous_problem
+    - https://arxiv.org/abs/2612.32578
+- id: P184584
+  read:
+    - https://en.wikipedia.org/wiki/Dominating_set
+- id: P184550
+  read:
+    - https://en.wikipedia.org/wiki/List_coloring
+    - https://arxiv.org/abs/2409.01513
+- id: P184541
+  read:
+    - https://en.wikipedia.org/wiki/Cayley_graph
+    - https://en.wikipedia.org/wiki/Ramsey's_theorem
+    - https://arxiv.org/abs/2512.15125
+- id: P184552
+  read:
+    - https://en.wikipedia.org/wiki/Tournament_(graph_theory)
+    - https://arxiv.org/abs/2609.21159
+- id: P184588
+  read:
+    - https://en.wikipedia.org/wiki/Hamiltonian_decomposition
+    - https://en.wikipedia.org/wiki/Tournament_(graph_theory)
+    - https://arxiv.org/abs/2612.07611
+- id: P184592
+  read:
+    - https://en.wikipedia.org/wiki/Cycle_(graph_theory)
+    - https://en.wikipedia.org/wiki/Directed_graph
+    - https://arxiv.org/abs/2612.36586
+- id: P184571
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Discrete_geometry
+- id: P184581
+  read:
+    - https://en.wikipedia.org/wiki/Oriented_graph
+    - https://en.wikipedia.org/wiki/Tree_(graph_theory)
+- id: P184576
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)
+    - https://en.wikipedia.org/wiki/Fractional_coloring
+- id: P184573
+  read:
+    - https://en.wikipedia.org/wiki/Graph_partition
+    - https://arxiv.org/abs/2612.27709
+- id: P184587
+  read:
+    - https://en.wikipedia.org/wiki/Circumscribed_circle
+    - https://arxiv.org/abs/2407.19767
+- id: P184567
+  read:
+    - https://en.wikipedia.org/wiki/Four_color_theorem
+    - https://en.wikipedia.org/wiki/Triangulation_(topology)
+    - https://arxiv.org/abs/2612.12823
+    - https://arxiv.org/abs/2505.07002
+- id: P184558
+  read:
+    - https://en.wikipedia.org/wiki/Nowhere-zero_flow
+    - https://en.wikipedia.org/wiki/Planar_graph
+    - https://arxiv.org/abs/2611.08862
+- id: P184574
+  read:
+    - https://en.wikipedia.org/wiki/Apex_graph
+    - https://en.wikipedia.org/wiki/Graph_minor
+    - https://arxiv.org/abs/2611.12172
+- id: P184546
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Longest_path_problem
+- id: P184577
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gallai%E2%80%93Hasse%E2%80%93Roy%E2%80%93Vitaver_theorem
+    - https://en.wikipedia.org/wiki/Path_cover
+- id: P184535
+  read:
+    - https://en.wikipedia.org/wiki/Snark_(graph_theory)
+    - https://en.wikipedia.org/wiki/Cubic_graph
+    - https://arxiv.org/abs/2607.29511
+- id: P184547
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tournament_(graph_theory)
+- id: P184590
+  read:
+    - https://en.wikipedia.org/wiki/Graph_coloring
+    - https://en.wikipedia.org/wiki/Planar_graph
+- id: P184591
+  read:
+    - https://en.wikipedia.org/wiki/Perfect_code
+    - https://en.wikipedia.org/wiki/Hamming_code
+- id: P184542
+  read:
+    - https://en.wikipedia.org/wiki/Graph_minor
+    - https://en.wikipedia.org/wiki/Robertson%E2%80%93Seymour_theorem
+    - https://arxiv.org/abs/2612.37394
+- id: P184562
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Shuffle-exchange_network
+    - https://en.wikipedia.org/wiki/Sorting_network
+- id: P184543
+  read:
+    - https://en.wikipedia.org/wiki/Spanning_tree
+    - https://en.wikipedia.org/wiki/Geometric_graph_theory
+- id: P184545
+  read:
+    - https://en.wikipedia.org/wiki/Directed_graph
+- id: P184586
+  read:
+    - https://en.wikipedia.org/wiki/Edge_coloring
+    - https://en.wikipedia.org/wiki/Cubic_graph
+    - https://arxiv.org/abs/1011.3376
+    - https://arxiv.org/abs/2410.15024
+- id: P184551
+  read:
+    - https://en.wikipedia.org/wiki/Reconstruction_conjecture
+    - https://en.wikipedia.org/wiki/Two-graph
+    - https://arxiv.org/abs/2611.13901
+- id: P184572
+  read:
+    - https://en.wikipedia.org/wiki/Cycle_(graph_theory)
+    - https://en.wikipedia.org/wiki/Chord_(graph_theory)
+- id: P184557
+  read:
+    - https://en.wikipedia.org/wiki/Longest_path_problem
+- id: P184563
+  read:
+    - https://en.wikipedia.org/wiki/Determinant
+    - https://arxiv.org/abs/2610.18394
+- id: P184582
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Independent_set_(graph_theory)
+    - https://en.wikipedia.org/wiki/Kissing_number
+- id: P184568
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Degree_(graph_theory)
+- id: P184578
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Additive_basis
+    - https://en.wikipedia.org/wiki/Vector_space
+- id: P184580
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Albertson_conjecture
+- id: P184553
+  read:
+    - https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)
+    - https://en.wikipedia.org/wiki/Graph_minor
+    - https://arxiv.org/abs/2605.28159
+- id: P23410
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/J-homomorphism
+- id: P23437
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Abhyankar's_conjecture
+- id: P23454
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Alternating_sign_matrix
+- id: P23431
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/De_Branges's_theorem
+- id: P23456
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Prime_gap
+- id: P23401
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Burnside_problem
+- id: P23438
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tensor_rank_decomposition
+- id: P23402
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Monstrous_moonshine
+- id: P23419
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Denjoy%E2%80%93Carleman%E2%80%93Ahlfors_theorem
+- id: P23439
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dinitz_theorem
+    - https://en.wikipedia.org/wiki/List_edge-coloring
+- id: P23458
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dodecahedral_conjecture
+- id: P23445
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Doomsday_conjecture
+- id: P23403
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ribet's_theorem
+- id: P23440
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Frobenius's_theorem_(group_theory)
+- id: P23453
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Simplicial_sphere
+    - https://en.wikipedia.org/wiki/H-vector
+- id: P23420
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Smith_conjecture
+- id: P23421
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Gradient_conjecture
+- id: P23406
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Scheinerman's_conjecture
+- id: P23470
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kaplansky's_conjectures
+- id: P23407
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weaire%E2%80%93Phelan_structure
+- id: P23447
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Bernstein%E2%80%93Kushnirenko_theorem
+- id: P23425
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Kummer_sum
+- id: P23426
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Vinogradov's_mean-value_theorem
+- id: P23463
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Arithmetic_of_abelian_varieties
+- id: P23434
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Faltings'_theorem
+- id: P23448
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface
+- id: P23415
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Polynomial_ring
+- id: P23449
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Pseudo-differential_operator
+- id: P23451
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Ragsdale_conjecture
+- id: P23464
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Road_coloring_theorem
+- id: P23429
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Schoenflies_problem
+- id: P23430
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Quillen%E2%80%93Suslin_theorem
+- id: P23418
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Smith_conjecture
+- id: P23459
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Stanley%E2%80%93Wilf_conjecture
+- id: P23442
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Strong_perfect_graph_theorem
+- id: P23471
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Sullivan_conjecture
+- id: P23409
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Surface_subgroup_conjecture
+- id: P23467
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Tameness_theorem
+- id: P23435
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Robertson%E2%80%93Seymour_theorem
+- id: P23423
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weil's_conjecture_on_Tamagawa_numbers
+- id: P23472
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Weyl_law
+    - https://en.wikipedia.org/wiki/Hearing_the_shape_of_a_drum
+- id: P23436
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Hadamard_matrix
+    - https://en.wikipedia.org/wiki/Williamson_conjecture
+- id: P184689
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Grand_Riemann_hypothesis
+    - https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis
+- id: P184690
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Langlands_program
+- id: P184691
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Selberg's_1%2F4_conjecture
+- id: P25723
+  read:
+    - https://en.wikipedia.org/wiki/Meta-analysis
+- id: P25720
+  read:
+    - https://en.wikipedia.org/wiki/Fisher's_method
+- id: P25651
+  read:
+    - https://en.wikipedia.org/wiki/Photomultiplier_tube
+- id: P25672
+  read:
+    - https://en.wikipedia.org/wiki/Single-molecule_experiment
+- id: P25603
+  read:
+    - https://en.wikipedia.org/wiki/Chemical_reaction
+- id: P25748
+  read:
+    - https://en.wikipedia.org/wiki/Calibration
+- id: P25649
+  read:
+    - https://en.wikipedia.org/wiki/Channel_capacity
+- id: P25764
+  read:
+    - https://en.wikipedia.org/wiki/Quaternary_carbon
+- id: P24668
+  read:
+    - https://en.wikipedia.org/wiki/Hilbert's_twenty-first_problem
+- id: P24676
+  read:
+    - https://en.wikipedia.org/wiki/Quasi-Fuchsian_group
+- id: P24686
+  read:
+    - https://en.wikipedia.org/wiki/Residually_finite_group
+- id: P24684
+  read:
+    - https://en.wikipedia.org/wiki/Geometrization_conjecture
+- id: P24695
+  read:
+    - https://en.wikipedia.org/wiki/Schottky_group
+- id: P24663
+  read:
+    - https://en.wikipedia.org/wiki/Kleinian_group
+- id: P24674
+  read:
+    - https://en.wikipedia.org/wiki/Orbifold
+- id: P24693
+  read:
+    - https://en.wikipedia.org/wiki/Limit_set
+- id: P24669
+  read:
+    - https://en.wikipedia.org/wiki/Kleinian_group
+    - https://en.wikipedia.org/wiki/Quasi-isometry
+- id: P24671
+  read:
+    - https://en.wikipedia.org/wiki/Almost_Mathieu_operator
+- id: P24665
+  read:
+    - https://en.wikipedia.org/wiki/Schr%C3%B6dinger_operator
+- id: P24678
+  read:
+    - https://en.wikipedia.org/wiki/Heegaard_splitting
+    - https://en.wikipedia.org/wiki/Hyperbolic_3-manifold
+- id: P67883
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Dorabella_Cipher
+- id: P67894
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/Somerton_Man
+- id: P67876
+  read:
+    - https://en.wikipedia.org/wiki/Beale_ciphers
+- id: P67896
+  exact: true
+  read:
+    - https://en.wikipedia.org/wiki/D'Agapeyeff_cipher
+- id: P24553
+  read:
+    - https://en.wikipedia.org/wiki/Safaitic
+- id: P67874
+  read:
+    - https://en.wikipedia.org/wiki/Substitution_cipher
+- id: P64294
+  read:
+    - https://en.wikipedia.org/wiki/Khoisan_languages
+- id: P64298
+  read:
+    - https://en.wikipedia.org/wiki/Austronesian%E2%80%93Ongan_languages
+- id: P64263
+  read:
+    - https://en.wikipedia.org/wiki/Ibero-Caucasian_languages
+- id: P64286
+  read:
+    - https://en.wikipedia.org/wiki/North_Caucasian_languages
+- id: P64270
+  read:
+    - https://en.wikipedia.org/wiki/Indo-Semitic_languages
+- id: P64279
+  read:
+    - https://en.wikipedia.org/wiki/Karasuk_languages
+- id: P64287
+- id: P64276
+  read:
+    - https://en.wikipedia.org/wiki/Chukotko-Kamchatkan%E2%80%93Amuric_languages
+- id: P64260
+  read:
+    - https://en.wikipedia.org/wiki/Aztec%E2%80%93Tanoan_languages
+- id: P64285
+  read:
+    - https://en.wikipedia.org/wiki/Macro-Mayan_languages
+- id: P64273
+  read:
+    - https://en.wikipedia.org/wiki/Macro-Pama%E2%80%93Nyungan_languages
+- id: P64295
+  read:
+    - https://en.wikipedia.org/wiki/Austro-Tai_languages
+- id: P90617
+  read:
+    - https://en.wikipedia.org/wiki/Baryon_asymmetry
+    - https://en.wikipedia.org/wiki/Nucleosynthesis
+- id: P90640
+  read:
+    - https://en.wikipedia.org/wiki/Fundamental_interaction
+- id: P90672
+  read:
+    - https://en.wikipedia.org/wiki/Proton_spin_crisis
+    - https://en.wikipedia.org/wiki/Proton
+- id: P90574
+  read:
+    - https://en.wikipedia.org/wiki/Quantum_chromodynamics
+- id: P90580
+  read:
+    - https://en.wikipedia.org/wiki/Pseudogap
+    - https://en.wikipedia.org/wiki/High-temperature_superconductivity
+- id: P90699
+  read:
+    - https://en.wikipedia.org/wiki/Neutrino
+    - https://en.wikipedia.org/wiki/R-process
+- id: P90594
+  read:
+    - https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+- id: P90690
+  read:
+    - https://en.wikipedia.org/wiki/Cosmic_ray
+- id: P90573
+  read:
+    - https://en.wikipedia.org/wiki/Vacuum_arc
+- id: P90605
+  read:
+    - https://en.wikipedia.org/wiki/Nuclear_structure
+- id: P63726
+  read:
+    - https://en.wikipedia.org/wiki/Lithium-ion_battery
+- id: P63741
+  read:
+    - https://en.wikipedia.org/wiki/Plastic_recycling
+- id: P90579
+  read:
+    - https://en.wikipedia.org/wiki/Antimatter
+    - https://en.wikipedia.org/wiki/Penning_trap
