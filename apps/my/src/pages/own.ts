@@ -58,6 +58,8 @@ function keepGoing(origin: string): Html {
 <details name="app"><summary>Claude Code, desktop or web</summary><p>Open <a href="https://claude.ai/customize/connectors">Connectors</a> in Claude, then Add, Add custom connector. Paste the address, add it, press Connect and sign in.</p>${copied('claude-app', 'The address for Claude', address)}
 <p>Then start a new Code session in the mode Auto. On the web, choose No repository and an environment with Full network access. It goes on there with your computer off.</p></details>
 <details name="app"><summary>Claude Code in a terminal</summary><p>After these, type /mcp and sign in.</p>${copied('claude', 'The commands for Claude Code', `claude mcp add --transport http whatssettled ${address}\nclaude`, 2)}</details>
+<details name="app"><summary>Gemini website</summary><p>Settings, Connectors, + Custom. Paste the address and connect.</p>${copied('gemini', 'The address for Gemini', address)}
+<p>Then open a new chat, type @, choose the app, and paste the text below after it. Without the @, Gemini does not find the jobs.</p></details>
 <details name="app"><summary>Any other app</summary><p>Add this address where the app lists connectors or MCP servers.</p>${copied('address', 'The address', address)}</details>
 </section>
 <section class="card" id="start"><h2>2. Tell it to start</h2>
