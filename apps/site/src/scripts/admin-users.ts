@@ -57,7 +57,7 @@ export async function startUsers(): Promise<void> {
     const number = (n: number, label: string) => cell(count(n), label, n === 0);
     find('users-rows').innerHTML = rows
       .map((row) => {
-        const apps = row.user.agents.join(', ');
+        const apps = row.apps.join(', ');
         return line(
           `<button type="button" class="as-link" data-user="${escapeHtml(row.user.id)}">${escapeHtml(row.name)}</button>${apps ? `<small class="dim">${escapeHtml(apps)}</small>` : ''}`,
           [
