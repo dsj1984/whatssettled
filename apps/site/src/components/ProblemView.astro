@@ -94,8 +94,8 @@ const groups = [
       ? 'The main part is not open. Some other versions are, and they are listed below.'
       : page.disproved
         ? 'This settles the question as it was asked. What is true instead can still be open.'
-        : page.claimedTitle === 'Claimed'
-          ? // Nobody has checked the proof, so the question can still be open.
+        : page.claimedTitle === 'Claimed' || page.news
+          ? // The proof may be unchecked, or the news may say what is still in doubt.
             null
           : 'No part that we list is still open.',
   },

@@ -4,8 +4,8 @@
 - id: anonymous-langlands-gln
   title: An anonymous Lean proof of Langlands reciprocity for GL(n) and related conjectures
   url: https://github.com/constantterm/gln
-  read_on: "2026-12-29"
-  recheck_after: "2027-01-05"
+  read_on: "2026-12-30"
+  recheck_after: "2027-01-13"
   by: [An anonymous author]
   claimed_on: "2026-12-29"
   not_shown: >-
@@ -20,3 +20,10 @@
     - { kind: lean_proof, url: "https://github.com/constantterm/gln" }
   findings:
     - { by: An anonymous author, found: full_proof, on: "2026-12-29" }
+    - {
+        by: Andrew Sutherland,
+        found: recheck_passed,
+        on: "2026-12-30",
+        how: "Comparator and several independent kernels, run with Claude Code, at 2e2c0bfdd88e. One kernel gave no verdict, because the proof is too large for it",
+        url: "https://math.mit.edu/~drew/gln/",
+      }
