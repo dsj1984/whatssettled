@@ -42,6 +42,9 @@ export function signInAddress(
 
 const HEADERS = { Accept: 'application/json', 'User-Agent': 'WhatsSettled' };
 
+/** What went wrong with a provider, in a few words that may be shown. */
+export class SignInError extends Error {}
+
 /** The number of the account that a code stands for. Throws when the provider refuses. */
 export async function accountOf(
   fetcher: typeof fetch,
@@ -53,9 +56,21 @@ export async function accountOf(
   const client = settings[provider];
   if (!client) throw new Error(`${provider} is not set up`);
   const ask = async (address: string, init: RequestInit) => {
-    const response = await fetcher(address, { ...init, signal: AbortSignal.timeout(10_000) });
-    if (!response.ok) throw new Error(`${provider} answered ${response.status}`);
-    return response.json();
+    const { hostname } = new URL(address);
+    let response: Response;
+    try {
+      response = await fetcher(address, { ...init, signal: AbortSignal.timeout(10_000) });
+    } catch (cause) {
+      throw new SignInError(`no answer from ${hostname}`, { cause });
+    }
+    if (!response.ok) throw new SignInError(`${response.status} from ${hostname}`);
+    const value: unknown = await response.json();
+    // GitHub refuses with 200 and a code such as incorrect_client_credentials.
+    const { error } = Object(value) as { error?: unknown };
+    if (typeof error === 'string') {
+      throw new SignInError(/^[a-z_]{1,60}$/.test(error) ? error : 'refused');
+    }
+    return value;
   };
   const body = new URLSearchParams({
     client_id: client.id,

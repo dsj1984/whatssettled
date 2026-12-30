@@ -54,6 +54,15 @@ jobs:
           jq -n '$ENV | {GITHUB_ID, GITHUB_SECRET, GOOGLE_ID, GOOGLE_SECRET}
             | with_entries(select(.value != "") | .value |= gsub("^\\s+|\\s+$"; ""))' > "$RUNNER_TEMP/signin.json"
           jq -r '"Found: " + (keys | join(", "))' "$RUNNER_TEMP/signin.json"
+      # With a code that cannot be right, GitHub complains about the code only if it takes the secret.
+      # A warning, because a deploy may be what repairs it.
+      - name: Ask GitHub about its secret
+        run: |
+          answer="$(jq -r '"client_id=\(.GITHUB_ID)&client_secret=\(.GITHUB_SECRET)&code=none"' "$RUNNER_TEMP/signin.json" \
+            | curl --silent --show-error --header 'Accept: application/json' --data @- \
+              https://github.com/login/oauth/access_token | jq -r .error)" || answer='no answer'
+          echo "GitHub says: $answer"
+          [ "$answer" = bad_verification_code ] || echo "::warning::Nobody can sign in with GitHub: $answer"
       - name: Deploy
         working-directory: apps/my
         env:

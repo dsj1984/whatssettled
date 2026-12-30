@@ -160,7 +160,9 @@ describe('signing in', () => {
   it('says so when the provider fails', async () => {
     vi.spyOn(console, 'error').mockImplementation(() => {});
     web['https://github.test/login/oauth/access_token'] = () => Response.json({ error: 'bad' });
-    expect((await new Visitor().signIn()).status).toBe(400);
+    const refused = await new Visitor().signIn();
+    expect(refused.status).toBe(400);
+    expect(await refused.text()).toContain('did not answer as expected: bad.');
   });
 
   it('has no button and no address for a provider that is not set up', async () => {
