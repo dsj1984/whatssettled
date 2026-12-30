@@ -1,4 +1,5 @@
 import type { AuthRequest } from '@cloudflare/workers-oauth-provider';
+import type { Job } from '@whatssettled/core/jobs';
 import { VOLUNTEER_RESULTS } from '@whatssettled/core/volunteer-results';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, type Setup } from './app.ts';
@@ -344,6 +345,27 @@ describe('work by copy and paste', () => {
     await one.ask('/work/take', { company: 'openai', count: '1' });
     expect(await (await one.ask('/work')).text()).toContain('news-P3-2026-12');
     expect(desk.job('claim-P1')?.state).toBe('open');
+  });
+
+  it('goes on with other jobs when many proofs in front cannot be read', async () => {
+    const proof = SAMPLE_JOBS.find(({ kind }) => kind === 'claim') as Job;
+    const others = SAMPLE_JOBS.filter(({ kind }) => kind !== 'claim');
+    const unread = Array.from({ length: 12 }, (_, at) => ({
+      ...proof,
+      id: `claim-unread-${at}`,
+      entry: `unread-${at}`,
+    })) as Job[];
+    // The ranks count within a kind, so the others come after as many jobs that were done.
+    const done = others.flatMap((job) =>
+      unread.map((_, at) => ({ ...job, id: `${job.id}-done-${at}` })),
+    ) as Job[];
+    desk.sync([...unread, ...done, ...others], NOW);
+    for (const { id } of done) desk.close(id);
+    for (const { entry } of unread as { entry: string }[])
+      web[`https://left.test/api/problems/${entry}`] = () => new Response('', { status: 500 });
+    const one = await visitor(1);
+    await one.ask('/work/take', { company: 'openai', count: '1' });
+    expect(await (await one.ask('/work')).text()).toContain('1 job for your AI');
   });
 
   it('says when it cannot read a reply', async () => {
