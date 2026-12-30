@@ -19,7 +19,15 @@ import {
 } from './auth/providers.ts';
 import { randomToken, sha256 } from './auth/secrets.ts';
 import { companySchema } from './desk/answers.ts';
-import { type JobState, type Provider, type User, WEEKLY_LIMITS } from './desk/desk.ts';
+import {
+  DRAFTS_SIZE,
+  EXPORT_SIZE,
+  type JobState,
+  type Provider,
+  type User,
+  WEEKLY_LIMITS,
+} from './desk/desk.ts';
+import { published } from './drafts.ts';
 import { connectPage, signInFirst } from './pages/connect.ts';
 import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message } from './pages/public.ts';
@@ -315,6 +323,19 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     return c.json({ license: 'CC BY 4.0', results });
   });
 
+  /** For `pnpm explain volunteers`, which takes them into the record. */
+  app.get('/drafts.json', whenOpen, async (c) => {
+    const since = Date.parse(c.req.query('since') ?? '1970-01-01');
+    if (Number.isNaN(since)) return c.json({ error: 'since is a time such as 2026-12-30' }, 400);
+    const page = pageOf(c.req.query('page'));
+    const drafts = await c.get('setup').desk.passedDrafts(since, page);
+    return c.json({
+      license: 'CC BY 4.0',
+      drafts: drafts.map(published),
+      next: drafts.length === DRAFTS_SIZE ? page + 1 : null,
+    });
+  });
+
   // Work by copy and paste
 
   app.use('/work/*', signedIn);
@@ -521,7 +542,15 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       desk.exportUser(me(c).id),
       desk.accounts(me(c).id),
     ]);
-    return c.json({ ...mine, published_results: resultsBy(accounts) });
+    const answers: string[] = [];
+    for (let page = 1; ; page++) {
+      const some = await desk.exportAnswers(me(c).id, page);
+      answers.push(...some.map((answer) => JSON.stringify(answer)));
+      if (some.length < EXPORT_SIZE) break;
+    }
+    const rest = JSON.stringify({ ...mine, published_results: resultsBy(accounts) });
+    c.header('Content-Type', 'application/json');
+    return c.body(`${rest.slice(0, -1)},"answers":[${answers.join(',')}]}`);
   });
   app.post('/settings/delete', async (c) => {
     if ((await c.req.formData()).get('sure') !== 'yes') return c.redirect('/settings', 303);

@@ -88,6 +88,46 @@ it('stops asking for a year once two agents found it', () => {
   expect(years(true)).not.toContain(job.id);
 });
 
+describe('the explanations that are missing', () => {
+  const id = 'P2';
+  const [record] = states.data.source_record_versions;
+  if (!record) throw new Error('The sample has no source record.');
+  /** With a source for its wording, which the invented problems have not. */
+  const indexWith = (explanations: typeof states.data.explanations) =>
+    indexDataset(
+      {
+        ...states.data,
+        explanations,
+        statement_versions: states.data.statement_versions.map((version) =>
+          version.statement_id === 'S2'
+            ? { ...version, source_record_version_id: record.id }
+            : version,
+        ),
+      },
+      { asOf: states.asOf, sample: true },
+    );
+  const jobsWith = (explanations: typeof states.data.explanations) =>
+    jobsFile(indexWith(explanations)).jobs.filter(({ kind }) => kind === 'explain');
+  const none = states.data.explanations;
+
+  it('are asked for with the wording, its source, and whether the exact question is missing', () => {
+    const jobs = jobsWith(none);
+    expect(jobs).toMatchObject([{ problem: id, based_on: ['S2.v1'], exact: true }]);
+    expect(jobs[0]?.id).toMatch(/^explain-P2-[0-9a-f]{8}$/);
+  });
+
+  it.each([
+    ['ai_checked', 0],
+    ['withdrawn', 0],
+    ['out_of_date', 1],
+  ] as const)('are %s: %i', (state, count) => {
+    const [row] = none;
+    if (!row) throw new Error('The sample has no explanation.');
+    const written = { ...row, id: `${id}.en.v1`, problem_id: id, state };
+    expect(jobsWith([...none, written])).toHaveLength(count);
+  });
+});
+
 describe('the jobs whose answer we know', () => {
   it('fit their schema and are never real jobs too', () => {
     const samples = samplesFile(states);

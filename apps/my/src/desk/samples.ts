@@ -29,7 +29,7 @@ const isClose = (year: number | null | undefined, known: number) =>
 export const isUnsure = (answer: Answer): boolean =>
   'verdict' in answer
     ? answer.verdict === 'unsure'
-    : 'result' in answer && answer.result === 'not_found';
+    : 'result' in answer && (answer.result === 'not_found' || answer.result === 'cannot');
 
 export function grade(known: Known, answer: Answer): Grade {
   if ('verdict' in known) {

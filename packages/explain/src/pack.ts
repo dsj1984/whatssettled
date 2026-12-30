@@ -173,7 +173,7 @@ function textInWords({ statement, version }: PackPart): string {
   ].join('\n');
 }
 
-function textOf(part: PackPart, refuted: ReadonlySet<string>): string {
+export function textOf(part: PackPart, refuted: ReadonlySet<string>): string {
   if (part.version.kind !== 'formal') return textInWords(part);
   const { context_json: context, lean_name, body } = part.version;
   const variables = Array.isArray(context.variables) ? context.variables.map(String) : [];

@@ -1,5 +1,6 @@
 import type { JobKind } from '@whatssettled/core/jobs';
 import type { Answer, ClaimAnswer, NewsAnswer, ReviewAnswer, YearAnswer } from './answers.ts';
+import { decideDraft } from './drafts.ts';
 
 // When the answers to a job agree. Computed from all of them each time, so an answer never
 // depends on what was decided before it.
@@ -14,6 +15,8 @@ export interface Given {
   /** Did well on jobs whose answer we know. The answers of others wait, and decide nothing. */
   trusted: boolean;
   company: string;
+  /** Whether this person's agent of one company may check that of another. */
+  checks_own?: boolean;
   /** The find that a second look is about. */
   about: string | null;
   quote: QuoteState;
@@ -30,6 +33,8 @@ export type Result =
       is_quote_found: boolean;
     }
   | { found: false }
+  /** The answer that holds an explanation, by its ID. */
+  | { draft: string }
   | { found: true; date: string; source_url: string; is_quote_found: boolean };
 
 export interface Decision {
@@ -196,6 +201,7 @@ function decideNews(given: readonly Given[]): Decision {
 }
 
 export function decide(kind: JobKind, given: readonly Given[]): Decision {
+  if (kind === 'explain') return decideDraft(given);
   if (kind === 'news') return decideNews(given);
   if (kind === 'year') return decideYear(given);
   return byVotes(given, claimVote, twoCompanies, ([one]) => ({

@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, type Setup } from './app.ts';
 import type { Desk } from './desk/desk.ts';
 import { memoryDesk, remote } from './desk/testing.ts';
-import { SAMPLE_ENTRY, SAMPLE_JOBS } from './testing.ts';
+import { EXPLAIN_JOB, SAMPLE_DRAFT, SAMPLE_ENTRY, SAMPLE_JOBS, SAMPLE_SOURCE } from './testing.ts';
 
 const ORIGIN = 'https://my.example.com';
 const NOW = Date.UTC(2026, 11, 29);
@@ -353,6 +353,39 @@ describe('work by copy and paste', () => {
       'We could not read that',
     );
   });
+});
+
+it('takes an explanation, has it checked, and publishes it', async () => {
+  desk = memoryDesk();
+  desk.sync([EXPLAIN_JOB], NOW);
+  setup.desk = remote(desk);
+  const { id } = EXPLAIN_JOB;
+  const send = (one: Visitor, answer: object) =>
+    one.ask('/work/send', { reply: JSON.stringify([{ job: id, ...answer }]) });
+  const one = await visitor(1);
+  await one.ask('/work/take', { company: 'openai', count: '1' });
+  expect(await (await one.ask('/work')).text()).toContain('Is there an odd perfect number?');
+  expect(await (await send(one, SAMPLE_DRAFT)).text()).toContain('There is no page at');
+  web['https://numbers.example/perfect'] = () =>
+    new Response(SAMPLE_SOURCE, { headers: { 'Content-Type': 'text/html' } });
+  expect(await (await send(one, SAMPLE_DRAFT)).text()).toContain('1 job sent');
+  const drafts = async () => (await (await one.ask('/drafts.json')).json()) as object;
+  expect(await drafts()).toMatchObject({ drafts: [], next: null });
+
+  const two = await visitor(2);
+  await two.ask('/work/take', { company: 'google', count: '1' });
+  expect(await (await two.ask('/work')).text()).toContain('The explanation to check');
+  const checked = { holds: 'yes', looked_at: ['https://numbers.example/perfect'], reason: 'x' };
+  expect(await (await send(two, checked)).text()).toContain('Confirmed');
+  expect(await drafts()).toMatchObject({
+    drafts: [{ problem: 'P4', company: 'openai', citations: [{ id: 'question' }, { id: 's1' }] }],
+  });
+  expect(await (await one.ask('/results.json')).json()).toMatchObject({ results: [] });
+  expect(await (await one.ask('/contributions')).text()).toContain('Drafted an explanation');
+  expect(await (await one.ask(`/jobs/${id}`)).text()).toContain('An explanation passed its check.');
+  const mine = (await (await one.ask('/settings/data.json')).json()) as { answers: object[] };
+  expect(mine.answers).toHaveLength(1);
+  expect((await one.ask('/drafts.json?since=x')).status).toBe(400);
 });
 
 describe('connecting an AI app', () => {

@@ -42,7 +42,10 @@ it('knows every kind of work that keeps books', async () => {
   // A new kind of work has a folder with a state file, and has to count against the limits.
   const folders = await readdir(import.meta.dirname, { withFileTypes: true });
   const names = folders.filter((each) => each.isDirectory()).map(({ name }) => name);
-  expect(names.sort()).toEqual(WRITING.filter((name) => name !== 'explanations'));
+  // What volunteers' agents write costs nothing.
+  expect(names.filter((name) => name !== 'volunteers').sort()).toEqual(
+    WRITING.filter((name) => name !== 'explanations'),
+  );
 });
 
 it('does not lose the work of a job when GitHub does not answer', async () => {

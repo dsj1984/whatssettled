@@ -13,7 +13,7 @@ sometimes skips one. Minutes are odd on purpose, because full hours are busy.
 | Job | UTC | Eastern, in winter | Where | Costs money |
 | --- | --- | --- | --- | --- |
 | **Update the data** ([`run.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/run.yml)): reads the sources that are due, looks for new papers and posts, computes statuses, publishes the site. Every 30 days it also looks for new sources | 05:17, 11:17, 17:17, 23:17 | 12:17 and 6:17, AM and PM | Data | Reading papers |
-| **Daily writing** ([`explain.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain.yml)): one-line questions that are missing, and new versions of texts whose statement changed | 07:43 | 2:43 AM | Data | Yes, if there is work |
+| **Daily writing** ([`explain.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain.yml)): adds the explanations that volunteers' agents wrote and checked, then writes one-line questions that are missing, and new versions of texts whose statement changed | 07:43 | 2:43 AM | Data | Yes, if there is work |
 | **Check that the site is up** ([`monitor.yml`](../.github/workflows/monitor.yml)), that its data is fresh, and that search finds famous problems | 00:41, 06:41, 12:41, 18:41 | 1:41 and 7:41, AM and PM | Code | No |
 | **Count Worker requests** ([`requests.yml`](../.github/workflows/requests.yml)), and warn at 500,000 a day | Every 15 minutes | Every 15 minutes | Code | No |
 | **Security scan** ([`codeql.yml`](../.github/workflows/codeql.yml)), also on every pull request | Mondays, 09:23 | Mondays, 4:23 AM | Code | No |

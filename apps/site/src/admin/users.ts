@@ -20,11 +20,17 @@ export interface UserRow {
 export const USER_STATUS = { trusted: 'Trusted', new: 'New', paused: 'Paused' } as const;
 export type UserStatus = keyof typeof USER_STATUS;
 
-export const KINDS: Record<JobKind, string> = { claim: 'Proofs', year: 'Years', news: 'News' };
+export const KINDS: Record<JobKind, string> = {
+  claim: 'Proofs',
+  year: 'Years',
+  news: 'News',
+  explain: 'Explanations',
+};
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
   year: 'Looked for a year',
   news: 'Looked for news',
+  explain: 'Drafted an explanation',
 };
 export const AIS: Record<string, string> = {
   openai: 'OpenAI',
@@ -44,7 +50,7 @@ const OUTCOMES: Record<WorkOutcome, string> = {
 const TESTS = { right: 'Test: right', wrong: 'Test: wrong', none: 'Test: could not tell' };
 
 export const doneOf = ({ kind, is_review }: VolunteerWork) =>
-  is_review ? 'Checked a find' : DONE[kind];
+  is_review ? (kind === 'explain' ? 'Checked a draft' : 'Checked a find') : DONE[kind];
 export const outcomeOf = ({ outcome, test }: VolunteerWork) =>
   test ? TESTS[test] : OUTCOMES[outcome];
 

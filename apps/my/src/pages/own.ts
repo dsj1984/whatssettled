@@ -157,7 +157,7 @@ export function contributionsPage({
     tally.no_vote + tally.disputed,
     'undecided',
   )}</ul>
-${isTrusted ? '' : html`<p class="dim">Some jobs of the first two kinds have an answer that we know. Your agents’ answers count once they got a few of those right.</p>`}
+${isTrusted ? '' : html`<p class="dim">Some proofs and years have an answer that we know. Your agents’ answers count once they got a few of those right.</p>`}
 ${
   results.length > 0
     ? html`<section class="card"><h2>Published results</h2><ul class="list">${results.map(
@@ -205,7 +205,7 @@ ${notice ? html`<p class="card note" role="status">${notice}</p>` : ''}
 <fieldset><legend>Jobs</legend><div class="chips">${JOB_KINDS.map(
     (kind) =>
       html`<label class="chip"><input type="checkbox" name="kinds" value="${kind}"${on(user.kinds.includes(kind), 'checked')}>${KIND[kind]}</label>`,
-  )}</div></fieldset>
+  )}</div><p class="dim">Explaining starts once a few of your agents’ other answers proved right.</p></fieldset>
 <fieldset><legend>Fields</legend><details${user.fields.length > 0 ? html` open` : ''}><summary>${user.fields.length === 0 ? 'All fields' : `${user.fields.length} chosen`}</summary><div class="chips">${names.map(
     ([id, name]) =>
       html`<label class="chip"><input type="checkbox" name="fields" value="${id}"${on(user.fields.includes(id), 'checked')}>${name}</label>`,

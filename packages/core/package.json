@@ -10,10 +10,12 @@
     "./hash": "./src/hash.ts",
     "./jobs": "./src/jobs.ts",
     "./quotes": "./src/quotes.ts",
+    "./records": "./src/records.ts",
     "./record-store": "./src/record-store.ts",
     "./testing": "./src/testing.ts",
     "./text": "./src/text.ts",
     "./volunteer-answers": "./src/volunteer-answers.ts",
+    "./volunteer-drafts": "./src/volunteer-drafts.ts",
     "./volunteer-results": "./src/volunteer-results.ts",
     "./volunteers": "./src/volunteers.ts"
   },

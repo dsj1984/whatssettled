@@ -1,6 +1,6 @@
 import { type Dataset, type Explanation, explanationBody } from '@whatssettled/core';
 import { Batches, MISSING } from './batches.ts';
-import { copiedFrom } from './brief.ts';
+import { copiedFrom } from './copied.ts';
 import { keepOldText } from './decide.ts';
 import type { ExtraReading } from './extra-reading.ts';
 import type { Notice } from './limits.ts';

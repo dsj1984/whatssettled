@@ -1,4 +1,11 @@
-import type { Job, JobsFile, Problem, SamplesFile } from '@whatssettled/core';
+import {
+  type Job,
+  type JobsFile,
+  type Problem,
+  type SamplesFile,
+  shortHash,
+} from '@whatssettled/core';
+import { Wordings } from '@whatssettled/explain/volunteers';
 import { must, type SiteIndex } from '../lib/dataset.ts';
 import { newestKnown } from '../lib/known-news.ts';
 import { activeProblems } from '../lib/lists.ts';
@@ -7,6 +14,7 @@ import { seriesOf } from '../lib/series.ts';
 import { settledWithoutYear, yearOfAnswer } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
+import { healthOfPage } from '../problem-pages/build.ts';
 
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
@@ -14,6 +22,11 @@ import { inlineToText } from '../lib/text.ts';
 const WATCHED = 300;
 /** Older news is on the pages already, or was not important. */
 const NEWS_SINCE = '2025-01-01';
+
+/** So many missing explanations are on offer at a time. A published one makes room for the next. */
+const TO_EXPLAIN = 4000;
+/** Its texts may not be copied or fetched, so an agent has nothing to go by without a wording. */
+const CLOSED_SOURCES = ['erdos-db'];
 
 const CLAIMS_FROM = 'left-to-solve';
 /** What this source prints when Lean accepted a proof and nobody has compared the statement. */
@@ -76,6 +89,35 @@ function isWatched(index: SiteIndex, problem: Problem): boolean {
   );
 }
 
+/**
+ * Questions whose page explains nothing yet, in the order "Suggested". Nobody has to explain one
+ * planet of thousands, and a text that we withdrew stays away.
+ */
+function explainJobs(index: SiteIndex, problems: readonly Problem[]): Job[] {
+  const wordings = new Wordings(index.data);
+  const jobs: Job[] = [];
+  for (const problem of problems) {
+    if (jobs.length === TO_EXPLAIN) break;
+    const written = index.explanationsByProblem.get(problem.id) ?? [];
+    if (written.some(({ state }) => state !== 'out_of_date')) continue;
+    const health = healthOfPage(index, problem);
+    if (health.type !== 'question') continue;
+    const isAsked = health.has.includes('asked');
+    if (!isAsked && CLOSED_SOURCES.includes(health.source ?? '')) continue;
+    const wording = wordings.of(problem.id);
+    if (!wording) continue;
+    jobs.push({
+      // Another wording is another job, so that no old answer counts for it.
+      id: `explain-${problem.id}-${shortHash(wording.based_on.join(' ')).slice(0, 8)}`,
+      kind: 'explain',
+      ...describe(index, problem),
+      ...wording,
+      exact: !isAsked,
+    });
+  }
+  return jobs;
+}
+
 export function jobsFile(index: SiteIndex): JobsFile {
   const problems = allowedProblems(index);
   const month = index.asOf.slice(0, 7);
@@ -96,6 +138,7 @@ export function jobsFile(index: SiteIndex): JobsFile {
           since: dayAfter(newestKnown(index, problem.id)),
         }),
       ),
+    ...explainJobs(index, problems),
   ];
   const fields = [...new Set(jobs.flatMap((job) => job.fields))].sort();
   return {
