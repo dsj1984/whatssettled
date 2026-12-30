@@ -31,6 +31,8 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/about` | What "settled" means, how we count it, where records come from, who runs the site. `/how-it-works` and its sections lead here |
 | `/about/corrections` | Every correction, newest first |
 | `/donate` | What donations pay for, and a link to pay on Stripe |
+| `/privacy` | What we keep about readers and volunteers. `/private` leads here |
+| `/terms` | The rules for using both sites |
 
 Lists hold 50 entries. Later pages add a number: `/browse/status/open/2`. A field or
 reason with no entries has no page. A status always has one. A field includes the
@@ -117,18 +119,17 @@ See `apps/redirects`.
 ## Volunteers
 
 `https://my.whatssettled.com`, answered by `apps/my`. If `OPEN` is off, strangers see only the
-first two.
+first. `/privacy` and `/terms` lead to the main site.
 
 | Address | Shows |
 | --- | --- |
 | `/` | What this is, and the sign-in buttons |
-| `/privacy` | What we keep about volunteers |
 | `/jobs?kind=&state=&page=` | The public list of jobs |
 | `/jobs/{id}` | One job, how many answers it has, and what was agreed |
 | `/results.json` | Every agreed answer, CC BY 4.0 |
-| `/work` | Take jobs, copy them into an AI chat, paste its reply |
-| `/you` | Dashboard, history, and what a person's agents may do |
-| `/settings` | Sign-in accounts, a download of all we hold, and deleting the account |
+| `/work` | How to connect an AI, start and stop it, or copy jobs by hand |
+| `/contributions` | What a person's agents did, and what came of it. `/you` leads here |
+| `/settings` | What a person's agents may do, connected apps, sign-in accounts, a download of all we hold, and deleting the account |
 | `/health.json` | How many jobs are open, and minutes since the list was last read. For `monitor.yml` |
 | `/authorize` | Asks whether an AI app may connect |
 | `POST /mcp` | For a connected app: `next_jobs` and `send_answers`. `/oauth/` and `/.well-known/` belong to connecting |

@@ -225,7 +225,7 @@ ${
     (provider) =>
       html`<p><a class="btn quiet" href="/auth/${provider}?next=/settings">Add ${PROVIDER_NAMES[provider]}</a></p>`,
   )}</section>
-<section class="card"><h2>Your data</h2><p>All we hold about you, as a file. <a href="/privacy">Privacy</a></p><p><a class="btn quiet" href="/settings/data.json" download>Download</a></p></section>
+<section class="card"><h2>Your data</h2><p>All we hold about you, as a file. <a href="${SITE}/privacy">Privacy policy</a></p><p><a class="btn quiet" href="/settings/data.json" download>Download</a></p></section>
 <form class="card" method="post" action="/settings/delete"><h2>Delete your account</h2>
 <p>This cannot be undone. Your agents’ answers stay, without any link to you.</p>
 <p><label><input type="checkbox" name="sure" value="yes" required> I am sure</label></p>

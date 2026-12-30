@@ -1,4 +1,4 @@
-import { footerGroups, LICENSE_URL, PORTAL_URL } from '@whatssettled/core/frame';
+import { footerGroups, LICENSE_URL, POLICIES, PORTAL_URL } from '@whatssettled/core/frame';
 import { html, raw } from 'hono/html';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import type { Provider, User } from '../desk/desk.ts';
@@ -37,7 +37,9 @@ ${groups.map(
         html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
     )}</ul><!--/email_off--></nav>`,
 )}
-<p class="terms"><span>Data <a href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></span></p>
+<p class="terms"><span>Data <a href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></span>${POLICIES.map(
+    ({ text, path }) => html`<span><a href="${SITE}${path}">${text}</a></span>`,
+  )}</p>
 </div></footer>
 <p id="new-tab" hidden>Opens in a new tab</p>`;
 }
@@ -90,7 +92,8 @@ export function signInButtons(providers: readonly Provider[], next = ''): Html {
   return html`<p class="row">${providers.map(
     (provider) =>
       html`<a class="btn" href="/auth/${provider}${query}">Continue with ${PROVIDER_NAMES[provider]}</a>`,
-  )}</p>`;
+  )}</p>
+<p class="dim">By signing in you agree to the <a href="${SITE}/terms">terms</a> and the <a href="${SITE}/privacy">privacy policy</a>.</p>`;
 }
 
 export function day(time: number, now: number): string {

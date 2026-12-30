@@ -76,12 +76,16 @@
   grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   gap: 0.25rem 1.5rem;
   max-width: none;
   padding-top: 1.25rem;
   border-top: 1px solid var(--line);
   font-size: 0.875rem;
+}
+@media (min-width: 40rem) {
+  .foot-band .terms :has(time) {
+    margin-left: auto;
+  }
 }
 
 .top {

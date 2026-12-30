@@ -1,5 +1,5 @@
 ---
-import { footerGroups, LICENSE_URL, PORTAL_URL, SITE_ORIGIN } from '@whatssettled/core';
+import { footerGroups, LICENSE_URL, POLICIES, PORTAL_URL, SITE_ORIGIN } from '@whatssettled/core';
 import { formatDate } from '../lib/text.ts';
 import Logo from './Logo.astro';
 
@@ -34,6 +34,7 @@ const groups = footerGroups({ site: '', portal: PORTAL_URL, page: SITE_ORIGIN + 
     }
     <p class="terms">
       <span>Data <a href={LICENSE_URL}>CC BY 4.0</a></span>
+      {POLICIES.map(({ text, path }) => <span><a href={path}>{text}</a></span>)}
       <span>Sources last read <time datetime={asOf}>{formatDate(asOf)}</time></span>
     </p>
   </div>

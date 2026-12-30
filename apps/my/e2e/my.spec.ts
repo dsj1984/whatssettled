@@ -17,8 +17,6 @@ test('a stranger sees that it is not open', async ({ page }) => {
   await page.goto('/jobs');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Not open yet');
   await sound(page);
-  await page.goto('/privacy');
-  await sound(page);
 });
 
 test('no address leads to the list of volunteers', async ({ request }) => {
@@ -29,9 +27,9 @@ test('no address leads to the list of volunteers', async ({ request }) => {
 });
 
 test('a page has the frame of the main site', async ({ page }) => {
-  await page.goto('/privacy');
+  await page.goto('/');
   const footer = page.getByRole('contentinfo');
-  await expect(footer.getByRole('link')).toHaveCount(14);
+  await expect(footer.getByRole('link')).toHaveCount(15);
   await expect(footer.getByRole('link', { name: 'Sources' })).toHaveAttribute(
     'href',
     'https://whatssettled.com/sources',
@@ -103,7 +101,7 @@ test('from signing in to a history, and out again', async ({ page, request, base
       data: { jsonrpc: '2.0', id: 1, method, params },
     });
   expect((await call('none', 'tools/list')).status()).toBe(401);
-  const back = `${baseURL}/privacy`;
+  const back = `${baseURL}/settings`;
   const registered = await request.post('/oauth/register', {
     data: { client_name: 'Test app', redirect_uris: [back], token_endpoint_auth_method: 'none' },
   });
@@ -124,7 +122,7 @@ test('from signing in to a history, and out again', async ({ page, request, base
   await sound(page);
   await page.getByText('Meta (Muse)').click();
   await page.getByRole('button', { name: 'Connect' }).click();
-  await page.waitForURL(/privacy\?.*code=/);
+  await page.waitForURL(/settings\?.*code=/);
   const code = new URL(page.url()).searchParams.get('code') as string;
   const answer = await request.post('/oauth/token', {
     form: {

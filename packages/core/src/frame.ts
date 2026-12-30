@@ -23,6 +23,12 @@ export function reportAbout(page: string): string {
   return url.href;
 }
 
+/** In the last line of the footer. Their addresses are also in the sign-in forms at Google and GitHub. */
+export const POLICIES = [
+  { text: 'Privacy policy', path: '/privacy' },
+  { text: 'Terms', path: '/terms' },
+] as const;
+
 export interface FooterGroup {
   title: string;
   links: readonly { text: string; href: string }[];
@@ -45,7 +51,6 @@ export function footerGroups(at: { site: string; portal: string; page: string })
       links: [
         { text: 'My Portal', href: `${at.portal}/` },
         { text: 'Jobs for your AI', href: `${at.portal}/jobs` },
-        { text: 'Portal privacy', href: `${at.portal}/privacy` },
         { text: 'Donate', href: `${at.site}/donate` },
       ],
     },
