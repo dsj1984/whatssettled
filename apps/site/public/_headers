@@ -1,7 +1,8 @@
 # Applied by Cloudflare to files. Responses from the Worker set their own.
-# The two cloudflareinsights.com addresses count visits, without cookies.
+# The two cloudflareinsights.com addresses count visits, without cookies. The portal tells the
+# home page how many agents are at work.
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com https://my.whatssettled.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; object-src 'none'
   Strict-Transport-Security: max-age=86400
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

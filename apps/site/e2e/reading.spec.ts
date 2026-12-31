@@ -1,7 +1,7 @@
 import { expect } from '@playwright/test';
 import { DONATE_URL } from '../src/lib/links.ts';
 import { PAGES } from './pages.ts';
-import { test } from './test.ts';
+import { AT_WORK, test } from './test.ts';
 
 test('a reader finds a problem, opens the detail and reaches the source', async ({ page }) => {
   await page.goto('/');
@@ -126,12 +126,15 @@ test('the answer is on the first screen', async ({ page, viewport }) => {
   }
 });
 
-test('pointing at a link fetches its page ahead of the click', async ({ page, viewport }) => {
-  test.skip(viewport?.width !== 1280, 'A phone has no pointer to rest on a link');
-  await page.goto('/browse');
-  const ahead = page.waitForRequest((request) => request.headers()['sec-purpose'] === 'prefetch');
-  await page.locator('#explore-rows a').first().hover();
-  expect(new URL((await ahead).url()).pathname).toMatch(/^\/p\//);
+test.describe(() => {
+  test.use({ hasPortal: false });
+  test('pointing at a link fetches its page ahead of the click', async ({ page, viewport }) => {
+    test.skip(viewport?.width !== 1280, 'A phone has no pointer to rest on a link');
+    await page.goto('/browse');
+    const ahead = page.waitForRequest((request) => request.headers()['sec-purpose'] === 'prefetch');
+    await page.locator('#explore-rows a').first().hover();
+    expect(new URL((await ahead).url()).pathname).toMatch(/^\/p\//);
+  });
 });
 
 // Without its own font the sign vanishes on many phones, and √2 reads as 2.
@@ -533,4 +536,46 @@ test('the charts on Progress move through the years and lead to every list', asy
   await expect(says.getByRole('heading')).toHaveText('Mathematics');
   await says.getByRole('link', { name: /\d problems$/ }).click();
   await expect(page).toHaveURL(/browse\/field\/mathematics$/);
+});
+
+test.describe('agents at work on the home page', () => {
+  const NOW_JSON = 'https://my.whatssettled.com/now.json';
+
+  test('are counted, circle the rings of their areas, and can be paused', async ({ page }) => {
+    await page.goto('/');
+    const line = page.locator('#at-work');
+    await expect(line).toContainText('3 agents at work');
+    await expect(line.getByRole('link')).toHaveAttribute('href', '/p/P7');
+    await expect(page.locator('[data-area="math"] .agent')).toHaveCount(1);
+    await expect(page.locator('[data-area="society"] .agent')).toHaveCount(2);
+    await expect(page.locator('.areas .orbit')).toHaveCount(2);
+    const pause = line.getByRole('button', { name: 'Pause the movement' });
+    await pause.click();
+    await expect(pause).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.orbit').first()).toHaveCSS('animation-play-state', 'paused');
+  });
+
+  test('stand still for readers who asked for less motion', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/');
+    await expect(page.locator('.orbit').first()).toHaveCSS('animation-name', 'none');
+    await expect(page.locator('#at-work button')).toBeHidden();
+  });
+
+  test('leave the rings alone when nobody works, and nothing when the portal is down', async ({
+    page,
+  }) => {
+    const idle = { ...AT_WORK, agents: 0, fields: {}, jobs: [] };
+    await page.route(NOW_JSON, (route) =>
+      route.fulfill({ json: idle, headers: { 'Access-Control-Allow-Origin': '*' } }),
+    );
+    await page.goto('/');
+    await expect(page.locator('#at-work')).toContainText('No agents at work');
+    await expect(page.locator('#at-work')).toContainText('Last finished: Is every even number');
+    await expect(page.locator('.orbit')).toHaveCount(0);
+    await page.route(NOW_JSON, (route) => route.abort());
+    await page.reload();
+    await expect(page.locator('.figures')).toBeVisible();
+    await expect(page.locator('#at-work')).toBeHidden();
+  });
 });

@@ -1,4 +1,5 @@
 import type { OAuthHelpers } from '@cloudflare/workers-oauth-provider';
+import type { AtWork } from '@whatssettled/core/at-work';
 import { POLICIES } from '@whatssettled/core/frame';
 import { JOB_KINDS, type JobKind } from '@whatssettled/core/jobs';
 import { resultsBy } from '@whatssettled/core/volunteer-results';
@@ -71,6 +72,10 @@ const NOTICES = new Map([
 const SESSION = '__Host-session';
 const SIGN_IN = '__Host-signin';
 const MONTH = 30 * 86_400;
+/** Read by the home page of the site, for every visitor. */
+const NOW = '/now.json';
+/** How long one answer to it serves everybody, so that visitors do not each ask the desk. */
+const NOW_LASTS = 20_000;
 const COOKIE = { path: '/', secure: true, httpOnly: true, sameSite: 'Lax' } as const;
 
 /** Only a path of our own, so that a link cannot send somebody elsewhere after signing in. */
@@ -149,7 +154,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const token = getCookie(c, SESSION);
     c.set('user', token ? await setup.desk.userBySession(await sha256(token), setup.now()) : null);
     await next();
-    c.res.headers.set('Cache-Control', 'private, no-store');
+    if (c.req.path !== NOW) c.res.headers.set('Cache-Control', 'private, no-store');
     if (!setup.open) c.res.headers.set('X-Robots-Tag', 'noindex');
   });
   app.use(csrf());
@@ -196,6 +201,22 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     if (c.get('user')) return c.redirect('/work');
     const buttons = providers(c.get('setup'));
     return show(c, open ? 'Lend your AI' : 'Not open yet', open ? front(buttons) : closed(buttons));
+  });
+  let atWork: { until: number; now: Promise<AtWork> } | null = null;
+  app.get(NOW, whenOpen, async (c) => {
+    const { desk, now } = c.get('setup');
+    if (!atWork || atWork.until <= now()) {
+      atWork = { until: now() + NOW_LASTS, now: desk.atWork(now()) };
+    }
+    c.header('Cache-Control', `public, max-age=${NOW_LASTS / 1000}`);
+    c.header('Access-Control-Allow-Origin', '*');
+    try {
+      return c.json(await atWork.now);
+    } catch (error) {
+      // Or everybody would get the same failure until its time is over.
+      atWork = null;
+      throw error;
+    }
   });
   // For monitor.yml. Without test jobs nobody's answers would ever count.
   app.get('/health.json', async (c) => {

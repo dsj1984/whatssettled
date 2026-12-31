@@ -6,6 +6,7 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./at-work": "./src/at-work.ts",
     "./frame": "./src/frame.ts",
     "./hash": "./src/hash.ts",
     "./jobs": "./src/jobs.ts",
