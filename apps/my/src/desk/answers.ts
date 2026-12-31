@@ -130,6 +130,11 @@ const check = z
       .array(z.url({ protocol: /^https?$/ }).max(1000))
       .max(20)
       .default([]),
+    /** Sources of the text that the agent could not open. */
+    not_opened: z
+      .array(z.url({ protocol: /^https?$/ }).max(1000))
+      .max(20)
+      .default([]),
     reason,
   })
   .refine(

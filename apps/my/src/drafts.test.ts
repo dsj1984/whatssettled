@@ -81,7 +81,7 @@ describe('a question that the page has already', () => {
   it('is no reason to refuse the rest', () => {
     const quote = SAMPLE_DRAFT.body.one_line.text;
     const issues = [{ type: 'unclear_question' as const, quote, reason: 'x' }];
-    const review = { holds: 'no' as const, issues, looked_at: [], reason: 'x' };
+    const review = { holds: 'no' as const, issues, looked_at: [], not_opened: [], reason: 'x' };
     expect(reviewProblem(EXPLAIN_JOB, SAMPLE_DRAFT, review)).toBeNull();
     expect(reviewProblem(job, SAMPLE_DRAFT, review)).toContain('not yours to check');
   });
@@ -92,6 +92,7 @@ it('wants a reviewer to quote the text', () => {
     holds: 'no' as const,
     issues: [{ type: 'overclaim' as const, quote, reason: 'x' }],
     looked_at: [],
+    not_opened: [],
     reason: 'x',
   });
   expect(
@@ -133,4 +134,20 @@ it('shows examples that fit the form', () => {
     expect(ANSWERS[asks].safeParse(filled).error).toBeUndefined();
     expect(text).toContain('Is there an odd perfect number?');
   }
+});
+
+it('takes a yes only with a word on every source', () => {
+  const url = SAMPLE_DRAFT.sources[0]?.url ?? '';
+  const others = SAMPLE_DRAFT.sources.slice(1).map((source) => source.url);
+  const review = (looked_at: string[], not_opened: string[] = []) =>
+    reviewProblem(EXPLAIN_JOB, SAMPLE_DRAFT, {
+      holds: 'yes',
+      issues: [],
+      looked_at: [...others, ...looked_at],
+      not_opened,
+      reason: 'x',
+    });
+  expect(review(['https://else.example/'])).toContain(url);
+  expect(review([`${url}#section`])).toBeNull();
+  expect(review(['https://else.example/'], [url])).toBeNull();
 });
