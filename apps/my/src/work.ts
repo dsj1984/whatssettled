@@ -57,7 +57,7 @@ export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
 }
 
 export type Sent =
-  | { title: string; ok: true; outcome: Outcome; quote: QuoteState }
+  | { title: string; ok: true; outcome: Outcome; quote: QuoteState; again?: true }
   | { title: string; ok: false; problem: string };
 
 /** Keeps the answers that can be read and whose quotes hold. The others stay with their sender. */
@@ -70,6 +70,7 @@ export async function sendAnswers(
   const held = new Map((await desk.held(user, agent, now())).map((task) => [task.job.id, task]));
   type Checked =
     | { job: string; problem: string }
+    | { job: string; before: Outcome }
     | { job: string; model: string | null; answer: Answer; quote: QuoteState };
   const checked = await Promise.all(
     values.slice(0, 10).map(async (value): Promise<Checked> => {
@@ -77,7 +78,12 @@ export async function sendAnswers(
       if (!envelope.success) return { job: '?', problem: 'The answer does not name its job' };
       const { job, model } = envelope.data;
       const task = held.get(job);
-      if (!task) return { job, problem: 'You do not have this job, or no longer' };
+      if (!task) {
+        const before = await desk.sentBefore(user, agent, job, now());
+        return before
+          ? { job, before }
+          : { job, problem: 'You do not have this job, or no longer' };
+      }
       const read = readAnswer(task.asks, value);
       if (!read.ok) return { job, problem: read.problem };
       if (task.job.kind === 'explain') {
@@ -111,6 +117,10 @@ export async function sendAnswers(
     const title = nameOf(job);
     if ('problem' in one) {
       sent.push({ title, ok: false, problem: one.problem });
+      continue;
+    }
+    if ('before' in one) {
+      sent.push({ title, ok: true, outcome: one.before, quote: 'none', again: true });
       continue;
     }
     const { model, answer, quote } = one;

@@ -188,7 +188,7 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   const looked_at = ['https://a.example/1', 'https://a.example/2'];
   const kept = await text('send_answers', { answers: [{ ...job, looked_at }] });
   expect(kept).toContain('kept.');
-  expect(kept).toContain('call next_jobs again');
+  expect(kept).toContain('next_jobs hands out the next one');
   await page.goto('/work');
   await page.getByRole('link', { name: 'Contributions' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Your agents did 3 jobs');

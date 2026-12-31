@@ -746,6 +746,19 @@ export class Desk {
     });
   }
 
+  /** What became of a job that this agent answered a moment ago, for one that sends it twice. */
+  sentBefore(user: string, agent: string | null, job: string, now: number): Outcome | null {
+    const row = this.#first(
+      `SELECT outcome FROM answers WHERE user_id = ? AND agent_id IS ? AND job_id = ? AND sent_at > ?
+       ORDER BY sent_at DESC, rowid DESC LIMIT 1`,
+      user,
+      agent,
+      job,
+      now - HOLD.agent,
+    );
+    return (row?.outcome as Outcome | undefined) ?? null;
+  }
+
   /** What a person said counts from now on, or no longer. */
   #recheck(user: string, wasTrusted: boolean, now: number) {
     if (this.isTrusted(user) === wasTrusted) return;
