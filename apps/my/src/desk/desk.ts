@@ -48,10 +48,11 @@ export const PACE = {
   top: 10_000,
 };
 /**
- * Passed 10 of the first 11 explanations it was to prove wrong, where the others passed about half.
- * What it passed until then stays.
+ * Gets no explanations, to write or to check. It passed 10 of the first 11 that it was to prove
+ * wrong, where the others passed about half, and none of its own first 4 passed. What it passed
+ * until then stays.
  */
-const MILD: readonly Company[] = ['google'];
+const NO_EXPLAINING: readonly Company[] = ['google'];
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
 const RULES = 2;
 /** The share of all tests of a person that must be right for more than the first step. */
@@ -582,7 +583,9 @@ export class Desk {
 
     // No test tells whether an explanation is good, so only who did well elsewhere writes one.
     const allowed = kinds.filter(
-      (kind) => user.kinds.includes(kind) && (kind !== 'explain' || isTrusted),
+      (kind) =>
+        user.kinds.includes(kind) &&
+        (kind !== 'explain' || (isTrusted && !NO_EXPLAINING.includes(company))),
     );
     const rows = this.#store.all(
       `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
@@ -597,9 +600,6 @@ export class Desk {
              OR (id = jobs.about AND NOT (?6 AND company != ?4))
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
-         -- Whose check is hardly one gets none to do.
-         AND NOT (kind = 'explain' AND about IS NOT NULL
-           AND ?4 IN (SELECT value FROM json_each(?7)))
          -- An explanation is long work, so two people never write the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
            < CASE WHEN answers = 0 AND kind != 'explain' THEN 2 ELSE 1 END
@@ -613,7 +613,6 @@ export class Desk {
       company,
       Math.min(count, left - allOut),
       this.#mayCheckOwn(id) ? 1 : 0,
-      JSON.stringify(MILD),
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
