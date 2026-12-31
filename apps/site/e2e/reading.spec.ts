@@ -293,8 +293,8 @@ test('a reader can report an error with or without a GitHub account', async ({ p
   await page.goto(PAGES.sources);
   const report = page.getByRole('link', { name: 'Report an error' });
   await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fsources$/);
-  const email = page.getByRole('link', { name: 'send an email' });
-  await expect(email).toHaveAttribute('href', /^mailto:.*\?subject=.*%2Fsources$/);
+  const contact = page.getByRole('link', { name: 'Contact' });
+  await expect(contact).toHaveAttribute('href', /^mailto:/);
   await page.goto(PAGES.about);
   await expect(page.locator('main a[href^="mailto:"]')).toBeVisible();
   await page.goto(PAGES.problem);
@@ -487,7 +487,7 @@ test('a page says when its sources were checked and when it last changed', async
   // The date for the whole site is in the footer alone.
   await page.goto(PAGES.field);
   await expect(page.locator('.dates')).toHaveCount(0);
-  await expect(page.getByRole('contentinfo')).toContainText('Sources last read');
+  await expect(page.getByRole('contentinfo')).toContainText('Last checked');
 });
 
 test('a reader copies the BibTeX entry of a problem', async ({ page, context }) => {

@@ -17,6 +17,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   has their look and `packages/core/src/frame.ts` the footer's links, for both. The header
   is plain text on the page, with one outlined button at the end: "My Portal" on the site, and
   "Sign in" or "Sign out" in the portal.
+- The footer has two short lines and repeats nothing from the menu of the main site (the
+  owner's choice, 2026-12-31).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
   page a tall desktop window also shares its spare height between the parts (`--air`).
 - A page shows where it belongs. A field or a problem has the color and the drawing of
