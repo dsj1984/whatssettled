@@ -166,6 +166,10 @@ describe('assets of another version', () => {
     expect(response.headers.get('Content-Type')).toBe('text/css; charset=utf-8');
     expect(response.headers.get('Cache-Control')).toContain('immutable');
     expect(response.headers.get('X-Content-Type-Options')).toBe('nosniff');
+    // Files and Worker answers must agree, or a browser follows the one it saw last.
+    const [, hsts] = headers.match(/Strict-Transport-Security: (.+)/) ?? [];
+    expect(hsts).toBeTruthy();
+    expect(response.headers.get('Strict-Transport-Security')).toBe(hsts);
   });
 
   it('are missing when no version had them', async () => {

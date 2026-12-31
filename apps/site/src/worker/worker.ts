@@ -17,7 +17,7 @@ export function createWorker(render: RenderProblem) {
 
   // Cloudflare applies public/_headers to files, but not to what a Worker returns.
   // Pages take the same headers from the file itself, in problem-pages/serve.ts.
-  const options = { strictTransportSecurity: false, xFrameOptions: 'DENY' };
+  const options = { strictTransportSecurity: 'max-age=86400', xFrameOptions: 'DENY' };
   const secure = secureHeaders(options);
   // Any site may read the answers, and browsers show a badge elsewhere only with this.
   app.use('/api/*', secureHeaders({ ...options, crossOriginResourcePolicy: 'cross-origin' }));

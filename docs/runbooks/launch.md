@@ -19,15 +19,18 @@ the site was technically ready. These had to be true:
 
 ## Before the announcement
 
-These were launch conditions until the launch became a quiet one. They now come
-before telling people about the site. The first two need the owner.
+The owner announced the site on 2026-12-31, in
+[a post on dsj.blog](https://dsj.blog/blog/announcing-whats-settled/). The messages
+to the sources have not been sent from here. These conditions were set in the design.
+Use them before telling more people:
 
 - [ ] Five people who are not mathematicians took the ten-second test, and four
       passed ([SPEC 6.6](../design/SPEC.md#66-the-ten-second-test))
 - [ ] The owner has read the ten featured explanations, and each is
-      [recorded as read](explanations.md#a-person-has-read-a-text). Until then
-      each says that no person has reviewed it
-- [ ] Seven days in a row of clean data runs, counted with the command below
+      [recorded as read](explanations.md#a-person-has-read-a-text)
+- [ ] Seven days in a row of clean data runs, counted with the command below. From
+      Dec 24 to 30, 2026, every scheduled run succeeded, but on most days at least
+      one source failed or was held and kept its earlier data
 
 A day is clean when a scheduled run succeeded and no source failed or was held.
 Run this in an up-to-date checkout of the data repository:
@@ -74,7 +77,7 @@ The first command must print nothing for those days.
 
 ## A week later
 
-If HTTPS gave no trouble, turn on HSTS for one day at first, then for a year. It
-tells browsers never to use HTTP for the site, and they remember it, so it cannot be
-taken back quickly. It goes in `apps/site/public/_headers` for files and in
+HSTS is on for one day (`max-age=86400`) since 2026-12-31. If HTTPS gives no trouble
+for another week, raise it to a year (`max-age=31536000`). It tells browsers never to
+use HTTP for the site, and they remember it, so it cannot be taken back quickly. It goes in `apps/site/public/_headers` for files and in
 `apps/site/src/worker/worker.ts` for the rest.
