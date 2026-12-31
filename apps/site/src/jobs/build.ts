@@ -30,6 +30,8 @@ export const TO_EXPLAIN = 4000;
  * before the rest open.
  */
 export const HEALTH_FROM_EACH = 2;
+/** The same for what single studies found, outside health. */
+export const FINDINGS_FROM_EACH = 17;
 /** Its texts may not be copied or fetched, so an agent has nothing to go by without a wording. */
 const CLOSED_SOURCES = ['erdos-db'];
 
@@ -100,7 +102,7 @@ function explainJob(index: SiteIndex, wordings: Wordings, problem: Problem): Exp
   const written = index.explanationsByProblem.get(problem.id) ?? [];
   if (written.some(({ state }) => state !== 'out_of_date')) return null;
   const page = healthOfPage(index, problem);
-  if (page.type !== 'question') return null;
+  if (page.type === 'entry') return null;
   const isAsked = page.has.includes('asked');
   if (!isAsked && CLOSED_SOURCES.includes(page.source ?? '')) return null;
   const wording = wordings.of(problem.id);
@@ -117,18 +119,32 @@ function explainJob(index: SiteIndex, wordings: Wordings, problem: Problem): Exp
     ...wording,
     exact: !isAsked,
     health,
+    about: page.type,
+    // The page of the text links the paper by this name.
+    ...(page.type === 'finding' && {
+      source: { name: inlineToText(problem.title), url: wording.source.url },
+    }),
   };
 }
 
-/** A few from every list, so that the first texts show how each kind of question comes out. */
-function healthJobs(index: SiteIndex, wordings: Wordings): Job[] {
-  const taken = new Map<string, number>();
+interface Trial {
+  isIn: (problem: Problem) => boolean;
+  about: ExplainJob['about'];
+  /** So many from each list. */
+  each: number;
+}
+
+/** A few from every list, so that the first texts show how each kind of page comes out. */
+function trialJobs(index: SiteIndex, wordings: Wordings, { isIn, about, each }: Trial): Job[] {
+  const taken = new Map<string | null, number>();
   return activeProblems(index).flatMap((problem) => {
-    if (!index.medical.has(problem.id) || seriesOf(index, problem) > 0) return [];
+    if (!isIn(problem) || seriesOf(index, problem) > 0) return [];
+    const page = healthOfPage(index, problem);
+    const count = taken.get(page.source) ?? 0;
+    if (page.type !== about || count === each) return [];
     const job = explainJob(index, wordings, problem);
-    const count = taken.get(job?.source.name ?? '') ?? 0;
-    if (!job || count === HEALTH_FROM_EACH) return [];
-    taken.set(job.source.name, count + 1);
+    if (!job) return [];
+    taken.set(page.source, count + 1);
     return [job];
   });
 }
@@ -139,11 +155,16 @@ function healthJobs(index: SiteIndex, wordings: Wordings): Job[] {
  */
 function explainJobs(index: SiteIndex, problems: readonly Problem[]): Job[] {
   const wordings = new Wordings(index.data);
-  const jobs = healthJobs(index, wordings);
+  const isHealth = ({ id }: Problem) => index.medical.has(id);
+  const isOther = (problem: Problem) => !isHealth(problem);
+  const jobs = [
+    ...trialJobs(index, wordings, { isIn: isHealth, about: 'question', each: HEALTH_FROM_EACH }),
+    ...trialJobs(index, wordings, { isIn: isOther, about: 'finding', each: FINDINGS_FROM_EACH }),
+  ];
   for (const problem of problems) {
     if (jobs.length >= TO_EXPLAIN) break;
     const job = explainJob(index, wordings, problem);
-    if (job) jobs.push(job);
+    if (job?.about === 'question') jobs.push(job);
   }
   return jobs;
 }

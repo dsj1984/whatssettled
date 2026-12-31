@@ -99,6 +99,8 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'armed-conflicts': 'wars',
   'world-bank-projects': 'bank-projects',
   'uk-competition-cases': 'competition-cases',
+  'llm-stats': 'test-scores',
+  'hugging-face': 'test-scores',
 };
 
 /** The place of its kind in SERIES plus one, or 0 for a page that is not one of many. */
