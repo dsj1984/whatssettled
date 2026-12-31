@@ -28,8 +28,30 @@ const STATUS = {
   'now settled': 'solved_unspecified',
 } as const;
 
+/**
+ * Since December 2026 a formula stands there twice, as TeX inside MathML and as drawn letters,
+ * in spans inside spans. This keeps the TeX.
+ */
+function withTex(html: string): string {
+  const [before = '', ...formulas] = html.split('<span class="katex">');
+  return formulas.reduce((done, rest) => {
+    let depth = 1;
+    let end = rest.length;
+    for (const { 0: tag, index } of rest.matchAll(/<\/?span\b[^>]*>/g)) {
+      depth += tag.startsWith('</') ? -1 : 1;
+      if (depth > 0) continue;
+      end = index + tag.length;
+      break;
+    }
+    const tex = /<annotation[^>]*>(.*?)<\/annotation>/s.exec(rest.slice(0, end))?.[1];
+    if (tex === undefined) throw new Error('A formula has no TeX');
+    return `${done}$${tex.trim()}$${rest.slice(end)}`;
+  }, before);
+}
+
 function text(html: string): string {
-  const withMath = html.replace(/<span class="math inline">(.*?)<\/span>/gs, '$$$1$$');
+  // The older pages, which a replay still reads, have the TeX alone.
+  const withMath = withTex(html).replace(/<span class="math inline">(.*?)<\/span>/gs, '$$$1$$');
   return decodeEntities(stripTags(withMath)).replace(/\s+/g, ' ').trim();
 }
 
@@ -56,14 +78,14 @@ async function* fetchPages(http: HttpClient): AsyncIterable<RawItem> {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
 
   // The list of problems does not change when an entry does.
   probe: async () => null,
   fetch: ({ http }) => fetchPages(http),
 
   parse(item) {
-    const title = /<h1[^>]*>Problem \d+: (.*?)<\/h1>/s.exec(item.body)?.[1];
+    const title = /<h1[^>]*>Problem\s+\d+:\s+(.*?)<\/h1>/s.exec(item.body)?.[1];
     const said = /<dt>Status(?:\/Conjectures?)?<\/dt>\s*<dd>(.*?)<\/dd>/s.exec(item.body)?.[1];
     if (title === undefined || said === undefined) {
       throw new Error(`${item.name} has no title or no status`);
