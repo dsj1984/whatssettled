@@ -8,7 +8,7 @@ import { seriesOf } from './series.ts';
 
 /**
  * `question`: somebody asks it, or asked it. `finding`: a paper reports it, and others tried it
- * again. `entry`: one of many in a collection, such as a planet.
+ * again. `entry`: one of many in a collection, such as a planet or a paper that was run again.
  */
 export type PageType = 'question' | 'finding' | 'entry';
 export const PAGE_TYPES: readonly { type: PageType; name: string }[] = [
@@ -67,17 +67,19 @@ export function stateOf(health: Pick<PageHealth, 'type' | 'has' | 'isOutdated'>)
 
 /**
  * Whether a reader finds the question itself, in words or in mathematics. The name of a theorem
- * and code alone do not count. Outside mathematics a title that asks is the published question.
+ * and code alone do not count. Outside mathematics a title that asks is the published question,
+ * and so is our own line. Every entry of a collection asks what the collection asks.
  */
 function isAsked(page: ProblemPage): boolean {
-  const { title, statements, explanation, listed, finding, question } = page;
+  const { title, statements, explanation, listed, finding, question, sharedQuestion } = page;
+  if (sharedQuestion) return true;
   if (explanation?.body.exact_statement) return true;
   if (statements[0]?.formal.some(({ inWords }) => inWords)) return true;
   if (finding) return Boolean(finding.says?.text ?? question);
   if (!listed) return false;
   return (
     Boolean(listed.says?.text || listed.abstract.length) ||
-    (!listed.isQuestion && title.trim().endsWith('?'))
+    (!listed.isQuestion && (question !== null || title.trim().endsWith('?')))
   );
 }
 
@@ -104,7 +106,7 @@ function sourceOf(index: SiteIndex, page: ProblemPage): string | null {
 export function pageHealth(index: SiteIndex, problem: Problem, page: ProblemPage): PageHealth {
   const { dates, explanation, finding, questionNote } = page;
   return {
-    type: finding ? 'finding' : seriesOf(index, problem) > 0 ? 'entry' : 'question',
+    type: seriesOf(index, problem) > 0 ? 'entry' : finding ? 'finding' : 'question',
     source: sourceOf(index, page),
     has: partsOf(page),
     isHeld: index.medical.has(problem.id),

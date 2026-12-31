@@ -24,6 +24,7 @@ import {
 } from '@whatssettled/core';
 import type { VolunteerAnswer } from '@whatssettled/core/volunteer-answers';
 import { SERIES, type SeriesSlug } from '../explore/series.ts';
+import { collectionQuestion } from './collection-text.ts';
 import { must, type SiteIndex } from './dataset.ts';
 import {
   buildDifferNote,
@@ -152,6 +153,8 @@ export interface ProblemPage {
   question: string | null;
   /** Set when the question describes an earlier version of the statement. */
   questionNote: string | null;
+  /** What every entry of its collection asks, where the title names only a thing. */
+  sharedQuestion: string | null;
   /** Set for a finding of a study. The parts of the page about proofs then do not apply. */
   finding: Finding | null;
   /** Set for a page that rests on lists. Parts about proofs do not apply here either. */
@@ -694,6 +697,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     caution: index.medical.has(problem.id) ? NOT_MEDICAL_ADVICE : null,
     question,
     questionNote: questionNote(index, problem.id),
+    sharedQuestion: collectionQuestion(collectionOf(index, problem), problem.title),
     finding,
     listed,
     asked: listed || finding ? null : askedOf(index, main, question !== null),
