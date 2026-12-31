@@ -6,6 +6,7 @@ import {
 import { describe, expect, it } from 'vitest';
 import { goodDraft, putInWords, sampleData } from '../testing.ts';
 import { newDrafts } from './cli.ts';
+import { kindsOf } from './held.ts';
 import { takeIn } from './take-in.ts';
 import { Wordings } from './wording.ts';
 
@@ -73,8 +74,23 @@ describe('takeIn', () => {
     });
     const draft = draftOf(data);
     const terms = [{ term: 'Even', meaning: 'Ask your doctor what it means.' }];
-    expect(takeIn(data, [{ ...draft, body: { ...draft.body, terms } }])).toEqual([]);
-    expect(takeIn(data, [draft])).toMatchObject([{ prompt_version: VOLUNTEER_HEALTH_VERSION }]);
+    const unsafe = { ...draft, body: { ...draft.body, terms } };
+    expect(takeIn(data, [unsafe], new Set(), undefined, [])).toEqual([]);
+    expect(takeIn(data, [draft], new Set(), undefined, ['health'])).toEqual([]);
+    expect(takeIn(data, [draft], new Set(), undefined, [])).toMatchObject([
+      { prompt_version: VOLUNTEER_HEALTH_VERSION },
+    ]);
+  });
+
+  it('holds back findings until a sample was read', () => {
+    const data = sampleData();
+    const draft = draftOf(data);
+    const link = { claim_id: 'C1', statement_version_id: 'S11.v1', match_rule: 'A8' };
+    data.claim_statements = [{ ...link, effect: 'proves' }];
+    expect(kindsOf(data)(draft)).toBe('question');
+    data.claim_statements = [{ ...link, effect: 'reports' }];
+    expect(takeIn(data, [draft], new Set(), undefined, ['finding'])).toEqual([]);
+    expect(takeIn(data, [draft], new Set(), undefined, ['health'])).toHaveLength(1);
   });
 
   it('leaves out what no longer fits', () => {
@@ -108,7 +124,7 @@ it('gives the wording, its source and the parts to describe', () => {
   expect(new Wordings(data).of('P999')).toBeNull();
 });
 
-it('asks for all pages since shortly before the newest text it has', async () => {
+it('asks for all pages, or those since shortly before the newest text it has', async () => {
   const data = sampleData();
   const draft = draftOf(data);
   takeIn(data, [draft]);
@@ -119,7 +135,11 @@ it('asks for all pages since shortly before the newest text it has', async () =>
     const isFirst = url.endsWith('page=1');
     return { license: 'x', drafts: [isFirst ? draft : other], next: isFirst ? 2 : null };
   };
-  expect((await newDrafts(data.explanations, read)).map(({ problem }) => problem)).toEqual(['P2']);
+  const problems = async (recent: boolean) =>
+    (await newDrafts(data.explanations, { recent, read })).map(({ problem }) => problem);
+  expect(await problems(true)).toEqual(['P2']);
   expect(asked).toHaveLength(2);
   expect(asked[0]).toContain('since=2026-12-27T12:00:00.000Z');
+  expect(await problems(false)).toEqual(['P2']);
+  expect(asked[2]).toContain('since=1970-01-01');
 });

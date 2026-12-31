@@ -8,7 +8,8 @@ import type { RecordStore } from '@whatssettled/core/record-store';
 import { explainState } from '../state.ts';
 import { takeIn } from './take-in.ts';
 
-export const VOLUNTEERS_USAGE = `  pnpm explain volunteers                          adds the explanations that volunteers' agents wrote and checked. Costs nothing`;
+export const VOLUNTEERS_USAGE = `  pnpm explain volunteers                          adds the explanations that volunteers' agents wrote and checked. Costs nothing
+  pnpm explain volunteers --count                  prints how many it would add of the recent ones, and adds none`;
 
 const PORTAL = 'https://my.whatssettled.com/drafts.json';
 const DAY = 86_400_000;
@@ -23,14 +24,20 @@ const readOnline: Read = async (url) => {
   return response.json();
 };
 
-/** Every draft that passed since shortly before the newest one we have. */
+interface Wanted {
+  /** Only those that passed since shortly before the newest one we have. */
+  recent?: boolean;
+  read?: Read;
+}
+
+/** Every draft that passed and that we do not have, also those that were held back for long. */
 export async function newDrafts(
   known: readonly Explanation[],
-  read: Read = readOnline,
+  { recent = false, read = readOnline }: Wanted = {},
 ): Promise<VolunteerDraft[]> {
   const ours = known.filter(isByVolunteer);
   const newest = Math.max(OVERLAP, ...ours.map((row) => Date.parse(row.created_at)));
-  const since = new Date(newest - OVERLAP).toISOString();
+  const since = new Date(recent ? newest - OVERLAP : 0).toISOString();
   const taken = new Set(ours.map((row) => `${row.problem_id} ${row.based_on_json.join(' ')}`));
   const drafts: VolunteerDraft[] = [];
   let page: number | null = 1;
@@ -44,16 +51,25 @@ export async function newDrafts(
   return drafts.filter(({ problem, based_on }) => !taken.has(`${problem} ${based_on.join(' ')}`));
 }
 
-export async function volunteersCommand(store: RecordStore, root: string): Promise<void> {
-  const drafts = await newDrafts(await store.read('explanations'));
+export async function volunteersCommand(
+  store: RecordStore,
+  root: string,
+  /** Print a number and nothing else, for a workflow that asks whether to publish. */
+  count = false,
+): Promise<void> {
+  const drafts = await newDrafts(await store.read('explanations'), { recent: count });
   if (drafts.length === 0) {
-    console.log('No new explanations by volunteers.');
+    console.log(count ? '0' : 'No new explanations by volunteers.');
     return;
   }
   const data = await store.readAll();
   const { items } = await explainState.read(root);
   const busy = new Set(items.map(({ problem_id }) => problem_id));
-  const added = takeIn(data, drafts, busy, console.log);
+  const added = takeIn(data, drafts, busy, count ? console.error : console.log);
+  if (count) {
+    console.log(String(added.length));
+    return;
+  }
   if (added.length > 0) await store.write('explanations', data.explanations);
   console.log(`Added ${added.length} of ${drafts.length} explanations by volunteers.`);
 }

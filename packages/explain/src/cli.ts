@@ -86,6 +86,7 @@ const { values, positionals } = parseArgs({
     by: { type: 'string' },
     writers: { type: 'string' },
     recent: { type: 'boolean', default: false },
+    count: { type: 'boolean', default: false },
     posed: { type: 'string' },
     best: { type: 'string' },
     problems: { type: 'string' },
@@ -163,7 +164,7 @@ async function main(): Promise<void> {
     return;
   }
   if (command === 'volunteers') {
-    await volunteersCommand(store, values.data);
+    await volunteersCommand(store, values.data, values.count);
     return;
   }
   if (command === 'news') {

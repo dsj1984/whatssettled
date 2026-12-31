@@ -11,11 +11,16 @@ it. Commit what they change in the data repository, then run its deploy.
 ## Texts by volunteers
 
 Volunteers' agents write most of the missing ones, for free: see
-[ADR 0018](../design/decisions/0018-volunteer-accounts.md). The same daily workflow adds what
-passed, with `pnpm explain volunteers --data ../whatssettled-data`, and prints what it did not
-take and why. Their rows have a `prompt_version` that starts with `volunteers-`. Read a sample
+[ADR 0018](../design/decisions/0018-volunteer-accounts.md). The daily workflow adds what
+passed, and during the day another one does so when 50 wait
+([scheduled jobs](../scheduled-jobs.md)). Both use `pnpm explain volunteers --data ../whatssettled-data`, which prints what it did not
+take and why. To publish at once, start "Explain" with `only_volunteers`. Their rows have a `prompt_version` that starts with `volunteers-`. Read a sample
 now and then. The commands below work for them too, except `rewrite`, which hands
 the question back to volunteers.
+
+New kinds stay off the site until somebody has read a sample of them at
+`my.whatssettled.com/drafts.json`. They are in `HELD` in `packages/explain/src/volunteers/held.ts`.
+Remove a kind there, and the next daily run adds all of its texts.
 
 ## A text is wrong
 
