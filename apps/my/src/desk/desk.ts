@@ -65,6 +65,11 @@ export const PACE = {
  * until then stays.
  */
 const NO_EXPLAINING: readonly Company[] = ['google'];
+/**
+ * What only these passed is not published. Muse passed 37 of Claude's first 39 drafts, where Codex
+ * passed two in three.
+ */
+const NOT_ENOUGH: readonly Company[] = ['meta'];
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
 const RULES = 2;
 /** The share of all tests of a person that must be right for more than the first step. */
@@ -992,8 +997,12 @@ export class Desk {
         `SELECT jobs.payload, jobs.decided_at, answers.answer, answers.company
          FROM jobs JOIN answers ON answers.id = json_extract(jobs.result, '$.draft')
          WHERE jobs.kind = 'explain' AND jobs.state = 'confirmed' AND jobs.decided_at >= ?
+           AND EXISTS (SELECT 1 FROM answers AS checks
+             WHERE checks.about = answers.id AND checks.outcome = 'confirmed'
+               AND checks.company NOT IN (SELECT value FROM json_each(?)))
          ORDER BY jobs.decided_at, jobs.id LIMIT ? OFFSET ?`,
         since,
+        JSON.stringify(NOT_ENOUGH),
         DRAFTS_SIZE,
         (page - 1) * DRAFTS_SIZE,
       )

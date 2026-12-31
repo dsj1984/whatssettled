@@ -76,6 +76,13 @@ describe('an explanation', () => {
     expect(send(owner, yes)).toBe('confirmed');
   });
 
+  it('is not published when only an AI that passes nearly everything checked it', () => {
+    const owner = drafted('anthropic');
+    take(owner, 'meta');
+    expect(send(owner, yes)).toBe('confirmed');
+    expect(desk.passedDrafts(0, 1)).toEqual([]);
+  });
+
   it('is not for an AI that wrote none that passed and passes nearly everything', () => {
     const checker = person();
     expect(take(checker, 'google')).toEqual([]);
