@@ -18,18 +18,19 @@ import {
   SignInError,
   signInAddress,
 } from './auth/providers.ts';
-import { randomToken, sha256 } from './auth/secrets.ts';
+import { isSame, randomToken, sha256 } from './auth/secrets.ts';
 import { companySchema } from './desk/answers.ts';
 import {
   DRAFTS_SIZE,
   EXPORT_SIZE,
   type JobState,
   type Provider,
+  REVIEWER,
   type User,
   WEEKLY_LIMITS,
 } from './desk/desk.ts';
 import { published } from './drafts.ts';
-import { backToApp, connectPage, signInFirst } from './pages/connect.ts';
+import { backToApp, connectPage, REVIEW_NAME, reviewPage, signInFirst } from './pages/connect.ts';
 import { MUSE_ABOUT, musePage } from './pages/muse.ts';
 import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message } from './pages/public.ts';
@@ -56,6 +57,8 @@ export interface Setup extends Tools {
   open: boolean;
   /** Such as `github:123`. */
   allowed: readonly string[];
+  /** Opens the reviewer's account. Without it there is none. */
+  reviewPassword?: string;
   isOverLimit: (key: string) => Promise<boolean>;
 }
 
@@ -221,6 +224,43 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   for (const { path } of POLICIES) app.get(path, (c) => c.redirect(SITE + path, 301));
 
   // Signing in
+
+  // For those who review our connector. A form, because their sign-in may not depend on a code sent
+  // to somebody, as GitHub and Google ask for on a new computer.
+  const reviewForm = (c: C, isWrong: boolean) =>
+    show(
+      c,
+      'Test account',
+      reviewPage(safeNext(c.req.query('next')), isWrong),
+      isWrong ? 403 : 200,
+    );
+  app.get('/auth/review', (c) =>
+    c.get('setup').reviewPassword ? reviewForm(c, false) : c.notFound(),
+  );
+  app.post('/auth/review', async (c) => {
+    const { desk, now, reviewPassword, isOverLimit } = c.get('setup');
+    if (!reviewPassword) return c.notFound();
+    // For everybody together, on top of the limit for each address.
+    if (await isOverLimit('reviewer sign-in')) {
+      c.header('Retry-After', '60');
+      return show(c, 'Too fast', message('Too fast', 'Please wait a minute.'), 429);
+    }
+    const form = await c.req.formData();
+    const isRight = await isSame(String(form.get('password')), reviewPassword);
+    if (!isRight || form.get('username') !== REVIEW_NAME) return reviewForm(c, true);
+    const token = randomToken();
+    await desk.signIn({
+      provider: REVIEWER,
+      account: REVIEW_NAME,
+      // Never linked to somebody who is signed in here.
+      current: null,
+      token_hash: await sha256(token),
+      expires_at: now() + MONTH * 1000,
+      now: now(),
+    });
+    setCookie(c, SESSION, token, { ...COOKIE, maxAge: MONTH });
+    return c.redirect(safeNext(c.req.query('next')), 303);
+  });
 
   app.get('/auth/:provider', async (c) => {
     const provider = c.req.param('provider');
@@ -394,7 +434,15 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   app.get('/authorize', async (c) => {
     if (!c.get('user')) {
       const { pathname, search } = new URL(c.req.url);
-      return show(c, 'Connect', signInFirst(providers(c.get('setup')), `${pathname}${search}`));
+      return show(
+        c,
+        'Connect',
+        signInFirst(
+          providers(c.get('setup')),
+          `${pathname}${search}`,
+          Boolean(c.get('setup').reviewPassword),
+        ),
+      );
     }
     const { oauth } = c.get('setup');
     try {
@@ -538,7 +586,9 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     return c.body(`${rest.slice(0, -1)},"answers":[${answers.join(',')}]}`);
   });
   app.post('/settings/delete', async (c) => {
-    if ((await c.req.formData()).get('sure') !== 'yes') return c.redirect('/settings', 303);
+    const isSure = (await c.req.formData()).get('sure') === 'yes';
+    // Whoever reviews us next needs the same account.
+    if (!isSure || me(c).providers.includes(REVIEWER)) return c.redirect('/settings', 303);
     await c.get('setup').desk.deleteUser(me(c).id);
     await revoke(c.get('setup'), me(c).id);
     deleteCookie(c, SESSION, COOKIE);

@@ -78,7 +78,11 @@ export interface UserFilter {
   status?: string | undefined;
 }
 
-const PROVIDERS: Record<string, string> = { github: 'GitHub', google: 'Google' };
+const PROVIDERS: Record<string, string> = {
+  github: 'GitHub',
+  google: 'Google',
+  review: 'Test account',
+};
 export const nameOf = ({ name, accounts }: Volunteer) =>
   name ??
   accounts

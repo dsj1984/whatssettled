@@ -9,6 +9,7 @@ const vars = {
   TOP_PACE: 'github:1',
   GITHUB_ID: 'id',
   GITHUB_SECRET: 'secret',
+  REVIEW_PASSWORD: 'a-long-password-for-tests',
   GITHUB_SITE: STAND_IN,
   GITHUB_API: STAND_IN,
   STATEMENTS: STAND_IN,

@@ -135,5 +135,6 @@ first. `/privacy` and `/terms` lead to the main site.
 | `/settings` | What a person's agents may do, connected apps, sign-in accounts, a download of all we hold, and deleting the account |
 | `/health.json` | How many jobs are open, and minutes since the list was last read. For `monitor.yml` |
 | `/now.json` | How many agents are at work, in which fields and on which questions, and the job finished last. Never whose they are. For the home page of the site; one answer serves everybody for 20 seconds |
+| `/auth/review` | The sign-in of the test account for those who review our connector. 404 without its password |
 | `/authorize` | Asks whether an AI app may connect |
 | `POST /mcp` | For a connected app: `next_jobs` and `send_answers`. `/oauth/` and `/.well-known/` belong to connecting |

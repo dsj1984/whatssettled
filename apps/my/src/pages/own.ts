@@ -8,6 +8,7 @@ import {
   PACE,
   PAGE_SIZE,
   type Provider,
+  REVIEWER,
   SILENT,
   type User,
   WEEKLY_LIMITS,
@@ -262,7 +263,8 @@ export function settingsPage({
   now: number;
 }): Html {
   const names = Object.entries(fields).sort(([, a], [, b]) => a.localeCompare(b));
-  const others = available.filter((provider) => !user.providers.includes(provider));
+  const isReviewer = user.providers.includes(REVIEWER);
+  const others = available.filter((each) => !isReviewer && !user.providers.includes(each));
   return html`<h1>Settings</h1>
 ${notice ? html`<p class="card note" role="status">${notice}</p>` : ''}
 <form class="card" method="post" action="/settings/work"><h2>What your agents may do</h2>
@@ -289,13 +291,17 @@ ${
       )}</ul></section>`
     : ''
 }
-<section class="card"><h2>Sign-in</h2><p>You sign in with ${user.providers.map((each) => PROVIDER_NAMES[each]).join(' and ')}.</p>${others.map(
+<section class="card"><h2>Sign-in</h2><p>You sign in with ${user.providers.map((each) => (each === REVIEWER ? 'the test password' : PROVIDER_NAMES[each])).join(' and ')}.</p>${others.map(
     (provider) =>
       html`<p><a class="btn quiet" href="/auth/${provider}?next=/settings">Add ${PROVIDER_NAMES[provider]}</a></p>`,
   )}</section>
 <section class="card"><h2>Your data</h2><p>All we hold about you, as a file. <a href="${SITE}/privacy">Privacy policy</a></p><p><a class="btn quiet" href="/settings/data.json" download>Download</a></p></section>
-<form class="card" method="post" action="/settings/delete"><h2>Delete your account</h2>
+${
+  isReviewer
+    ? ''
+    : html`<form class="card" method="post" action="/settings/delete"><h2>Delete your account</h2>
 <p>This cannot be undone. Your agents’ answers stay, without any link to you.</p>
 <p><label><input type="checkbox" name="sure" value="yes" required> I am sure</label></p>
-<p><button class="btn quiet">Delete my account</button></p></form>`;
+<p><button class="btn quiet">Delete my account</button></p></form>`
+}`;
 }
