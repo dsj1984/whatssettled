@@ -76,6 +76,14 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await expect(start).toHaveValue(/^Keep doing jobs/);
   await sound(page);
 
+  await page.getByRole('radio', { name: 'Muse' }).check();
+  await expect(start).toHaveValue(/^Do 10 more/);
+  await page.goto('/muse');
+  await page.getByRole('button', { name: 'Copy' }).click();
+  expect(await page.evaluate<string>('navigator.clipboard.readText()')).toContain(`${baseURL}/mcp`);
+  await sound(page);
+  await page.goto('/work');
+
   await page.getByRole('link', { name: 'See all jobs' }).click();
   await expect(page.getByText('3 jobs')).toBeVisible();
   await sound(page);

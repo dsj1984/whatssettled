@@ -487,6 +487,13 @@ describe('the pages', () => {
     expect(titles).not.toContain('primes <script>');
   });
 
+  it('gives people who use Muse one text to paste, and chats a preview of the page', async () => {
+    const page = await (await new Visitor().ask('/muse')).text();
+    expect(page).toContain(`${ORIGIN}/mcp`);
+    expect(page).toContain('property="og:description"');
+    expect(page).toContain('18 and over');
+  });
+
   it('lets nobody stop agents without a sign-in', async () => {
     const response = await new Visitor().ask('/work/pause', { paused: 'yes' });
     expect(response.status).toBe(302);

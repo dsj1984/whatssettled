@@ -15,7 +15,8 @@ import {
 } from '../desk/desk.ts';
 import type { Outcome } from '../desk/rules.ts';
 import { doneOf, KIND, OUTCOME, SITE, WHY } from '../words.ts';
-import { day, type Html, html, pager } from './shell.ts';
+import { MUSE_MORE, museFirst } from './muse.ts';
+import { copied, day, type Html, html, pager } from './shell.ts';
 
 const jobs = (count: number) => `${count} ${count === 1 ? 'job' : 'jobs'}`;
 const on = (is: boolean, name: 'checked' | 'selected') => (is ? html` ${name}` : '');
@@ -55,10 +56,6 @@ export function status(
 
 const tile = (count: number, name: string) => html`<li class="card"><b>${count}</b>${name}</li>`;
 
-const copied = (id: string, name: string, value: string, rows = 1) =>
-  html`<label class="vh" for="${id}">${name}</label>
-<div class="row">${rows === 1 ? html`<input id="${id}" class="code" readonly value="${value}">` : html`<textarea id="${id}" class="code" rows="${rows}" readonly>${value}</textarea>`}<button class="btn quiet" type="button" data-copy="${id}" hidden>Copy</button></div>`;
-
 /** Said once. The replies of the server then say whether to go on or to end. */
 const ONE =
   'Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
@@ -76,6 +73,8 @@ interface App {
   parallel: boolean;
   /** Said to an app that does not search by itself unless it is told. */
   search?: string;
+  /** What starts it, in place of the text that keeps an agent at work. */
+  words?: string;
   before?: Html;
   after?: Html;
 }
@@ -118,6 +117,17 @@ const APPS: readonly App[] = [
     after: html`<p class="dim">It stops by itself after about 30 jobs. Send the same again to go on.</p>`,
   },
   {
+    id: 'muse',
+    name: 'Muse',
+    company: 'meta',
+    goal: false,
+    parallel: false,
+    words: MUSE_MORE,
+    connect: (address) =>
+      html`<p>Send this to Muse. It shows a button to connect, and then does its first 10 jobs.</p>${copied('muse', 'What to tell Muse', museFirst(address.replace('/mcp', '')), 7)}`,
+    before: html`<p>For 10 more jobs, send this.</p>`,
+  },
+  {
     id: 'other',
     name: 'Another',
     company: null,
@@ -135,17 +145,18 @@ function startText({
   goal,
   parallel,
   search = '',
+  words = ONE,
   before = html``,
   after = html``,
 }: App): Html {
-  const text = (mode: string, words: string) =>
+  const text = (mode: string, told: string) =>
     copied(
       `${id}-${mode}`,
       'What to tell your AI',
-      `${goal ? '/goal ' : ''}${words.replace('I stop you.', `I stop you.${search}`)}`,
+      `${goal ? '/goal ' : ''}${told.replace('I stop you.', `I stop you.${search}`)}`,
       6,
     );
-  if (!parallel) return html`${before}${text('one', ONE)}${after}`;
+  if (!parallel) return html`${before}${text('one', words)}${after}`;
   return html`<fieldset class="chips"><legend class="vh">How many jobs at once?</legend><label class="chip"><input type="radio" name="mode-${id}" value="one" checked>One job at a time</label><label class="chip"><input type="radio" name="mode-${id}" value="many">In parallel</label></fieldset>
 ${before}<div class="one">${text('one', ONE)}</div><div class="many">${text('many', MANY)}<p class="dim">Uses up your plan sooner.</p></div>${after}`;
 }

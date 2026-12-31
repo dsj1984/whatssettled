@@ -13,6 +13,7 @@ system as it is built.
 | [`testing-strategy.md`](testing-strategy.md) | What is tested, and at which level | Ready |
 | [`style-guide.md`](style-guide.md) | How the product looks and reads | Ready |
 | [`web-routes.md`](web-routes.md) | Public URLs and the API | Ready |
+| [`connector.md`](connector.md) | The connector for AI apps, for those who run and review them | Ready |
 | [`security.md`](security.md) | Security controls in force | Ready |
 | [`environments.md`](environments.md) | Environments, variables and domains | Ready |
 | [`scheduled-jobs.md`](scheduled-jobs.md) | What runs by itself, when, and what it may cost | Ready |

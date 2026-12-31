@@ -30,6 +30,7 @@ import {
 } from './desk/desk.ts';
 import { published } from './drafts.ts';
 import { backToApp, connectPage, signInFirst } from './pages/connect.ts';
+import { MUSE_ABOUT, musePage } from './pages/muse.ts';
 import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message } from './pages/public.ts';
 import { type Html, shell } from './pages/shell.ts';
@@ -106,11 +107,14 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   type C = Context<AppEnv>;
   const app = new Hono<AppEnv>();
 
+  const frame = (c: C, title: string) => ({
+    title,
+    path: c.req.path,
+    user: c.get('user'),
+    open: c.get('setup').open,
+  });
   const show = (c: C, title: string, body: Html, status: 200 | 400 | 403 | 404 | 429 | 500 = 200) =>
-    c.html(
-      shell({ title, path: c.req.path, user: c.get('user'), open: c.get('setup').open }, body),
-      status,
-    );
+    c.html(shell(frame(c, title), body), status);
   const providers = ({ auth }: Setup) =>
     (['github', 'google'] as const).filter((provider) => auth[provider]);
 
@@ -185,6 +189,11 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     if (c.get('user')) return c.redirect('/work');
     const buttons = providers(c.get('setup'));
     return show(c, open ? 'Lend your AI' : 'Not open yet', open ? front(buttons) : closed(buttons));
+  });
+  app.get('/muse', whenOpen, (c) => {
+    const title = 'Let your Muse help science';
+    const body = musePage(c.get('setup').auth.origin);
+    return c.html(shell({ ...frame(c, title), about: MUSE_ABOUT }, body));
   });
   let atWork: { until: number; now: Promise<AtWork> } | null = null;
   app.get(NOW, whenOpen, async (c) => {

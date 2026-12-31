@@ -20,6 +20,8 @@ export interface Frame {
   user: User | null;
   /** Whether everybody may see this, and so search engines too. */
   open: boolean;
+  /** One sentence, for a page that people send each other. A chat shows it below the link. */
+  about?: string;
 }
 
 const LOGO = raw('<img src="/favicon.svg" alt="" width="32" height="32">');
@@ -47,7 +49,19 @@ function wayInOrOut(user: User | null, open: boolean): Html | string {
   return open ? html`<a class="end" href="/">Sign in</a>` : '';
 }
 
-export function shell({ title, path, user, open }: Frame, body: Html | Html[]): Html {
+/** A text with a button that copies it. The page also needs the line with the ID `copied`. */
+export const copied = (id: string, name: string, value: string, rows = 1): Html =>
+  html`<label class="vh" for="${id}">${name}</label>
+<div class="row">${rows === 1 ? html`<input id="${id}" class="code" readonly value="${value}">` : html`<textarea id="${id}" class="code" rows="${rows}" readonly>${value}</textarea>`}<button class="btn quiet" type="button" data-copy="${id}" hidden>Copy</button></div>`;
+
+const preview = (title: string, about: string, path: string) =>
+  html`<meta name="description" content="${about}">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${about}">
+<meta property="og:url" content="${PORTAL_URL + path}">
+<meta property="og:image" content="${SITE}/icon-512.png">`;
+
+export function shell({ title, path, user, open, about }: Frame, body: Html | Html[]): Html {
   const links = user ? LINKS : open ? STRANGERS : [];
   return html`<!doctype html>
 <html lang="en">
@@ -56,6 +70,7 @@ export function shell({ title, path, user, open }: Frame, body: Html | Html[]): 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} · What’s Settled</title>
 ${open ? '' : raw('<meta name="robots" content="noindex">')}
+${about ? preview(title, about, path) : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
