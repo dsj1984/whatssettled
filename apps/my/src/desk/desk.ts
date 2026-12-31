@@ -65,6 +65,8 @@ export const PACE = {
  * until then stays.
  */
 const NO_EXPLAINING: readonly Company[] = ['google'];
+/** Writes explanations and checks none: it passed all of 42 drafts of which Codex refused 15. */
+const NO_CHECKING: readonly Company[] = ['meta'];
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
 const RULES = 3;
 /** The share of all tests of a person that must be right for more than the first step. */
@@ -724,6 +726,7 @@ export class Desk {
              OR (id = jobs.about AND NOT (?6 AND company != ?4))
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
+         AND (?7 OR kind != 'explain' OR about IS NULL)
          -- An explanation is long work, so two people never write the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
            < CASE WHEN answers = 0 AND kind != 'explain' THEN 2 ELSE 1 END
@@ -737,6 +740,7 @@ export class Desk {
       company,
       Math.min(count, left - allOut),
       this.#mayCheckOwn(id) ? 1 : 0,
+      NO_CHECKING.includes(company) ? 0 : 1,
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
