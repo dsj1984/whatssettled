@@ -71,3 +71,71 @@ it('picks test jobs once a month, and tries again the next day without the proof
   await at(130);
   expect(asked).toBe(4);
 });
+
+it('brings new test jobs when somebody at work has few left, and keeps the used ones', async () => {
+  const desk = memoryDesk({ random: () => 0 });
+  const proofs = Array.from({ length: 400 }, (_, n) => ({
+    ...shared,
+    id: `claim-mo-${n}`,
+    kind: 'claim',
+    entry: `mo-${n}`,
+  }));
+  const verdicts = proofs.map(({ entry }, n) => row(entry, n % 2 ? 'open' : 'misstated'));
+  let asked = 0;
+  const sources = {
+    samplesUrl: 'https://site.test/samples',
+    statements: 'https://left.test',
+    fetch: (async (url: string) => {
+      asked += 1;
+      return url.endsWith('/samples')
+        ? Response.json({ ...samplesFile, years: [], proofs })
+        : new Response(list(...verdicts));
+    }) as typeof fetch,
+  };
+  const start = Date.UTC(2026, 11, 31);
+  const at = (hours: number) => refreshSamples(remote(desk), sources, start + hours * 3_600_000);
+  await at(0);
+  const { user } = desk.signIn({
+    provider: 'github',
+    account: '1',
+    current: null,
+    token_hash: 'hash',
+    expires_at: start * 2,
+    now: start,
+  });
+  desk.sync(
+    proofs.map((job) => ({ ...job, id: `${job.id}-real` })) as Parameters<typeof desk.sync>[0],
+    start,
+  );
+  const doTests = (count: number, day = 0) => {
+    for (let n = 0; n < count; n++) {
+      const now = start + day * 86_400_000 + 3_600_000;
+      const ask = {
+        user,
+        company: 'openai',
+        kinds: ['claim'],
+        count: 1,
+        agent: null,
+        now,
+      } as const;
+      const taken = desk.take({ ...ask, kinds: [...ask.kinds] });
+      const job = taken.ok ? (taken.tasks[0]?.job.id as string) : '';
+      expect(job).not.toContain('real');
+      const verdict = Number(job.slice(9)) % 2 ? 'full' : 'no';
+      const answer = { verdict, reason: 'So.' } as const;
+      desk.answer({ user, job, model: null, answer, quote: 'none', now });
+    }
+  };
+  doTests(20);
+  await at(7);
+  expect(asked).toBe(2);
+  expect(desk.samplesLeft(start + 7 * 3_600_000)).toBe(280);
+  for (let day = 1; day <= 7; day++) doTests(30, day);
+  const used = desk.usedSamples();
+  expect(used).toHaveLength(230);
+  await at(7 * 24 + 2);
+  expect(asked).toBe(4);
+  // The 230 that were used, and all of the 170 others.
+  expect(desk.samplesLeft(start + 7 * 24 * 3_600_000)).toBe(170);
+  expect(desk.usedSamples()).toEqual(used);
+});

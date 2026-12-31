@@ -500,6 +500,27 @@ export class Desk {
     return row ? one<number>(row.value) : null;
   }
 
+  /** Test jobs that somebody answered. They stay, for whoever has not had them. */
+  usedSamples(): string[] {
+    return this.#store
+      .all("SELECT id FROM jobs WHERE state = 'known' AND id IN (SELECT job_id FROM answers)")
+      .map(({ id }) => id as string);
+  }
+
+  /** Test jobs left for whoever, of those at work in the last day, has had the most of them. */
+  samplesLeft(now: number): number | null {
+    const most = this.#count(
+      `SELECT max(n) AS n FROM (
+         SELECT count(DISTINCT job_id) AS n FROM answers
+         WHERE job_id IN (SELECT id FROM jobs WHERE state = 'known')
+           AND user_id IN (SELECT user_id FROM answers WHERE sent_at > ?)
+         GROUP BY user_id)`,
+      now - DAY,
+    );
+    if (most === 0) return null;
+    return this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'known'") - most;
+  }
+
   /** How the newest tests of this person went. */
   #tests(user: string, newest: number): { right: number; all: number; last_at: number } {
     const tests = this.#store.all(

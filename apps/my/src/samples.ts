@@ -7,6 +7,10 @@ import type { Known, Sample } from './desk/samples.ts';
 
 const MONTH = 30 * 86_400_000;
 const DAY = 86_400_000;
+/** Nobody gets the same test twice, so new ones come when somebody has fewer than this left. */
+const FEW = 100;
+/** But not more often, because it reads a long list from Left to Solve. */
+const SOONEST = DAY / 4;
 /** Of the proofs, as many that answer their question as ones that do not. */
 const PROOFS = 150;
 /** Not all, so that a year on a page of ours does not give a test away. */
@@ -65,7 +69,10 @@ export interface SampleSources {
   random?: () => number;
 }
 
-async function pick({ fetch, samplesUrl, statements, random = Math.random }: SampleSources) {
+async function pick(
+  { fetch, samplesUrl, statements, random = Math.random }: SampleSources,
+  used: ReadonlySet<string>,
+) {
   const ask = async (url: string) => {
     const response = await fetch(url, {
       signal: AbortSignal.timeout(120_000),
@@ -74,9 +81,15 @@ async function pick({ fetch, samplesUrl, statements, random = Math.random }: Sam
     if (!response.ok || !response.body) throw new Error(`${url} answered ${response.status}`);
     return response;
   };
-  const { years, proofs } = samplesFileSchema.parse(await (await ask(samplesUrl)).json());
+  const all = samplesFileSchema.parse(await (await ask(samplesUrl)).json());
+  const years = all.years.filter(({ job }) => !used.has(job.id));
+  const proofs = all.proofs.filter(({ id }) => !used.has(id));
   const samples: Sample[] = shuffled(years, random)
-    .slice(0, Math.ceil(YEARS_SHARE * years.length))
+    // The used ones stay, so all together never pass the share.
+    .slice(
+      0,
+      Math.max(0, Math.ceil(YEARS_SHARE * all.years.length) - all.years.length + years.length),
+    )
     .map(({ job, year }) => ({ job, known: { year } }));
   let isWhole = true;
   try {
@@ -95,11 +108,13 @@ async function pick({ fetch, samplesUrl, statements, random = Math.random }: Sam
   return { samples: shuffled(samples, random), isWhole };
 }
 
-/** New test jobs once a month. Tried again the next day when a source did not answer. */
+/** New test jobs once a month, or when somebody runs low. Tried again the next day when a source did not answer. */
 export async function refreshSamples(desk: RemoteDesk, sources: SampleSources, now: number) {
   const last = await desk.samplesAt();
-  if (last !== null && now - last < MONTH) return;
-  const { samples, isWhole } = await pick(sources);
+  if (last !== null && now - last < MONTH) {
+    if (now - last < SOONEST || ((await desk.samplesLeft(now)) ?? FEW) >= FEW) return;
+  }
+  const { samples, isWhole } = await pick(sources, new Set(await desk.usedSamples()));
   await desk.setSamples(samples, isWhole ? now : now - MONTH + DAY);
   console.log(`Test jobs: ${samples.length}`);
 }
