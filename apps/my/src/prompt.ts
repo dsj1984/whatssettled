@@ -81,6 +81,10 @@ const FINDING = {
   check: `This one is about a study. Compare the text with the paper's summary: what was tested, on whom, what was measured, and which way the result went. A result turned around, or a side finding told as the main one, is a "wrong_statement". What the paper reported, with its year, is no "status_leak". Any word on whether later studies agreed, or whether the finding holds, is one.`,
 };
 
+/** Where a study is about health, the two sets of rules would pull in two directions. */
+const HEALTH_FINDING =
+  'Both sets of rules above hold. Say what the paper reported, once, as the report of that one study with its year and the number of people or animals. Never go on from there to what works, what is safe or what anybody should do.';
+
 /** Added to a job about health, genes or the brain. No person with medical training reads these. */
 const HEALTH = {
   explain: `This one is about health, so these rules hold too, before all others:
@@ -162,6 +166,7 @@ function describe({ job, asks, find, text, draft, refused }: Task): string {
     );
     if (job.about === 'finding') lines.push('', draft ? FINDING.check : FINDING.explain);
     if (job.health) lines.push('', draft ? HEALTH.check : HEALTH.explain);
+    if (job.health && job.about === 'finding') lines.push('', HEALTH_FINDING);
   }
   if (draft && job.kind === 'explain') {
     lines.push('', `The explanation to check:\n${JSON.stringify(withLine(job, draft), null, 1)}`);
