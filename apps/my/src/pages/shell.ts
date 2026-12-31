@@ -1,4 +1,4 @@
-import { footerGroups, LICENSE_URL, POLICIES, PORTAL_URL } from '@whatssettled/core/frame';
+import { footerLinks, LICENSE_URL, POLICIES, PORTAL_URL } from '@whatssettled/core/frame';
 import { html, raw } from 'hono/html';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import type { Provider, User } from '../desk/desk.ts';
@@ -27,19 +27,15 @@ const OUTSIDE = raw(' target="_blank" aria-describedby="new-tab"');
 
 /** `Footer.astro` of the site has the same markup, and `/frame.css` the look of both. */
 function footer(path: string): Html {
-  const groups = footerGroups({ site: SITE, portal: '', page: PORTAL_URL + path });
+  const links = footerLinks({ site: SITE, page: PORTAL_URL + path });
   return html`<footer class="foot-band"><div class="wrap">
-<div class="home"><a class="brand" href="${SITE}">${LOGO}What’s Settled</a><p>What do we really know?</p></div>
-${groups.map(
-  ({ title, links }) =>
-    html`<nav aria-label="${title}"><h2>${title}</h2><!--email_off--><ul>${links.map(
-      ({ text, href }) =>
-        html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
-    )}</ul><!--/email_off--></nav>`,
-)}
-<p class="terms"><span>Data <a href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></span>${POLICIES.map(
-    ({ text, path }) => html`<span><a href="${SITE}${path}">${text}</a></span>`,
-  )}</p>
+<a class="brand" href="${SITE}">${LOGO}What’s Settled</a>
+<!--email_off--><ul class="main">${links.map(
+    ({ text, href }) =>
+      html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
+  )}</ul><!--/email_off-->
+<ul><li>Data <a class="license" href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></li></ul>
+<ul>${POLICIES.map(({ text, path }) => html`<li><a href="${SITE}${path}">${text}</a></li>`)}</ul>
 </div></footer>
 <p id="new-tab" hidden>Opens in a new tab</p>`;
 }

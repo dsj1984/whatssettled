@@ -31,7 +31,7 @@ test('no address leads to the list of volunteers', async ({ request }) => {
 test('a page has the frame of the main site', async ({ page }) => {
   await page.goto('/');
   const footer = page.getByRole('contentinfo');
-  await expect(footer.getByRole('link')).toHaveCount(15);
+  await expect(footer.getByRole('link')).toHaveCount(8);
   await expect(footer.getByRole('link', { name: 'Sources' })).toHaveAttribute(
     'href',
     'https://whatssettled.com/sources',
