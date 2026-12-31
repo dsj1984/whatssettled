@@ -75,7 +75,7 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   const start = page.getByLabel('What to tell your AI').filter({ visible: true });
   await expect(start).toHaveValue(/^\/goal .*do that one job/);
   await page.getByRole('radio', { name: 'In parallel' }).first().check();
-  await expect(start).toHaveValue(/^\/goal .*its own subagent/);
+  await expect(start).toHaveValue(/^\/goal .*number as helper/);
   await page.getByRole('radio', { name: 'Gemini' }).check();
   await expect(start).toHaveValue(/^\/goal .*do that one job/);
   await expect(page.getByText('type @ and choose the app')).toBeVisible();

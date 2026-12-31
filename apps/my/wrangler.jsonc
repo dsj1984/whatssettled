@@ -21,7 +21,9 @@
   "triggers": { "crons": ["17 * * * *"] },
   // The namespace is a number of our choosing, unique in the account.
   "ratelimits": [
-    { "name": "LIMIT", "namespace_id": "7201", "simple": { "limit": 30, "period": 60 } }
+    { "name": "LIMIT", "namespace_id": "7201", "simple": { "limit": 30, "period": 60 } },
+    // All connected agents of one person together.
+    { "name": "AGENT_LIMIT", "namespace_id": "7202", "simple": { "limit": 240, "period": 60 } }
   ],
   "vars": {
     "ORIGIN": "https://my.whatssettled.com",

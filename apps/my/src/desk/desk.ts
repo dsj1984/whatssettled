@@ -31,8 +31,13 @@ import { migrate, type Row, type Store, type Value } from './store.ts';
 const HOUR = 3_600_000;
 const DAY = 24 * HOUR;
 const WEEK = 7 * DAY;
-/** Copying and pasting may wait for a person. An agent that is connected does not. */
-const HOLD = { paste: DAY, agent: 2 * HOUR };
+/**
+ * Copying and pasting may wait for a person. An agent that is connected does not. A helper has one
+ * job at a time, and may end without a word, so its job is soon free again.
+ */
+const HOLD = { paste: DAY, agent: 2 * HOUR, helper: HOUR / 2 };
+/** Helpers of one connection that have a job at the same time. */
+export const HELPERS = 10;
 /** Even a long job takes an agent less than this, so one that was silent for longer has stopped. */
 export const SILENT = 600_000;
 /** Between an answer and the next job, an agent holds nothing but is still at work. */
@@ -110,6 +115,7 @@ export interface Task {
   refused: { draft: Draft; issues: DraftReview['issues'] } | null;
   /** The texts of a proof, kept only while somebody holds the job. */
   text: string | null;
+  helper: string | null;
   expires_at: number;
 }
 
@@ -141,6 +147,8 @@ export interface TakeAsk {
   count: number;
   /** The connected agent that asks, or null when a person copies and pastes. */
   agent: string | null;
+  /** The name of one of several that work side by side on this connection. Each has its own job. */
+  helper?: string | null;
   now: number;
 }
 
@@ -156,10 +164,11 @@ export interface Agent {
 
 /**
  * `today`: enough for one day. `careless`: too many tests went wrong lately.
- * `limit`: what the person chose for a week.
+ * `limit`: what the person chose for a week. `helpers`: enough of them have a job on this connection.
  */
-export type Refusal = 'paused' | 'limit' | 'today' | 'careless';
-export type Taken = { ok: true; tasks: Task[] } | { ok: false; why: Refusal };
+export type Refusal = 'paused' | 'limit' | 'today' | 'careless' | 'helpers';
+/** `again`: these were handed out before and are not answered yet. */
+export type Taken = { ok: true; tasks: Task[]; again?: true } | { ok: false; why: Refusal };
 
 const one = <T>(value: Value | undefined) => JSON.parse(String(value)) as T;
 
@@ -357,7 +366,7 @@ export class Desk {
       joined_at: this.#first('SELECT created_at FROM users WHERE id = ?', id)?.created_at ?? null,
       settings: this.user(id),
       jobs_taken: this.#store.all(
-        'SELECT job_id, company, agent_id, expires_at FROM leases WHERE user_id = ?',
+        'SELECT job_id, company, agent_id, helper, expires_at FROM leases WHERE user_id = ?',
         id,
       ),
       agents: this.agents(id),
@@ -582,7 +591,8 @@ export class Desk {
          json_extract(jobs.fields, '$[0]') AS field,
          coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS question
        FROM (
-         SELECT agent_id, job_id, about, 1 AS is_held, expires_at - ?1 AS at, rowid AS nth
+         SELECT agent_id, job_id, about, 1 AS is_held,
+           expires_at - iif(helper IS NULL, ?1, ?5) AS at, rowid AS nth
          FROM leases WHERE expires_at > ?2
          UNION ALL
          -- Only the newest are read, because no index knows when an answer was sent.
@@ -600,6 +610,7 @@ export class Desk {
       now,
       BETWEEN,
       SILENT,
+      HOLD.helper,
     );
     // The newest job of each agent says where it is.
     const places = new Map<Value, string>();
@@ -634,12 +645,18 @@ export class Desk {
    * Hands out jobs. Nobody picks a certain one, because then two accounts of one person could
    * confirm each other. Jobs that wait for a second answer come first.
    */
-  take({ user: id, company, kinds, count, agent, now }: TakeAsk): Taken {
+  take({ user: id, company, kinds, count: wanted, agent, helper = null, now }: TakeAsk): Taken {
     const user = this.user(id);
     if (!user || user.paused) return { ok: false, why: 'paused' };
     this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
-    const held = this.held(id, agent, now);
-    if (held.length > 0) return { ok: true, tasks: held };
+    const own = () => this.held(id, agent, now).filter((task) => task.helper === helper);
+    const held = own();
+    if (held.length > 0) return { ok: true, tasks: held, again: true };
+    const count = helper === null ? wanted : 1;
+    const helpers = 'SELECT count(*) AS n FROM leases WHERE agent_id = ? AND helper IS NOT NULL';
+    if (helper !== null && this.#count(helpers, agent) >= HELPERS) {
+      return { ok: false, why: 'helpers' };
+    }
 
     const sent = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND sent_at > ?';
     if (this.isCareless(id, now)) return { ok: false, why: 'careless' };
@@ -663,8 +680,15 @@ export class Desk {
         (kind !== 'explain' || (isTrusted && !NO_EXPLAINING.includes(company))),
     );
     if (this.#isReviewer(id)) {
-      this.#lendSamples({ user, company, count: Math.min(count, left - allOut), agent, now });
-      return { ok: true, tasks: this.held(id, agent, now) };
+      this.#lendSamples({
+        user,
+        company,
+        count: Math.min(count, left - allOut),
+        agent,
+        helper,
+        now,
+      });
+      return { ok: true, tasks: own() };
     }
     const rows = this.#store.all(
       `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
@@ -698,24 +722,31 @@ export class Desk {
       const sample =
         this.#random() < often ? this.#sampleFor(user, row.kind as JobKind, allowed) : null;
       const about = sample ? null : (row.about as string | null);
-      this.#lend(sample ?? (row.id as string), about, { user: id, company, agent, now });
+      this.#lend(sample ?? (row.id as string), about, { user: id, company, agent, helper, now });
     }
-    return { ok: true, tasks: this.held(id, agent, now) };
+    return { ok: true, tasks: own() };
   }
 
   #lend(
     job: string,
     about: string | null,
-    { user, company, agent, now }: Pick<TakeAsk, 'user' | 'company' | 'agent' | 'now'>,
+    {
+      user,
+      company,
+      agent,
+      helper = null,
+      now,
+    }: Pick<TakeAsk, 'user' | 'company' | 'agent' | 'helper' | 'now'>,
   ) {
     this.#store.all(
-      'INSERT INTO leases (job_id, user_id, about, company, agent_id, expires_at) VALUES (?, ?, ?, ?, ?, ?)',
+      'INSERT INTO leases (job_id, user_id, about, company, agent_id, helper, expires_at) VALUES (?, ?, ?, ?, ?, ?, ?)',
       job,
       user,
       about,
       company,
       agent,
-      now + (agent ? HOLD.agent : HOLD.paste),
+      helper,
+      now + (helper !== null ? HOLD.helper : agent ? HOLD.agent : HOLD.paste),
     );
   }
 
@@ -724,7 +755,7 @@ export class Desk {
     user,
     count,
     ...ask
-  }: Pick<TakeAsk, 'company' | 'count' | 'agent' | 'now'> & { user: User }) {
+  }: Pick<TakeAsk, 'company' | 'count' | 'agent' | 'helper' | 'now'> & { user: User }) {
     const old = 'DELETE FROM answers WHERE user_id = ? AND sent_at <= ?';
     this.#store.all(old, user.id, ask.now - DAY);
     for (let n = 0; n < count; n++) {
@@ -762,6 +793,7 @@ export class Desk {
           draft: row.find && isExplain ? one<Draft>(row.find) : null,
           refused: isExplain && !row.about ? this.#refusedDraft(job.id) : null,
           text: row.text as string | null,
+          helper: row.helper as string | null,
           expires_at: Number(row.expires_at),
         };
       });

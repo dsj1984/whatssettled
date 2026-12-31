@@ -38,10 +38,12 @@ and then with no name, unless the person says yes to one.
 
 Hands out jobs, with all that is needed to do them, as text.
 
-- **Class:** write. It reserves the jobs for this person for two hours.
+- **Class:** write. It reserves the jobs for this person for two hours, or half an hour with `helper`.
 - **Input:** `count`, a whole number from 1 to 5. Without it, 1.
+  `helper`, a name or number, only for agents that work side by side on one connection. Each name
+  gets one job of its own at a time, and at most 10 have a job at once.
 - **Output:** the rules, each job with its ID, and an example of the answer.
-- **Again:** returns the same jobs until all are answered or the two hours are over.
+- **Again:** returns the same jobs to the same helper until all are answered or their time is over.
 - **No jobs:** the text begins with `STOP` and says why, such as the limit for the day.
 
 ### `send_answers`
@@ -60,7 +62,7 @@ Sends the answers to jobs from `next_jobs`.
 | Case | Answer |
 | --- | --- |
 | No token, or one that was withdrawn | 401, with the address to sign in |
-| More than 30 requests in a minute | 429, with `Retry-After` |
+| More than 240 requests in a minute, from all apps of one person | 429, with `Retry-After` |
 | A wrong argument | A tool result with `isError` that says what is wrong |
 | An answer in the wrong form | `NOT KEPT` and the reason. The job stays reserved, so it can be sent again |
 

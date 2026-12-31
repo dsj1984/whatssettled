@@ -1,5 +1,5 @@
 import type { Job } from '@whatssettled/core/jobs';
-import { expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { memoryDesk, remote } from './desk/testing.ts';
 import { callTool } from './testing.ts';
 
@@ -13,9 +13,13 @@ const yearJob = (n: number): Job => ({
   fields: ['mathematics'],
 });
 
-it('lets several agents of one connection answer a batch, and says what is left of it', async () => {
+function connect(jobs: number) {
+  let now = NOW;
   const desk = memoryDesk();
-  desk.sync([1, 2, 3].map(yearJob), NOW);
+  desk.sync(
+    Array.from({ length: jobs }, (_, n) => yearJob(n + 1)),
+    NOW,
+  );
   const { user } = desk.signIn({
     provider: 'github',
     account: '1',
@@ -28,16 +32,26 @@ it('lets several agents of one connection answer a batch, and says what is left 
   const setup = {
     desk: remote(desk),
     fetch,
-    now: () => NOW,
+    now: () => now,
     statements: 'https://unused.example',
     origin: 'https://my.example.com',
     isOverLimit: async () => false,
   };
   const call = (name: 'next_jobs' | 'send_answers', args: object) =>
     callTool(setup, { user, agent }, name, args);
-  const answer = (n: number) => ({
-    answers: [{ job: `year-P${n}`, result: 'no_single_year', reason: 'Many steps.' }],
-  });
+  const jobOf = async (args: object) => /year-P\d+/.exec(await call('next_jobs', args))?.[0];
+  const pass = (ms: number) => {
+    now += ms;
+  };
+  return { desk, user, call, jobOf, pass };
+}
+const answerTo = (job: string | undefined) => ({
+  answers: [{ job, result: 'no_single_year', reason: 'Many steps.' }],
+});
+const answer = (n: number) => answerTo(`year-P${n}`);
+
+it('lets several agents of one connection answer a batch, and says what is left of it', async () => {
+  const { desk, user, call } = connect(3);
 
   expect(await call('next_jobs', { count: 2 })).toContain('year-P2');
   const first = await call('send_answers', answer(1));
@@ -50,4 +64,49 @@ it('lets several agents of one connection answer a batch, and says what is left 
   expect(last).toContain('next_jobs hands out the next one');
   expect(await call('next_jobs', { count: 2 })).toContain('year-P3');
   expect(desk.exportAnswers(user, 1)).toHaveLength(2);
+});
+
+describe('helpers of one connection', () => {
+  it('get a job each, and the same one again until it is answered', async () => {
+    const { desk, user, call, jobOf } = connect(30);
+    const names = Array.from({ length: 10 }, (_, n) => `${n + 1}`);
+    const jobs = await Promise.all(names.map((helper) => jobOf({ helper, count: 5 })));
+    expect(new Set(jobs).size).toBe(10);
+    // One that forgot what it was doing gets its job back, also when it sends a number.
+    expect(await jobOf({ helper: 3 })).toBe(jobs[2]);
+
+    const sent = await call('send_answers', answerTo(jobs[2]));
+    expect(sent).toContain('kept');
+    expect(sent).toContain('next_jobs hands out the next one');
+    expect(jobs).not.toContain(await jobOf({ helper: '3' }));
+    expect(desk.exportAnswers(user, 1)).toHaveLength(1);
+  });
+
+  it('cannot pile up jobs, and one that ended frees its job after half an hour', async () => {
+    const { call, jobOf, pass } = connect(30);
+    for (let n = 0; n < 10; n++) await jobOf({ helper: `a${n}` });
+    const more = await call('next_jobs', { helper: 'b' });
+    expect(more).toContain('the most at once');
+    expect(more).not.toContain('STOP');
+    pass(31 * 60_000);
+    expect(await jobOf({ helper: 'b' })).toBe('year-P1');
+  });
+
+  it('leave an agent without a name its own jobs, which hears how to share the work', async () => {
+    const { call, jobOf } = connect(30);
+    const first = await call('next_jobs', { count: 2 });
+    expect(first).not.toContain('different helper name');
+    expect(await jobOf({ helper: '1' })).toBe('year-P3');
+    const again = await call('next_jobs', {});
+    expect(again).toContain('different helper name');
+    expect(again).toContain('year-P2');
+    expect(again).not.toContain('year-P3');
+    expect(await call('send_answers', answer(1))).toContain('Not answered yet: year-P2. ');
+  });
+
+  it('need a name that fits', async () => {
+    const { call } = connect(1);
+    expect(await call('next_jobs', { helper: 'x'.repeat(41) })).toContain('at most 40');
+    expect(await call('next_jobs', { helper: {} })).toContain('a name or a number');
+  });
 });

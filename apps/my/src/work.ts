@@ -33,6 +33,7 @@ export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
       refusal = taken.why;
       break;
     }
+    const { again = false } = taken;
     const ready: Task[] = [];
     let asked = 0;
     for (const task of taken.tasks) {
@@ -50,10 +51,10 @@ export async function takeJobs(tools: Tools, ask: Omit<TakeAsk, 'now'>) {
       }
     }
     if (ready.length > 0 || taken.tasks.length === 0 || !withProofs)
-      return { tasks: ready, refusal };
+      return { tasks: ready, refusal, again };
     failed += taken.tasks.length;
   }
-  return { tasks: [] as Task[], refusal };
+  return { tasks: [] as Task[], refusal, again: false };
 }
 
 export type Sent =
