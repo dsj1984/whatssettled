@@ -440,11 +440,7 @@ describe('connecting an AI app', () => {
 
   it('says who asks, connects on a yes, and lets the owner remove it', async () => {
     const one = await visitor(1);
-    const response = await one.ask(ADDRESS);
-    expect(response.headers.get('Content-Security-Policy')).toContain(
-      "form-action 'self' https://claude.ai",
-    );
-    const page = await response.text();
+    const page = await (await one.ask(ADDRESS)).text();
     expect(page).toContain('Connect Claude &lt;b&gt;?');
     expect(page).toMatch(/value="anthropic" required checked/);
     const yes = await one.ask('/authorize', {
@@ -452,7 +448,12 @@ describe('connecting an AI app', () => {
       decision: 'approve',
       company: 'anthropic',
     });
-    expect(yes.headers.get('Location')).toBe('https://claude.ai/back?code=1');
+    expect(yes.status).toBe(200);
+    expect(yes.headers.get('Cache-Control')).toContain('no-store');
+    const connectedPage = await yes.text();
+    expect(connectedPage).toContain('<h1>Connected</h1>');
+    expect(connectedPage).toContain('content="0;url=https://claude.ai/back?code=1"');
+    expect(connectedPage).toContain('href="https://claude.ai/back?code=1"');
     expect(grants).toHaveLength(1);
     expect(await (await one.ask('/settings')).text()).toContain('not used yet');
     await one.ask('/settings/agents/remove', { agent: grants[0] as string });
@@ -463,7 +464,9 @@ describe('connecting an AI app', () => {
   it('connects nothing on a no, and shows a request that is not valid', async () => {
     const one = await visitor(1);
     const no = await one.ask('/authorize', { handle: 'handle', decision: 'deny' });
-    expect(no.headers.get('Location')).toBe('https://claude.ai/back?error=1');
+    const noPage = await no.text();
+    expect(noPage).toContain('<h1>Not connected</h1>');
+    expect(noPage).toContain('content="0;url=https://claude.ai/back?error=1"');
     expect(grants).toEqual([]);
     setup.oauth.parseAuthRequest = async () => {
       throw Object.assign(new Error('bad client'), { name: 'AuthorizationError' });
@@ -471,18 +474,6 @@ describe('connecting an AI app', () => {
     const refused = await one.ask(ADDRESS);
     expect(refused.status).toBe(400);
     expect(await refused.text()).toContain('bad client');
-  });
-
-  it('lets the form lead on to Google’s own pages, for Gemini', async () => {
-    const { describeConsent } = setup.oauth;
-    setup.oauth.describeConsent = async (request) => ({
-      ...(await describeConsent(request)),
-      redirectUri: 'https://oauth-redirect.googleusercontent.com/r/user_bound_custom-mcp-1',
-    });
-    const policy = (await (await visitor(1)).ask(ADDRESS)).headers.get('Content-Security-Policy');
-    expect(policy).toContain(
-      "form-action 'self' https://oauth-redirect.googleusercontent.com https://*.google.com",
-    );
   });
 });
 

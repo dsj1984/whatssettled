@@ -153,6 +153,23 @@ test('from signing in to a history, and out again', async ({ page, context, requ
     });
     expect((await call((await token.json()).access_token, 'tools/list')).status()).toBe(200);
   }
+  // An app may hand the answer on to another address of its own.
+  const handsOn = 'http://localhost:8791/hands-on';
+  const far = await request.post('/oauth/register', {
+    data: { client_name: 'Muse', redirect_uris: [handsOn], token_endpoint_auth_method: 'none' },
+  });
+  const asked = { ...Object.fromEntries(query), redirect_uri: handsOn };
+  await page.goto(
+    `/authorize?${new URLSearchParams({ ...asked, client_id: (await far.json()).client_id })}`,
+  );
+  // An app that does not take the browser over leaves it on a page that says how it ended.
+  await page.route('**/hands-on?*', (route) => route.fulfill({ status: 204 }));
+  await page.getByRole('button', { name: 'Connect' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connected');
+  await sound(page);
+  await page.unroute('**/hands-on?*');
+  await page.getByRole('link', { name: 'Go back to the app' }).click();
+  await page.waitForURL(/^http:\/\/127\.0\.0\.1:8791\/\?code=/);
   await page.goto(`/authorize?${query}`);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Connect Test app?');
   await sound(page);
