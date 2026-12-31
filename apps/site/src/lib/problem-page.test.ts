@@ -475,7 +475,7 @@ describe('what volunteers agreed on', () => {
 });
 
 describe('a page about medicine', () => {
-  it('says that it is not medical advice, and shows no text by AI', () => {
+  it('says that it is not medical advice, and shows no question that was written for lists', () => {
     expect(states.data.questions.some((row) => row.problem_id === 'P949')).toBe(true);
     expect(pageOf('P949')).toMatchObject({
       caution: expect.stringContaining('not medical advice'),

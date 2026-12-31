@@ -1,10 +1,18 @@
-import { VOLUNTEER_PROMPT_VERSION, type VolunteerDraft } from '@whatssettled/core';
+import {
+  VOLUNTEER_HEALTH_VERSION,
+  VOLUNTEER_PROMPT_VERSION,
+  type VolunteerDraft,
+} from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { goodDraft, putInWords, sampleData } from '../testing.ts';
 import { newDrafts } from './cli.ts';
 import { takeIn } from './take-in.ts';
 import { Wordings } from './wording.ts';
 
+function must<T>(value: T | undefined): T {
+  if (value === undefined) throw new Error('The sample has none.');
+  return value;
+}
 const AT = '2026-12-30T12:00:00.000Z';
 function draftOf(data = sampleData()): VolunteerDraft {
   const body = goodDraft();
@@ -53,6 +61,20 @@ describe('takeIn', () => {
     ];
     const [row] = takeIn(data, [draft]);
     expect(row?.body_json.one_line.text).toBe(isKept ? text : draft.body.one_line.text);
+  });
+
+  it('takes texts about medicine without advice, and marks them', () => {
+    const data = sampleData();
+    data.fields.push({ ...must(data.fields[0]), id: 'medicine', openalex_id: 'fields/27' });
+    data.problem_fields.push({
+      ...must(data.problem_fields[0]),
+      problem_id: 'P1',
+      field_id: 'medicine',
+    });
+    const draft = draftOf(data);
+    const terms = [{ term: 'Even', meaning: 'Ask your doctor what it means.' }];
+    expect(takeIn(data, [{ ...draft, body: { ...draft.body, terms } }])).toEqual([]);
+    expect(takeIn(data, [draft])).toMatchObject([{ prompt_version: VOLUNTEER_HEALTH_VERSION }]);
   });
 
   it('leaves out what no longer fits', () => {

@@ -115,7 +115,11 @@ const check = z
     issues: z
       .array(
         z.object({
-          type: z.enum([...ISSUE_TYPES.filter((type) => type !== 'reading_level'), 'copied']),
+          type: z.enum([
+            ...ISSUE_TYPES.filter((type) => type !== 'reading_level'),
+            'copied',
+            'advice',
+          ]),
           quote: text(1000),
           reason: text(600),
         }),

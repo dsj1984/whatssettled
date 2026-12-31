@@ -1,7 +1,7 @@
 import type { Job } from '@whatssettled/core/jobs';
 import type { VolunteerDraft } from '@whatssettled/core/volunteer-drafts';
 import { copiedFrom } from '@whatssettled/explain/copied';
-import { lintDraft, withoutLine } from '@whatssettled/explain/lint';
+import { lintDraft, lintHealth, withoutLine } from '@whatssettled/explain/lint';
 import type { Draft, DraftReview } from './desk/answers.ts';
 import { compareQuote, readPage } from './quotes.ts';
 
@@ -47,6 +47,7 @@ export async function draftProblems(
     ...ids.map((id) => ({ id, kind: 'reference' as const })),
   ];
   const faults = lintDraft(job.question ? withoutLine(body) : body, entries, job.parts, job.exact);
+  if (job.health) faults.push(...lintHealth(body));
   // Reading the pages takes a while, so only for a text that keeps the rules.
   if (faults.length > 0) return faults.slice(0, MOST_PROBLEMS);
 

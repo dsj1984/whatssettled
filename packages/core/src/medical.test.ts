@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { asksWhatToTake, medicalProblems } from './medical.ts';
+import { adviceIn, asksWhatToTake, medicalProblems } from './medical.ts';
 
 const field = (id: string, parent_id: string | null, openalex_id: string | null) => ({
   id,
@@ -74,5 +74,26 @@ describe('asksWhatToTake', () => {
     'Oxygen therapy after a heart attack',
   ])('allows “%s”', (title) => {
     expect(asksWhatToTake(title)).toBe(false);
+  });
+});
+
+describe('adviceIn', () => {
+  it.each([
+    'Adults with this condition should rest.',
+    'Ask your doctor about it.',
+    'The tablets are generally safe for children.',
+    'Each person got 500 mg a day.',
+    'What helps? If you have a fever, stay at home.',
+  ])('finds it in “%s”', (text) => {
+    expect(adviceIn(text)).not.toBeNull();
+  });
+
+  it.each([
+    'Should adults with high blood pressure be offered this program?',
+    'A 2015 study compared two groups of 400 adults and counted strokes.',
+    'The question is whether the drug is safe for people with asthma.',
+    'The question asks whether screening finds the illness earlier.',
+  ])('finds none in “%s”', (text) => {
+    expect(adviceIn(text)).toBeNull();
   });
 });

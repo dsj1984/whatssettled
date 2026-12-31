@@ -2,10 +2,11 @@ import {
   type Dataset,
   type Explanation,
   medicalProblems,
+  VOLUNTEER_HEALTH_VERSION,
   VOLUNTEER_PROMPT_VERSION,
   type VolunteerDraft,
 } from '@whatssettled/core';
-import { lintDraft, withoutLine } from '../lint.ts';
+import { lintDraft, lintHealth, withoutLine } from '../lint.ts';
 import { Wordings } from './wording.ts';
 
 /**
@@ -30,16 +31,19 @@ export function takeIn(
     earlier.set(row.problem_id, [...(earlier.get(row.problem_id) ?? []), row]);
   }
 
-  // The question that the page shows now passed a check of its own, so it stays.
+  // The question that the page shows now passed a check of its own, so it stays. Pages about
+  // health show none.
   const lines = new Map(
     data.questions.flatMap(({ problem_id, language, state, text }) =>
-      language === 'en' && state === 'ai_checked' ? [[problem_id, text] as const] : [],
+      language === 'en' && state === 'ai_checked' && !medical.has(problem_id)
+        ? [[problem_id, text] as const]
+        : [],
     ),
   );
 
   const refusalOf = (draft: VolunteerDraft): string | null => {
     const { problem, based_on, body, citations } = draft;
-    if (!active.has(problem) || medical.has(problem)) return 'the problem takes no such text';
+    if (!active.has(problem)) return 'the problem takes no such text';
     if (busy.has(problem)) return 'a text is being written';
     // A withdrawn text stays withdrawn until someone decides otherwise.
     const rows = earlier.get(problem) ?? [];
@@ -52,7 +56,9 @@ export function takeIn(
       kind: id === 'question' ? ('question' as const) : ('reference' as const),
     }));
     const checked = lines.has(problem) ? withoutLine(body) : body;
-    return lintDraft(checked, entries, parts, body.exact_statement !== undefined)[0] ?? null;
+    const faults = lintDraft(checked, entries, parts, body.exact_statement !== undefined);
+    if (medical.has(problem)) faults.push(...lintHealth(body));
+    return faults[0] ?? null;
   };
 
   const added: Explanation[] = [];
@@ -76,7 +82,9 @@ export function takeIn(
       based_on_json: draft.based_on,
       state: 'ai_checked',
       model: draft.company,
-      prompt_version: VOLUNTEER_PROMPT_VERSION,
+      prompt_version: medical.has(draft.problem)
+        ? VOLUNTEER_HEALTH_VERSION
+        : VOLUNTEER_PROMPT_VERSION,
       reviewer_id: null,
       created_at: draft.decided_at,
     };

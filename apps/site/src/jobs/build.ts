@@ -25,6 +25,11 @@ const NEWS_SINCE = '2025-01-01';
 
 /** So many missing explanations are on offer at a time. A published one makes room for the next. */
 export const TO_EXPLAIN = 4000;
+/**
+ * Health, genes and the brain begin with a trial of this many from each list. We read those
+ * before the rest open.
+ */
+export const HEALTH_FROM_EACH = 2;
 /** Its texts may not be copied or fetched, so an agent has nothing to go by without a wording. */
 const CLOSED_SOURCES = ['erdos-db'];
 
@@ -36,6 +41,7 @@ const COMPARED = ['open', 'open, solved'];
 /** Lists whose year is that of the answer, and not of a list or a later edition. */
 const DATED_BY = ['solved-conjectures', 'solved-games', 'deciphered-scripts'];
 
+type ExplainJob = Extract<Job, { kind: 'explain' }>;
 type Shared = Pick<Job, 'problem' | 'title' | 'question' | 'fields'>;
 
 function describe(index: SiteIndex, problem: Problem): Shared {
@@ -70,7 +76,7 @@ const yearJob = (index: SiteIndex, problem: Problem): Job => ({
   ...describe(index, problem),
 });
 
-/** No agent works on health, genes or the brain, as nothing of ours by AI shows there. */
+/** On health, genes and the brain agents explain the question, and do nothing else. */
 const allowedProblems = (index: SiteIndex) =>
   activeProblems(index).filter(({ id }) => !index.medical.has(id));
 
@@ -89,34 +95,55 @@ function isWatched(index: SiteIndex, problem: Problem): boolean {
   );
 }
 
+/** The page has to be about one question, and explain nothing yet. */
+function explainJob(index: SiteIndex, wordings: Wordings, problem: Problem): ExplainJob | null {
+  const written = index.explanationsByProblem.get(problem.id) ?? [];
+  if (written.some(({ state }) => state !== 'out_of_date')) return null;
+  const page = healthOfPage(index, problem);
+  if (page.type !== 'question') return null;
+  const isAsked = page.has.includes('asked');
+  if (!isAsked && CLOSED_SOURCES.includes(page.source ?? '')) return null;
+  const wording = wordings.of(problem.id);
+  if (!wording) return null;
+  const health = index.medical.has(problem.id);
+  const line = health ? undefined : index.questionByProblem.get(problem.id);
+  return {
+    // Another wording is another job, so that no old answer counts for it.
+    id: `explain-${problem.id}-${shortHash(wording.based_on.join(' ')).slice(0, 8)}`,
+    kind: 'explain',
+    ...describe(index, problem),
+    // Whoever explains it keeps this line, so only one that was checked and still fits.
+    question: line?.state === 'ai_checked' ? inlineToText(line.text) : null,
+    ...wording,
+    exact: !isAsked,
+    health,
+  };
+}
+
+/** A few from every list, so that the first texts show how each kind of question comes out. */
+function healthJobs(index: SiteIndex, wordings: Wordings): Job[] {
+  const taken = new Map<string, number>();
+  return activeProblems(index).flatMap((problem) => {
+    if (!index.medical.has(problem.id) || seriesOf(index, problem) > 0) return [];
+    const job = explainJob(index, wordings, problem);
+    const count = taken.get(job?.source.name ?? '') ?? 0;
+    if (!job || count === HEALTH_FROM_EACH) return [];
+    taken.set(job.source.name, count + 1);
+    return [job];
+  });
+}
+
 /**
- * Questions whose page explains nothing yet, in the order "Suggested". Nobody has to explain one
- * planet of thousands, and a text that we withdrew stays away.
+ * Questions without an explanation, in the order "Suggested". Nobody has to explain one planet
+ * of thousands, and a text that we withdrew stays away.
  */
 function explainJobs(index: SiteIndex, problems: readonly Problem[]): Job[] {
   const wordings = new Wordings(index.data);
-  const jobs: Job[] = [];
+  const jobs = healthJobs(index, wordings);
   for (const problem of problems) {
-    if (jobs.length === TO_EXPLAIN) break;
-    const written = index.explanationsByProblem.get(problem.id) ?? [];
-    if (written.some(({ state }) => state !== 'out_of_date')) continue;
-    const health = healthOfPage(index, problem);
-    if (health.type !== 'question') continue;
-    const isAsked = health.has.includes('asked');
-    if (!isAsked && CLOSED_SOURCES.includes(health.source ?? '')) continue;
-    const wording = wordings.of(problem.id);
-    if (!wording) continue;
-    const line = index.questionByProblem.get(problem.id);
-    jobs.push({
-      // Another wording is another job, so that no old answer counts for it.
-      id: `explain-${problem.id}-${shortHash(wording.based_on.join(' ')).slice(0, 8)}`,
-      kind: 'explain',
-      ...describe(index, problem),
-      // Whoever explains it keeps this line, so only one that was checked and still fits.
-      question: line?.state === 'ai_checked' ? inlineToText(line.text) : null,
-      ...wording,
-      exact: !isAsked,
-    });
+    if (jobs.length >= TO_EXPLAIN) break;
+    const job = explainJob(index, wordings, problem);
+    if (job) jobs.push(job);
   }
   return jobs;
 }

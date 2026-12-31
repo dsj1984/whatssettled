@@ -1838,14 +1838,14 @@ Agriculture, earth science and environmental science opened on the same day. The
 
 - Every page says it is not medical advice, above the first fact.
 - The headline describes studies and never a treatment decision.
-- No AI-written explanation appears until a person with medical training has read it. This is stricter than the rule for other fields.
+- An AI-written explanation says what the question asks. It gives no advice and no dose, and does not say whether a treatment works. Until 2026-12-31 none appeared before a person with medical training had read it. The owner changed that.
 - No page is created for a question about doses, or about what a reader should take.
 
 As built on 2026-12-24, in `packages/core/src/medical.ts`:
 
 - **What counts as medicine** follows from the OpenAlex subjects of a page, and nobody decides it by hand. It is the fields from immunology to the health professions, and eight subfields that OpenAlex files elsewhere, such as genetics, toxicology and clinical psychology. One such subject is enough.
 - **The notice** is the first line of the page and is part of its description for search engines. The API gives it as `caution` with every problem and status.
-- **AI-written text** includes the one-line question. None is written for medicine, and the site shows none even if the data holds one. There is no way to approve one yet. It is built when a person with medical training agrees to read. The one exception, which the owner allowed on 2026-12-28, is the text that all entries of a collection share (`apps/site/src/lib/collection-text.ts`). It says how such a question is decided and why it matters, and names no result and no advice.
+- **AI-written text** is of two kinds here. The entries of a collection share one text (`apps/site/src/lib/collection-text.ts`), which the owner allowed on 2026-12-28. It says how such a question is decided and why it matters, and names no result and no advice. Since 2026-12-31 volunteers' agents also explain single questions, under added rules and with a second agent that checks ([ADR 0018](decisions/0018-volunteer-accounts.md)). Their `prompt_version` starts with `volunteers-health-`. Paid jobs write nothing for medicine yet, and the site shows no line for lists, answer or news there.
 - **Doses** are found by words in the title and the description. The check refuses too much on purpose, such as studies of radiation doses. Each run reports how many it held back.
 - **Publishing** a medical field needs the owner's explicit yes. The owner gave it on 2026-12-24 for medicine and for genes, after seeing pictures of the pages. Conditions 3 and 4 of the entry gate and the seven days in shadow were not met.
 

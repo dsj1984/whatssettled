@@ -46,6 +46,7 @@ export const EXPLAIN_JOB: Extract<Job, { kind: 'explain' }> = {
   wording: 'Statement S4: The question\nIs there an odd perfect number?',
   parts: [],
   exact: false,
+  health: false,
 };
 
 export const SAMPLE_ENTRY = {

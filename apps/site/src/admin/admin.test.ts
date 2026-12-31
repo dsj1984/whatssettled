@@ -33,8 +33,8 @@ it('records every page in the order of the catalog, and reads back what it wrote
   const read = reader(columns);
   problems.forEach((problem, row) => {
     const health = pageHealth(states, problem, pageOf(problem.id));
-    const { type, has, isHeld, isOutdated } = health;
-    expect(read(row)).toEqual({ type, has, isHeld, isOutdated, state: stateOf(health) });
+    const { type, has, isMedical, isOutdated } = health;
+    expect(read(row)).toEqual({ type, has, isMedical, isOutdated, state: stateOf(health) });
     expect(columns.updated[row]).toBe(toDay(health.updated));
     expect(columns.added[row]).toBe(toDay(problem.created_at));
     expect(meta.sources[(columns.source[row] ?? 0) - 1]?.id ?? null).toBe(health.source);
