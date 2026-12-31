@@ -17,6 +17,7 @@ import {
   grade,
   isUnsure,
   type Known,
+  LATEST,
   NEEDED,
   NEWEST,
   OFTEN,
@@ -46,6 +47,8 @@ export const PACE = {
   ],
   top: 10_000,
 };
+/** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
+const RULES = 2;
 /** The share of all tests of a person that must be right for more than the first step. */
 const NEARLY_ALL = 0.9;
 export const PAGE_SIZE = 50;
@@ -167,6 +170,7 @@ export class Desk {
     this.#needed = needed;
     this.#random = random;
     migrate(store);
+    this.#decideAgain(Date.now());
   }
 
   #first(query: string, ...values: Value[]): Row | undefined {
@@ -464,12 +468,12 @@ export class Desk {
   }
 
   /** How the newest tests of this person went. */
-  #tests(user: string): { right: number; all: number; last_at: number } {
+  #tests(user: string, newest: number): { right: number; all: number; last_at: number } {
     const tests = this.#store.all(
       `SELECT test, sent_at FROM answers WHERE user_id = ? AND test IN ('right', 'wrong')
        ORDER BY sent_at DESC, rowid DESC LIMIT ?`,
       user,
-      NEWEST,
+      newest,
     );
     const right = tests.filter(({ test }) => test === 'right').length;
     return { right, all: tests.length, last_at: Number(tests[0]?.sent_at ?? 0) };
@@ -477,8 +481,9 @@ export class Desk {
 
   /** Whether the answers of this person decide anything: enough tests went well lately. */
   isTrusted(user: string): boolean {
-    const { right, all } = this.#tests(user);
-    return right >= this.#needed && right >= SHARE * all;
+    const { right, all } = this.#tests(user, NEWEST);
+    const latest = this.#tests(user, LATEST);
+    return right >= this.#needed && right >= SHARE * all && latest.right >= latest.all / 2;
   }
 
   /** How many jobs this person gets in 24 hours. */
@@ -496,7 +501,7 @@ export class Desk {
 
   /** Whether so many tests went wrong that no more jobs go out until a week has passed. */
   isCareless(user: string, now: number): boolean {
-    const { right, all, last_at } = this.#tests(user);
+    const { right, all, last_at } = this.#tests(user, LATEST);
     return all >= ENOUGH_TESTS && right < all / 2 && now - last_at < WEEK;
   }
 
@@ -742,6 +747,21 @@ export class Desk {
     )) {
       this.#decide(id as string, now);
     }
+  }
+
+  /** Once after each change of the rules, since nothing else would touch the jobs decided before. */
+  #decideAgain(now: number) {
+    const rules = this.#first("SELECT value FROM facts WHERE name = 'rules'")?.value;
+    if (rules && one<number>(rules) === RULES) return;
+    this.#store.transaction(() => {
+      for (const { id } of this.#store.all(
+        `SELECT id FROM jobs WHERE state IN ('open', 'confirmed', 'disputed')
+           AND id IN (SELECT job_id FROM answers WHERE test IS NULL)`,
+      )) {
+        this.#decide(id as string, now);
+      }
+      this.#note('rules', RULES);
+    });
   }
 
   #decide(job: string, now: number) {

@@ -1,7 +1,7 @@
 import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type Answer, type Company, readAnswer } from './answers.ts';
-import { type Desk, PACE } from './desk.ts';
+import { Desk, PACE } from './desk.ts';
 import { grade, type Known, type Sample } from './samples.ts';
 import { migrate } from './store.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
@@ -572,6 +572,44 @@ describe('jobs whose answer we know', () => {
     expect(desk.job('year-P1')?.state).toBe('confirmed');
     test(one, 1700);
     expect(desk.job('year-P1')).toMatchObject({ state: 'open', result: null });
+  });
+
+  it('forgives bad luck after many right answers, but not somebody who turns careless', () => {
+    desk.setSamples(samples(100), NOW);
+    const user = person();
+    let day = 0;
+    const tests = (count: number, value: number) => {
+      for (let n = 0; n < count; n++) {
+        const now = NOW + day++ * DAY;
+        const [id = ''] = ids(take(user, 'openai', { now })) as string[];
+        send(user, id, year(value), now);
+      }
+    };
+    tests(40, 1900);
+    // Six misses in the newest 20, which took everything back once.
+    for (let n = 0; n < 6; n++) {
+      tests(2, 1900);
+      tests(1, 1700);
+    }
+    expect(desk.isTrusted(user)).toBe(true);
+    tests(8, 1700);
+    expect(desk.isTrusted(user)).toBe(false);
+  });
+
+  it('decides everything again once when its rules change', () => {
+    const store = memoryStore();
+    const open = () => new Desk(store, { needed: 0, random: () => 1 });
+    desk = open();
+    desk.sync([yearJob(1)], NOW);
+    for (const user of [person(), person()]) {
+      take(user);
+      send(user, 'year-P1', year(1999));
+    }
+    const reopen = () => store.all("UPDATE jobs SET state = 'open', result = NULL");
+    reopen();
+    expect(open().job('year-P1')?.state).toBe('open');
+    store.all("UPDATE facts SET value = '1' WHERE name = 'rules'");
+    expect(open().job('year-P1')).toMatchObject({ state: 'confirmed', result: { year: 1999 } });
   });
 
   it('gives no jobs for a week to somebody who gets most of them wrong', () => {

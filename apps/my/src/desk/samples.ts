@@ -12,10 +12,15 @@ export interface Sample {
 /** `none`: the agent could not tell, which is honest and counts neither way. */
 export type Grade = 'right' | 'wrong' | 'none';
 
-/** So many right answers before somebody is believed, and this share of the newest ones. */
+/**
+ * So many right answers before somebody is believed, and this share of the newest ones. Enough of
+ * them that a careful agent, with nine of ten right, does not fall below it by bad luck.
+ */
 export const NEEDED = 3;
 export const SHARE = 0.75;
-export const NEWEST = 20;
+export const NEWEST = 60;
+/** At least half of these must be right too, so that somebody who turns careless is seen soon. */
+export const LATEST = 20;
 /** After so many tests with most of them wrong, somebody gets no jobs for a week. */
 export const ENOUGH_TESTS = 6;
 /** How often a job is one of these, before somebody is believed and after. */
