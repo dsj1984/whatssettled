@@ -1,4 +1,4 @@
-import type { ExplainAnswer, ReviewAnswer } from './answers.ts';
+import type { Company, ExplainAnswer, ReviewAnswer } from './answers.ts';
 import type { Decision, Given, Outcome } from './rules.ts';
 
 // When an explanation that an agent wrote may go on its page. One agent writes it and another
@@ -7,6 +7,11 @@ import type { Decision, Given, Outcome } from './rules.ts';
 /** So many that failed or that nobody could write, and the job stops. */
 export const MOST_DRAFTS = 3;
 const MOST_UNSURE = 3;
+/**
+ * Their yes needs another company's as well. Muse passed 37 of Claude's first 39 drafts, where
+ * Codex passed two in three. Their no counts, because it names what is wrong.
+ */
+const MILD: readonly string[] = ['meta'] satisfies Company[];
 
 /**
  * Two people, or for an account that we allow it, AIs of two companies that one person runs.
@@ -34,7 +39,7 @@ export function decideDraft(given: readonly Given[]): Decision {
     for (const check of unsure) outcomes.set(check.id, 'no_vote');
     const counted = checks.filter((check) => says(check) !== 'unsure' && mayCheck(one, check));
     const isRefused = counted.some((check) => says(check) === 'no');
-    const isPassed = !isRefused && counted.length > 0;
+    const isPassed = !isRefused && counted.some(({ company }) => !MILD.includes(company));
     if (isRefused || isPassed) {
       outcomes.set(one.id, isPassed ? 'confirmed' : 'not_confirmed');
       for (const check of counted) {
