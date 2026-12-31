@@ -2,6 +2,8 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { EXPLAIN_JOB, SAMPLE_DRAFT, SAMPLE_JOBS } from '../testing.ts';
 import type { Answer, Company } from './answers.ts';
 import { Desk } from './desk.ts';
+import { decideDraft } from './drafts.ts';
+import type { Given } from './rules.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
 
 const NOW = Date.UTC(2026, 11, 30);
@@ -76,27 +78,35 @@ describe('an explanation', () => {
     expect(send(owner, yes)).toBe('confirmed');
   });
 
-  it.each([
-    [yes, 'confirmed', 'confirmed'],
-    [no, 'confirmed', 'not_confirmed'],
-  ] as const)('needs a second yes after one of Muse', (second, theirs, muses) => {
-    const owner = drafted('anthropic');
-    take(owner, 'meta');
-    expect(send(owner, yes)).toBe('waiting');
-    expect(desk.passedDrafts(0, 1)).toEqual([]);
-    expect(take(owner, 'meta')).toEqual([]);
-    expect(take(owner, 'anthropic')).toEqual([]);
-    expect(take(owner, 'openai')).toMatchObject([{ asks: 'check', draft: SAMPLE_DRAFT }]);
-    expect(send(owner, second)).toBe(theirs);
-    expect(desk.history(owner, 1).map(({ outcome }) => outcome)).toContain(muses);
-    expect(desk.passedDrafts(0, 1)).toHaveLength(second === yes ? 1 : 0);
+  it('is written by Muse too, and never checked by it', () => {
+    drafted('meta');
+    const checker = person();
+    expect(take(checker, 'meta')).toEqual([]);
+    expect(take(checker, 'openai')).toMatchObject([{ asks: 'check' }]);
   });
 
-  it('is refused by a no of Muse alone', () => {
-    const owner = drafted('anthropic');
-    take(owner, 'meta');
-    expect(send(owner, no)).toBe('confirmed');
-    expect(take(owner, 'openai')).toMatchObject([{ asks: 'explain' }]);
+  it.each([
+    [[yes], 'open'],
+    [[no], 'open'],
+    [[yes, yes], 'confirmed'],
+    [[yes, no], 'open'],
+  ] as const)('needs another yes after one that Muse gave before: %#', (checks, state) => {
+    const given = (at: string, company: string, answer: Answer, about: string | null): Given => ({
+      id: at,
+      user: at,
+      trusted: true,
+      company,
+      about,
+      quote: 'none',
+      answer,
+    });
+    const companies = ['meta', 'openai'];
+    const decision = decideDraft([
+      given('draft', 'anthropic', SAMPLE_DRAFT, null),
+      ...checks.map((answer, at) => given(`check${at}`, companies[at] as string, answer, 'draft')),
+    ]);
+    expect(decision.state).toBe(state);
+    expect(decision.about).toBe(checks.length === 1 && checks[0] === yes ? 'draft' : null);
   });
 
   it('is not for an AI that wrote none that passed and passes nearly everything', () => {
