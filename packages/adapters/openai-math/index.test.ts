@@ -3,7 +3,7 @@ import path from 'node:path';
 import { emitFacts, readItem } from '@whatssettled/adapter-kit';
 import { describeAdapterContract } from '@whatssettled/adapter-kit/contract';
 import { describe, expect, it } from 'vitest';
-import { parseStatements } from './contents.ts';
+import { parseContents, parseHistory, parseStatements, workOf } from './contents.ts';
 import { adapter } from './index.ts';
 
 const FIXTURES = path.join(import.meta.dirname, 'fixtures');
@@ -136,5 +136,27 @@ theorem Sub.two : True := sorry`;
   it('leaves out what it can not find or tell apart', () => {
     expect(parseStatements(lean, ['Lab.fake', 'Lab.helper'])).toEqual([]);
     expect(parseStatements(`${lean}\ntheorem abc : True := sorry`, ['Lab.abc'])).toEqual([]);
+  });
+});
+
+describe('a series that keeps each paper in a folder of its own', () => {
+  const path = 'preprints/A-curve-December-30-2026/VII.A/paper.pdf';
+
+  it('tells its papers apart, and knows when they were dated and announced', () => {
+    const [family] = parseContents(
+      `<td>\n\n**389. A curve.** Text.\n\n</td><td>\n\n&emsp;[VII.A. Maps](${path})\n\nWe map it.\n\n</td>`,
+    );
+    const [paper] = family?.manuscripts ?? [];
+    expect(paper).toMatchObject({
+      folder: 'A-curve-December-30-2026/VII.A',
+      file: 'paper.pdf',
+      dated: '2026-12-30',
+      abstract: 'We map it.',
+    });
+    expect(workOf(paper?.folder ?? '')).toBe('A-curve/VII.A');
+    const { announced } = parseHistory(
+      `## December 31, 2026\n\n**New Results Added**\n\n- [VII.A. Maps](${path})\n`,
+    );
+    expect(announced.get('A-curve-December-30-2026/VII.A')).toBe('2026-12-31');
   });
 });
