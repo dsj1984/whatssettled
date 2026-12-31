@@ -148,13 +148,14 @@ const ENOUGH_TO_JUMP = 4;
     {page.caution && <p class="bar mb-3">{page.caution}</p>}
     <h1 class:list={{ long: page.title.length > LONG_TITLE }}>{page.title}</h1>
     {page.question && <p class="ask"><Inline text={page.question} /></p>}
-    {!page.question && finding && (
+    {!page.question && page.sharedQuestion && <p class="ask">{page.sharedQuestion}</p>}
+    {!page.question && !page.sharedQuestion && finding && (
       <p class="ask">Reported by <a href={finding.paper.url}>{finding.paper.by}</a>.</p>
     )}
     {listed?.says && !listed.isQuestion && !isAskedTwice && (
-      <p class={page.question ? 'mt-3' : 'ask'}>{listed.says.text}</p>
+      <p class={page.question || page.sharedQuestion ? 'mt-3' : 'ask'}>{listed.says.text}</p>
     )}
-    {page.question && finding && (
+    {(page.question || page.sharedQuestion) && finding && (
       <p class="small dim">Reported by <a href={finding.paper.url}>{finding.paper.by}</a>.</p>
     )}
     {listed?.says?.source && !listed.isQuestion && (

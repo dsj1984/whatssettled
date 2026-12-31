@@ -296,3 +296,17 @@ export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
     why: 'Harm to the liver is one of the main reasons why medicines are withdrawn or get a warning. A known link helps doctors to recognize an injury early. That a drug can harm the liver does not say how often it does, and it is no reason to stop a medicine without asking a doctor.',
   },
 };
+
+/** The question of an entry whose title only names a thing, for the collections that have such. */
+const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> = {
+  'crime-programs': (title) => {
+    const [, program, outcome] = /^Effect of (“.+”) on (.+)$/.exec(title) ?? [];
+    return program && outcome ? `What effect does ${program} have on ${outcome}?` : null;
+  },
+  'proof-topics': (title) => `Which results about “${title}” have a proof that a computer checked?`,
+  reruns: () => 'When others run the program of this paper again, do they get the same results?',
+};
+
+export function collectionQuestion(kind: SeriesSlug | null, title: string): string | null {
+  return (kind && QUESTIONS[kind]?.(title)) ?? null;
+}
