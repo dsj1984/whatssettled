@@ -73,6 +73,48 @@
 - claim: openai-math:382#lean:RiemannZetaValues
   title: OpenAI's proof that zeta values at odd numbers are irrational
 
+# The release of 2026-12-31. The first formal proof states the negation of our wording, and
+# repeats the versions with a force.
+- claim: openai-math:388#lean:NavierStokes
+  title: OpenAI's proof that smooth Navier–Stokes solutions can break down without an outside force
+  about:
+    - { lean_name: NavierStokes.navier_stokes_existence_and_smoothness_R3, effect: disproves }
+    - { lean_name: NavierStokes.navier_stokes_existence_and_smoothness_periodic, effect: disproves }
+    - { lean_name: NavierStokes.navier_stokes_breakdown_R3, effect: proves }
+    - { lean_name: NavierStokes.navier_stokes_breakdown_periodic, effect: proves }
+- claim: openai-math:388#paper:Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026
+  same_as: openai-math:388#lean:NavierStokes
+- claim: openai-math:391#lean:NewtonianEscapeThreshold
+  title: OpenAI's disproof of Simon's conjecture, for six or more bodies
+  about:
+    - { lean_name: SimonsGlobalExistence.almost_everywhere_global, effect: disproves }
+- claim: openai-math:391#paper:Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026
+  same_as: openai-math:391#lean:NewtonianEscapeThreshold
+- claim: openai-math:389#lean:GrandRiemannHypothesis
+  title: OpenAI's proof of the grand Riemann hypothesis for GL(n)
+  about:
+    - { page: "question:grand-riemann-hypothesis", effect: proves }
+- claim: openai-math:389#lean:GeneralizedRamanujan
+  title: OpenAI's proof of the generalized Ramanujan conjecture for GL(n)
+  about:
+    - { page: "question:ramanujan-petersson", effect: proves }
+# The formal proofs do not name this conjecture. The abstract of the manuscript does.
+- claim: openai-math:389#paper:The-arithmetic-tensor-curve-December-30-2026/VII
+  title: OpenAI's proof of Selberg's 1/4 conjecture
+  about:
+    - { page: "question:selberg-eigenvalue", effect: proves }
+- claim: openai-math:389#lean:GaloisReciprocity
+  title: OpenAI's proof of Langlands reciprocity for GL(n)
+  about:
+    - { page: "question:langlands-reciprocity", effect: proves }
+- claim: openai-math:389#paper:The-arithmetic-tensor-curve-December-30-2026/VIII
+  same_as: openai-math:389#lean:GaloisReciprocity
+- claim: openai-math:389#paper:The-arithmetic-tensor-curve-December-30-2026/XVII
+  title: OpenAI's proof of cases of the Fontaine–Mazur conjecture
+  not_shown: The conjecture in other Hodge–Tate weights than zero and one. The authors reduce what is left to other questions.
+  about:
+    - { page: "question:fontaine-mazur", effect: partial }
+
 # Questions of the Open Problem Garden that OpenAI says it has answered. The Garden's other
 # claims come with the adapter `open-problem-garden`.
 - claim: openai-math:162#lean:RyserCovering

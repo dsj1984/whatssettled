@@ -1596,8 +1596,8 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
       ],
     ]),
   ),
-  // Most of mathematics comes from other sources. These three had no page when a proof of
-  // them was claimed on 2026-12-29.
+  // Most of mathematics comes from other sources. These had no page when a proof of
+  // them was claimed on 2026-12-29 or 2026-12-31.
   List_of_unsolved_problems_in_mathematics: {
     'grand-riemann-hypothesis': {
       find: 'Grand Riemann hypothesis',
@@ -1612,6 +1612,21 @@ export const ENTRIES: Readonly<Record<string, Readonly<Record<string, Entry>>>> 
         'Is every eigenvalue above zero of the Laplace operator on a congruence surface at least 1/4?',
       subfield: 'msc:11',
       names: ['Selberg eigenvalue conjecture'],
+    },
+    'ramanujan-petersson': {
+      find: 'Ramanujan–Petersson conjecture',
+      title: 'Ramanujan–Petersson conjecture for GL(n)',
+      question:
+        'Do the numbers that describe a cuspidal automorphic form on GL(n) always stay as small as they can be, at every prime?',
+      subfield: 'msc:11',
+      names: ['Generalized Ramanujan conjecture'],
+    },
+    'fontaine-mazur': {
+      find: 'Fontaine–Mazur conjecture',
+      title: 'Fontaine–Mazur conjecture',
+      question:
+        'Does every Galois representation that looks as if it came from geometry really come from geometry?',
+      subfield: 'msc:11',
     },
   },
   Langlands_program: {

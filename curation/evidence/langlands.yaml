@@ -15,6 +15,9 @@
     - { page: "question:langlands-reciprocity", effect: proves }
     - { page: "question:grand-riemann-hypothesis", effect: proves }
     - { page: "question:selberg-eigenvalue", effect: proves }
+    - { page: "question:ramanujan-petersson", effect: proves }
+    # For abelian varieties only.
+    - { page: "question:fontaine-mazur", effect: partial }
     - { lean_name: RiemannHypothesis.riemannHypothesis, effect: proves }
   evidence:
     - { kind: lean_proof, url: "https://github.com/constantterm/gln" }

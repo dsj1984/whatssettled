@@ -38,11 +38,14 @@ function isoDate(month: string | undefined, day: string | undefined, year: strin
   return `${year}-${String(index + 1).padStart(2, '0')}-${day.padStart(2, '0')}`;
 }
 
-/** Folder names end in a date, such as `-December-19-2026`. */
+/**
+ * Folder names end in a date, such as `-December-19-2026`. A series keeps each of its papers
+ * in a folder inside that one, such as `-December-30-2026/VII`.
+ */
 function dateOfFolder(folder: string): string | null {
-  const iso = /-(\d{4}-\d{2}-\d{2})$/.exec(folder)?.[1];
+  const iso = /-(\d{4}-\d{2}-\d{2})(?=\/|$)/.exec(folder)?.[1];
   if (iso) return iso;
-  const written = /-([A-Z][a-z]+)-(\d{1,2})-(\d{4})$/.exec(folder);
+  const written = /-([A-Z][a-z]+)-(\d{1,2})-(\d{4})(?=\/|$)/.exec(folder);
   return isoDate(written?.[1], written?.[2], written?.[3]);
 }
 
@@ -53,7 +56,7 @@ function plain(text: string): string {
 
 /** The folder without its date, which stays the same when a new edition comes out. */
 export function workOf(folder: string): string {
-  return folder.replace(/-(?:\d{4}-\d{2}-\d{2}|[A-Z][a-z]+-\d{1,2}-\d{4})$/, '');
+  return folder.replace(/-(?:\d{4}-\d{2}-\d{2}|[A-Z][a-z]+-\d{1,2}-\d{4})(?=\/|$)/, '');
 }
 
 /** CONTENTS.md is one table: a cell for each family, then one for each of its manuscripts. */
@@ -66,7 +69,7 @@ export function parseContents(markdown: string): Family[] {
       continue;
     }
     // A folder name can hold brackets, so the link ends at `.pdf)`.
-    const link = /^&emsp;\[(.+?)\]\(preprints\/([^/\n]+)\/([^/\n]+?\.pdf)\)/.exec(cell);
+    const link = /^&emsp;\[(.+?)\]\(preprints\/([^\n]+?)\/([^/\n]+?\.pdf)\)/.exec(cell);
     const family = families.at(-1);
     if (!link?.[1] || !link[2] || !link[3] || !family) {
       throw new Error(`CONTENTS.md has an entry in a new format: ${cell.slice(0, 80)}`);
@@ -117,7 +120,7 @@ export function parseHistory(markdown: string): History {
         }
       }
       if (kind !== 'added') continue;
-      const links = part.matchAll(/^- \[.+?\]\(preprints\/([^/\n]+)\/|#(family-\d+)\)/gm);
+      const links = part.matchAll(/^- \[.+?\]\(preprints\/([^\n]+)\/[^/\n]+\)|#(family-\d+)\)/gm);
       for (const [, folder, family] of links) {
         const key = folder ?? family ?? '';
         const known = announced.get(key);
