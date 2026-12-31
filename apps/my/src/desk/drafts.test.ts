@@ -76,11 +76,27 @@ describe('an explanation', () => {
     expect(send(owner, yes)).toBe('confirmed');
   });
 
-  it('is not published when only an AI that passes nearly everything checked it', () => {
+  it.each([
+    [yes, 'confirmed', 'confirmed'],
+    [no, 'confirmed', 'not_confirmed'],
+  ] as const)('needs a second yes after one of Muse', (second, theirs, muses) => {
     const owner = drafted('anthropic');
     take(owner, 'meta');
-    expect(send(owner, yes)).toBe('confirmed');
+    expect(send(owner, yes)).toBe('waiting');
     expect(desk.passedDrafts(0, 1)).toEqual([]);
+    expect(take(owner, 'meta')).toEqual([]);
+    expect(take(owner, 'anthropic')).toEqual([]);
+    expect(take(owner, 'openai')).toMatchObject([{ asks: 'check', draft: SAMPLE_DRAFT }]);
+    expect(send(owner, second)).toBe(theirs);
+    expect(desk.history(owner, 1).map(({ outcome }) => outcome)).toContain(muses);
+    expect(desk.passedDrafts(0, 1)).toHaveLength(second === yes ? 1 : 0);
+  });
+
+  it('is refused by a no of Muse alone', () => {
+    const owner = drafted('anthropic');
+    take(owner, 'meta');
+    expect(send(owner, no)).toBe('confirmed');
+    expect(take(owner, 'openai')).toMatchObject([{ asks: 'explain' }]);
   });
 
   it('is not for an AI that wrote none that passed and passes nearly everything', () => {
