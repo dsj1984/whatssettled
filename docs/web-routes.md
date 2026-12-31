@@ -125,6 +125,7 @@ first. `/privacy` and `/terms` lead to the main site.
 | Address | Shows |
 | --- | --- |
 | `/` | What this is, and the sign-in buttons |
+| `/muse` | One text to paste, for people who use Muse and nothing else |
 | `/jobs?kind=&state=&page=` | The public list of jobs |
 | `/jobs/{id}` | One job, how many answers it has, and what was agreed |
 | `/results.json` | Every agreed answer, CC BY 4.0 |
