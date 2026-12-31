@@ -5,7 +5,7 @@ import StatusIcon from '../../components/StatusIcon.astro';
 import Page from '../../layouts/Page.astro';
 import { AREAS, type Area } from '../../lib/areas.ts';
 import { feedPath } from '../../lib/feeds.ts';
-import { recentChanges } from '../../lib/lists.ts';
+import { latestChanges, recentChanges } from '../../lib/lists.ts';
 import { siteIndex } from '../../lib/site-data.ts';
 
 export const getStaticPaths = (() => [
@@ -13,10 +13,11 @@ export const getStaticPaths = (() => [
   ...AREAS.map((area) => ({ params: { area: area.slug }, props: { area } })),
 ]) satisfies GetStaticPaths;
 
-const MOST_CHANGES = 50;
 const { area } = Astro.props;
+// The whole last week, because the home page says how many there are. More after a quiet one.
+const most = Math.max(50, latestChanges(siteIndex()).length);
 // Until something moves, the page says so instead of listing our own work.
-const { items, quietSince } = recentChanges(siteIndex(), MOST_CHANGES, area?.fields);
+const { items, quietSince } = recentChanges(siteIndex(), most, area?.fields);
 const links = [
   { href: '/changes', name: 'All fields' },
   ...AREAS.map(({ slug, name }) => ({ href: `/changes/${slug}`, name })),

@@ -386,6 +386,14 @@ export function recentChanges(
   return { items, quietSince: quiet ? newest.date : null };
 }
 
+const WEEK = 7 * 86_400_000;
+
+/** What happened in the world in the last seven days, newest first. */
+export const latestChanges = (index: SiteIndex): ChangeItem[] => {
+  const from = Date.parse(index.asOf) - WEEK;
+  return newsOf(index).filter(({ iso }) => Date.parse(iso) >= from);
+};
+
 /** The first of each area, in the same order, then the rest. */
 function areasInTurn<T extends { recent: boolean; area: string | undefined }>(items: T[]): T[] {
   const seen = new Set<string>();

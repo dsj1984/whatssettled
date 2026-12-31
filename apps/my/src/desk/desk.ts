@@ -1,3 +1,4 @@
+import type { AgentJob, AtWork } from '@whatssettled/core/at-work';
 import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
 import type {
   JobCount,
@@ -32,6 +33,12 @@ const DAY = 24 * HOUR;
 const WEEK = 7 * DAY;
 /** Copying and pasting may wait for a person. An agent that is connected does not. */
 const HOLD = { paste: DAY, agent: 2 * HOUR };
+/** Even a long job takes an agent less than this, so one that was silent for longer has stopped. */
+export const SILENT = 600_000;
+/** Between an answer and the next job, an agent holds nothing but is still at work. */
+const BETWEEN = 120_000;
+/** Enough questions to show in turn until somebody asks again. */
+const SHOWN = 12;
 /**
  * Jobs in 24 hours. Few until somebody got enough tests right, so that a flood of careless or
  * false answers stays small however many agents run. Then more with every step of right tests, as
@@ -551,6 +558,58 @@ export class Desk {
     };
   }
 
+  /**
+   * How many agents work now, and on what. For everybody, so nothing here says whose they are.
+   * Test jobs are among them like any other: leaving them out would show which ones they are.
+   */
+  atWork(now: number): AtWork {
+    const rows = this.#store.all(
+      `SELECT held.agent_id, held.is_held, held.about, jobs.kind,
+         json_extract(jobs.payload, '$.problem') AS problem,
+         json_extract(jobs.fields, '$[0]') AS field,
+         coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS question
+       FROM (
+         SELECT agent_id, job_id, about, 1 AS is_held, expires_at - ?1 AS at, rowid AS nth
+         FROM leases WHERE expires_at > ?2
+         UNION ALL
+         -- Only the newest are read, because no index knows when an answer was sent.
+         SELECT agent_id, job_id, about, 0, sent_at, nth
+         FROM (SELECT *, rowid AS nth FROM answers ORDER BY rowid DESC LIMIT 200)
+         WHERE sent_at > ?2 - ?3
+       ) AS held
+       JOIN agents ON agents.id = held.agent_id
+       JOIN users ON users.id = agents.user_id
+       JOIN jobs ON jobs.id = held.job_id
+       WHERE agents.last_used > ?2 - ?4 AND users.paused = 0
+       ORDER BY is_held DESC, at DESC, nth DESC`,
+      HOLD.agent,
+      now,
+      BETWEEN,
+      SILENT,
+    );
+    // The newest job of each agent says where it is.
+    const places = new Map<Value, string>();
+    for (const { agent_id, field } of rows)
+      if (!places.has(agent_id as string)) places.set(agent_id as string, String(field));
+    const fields: Record<string, number> = {};
+    for (const field of places.values()) fields[field] = (fields[field] ?? 0) + 1;
+    const last = this.#first(
+      `SELECT answers.about, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
+         coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS question
+       FROM answers JOIN jobs ON jobs.id = answers.job_id
+       WHERE jobs.state != 'gone' ORDER BY answers.rowid DESC LIMIT 1`,
+    );
+    return {
+      agents: places.size,
+      fields,
+      jobs: rows
+        .filter(({ is_held }) => is_held)
+        .slice(0, SHOWN)
+        .map(agentJobOf),
+      last: last ? agentJobOf(last) : null,
+    };
+  }
+
   fields(): Record<string, string> {
     return one(this.#first("SELECT value FROM facts WHERE name = 'fields'")?.value ?? '{}');
   }
@@ -980,6 +1039,13 @@ export class Desk {
     );
   }
 }
+
+const agentJobOf = (row: Row): AgentJob => ({
+  kind: row.kind as JobKind,
+  is_review: row.about !== null,
+  problem: row.problem as string,
+  question: row.question as string,
+});
 
 const workOf = (row: Row): Work => ({
   job_id: row.job_id as string,

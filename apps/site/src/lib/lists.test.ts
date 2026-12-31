@@ -7,6 +7,7 @@ import {
   activeProblems,
   buildRow,
   fieldGroups,
+  latestChanges,
   paginate,
   prizesOf,
   recentChanges,
@@ -102,6 +103,18 @@ describe('recent changes', () => {
 
   it('link to the page of the problem, not to a part of it', () => {
     for (const { path } of recentChanges(states, 50).items) expect(path).toMatch(/^\/p\/[^#]+$/);
+  });
+
+  it('counts those of the last seven days', () => {
+    const { items } = recentChanges(states, 999);
+    const inDays = (days: number) =>
+      latestChanges({
+        ...states,
+        asOf: new Date(Date.parse(items[0]?.iso ?? '') + days * 86_400_000).toISOString(),
+      });
+    expect(inDays(0).length).toBeGreaterThan(0);
+    expect(inDays(7).every(({ iso }) => iso === items[0]?.iso)).toBe(true);
+    expect(inDays(8)).toEqual([]);
   });
 
   it('say so when nothing has changed for two weeks', () => {
