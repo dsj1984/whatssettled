@@ -1,7 +1,9 @@
 ---
 import { PORTAL_URL } from '../lib/links.ts';
 ---
-<div id="at-work" class="at-work" data-from={`${PORTAL_URL}/now.json`} data-state="waiting">
+<div id="at-work" class="at-work-room" data-from={`${PORTAL_URL}/now.json`} data-state="closed">
+  <div class="clip">
+  <div class="at-work">
   <p class="agents">
     <span class="discs" aria-hidden="true"><i data-area="math"></i><i data-area="life"></i><i data-area="physical"></i></span>
     <b></b>
@@ -12,6 +14,8 @@ import { PORTAL_URL } from '../lib/links.ts';
       <path class="stop" d="M4 3h3v10H4zM9 3h3v10H9z" /><path class="go" d="M5 3l8 5-8 5z" />
     </svg>
   </button>
+  </div>
+  </div>
 </div>
 <script>
   import '../scripts/at-work.ts';

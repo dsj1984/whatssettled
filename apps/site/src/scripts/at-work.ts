@@ -2,7 +2,7 @@ import type { AtWork } from '@whatssettled/core/at-work';
 import { countOf, dotsFor, type Line, linesOf } from '../lib/at-work.ts';
 
 // How many volunteers' agents work now, on what, and in which area. The page is static, so this
-// asks the portal. The place for the line is kept free until then, so that nothing jumps.
+// asks the portal. The line takes no room until an agent works, and then slides open.
 
 const ASK_EVERY = 60_000;
 const NEXT_EVERY = 6_000;
@@ -67,6 +67,11 @@ const moves = () => !still.matches && button?.getAttribute('aria-pressed') !== '
 
 function show(work: AtWork) {
   if (!box) return;
+  showDots(work.fields);
+  if (work.agents === 0) {
+    box.dataset.state = 'closed';
+    return;
+  }
   const before = lines[shown % lines.length]?.job;
   lines = linesOf(work);
   // Stay on the question that somebody may be reading.
@@ -79,10 +84,9 @@ function show(work: AtWork) {
   box.querySelectorAll('.discs i').forEach((disc, i) => {
     disc.classList.toggle('on', i < work.agents);
   });
-  if (same < 0 || box.dataset.state === 'waiting') showLine();
-  showDots(work.fields);
-  if (button) button.hidden = still.matches || work.agents === 0;
-  box.dataset.state = 'ready';
+  if (same < 0) showLine();
+  if (button) button.hidden = still.matches;
+  box.dataset.state = 'open';
 }
 
 async function ask() {

@@ -13,12 +13,8 @@ it('says what agents do, and what they did last when none has a job', () => {
   expect(linesOf({ ...work, jobs: [], last: null })).toEqual([]);
 });
 
-it('reads well at none, one and thousands', () => {
-  expect([0, 1, 2048].map(countOf)).toEqual([
-    'No agents at work',
-    '1 agent at work',
-    '2,048 agents at work',
-  ]);
+it('reads well at one and thousands', () => {
+  expect([1, 2048].map(countOf)).toEqual(['1 agent at work', '2,048 agents at work']);
 });
 
 it('draws a dot for each agent, then only a few more', () => {
