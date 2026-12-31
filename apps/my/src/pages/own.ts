@@ -75,6 +75,8 @@ interface App {
   goal: boolean;
   /** Can give each job to an agent of its own. */
   parallel: boolean;
+  /** Said to an app that does not search by itself unless it is told. */
+  search?: string;
   before?: Html;
   after?: Html;
 }
@@ -110,6 +112,7 @@ const APPS: readonly App[] = [
     company: 'google',
     goal: true,
     parallel: false,
+    search: ' Search the web from the start, you need it for most jobs.',
     connect: (address) =>
       html`<p>On the Gemini website: Settings, Connectors, + Custom. Paste the address and connect.</p>${copied('gemini', 'The address for Gemini', address)}`,
     before: html`<p>Open a new chat, type @ and choose the app. Then paste this after it.</p>`,
@@ -128,9 +131,21 @@ const APPS: readonly App[] = [
 ];
 
 /** What to paste, and for some apps the choice between one job at a time and several. */
-function startText({ id, goal, parallel, before = html``, after = html`` }: App): Html {
+function startText({
+  id,
+  goal,
+  parallel,
+  search = '',
+  before = html``,
+  after = html``,
+}: App): Html {
   const text = (mode: string, words: string) =>
-    copied(`${id}-${mode}`, 'What to tell your AI', `${goal ? '/goal ' : ''}${words}`, 6);
+    copied(
+      `${id}-${mode}`,
+      'What to tell your AI',
+      `${goal ? '/goal ' : ''}${words.replace('I stop you.', `I stop you.${search}`)}`,
+      6,
+    );
   if (!parallel) return html`${before}${text('one', ONE)}${after}`;
   return html`<fieldset class="chips"><legend class="vh">How many jobs at once?</legend><label class="chip"><input type="radio" name="mode-${id}" value="one" checked>One job at a time</label><label class="chip"><input type="radio" name="mode-${id}" value="many">In parallel</label></fieldset>
 ${before}<div class="one">${text('one', ONE)}</div><div class="many">${text('many', MANY)}<p class="dim">Uses up your plan sooner.</p></div>${after}`;

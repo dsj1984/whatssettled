@@ -76,13 +76,22 @@ describe('an explanation', () => {
     expect(send(owner, yes)).toBe('confirmed');
   });
 
-  it('is not checked by an AI that passes nearly everything, which may still write', () => {
+  it('is not for an AI that wrote none that passed and passes nearly everything', () => {
     const checker = person();
-    expect(take(checker, 'google')).toMatchObject([{ asks: 'explain' }]);
-    desk.giveBack(checker);
+    expect(take(checker, 'google')).toEqual([]);
     drafted();
     expect(take(checker, 'google')).toEqual([]);
     expect(take(checker, 'anthropic')).toMatchObject([{ asks: 'check' }]);
+  });
+
+  it('stays open for the others when one agent cannot write it', () => {
+    const user = person();
+    take(user);
+    expect(send(user, cannot)).toBe('no_vote');
+    expect(take(user)).toEqual([]);
+    expect(take(user, 'anthropic')).toMatchObject([{ asks: 'explain' }]);
+    desk.giveBack(user);
+    expect(take(person())).toMatchObject([{ asks: 'explain' }]);
   });
 
   it('goes back with its faults when it is refused, also to its writer', () => {
