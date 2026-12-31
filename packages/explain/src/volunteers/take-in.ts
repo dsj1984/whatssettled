@@ -7,6 +7,7 @@ import {
   type VolunteerDraft,
 } from '@whatssettled/core';
 import { lintDraft, lintHealth, withoutLine } from '../lint.ts';
+import { type DraftKind, HELD, kindsOf } from './held.ts';
 import { Wordings } from './wording.ts';
 
 /**
@@ -19,9 +20,11 @@ export function takeIn(
   /** Problems that a paid job is at work on. */
   busy: ReadonlySet<string> = new Set(),
   log: (line: string) => void = () => {},
+  held: readonly DraftKind[] = HELD,
 ): Explanation[] {
   const wordings = new Wordings(data);
   const medical = medicalProblems(data);
+  const kindOf = kindsOf(data);
   const active = new Set(
     data.problems.flatMap(({ id, lifecycle }) => (lifecycle === 'active' ? [id] : [])),
   );
@@ -45,6 +48,8 @@ export function takeIn(
     const { problem, based_on, body, citations } = draft;
     if (!active.has(problem)) return 'the problem takes no such text';
     if (busy.has(problem)) return 'a text is being written';
+    const kind = kindOf(draft);
+    if (held.includes(kind)) return `nobody has read a sample of the kind "${kind}" yet`;
     // A withdrawn text stays withdrawn until someone decides otherwise.
     const rows = earlier.get(problem) ?? [];
     if (rows.some(({ state }) => state !== 'out_of_date')) return 'it has a text, or had one';
