@@ -562,20 +562,19 @@ test.describe('agents at work on the home page', () => {
     await expect(page.locator('#at-work button')).toBeHidden();
   });
 
-  test('leave the rings alone when nobody works, and nothing when the portal is down', async ({
-    page,
-  }) => {
+  test('take no room when nobody works or the portal is down', async ({ page }) => {
     const idle = { ...AT_WORK, agents: 0, fields: {}, jobs: [] };
     await page.route(NOW_JSON, (route) =>
       route.fulfill({ json: idle, headers: { 'Access-Control-Allow-Origin': '*' } }),
     );
     await page.goto('/');
-    await expect(page.locator('#at-work')).toContainText('No agents at work');
-    await expect(page.locator('#at-work')).toContainText('Last finished: Is every even number');
+    const line = page.locator('#at-work');
+    await expect(line).toHaveCSS('height', '0px');
+    await expect(line).toBeHidden();
     await expect(page.locator('.orbit')).toHaveCount(0);
     await page.route(NOW_JSON, (route) => route.abort());
     await page.reload();
     await expect(page.locator('.figures')).toBeVisible();
-    await expect(page.locator('#at-work')).toBeHidden();
+    await expect(line).toHaveCSS('height', '0px');
   });
 });

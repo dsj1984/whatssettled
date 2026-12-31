@@ -430,6 +430,16 @@ describe('people', () => {
     });
   });
 
+  it('finds what a person answered to a job without reading all their answers', () => {
+    const store = memoryStore();
+    migrate(store);
+    const plan = store.all(
+      `EXPLAIN QUERY PLAN SELECT id FROM jobs WHERE NOT EXISTS (
+         SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = 'a')`,
+    );
+    expect(plan.map(({ detail }) => detail).join()).toContain('(job_id=? AND user_id=?)');
+  });
+
   it('forgets who somebody was, and keeps the answers', () => {
     desk.sync([yearJob(1)], NOW);
     const { user } = give(year(1999));

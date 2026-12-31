@@ -22,9 +22,7 @@ export function linesOf({ jobs, last }: AtWork): Line[] {
 }
 
 export const countOf = (agents: number): string =>
-  agents === 0
-    ? 'No agents at work'
-    : `${agents.toLocaleString('en-US')} ${agents === 1 ? 'agent' : 'agents'} at work`;
+  `${agents.toLocaleString('en-US')} ${agents === 1 ? 'agent' : 'agents'} at work`;
 
 /** One dot for each agent while they can be counted. Then ever fewer more, up to a full circle. */
 export const dotsFor = (agents: number): number =>

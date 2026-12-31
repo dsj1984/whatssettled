@@ -73,6 +73,9 @@ const STEPS: readonly (readonly string[])[] = [
     `UPDATE jobs SET state = 'open', about = NULL, decided_at = NULL
      WHERE kind = 'explain' AND state = 'disputed'`,
   ],
+  // Without the person in it, SQLite read all answers of a person again for each open job, and
+  // the desk stood still for up to 17 seconds whenever an agent asked for work.
+  ['CREATE INDEX answers_job_user ON answers (job_id, user_id)', 'DROP INDEX answers_job'],
 ];
 
 export function migrate(store: Store): void {
