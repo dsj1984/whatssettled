@@ -46,6 +46,8 @@ export const jobSchema = z.discriminatedUnion('kind', [
     exact: z.boolean(),
     /** Whether it is about health, genes or the brain, where stricter rules hold for the text. */
     health: z.boolean().default(false),
+    /** A finding is what one paper reported, and the text explains that study. */
+    about: z.enum(['question', 'finding']).default('question'),
   }),
 ]);
 export type Job = z.infer<typeof jobSchema>;

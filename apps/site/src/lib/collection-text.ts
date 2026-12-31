@@ -78,6 +78,10 @@ export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
     how: 'Other researchers take the program and data of the paper, run them again and compare the results. It can fail because a file is missing, the software is too old, or the result depended on one machine.',
     why: 'New software is built on results like this one. If others can run the work again, they can trust it, improve it and use it. If they can not, time and money go into something that may not hold.',
   },
+  'test-scores': {
+    how: 'The maker of an AI model reports how many questions of a fixed test it answered correctly. Somebody else then gives the model the same test and counts again. Scores vary a little by chance and by how the questions are put, so a small gap says nothing.',
+    why: 'People choose AI models by such scores, and companies advertise with them. If an outside run gets the same score, the report can be trusted. A high score on one test does not show that a model is good at other work.',
+  },
   languages: {
     how: 'Linguists compare basic words and grammar, and look for sounds that differ in a regular way. Chance and borrowed words can look like family ties. After some thousands of years, the signs of a shared origin mostly fade.',
     why: 'Related languages show which peoples share a past, often where there is no written history. A language without relatives may be the last witness of a group that has vanished. When it dies out, that evidence is lost.',
@@ -304,6 +308,8 @@ const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> =
     return program && outcome ? `What effect does ${program} have on ${outcome}?` : null;
   },
   'proof-topics': (title) => `Which results about “${title}” have a proof that a computer checked?`,
+  'test-scores': () =>
+    'Does somebody else who runs this test get the score that the maker reported?',
   reruns: () => 'When others run the program of this paper again, do they get the same results?',
 };
 

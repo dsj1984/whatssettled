@@ -67,6 +67,20 @@ const HOW: Record<AnswerKind, string> = {
   "reason": one or two sentences.`,
 };
 
+/** Added to a job about what one paper reported, which is not a question that a list asks. */
+const FINDING = {
+  explain: `This one is about a study, so read the rules above like this:
+  - The question is what the paper named here set out to test. If it reports several findings, take the main one, which its title and summary name. If a wording is given, take exactly that one.
+  - Read at least the summary of the paper, at the address given, at PubMed or in a free copy. If you cannot find it, answer "cannot".
+  - "one_line" asks what was tested, so that it makes sense without the paper: "Do people judge others more harshly in a dirty room?"
+  - "what_is_asked" says who was studied, what was done and what was compared. Say what the paper reported as its report, with its year: "The 2012 paper reported that …".
+  - Never say or hint whether later studies found the same, or whether the finding holds. The page shows that next to your text.
+  - "why_it_matters" and "real_world" say what depends on the finding if it holds, and what if it does not.
+  - "exact_statement", if asked for: what was tested, on whom, how it was measured, and what the paper reported, in the terms of its field. Cite "question" in it.
+  - Be fair to the authors, and name no one as careless or dishonest.`,
+  check: `This one is about a study. Compare the text with the paper's summary: what was tested, on whom, what was measured, and which way the result went. A result turned around, or a side finding told as the main one, is a "wrong_statement". What the paper reported, with its year, is no "status_leak". Any word on whether later studies agreed, or whether the finding holds, is one.`,
+};
+
 /** Added to a job about health, genes or the brain. No person with medical training reads these. */
 const HEALTH = {
   explain: `This one is about health, so these rules hold too, before all others:
@@ -127,7 +141,11 @@ const EXAMPLE: Record<AnswerKind, Record<string, unknown>> = {
 };
 
 function describe({ job, asks, find, text, draft, refused }: Task): string {
-  const lines = [`Job: ${job.id}`, `Question: ${job.question ?? job.title}`];
+  const isFinding = job.kind === 'explain' && job.about === 'finding';
+  const lines = [
+    `Job: ${job.id}`,
+    `${isFinding ? 'Paper' : 'Question'}: ${job.question ?? job.title}`,
+  ];
   if (job.question && job.question !== job.title) lines.push(`Known as: ${job.title}`);
   if (job.kind === 'news') lines.push(`Since: ${job.since}`);
   if (asks === 'review' && find) {
@@ -142,6 +160,7 @@ function describe({ job, asks, find, text, draft, refused }: Task): string {
       `"one_line": ${job.question ? 'given, it is the question above' : 'not given, the page has none yet'}`,
       `"exact_statement": ${job.exact ? 'needed, because the page has only a name or code' : 'not needed, leave it out'}`,
     );
+    if (job.about === 'finding') lines.push('', draft ? FINDING.check : FINDING.explain);
     if (job.health) lines.push('', draft ? HEALTH.check : HEALTH.explain);
   }
   if (draft && job.kind === 'explain') {

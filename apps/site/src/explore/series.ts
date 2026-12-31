@@ -75,11 +75,17 @@ export const SERIES = [
   { slug: 'wars', name: 'wars and how they ended' },
   { slug: 'bank-projects', name: 'World Bank projects' },
   { slug: 'competition-cases', name: 'UK competition cases' },
+  { slug: 'test-scores', name: 'scores of AI models on a test' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 
 /** The title of each of these says what it is about, so a search shows them all. */
-const TELLING: ReadonlySet<SeriesSlug> = new Set(['approvals', 'eu-drugs', 'reruns']);
+const TELLING: ReadonlySet<SeriesSlug> = new Set([
+  'approvals',
+  'eu-drugs',
+  'reruns',
+  'test-scores',
+]);
 /** By the place of its kind plus one. */
 export const isFoldable = (kind: number) => {
   const slug = SERIES[kind - 1]?.slug;

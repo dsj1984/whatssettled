@@ -47,6 +47,7 @@ export const EXPLAIN_JOB: Extract<Job, { kind: 'explain' }> = {
   parts: [],
   exact: false,
   health: false,
+  about: 'question',
 };
 
 export const SAMPLE_ENTRY = {

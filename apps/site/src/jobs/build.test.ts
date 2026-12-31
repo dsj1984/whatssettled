@@ -137,6 +137,25 @@ it('marks explanations about medicine, and gives no line of ours with them', () 
   for (const job of jobsFile(all).jobs) expect(job.question).toBeNull();
 });
 
+it('asks for explanations of findings too, each linked to its paper by name', () => {
+  const [record] = states.data.source_record_versions;
+  if (!record) throw new Error('The sample has no source record.');
+  // The invented findings have no source for their wording.
+  const statement_versions = states.data.statement_versions.map((version) => ({
+    ...version,
+    source_record_version_id: version.source_record_version_id ?? record.id,
+  }));
+  const index = indexDataset(
+    { ...states.data, statement_versions },
+    { asOf: states.asOf, sample: true },
+  );
+  const findings = jobsFile(index).jobs.flatMap((job) =>
+    job.kind === 'explain' && job.about === 'finding' ? [job] : [],
+  );
+  expect(findings.length).toBeGreaterThan(0);
+  for (const { source, title } of findings) expect(source.name).toBe(title);
+});
+
 describe('the jobs whose answer we know', () => {
   it('fit their schema and are never real jobs too', () => {
     const samples = samplesFile(states);
