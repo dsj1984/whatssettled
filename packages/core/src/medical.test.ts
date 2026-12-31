@@ -13,6 +13,7 @@ const field = (id: string, parent_id: string | null, openalex_id: string | null)
 describe('medicalProblems', () => {
   it('goes by any field of a problem, and by what the field is part of', () => {
     const found = medicalProblems({
+      problems: [],
       fields: [
         field('medicine', null, 'fields/27'),
         field('medicine/oncology', 'medicine', 'subfields/2730'),
@@ -41,6 +42,7 @@ describe('medicalProblems', () => {
 
 it('leaves out the mathematics of neurons, unless a problem is in medicine too', () => {
   const found = medicalProblems({
+    problems: [],
     fields: [
       field('neuroscience', null, 'fields/28'),
       field('neuroscience/mathematical-neuroscience', 'neuroscience', null),
@@ -53,6 +55,36 @@ it('leaves out the mathematics of neurons, unless a problem is in medicine too',
     ],
   });
   expect([...found]).toEqual(['P2']);
+});
+
+it('goes by an illness in the title where the subject is people', () => {
+  const problem = (id: string, title: string) => ({
+    id,
+    slug: id,
+    title,
+    lifecycle: 'active' as const,
+    successor_id: null,
+    featured_rank: null,
+    created_at: '2026-12-31T00:00:00Z',
+  });
+  const found = medicalProblems({
+    problems: [
+      problem('P1', 'Genetic effects associated with neurodevelopmental disorders'),
+      problem('P2', 'Moral typecasting: divergent perceptions of moral agents'),
+      problem('P3', 'Why is inbreeding depression less strong in one snail?'),
+    ],
+    fields: [
+      field('psychology', null, 'fields/32'),
+      field('psychology/cognitive-neuroscience', 'psychology', 'subfields/2805'),
+      field('zoology', null, null),
+    ],
+    problem_fields: [
+      { problem_id: 'P1', field_id: 'psychology/cognitive-neuroscience' },
+      { problem_id: 'P2', field_id: 'psychology/cognitive-neuroscience' },
+      { problem_id: 'P3', field_id: 'zoology' },
+    ],
+  });
+  expect([...found]).toEqual(['P1']);
 });
 
 describe('asksWhatToTake', () => {

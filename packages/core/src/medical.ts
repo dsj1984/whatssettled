@@ -49,6 +49,32 @@ const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
  */
 const PURE_MATHEMATICS: ReadonlySet<string> = new Set(['neuroscience/mathematical-neuroscience']);
 
+/**
+ * Subjects about people, by our own ID, where a source files a study of autism or depression
+ * under no subject of medicine. There the title decides. Everywhere else a word such as
+ * "depression" means something else too often.
+ */
+const ABOUT_PEOPLE: ReadonlySet<string> = new Set([
+  'business',
+  'criminology',
+  'education',
+  'engineering/biomedical-engineering',
+  'labor',
+  'psychology',
+  'social-sciences',
+  'sociology',
+  'transportation',
+]);
+const ILLNESS = new RegExp(
+  [
+    String.raw`\b(?:autis\w*|adhd|attention[- ]deficit|schizo\w*|psychosis|psychotic|depressi(?:on|ve)|dementia|alzheimer\w*|parkinson\w*|epilep\w*|suicid\w*|self-harm|anorexia|bulimia|dyslexi\w*|dyscalculia|ptsd|post-?traumatic|addict\w*)\b`,
+    String.raw`\b(?:anxiety|bipolar|emotional|conduct|mental|eating|developmental|neurodevelopmental|personality|mood|language|sleep|substance use) disorders?\b`,
+    String.raw`\bmental (?:illness|health)\b|\bpsychotherap\w*|\bcognitive[- ]behaviou?ral therap\w*|\bantidepressants?\b`,
+    String.raw`\bvaccin\w*|\b(?:cancer|diabetes|obesity|hiv|malaria|tuberculosis)\b`,
+  ].join('|'),
+  'iu',
+);
+
 /** Whether a field with this number, such as `fields/27`, is about health itself. */
 export function isMedicalSubject(openalexId: string | null): boolean {
   return openalexId !== null && MEDICAL_SUBJECTS.has(openalexId);
@@ -59,9 +85,12 @@ export function followsMedicalRules(openalexId: string | null): boolean {
   return isMedicalSubject(openalexId) || (openalexId !== null && NEXT_TO_MEDICINE.has(openalexId));
 }
 
-/** The problems that the rules for medicine hold for: any of their fields, or what it is part of. */
+/**
+ * The problems that the rules for medicine hold for: by any of their fields, or what it is part
+ * of, and in subjects about people also by an illness in the title.
+ */
 export function medicalProblems(
-  data: Pick<Dataset, 'fields' | 'problem_fields'>,
+  data: Pick<Dataset, 'fields' | 'problem_fields' | 'problems'>,
 ): ReadonlySet<string> {
   const fields = new Map(data.fields.map((row) => [row.id, row]));
   const isMedical = (id: string | null): boolean => {
@@ -70,8 +99,17 @@ export function medicalProblems(
     return row !== undefined && (followsMedicalRules(row.openalex_id) || isMedical(row.parent_id));
   };
   const medical = new Set([...fields.keys()].filter(isMedical));
+  const isAboutPeople = (id: string | null): boolean =>
+    id !== null && (ABOUT_PEOPLE.has(id) || isAboutPeople(fields.get(id)?.parent_id ?? null));
+  const aboutPeople = new Set([...fields.keys()].filter(isAboutPeople));
+  const ill = new Set(data.problems.filter(({ title }) => ILLNESS.test(title)).map(({ id }) => id));
   return new Set(
-    data.problem_fields.filter((row) => medical.has(row.field_id)).map((row) => row.problem_id),
+    data.problem_fields
+      .filter(
+        ({ field_id, problem_id }) =>
+          medical.has(field_id) || (aboutPeople.has(field_id) && ill.has(problem_id)),
+      )
+      .map((row) => row.problem_id),
   );
 }
 
