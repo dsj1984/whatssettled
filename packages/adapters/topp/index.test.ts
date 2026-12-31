@@ -49,6 +49,17 @@ it('keeps formulas in a title, and copies no wording', () => {
   });
 });
 
+it('reads a heading that breaks over two lines', () => {
+  expect(itemOf('p4').body).toMatch(/Problem\s*\n/);
+  expect(factsOf('p4').page?.title).toBe('Union of Fat Objects in 3D');
+});
+
+it('still reads the formulas of the pages before December 2026', () => {
+  const old = '<h1>Problem 7: <span class="math inline">k</span>-sets</h1>';
+  const body = itemOf('p7').body.replace(/<h1.*<\/h1>/s, old);
+  expect(readItem(adapter, { ...itemOf('p7'), body })[0]?.title).toBe('$k$-sets');
+});
+
 it('asks for each problem on the list', async () => {
   const asked: string[] = [];
   const get = async (url: string) => {
