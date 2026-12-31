@@ -56,7 +56,7 @@ describe('an explanation', () => {
     person();
     const writer = drafted();
     expect(take(writer)).toEqual([]);
-    expect(take(writer, 'google')).toEqual([]);
+    expect(take(writer, 'anthropic')).toEqual([]);
     const checker = person();
     expect(take(checker)).toMatchObject([{ asks: 'check', draft: SAMPLE_DRAFT }]);
     expect(desk.passedDrafts(0, 1)).toEqual([]);
@@ -72,8 +72,17 @@ describe('an explanation', () => {
   it('lets a chosen account check with an AI of another company, and nobody else', () => {
     const owner = drafted('openai');
     expect(take(owner, 'openai')).toEqual([]);
-    expect(take(owner, 'google')).toMatchObject([{ asks: 'check' }]);
+    expect(take(owner, 'anthropic')).toMatchObject([{ asks: 'check' }]);
     expect(send(owner, yes)).toBe('confirmed');
+  });
+
+  it('is not checked by an AI that passes nearly everything, which may still write', () => {
+    const checker = person();
+    expect(take(checker, 'google')).toMatchObject([{ asks: 'explain' }]);
+    desk.giveBack(checker);
+    drafted();
+    expect(take(checker, 'google')).toEqual([]);
+    expect(take(checker, 'anthropic')).toMatchObject([{ asks: 'check' }]);
   });
 
   it('goes back with its faults when it is refused, also to its writer', () => {

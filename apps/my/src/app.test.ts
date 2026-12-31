@@ -398,7 +398,7 @@ it('takes an explanation, has it checked, and publishes it', async () => {
   const drafts = async () => (await (await one.ask('/drafts.json')).json()) as object;
   expect(await drafts()).toMatchObject({ drafts: [], next: null });
 
-  const checker = await agentOf(await visitor(2), 'google');
+  const checker = await agentOf(await visitor(2), 'anthropic');
   expect(await checker.take(1)).toContain('The explanation to check');
   const checked = { holds: 'yes', looked_at: ['https://numbers.example/perfect'], reason: 'x' };
   expect(await checker.send([{ job: id, ...checked }])).toContain('Confirmed');
