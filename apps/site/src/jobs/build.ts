@@ -25,13 +25,6 @@ const NEWS_SINCE = '2025-01-01';
 
 /** So many missing explanations are on offer at a time. A published one makes room for the next. */
 export const TO_EXPLAIN = 4000;
-/**
- * Health, genes and the brain begin with a trial of this many from each list. We read those
- * before the rest open.
- */
-export const HEALTH_FROM_EACH = 2;
-/** The same for what single studies found, outside health. */
-export const FINDINGS_FROM_EACH = 17;
 /** Its texts may not be copied or fetched, so an agent has nothing to go by without a wording. */
 const CLOSED_SOURCES = ['erdos-db'];
 
@@ -127,44 +120,19 @@ function explainJob(index: SiteIndex, wordings: Wordings, problem: Problem): Exp
   };
 }
 
-interface Trial {
-  isIn: (problem: Problem) => boolean;
-  about: ExplainJob['about'];
-  /** So many from each list. */
-  each: number;
-}
-
-/** A few from every list, so that the first texts show how each kind of page comes out. */
-function trialJobs(index: SiteIndex, wordings: Wordings, { isIn, about, each }: Trial): Job[] {
-  const taken = new Map<string | null, number>();
-  return activeProblems(index).flatMap((problem) => {
-    if (!isIn(problem) || seriesOf(index, problem) > 0) return [];
-    const page = healthOfPage(index, problem);
-    const count = taken.get(page.source) ?? 0;
-    if (page.type !== about || count === each) return [];
-    const job = explainJob(index, wordings, problem);
-    if (!job) return [];
-    taken.set(page.source, count + 1);
-    return [job];
-  });
-}
-
 /**
- * Questions without an explanation, in the order "Suggested". Nobody has to explain one planet
- * of thousands, and a text that we withdrew stays away.
+ * Questions and findings without an explanation, in the order "Suggested". Nobody has to explain
+ * one planet of thousands, and a text that we withdrew stays away.
  */
-function explainJobs(index: SiteIndex, problems: readonly Problem[]): Job[] {
+function explainJobs(index: SiteIndex): Job[] {
   const wordings = new Wordings(index.data);
-  const isHealth = ({ id }: Problem) => index.medical.has(id);
-  const isOther = (problem: Problem) => !isHealth(problem);
-  const jobs = [
-    ...trialJobs(index, wordings, { isIn: isHealth, about: 'question', each: HEALTH_FROM_EACH }),
-    ...trialJobs(index, wordings, { isIn: isOther, about: 'finding', each: FINDINGS_FROM_EACH }),
-  ];
-  for (const problem of problems) {
-    if (jobs.length >= TO_EXPLAIN) break;
+  const jobs: Job[] = [];
+  for (const problem of activeProblems(index)) {
+    if (jobs.length === TO_EXPLAIN) break;
+    // An entry of a collection needs none, and to look at each of them takes long.
+    if (seriesOf(index, problem) > 0) continue;
     const job = explainJob(index, wordings, problem);
-    if (job?.about === 'question') jobs.push(job);
+    if (job) jobs.push(job);
   }
   return jobs;
 }
@@ -189,7 +157,7 @@ export function jobsFile(index: SiteIndex): JobsFile {
           since: dayAfter(newestKnown(index, problem.id)),
         }),
       ),
-    ...explainJobs(index, problems),
+    ...explainJobs(index),
   ];
   const fields = [...new Set(jobs.flatMap((job) => job.fields))].sort();
   return {
