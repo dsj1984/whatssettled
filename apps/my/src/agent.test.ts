@@ -42,8 +42,12 @@ it('lets several agents of one connection answer a batch, and says what is left 
   expect(await call('next_jobs', { count: 2 })).toContain('year-P2');
   const first = await call('send_answers', answer(1));
   expect(first).toContain('Not answered yet: year-P2');
-  expect(first).not.toContain('call next_jobs again');
+  // An app that sends an answer twice hears that it is there, and nothing is kept twice.
+  const again = await call('send_answers', answer(1));
+  expect(again).toContain('year-P1: already kept.');
+  expect(again).toContain('Not answered yet: year-P2');
   const last = await call('send_answers', answer(2));
-  expect(last).toContain('call next_jobs again');
+  expect(last).toContain('next_jobs hands out the next one');
   expect(await call('next_jobs', { count: 2 })).toContain('year-P3');
+  expect(desk.exportAnswers(user, 1)).toHaveLength(2);
 });
