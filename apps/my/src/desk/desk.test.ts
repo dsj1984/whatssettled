@@ -100,6 +100,52 @@ beforeEach(() => {
   desk = memoryDesk();
 });
 
+describe('who is at work', () => {
+  const MINUTE = 60_000;
+  const agentOf = (user: string, now = NOW) => {
+    const agent = desk.addAgent(user, 'Codex', 'openai', now);
+    desk.useAgent(user, agent, now);
+    return agent;
+  };
+
+  it('counts agents and not jobs, and says what they do but not whose they are', () => {
+    desk.sync([claimJob(1), yearJob(2, ['physics']), yearJob(3, ['physics'])], NOW);
+    expect(desk.atWork(NOW)).toEqual({ agents: 0, fields: {}, jobs: [], last: null });
+    const [first, second] = [person(), person()];
+    take(first, 'openai', { agent: agentOf(first), kinds: ['year'], count: 2 });
+    take(second, 'openai', { agent: agentOf(second), kinds: ['claim'], now: NOW + 1 });
+    // Copied by hand, so no agent is known to work on it.
+    take(person());
+    const { agents, fields, jobs } = desk.atWork(NOW + 1);
+    expect({ agents, fields }).toEqual({ agents: 2, fields: { physics: 1, mathematics: 1 } });
+    expect(jobs).toHaveLength(3);
+    expect(jobs[0]).toEqual({
+      kind: 'claim',
+      is_review: false,
+      problem: 'P1',
+      question: 'A question',
+    });
+  });
+
+  it('still counts an agent between two jobs, and none that stopped or was silent', () => {
+    desk.sync([yearJob(1), yearJob(2)], NOW);
+    const user = person();
+    const agent = agentOf(user);
+    take(user, 'openai', { agent, kinds: ['year'] });
+    expect(desk.atWork(NOW + 9 * MINUTE).agents).toBe(1);
+    expect(desk.atWork(NOW + 11 * MINUTE).agents).toBe(0);
+    send(user, 'year-P1', year(1999), NOW + MINUTE);
+    const between = desk.atWork(NOW + 2 * MINUTE);
+    expect(between).toMatchObject({ agents: 1, fields: { mathematics: 1 }, jobs: [] });
+    expect(between.last).toMatchObject({ kind: 'year', problem: 'P1' });
+    expect(desk.atWork(NOW + 4 * MINUTE).agents).toBe(0);
+    take(user, 'openai', { agent, kinds: ['year'], now: NOW + 4 * MINUTE });
+    expect(desk.atWork(NOW + 4 * MINUTE).agents).toBe(1);
+    desk.setPaused(user, true);
+    expect(desk.atWork(NOW + 4 * MINUTE).agents).toBe(0);
+  });
+});
+
 describe('deciding a proof', () => {
   beforeEach(() => void desk.sync([claimJob(1)], NOW));
 

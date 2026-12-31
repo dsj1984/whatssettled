@@ -21,6 +21,9 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   owner's choice, 2026-12-31).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
   page a tall desktop window also shares its spare height between the parts (`--air`).
+- Only the agents at work on the home page move (`AtWork.astro`): the question changes every six
+  seconds and dots circle the rings. One button stops both, and nothing moves for readers who ask
+  for less motion. Anything else that moves for more than five seconds needs the same.
 - A page shows where it belongs. A field or a problem has the color and the drawing of
   its area at the top. Pages about the site itself have neither.
 

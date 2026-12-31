@@ -1,5 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { expect } from '@playwright/test';
 import { LIST_SCRIPT_BUDGET, PAGE_BUDGET, PAGES, SCRIPT_BUDGET } from './pages.ts';
+import { test } from './test.ts';
 
 test.skip(({ viewport }) => viewport?.width !== 390, 'Both sizes load the same files');
 

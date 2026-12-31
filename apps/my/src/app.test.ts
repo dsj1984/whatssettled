@@ -233,6 +233,21 @@ describe('before it opens', () => {
     expect(health).toEqual({ open_jobs: 3, test_jobs: 0, minutes_since_sync: 0 });
   });
 
+  it('tells the site what agents do, asking the desk once for many visitors', async () => {
+    setup.open = true;
+    const asked = vi.spyOn(desk, 'atWork');
+    const visitor = new Visitor();
+    const response = await visitor.ask('/now.json');
+    expect(await response.json()).toEqual({ agents: 0, fields: {}, jobs: [], last: null });
+    expect(response.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    expect(response.headers.get('Cache-Control')).toBe('public, max-age=20');
+    await visitor.ask('/now.json');
+    expect(asked).toHaveBeenCalledTimes(1);
+    setup.now = () => NOW + 20_000;
+    await visitor.ask('/now.json');
+    expect(asked).toHaveBeenCalledTimes(2);
+  });
+
   it('keeps nothing about a stranger who signs in, and lets the owner in', async () => {
     account = 2;
     const someone = new Visitor();

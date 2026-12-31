@@ -8,6 +8,7 @@ import {
   PACE,
   PAGE_SIZE,
   type Provider,
+  SILENT,
   type User,
   WEEKLY_LIMITS,
   type Work,
@@ -19,8 +20,6 @@ import { day, type Html, html, pager } from './shell.ts';
 const jobs = (count: number) => `${count} ${count === 1 ? 'job' : 'jobs'}`;
 const on = (is: boolean, name: 'checked' | 'selected') => (is ? html` ${name}` : '');
 
-/** Even a long job takes an agent less than this, so one that was silent for longer has stopped. */
-const SILENT = 600_000;
 const HOUR = 3_600_000;
 
 /** Each app once, with the last time it asked for a job or sent an answer. */
