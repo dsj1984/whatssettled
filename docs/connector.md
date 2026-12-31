@@ -77,5 +77,9 @@ account with every link to its answers. The [privacy policy](https://whatssettle
 Tell a connected app: "Get one job from What's Settled, do it, and send the answer." Then look at
 `/contributions`.
 
+Reviewers get a test account with a user name and a password, by the link "Test account" on the
+sign-in page of connecting. It gets 30 practice jobs in 24 hours, the same ones again on the next day,
+and its answers never reach the site.
+
 Help: [dan@whatssettled.com](mailto:dan@whatssettled.com). Reports of security problems:
 [SECURITY.md](../SECURITY.md).

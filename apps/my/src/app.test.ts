@@ -487,6 +487,30 @@ describe('the pages', () => {
     expect(titles).not.toContain('primes <script>');
   });
 
+  it('has a test account for reviewers that can change nothing', async () => {
+    const link = '/auth/review?next=%2Fcontributions';
+    const right = { username: 'reviewer', password: 'a long password for a test' };
+    const someone = new Visitor();
+    expect((await someone.ask(link)).status).toBe(404);
+    expect((await someone.ask(link, right)).status).toBe(404);
+    expect(await (await someone.ask('/authorize')).text()).not.toContain('Test account');
+    setup.reviewPassword = right.password;
+    expect(await (await someone.ask('/authorize')).text()).toContain('Test account');
+    expect((await someone.ask(link, { ...right, password: 'no' })).status).toBe(403);
+    expect((await someone.ask(link, { ...right, username: 'no' })).status).toBe(403);
+    expect(someone.cookies.size).toBe(0);
+    const entered = await someone.ask(link, right);
+    expect(entered.headers.get('Location')).toBe('/contributions');
+    // Neither linked to a real account, nor deleted by who uses it.
+    expect((await someone.signIn()).headers.get('Location')).toBe('/settings?notice=taken');
+    await someone.ask('/settings/delete', { sure: 'yes' });
+    const settings = await (await someone.ask('/settings')).text();
+    expect(settings).toContain('the test password');
+    expect(settings).not.toContain('Delete your account');
+    setup.isOverLimit = async (key) => key === 'reviewer sign-in';
+    expect((await new Visitor().ask(link, right)).status).toBe(429);
+  });
+
   it('gives people who use Muse one text to paste, and chats a preview of the page', async () => {
     const page = await (await new Visitor().ask('/muse')).text();
     expect(page).toContain(`${ORIGIN}/mcp`);

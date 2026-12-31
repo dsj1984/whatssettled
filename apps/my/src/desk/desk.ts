@@ -73,6 +73,11 @@ export const WEEKLY_LIMITS = [20, 50, 200, 100_000];
 export const NO_LIMIT = 100_000;
 
 export type Provider = 'github' | 'google';
+/**
+ * The one account that signs in with a password, for whoever reviews our connector at an AI
+ * company. It gets only jobs whose answer we know, so that nothing it does reaches the record.
+ */
+export const REVIEWER = 'review';
 /** After so many answers without a decision, nobody else is asked. */
 const ENOUGH_ANSWERS = 8;
 /** Then somebody sees how a test went. At once would tell them which jobs are tests. */
@@ -89,7 +94,7 @@ export interface User {
   fields: string[];
   /** Jobs a week for agents that are connected. */
   weekly_limit: number;
-  providers: Provider[];
+  providers: (Provider | typeof REVIEWER)[];
 }
 
 export interface Task {
@@ -201,7 +206,7 @@ export class Desk {
    * instead, unless it already belongs to another person here.
    */
   signIn(ask: {
-    provider: Provider;
+    provider: Provider | typeof REVIEWER;
     account: string;
     current: string | null;
     token_hash: string;
@@ -216,6 +221,7 @@ export class Desk {
         account,
       )?.user_id as string | undefined;
       if (current) {
+        if (this.#isReviewer(current)) return { user: current, is_taken: true };
         if (known) return { user: current, is_taken: known !== current };
         this.#link(provider, account, current);
         return { user: current, is_taken: false };
@@ -236,7 +242,12 @@ export class Desk {
     });
   }
 
-  #link(provider: Provider, account: string, user: string) {
+  #isReviewer(user: string): boolean {
+    const query = 'SELECT count(*) AS n FROM identities WHERE provider = ? AND user_id = ?';
+    return this.#count(query, REVIEWER, user) > 0;
+  }
+
+  #link(provider: Provider | typeof REVIEWER, account: string, user: string) {
     this.#store.all('INSERT INTO identities VALUES (?, ?, ?)', provider, account, user);
   }
 
@@ -260,7 +271,7 @@ export class Desk {
     if (!row) return null;
     const providers = this.#store
       .all('SELECT provider FROM identities WHERE user_id = ? ORDER BY provider', id)
-      .map(({ provider }) => provider as Provider);
+      .map(({ provider }) => provider as User['providers'][number]);
     return {
       id,
       paused: row.paused === 1,
@@ -494,6 +505,7 @@ export class Desk {
 
   /** Whether the answers of this person decide anything: enough tests went well lately. */
   isTrusted(user: string): boolean {
+    if (this.#isReviewer(user)) return false;
     const { right, all } = this.#tests(user, NEWEST);
     const latest = this.#tests(user, LATEST);
     return right >= this.#needed && right >= SHARE * all && latest.right >= latest.all / 2;
@@ -514,6 +526,7 @@ export class Desk {
 
   /** Whether so many tests went wrong that no more jobs go out until a week has passed. */
   isCareless(user: string, now: number): boolean {
+    if (this.#isReviewer(user)) return false;
     const { right, all, last_at } = this.#tests(user, LATEST);
     return all >= ENOUGH_TESTS && right < all / 2 && now - last_at < WEEK;
   }
@@ -581,6 +594,7 @@ export class Desk {
        JOIN users ON users.id = agents.user_id
        JOIN jobs ON jobs.id = held.job_id
        WHERE agents.last_used > ?2 - ?4 AND users.paused = 0
+         AND users.id NOT IN (SELECT user_id FROM identities WHERE provider = '${REVIEWER}')
        ORDER BY is_held DESC, at DESC, nth DESC`,
       HOLD.agent,
       now,
@@ -597,7 +611,9 @@ export class Desk {
       `SELECT answers.about, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
          coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS question
        FROM answers JOIN jobs ON jobs.id = answers.job_id
-       WHERE jobs.state != 'gone' ORDER BY answers.rowid DESC LIMIT 1`,
+       WHERE jobs.state != 'gone'
+         AND user_id NOT IN (SELECT user_id FROM identities WHERE provider = '${REVIEWER}')
+       ORDER BY answers.rowid DESC LIMIT 1`,
     );
     return {
       agents: places.size,
@@ -646,6 +662,10 @@ export class Desk {
         user.kinds.includes(kind) &&
         (kind !== 'explain' || (isTrusted && !NO_EXPLAINING.includes(company))),
     );
+    if (this.#isReviewer(id)) {
+      this.#lendSamples({ user, company, count: Math.min(count, left - allOut), agent, now });
+      return { ok: true, tasks: this.held(id, agent, now) };
+    }
     const rows = this.#store.all(
       `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
@@ -677,17 +697,40 @@ export class Desk {
     for (const row of rows) {
       const sample =
         this.#random() < often ? this.#sampleFor(user, row.kind as JobKind, allowed) : null;
-      this.#store.all(
-        'INSERT INTO leases (job_id, user_id, about, company, agent_id, expires_at) VALUES (?, ?, ?, ?, ?, ?)',
-        sample ?? (row.id as string),
-        id,
-        sample ? null : (row.about as string | null),
-        company,
-        agent,
-        now + (agent ? HOLD.agent : HOLD.paste),
-      );
+      const about = sample ? null : (row.about as string | null);
+      this.#lend(sample ?? (row.id as string), about, { user: id, company, agent, now });
     }
     return { ok: true, tasks: this.held(id, agent, now) };
+  }
+
+  #lend(
+    job: string,
+    about: string | null,
+    { user, company, agent, now }: Pick<TakeAsk, 'user' | 'company' | 'agent' | 'now'>,
+  ) {
+    this.#store.all(
+      'INSERT INTO leases (job_id, user_id, about, company, agent_id, expires_at) VALUES (?, ?, ?, ?, ?, ?)',
+      job,
+      user,
+      about,
+      company,
+      agent,
+      now + (agent ? HOLD.agent : HOLD.paste),
+    );
+  }
+
+  /** The reviewer gets the same few jobs again each day, so the old answers to them have to go. */
+  #lendSamples({
+    user,
+    count,
+    ...ask
+  }: Pick<TakeAsk, 'company' | 'count' | 'agent' | 'now'> & { user: User }) {
+    const old = 'DELETE FROM answers WHERE user_id = ? AND sent_at <= ?';
+    this.#store.all(old, user.id, ask.now - DAY);
+    for (let n = 0; n < count; n++) {
+      const sample = this.#sampleFor(user, 'claim', JOB_KINDS);
+      if (sample) this.#lend(sample, null, { user: user.id, ...ask });
+    }
   }
 
   /** The jobs that a person, or one connected agent, has out now. */

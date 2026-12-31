@@ -1,7 +1,7 @@
 import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { type Answer, type Company, readAnswer } from './answers.ts';
-import { Desk, PACE } from './desk.ts';
+import { Desk, PACE, REVIEWER } from './desk.ts';
 import { grade, type Known, type Sample } from './samples.ts';
 import { migrate } from './store.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
@@ -558,6 +558,30 @@ describe('jobs whose answer we know', () => {
     expect(id).toMatch(/^year-P10\d$/);
     return { id, outcome: send(user, id, year(value), now) };
   };
+
+  it('gives a reviewer only these, again each day, and never trusts them', () => {
+    const { user } = desk.signIn({
+      provider: REVIEWER,
+      account: 'reviewer',
+      current: null,
+      token_hash: 'review',
+      expires_at: NOW + 1,
+      now: NOW,
+    });
+    chance = 1;
+    for (const now of [NOW, NOW + 25 * HOUR]) {
+      const given = ids(take(user, 'meta', { count: 5, now })) as string[];
+      expect(given).toHaveLength(5);
+      for (const id of given) {
+        expect(id).toMatch(/^year-P10\d$/);
+        send(user, id, year(1900), now);
+      }
+      expect(ids(take(user, 'meta', { count: 5, now }))).toHaveLength(3);
+      desk.giveBack(user);
+    }
+    expect(desk.isTrusted(user)).toBe(false);
+    expect(desk.atWork(NOW + 25 * HOUR)).toMatchObject({ agents: 0, last: null });
+  });
   const real = (user: string, value: number) => {
     chance = 1;
     expect(ids(take(user))).toEqual(['year-P1']);

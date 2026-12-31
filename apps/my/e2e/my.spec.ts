@@ -28,6 +28,16 @@ test('no address leads to the list of volunteers', async ({ request }) => {
   }
 });
 
+test('a reviewer signs in with a password', async ({ page }) => {
+  await page.goto('/auth/review?next=%2Fsettings');
+  await sound(page);
+  await page.getByLabel('User name').fill('reviewer');
+  await page.getByLabel('Password').fill('a-long-password-for-tests');
+  await page.getByRole('button', { name: 'Sign in' }).click();
+  await expect(page.getByText('You sign in with the test password.')).toBeVisible();
+  await sound(page);
+});
+
 test('a page has the frame of the main site', async ({ page }) => {
   await page.goto('/');
   const footer = page.getByRole('contentinfo');

@@ -27,6 +27,8 @@ interface Bindings extends AccessBindings {
   GITHUB_SECRET?: string;
   GOOGLE_ID?: string;
   GOOGLE_SECRET?: string;
+  /** At least 20 characters, or it is not used. */
+  REVIEW_PASSWORD?: string;
   /** Stand-ins for tests. */
   GITHUB_SITE?: string;
   GITHUB_API?: string;
@@ -55,6 +57,8 @@ function setupOf(env: Bindings): Omit<Setup, 'oauth'> {
     statements: env.STATEMENTS ?? 'https://lefttosolve.com',
     open: env.OPEN === 'yes',
     allowed: env.ALLOWED.split(' '),
+    ...(env.REVIEW_PASSWORD &&
+      env.REVIEW_PASSWORD.length >= 20 && { reviewPassword: env.REVIEW_PASSWORD }),
     isOverLimit: async (key) => Boolean(env.LIMIT && !(await env.LIMIT.limit({ key })).success),
     auth: {
       origin: env.ORIGIN,

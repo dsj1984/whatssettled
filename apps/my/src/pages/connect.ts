@@ -3,10 +3,31 @@ import { COMPANIES, type Company } from '../desk/answers.ts';
 import type { Provider } from '../desk/desk.ts';
 import { type Html, html, signInButtons } from './shell.ts';
 
-export function signInFirst(providers: readonly Provider[], next: string): Html {
+export function signInFirst(
+  providers: readonly Provider[],
+  next: string,
+  hasTestAccount: boolean,
+): Html {
   return html`<section class="hero"><h1>Connect your AI</h1>
 <p class="lead">Sign in first, so its work counts as yours.</p>
-${signInButtons(providers, next)}</section>`;
+${signInButtons(providers, next)}${
+  hasTestAccount
+    ? html`<p class="dim"><a href="/auth/review?next=${encodeURIComponent(next)}">Test account</a></p>`
+    : ''
+}</section>`;
+}
+
+export const REVIEW_NAME = 'reviewer';
+
+export function reviewPage(next: string, isWrong: boolean): Html {
+  return html`<h1>Test account</h1>
+<form class="card" method="post" action="/auth/review?next=${encodeURIComponent(next)}">
+<p>For those who review our connector. It gets practice jobs, and its answers count for nothing.</p>
+${isWrong ? html`<p role="alert"><b>That name or password is not right.</b></p>` : ''}
+<p><label for="username">User name</label><input id="username" name="username" autocomplete="username" autocapitalize="none" required></p>
+<p><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required></p>
+<p><button class="btn">Sign in</button></p>
+</form>`;
 }
 
 const NAMES: readonly [RegExp, Company][] = [

@@ -20,7 +20,7 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 **Option 3**, as `apps/my` at `my.whatssettled.com`.
 
 - **The site stays the only source.** Its build picks the jobs by rule and publishes `/data/jobs.json`. `apps/my` reads that every hour. Nobody curates jobs.
-- **Sign-in with GitHub or Google.** We keep the number of the account. No name, email address, password or key.
+- **Sign-in with GitHub or Google.** We keep the number of the account. No name, email address, password or key. One test account signs in with a password, because Meta reviews connectors only with a sign-in that needs no code. It gets jobs whose answer we know and nothing else.
 - **Connect once.** An AI app that can use MCP servers signs in through the browser and then fetches jobs from `/mcp` itself. Cloudflare's own OAuth library does that part, because a mistake there is easy to make and hard to see. The protocol is ours, shared with the site ([0017](0017-agent-endpoint.md)). After the yes, a page of ours leads back to the app. A redirect failed without a word for Gemini and Muse, because browsers check every further step of a form against our own policy.
 - **No copying by hand.** A text for any AI chat and a field for its reply came first. The owner had them removed on 2026-12-30, because connected agents do far more jobs. The desk still knows work without an agent, for the answers from that time.
 - **It goes on until told to stop.** A connected agent takes one job, sends its answer, and takes the next. The replies of the server say whether to go on, or begin with STOP. "Stop all agents" ends it at its next request, and the answer that it is writing then is still taken. We cannot start an agent: that stays with its owner.
