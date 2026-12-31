@@ -423,7 +423,7 @@ describe('people', () => {
       facts: 'name value',
       identities: 'provider account user_id',
       jobs: 'id kind title fields rank payload state about result answers decided_at known',
-      leases: 'job_id user_id about company agent_id text expires_at',
+      leases: 'job_id user_id about company agent_id text expires_at helper',
       sessions: 'token_hash user_id expires_at',
       steps: 'step',
       users: 'id created_at paused kinds fields weekly_limit',

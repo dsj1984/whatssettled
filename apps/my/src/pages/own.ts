@@ -61,7 +61,7 @@ const tile = (count: number, name: string) => html`<li class="card"><b>${count}<
 const ONE =
   'Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
 const MANY =
-  'Keep doing jobs from What’s Settled until I stop you. Call next_jobs with count 5 and give each job to its own subagent, as many in parallel as you can. Each does its one job with care and searches the web where it needs it. Send each answer with send_answers as soon as it is ready. When all 5 are sent, take the next 5. Don’t ask me anything in between. End only when a reply begins with STOP.';
+  'Keep doing jobs from What’s Settled until I stop you. Run as many subagents in parallel as you can, up to 10, and give each a different number. Each does 10 jobs, one at a time: it calls next_jobs with its number as helper, does that one job with care, searches the web where it needs it, and sends its answer with send_answers right away. When a subagent is done, start a new one with the same number. Don’t ask me anything in between. End only when a reply begins with STOP.';
 
 interface App {
   id: string;

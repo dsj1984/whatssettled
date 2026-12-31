@@ -10,11 +10,17 @@ import { refreshSamples } from './samples.ts';
 
 export { DeskObject } from './desk-object.ts';
 
+interface Limit {
+  limit: (ask: { key: string }) => Promise<{ success: boolean }>;
+}
+
 interface Bindings extends AccessBindings {
   DESK: {
     getByName: (name: string) => { call: (name: keyof Desk, args: unknown[]) => Promise<unknown> };
   };
-  LIMIT?: { limit: (ask: { key: string }) => Promise<{ success: boolean }> };
+  LIMIT?: Limit;
+  /** For connected agents, of which one person may have many at work. */
+  AGENT_LIMIT?: Limit;
   /** Where this runs, such as `https://my.whatssettled.com`. */
   ORIGIN: string;
   /** `yes` lets everybody in. */
@@ -47,6 +53,9 @@ function deskOf({ DESK }: Bindings): RemoteDesk {
 
 const client = (id?: string, secret?: string) => (id && secret ? { id, secret } : undefined);
 
+const overLimit = (limit?: Limit) => async (key: string) =>
+  Boolean(limit && !(await limit.limit({ key })).success);
+
 function setupOf(env: Bindings): Omit<Setup, 'oauth'> {
   const github = client(env.GITHUB_ID, env.GITHUB_SECRET);
   const google = client(env.GOOGLE_ID, env.GOOGLE_SECRET);
@@ -59,7 +68,7 @@ function setupOf(env: Bindings): Omit<Setup, 'oauth'> {
     allowed: env.ALLOWED.split(' '),
     ...(env.REVIEW_PASSWORD &&
       env.REVIEW_PASSWORD.length >= 20 && { reviewPassword: env.REVIEW_PASSWORD }),
-    isOverLimit: async (key) => Boolean(env.LIMIT && !(await env.LIMIT.limit({ key })).success),
+    isOverLimit: overLimit(env.LIMIT),
     auth: {
       origin: env.ORIGIN,
       ...(github && { github }),
@@ -81,7 +90,11 @@ function providerOf({ ORIGIN }: Bindings): OAuthProvider<Bindings> {
     apiRoute: '/mcp',
     apiHandler: {
       fetch: (request: Request, env: Bindings, { props }: { props: Caller }) =>
-        answerAgent(request, { ...setupOf(env), origin: ORIGIN }, props),
+        answerAgent(
+          request,
+          { ...setupOf(env), origin: ORIGIN, isOverLimit: overLimit(env.AGENT_LIMIT) },
+          props,
+        ),
     },
     defaultHandler: {
       fetch: (request: Request, env: Bindings) => app.fetch(request, env),

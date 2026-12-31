@@ -76,6 +76,8 @@ const STEPS: readonly (readonly string[])[] = [
   // Without the person in it, SQLite read all answers of a person again for each open job, and
   // the desk stood still for up to 17 seconds whenever an agent asked for work.
   ['CREATE INDEX answers_job_user ON answers (job_id, user_id)', 'DROP INDEX answers_job'],
+  // Several agents at work on one connection, each with a job of its own.
+  ['ALTER TABLE leases ADD COLUMN helper TEXT'],
 ];
 
 export function migrate(store: Store): void {

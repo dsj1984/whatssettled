@@ -119,6 +119,7 @@ it('shows examples that fit the form', () => {
     company: 'openai' as const,
     find: null,
     text: null,
+    helper: null,
     refused: null,
     expires_at: 0,
   };
