@@ -1,3 +1,4 @@
+import { adviceIn } from '@whatssettled/core/medical';
 import { explanationBody } from '@whatssettled/core/records';
 import katex from 'katex';
 import type { PackEntry } from './pack.ts';
@@ -289,6 +290,22 @@ export function mendDraft(draft: Draft): Draft {
         sentenceProblems({ where: 'terms', text: `${term}: ${meaning}` }).length === 0,
     ),
   };
+}
+
+/** The added rule for health, genes and the brain: no doses, and nothing that anybody should do. */
+export function lintHealth(draft: Draft): string[] {
+  const exact = (draft.exact_statement ?? []).map(({ text }) => ({
+    where: 'exact_statement',
+    text,
+  }));
+  return [...passagesOf(draft), ...exact].flatMap(({ where, text }) => {
+    const advice = adviceIn(readable(text));
+    return advice
+      ? [
+          `${where} gives a dose or tells people what to do: "${advice}". Explain the question, and say what studies measured.`,
+        ]
+      : [];
+  });
 }
 
 /** The rules of SPEC 4.6 and 6.7 that code can check. Each problem is written for the writer. */

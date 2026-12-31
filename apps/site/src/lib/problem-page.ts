@@ -215,9 +215,7 @@ const EVIDENCE_WORDS: Record<string, string> = {
   web_page: 'Web page',
 };
 
-/** No text by AI shows in medicine until a person with medical training has read it. */
 function currentExplanation(index: SiteIndex, problemId: string): Explanation | null {
-  if (index.medical.has(problemId)) return null;
   const usable = (index.explanationsByProblem.get(problemId) ?? [])
     .filter((e) => e.language === 'en' && !['draft', 'withdrawn'].includes(e.state))
     .toSorted((a, b) => b.version - a.version);
@@ -290,6 +288,7 @@ function newsOf(index: SiteIndex, problemId: string): News | null {
   return index.newsByProblem.get(problemId) ?? null;
 }
 
+/** Lines for lists were not written under the rules for health, so medicine shows none of them. */
 function writtenQuestion(index: SiteIndex, problemId: string): Question | null {
   if (index.medical.has(problemId)) return null;
   return index.questionByProblem.get(problemId) ?? null;

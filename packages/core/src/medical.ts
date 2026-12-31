@@ -80,6 +80,31 @@ const AMOUNT =
 const ADVICE =
   /\bshould (?:(?:not|never|all|some|most|older|young|healthy|pregnant) )*(?:i|you|we|one|people|patients|adults|children|men|women|infants|mothers|parents)\b|\bshould (?:be )?(?:take|taken|prescribed|given)\b|\b(?:how (?:much|many|often)|what|which|when)\b[^.?!]*\bto (?:take|eat|drink|prescribe)\b/iu;
 
+const DOSE = /\b\d[\d.,]*\s?(?:mg|mcg|µg|μg|iu|milligrams?|micrograms?|international units?)\b/iu;
+const TO_THE_READER = new RegExp(
+  [
+    String.raw`\b(?:patients|people|adults|children|men|women|parents|doctors|you|everyone|anyone)\b(?: \S+){0,6} (?:should|must|need to|ought to)\b`,
+    String.raw`\b(?:ask|see|consult|call|tell|talk to|speak (?:to|with)) (?:your|a|their) (?:doctor|physician|nurse|pharmacist)\b`,
+    String.raw`\byour (?:doctor|symptoms?|medicines?|medications?|treatment|risk|health|diet)\b`,
+    String.raw`\bif you (?:are|have|feel|take|notice|think)\b`,
+    String.raw`\b(?:is|are) (?:\w+ )?safe (?:to|for)\b`,
+  ].join('|'),
+  'iu',
+);
+
+/**
+ * The words in an explanation that tell somebody what to do, or name a dose. A sentence that
+ * asks is left alone, because many questions here are about what people should do.
+ */
+export function adviceIn(text: string): string | null {
+  const dose = text.match(DOSE)?.[0];
+  if (dose) return dose;
+  const told = text
+    .split(/(?<=[.?!])\s+/)
+    .filter((sentence) => !/\?\s*$|\bwhether\b/i.test(sentence));
+  return told.map((sentence) => sentence.match(TO_THE_READER)?.[0]).find(Boolean) ?? null;
+}
+
 /**
  * Whether a text is about an amount, or about what somebody should take. Medicine has no page
  * for these. It refuses too much rather than too little, such as studies of radiation doses.

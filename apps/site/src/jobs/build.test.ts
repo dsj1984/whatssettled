@@ -32,9 +32,9 @@ describe('the jobs for volunteers', () => {
     }
   });
 
-  it('leave out everything about medicine', () => {
+  it('only explain where it is about medicine', () => {
     const all = { ...states, medical: new Set(states.problems.keys()) };
-    expect(jobsFile(all).jobs).toEqual([]);
+    expect(jobsFile(all).jobs.filter(({ kind }) => kind !== 'explain')).toEqual([]);
   });
 
   it('check the proofs whose statement nobody has compared with the question', () => {
@@ -126,6 +126,15 @@ describe('the explanations that are missing', () => {
     const written = { ...row, id: `${id}.en.v1`, problem_id: id, state };
     expect(jobsWith([...none, written])).toHaveLength(count);
   });
+});
+
+it('marks explanations about medicine, and gives no line of ours with them', () => {
+  const all = { ...states, medical: new Set(states.problems.keys()) };
+  const marks = (index: typeof states) =>
+    jobsFile(index).jobs.flatMap((job) => (job.kind === 'explain' ? [job.health] : []));
+  expect(marks(states)).not.toContain(true);
+  expect(marks(all)).not.toContain(false);
+  for (const job of jobsFile(all).jobs) expect(job.question).toBeNull();
 });
 
 describe('the jobs whose answer we know', () => {

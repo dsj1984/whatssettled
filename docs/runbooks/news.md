@@ -15,4 +15,4 @@ problem. Nothing writes them by itself. The page shows it after the next publish
   it. Use [Matches](matches.md#attach-a-claim-to-a-problem), so that its checks show too.
   Otherwise add it as news, and say that it is a claim. A page with news says "Listed as
   open", not "We know of no claimed proof".
-- Pages about medicine never show news, because they show no text of ours.
+- Pages about medicine never show news, because a new result there can be taken as advice.

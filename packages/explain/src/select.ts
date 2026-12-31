@@ -135,7 +135,7 @@ export function selectProblems(
   for (const problem of data.problems) {
     const written = newest.get(problem.id);
     if (problem.lifecycle !== 'active' || busy.has(problem.id)) continue;
-    // Nobody with medical training reads them yet, and without that none may show.
+    // Volunteers' agents write these, under rules that no prompt of ours has.
     if (medical.has(problem.id)) continue;
     // A withdrawn text stays withdrawn until someone decides otherwise.
     if (written && written.state !== 'out_of_date') continue;

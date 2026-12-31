@@ -27,6 +27,8 @@ export type VolunteerDraftsFile = z.infer<typeof volunteerDraftsFileSchema>;
 
 /** Stored with each text. Raise the number when the instructions in apps/my change. */
 export const VOLUNTEER_PROMPT_VERSION = 'volunteers-1';
+/** Written under the added rules for health, so that these can be found again. */
+export const VOLUNTEER_HEALTH_VERSION = 'volunteers-health-1';
 
 /** Such a text cost us nothing, and no paid job continues or replaces it. */
 export const isByVolunteer = ({ prompt_version }: Pick<Explanation, 'prompt_version'>): boolean =>

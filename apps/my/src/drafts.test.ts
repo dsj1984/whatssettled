@@ -38,6 +38,14 @@ describe('draftProblems', () => {
     expect(found.join()).toContain('exact_statement');
   });
 
+  it('sends back advice, but only on health', async () => {
+    const terms = [{ term: 'Divisor', meaning: 'Ask your doctor what it means.' }];
+    const draft = change({ terms });
+    expect(await problems(draft)).toEqual([]);
+    const found = await problems(draft, source, { ...EXPLAIN_JOB, health: true });
+    expect(found.join()).toContain('tells people what to do');
+  });
+
   it('wants sources whose words are there', async () => {
     const page = 'https://numbers.example/perfect';
     expect((await problems(SAMPLE_DRAFT, {})).join()).toContain('There is no page');

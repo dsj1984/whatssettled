@@ -77,10 +77,11 @@ function drawTypes(columns: HealthColumns): void {
     ]);
   }).join('');
   const all = Object.values(tallies);
-  const sum = (key: 'pages' | 'complete' | 'held') => all.reduce((n, tally) => n + tally[key], 0);
+  const sum = (key: 'pages' | 'complete' | 'medical') =>
+    all.reduce((n, tally) => n + tally[key], 0);
   const { question } = tallies;
   find('health-summary').textContent =
-    `${count(question.complete)} of ${count(question.pages)} question pages are complete (${percent(question.complete, question.pages)}), and ${count(sum('complete'))} of all ${count(sum('pages'))}. ${count(sum('held'))} wait for a medical reader before AI may write for them.`;
+    `${count(question.complete)} of ${count(question.pages)} question pages are complete (${percent(question.complete, question.pages)}), and ${count(sum('complete'))} of all ${count(sum('pages'))}. ${count(sum('medical'))} of the others are about health, genes or the brain.`;
 }
 
 function drawHistory(history: readonly HealthDay[]): void {
@@ -219,7 +220,7 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
   let asked = 0;
 
   const inState = (health: Read, state: string | undefined) => {
-    if (state === 'held') return health.isHeld && health.state !== 'complete';
+    if (state === 'medical') return health.isMedical && health.state !== 'complete';
     if (state === 'outdated') return health.isOutdated;
     return !state || health.state === state;
   };
@@ -264,15 +265,15 @@ function start(meta: HealthMeta, columns: HealthColumns, catalog: Catalog): void
         const missing: string[] = missingParts(health).map((part) => partName.get(part) ?? part);
         if (health.isOutdated) missing.push('Text out of date');
         const source = meta.sources[(columns.source[place] ?? 0) - 1]?.name ?? 'Our own words';
-        const held =
-          health.isHeld && health.state !== 'complete'
-            ? '<small class="dim">Waits for a medical reader</small>'
+        const medical =
+          health.isMedical && health.state !== 'complete'
+            ? '<small class="dim">About health</small>'
             : '';
         return line(
           `<a href="${escapeHtml(row.path)}">${escapeHtml(row.title)}</a> <span class="dim">${escapeHtml(row.id)}</span>`,
           [
             cell(
-              `<span class="health"><span class="light" data-light="${light}"></span>${name}</span>${held}`,
+              `<span class="health"><span class="light" data-light="${light}"></span>${name}</span>${medical}`,
               'Health',
             ),
             cell(escapeHtml(missing.join(', ')) || '–', 'Missing'),

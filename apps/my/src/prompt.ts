@@ -67,6 +67,23 @@ const HOW: Record<AnswerKind, string> = {
   "reason": one or two sentences.`,
 };
 
+/** Added to a job about health, genes or the brain. No person with medical training reads these. */
+const HEALTH = {
+  explain: `This one is about health, so these rules hold too, before all others:
+  - Explain the question and never a treatment. Say what the condition, the practice or the measurement is, what exactly is asked, and what a yes and a no would each tell. Readers may have the illness, so be calm and plain.
+  - No advice of any kind: nothing that a reader, a patient or a doctor should do, take, avoid, ask or be tested for. No doses. Not that something is safe, dangerous, the best choice or worth trying.
+  - Never say or suggest that a treatment, food, test or habit works or does not work. If a study is needed to understand the question, say who studied how many people of what kind, in which year, and what they measured. Leave out what they concluded.
+  - No chances of survival, and nothing that promises or takes away hope.
+  - "real_world" says whom or what the question concerns, such as how many people have the condition by a dated count. It is "direct" only if a source says that care or policy depends on this answer.
+  - Rest it on public health bodies, medical references and reviews of many studies. No company that sells something, no clinic's advertisement, no blog, no news story alone.
+  - If the question cannot be explained without breaking one of these, answer "cannot".`,
+  check: `This one is about health, and no doctor reads it after you. Check these first:
+  - "advice" is one more type of issue: anything that a reader could take as what to do, take, avoid or be tested for, a dose, a word on what is safe or best, or a hint that a treatment, food, test or habit works or does not work.
+  - A chance of survival, a promise, or words that could frighten somebody who has the illness are "advice" too.
+  - A wrong or loose medical fact is "unsupported_fact", even a small one. Compare each with a public health body or a medical reference that you open yourself.
+  If you are not sure about a medical fact, answer "unsure".`,
+};
+
 const EXAMPLE: Record<AnswerKind, Record<string, unknown>> = {
   claim: { verdict: 'full', reason: '…' },
   year: {
@@ -125,6 +142,7 @@ function describe({ job, asks, find, text, draft, refused }: Task): string {
       `"one_line": ${job.question ? 'given, it is the question above' : 'not given, the page has none yet'}`,
       `"exact_statement": ${job.exact ? 'needed, because the page has only a name or code' : 'not needed, leave it out'}`,
     );
+    if (job.health) lines.push('', draft ? HEALTH.check : HEALTH.explain);
   }
   if (draft && job.kind === 'explain') {
     lines.push('', `The explanation to check:\n${JSON.stringify(withLine(job, draft), null, 1)}`);

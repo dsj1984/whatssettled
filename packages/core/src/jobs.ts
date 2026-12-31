@@ -44,6 +44,8 @@ export const jobSchema = z.discriminatedUnion('kind', [
     parts: z.array(z.string().regex(ID_PATTERNS.statement)),
     /** Whether the page has no exact question yet, so that the text must state it too. */
     exact: z.boolean(),
+    /** Whether it is about health, genes or the brain, where stricter rules hold for the text. */
+    health: z.boolean().default(false),
   }),
 ]);
 export type Job = z.infer<typeof jobSchema>;

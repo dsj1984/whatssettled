@@ -34,9 +34,9 @@ it('counts the text that the entries of a collection share', () => {
   for (const { id } of entries) expect(healthOf(id).has).toContain('implications');
 });
 
-it('says when a page waits for a medical reader, and what it is made from', () => {
-  expect(healthOf('P949').isHeld).toBe(true);
-  expect(healthOf('P7').isHeld).toBe(false);
+it('says when a page is about health, and what it is made from', () => {
+  expect(healthOf('P949').isMedical).toBe(true);
+  expect(healthOf('P7').isMedical).toBe(false);
   const { updated, sources } = healthOf('P7');
   expect(updated).toBe(pageOf('P7').dates.lastChanged);
   expect(sources).toEqual(pageOf('P7').dates.sources);

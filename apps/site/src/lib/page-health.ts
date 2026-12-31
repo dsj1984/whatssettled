@@ -42,8 +42,8 @@ export interface PageHealth {
   /** The source of its wording, by its ID. Null for a page that only we have put into words. */
   source: string | null;
   has: readonly Part[];
-  /** Health, genes and the brain: no text by AI until somebody with that training reads it. */
-  isHeld: boolean;
+  /** Health, genes and the brain, where stricter rules hold for a text by AI. */
+  isMedical: boolean;
   /** One of our texts describes an earlier version of the statement. */
   isOutdated: boolean;
   /** When something on the page last changed. */
@@ -109,7 +109,7 @@ export function pageHealth(index: SiteIndex, problem: Problem, page: ProblemPage
     type: seriesOf(index, problem) > 0 ? 'entry' : finding ? 'finding' : 'question',
     source: sourceOf(index, page),
     has: partsOf(page),
-    isHeld: index.medical.has(problem.id),
+    isMedical: index.medical.has(problem.id),
     isOutdated: Boolean(explanation?.note ?? questionNote),
     updated: dates.lastChanged,
     sources: dates.sources,

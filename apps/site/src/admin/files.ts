@@ -23,7 +23,7 @@ export const HISTORY = '/admin/history.json';
 export const HISTORY_KEY = 'admin/page-health.json';
 
 /** What one page has, in 8 bits: one for each of PARTS, then these two. */
-const HELD = 1 << 6;
+const MEDICAL = 1 << 6;
 const OUTDATED = 1 << 7;
 
 export interface HealthColumns {
@@ -56,18 +56,18 @@ export const toDay = (at: string | undefined): number =>
   at ? Math.floor(Date.parse(at) / DAY_MS) : 0;
 export const fromDay = (day: number): string => new Date(day * DAY_MS).toISOString();
 
-export function flagsOf({ has, isHeld, isOutdated }: PageHealth): number {
+export function flagsOf({ has, isMedical, isOutdated }: PageHealth): number {
   const parts = PARTS.reduce(
     (bits, { part }, i) => (has.includes(part) ? bits | (1 << i) : bits),
     0,
   );
-  return parts | (isHeld ? HELD : 0) | (isOutdated ? OUTDATED : 0);
+  return parts | (isMedical ? MEDICAL : 0) | (isOutdated ? OUTDATED : 0);
 }
 
 export interface Read {
   type: PageType;
   has: Part[];
-  isHeld: boolean;
+  isMedical: boolean;
   isOutdated: boolean;
   state: HealthState;
 }
@@ -76,7 +76,7 @@ function readFlags(type: PageType, flags: number): Read {
   const has = PARTS.flatMap(({ part }, i) => (flags & (1 << i) ? [part] : []));
   const isOutdated = (flags & OUTDATED) !== 0;
   const health = { type, has, isOutdated };
-  return { ...health, isHeld: (flags & HELD) !== 0, state: stateOf(health) };
+  return { ...health, isMedical: (flags & MEDICAL) !== 0, state: stateOf(health) };
 }
 
 /** Few combinations exist, so 184,000 pages share a few dozen of these. */
@@ -156,20 +156,20 @@ export interface Tally {
   complete: number;
   partial: number;
   bare: number;
-  /** Not complete, and waiting for a reader with medical training. */
-  held: number;
+  /** Not complete, and about health, genes or the brain. */
+  medical: number;
   parts: Record<Part, number>;
 }
 
 export function emptyTally(): Tally {
   const parts = Object.fromEntries(PARTS.map(({ part }) => [part, 0])) as Record<Part, number>;
-  return { pages: 0, complete: 0, partial: 0, bare: 0, held: 0, parts };
+  return { pages: 0, complete: 0, partial: 0, bare: 0, medical: 0, parts };
 }
 
-export function addTo(tally: Tally, { has, isHeld, state }: Read): void {
+export function addTo(tally: Tally, { has, isMedical, state }: Read): void {
   tally.pages += 1;
   tally[state] += 1;
-  if (isHeld && state !== 'complete') tally.held += 1;
+  if (isMedical && state !== 'complete') tally.medical += 1;
   for (const part of has) tally.parts[part] += 1;
 }
 
