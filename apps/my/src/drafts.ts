@@ -81,12 +81,29 @@ export async function draftProblems(
 
 const flat = (text: string) => text.replace(/\s+/g, ' ').trim();
 
-/** Somebody who finds fault has to point at words that are there. */
+const pageOf = (url: string) =>
+  url
+    .replace(/^https?:\/\/(www\.)?/i, '')
+    .replace(/#.*$/, '')
+    .replace(/\/$/, '')
+    .toLowerCase();
+
+/**
+ * Somebody who finds fault has to point at words that are there. Somebody who finds none has to
+ * say what became of each source.
+ */
 export function reviewProblem(
   job: ExplainJob,
   draft: Draft,
-  { holds, issues }: DraftReview,
+  { holds, issues, looked_at, not_opened }: DraftReview,
 ): string | null {
+  if (holds === 'yes') {
+    const named = new Set([...looked_at, ...not_opened].map(pageOf));
+    const missing = draft.sources.filter(({ url }) => !named.has(pageOf(url)));
+    return missing.length === 0
+      ? null
+      : `These sources of the text are neither in "looked_at" nor in "not_opened": ${missing.map(({ url }) => url).join(', ')}. A yes is about every sentence, also those that rest on these`;
+  }
   if (holds !== 'no') return null;
   const { body } = draft;
   const all = flat(
