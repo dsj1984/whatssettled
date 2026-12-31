@@ -22,7 +22,7 @@ export function connectPage(details: ConsentDescription, handle: string): Html {
   const { clientName, clientDomain, redirectHost, redirectIsLoopback } = details;
   const guess = NAMES.find(([name]) => name.test(`${clientName} ${clientDomain ?? ''}`))?.[1];
   return html`<h1>Connect ${clientName}?</h1>
-<form class="card" method="post" action="/authorize">
+<form class="card" method="post" action="/authorize" data-once>
 <p>It may fetch jobs and send answers in your name, within your limits. It sees nothing else here. You can remove it at any time.</p>
 <p>${
     redirectIsLoopback
@@ -34,6 +34,18 @@ export function connectPage(details: ConsentDescription, handle: string): Html {
       html`<label class="chip"><input type="radio" name="company" value="${id}" required${id === guess ? html` checked` : ''}>${name}</label>`,
   )}</div></fieldset>
 <input type="hidden" name="handle" value="${handle}">
-<p class="row"><button class="btn" name="decision" value="approve">Connect</button><button class="btn quiet" name="decision" value="deny" formnovalidate>Cancel</button></p>
+<p class="row"><button class="btn" name="decision" value="approve" data-busy="Connecting…">Connect</button><button class="btn quiet" name="decision" value="deny" formnovalidate>Cancel</button></p>
 </form>`;
+}
+
+/**
+ * Leads back to the app from a page of ours. A redirect in answer to the form would do it too, but
+ * a browser then checks every further step against our policy for forms, and stops without a word
+ * when the app hands the answer on to an address that we did not foresee.
+ */
+export function backToApp(connected: string | null, address: string): Html {
+  return html`<meta http-equiv="refresh" content="0;url=${address}">
+<section class="hero" role="status"><h1>${connected === null ? 'Not connected' : 'Connected'}</h1>
+<p class="lead">${connected === null ? 'You said no, so nothing was connected.' : `${connected} can now do jobs for you.`} Taking you back to the app.</p>
+<p><a class="btn" href="${address}">Go back to the app</a></p></section>`;
 }

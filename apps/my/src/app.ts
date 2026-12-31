@@ -29,7 +29,7 @@ import {
   WEEKLY_LIMITS,
 } from './desk/desk.ts';
 import { published } from './drafts.ts';
-import { connectPage, signInFirst } from './pages/connect.ts';
+import { backToApp, connectPage, signInFirst } from './pages/connect.ts';
 import { MUSE_ABOUT, musePage } from './pages/muse.ts';
 import { contributionsPage, settingsPage, workPage } from './pages/own.ts';
 import { closed, front, jobList, jobPage, message } from './pages/public.ts';
@@ -61,7 +61,7 @@ export interface Setup extends Tools {
 
 type AppEnv = {
   Bindings: object;
-  Variables: { setup: Setup; user: User | null; formTarget?: string };
+  Variables: { setup: Setup; user: User | null };
 };
 
 /** What Settings says after a change, by the word in its address. */
@@ -98,12 +98,6 @@ const reasonOf = (error: unknown): string => {
   return (detail ?? what).slice(0, 300);
 };
 
-/** Google hands the answer on from this host to its own pages, and a browser checks each step. */
-const formTargets = (redirectUri: string): string => {
-  const { origin, hostname } = new URL(redirectUri);
-  return hostname.endsWith('.googleusercontent.com') ? `${origin} https://*.google.com` : origin;
-};
-
 const pageOf = (text: string | undefined) => {
   const page = Number(text ?? 1);
   return Number.isInteger(page) && page > 0 && page < 10_000 ? page : 1;
@@ -124,16 +118,6 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   const providers = ({ auth }: Setup) =>
     (['github', 'google'] as const).filter((provider) => auth[provider]);
 
-  app.use(async (c, next) => {
-    await next();
-    // Outside the next one, which writes its headers last.
-    const target = c.get('formTarget');
-    const policy = c.res.headers.get('Content-Security-Policy');
-    if (target && policy) {
-      const wider = policy.replace("form-action 'self'", `form-action 'self' ${target}`);
-      c.res.headers.set('Content-Security-Policy', wider);
-    }
-  });
   app.use(
     secureHeaders({
       contentSecurityPolicy: {
@@ -398,7 +382,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const refusal = refusalOf(error);
     if (!refusal) throw error;
     if (refusal.redirectTo) return c.redirect(refusal.redirectTo);
-    const text = `Start again in the app. If this page comes back, send us this reason: ${reasonOf(error)}`;
+    const text = `Go back to your AI app and start again there. This page was used already or is too old, or the app asked for something we do not know. If it happens again, send us this reason: ${reasonOf(error)}`;
     return show(c, 'Not connected', message('Not connected', text), 400);
   };
   const copyHeaders = (c: C, headers: Headers) => {
@@ -418,8 +402,6 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       const details = await oauth.describeConsent(request);
       const { handle, headers } = await oauth.beginConsent(request);
       copyHeaders(c, headers);
-      // The answer to the form leads back to the app, which a browser refuses without this.
-      c.set('formTarget', formTargets(details.redirectUri));
       return show(c, 'Connect', connectPage(details, handle));
     } catch (error) {
       return refused(c, error);
@@ -434,7 +416,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
       if (form.get('decision') !== 'approve') {
         const denied = await oauth.denyConsent(c.req.raw, handle);
         copyHeaders(c, denied.headers);
-        return c.redirect(denied.redirectTo);
+        return show(c, 'Not connected', backToApp(null, denied.redirectTo));
       }
       const company = companySchema.safeParse(form.get('company'));
       const approved = await oauth.approveConsent(c.req.raw, handle);
@@ -453,7 +435,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
         scope: approved.request.scope,
         props: { user, agent },
       });
-      return c.redirect(redirectTo);
+      return show(c, 'Connected', backToApp(clientName, redirectTo));
     } catch (error) {
       return refused(c, error);
     }
