@@ -13,7 +13,7 @@ export const HELD: readonly DraftKind[] = ['health finding'];
 const statementOf = (version: string) => version.replace(/\.v\d+$/, '');
 
 export function kindsOf(
-  data: Pick<Dataset, 'fields' | 'problem_fields' | 'claim_statements'>,
+  data: Pick<Dataset, 'fields' | 'problem_fields' | 'problems' | 'claim_statements'>,
 ): (draft: Pick<VolunteerDraft, 'problem' | 'based_on'>) => DraftKind {
   const medical = medicalProblems(data);
   const reported = new Set(
