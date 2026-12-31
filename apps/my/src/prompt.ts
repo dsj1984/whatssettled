@@ -59,6 +59,7 @@ const HOW: Record<AnswerKind, string> = {
   1. Open the page where the question comes from and decide for yourself exactly what is asked.
   2. Open every source that it cites. Take the text one sentence at a time, "why_it_matters" and "real_world" as carefully as the rest, and find the words on a cited page that state it. That the question, the example and one name are right is not enough: most faults are in the last sentences, on why people study a question or where it is used, which sound right and which no page states. What follows from the question itself needs no page.
   Work out every example, number and comparison yourself, and try the smallest cases. One case that breaks an "every" or "always" makes it wrong.
+  Ask of each fault whether a reader would come away believing something false. If not, it is no problem, such as a rule about squares that fails only for 0, or a word that could be more exact.
   3. Report each real problem, not matters of taste:
   - "wrong_statement": it explains a different, wider or narrower question, or explains it wrongly. In "exact_statement", also any missing condition or undefined symbol.
   - "unsupported_fact": the sources do not say it, or say otherwise. What any school encyclopedia has needs no source.
