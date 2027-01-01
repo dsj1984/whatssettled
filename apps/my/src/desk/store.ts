@@ -80,6 +80,11 @@ const STEPS: readonly (readonly string[])[] = [
   ['ALTER TABLE leases ADD COLUMN helper TEXT'],
   // The site's build says which jobs help most. Until its next list all are alike.
   ['ALTER TABLE jobs ADD COLUMN priority INTEGER NOT NULL DEFAULT 3'],
+  // Whoever allowed every kind of job allows the new one too.
+  [
+    `UPDATE users SET kinds = json_insert(kinds, '$[#]', 'source')
+     WHERE json_array_length(kinds) = 4`,
+  ],
 ];
 
 export function migrate(store: Store): void {

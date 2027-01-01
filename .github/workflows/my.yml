@@ -10,6 +10,7 @@ on:
       - "packages/access/**"
       - "packages/mcp/**"
       - "packages/core/src/frame.ts"
+      - "packages/core/src/at-work.ts"
       - "packages/core/src/jobs.ts"
       - "packages/core/src/quotes.ts"
       - "packages/core/src/records.ts"

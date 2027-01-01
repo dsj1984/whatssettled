@@ -15,6 +15,7 @@ export * from './interpretive-headline.ts';
 export * from './jobs.ts';
 export * from './json.ts';
 export * from './ledger.ts';
+export * from './list-leads.ts';
 export * from './listed-headline.ts';
 export * from './medical.ts';
 export * from './minor.ts';

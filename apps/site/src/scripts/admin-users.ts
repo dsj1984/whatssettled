@@ -97,7 +97,9 @@ export async function startUsers(): Promise<Volunteer[]> {
     find('user-rows').innerHTML = work
       .map((each) =>
         line(
-          `<a href="/p/${escapeHtml(each.problem)}">${escapeHtml(each.title)}</a> <span class="dim">${escapeHtml(each.problem)}</span>`,
+          each.problem
+            ? `<a href="/p/${escapeHtml(each.problem)}">${escapeHtml(each.title)}</a> <span class="dim">${escapeHtml(each.problem)}</span>`
+            : escapeHtml(each.title),
           [
             cell(doneOf(each), 'Job'),
             cell(escapeHtml(each.model ?? AIS[each.company] ?? each.company), 'AI'),

@@ -23,6 +23,8 @@ import { PaperReader } from './discover/reader.ts';
 import { createPaperReader } from './discover/reading.ts';
 import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
+import { findLeads } from './leads/index.ts';
+import { leadState } from './leads/state.ts';
 import { preview } from './preview.ts';
 import { replay } from './replay.ts';
 import {
@@ -51,6 +53,7 @@ const USAGE = `Usage:
   pnpm claims [--data dir]
   pnpm discover [--data dir] [--send]
   pnpm scout [--data dir]
+  pnpm leads [--data dir] [--batches n]
   pnpm derive [--data dir]
   pnpm preview --out dir [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
@@ -61,6 +64,8 @@ claims attaches claims and the checks of them to those problems.
 discover looks for new papers about those problems and collects what the reader said.
 With --send it only sends what waits for the reader, which costs money.
 scout looks once a month for repositories that could become a source, which costs money.
+leads follows once a month the references of the papers that our sources rest on, and keeps
+papers that may hold a list of questions. Volunteers' agents judge them. It costs nothing.
 derive computes disagreements, headlines and changes from what is saved.
 preview writes a copy where sources in shadow and closed fields have their pages, to look
 at them before they are published. Then: pnpm build:db <dir> <file>, and build the site with
@@ -313,6 +318,32 @@ async function runScout(args: string[]): Promise<void> {
   await alert([report]);
 }
 
+async function runLeads(args: string[]): Promise<void> {
+  const { values } = parseArgs({
+    args,
+    options: {
+      data: { type: 'string', default: 'data' },
+      batches: { type: 'string' },
+    },
+  });
+  const store = new RecordStore(values.data);
+  const state = await leadState.read(store.root);
+  const report = await attempt('list-leads', 'found', async () => {
+    const found = await findLeads({
+      data: { positions: await store.read('positions') },
+      http: createHttpClient({ minIntervalMs: 120, budgetMs: 15 * 60_000 }),
+      state,
+      ...(values.batches && { batches: Number(values.batches) }),
+      now: new Date(),
+    });
+    if (found) await leadState.write(store.root, found);
+    if (found?.after) console.log(`Goes on after ${found.after}`);
+    return found?.leads.length ?? 0;
+  });
+  console.log(formatReport([report]));
+  await alert([report]);
+}
+
 async function runDerive(args: string[]): Promise<void> {
   console.log(formatDerive(await derive(readDataArgs(args).store)));
 }
@@ -354,6 +385,7 @@ try {
   else if (command === 'claims') await runClaims(rest);
   else if (command === 'discover') await runDiscover(rest);
   else if (command === 'scout') await runScout(rest);
+  else if (command === 'leads') await runLeads(rest);
   else if (command === 'derive') await runDerive(rest);
   else if (command === 'preview') await runPreview(rest);
   else if (command === 'queue') await runQueue(rest);

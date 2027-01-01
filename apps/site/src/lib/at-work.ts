@@ -5,10 +5,17 @@ const DOES: Record<AgentJob['kind'], string> = {
   year: 'Finding the year of',
   news: 'Looking for news on',
   explain: 'Explaining',
+  source: 'Looking for a list of questions:',
 };
 
 const doing = ({ kind, is_review }: AgentJob) =>
-  !is_review ? DOES[kind] : kind === 'explain' ? 'Checking an explanation of' : 'Double-checking';
+  !is_review
+    ? DOES[kind]
+    : kind === 'explain'
+      ? 'Checking an explanation of'
+      : kind === 'source'
+        ? 'Checking a list of questions:'
+        : 'Double-checking';
 
 export interface Line {
   verb: string;

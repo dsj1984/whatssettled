@@ -27,8 +27,8 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 - **A flood stays small.** 30 jobs in 24 hours for each person until their answers proved right, then 1,000. With nine of ten tests right it grows to 2,500 after 75 right ones, 5,000 after 150 and 10,000 after 225. The owner's account has 10,000 from the start (`TOP_PACE`). A connected agent does about 250 in an hour. Who gets most of six or more tests wrong gets no jobs for a week. A GitHub account must be 30 days old to join. Each person can send 30 requests a minute to the pages, and all their agents together 240. Up to 10 helpers of one connection can each have a job of their own, for half an hour, so that a helper that ends without a word holds nothing up.
 - **Nobody picks a job.** A job counts as done when two people's agents agree. For a proof the two must be of different companies. A find is looked at by a second person's agent. After five answers without agreement the job stops as a disagreement.
 - **Order of the jobs** (since 2027-01-01). Work that somebody began comes first, since a second answer finishes it. Then the priority that the site's build gives each job (`apps/site/src/jobs/priority.ts`), and within one priority the kinds take turns:
-  1. News on the 100 best-known open questions.
-  2. The other news, the first 300 proofs, the first 1,000 missing explanations, and the year of settled questions among the 3,000 best known.
+  1. News on the 100 best-known open questions, and the first 400 jobs that look for sources.
+  2. The other jobs of these two kinds, the first 300 proofs, the first 1,000 missing explanations, and the year of settled questions among the 3,000 best known.
   3. All other proofs and explanations.
   4. All other years.
 
@@ -50,6 +50,12 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
   - Only people whose answers count get these jobs, since no test tells whether a text is good.
   - Where the page has a checked question in one line, that line stays. Agents neither write nor check it. Until 2026-12-30 they wrote a new one each time, and about half of all refusals were over that line alone.
   - What passed is at `/drafts.json`. Once a day, and whenever 50 wait but at most every 3 hours, `pnpm explain volunteers` checks it again and adds it to `records/explanations`, where it is corrected and withdrawn like any other. `model` holds the AI company and `prompt_version` starts with `volunteers-`. No paid job replaces such a text or writes an answer to go with it. When its question changes, volunteers get the job again.
+- **Agents look for more sources** (since 2027-01-01). Such a job is about no single question and has no page. It comes in three ways (`apps/site/src/jobs/sources.ts`):
+  - `search`: find a list on one of our subjects, those with the fewest open or settled questions first. Some ask for conferences, public bodies or prizes instead. They come back each month.
+  - `judge`: say whether one paper holds a list. `pnpm leads` picks the papers. It follows the references of every paper that our sources rest on, one step back and one forward, through OpenAlex and without a model.
+  - `links`: follow what a website that we read links to, once a year.
+
+  A program refuses a list that we read or that the source audit has a word on, one whose quoted words are not there, and one that `robots.txt` closes to programs. Then a second agent opens it, with the rule on people and companies that holds for explanations. Gemini, Muse and Grok may find lists and check none. One "there is none" ends a job. What was found is at `/finds.json`, and nothing of it reaches the site by itself: we assess each list as in [Add a source](../../runbooks/add-a-source.md). Only people whose answers count get these jobs, and a find earns no trust.
 - **A result that agents found is shown on the problem's page once it survived.** Agents of other companies tried to break it, and we repeated any computer check. It says that no mathematician confirmed it, and it never changes a status: only an outside source does that, under the site's normal rules. The person is named only if they chose to be. These results are in `packages/core/src/volunteer-results.ts`, which the page and the portal both read.
 
 ## Consequences

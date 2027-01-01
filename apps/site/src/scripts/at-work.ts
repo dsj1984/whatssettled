@@ -19,8 +19,9 @@ function showLine() {
   const doing = box?.querySelector('.doing');
   if (!doing) return;
   if (!line) return doing.replaceChildren();
-  const link = document.createElement('a');
-  link.href = `/p/${line.job.problem}`;
+  const { problem } = line.job;
+  const link = document.createElement(problem ? 'a' : 'span');
+  if (problem) link.setAttribute('href', `/p/${problem}`);
   link.textContent = line.job.question;
   link.title = line.job.question;
   const words = document.createElement('span');
@@ -76,7 +77,7 @@ function show(work: AtWork) {
   lines = linesOf(work);
   // Stay on the question that somebody may be reading.
   const same = lines.findIndex(
-    ({ job }) => job.problem === before?.problem && job.kind === before.kind,
+    ({ job }) => job.question === before?.question && job.kind === before.kind,
   );
   shown = Math.max(0, same);
   const count = box.querySelector('b');

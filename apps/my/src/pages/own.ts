@@ -249,7 +249,7 @@ ${
       ? html`<p>Nothing yet. <a href="/work">Put your AI to work</a></p>`
       : html`<table><thead class="vh"><tr><th>Job</th><th>AI</th><th>When</th><th>Result</th></tr></thead><tbody>${work.map(
           (one) =>
-            html`<tr><td><a href="${SITE}/p/${one.problem}">${one.title}</a><small class="dim"><a href="/jobs/${one.job_id}">${doneOf(one)}</a></small></td><td class="dim">${one.model ?? COMPANIES[one.company]}</td><td class="dim">${day(one.sent_at, now)}</td><td>${OUTCOME[one.outcome]}${
+            html`<tr><td>${one.problem ? html`<a href="${SITE}/p/${one.problem}">${one.title}</a>` : one.title}<small class="dim"><a href="/jobs/${one.job_id}">${doneOf(one)}</a></small></td><td class="dim">${one.model ?? COMPANIES[one.company]}</td><td class="dim">${day(one.sent_at, now)}</td><td>${OUTCOME[one.outcome]}${
               WHY[one.outcome] ? html`<small class="dim">${WHY[one.outcome]}</small>` : ''
             }</td></tr>`,
         )}</tbody></table>`

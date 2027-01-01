@@ -122,6 +122,8 @@ it('shows examples that fit the form', () => {
     text: null,
     helper: null,
     refused: null,
+    list: null,
+    refused_lists: [],
     expires_at: 0,
   };
   for (const [asks, draft] of [
