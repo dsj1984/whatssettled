@@ -902,6 +902,10 @@ body[data-area="all"] {
     min-width: 0;
     overflow-wrap: anywhere;
   }
+  /* A mark stands beside the first line, however long the text is. */
+  :is(.groups, .kin) li > .tip {
+    align-self: flex-start;
+  }
   .kin .mk {
     width: 1.5rem;
     height: 1.5rem;
@@ -3654,12 +3658,146 @@ body[data-area="all"] {
     .top form.find:focus-within {
       top: 0.625rem;
     }
+    /* The header is the logo and up to three icons, each large enough for a finger. */
+    .top .wrap {
+      column-gap: 0;
+    }
+    .person,
+    .menu > summary {
+      display: grid;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      color: var(--ink);
+    }
+    @media (max-width: 360px) {
+      .person,
+      .menu > summary,
+      .top form.find:not(:focus-within) {
+        width: 2.5rem;
+      }
+      .top form.find:not(:focus-within) {
+        padding-left: 0.5rem;
+      }
+    }
+    .top nav {
+      order: 1;
+      margin-right: -0.625rem;
+    }
+    .menu > summary.on {
+      box-shadow: none;
+    }
+    .menu > summary::after {
+      content: none;
+    }
+    .person svg,
+    .burger {
+      display: block;
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .menu:not([open]) .cross,
+    .menu[open] .bars-3 {
+      display: none;
+    }
+    .top form.find:not(:focus-within) {
+      padding-left: 0.625rem;
+      border-color: transparent;
+      background: none;
+    }
+    .top form.find:not(:focus-within) > svg {
+      width: 1.375rem;
+      height: 1.375rem;
+      color: var(--ink);
+    }
+    /* The menu takes the whole screen below the header, and the page behind it stays put. */
+    html:has(#menu[open]) {
+      overflow: hidden;
+    }
     .mega {
-      grid-template-columns: minmax(0, 1fr);
-      padding: 1.25rem;
+      --round: 0;
+      inset: 100% 0 auto;
+      display: block;
+      height: calc(100dvh - 4rem);
+      max-height: none;
+      padding: 0.5rem 1rem 2rem;
+      border-top: 1px solid var(--line);
+      background: var(--paper);
+      box-shadow: none;
+      backdrop-filter: none;
+      overscroll-behavior: contain;
+    }
+    .mega li {
+      margin: 0;
     }
     .mega li a {
-      padding-block: 0.5rem;
+      align-items: center;
+      min-height: 2.625rem;
+      padding-block: 0.25rem;
+    }
+    .mega > .mega-top {
+      padding: 0;
+      border: 0;
+    }
+    .mega .mega-top a {
+      min-height: 3.25rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.125rem;
+    }
+    .mega [aria-current] {
+      color: var(--link);
+    }
+    .mega-label {
+      margin: 1.5rem 0 0.25rem;
+      color: var(--ink-2);
+      font-size: 0.875rem;
+    }
+    .fold-area {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      width: 100%;
+      min-height: 3rem;
+      padding: 0;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      background: none;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 500;
+      text-align: left;
+    }
+    .fold-area::after {
+      content: "";
+      width: 0.5rem;
+      height: 0.5rem;
+      margin: -0.25rem 0.25rem 0 auto;
+      border: solid var(--ink-2);
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+    .fold-area[aria-expanded="true"]::after {
+      margin-top: 0.25rem;
+      transform: rotate(-135deg);
+    }
+    .fold-area + ul {
+      padding: 0.25rem 0 0.5rem 1.375rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .fold-area[aria-expanded="false"] + ul {
+      display: none;
+    }
+    .mega .mega-end {
+      padding: 0;
+      border: 0;
+    }
+    .mega-end a {
+      min-height: 3rem;
     }
     .band {
       padding-block: 1rem 1rem;
@@ -3670,6 +3808,35 @@ body[data-area="all"] {
     .crumb {
       margin-bottom: 0.5rem;
       font-size: 0.875rem;
+    }
+    /* Large enough for a finger. */
+    .crumb a {
+      padding-block: 0.1875rem;
+      margin-block: -0.1875rem;
+    }
+    /* Titles are as wide as the page here, so the drawing behind them is only a hint. */
+    .band > .pattern {
+      opacity: 0.16;
+    }
+    /* One row that scrolls, so that the list below stays near. */
+    .picks:not(.filter *) {
+      flex-wrap: nowrap;
+      margin-inline: -1rem;
+      padding-inline: 1rem;
+      overflow-x: auto;
+      scroll-padding-inline: 1rem;
+      scrollbar-width: none;
+      white-space: nowrap;
+    }
+    .picks:not(.filter *) li {
+      flex: none;
+    }
+    .picks:not(.filter *) [aria-current] {
+      /* biome-ignore lint/correctness/noUnknownProperty: new, and the row only starts at its first item without it. */
+      scroll-initial-target: nearest;
+    }
+    .bars .minor {
+      display: none;
     }
     form.big {
       height: 3.25rem;
@@ -3840,10 +4007,10 @@ body[data-area="all"] {
       flex-wrap: wrap;
     }
     #suggestions .grow {
-      flex-basis: calc(100% - 2rem);
+      flex-basis: calc(100% - 2.5rem);
     }
     #suggestions .state {
-      margin-left: 1.5rem;
+      margin-left: 2.125rem;
     }
     .time li {
       grid-template-columns: minmax(0, 1fr);

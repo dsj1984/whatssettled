@@ -27,9 +27,12 @@ for (const path of Object.values(PAGES)) {
       if (message.text().includes('Content Security Policy')) errors.push(message.text());
     });
     await page.goto(path);
-    // Closed sections hide their contents from the checks.
+    // Closed sections hide their contents from the checks. An open menu would hide the page on
+    // a phone, and has a check of its own.
     await page.evaluate(() => {
-      for (const section of document.querySelectorAll('details')) section.open = true;
+      for (const section of document.querySelectorAll('details')) {
+        section.open = section.id !== 'menu';
+      }
     });
     if (path.startsWith('/search'))
       await expect(page.locator('#explore-rows li')).not.toHaveCount(0);
@@ -61,3 +64,18 @@ for (const path of Object.values(PAGES)) {
     expect(await overflow(page), 'with more space between letters and lines').toBe(0);
   });
 }
+
+test('the open menu has no accessibility problems', async ({ page }) => {
+  await page.goto('/about');
+  await page.locator('#menu summary').click();
+  const areas = page.locator('.fold-area');
+  if (await areas.first().isVisible()) for (const area of await areas.all()) await area.click();
+  for (const colorScheme of ['light', 'dark'] as const) {
+    await page.emulateMedia({ colorScheme });
+    const { violations } = await new AxeBuilder({ page })
+      .options({ rules: RULES })
+      .include('header')
+      .analyze();
+    expect(violations.map(({ id, nodes }) => [id, nodes.map((node) => node.html)])).toEqual([]);
+  }
+});
