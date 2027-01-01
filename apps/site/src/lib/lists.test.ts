@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { STATUS_WORDS } from '../explore/files.ts';
 import { MAX_LIST_PAGES } from '../explore/state.ts';
-import { areaOf } from './areas.ts';
 import { ALL_HEADLINES } from './headline-rules.ts';
 import {
   activeProblems,
@@ -12,10 +11,8 @@ import {
   prizesOf,
   recentChanges,
   statusGroups,
-  topChanges,
   withGroups,
 } from './lists.ts';
-import { isOpen } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS } from './status-groups.ts';
 import { FAMILY_NOTES, kindOf, STATUS_KINDS } from './status-kinds.ts';
 import { states } from './testing.ts';
@@ -121,48 +118,6 @@ describe('recent changes', () => {
     expect(recentChanges({ ...states, asOf: '2027-01-20T00:00:00Z' }, 5).quietSince).toBe(
       'Dec 23, 2026',
     );
-  });
-});
-
-describe('the changes on the home page', () => {
-  it('are few, newest first, and never name a problem twice', () => {
-    const items = topChanges(states, 3);
-    expect(items).toHaveLength(3);
-    expect(new Set(items.map(({ title }) => title)).size).toBe(3);
-    const dates = items.map(({ iso }) => iso);
-    expect(dates).toEqual(dates.toSorted().reverse());
-  });
-
-  it('prefer an answer that moved to a newer claim nobody has checked', () => {
-    const all = topChanges(states, 99);
-    const [first] = topChanges(states, 1);
-    const rule = (id: string) => {
-      const change = states.data.changes.find((each) => each.id === id);
-      return states.data.statement_status.find((s) => s.statement_id === change?.statement_id)
-        ?.headline_rule;
-    };
-    const moved = all.filter(({ id }) => !isOpen(rule(id) ?? ''));
-    expect(moved.length).toBeGreaterThan(0);
-    expect(first).toEqual(moved[0]);
-  });
-
-  it('show each area with recent news before any area has two', () => {
-    const areaOfItem = ({ sciences }: { sciences: string[] }) => areaOf(sciences[0])?.slug;
-    const finding = activeProblems(states).find((p) => p.id === 'P941');
-    const [statement] = states.statementsByProblem.get(finding?.id ?? '') ?? [];
-    const [change] = states.data.changes;
-    if (!statement || !change) throw new Error('The fixtures are empty');
-    // Older than all others, and of a kind that is always news.
-    const at = new Date(Date.parse(states.asOf) - 20 * 86_400_000).toISOString();
-    const other = { ...change, id: 'h_x', statement_id: statement.id, at, kind: 'correction' };
-    const changes = [...states.data.changes, other as typeof change];
-    const items = topChanges({ ...states, data: { ...states.data, changes } }, 3);
-    expect(items.map(areaOfItem)).toContain('society');
-    expect(items.map(areaOfItem)).toContain('math');
-  });
-
-  it('are none when nothing has happened', () => {
-    expect(topChanges({ ...states, data: { ...states.data, changes: [] } }, 3)).toEqual([]);
   });
 });
 

@@ -23,7 +23,7 @@ import { explanationOf, questionOf } from './problem-page.ts';
 import { disagreementNote, rowState } from './row-state.ts';
 import { SEARCH_NAMES } from './search-names.ts';
 import { seriesOf } from './series.ts';
-import { actorName, headlineOf, isOpen, leadStatements } from './status.ts';
+import { actorName, headlineOf, leadStatements } from './status.ts';
 import { STATUS_FAMILIES, STATUS_GROUPS, WITH_GROUPS, type WithSlug } from './status-groups.ts';
 import { FAMILY_NOTES, kindOf, statusOfRule } from './status-kinds.ts';
 import { formatDate, inlineToText, withPart } from './text.ts';
@@ -31,7 +31,6 @@ import { formatDate, inlineToText, withPart } from './text.ts';
 /** Other names that a row shows. Search knows them all. */
 const MOST_NAMES = 2;
 const QUIET_AFTER_DAYS = 14;
-const TOP_WITHIN_DAYS = 30;
 
 /** The groups that the main parts of a problem fall in, in the order of STATUS_GROUPS. */
 function statusesOf(index: SiteIndex, problem: Problem): number[] {
@@ -393,44 +392,6 @@ export const latestChanges = (index: SiteIndex): ChangeItem[] => {
   const from = Date.parse(index.asOf) - WEEK;
   return newsOf(index).filter(({ iso }) => Date.parse(iso) >= from);
 };
-
-/** The first of each area, in the same order, then the rest. */
-function areasInTurn<T extends { recent: boolean; area: string | undefined }>(items: T[]): T[] {
-  const seen = new Set<string>();
-  const firsts = items.filter(({ recent, area }) => {
-    if (!recent || !area || seen.has(area)) return false;
-    seen.add(area);
-    return true;
-  });
-  return [...firsts, ...items.filter((item) => !firsts.includes(item))];
-}
-
-/**
- * The few changes for the home page, newest first and one per problem. Each area with recent
- * news has one before any area has two. Within that, those that took a problem out of "Open" go
- * before newer ones that only add a claim nobody has checked.
- */
-export function topChanges(index: SiteIndex, most: number): ChangeItem[] {
-  const recentFrom = new Date(index.asOf).getTime() - TOP_WITHIN_DAYS * 86_400_000;
-  const seen = new Set<string>();
-  const latest = index.data.changes
-    .toSorted(newestFirst)
-    .filter((change) => isMovement(index, change))
-    .flatMap((change) => {
-      const statement = must(index.statements, change.statement_id);
-      if (seen.has(statement.problem_id)) return [];
-      seen.add(statement.problem_id);
-      const { id, title } = must(index.problems, statement.problem_id);
-      const recent = Date.parse(change.at) >= recentFrom;
-      const moved = recent && !isOpen(headlineOf(index, statement).headline_rule);
-      const area = areaOf(index.fieldsByProblem.get(id)?.[0]?.field_id)?.slug;
-      return [{ change, recent, moved, area, title }];
-    });
-  return areasInTurn(latest.toSorted((a, b) => Number(b.moved) - Number(a.moved)))
-    .slice(0, most)
-    .toSorted((a, b) => newestFirst(a.change, b.change))
-    .map(({ change, title }) => ({ ...changeItem(index, change), title }));
-}
 
 export interface OwnUpdate {
   reason: OwnReason;

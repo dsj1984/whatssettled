@@ -1726,15 +1726,15 @@ body[data-area="all"] {
 
   /* home */
   /*
-   * The page is about 75rem tall on a desktop. A taller window shares its spare
-   * height between the parts. A shorter one gets none, to keep scrolling low.
+   * The page is about 84.5rem tall on a desktop while agents work. A taller window shares
+   * its spare height between the parts. A shorter one gets none, to keep scrolling low.
    */
   main:has(.hero) {
     --air: 0rem;
   }
   @media (min-width: 72rem) {
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 73rem) * 0.18, 3.5rem);
+      --air: clamp(0rem, (100vh - 84.5rem) * 0.4, 3.5rem);
     }
   }
   .hero {
@@ -1750,30 +1750,6 @@ body[data-area="all"] {
   }
   .hero + section {
     padding-bottom: 0;
-  }
-  /* The cards and the numbers fit a window. This part may start below it. */
-  .hero ~ section:last-child {
-    margin-top: calc(clamp(2.5rem, 4vw, 3.5rem) + var(--air));
-    padding-block: 0 1.5rem;
-    border: 0;
-  }
-  .hero ~ section:last-child::before {
-    content: "";
-    display: block;
-    height: 3px;
-    margin-bottom: clamp(2rem, 3.2vw, 2.75rem);
-    border-radius: 3px;
-    background: linear-gradient(
-      90deg,
-      transparent,
-      var(--math),
-      var(--physical),
-      var(--engineering),
-      var(--life),
-      var(--society),
-      var(--humanities),
-      transparent
-    );
   }
   .hero form {
     max-width: 46rem;
@@ -2156,40 +2132,6 @@ body[data-area="all"] {
       transition: none;
     }
   }
-  /* home: the latest changes, one line each where there is room */
-  .news-title {
-    margin-bottom: 0.75rem;
-    font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
-    letter-spacing: -0.03em;
-  }
-  .news-more {
-    max-width: none;
-    margin: 0.375rem 0 0;
-    font-size: 0.9375rem;
-    text-align: right;
-  }
-  .news li {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 0 1.5rem;
-    align-items: baseline;
-    margin: 0;
-    padding-block: 0.5625rem;
-    border-top: 1px solid var(--line);
-    font-size: 0.9375rem;
-    line-height: 1.45;
-  }
-  .news li:first-child {
-    border-top: 0;
-  }
-  .news .dim {
-    grid-row: 2;
-    grid-column: 1 / -1;
-  }
-  .news .now {
-    grid-row: 3;
-    grid-column: 1 / -1;
-  }
   /* how well a change has been checked by now */
   .now {
     display: flex;
@@ -2200,29 +2142,6 @@ body[data-area="all"] {
   .now .mk {
     width: 1.125rem;
     height: 1.125rem;
-  }
-  @media (min-width: 72rem) {
-    .news li {
-      grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) 12rem auto;
-    }
-    .news .title {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-    .news .dim {
-      grid-row: 1;
-      grid-column: 2;
-    }
-    .news .now {
-      grid-row: 1;
-      grid-column: 3;
-      align-self: center;
-    }
-    .news .when {
-      grid-row: 1;
-      grid-column: 4;
-    }
   }
   .missing {
     display: block;
