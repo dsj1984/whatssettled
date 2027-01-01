@@ -1,0 +1,24 @@
+{
+  "doi": "10.3389/fpsyg.2023.1175272",
+  "title": "What have we learned from 15 years of research on cross-situational word learning? A focused review",
+  "authors": "Roembke et al.",
+  "year": "2023",
+  "published": "2023-07-04",
+  "license": "CC-BY-4.0",
+  "topic": "Learning words from context",
+  "subfield": "3205",
+  "questions": {
+    "1": "How long do people remember new words that they worked out from several situations?",
+    "2": "Can people still work out new words from context when there are many words and many possible meanings?"
+  },
+  "quotes": {
+    "1": {
+      "quote": "[Studies] often only assess learning right after exposure, leaving unclear how long-lasting the acquired representations are",
+      "word": "leaving unclear"
+    },
+    "2": {
+      "quote": "it is an open question whether [cross-situational word learning] would also be possible if more complex statistical relationships had to be tracked.",
+      "word": "open question"
+    }
+  }
+}
