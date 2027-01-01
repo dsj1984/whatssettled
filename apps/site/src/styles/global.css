@@ -1998,7 +1998,7 @@ body[data-area="all"] {
   }
   .at-work {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     gap: 0.25rem 0.75rem;
     max-width: 54rem;
@@ -2018,7 +2018,6 @@ body[data-area="all"] {
     align-items: center;
     gap: 0.625rem;
     min-height: 1.5rem;
-    white-space: nowrap;
   }
   .discs {
     display: flex;
@@ -2050,15 +2049,20 @@ body[data-area="all"] {
   .at-work .doing {
     grid-row: 2;
     grid-column: 1 / -1;
-    height: 2.8em;
     color: var(--ink-2);
   }
-  .at-work .doing span {
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
+  /* One line, whatever the length of the title. */
+  .at-work .doing > span {
+    display: flex;
+    gap: 0.25em;
+    white-space: nowrap;
     animation: arrive 0.4s;
+  }
+  /* The title itself is cut, or its link would reach below the button. */
+  .at-work .job-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .at-work .doing a {
     color: var(--ink);
@@ -2094,22 +2098,26 @@ body[data-area="all"] {
     .at-work .doing {
       grid-row: 1;
       grid-column: 2;
-      height: auto;
       padding-left: 0.75rem;
       border-left: 1px solid var(--line);
     }
-    .at-work .doing span {
-      display: flex;
-      gap: 0.25em;
+    .at-work .agents {
       white-space: nowrap;
     }
-    /* The link itself is cut, or it would reach below the button. */
-    .at-work .doing a {
-      overflow: hidden;
-      text-overflow: ellipsis;
+    .at-work .verb {
+      flex: none;
     }
     .at-work button {
       grid-column: 3;
+    }
+  }
+  @media (max-width: 47.99rem) {
+    .at-work .verb {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
     }
   }
   /* Agents circle the ring of the area they work in. */
@@ -2151,7 +2159,7 @@ body[data-area="all"] {
   @media (prefers-reduced-motion: reduce) {
     .share .orbit,
     .discs .on,
-    .at-work .doing span {
+    .at-work .doing > span {
       animation: none;
     }
     .at-work-room {

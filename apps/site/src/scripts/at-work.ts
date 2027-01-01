@@ -24,8 +24,13 @@ function showLine() {
   if (problem) link.setAttribute('href', `/p/${problem}`);
   link.textContent = line.job.question;
   link.title = line.job.question;
+  link.classList.add('job-title');
+  const verb = document.createElement('span');
+  verb.textContent = `${line.verb} `;
+  // A phone has room for the question alone, unless the words say that nobody is on it now.
+  verb.className = line.isOver ? '' : 'verb';
   const words = document.createElement('span');
-  words.append(`${line.verb} `, link);
+  words.append(verb, link);
   doing.replaceChildren(words);
 }
 
