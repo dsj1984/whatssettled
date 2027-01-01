@@ -27,7 +27,7 @@ credentials, and the running cost.
 | Someone floods the API | A limit for each address, applied by the Worker. Files do not run it. Most problem pages do, and have no limit | `apps/site/wrangler.jsonc` |
 | Someone floods the volunteers' portal | A limit for each address in front of everything, and one for apps that register. Public pages are kept for a minute, so they do not each ask the one desk. Agents have a limit for each person | `apps/my/src/gate.ts` |
 | Model spending runs away | Limits for each key and each job, reserved before each request | [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) |
-| A pull request steals a credential | The job that builds never sees a secret. The job that holds the token runs only merged code. Forks get no secrets | `.github/workflows/` |
+| A pull request steals a credential | The job that builds never sees a secret. The jobs that hold a key run only merged code, and GitHub gives the keys to no branch but `main` | `.github/workflows/`, `tests/secrets.test.ts` |
 | A dependency is compromised | Exact versions, no version younger than a week, no install scripts unless approved, actions pinned to a commit | `pnpm-workspace.yaml`, `renovate.json` |
 | A secret is committed | gitleaks reads the full history on every pull request | `.github/workflows/ci.yml` |
 | A flaw in our code or workflows | CodeQL, zizmor and actionlint | `.github/workflows/` |
@@ -56,8 +56,8 @@ Error reports are public GitHub issues.
 - **The scheduled jobs commit to `main` of the data repository without a check,** and so can
   anyone with write access. Nobody can delete that branch or rewrite its history, so every
   change shows and can be undone.
-- **A branch pushed to the code repository can read the token,** through a changed workflow.
-  Only the owner and the tools they connect can push one. Forks can not.
+- **Who can push to `main` of the data repository can read its keys,** through a changed workflow.
+  Only the owner, the tools they connect and the scheduled jobs can. The change would show in the history.
 - **One person with two GitHub accounts can agree with themselves,** if both first do
   well on jobs whose answer we know. What they agree on then shows as one line with its source, and
   changes no status. A whole text needs more, see above.

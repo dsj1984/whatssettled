@@ -1,0 +1,99 @@
+# Uploads what preview.yml built, as a working copy of the site for that pull request. The
+# link is the check "Preview site" on the pull request.
+#
+# It is apart because it holds the token. GitHub takes a workflow with this trigger from main
+# and never from the pull request, so an unmerged change cannot alter what runs here.
+name: Publish preview
+
+on:
+  workflow_run: # zizmor: ignore[dangerous-triggers] runs only merged code, and uploads the package without running it
+    workflows: [Preview]
+    types: [completed]
+
+concurrency:
+  group: publish-preview-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  publish:
+    name: Publish
+    # The list is empty for forks, and once the pull request is closed.
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.pull_requests[0] != null
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      actions: read # the package is an artifact of the other run
+      contents: read
+      statuses: write # puts the link on the pull request
+    environment:
+      name: production
+      deployment: false
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: ${{ runner.temp }}/site
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      # An unmerged change decides what is in the package. Any other file, such as an .env that
+      # Wrangler would read, and any link stays out.
+      - name: Take only the site out of the package
+        id: package
+        run: |
+          package="$RUNNER_TEMP/site"
+          test -z "$(find "$package" -type l)"
+          mkdir -p apps/site/deploy/worker
+          cp "$package/worker/index.js" apps/site/deploy/worker/index.js
+          cp -r "$package/assets" apps/site/deploy/assets
+          commit="$(jq -er .code_commit "$package/assets/data/build.json")"
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]]
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+      - name: Configure
+        run: node apps/site/scripts/deploy-config.ts apps/site/deploy
+      - name: Deploy the preview
+        id: preview
+        working-directory: apps/site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NAME: pr-${{ github.event.workflow_run.pull_requests[0].number }}
+          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/wrangler.ndjson
+        run: |
+          pnpm exec wrangler preview --config deploy/wrangler.json --name "$NAME"
+          url="$(jq -er 'select(.type == "preview") | .preview_urls[0]' "$WRANGLER_OUTPUT_FILE_PATH")"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Preview: $url" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the preview
+        id: smoke
+        env:
+          URL: ${{ steps.preview.outputs.url }}
+          COMMIT: ${{ steps.package.outputs.commit }}
+        run: node apps/site/scripts/smoke.ts "$URL" "$COMMIT"
+      - name: Put the link on the pull request
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.event.workflow_run.head_sha }}
+          STATE: ${{ steps.smoke.outcome == 'success' && 'success' || 'failure' }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          URL: ${{ steps.preview.outputs.url }}
+        run: >-
+          gh api --silent "repos/$GITHUB_REPOSITORY/statuses/$COMMIT"
+          -f state="$STATE" -f context='Preview site' -f target_url="${URL:-$RUN}"
