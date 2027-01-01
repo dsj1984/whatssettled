@@ -1,4 +1,5 @@
 import type { AgentJob } from '@whatssettled/core/at-work';
+import type { JobKind } from '@whatssettled/core/jobs';
 import { AREA_NAMES, type AreaSlug } from './area-names.ts';
 
 // The drawing of the job queue on Progress: one dot for each job, in a ring for each priority.
@@ -17,12 +18,24 @@ export interface QueueFile {
   fields: Record<string, { name: string; area: AreaSlug }>;
 }
 
+/** Its kind, problem, question and field, as in `AgentJob`. */
+export type WaitingJob = [
+  kind: JobKind,
+  problem: string | null,
+  question: string,
+  field: string | null,
+];
+/** /data/queue-1.json and so on: the jobs behind the dots of one ring, in the order of the dots. */
+export type RingJobs = Partial<Record<QueueArea, WaitingJob[]>>;
+
 export const QUEUE_AREAS = [...Object.keys(AREA_NAMES), 'any'] as QueueArea[];
 /** The width and height of the drawing. */
 export const SIZE = 640;
 const MIDDLE = SIZE / 2;
 /** Between two rings. */
 const GAP = 11;
+/** So near a dot, a pointer means it. */
+export const REACH = GAP + 3;
 /** How much room a dot has in each ring. What goes first is larger. */
 const ROOM = [3.4, 1.25, 0.95, 0.8];
 /** Turns from one dot to the next, so that they lie evenly, as the seeds of a sunflower. */
@@ -77,25 +90,42 @@ export function drawRings(rings: readonly Ring[]): DrawnRing[] {
 export const pathOf = (dots: readonly Dot[]): string =>
   dots.map(({ x, y }) => `M${x.toFixed(1)} ${y.toFixed(1)}h0`).join('');
 
-/** The ring and the area at a point. Between two rings or outside, it is the nearest dot's. */
-export function partAt(
-  rings: readonly DrawnRing[],
-  x: number,
-  y: number,
-): { ring: number; area: QueueArea } | null {
-  let nearest = GAP + 3;
-  let part: { ring: number; area: QueueArea } | null = null;
+export interface Spot extends Dot {
+  ring: number;
+  /** Its place among the dots of its area in this ring, as in `RingJobs`. */
+  nth: number;
+}
+
+/** The dot nearest to a point, if one is near. */
+export function dotAt(rings: readonly DrawnRing[], x: number, y: number): Spot | null {
+  let least = REACH;
+  let nearest: { ring: number; at: number } | null = null;
   for (const [ring, { dots }] of rings.entries()) {
-    for (const dot of dots) {
+    for (const [at, dot] of dots.entries()) {
       const far = Math.hypot(dot.x - x, dot.y - y);
-      if (far < nearest) {
-        nearest = far;
-        part = { ring, area: dot.area };
+      if (far < least) {
+        least = far;
+        nearest = { ring, at };
       }
     }
   }
-  return part;
+  const dots = rings[nearest?.ring ?? 0]?.dots ?? [];
+  const dot = dots[nearest?.at ?? 0];
+  if (!nearest || !dot) return null;
+  const nth = nearest.at - dots.findIndex(({ area }) => area === dot.area);
+  return { ...dot, ring: nearest.ring, nth };
 }
+
+/** What an agent does for a job in line. */
+const TO_DO: Record<JobKind, string> = {
+  claim: 'Check a proof for',
+  year: 'Find the year of',
+  news: 'Look for news on',
+  explain: 'Explain',
+  source: 'Look for a list of questions:',
+  passage: 'Look for open questions in',
+};
+export const toDo = (kind: JobKind): string => TO_DO[kind];
 
 /**
  * The ring that a kind of job usually is in. It follows from the kind alone: the real place of a

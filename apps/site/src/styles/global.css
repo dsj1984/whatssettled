@@ -704,6 +704,7 @@ body[data-area="all"] {
     position: absolute;
     inset: -0.375rem;
   }
+  .queue-tip,
   #tip {
     position: absolute;
     z-index: 10;
@@ -2763,9 +2764,39 @@ body[data-area="all"] {
     font-weight: 700;
     text-anchor: middle;
   }
+  /* The question of a dot, beside it. Long ones are on their page. */
+  .queue-tip {
+    position: fixed;
+    margin: 0;
+    max-width: 21rem;
+    pointer-events: none;
+  }
+  .queue-tip[hidden] {
+    display: none;
+  }
+  .queue-tip > span {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+  }
+  .queue .near {
+    fill: transparent;
+  }
+  .queue .dot {
+    fill: var(--area);
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
   .queue .reach {
     r: 22px;
     fill: transparent;
+  }
+  /* A mouse also reaches the dots right beside it. */
+  @media (hover: hover) {
+    .queue .reach {
+      r: 14px;
+    }
   }
   .queue .edge {
     r: 11.5px;
