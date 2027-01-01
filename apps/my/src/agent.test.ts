@@ -117,6 +117,7 @@ describe('asking for certain kinds', () => {
   it('works for the accounts of the owner, and a wrong kind is named', async () => {
     const { call } = connect(3, { top: ['github:1'], more: [news] });
     expect(await call('next_jobs', { kinds: ['news'] })).toContain('news-P9');
+    expect(await call('next_jobs', { kinds: '["news"]' })).toContain('news-P9');
     expect(await call('next_jobs', { kinds: ['easy'], helper: 'a' })).toContain('one or more of');
     expect(await call('next_jobs', { kinds: [], helper: 'a' })).toContain('one or more of');
     expect(await call('next_jobs', { kinds: ['news'], helper: 'a' })).toContain('STOP');
