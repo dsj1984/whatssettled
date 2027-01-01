@@ -10,7 +10,7 @@ const paperSchema = z.strictObject({
   year: z.string().regex(/^\d{4}$/),
   /** The day it came out, where the paper gives one. */
   published: z.iso.date().nullable(),
-  license: z.string().regex(/^CC-BY-\d\.\d$/),
+  license: z.string().regex(/^CC-BY(?:-\d\.\d)?$/),
   /** What the title of the paper calls its questions. */
   word: z.string().min(1),
   topic: z.string().min(1),
@@ -45,7 +45,7 @@ function idOf(name: string): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '10',
+  parserVersion: '11',
 
   parse(item) {
     const id = idOf(item.name);

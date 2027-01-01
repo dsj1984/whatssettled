@@ -1731,6 +1731,27 @@ Left out:
 - **A license without changes or without commercial use:** priorities for digital technology in mental health care (CC BY-NC-ND), the review of Aegean scripts (CC BY-NC-ND), and the research agenda of Brazil's health ministry (CC BY-NC-ND).
 - **Answers to common questions, with nothing that was ever in doubt:** the FAQ pages on NMR, corrosion, FFTW, freezing food, green roofs, battery storage, steel and ResStock. Since then the job asks for questions that were in doubt and were tested.
 
+### Lists that volunteers' agents found, second round, 2027-01-01
+
+The open licenses among the first 323 finds were read next. These eight were added to `priority-lists`, all under CC BY.
+
+| List | Used | Left out of it, and notes |
+| --- | --- | --- |
+| [Helpful microbes in buildings and cities](https://doi.org/10.1128/msphere.00619-25), 2025 | 26 of 40 | Questions about how to plan a project |
+| [Microchimerism](https://doi.org/10.1002/advs.202514969), 2025 | 51 of about 72 | Further parts of a question, and ones that need the text around them |
+| [Politics at work](https://doi.org/10.1026/0932-4089/a000472), 2026 | 21 of 32 | Questions with more than one subject |
+| [Whales, dolphins and porpoises](https://doi.org/10.3354/esr00655), 2015 | 13 from 15 themes | One question for most themes. The paper names no version of its CC BY license |
+| [Chemicals that missions bring to Mars](https://doi.org/10.1021/acs.est.5c15572), 2026 | 9 of 10 | |
+| [Multiple myeloma](https://doi.org/10.1186/s40900-023-00476-9), 2023 | 8 of 10 | How to stop or combine medicines |
+| [Mapping the seafloor by sound](https://doi.org/10.3389/frsen.2024.1484283), 2025 | 7 of 104 | Most are for specialists only, and the full list is in a supplement |
+| [How coastal habitats are connected](https://doi.org/10.1038/s44183-025-00128-3), 2025 | 6 of 29 | Most are topics, not questions |
+
+Left out:
+
+- **Topics, not questions:** research priorities for [dyslexia](https://doi.org/10.1002/dys.70004) and [vulvodynia](https://doi.org/10.1177/17455057251378957), the [survey on AI reliability and security](https://arxiv.org/abs/2505.21664), and the horizon scan on pesticides at the Great Barrier Reef.
+- **An editorial of one journal:** the eight open questions for systems ecology.
+- **About one medicine:** the open questions on [sleep and obesity](https://doi.org/10.1007/s44470-026-00130-7).
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:

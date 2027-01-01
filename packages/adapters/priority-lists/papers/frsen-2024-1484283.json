@@ -1,0 +1,20 @@
+{
+  "year": "2025",
+  "doi": "10.3389/frsen.2024.1484283",
+  "title": "Identifying community-driven priority questions in acoustic backscatter research",
+  "authors": "Lecours et al.",
+  "published": "2025-01-07",
+  "license": "CC-BY-4.0",
+  "word": "priority questions",
+  "topic": "Mapping the seafloor by sound (acoustic backscatter)",
+  "subfield": "1910",
+  "questions": {
+    "1": "How can we move towards absolute calibration of different [seafloor sonar] systems (from different manufacturers, with different engineering design) for example, to allow interregional comparisons?",
+    "2": "How can we quantify seafloor backscatter quality ([…] sensitivity and repeatability) and develop standards similar to what exists with bathymetry?",
+    "3": "How can we achieve open source and transparent backscatter data processing software and pipelines?",
+    "5": "How can backscatter data collection and analysis be optimized for habitat mapping and modeling?",
+    "6": "How can we establish acoustic signatures for biological (e.g., taxa, biomass, community composition) and physical (e.g., grain size, roughness) information from backscatter?",
+    "8": "How can we best combine different data types (e.g., seafloor backscatter, bathymetry, water column backscatter, and/or their respective derivatives) for the characterization of different environments?",
+    "9": "How can uncalibrated backscatter measurements be calibrated a posteriori, post data acquisition?"
+  }
+}
