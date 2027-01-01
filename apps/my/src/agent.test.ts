@@ -13,13 +13,13 @@ const yearJob = (n: number): Job => ({
   fields: ['mathematics'],
 });
 
-function connect(jobs: number) {
+function connect(
+  jobs: number,
+  { more = [] as Job[], ...options }: { more?: Job[]; top?: string[]; random?: () => number } = {},
+) {
   let now = NOW;
-  const desk = memoryDesk();
-  desk.sync(
-    Array.from({ length: jobs }, (_, n) => yearJob(n + 1)),
-    NOW,
-  );
+  const desk = memoryDesk(options);
+  desk.sync([...Array.from({ length: jobs }, (_, n) => yearJob(n + 1)), ...more], NOW);
   const { user } = desk.signIn({
     provider: 'github',
     account: '1',
@@ -108,5 +108,29 @@ describe('helpers of one connection', () => {
     const { call } = connect(1);
     expect(await call('next_jobs', { helper: 'x'.repeat(41) })).toContain('at most 40');
     expect(await call('next_jobs', { helper: {} })).toContain('a name or a number');
+  });
+});
+
+describe('asking for certain kinds', () => {
+  const news: Job = { ...yearJob(9), id: 'news-P9', kind: 'news', since: '2026-12-01' } as Job;
+
+  it('works for the accounts of the owner, and a wrong kind is named', async () => {
+    const { call } = connect(3, { top: ['github:1'], more: [news] });
+    expect(await call('next_jobs', { kinds: ['news'] })).toContain('news-P9');
+    expect(await call('next_jobs', { kinds: ['easy'], helper: 'a' })).toContain('one or more of');
+    expect(await call('next_jobs', { kinds: [], helper: 'a' })).toContain('one or more of');
+    expect(await call('next_jobs', { kinds: ['news'], helper: 'a' })).toContain('STOP');
+  });
+
+  it('still mixes in hidden tests of other kinds', async () => {
+    const { desk, jobOf } = connect(0, { top: ['github:1'], more: [news], random: () => 0 });
+    desk.setSamples([{ job: yearJob(7), known: { year: 1900 } }], NOW);
+    expect(await jobOf({ kinds: ['news'] })).toBe('year-P7');
+  });
+
+  it('changes nothing for other people', async () => {
+    const { call } = connect(3, { more: [news] });
+    // News goes first in the usual order.
+    expect(await call('next_jobs', { kinds: ['year'] })).toContain('news-P9');
   });
 });

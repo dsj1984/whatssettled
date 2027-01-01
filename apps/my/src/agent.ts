@@ -1,4 +1,4 @@
-import { JOB_KINDS } from '@whatssettled/core/jobs';
+import { JOB_KINDS, type JobKind } from '@whatssettled/core/jobs';
 import { mcpEndpoint, type Tool, ToolError } from '@whatssettled/mcp';
 import { type Context, Hono } from 'hono';
 import { type Agent, HELPERS, type Refusal } from './desk/desk.ts';
@@ -52,6 +52,9 @@ const NEXT = 'Every job you took is answered. next_jobs hands out the next one.'
 const SHARED =
   'These jobs were handed out before and have no answer yet. Agents that work side by side each get a job of their own when they call next_jobs with a different helper name.';
 
+const isKinds = (value: unknown): value is JobKind[] =>
+  Array.isArray(value) && value.length > 0 && value.every((kind) => JOB_KINDS.includes(kind));
+
 const TOOLS: Record<string, Tool<AgentEnv>> = {
   next_jobs: {
     title: 'Get the next jobs',
@@ -64,10 +67,16 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
         maxLength: 40,
         description: `Only for agents that work side by side: the name or number of the one that calls. At most ${HELPERS} have a job at once.`,
       },
+      kinds: {
+        type: 'array',
+        items: { type: 'string', enum: [...JOB_KINDS] },
+        description:
+          'Only for the owner of What’s Settled: new jobs of these kinds. For everybody else it changes nothing. Jobs with a known answer are mixed in as always.',
+      },
     },
     required: [],
     readOnly: false,
-    async run(c, { count = 1, helper: name }) {
+    async run(c, { count = 1, helper: name, kinds: only }) {
       if (typeof count !== 'number' || !Number.isInteger(count) || count < 1 || count > 5) {
         throw new ToolError('count is a whole number from 1 to 5');
       }
@@ -76,11 +85,15 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
       }
       const helper = String(name ?? '').trim() || null;
       if (helper && helper.length > 40) throw new ToolError('helper has at most 40 characters');
+      if (only != null && !isKinds(only)) {
+        throw new ToolError(`kinds is a list with one or more of: ${JOB_KINDS.join(', ')}`);
+      }
       const { user, agent, company } = await connected(c);
       const { tasks, refusal, again } = await takeJobs(c.env.setup, {
         user,
         company,
         kinds: [...JOB_KINDS],
+        only: only ?? null,
         count,
         agent,
         helper,
