@@ -1,18 +1,19 @@
-// The Fields menu opens without a script. This closes it the ways a reader expects.
-const menu = document.getElementById('menu');
+// The menus open without a script. This closes them the ways a reader expects.
+const opened = () =>
+  document.querySelectorAll<HTMLDetailsElement>(':is(.menu, .filter > details)[open]');
 
-if (menu instanceof HTMLDetailsElement) {
-  document.addEventListener('click', (event) => {
-    if (!menu.contains(event.target as Node)) menu.open = false;
-  });
-  menu.addEventListener('focusout', ({ relatedTarget }) => {
-    if (relatedTarget && !menu.contains(relatedTarget as Node)) menu.open = false;
-  });
-  menu.addEventListener('keydown', ({ key }) => {
-    if (key !== 'Escape' || !menu.open) return;
+function closeOthers(target: EventTarget | null): void {
+  for (const menu of opened()) if (!menu.contains(target as Node)) menu.open = false;
+}
+
+document.addEventListener('click', ({ target }) => closeOthers(target));
+document.addEventListener('focusin', ({ target }) => closeOthers(target));
+document.addEventListener('keydown', ({ key }) => {
+  if (key !== 'Escape') return;
+  for (const menu of opened()) {
     menu.open = false;
     menu.querySelector('summary')?.focus();
-  });
-}
+  }
+});
 
 export {};

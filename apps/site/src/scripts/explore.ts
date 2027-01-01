@@ -14,7 +14,6 @@ const root = element('explore');
 const title = element('explore-title');
 const note = element('explore-note');
 const crumb = element('explore-crumb');
-const families = element('facet-group');
 const input = element<HTMLInputElement>('q');
 const status = element('explore-count');
 const chips = element('explore-chips');
@@ -28,12 +27,6 @@ const near = element('explore-near');
 const words = element('explore-words');
 /** After this long the old list would look like the answer to the new question. */
 const LATE_MS = 200;
-
-/** On a phone the families are one row that scrolls, so bring the chosen one into it. */
-function showChosen(): void {
-  const chosen = families.querySelector<HTMLElement>('[aria-current]');
-  if (chosen) families.scrollLeft = chosen.offsetLeft - families.offsetLeft - 16;
-}
 
 let catalog: Promise<Catalog> | undefined;
 let newest = 0;
@@ -104,14 +97,9 @@ async function show(url: URL): Promise<void> {
     if (area) document.body.dataset.area = area;
     else delete document.body.dataset.area;
     crumb.innerHTML = html['explore-crumb'];
-    families.innerHTML = html['facet-group'];
-    showChosen();
     element('facet-status').innerHTML = html['facet-status'];
     element('facet-with').innerHTML = html['facet-with'];
-    const more = root.querySelector<HTMLDetailsElement>('.more')?.open ?? false;
     element('facet-field').innerHTML = html['facet-field'];
-    const again = root.querySelector<HTMLDetailsElement>('.more');
-    if (again) again.open = more;
     sort.value = state.sort;
     failed.hidden = true;
   } catch (error) {
@@ -144,7 +132,13 @@ async function go(change: Partial<ExploreState>, replace = false): Promise<void>
 }
 
 root.addEventListener('click', (event) => {
-  const link = event.target instanceof Element ? event.target.closest('a') : null;
+  const target = event.target instanceof Element ? event.target : null;
+  const menu = target?.closest('details');
+  if (menu && target?.closest('.done')) {
+    menu.open = false;
+    menu.querySelector('summary')?.focus();
+  }
+  const link = target?.closest('a');
   // A link in a drawing has no address as text, so read what the page says.
   const href = link?.getAttribute('href') ?? '';
   const plain = event.button === 0 && !(event.metaKey || event.ctrlKey || event.shiftKey);
@@ -153,14 +147,21 @@ root.addEventListener('click', (event) => {
   }
   event.preventDefault();
   const facet = link.closest<HTMLElement>('[id^="facet-"]');
-  const place = facet ? [...facet.querySelectorAll('a')].indexOf(link) : -1;
+  // Only this menu takes several choices, so the others close.
+  const place =
+    facet?.id === 'facet-with' ? [...facet.querySelectorAll('.options a')].indexOf(link) : -1;
+  if (menu && place < 0) menu.open = false;
   history.pushState(null, '', href);
   const url = new URL(location.href);
   input.value = url.searchParams.get('q') ?? '';
   void show(url).then(() => {
     // The list was drawn again, so give the keyboard its place back.
-    if (facet) facet.querySelectorAll('a')[place]?.focus({ preventScroll: true });
-    else if (pager.contains(link) || !document.contains(link)) {
+    if (facet) {
+      const again = facet.querySelector('details');
+      if (again && place >= 0) again.open = true;
+      const back = facet.querySelectorAll<HTMLElement>('.options a')[place];
+      (back ?? facet.querySelector('summary'))?.focus({ preventScroll: true });
+    } else if (pager.contains(link) || !document.contains(link)) {
       title.focus({ preventScroll: true });
       root.scrollIntoView();
     }
@@ -189,7 +190,6 @@ addEventListener('popstate', () => {
 });
 
 title.tabIndex = -1;
-showChosen();
 sort.closest('label')?.removeAttribute('hidden');
 input.value = new URLSearchParams(location.search).get('q') ?? '';
 // The file of a list already shows what a plain address asks for, and the Worker fills in

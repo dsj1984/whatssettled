@@ -1,3 +1,4 @@
+import AxeBuilder from '@axe-core/playwright';
 import { expect } from '@playwright/test';
 import { DONATE_URL } from '../src/lib/links.ts';
 import { PAGES } from './pages.ts';
@@ -65,6 +66,7 @@ test('filters combine, share an address, and come off again', async ({ page }) =
   const status = page.getByRole('status').first();
   const before = await status.textContent();
   const filters = page.locator('#filters');
+  await filters.getByText('Status', { exact: true }).first().click();
   await filters.getByRole('link', { name: 'Disputed or mixed' }).click();
   await expect(page).toHaveURL('/browse?field=mathematics/number-theory&group=disputed');
   await expect(status).not.toHaveText(before ?? '');
@@ -317,6 +319,7 @@ test.describe('without scripts', () => {
   test('each filter is a page of its own', async ({ page }) => {
     await page.goto('/browse');
     const filters = page.locator('#filters');
+    await filters.getByText('More', { exact: true }).first().click();
     await filters.getByRole('link', { name: 'Has a prize' }).click();
     await expect(page).toHaveURL('/browse/with/a-prize');
     await expect(page.locator('#explore-rows li')).not.toHaveCount(0);
@@ -442,6 +445,30 @@ test('each source shows its license and credit on request', async ({ page }) => 
   await expect(terms).toContainText(/License|license/);
 });
 
+test('the filter menus work by keyboard, and More takes several choices', async ({ page }) => {
+  await page.goto('/browse');
+  const status = page.locator('#facet-status summary');
+  await status.press('Enter');
+  const open = page.locator('#facet-status').getByRole('link', { name: 'Open' });
+  await expect(open).toBeVisible();
+  const { violations } = await new AxeBuilder({ page }).analyze();
+  expect(violations).toEqual([]);
+  await page.keyboard.press('Escape');
+  await expect(open).toBeHidden();
+  await expect(status).toBeFocused();
+
+  await page.locator('#facet-with summary').press('Enter');
+  const more = page.locator('#facet-with');
+  await more.getByRole('link', { name: 'Has a prize' }).press('Enter');
+  await expect(page).toHaveURL('/browse/with/a-prize');
+  await expect(more.getByRole('link', { name: /Has a prize.*on, follow/ })).toBeFocused();
+  await more.getByRole('link', { name: 'Sources disagree' }).press('Enter');
+  await expect(more.locator('summary')).toHaveText('More 2 chosen');
+  await page.keyboard.press('Escape');
+  await page.getByRole('link', { name: 'Remove filter: Sources disagree, Has a prize' }).click();
+  await expect(page).toHaveURL('/browse');
+});
+
 test('every mark says what it means, by mouse, touch and keyboard', async ({ page }, {
   project,
 }) => {
@@ -477,7 +504,8 @@ test('the rings of a field leave when another filter joins, and come back', asyn
   await page.goto('/browse/field/physics');
   const rings = page.locator('#explore-settled .share');
   await expect(rings.first()).toBeVisible();
-  await page.locator('#facet-group a', { hasText: 'Open' }).first().click();
+  await page.locator('#facet-status summary').click();
+  await page.locator('#facet-status a', { hasText: 'Open' }).first().click();
   await expect(rings).toHaveCount(0);
   await page.goBack();
   await expect(rings.first()).toBeVisible();

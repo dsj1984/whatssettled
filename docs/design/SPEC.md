@@ -2076,7 +2076,11 @@ Header: name, a menu of every field, Evidence, Progress, About, Donate, and a se
 
 **Built for hundreds of thousands of problems.** `/browse`, its lists and `/search` are one screen: a search box, filters, and a list. Status, field and four yes-or-no filters combine, and the address holds the choice. The field filter goes one step at a time: the fields, then the parts of the chosen one.
 
-**Seven groups of statuses.** The 38 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses. A problem always shows its exact status and never the name of the group.
+**Seven groups of statuses.** The 38 statuses are too many to choose from, so the filter offers Settled, Held up, Open, Waiting for a check, Disputed or mixed, Did not hold up, and Under review. A chosen group then offers its exact statuses.
+
+**One filter bar.** Three buttons above the list, Field, Status and More, each with a menu that says what its choices mean (the owner's choice from three mockups, 2027-01-01). A button names what is chosen, beside a link that takes it off. The bar works without JavaScript. Every mark on the site has a tooltip, and no list links to an explanation of the marks.
+
+A problem always shows its exact status and never the name of the group.
 
 ### 6.2 Design language
 

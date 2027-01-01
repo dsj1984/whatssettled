@@ -4,7 +4,6 @@ import {
   chipsHtml,
   count,
   crumbHtml,
-  familyFacets,
   fieldFacets,
   pagerHtml,
   rowHtml,
@@ -21,7 +20,6 @@ export interface Drawn {
     | 'explore-rows'
     | 'explore-pages'
     | 'facet-field'
-    | 'facet-group'
     | 'facet-status'
     | 'facet-with',
     string
@@ -46,12 +44,11 @@ export function draw(asked: ExploreState, result: ExploreResult): Drawn {
     },
     html: {
       'explore-crumb': crumbHtml(state, result.fields),
-      'explore-chips': chipsHtml(state, result.fields, result.ring, result.kind, result.evidence),
+      'explore-chips': chipsHtml(state, result.ring, result.kind, result.evidence),
       'explore-rows': result.rows.map(rowHtml).join(''),
       'explore-pages': pages && `<nav aria-label="Pages">${pages}</nav>`,
       'facet-field': fieldFacets(state, result.fields),
-      'facet-group': familyFacets(state, result.emptyStatuses),
-      'facet-status': statusFacets(state, result.emptyStatuses),
+      'facet-status': statusFacets(state, result.emptyStatuses, result.notes),
       'facet-with': withFacets(state),
     },
   };

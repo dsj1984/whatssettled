@@ -478,6 +478,11 @@ body[data-area="all"] {
     right: 0;
     width: 19rem;
   }
+  /* The filter bar stands right below, so the drawing ends with the band. */
+  .explore > .band > .pattern {
+    width: auto;
+    height: min(19rem, 100% - 1rem);
+  }
   [data-area] .band > :not(.pattern) {
     max-width: calc(100% - 21rem);
   }
@@ -2889,10 +2894,10 @@ body[data-area="all"] {
     padding-top: 0.1875rem;
   }
   /* These change with the address, and must not be seen to jump. */
-  .explore[data-waiting] > :is(nav, .found) {
+  .explore[data-waiting] > .found {
     visibility: hidden;
   }
-  .explore[data-waiting] #explore-count {
+  .explore[data-waiting][data-late] #explore-count {
     visibility: visible;
   }
   .explore[aria-busy] .rows {
@@ -2902,8 +2907,7 @@ body[data-area="all"] {
   .explore[data-late] :is(.rows, .try, #explore-pages) {
     visibility: hidden;
   }
-  .explore[data-none] > nav,
-  .explore[data-none] .found-top > .sort {
+  .explore[data-none] .found-top > :is(nav, .sort) {
     display: none;
   }
   .rows .fold {
@@ -2926,11 +2930,246 @@ body[data-area="all"] {
   .explore {
     padding-top: 0;
   }
-  .explore > nav {
+  /* The filter bar: one button for each kind of filter, with a menu below it. */
+  #filters {
+    position: relative;
+    z-index: 4;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.625rem;
+    margin-right: auto;
+  }
+  .filter {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 999px;
+    background: var(--card);
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: var(--ink);
+  }
+  .filter:hover {
+    box-shadow: inset 0 0 0 1px var(--edge);
+  }
+  .filter.on {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .filter > details {
+    border: 0;
+  }
+  .filter summary {
+    gap: 0.5rem;
+    min-height: 2.625rem;
+    padding: 0 1rem;
+    border-radius: 999px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .filter summary::after {
+    width: 0.4375rem;
+    height: 0.4375rem;
+    margin: -0.1875rem 0 0;
+    border-color: currentColor;
+  }
+  .filter.on summary {
+    padding-right: 0.25rem;
+  }
+  .filter.on summary::after {
+    content: none;
+  }
+  .filter .what {
+    max-width: 15rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .filter .off {
     display: grid;
-    justify-items: start;
-    gap: 0.875rem;
-    margin-bottom: 1.75rem;
+    place-items: center;
+    align-self: stretch;
+    width: 2.25rem;
+    border-radius: 999px;
+    color: inherit;
+    font-size: 1.25rem;
+    line-height: 1;
+    text-decoration: none;
+  }
+  .filter .panel {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    width: 25rem;
+    max-height: min(32rem, 70vh);
+    overflow-y: auto;
+    padding: 0.5rem;
+    border-radius: 1.5rem;
+    background: var(--card);
+    color: var(--ink);
+    box-shadow:
+      inset 0 0 0 1px var(--line),
+      0 32px 64px -24px var(--shade);
+  }
+  /* Every field: wider than its button, so it lines up with the bar. */
+  #facet-field .filter {
+    position: static;
+  }
+  #facet-field .panel {
+    width: min(58rem, 100vw - 3rem);
+  }
+  .options.many {
+    columns: 3 14rem;
+    column-gap: 0.5rem;
+  }
+  .options li {
+    margin: 0;
+    break-inside: avoid;
+  }
+  .options a {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.875rem;
+    color: var(--ink);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+  .options.many a {
+    align-items: baseline;
+    gap: 0.5rem;
+    padding-block: 0.3125rem;
+    font-weight: 500;
+  }
+  .options .n {
+    margin-left: auto;
+    font-weight: 400;
+  }
+  .options small {
+    display: block;
+    color: var(--ink-2);
+    font-size: 0.8125rem;
+    font-weight: 400;
+  }
+  .options .sub a {
+    padding-left: 2.75rem;
+    padding-block: 0.3125rem;
+    font-weight: 500;
+  }
+  .options.many .sub a {
+    padding-left: 1.75rem;
+  }
+  .options a:hover {
+    background: color-mix(in srgb, var(--ink) 5%, transparent);
+  }
+  .options [aria-current] {
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+    font-weight: 650;
+  }
+  .options [aria-current]::after {
+    content: "✓" / "";
+    margin-left: auto;
+  }
+  .options a:has(.n)::after {
+    margin-left: 0;
+  }
+  .panel .label {
+    margin: 0.5rem 0 0.25rem;
+    border-top: 1px solid var(--line);
+    padding: 0.75rem 0.75rem 0;
+    font-size: 0.8125rem;
+    color: var(--ink-2);
+  }
+  @media (max-width: 1000px) {
+    .filter {
+      position: static;
+    }
+  }
+  /* On a phone a menu is a sheet at the bottom, and a tap beside it closes it. */
+  @media (max-width: 760px) {
+    #filters {
+      flex-basis: 100%;
+      gap: 0.5rem;
+    }
+    /* Several filters take two lines. Without this the count would jump when they arrive. */
+    .explore[data-waiting] #filters {
+      min-height: 5.5rem;
+    }
+    #filters:has(details[open]) {
+      z-index: 8;
+    }
+    html:has(#filters details[open]) {
+      overflow: hidden;
+    }
+    .filter summary {
+      min-height: 2.5rem;
+      padding-inline: 0.875rem;
+      font-size: 0.875rem;
+    }
+    .filter .what {
+      max-width: 8.5rem;
+    }
+    .filter .off {
+      width: 1.875rem;
+    }
+    .filter details[open] > summary::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      background: rgb(10 12 18 / 45%);
+    }
+    .filter .panel,
+    #facet-field .panel {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 2;
+      width: auto;
+      max-height: 82vh;
+      border-radius: 1.5rem 1.5rem 0 0;
+      padding: 0 0.5rem 1rem;
+      overscroll-behavior: contain;
+    }
+    .panel > p.narrow {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0;
+      padding: 0.875rem 0.25rem 0.5rem 0.75rem;
+      background: var(--card);
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+    .options.many {
+      columns: auto;
+    }
+    .options a,
+    .options.many a {
+      padding-block: 0.625rem;
+    }
+  }
+  .done {
+    min-height: 2.25rem;
+    padding: 0 0.75rem;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+  @media (scripting: none) {
+    .done {
+      display: none;
+    }
   }
   .picks {
     position: relative;
@@ -2939,7 +3178,7 @@ body[data-area="all"] {
     gap: 0.5rem;
   }
   .picks:empty,
-  #facet-field:empty {
+  .chips:empty {
     display: none;
   }
   .picks a,
@@ -3029,8 +3268,8 @@ body[data-area="all"] {
     flex-wrap: wrap;
     align-items: center;
     gap: 0.5rem 1rem;
-    min-height: 2.25rem;
-    margin-bottom: 0.75rem;
+    min-height: 2.625rem;
+    margin-bottom: 1rem;
     font-size: 0.9375rem;
   }
   .found-top p {
@@ -3042,7 +3281,6 @@ body[data-area="all"] {
     flex-wrap: wrap;
     align-items: center;
     gap: 0.5rem;
-    margin-right: auto;
   }
   .chip {
     display: inline-flex;
@@ -3076,6 +3314,28 @@ body[data-area="all"] {
     border-radius: 999px;
     padding: 0.25rem 0.75rem;
     min-height: 2.25rem;
+  }
+  /* In the filter bar it is a quiet end of the line. */
+  .found-top .sort {
+    gap: 0;
+  }
+  .found-top .sort select {
+    border-color: transparent;
+    background-color: transparent;
+    padding-inline: 0.25rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .found-top .sort select:hover {
+    border-color: var(--edge);
+  }
+  .found-top .sort option {
+    background: var(--card);
+  }
+  @media (max-width: 760px) {
+    .found-top .sort {
+      margin-left: auto;
+    }
   }
   .nothing {
     border-top: 1px solid var(--line);
@@ -3335,25 +3595,6 @@ body[data-area="all"] {
     .answers > div {
       grid-template-columns: minmax(0, 1fr);
     }
-    .explore > nav {
-      gap: 0.75rem;
-      margin-bottom: 1.25rem;
-    }
-    .explore .picks {
-      flex-wrap: nowrap;
-      max-width: 100%;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .explore .picks li {
-      flex: none;
-    }
-    .explore .more .picks {
-      flex-wrap: wrap;
-    }
-    #facet-field {
-      max-width: 100%;
-    }
     .two h2 {
       margin-bottom: 0.375rem;
     }
@@ -3529,6 +3770,9 @@ body[data-area="all"] {
     }
     .picks [aria-current],
     .tabs [aria-current],
+    .options [aria-current],
+    .filter,
+    .filter .panel,
     .tabs [aria-pressed="true"],
     .pager [aria-current="page"],
     #suggestions [aria-selected="true"] {

@@ -12,6 +12,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   own page.
 - Titles in lists, filters and menus are in ink. The link color is for links inside
   text, which are also underlined.
+- Filters of a list are one bar: a button for each kind of filter, which names what is chosen
+  and opens a menu that explains the choices. On a phone the menu is a sheet at the bottom.
 - Every mark says what it means in a tooltip, by mouse, touch and keyboard
   (`src/scripts/tips.ts`). So no list links to a page that explains the marks.
 - Group with space first, then a card or a panel. No heavy borders.

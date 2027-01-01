@@ -4,13 +4,13 @@ import {
   chipsHtml,
   crumbHtml,
   type FieldCount,
-  familyFacets,
   fieldFacets,
   nextFields,
   pageNumbers,
   type Row,
   rowHtml,
   statusFacets,
+  withFacets,
 } from './view.ts';
 
 const field = (id: string, count: number): FieldCount => ({
@@ -65,42 +65,44 @@ describe('the list of fields', () => {
     expect(html).toMatch(/All fields.*Mathematics and Computing.*href="\/browse\/field\/m"/);
   });
 
-  it('folds a long list and keeps the chosen field in sight', () => {
-    const many = [field('m', 99), ...Array.from({ length: 40 }, (_, i) => field(`m/${i}`, 40 - i))];
-    const [first = '', rest] = fieldFacets({ ...EVERYTHING, field: 'm/39' }, many).split(
-      '<details',
-    );
-    expect(first).toContain('aria-current="true"');
-    expect(rest).toContain('34 more');
+  it('shows the parts of the chosen field first, then the other fields', () => {
+    const html = fieldFacets({ ...EVERYTHING, field: 'm/a' }, fields);
+    const order = ['m', 'm/a', 'm/b', 'p'].map((id) => html.indexOf(`<span>${id}<`));
+    expect(order.every((at, i) => at > (order[i - 1] ?? 0))).toBe(true);
+    expect(html).toMatch(/Remove filter: m\/a/);
   });
 });
 
 describe('filters', () => {
   const none = new Set<string>();
 
-  it('that are on lead to the list without them', () => {
+  it('that are on are named on their button, beside a link to the list without them', () => {
     const state = { ...EVERYTHING, status: 'open', with: ['a-prize' as const] };
-    expect(chipsHtml(state, [])).toContain('href="/browse/with/a-prize"');
-    expect(chipsHtml(state, [])).toContain('href="/browse/status/open"');
+    const status = statusFacets(state, none, {});
+    expect(status).toContain('<span class="vh">Status: </span><span class="what">Open</span>');
+    expect(status).toContain('class="off" href="/browse/with/a-prize"');
+    expect(withFacets(state)).toContain('class="off" href="/browse/status/open"');
+    expect(withFacets(EVERYTHING)).not.toContain('class="off"');
   });
 
-  it('are not repeated below when the title says the only one', () => {
-    expect(chipsHtml({ ...EVERYTHING, status: 'open' }, [])).toBe('');
+  it('come off together when there are several', () => {
+    expect(chipsHtml({ ...EVERYTHING, status: 'open' })).toBe('');
+    const two = { ...EVERYTHING, q: 'prime', status: 'open', field: 'm' };
+    expect(chipsHtml(two)).toBe('<li><a href="/search?q=prime">Clear</a></li>');
+    expect(chipsHtml({ ...EVERYTHING, kind: 'x' }, undefined, 'Planets')).toContain('Planets');
   });
 
   it('show the family of an exact status, and the others in it', () => {
-    const state = { ...EVERYTHING, status: 'mixed-results' };
-    expect(familyFacets(state, none)).toMatch(/group\/disputed" aria-current="true"/);
-    const statuses = statusFacets(state, none);
-    expect(statuses).toContain('href="/browse/group/disputed" aria-current="true"');
-    expect(statuses).toContain('href="/browse/status/conflicting"');
-    expect(statusFacets(EVERYTHING, none)).toBe('');
+    const html = statusFacets({ ...EVERYTHING, status: 'mixed-results' }, none, {});
+    expect(html).toContain('href="/browse/group/disputed" aria-current="true"');
+    expect(html).toContain('href="/browse/status/conflicting"');
+    expect(statusFacets(EVERYTHING, none, {})).not.toContain('/browse/status/');
   });
 
   it('leave out a family that would show nothing', () => {
     const empty = new Set(['rated', 'no-serious-attack']);
-    expect(familyFacets(EVERYTHING, none)).toContain('Under review');
-    expect(familyFacets(EVERYTHING, empty)).not.toContain('Under review');
+    expect(statusFacets(EVERYTHING, none, {})).toContain('Under review');
+    expect(statusFacets(EVERYTHING, empty, {})).not.toContain('Under review');
   });
 });
 
