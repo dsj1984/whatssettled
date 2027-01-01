@@ -87,6 +87,7 @@ describe('lintDraft', () => {
   it.each([
     ['a price', 'The prize is $5.', 'without a partner'],
     ['two prices', 'It was $5 and later it became $9 there.', 'words between dollar signs'],
+    ['a wrong product', 'Here $442+1=2\\times13\\times17$.', 'a calculation that is wrong'],
     ['broken mathematics', 'Here $\\frac{1$ appears.', 'KaTeX cannot read'],
     ['a link', 'See https://example.com for more.', 'markup'],
     ['HTML', 'It is <b>big</b> here.', 'markup'],

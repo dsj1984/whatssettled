@@ -1,6 +1,7 @@
 import { adviceIn } from '@whatssettled/core/medical';
 import { explanationBody } from '@whatssettled/core/records';
 import katex from 'katex';
+import { wrongSums } from './arithmetic.ts';
 import type { PackEntry } from './pack.ts';
 import { readingGrade, sentencesOf, wordsOf } from './reading-level.ts';
 import type { Draft } from './schema.ts';
@@ -73,6 +74,11 @@ function markupProblems({ where, text }: Passage): string[] {
   const pieces = text.split('$');
   if (pieces.length % 2 === 0) {
     return [...problems, `${where} has a dollar sign without a partner. Write money in words.`];
+  }
+  for (const formula of wrongSums(text)) {
+    problems.push(
+      `${where} has a calculation that is wrong: "${formula}". Work out both sides and correct it, also where a source has it that way.`,
+    );
   }
   for (const source of pieces.filter((_, index) => index % 2 === 1)) {
     // Two prices in one sentence look like a formula with words in it.
