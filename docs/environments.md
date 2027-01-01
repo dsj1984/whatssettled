@@ -20,22 +20,22 @@ Pull requests from forks get no preview.
 
 ## Variables and secrets
 
-All secrets belong to the GitHub environment `production`, which exists in the code and in the
-data repository and serves only the branch `main`. A job gets them only if it names that
-environment, so a workflow changed on another branch cannot read them. Never save one as a
-plain repository secret: every branch can read those.
+The keys that cost money or change something belong to the GitHub environment `production`,
+which exists in the code and in the data repository and serves only the branch `main`. A job gets
+them only if it names that environment, so a workflow changed on another branch cannot read them.
+Put a new key there. A plain repository secret can be read by every branch.
 
 | Name | Purpose | Where |
 | --- | --- | --- |
 | `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones, with **Account Analytics: Read** added for counting requests | Secret of `production`, in the code and the data repository |
-| `CLOUDFLARE_ACCOUNT_ID` | Names the account | Same |
+| `CLOUDFLARE_ACCOUNT_ID` | Names the account. Not secret | Repository secret, in both |
 | `ANTHROPIC_API_KEY` | Pays for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Secret of `production`, in the data repository only |
 | `ALERTS_TOKEN` | The token that GitHub gives each job, for opening and closing `alert` issues | Set by the jobs in the data repository |
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |
 | `CODE_COMMIT`, `DATA_COMMIT` | Written, with the date of the data, to `/data/build.json`, so a deploy can be checked | Set by the build |
-| `SIGNIN_GITHUB_ID`, `SIGNIN_GITHUB_SECRET`, `SIGNIN_GOOGLE_ID`, `SIGNIN_GOOGLE_SECRET` | The sign-in of `apps/my`. A provider without its two values has no button. `my.yml` hands them to the Worker, where they have no `SIGNIN_` in front | Secrets of `production`, in the code repository |
-| `SIGNIN_REVIEW_PASSWORD` | The password of the test account for those who review our connector, user name `reviewer`. At least 20 characters. Without it there is no such account | Secrets of `production`, in the code repository |
+| `SIGNIN_GITHUB_ID`, `SIGNIN_GITHUB_SECRET`, `SIGNIN_GOOGLE_ID`, `SIGNIN_GOOGLE_SECRET` | The sign-in of `apps/my`. A provider without its two values has no button. `my.yml` hands them to the Worker, where they have no `SIGNIN_` in front | Repository secrets, in the code repository |
+| `SIGNIN_REVIEW_PASSWORD` | The password of the test account for those who review our connector, user name `reviewer`. At least 20 characters. Without it there is no such account | Repository secrets, in the code repository |
 | `OPEN`, `ALLOWED` | Whether everybody may sign in at `my.whatssettled.com`, and which accounts may before that. Not secrets | `apps/my/wrangler.jsonc` |
 | `ACCESS_TEAM`, `ACCESS_AUDIENCE` | Whose signature opens `/admin`. Not secrets. Without them it is closed, as in previews | `apps/site/wrangler.jsonc`, `apps/my/wrangler.jsonc` |
 | `CHROMIUM_PATH` | A browser for the end-to-end tests other than Playwright's own | Your shell, if needed |

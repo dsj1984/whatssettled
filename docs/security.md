@@ -56,6 +56,9 @@ Error reports are public GitHub issues.
 - **The scheduled jobs commit to `main` of the data repository without a check,** and so can
   anyone with write access. Nobody can delete that branch or rewrite its history, so every
   change shows and can be undone.
+- **The sign-in secrets of `my.whatssettled.com` are plain repository secrets,** so a pushed branch
+  can read them. They reach no data by themselves: a sign-in also needs an address that GitHub or
+  Google has on its list, and the test account gets practice jobs only.
 - **Who can push to `main` of the data repository can read its keys,** through a changed workflow.
   Only the owner, the tools they connect and the scheduled jobs can. The change would show in the history.
 - **One person with two GitHub accounts can agree with themselves,** if both first do
