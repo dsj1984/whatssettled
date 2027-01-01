@@ -1,7 +1,4 @@
 import type { Source } from '@whatssettled/core';
-import type { AreaSlug } from './area-names.ts';
-import { AREAS, areaOf } from './areas.ts';
-import type { SiteIndex } from './dataset.ts';
 import { familyGroups, fieldGroups } from './lists.ts';
 import { perIndex } from './per-index.ts';
 import { isSettledProblem } from './settled-share.ts';
@@ -66,41 +63,3 @@ export const subjectCoverage = perIndex((index): SubjectCoverage[] => {
       };
     });
 });
-
-export interface Coverage {
-  subjects: number;
-  open: number;
-  settled: number;
-  sources: number;
-  /** Subjects with all three. */
-  all: number;
-}
-
-function coverageOf(subjects: readonly SubjectCoverage[]): Coverage {
-  const hasOpen = (each: SubjectCoverage) => each.open >= LEAST_OF_EACH;
-  const hasSettled = (each: SubjectCoverage) => each.settled >= LEAST_OF_EACH;
-  const hasSources = (each: SubjectCoverage) => each.publishers.size > 1;
-  return {
-    subjects: subjects.length,
-    open: subjects.filter(hasOpen).length,
-    settled: subjects.filter(hasSettled).length,
-    sources: subjects.filter(hasSources).length,
-    all: subjects.filter((each) => hasOpen(each) && hasSettled(each) && hasSources(each)).length,
-  };
-}
-
-/** How many subjects we cover well, on the whole site and in each area. */
-export function coverage(index: SiteIndex): {
-  whole: Coverage;
-  areas: (Coverage & { slug: AreaSlug; name: string })[];
-} {
-  const subjects = subjectCoverage(index);
-  return {
-    whole: coverageOf(subjects),
-    areas: AREAS.map(({ slug, name }) => ({
-      slug,
-      name,
-      ...coverageOf(subjects.filter(({ field }) => areaOf(field)?.slug === slug)),
-    })).filter((area) => area.subjects > 0),
-  };
-}

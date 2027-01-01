@@ -655,10 +655,6 @@ body[data-area="all"] {
     margin: calc(1.5rem - var(--snug, 0rem) * 0.045) 0 0;
     text-align: center;
   }
-  /* The section below begins with a line. */
-  .band ~ .join {
-    margin-bottom: 2.5rem;
-  }
   .join .btn.main {
     height: calc(3rem - var(--snug, 0rem) * 0.024);
     padding-inline: 1.75rem;
