@@ -23,12 +23,14 @@ const doing = ({ kind, is_review }: AgentJob) =>
 export interface Line {
   verb: string;
   job: AgentJob;
+  /** Whether the job is done. */
+  isOver?: boolean;
 }
 
 /** What the home page says one after another. Between two jobs, it is the one just finished. */
 export function linesOf({ jobs, last }: AtWork): Line[] {
   if (jobs.length > 0) return jobs.map((job) => ({ verb: doing(job), job }));
-  return last ? [{ verb: 'Last finished:', job: last }] : [];
+  return last ? [{ verb: 'Last finished:', job: last, isOver: true }] : [];
 }
 
 export const countOf = (agents: number): string =>

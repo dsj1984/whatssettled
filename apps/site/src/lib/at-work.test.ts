@@ -15,7 +15,9 @@ it('says what agents do, and what they did last when none has a job', () => {
   expect(linesOf(work)).toEqual([{ verb: 'Explaining', job }]);
   const review = { ...job, is_review: true };
   expect(linesOf({ ...work, jobs: [review] })[0]?.verb).toBe('Checking an explanation of');
-  expect(linesOf({ ...work, jobs: [] })).toEqual([{ verb: 'Last finished:', job: work.last }]);
+  expect(linesOf({ ...work, jobs: [] })).toEqual([
+    { verb: 'Last finished:', job: work.last, isOver: true },
+  ]);
   expect(linesOf({ ...work, jobs: [], last: null })).toEqual([]);
 });
 
