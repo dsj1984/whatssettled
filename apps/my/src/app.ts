@@ -589,7 +589,7 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const isSure = (await c.req.formData()).get('sure') === 'yes';
     // Whoever reviews us next needs the same account.
     if (!isSure || me(c).providers.includes(REVIEWER)) return c.redirect('/settings', 303);
-    await c.get('setup').desk.deleteUser(me(c).id);
+    await c.get('setup').desk.deleteUser(me(c).id, c.get('setup').now());
     await revoke(c.get('setup'), me(c).id);
     deleteCookie(c, SESSION, COOKIE);
     c.set('user', null);

@@ -111,7 +111,7 @@ it('has nothing for anybody else, or without the settings', async () => {
 });
 
 it('leaves out who deleted their account', async () => {
-  desk.deleteUser(worker);
+  desk.deleteUser(worker, Date.now());
   const people = (await (await get(USERS, access.good)).json()) as Volunteer[];
   expect(people.map(({ id }) => id)).toEqual([idle]);
 });

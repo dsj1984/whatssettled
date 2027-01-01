@@ -37,6 +37,9 @@
     // Accounts whose AI of one company may check the explanations that their AI of another wrote.
     // For the owner, until there are enough volunteers. Everybody else's wait for another person.
     "CHECKS_OWN": "github:20933070",
+    // Accounts that we trust. No explanation is published unless one of them wrote or checked it.
+    // Several have a space between them.
+    "VOUCHED": "github:20933070",
     // Whose signature opens the list of volunteers. The same as in apps/site, and not secrets.
     "ACCESS_TEAM": "https://holy-wind-4ecd.cloudflareaccess.com",
     "ACCESS_AUDIENCE": "a23816beaaa61700bbfff3572cddf5e992b10dbd9c5c8263511b2f8fde420375"

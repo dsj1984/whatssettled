@@ -398,7 +398,7 @@ describe('work', () => {
 });
 
 it('takes an explanation, has it checked, and publishes it', async () => {
-  desk = memoryDesk();
+  desk = memoryDesk({ vouched: ['github:2'] });
   desk.sync([EXPLAIN_JOB], NOW);
   setup.desk = remote(desk);
   const { id } = EXPLAIN_JOB;

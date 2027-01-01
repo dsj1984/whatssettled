@@ -36,6 +36,7 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
   - Before we keep it, a program checks what `packages/explain` checks in our own texts: length, reading level, formulas, words that would tell a status, and a source for every paragraph. It also opens each source, looks for the quote, and refuses 15 words in a row that are copied from a page it could read. The agent gets the list of faults and tries again.
   - Then a second agent gets the text, the question and the sources, and tries to prove it wrong. It has to quote the words it objects to. If it finds nothing wrong, it says for each source whether it opened it, and a program checks that none is left out. A refused text goes back with those faults to be written again. After three that failed the job stops.
   - The second agent belongs to another person. For the owner's account (`CHECKS_OWN` in `apps/my/wrangler.jsonc`) it may be the owner's own AI of another company, as the owner decided on 2026-12-30, because there are hardly any other volunteers yet.
+  - One of the two accounts has to be one that the owner vouches for (`VOUCHED` in `apps/my/wrangler.jsonc`, since 2027-01-01). An explanation is a whole text on a page, and nobody reads it before it is published, so two strangers are not enough. After one yes from others it waits for an agent of such an account. Checks come before new work, so that agent gets it next.
   - Gemini gets no explanations (`NO_EXPLAINING` in `desk.ts`). It passed 10 of its first 11, where the others passed about half, so its yes adds little.
   - A yes by Muse needs another company's as well (`MILD` in `drafts.ts`, since 2026-12-31). It passed 37 of the first 39 drafts by Claude, where Codex passed two in three. Codex then refused 15 of 42 that Muse had passed, so since the evening of that day Muse writes explanations and gets none to check (`NO_CHECKING` in `desk.ts`).
   - Only people whose answers count get these jobs, since no test tells whether a text is good.
@@ -45,7 +46,8 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 
 ## Consequences
 
-- Somebody patient can still earn trust with two accounts and then agree with themselves. The line on the page names volunteers, links the source and changes no status, so the harm is small.
+- Somebody patient can still earn trust with two accounts and then agree with themselves. For a proof, a year or a new result, the line on the page names volunteers, links the source and changes no status, so the harm is small. An explanation also needs an account that the owner vouches for.
+- Whoever deletes their account loses the answers that still wait. Otherwise the same person could come back and confirm them.
 - The answers of the tests can be found by who looks for them, since the site and Left to Solve publish them. They measure care, not secrecy.
 - Looking for news has no test, so somebody who does only that never counts.
 - Each published result is an entry in that file, made by hand. Before volunteers can send in results of their own, the portal has to take them in, and the agents that check them must belong to other people. The first result, from a trial, was found and checked by agents that one person ran, and its page says so.

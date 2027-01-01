@@ -15,6 +15,7 @@ const MILD: readonly string[] = ['meta'] satisfies Company[];
 
 /**
  * Two people, or for an account that we allow it, AIs of two companies that one person runs.
+ * Whoever has two accounts is two people here, so a yes also needs one that the owner vouches for.
  */
 const mayCheck = (draft: Given, check: Given) =>
   draft.trusted &&
@@ -39,7 +40,9 @@ export function decideDraft(given: readonly Given[]): Decision {
     for (const check of unsure) outcomes.set(check.id, 'no_vote');
     const counted = checks.filter((check) => says(check) !== 'unsure' && mayCheck(one, check));
     const isRefused = counted.some((check) => says(check) === 'no');
-    const isPassed = !isRefused && counted.some(({ company }) => !MILD.includes(company));
+    const isPassed =
+      !isRefused &&
+      counted.some((check) => !MILD.includes(check.company) && (one.vouched || check.vouched));
     if (isRefused || isPassed) {
       outcomes.set(one.id, isPassed ? 'confirmed' : 'not_confirmed');
       for (const check of counted) {
