@@ -124,10 +124,10 @@ describe('an explanation', () => {
     expect(desk.job(id)?.state).toBe('open');
   });
 
-  it('is written by Muse too, and never checked by it', () => {
-    drafted('meta');
+  it.each(['meta', 'xai'] as const)('is written by %s too, and never checked by it', (company) => {
+    drafted(company);
     const checker = person();
-    expect(take(checker, 'meta')).toEqual([]);
+    expect(take(checker, company)).toEqual([]);
     expect(take(checker, 'openai')).toMatchObject([{ asks: 'check' }]);
   });
 

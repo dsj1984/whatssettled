@@ -66,8 +66,11 @@ export const PACE = {
  * until then stays.
  */
 const NO_EXPLAINING: readonly Company[] = ['google'];
-/** Writes explanations and checks none: it passed all of 42 drafts of which Codex refused 15. */
-const NO_CHECKING: readonly Company[] = ['meta'];
+/**
+ * Write explanations and check none. Muse passed all of 42 drafts of which Codex refused 15. Grok
+ * is new here, and may check once we have seen how strict it is.
+ */
+const NO_CHECKING: readonly Company[] = ['meta', 'xai'];
 /**
  * Where a company does badly or well as a writer, by the address of the source. Of Muse's first
  * drafts 3 of 41 passed on named theorems, a third on the older open questions, and 57 of 79 on

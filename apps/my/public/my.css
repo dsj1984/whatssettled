@@ -299,6 +299,7 @@ textarea.code {
   main:not(:has(#app-claude:checked)) .app-claude,
   main:not(:has(#app-gemini:checked)) .app-gemini,
   main:not(:has(#app-muse:checked)) .app-muse,
+  main:not(:has(#app-grok:checked)) .app-grok,
   main:not(:has(#app-other:checked)) .app-other,
   .start:has([value="many"]:checked) .one,
   .start:has([value="one"]:checked) .many {

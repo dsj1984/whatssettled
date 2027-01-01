@@ -129,6 +129,19 @@ const APPS: readonly App[] = [
     before: html`<p>For 10 more jobs, send this.</p>`,
   },
   {
+    id: 'grok',
+    name: 'Grok',
+    company: 'xai',
+    goal: false,
+    parallel: false,
+    connect: (
+      address,
+    ) => html`<p>Open <a href="https://grok.com/connectors">Connectors</a> in Grok, then New Connector, Custom. Paste the address, add it and sign in.</p>${copied('grok', 'The address for Grok', address)}
+<details><summary>In a terminal instead</summary><p>The first line installs Grok Build. Skip it if you have it. Your browser opens to sign in.</p>${copied('grok-terminal', 'The commands for Grok Build', `curl -fsSL https://x.ai/cli/unified/install.sh | bash\ngrok mcp add --transport http whatssettled ${address}\ngrok`, 3)}</details>`,
+    before: html`<p>Paste this into a new chat.</p>`,
+    after: html`<p class="dim">If it ends early, send the same again. In the terminal, type /goal in front of it, and Grok goes on by itself.</p>`,
+  },
+  {
     id: 'other',
     name: 'Another',
     company: null,
