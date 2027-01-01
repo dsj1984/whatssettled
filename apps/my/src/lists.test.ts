@@ -73,7 +73,10 @@ beforeEach(() => {
   robots = 'User-agent: *\nDisallow: /private';
   desk = memoryDesk({ checksOwn: ['github:1'] });
   desk.sync([JOB], NOW);
-  desk.setKnownLists(['known.example/list']);
+  desk.setKnownLists(
+    ['known.example/list', 'whole.example/*'],
+    ['23 unsolved problems in hydrology'],
+  );
 });
 
 describe('a list that an agent found', () => {
@@ -102,6 +105,26 @@ describe('a list that an agent found', () => {
     expect(take(owner, 'anthropic')).toMatchObject([{ asks: 'vet' }]);
   });
 
+  it('is no news under another address when an agent found it before', async () => {
+    const other = { ...JOB, id: 'source-botany-open-2027-01' };
+    desk.sync([JOB, other], NOW);
+    const finder = person();
+    const name = 'Fifty open questions on how forests grow';
+    desk.take({
+      user: finder,
+      company: 'openai',
+      kinds: ['source'],
+      count: 2,
+      agent: null,
+      now: NOW,
+    });
+    expect(await send(finder, { ...LIST, name })).toMatchObject({ ok: true });
+    const again = { job: other.id, ...LIST, name: `${name} (copy)`, source_url: `${PAGE}/copy` };
+    const tools = { desk: remote(desk), fetch: fetcher, now: () => NOW, statements: '' };
+    const [sent] = await sendAnswers(tools, finder, null, [again]);
+    expect(sent).toMatchObject({ ok: false, problem: expect.stringMatching(/found this list/) });
+  });
+
   it('is gone when it is refused, and the next agent hears why', async () => {
     const finder = person();
     take(finder);
@@ -122,7 +145,13 @@ describe('a list that an agent found', () => {
       const sent = await send(finder, { ...LIST, ...change });
       return sent && !sent.ok ? sent.problem : null;
     };
-    expect(await problem({ source_url: 'https://www.known.example/list/' })).toMatch(/know this/);
+    expect(await problem({ source_url: 'https://www.known.example/list/' })).toMatch(
+      /We read this/,
+    );
+    expect(await problem({ source_url: 'https://whole.example/a/b' })).toMatch(/We read this/);
+    expect(await problem({ name: 'The 23 Unsolved Problems in Hydrology (UPH)' })).toMatch(
+      /We read this/,
+    );
     expect(await problem({ quote: 'Words that nobody wrote there.' })).toMatch(/not on that page/);
     expect(await problem({ source_url: 'https://society.example/private/1' })).toMatch(/robots/);
     expect(await problem({})).toBeNull();

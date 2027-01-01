@@ -19,7 +19,7 @@ import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
 import { healthOfPage } from '../problem-pages/build.ts';
 import { withPriority } from './priority.ts';
-import { knownLists, sourceJobs } from './sources.ts';
+import { knownLists, knownTitles, sourceJobs } from './sources.ts';
 
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
@@ -206,6 +206,7 @@ export function jobsFile(
     fields: Object.fromEntries(fields.map((id) => [id, must(index.fields, id).name])),
     jobs: withPriority(jobs, places),
     known_lists: knownLists(index, audit),
+    known_titles: knownTitles(index, audit),
   };
 }
 
