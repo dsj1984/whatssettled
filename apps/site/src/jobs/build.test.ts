@@ -1,4 +1,4 @@
-import { jobsFileSchema, samplesFileSchema } from '@whatssettled/core';
+import { type Job, jobsFileSchema, samplesFileSchema } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { indexDataset } from '../lib/dataset.ts';
 import { newestKnown } from '../lib/known-news.ts';
@@ -6,6 +6,7 @@ import { isSettledProblem } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { states } from '../lib/testing.ts';
 import { jobsFile, samplesFile } from './build.ts';
+import { withPriority } from './priority.ts';
 
 const file = jobsFile(states);
 const of = (kind: string) => file.jobs.filter((job) => job.kind === kind);
@@ -22,6 +23,17 @@ describe('the jobs for volunteers', () => {
       const problem = states.problems.get(id);
       expect(problem && isSettledProblem(states, problem)).toBe(true);
     }
+  });
+
+  it('say which help most, in the order that each kind has', () => {
+    expect(file.jobs.every(({ priority }) => priority)).toBe(true);
+    expect(of('news')[0]?.priority).toBe(1);
+    const many = Array.from({ length: 1001 }, () => of('explain')[0] ?? of('news')[0]) as Job[];
+    const ranked = withPriority(many, new Map());
+    const all = ranked.map(({ priority }) => priority ?? 0);
+    expect(all).toEqual(all.toSorted((a, b) => a - b));
+    const [year] = of('year') as [Job & { problem: string }];
+    expect(withPriority([year], new Map([[year.problem, 5000]]))[0]?.priority).toBe(4);
   });
 
   it('look for news on open questions only', () => {

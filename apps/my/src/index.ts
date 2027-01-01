@@ -1,7 +1,7 @@
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import { type OAuthHelpers, OAuthProvider } from '@cloudflare/workers-oauth-provider';
 import type { AccessBindings } from '@whatssettled/access';
-import { jobsFileSchema } from '@whatssettled/core/jobs';
+import { readJobsFile } from '@whatssettled/core/jobs';
 import { createAdmin } from './admin.ts';
 import { answerAgent, type Caller } from './agent.ts';
 import { createApp, type Setup } from './app.ts';
@@ -132,11 +132,12 @@ let provider: OAuthProvider<Bindings> | undefined;
 async function syncJobs(env: Bindings): Promise<void> {
   const response = await fetch(env.JOBS_URL, { signal: AbortSignal.timeout(30_000) });
   if (!response.ok) throw new Error(`${env.JOBS_URL} answered ${response.status}`);
-  const { jobs, fields } = jobsFileSchema.parse(await response.json());
+  const { jobs, fields, skipped } = readJobsFile(await response.json());
   const desk = deskOf(env);
   const totals = await desk.sync(jobs, Date.now());
   await desk.setFields(fields);
   console.log(`Jobs: ${JSON.stringify(totals)}`);
+  if (skipped > 0) console.warn(`${skipped} jobs could not be read and were left out`);
   const { fetch: ask, statements, now } = setupOf(env);
   await refreshSamples(desk, { fetch: ask, statements, samplesUrl: env.SAMPLES_URL }, now());
 }

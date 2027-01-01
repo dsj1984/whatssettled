@@ -15,6 +15,7 @@ import { settledWithoutYear, yearOfAnswer } from '../lib/settled-share.ts';
 import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
 import { healthOfPage } from '../problem-pages/build.ts';
+import { withPriority } from './priority.ts';
 
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
@@ -159,12 +160,13 @@ export function jobsFile(index: SiteIndex): JobsFile {
       ),
     ...explainJobs(index),
   ];
+  const places = new Map(activeProblems(index).map(({ id }, place) => [id, place]));
   const fields = [...new Set(jobs.flatMap((job) => job.fields))].sort();
   return {
     data_as_of: index.asOf,
     license: 'CC BY 4.0',
     fields: Object.fromEntries(fields.map((id) => [id, must(index.fields, id).name])),
-    jobs,
+    jobs: withPriority(jobs, places),
   };
 }
 

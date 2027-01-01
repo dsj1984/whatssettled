@@ -7,6 +7,10 @@ import { ID_PATTERNS } from './ids.ts';
 export const JOB_KINDS = ['claim', 'year', 'news', 'explain'] as const;
 export type JobKind = (typeof JOB_KINDS)[number];
 
+/** Work of priority 1 goes first. A job that names none stands at `USUAL_PRIORITY`. */
+export const LAST_PRIORITY = 4;
+export const USUAL_PRIORITY = 3;
+
 const shared = {
   id: z.string().regex(/^(?:claim|year|news|explain)-[A-Za-z0-9.-]{1,120}$/),
   problem: z.string().regex(ID_PATTERNS.problem),
@@ -15,6 +19,7 @@ const shared = {
   question: z.string().min(1).nullable(),
   /** Whole fields, such as `mathematics`. */
   fields: z.array(z.string().min(1)),
+  priority: z.int().min(1).max(LAST_PRIORITY).optional(),
 };
 
 export const jobSchema = z.discriminatedUnion('kind', [
@@ -61,6 +66,20 @@ export const jobsFileSchema = z.strictObject({
   jobs: z.array(jobSchema),
 });
 export type JobsFile = z.infer<typeof jobsFileSchema>;
+
+/**
+ * For apps/my, which is published apart from the site. A kind of job that it does not know yet is
+ * left out, so that the others still arrive.
+ */
+export function readJobsFile(
+  value: unknown,
+): Pick<JobsFile, 'fields' | 'jobs'> & { skipped: number } {
+  const { fields, jobs } = z
+    .object({ fields: jobsFileSchema.shape.fields, jobs: z.array(z.unknown()) })
+    .parse(value);
+  const read = jobs.flatMap((job) => jobSchema.safeParse(job).data ?? []);
+  return { fields, jobs: read, skipped: jobs.length - read.length };
+}
 
 /**
  * Jobs with an answer that somebody else gave. apps/my picks some of them by chance and mixes them

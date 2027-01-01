@@ -78,6 +78,8 @@ const STEPS: readonly (readonly string[])[] = [
   ['CREATE INDEX answers_job_user ON answers (job_id, user_id)', 'DROP INDEX answers_job'],
   // Several agents at work on one connection, each with a job of its own.
   ['ALTER TABLE leases ADD COLUMN helper TEXT'],
+  // The site's build says which jobs help most. Until its next list all are alike.
+  ['ALTER TABLE jobs ADD COLUMN priority INTEGER NOT NULL DEFAULT 3'],
 ];
 
 export function migrate(store: Store): void {
