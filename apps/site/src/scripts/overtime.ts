@@ -70,7 +70,7 @@ function drawYear(): void {
     past.setAttribute('width', String(x * WIDTH));
   for (const tile of root.querySelectorAll<HTMLElement>('.overtime-group:not(.shut) [data-key]')) {
     const each = known[tile.dataset.key ?? ''];
-    const percent = tile.querySelector('.overtime-percent');
+    const percent = tile.querySelector('.overtime-percent b');
     if (each && percent) percent.textContent = textAt(each);
   }
 }
@@ -101,6 +101,7 @@ function open(next: string): void {
     ...path.flatMap((up, i) => [i > 0 ? ' / ' : '', link(`#${up}`, known[up]?.name ?? '')]),
   );
   heading.textContent = now.name;
+  find<HTMLElement>('.overtime-plain').hidden = key !== 'all';
   find('.overtime-says .overtime-count').replaceChildren(link(now.href, now.problems));
   for (const [i, li] of [...parts.querySelectorAll('li')].entries()) {
     const part = now.parts[i];

@@ -38,12 +38,16 @@ describe('the groups of evidence', () => {
     }
   });
 
-  it('shows each example once, out of its own group', () => {
-    for (const { slug, examples } of groups) {
-      const titles = examples.map(({ title }) => title);
-      expect(new Set(titles).size, slug).toBe(titles.length);
-      expect(examples.length).toBeGreaterThan(0);
-      expect(examples.length).toBeLessThanOrEqual(3);
+  it('shows an example with a short title, out of its own group', () => {
+    const shown = groups.filter(({ example }) => example);
+    expect(shown.length).toBeGreaterThan(0);
+    for (const { slug, example } of shown) {
+      expect(example?.title.length, slug).toBeLessThanOrEqual(62);
+      const paths = problemsIn(slug).map(({ id }) => id);
+      expect(
+        paths.some((id) => example?.path.startsWith(`/p/${id}`)),
+        slug,
+      ).toBe(true);
     }
   });
 
