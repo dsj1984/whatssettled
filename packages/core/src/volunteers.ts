@@ -38,7 +38,8 @@ export interface Volunteer {
 }
 
 export interface VolunteerWork {
-  problem: string;
+  /** Null for a job about no single question. */
+  problem: string | null;
   title: string;
   kind: JobKind;
   is_review: boolean;

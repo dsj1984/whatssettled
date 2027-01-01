@@ -414,6 +414,20 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     });
   });
 
+  /** Lists of questions that agents found. We look at each before it becomes a source. */
+  app.get('/finds.json', whenOpen, async (c) => {
+    const finds = (await c.get('setup').desk.foundLists()).map(({ job, list, ...row }) => ({
+      job: job.id,
+      way: job.way,
+      subject: job.subject,
+      fields: job.fields,
+      ...list,
+      ...row,
+      sent_at: new Date(row.sent_at).toISOString(),
+    }));
+    return c.json({ license: 'CC BY 4.0', finds });
+  });
+
   // Work
 
   app.use('/work/*', signedIn);

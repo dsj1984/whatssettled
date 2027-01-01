@@ -1,4 +1,4 @@
-import { type Job, jobsFileSchema, samplesFileSchema } from '@whatssettled/core';
+import { type Job, jobsFileSchema, samePage, samplesFileSchema } from '@whatssettled/core';
 import { describe, expect, it } from 'vitest';
 import { indexDataset } from '../lib/dataset.ts';
 import { newestKnown } from '../lib/known-news.ts';
@@ -9,7 +9,8 @@ import { jobsFile, samplesFile } from './build.ts';
 import { withPriority } from './priority.ts';
 
 const file = jobsFile(states);
-const of = (kind: string) => file.jobs.filter((job) => job.kind === kind);
+const of = (kind: string) =>
+  file.jobs.flatMap((job) => (job.problem !== null && job.kind === kind ? [job] : []));
 
 describe('the jobs for volunteers', () => {
   it('fit the published schema, each with an ID of its own', () => {
@@ -46,7 +47,8 @@ describe('the jobs for volunteers', () => {
 
   it('only explain where it is about medicine', () => {
     const all = { ...states, medical: new Set(states.problems.keys()) };
-    expect(jobsFile(all).jobs.filter(({ kind }) => kind !== 'explain')).toEqual([]);
+    const others = jobsFile(all).jobs.filter(({ problem }) => problem !== null);
+    expect(others.filter(({ kind }) => kind !== 'explain')).toEqual([]);
   });
 
   it('check the proofs whose statement nobody has compared with the question', () => {
@@ -192,4 +194,44 @@ it('asks for news only from after what the page tells already', () => {
   });
   expect(told).not.toEqual([]);
   for (const [id, day] of told) expect((since.get(id) ?? '') > day).toBe(true);
+});
+
+describe('the jobs that look for more sources', () => {
+  const lead = {
+    id: 'W12',
+    title: 'Fifty open questions in botany',
+    url: 'https://doi.org/10.1000/fifty',
+    year: 2024,
+    license: 'CC-BY-4.0',
+    fields: ['ecology'],
+    found: 'cited' as const,
+  };
+  const leads = { searched_at: null, after: null, leads: [lead] };
+  const all = jobsFile(states, {
+    leads,
+    audit: 'Left out: [a list](https://www.Example.org/list/).',
+  });
+  const jobs = all.jobs.flatMap((job) => (job.kind === 'source' ? [job] : []));
+
+  it('ask for what a subject has least of, and say what we know there', () => {
+    const [first] = jobs;
+    expect(first).toMatchObject({ way: 'search', priority: 1, problem: null });
+    for (const way of ['search', 'links', 'judge']) {
+      expect(jobs.some((job) => job.way === way)).toBe(true);
+    }
+  });
+
+  it('hand each paper that our papers lead to on to an agent', () => {
+    expect(jobs.find(({ way }) => way === 'judge')).toMatchObject({
+      id: 'source-w12',
+      page: { name: lead.title, url: lead.url },
+    });
+  });
+
+  it('come with every list that we read or left out', () => {
+    expect(all.known_lists).toContain('example.org/list');
+    for (const { home_url } of states.sources.values()) {
+      expect(all.known_lists).toContain(samePage(home_url));
+    }
+  });
 });

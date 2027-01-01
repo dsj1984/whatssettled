@@ -1,7 +1,9 @@
 # Add a source
 
 Once a month the pipeline proposes sources in an issue labeled `new-source` in the
-data repository. It needs no answer. To add one, check the scorecard yourself and
+data repository. It needs no answer. Volunteers' agents find
+more: <https://my.whatssettled.com/finds.json> lists what they proposed, and `checked`
+says whether a second agent agreed. To add one, check the scorecard yourself and
 start below.
 
 Use this when a registry should be read automatically. The rules for choosing
@@ -9,7 +11,9 @@ one, and the states it goes through, are in
 [SPEC 4.2](../design/SPEC.md#42-ingestion-the-adapter-platform).
 
 1. Read the source's terms and `robots.txt`. If either forbids automated
-   reading, stop: it gets no adapter.
+   reading, stop: it gets no adapter. Search the [audit](../design/data-source-audit.md)
+   first, and write down there why a source is left out. Agents are not sent to an address
+   that stands in it.
 2. Start the folder, then install so the workspace knows it:
 
    ```sh

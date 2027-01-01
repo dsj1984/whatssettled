@@ -9,12 +9,14 @@ export const KIND: Record<JobKind, string> = {
   year: 'Find a year',
   news: 'Look for news',
   explain: 'Explain a question',
+  source: 'Find a list',
 };
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
   year: 'Looked for a year',
   news: 'Looked for news',
   explain: 'Drafted an explanation',
+  source: 'Looked for a list',
 };
 export const doneOf = ({ kind, is_review }: Work) =>
   is_review ? (kind === 'explain' ? 'Checked a draft' : 'Checked a find') : DONE[kind];
@@ -25,6 +27,7 @@ export const ASKS: Record<JobKind, string> = {
   year: 'This question is settled. In which year was the answer first given?',
   news: 'Is there an important new result on this question?',
   explain: 'What does this question ask, and why does it matter? In plain words, with sources.',
+  source: 'Is there a good list of open or settled questions here that we do not read yet?',
 };
 
 export const STATE: Record<JobState, string> = {
@@ -58,6 +61,7 @@ const VERDICT = {
 
 export function resultText(result: Result): string {
   if ('draft' in result) return 'An explanation passed its check.';
+  if ('list' in result) return result.list ? 'A list was found.' : 'No list found.';
   if ('verdict' in result) return VERDICT[result.verdict];
   if ('year' in result) {
     if (result.year === null) return 'No single year.';

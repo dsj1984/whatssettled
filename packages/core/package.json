@@ -10,6 +10,7 @@
     "./frame": "./src/frame.ts",
     "./hash": "./src/hash.ts",
     "./jobs": "./src/jobs.ts",
+    "./list-leads": "./src/list-leads.ts",
     "./medical": "./src/medical.ts",
     "./quotes": "./src/quotes.ts",
     "./records": "./src/records.ts",

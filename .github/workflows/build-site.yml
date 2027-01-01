@@ -59,6 +59,7 @@ jobs:
       - name: Build the site
         env:
           VOLUNTEERS_FILE: ${{ github.workspace }}/.data/volunteers.json
+          LEADS_FILE: ${{ github.workspace }}/.data/records/state/list-leads.json
           SITE_DATABASE: ${{ github.workspace }}/.data/site.sqlite
           CODE_COMMIT: ${{ steps.commits.outputs.code }}
           DATA_COMMIT: ${{ steps.commits.outputs.data }}

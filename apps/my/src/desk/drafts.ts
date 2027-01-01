@@ -1,4 +1,4 @@
-import type { Company, ExplainAnswer, ReviewAnswer } from './answers.ts';
+import type { Company, ExplainAnswer, ListAnswer, ReviewAnswer } from './answers.ts';
 import type { Decision, Given, Outcome } from './rules.ts';
 
 // When an explanation that an agent wrote may go on its page. One agent writes it and another
@@ -67,4 +67,50 @@ export function decideDraft(given: readonly Given[]): Decision {
     return { state: 'disputed', result: null, about: null, outcomes };
   }
   return { state: 'open', result: null, about: waiting?.id ?? null, outcomes };
+}
+
+/**
+ * When a list of questions holds: once a second agent, far enough from the finder, opened it and
+ * says so. One "there is none" is enough. It costs little to miss a list, and a subject that
+ * still lacks one comes again the next month.
+ */
+export function decideList(given: readonly Given[]): Decision {
+  const outcomes = new Map<string, Outcome>(given.map(({ id }) => [id, 'waiting']));
+  const says = (one: Given) => (one.answer as ReviewAnswer).holds;
+  let failed = 0;
+  let waiting: Given | null = null;
+  for (const find of given) {
+    if (find.about) continue;
+    if ((find.answer as ListAnswer).result === 'none') {
+      if (!find.trusted) continue;
+      outcomes.set(find.id, 'confirmed');
+      return { state: 'confirmed', result: { list: null }, about: null, outcomes };
+    }
+    const looks = given.filter(({ about }) => about === find.id);
+    const unsure = looks.filter((look) => says(look) === 'unsure');
+    for (const look of unsure) outcomes.set(look.id, 'no_vote');
+    const counted = looks.filter((look) => says(look) !== 'unsure' && mayCheck(find, look));
+    const verdict = counted[0] && says(counted[0]);
+    if (verdict) {
+      outcomes.set(find.id, verdict === 'yes' ? 'confirmed' : 'not_confirmed');
+      for (const look of counted) {
+        outcomes.set(look.id, says(look) === verdict ? 'confirmed' : 'not_confirmed');
+      }
+    }
+    if (verdict === 'yes') {
+      return { state: 'confirmed', result: { list: find.id }, about: null, outcomes };
+    }
+    if (verdict === 'no') failed += 1;
+    else if (unsure.length >= MOST_UNSURE) {
+      outcomes.set(find.id, 'disputed');
+      failed += 1;
+    } else waiting ??= find;
+  }
+  const isOver = !waiting && failed >= MOST_DRAFTS;
+  return {
+    state: isOver ? 'disputed' : 'open',
+    result: null,
+    about: waiting?.id ?? null,
+    outcomes,
+  };
 }

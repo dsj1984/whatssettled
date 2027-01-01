@@ -76,8 +76,14 @@ ${result ? html`<p>${resultText(result)}${source ? html` <a href="${source}" rel
 <p class="dim">${answers === 0 ? 'No answers yet' : `${answers} ${answers === 1 ? 'answer' : 'answers'}`}${
     decided_at ? `, decided ${day(decided_at, now)}` : ''
   }</p>
-${state === 'disputed' ? html`<p>${job.kind === 'explain' ? 'Three tries, and none passed.' : 'Five answers, and no two agree.'}</p>` : ''}</div>
-<p><a href="${SITE}/p/${job.problem}">See the question</a>${
+${state === 'disputed' ? html`<p>${['explain', 'source'].includes(job.kind) ? 'Three tries, and none passed.' : 'Five answers, and no two agree.'}</p>` : ''}</div>
+<p>${
+    job.problem
+      ? html`<a href="${SITE}/p/${job.problem}">See the question</a>`
+      : job.kind === 'source' && job.page
+        ? html`<a href="${job.page.url}" rel="nofollow noopener">${job.page.name}</a>`
+        : ''
+  }${
     job.kind === 'claim'
       ? html` · <a href="https://lefttosolve.com/problem/${job.entry}">See the proof on Left to Solve</a>`
       : ''

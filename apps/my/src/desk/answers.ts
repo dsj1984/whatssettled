@@ -146,7 +146,47 @@ const check = z
     'If it holds, list the pages that you compared it with in looked_at',
   );
 
-export const ANSWERS = { claim, year, news, review, explain, check };
+const pages = z
+  .array(z.url({ protocol: /^https?$/ }).max(1000))
+  .max(20)
+  .default([]);
+/** A list of questions that could become a source, or the honest word that there is none. */
+const list = z.discriminatedUnion('result', [
+  z.object({
+    result: z.literal('list'),
+    name: text(200),
+    source_url: sourceUrl,
+    /** Words on the page which show that it lists questions. */
+    quote,
+    publisher: text(200),
+    holds: z.enum(['open', 'settled', 'both']),
+    entries: z.int().min(5, 'A list has at least 5 questions').max(10_000_000),
+    examples: z.array(text(400)).min(2).max(3),
+    /** What the page says about copying, or that it says nothing. */
+    license: text(300),
+    license_url: z
+      .url({ protocol: /^https?$/ })
+      .max(1000)
+      .nullish(),
+    updated: z
+      .string()
+      .regex(/^\d{4}(?:-\d{2}){0,2}$/, 'Write the date as 2026-12-14, 2026-12 or 2026')
+      .nullish(),
+    reason,
+  }),
+  z
+    .object({ result: z.literal('none'), looked_at: pages, reason })
+    .refine(({ looked_at }) => looked_at.length > 0, 'List the pages that you opened in looked_at'),
+]);
+
+/** Somebody else's look at such a list. */
+const vet = z.object({
+  holds: z.enum(['yes', 'no', 'unsure']),
+  looked_at: pages.refine((all) => all.length > 0, 'List the pages that you opened'),
+  reason,
+});
+
+export const ANSWERS = { claim, year, news, review, explain, check, source: list, vet };
 export type AnswerKind = keyof typeof ANSWERS;
 
 export type ClaimAnswer = z.infer<typeof claim>;
@@ -156,8 +196,18 @@ export type ReviewAnswer = z.infer<typeof review>;
 export type ExplainAnswer = z.infer<typeof explain>;
 export type Draft = Extract<ExplainAnswer, { result: 'draft' }>;
 export type DraftReview = z.infer<typeof check>;
+export type ListAnswer = z.infer<typeof list>;
+export type FoundList = Extract<ListAnswer, { result: 'list' }>;
+export type ListReview = z.infer<typeof vet>;
 export type Answer =
-  ClaimAnswer | YearAnswer | NewsAnswer | ReviewAnswer | ExplainAnswer | DraftReview;
+  | ClaimAnswer
+  | YearAnswer
+  | NewsAnswer
+  | ReviewAnswer
+  | ExplainAnswer
+  | DraftReview
+  | ListAnswer
+  | ListReview;
 
 /** The fields that go around every answer. */
 export const envelopeSchema = z.object({

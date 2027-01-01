@@ -1,6 +1,7 @@
 import {
   type Job,
   type JobsFile,
+  type ListLeads,
   type Problem,
   type SamplesFile,
   shortHash,
@@ -16,6 +17,7 @@ import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
 import { healthOfPage } from '../problem-pages/build.ts';
 import { withPriority } from './priority.ts';
+import { knownLists, sourceJobs } from './sources.ts';
 
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
@@ -38,7 +40,7 @@ const COMPARED = ['open', 'open, solved'];
 const DATED_BY = ['solved-conjectures', 'solved-games', 'deciphered-scripts'];
 
 type ExplainJob = Extract<Job, { kind: 'explain' }>;
-type Shared = Pick<Job, 'problem' | 'title' | 'question' | 'fields'>;
+type Shared = Pick<ExplainJob, 'problem' | 'title' | 'question' | 'fields'>;
 
 function describe(index: SiteIndex, problem: Problem): Shared {
   const question = questionOf(index, problem.id);
@@ -138,7 +140,19 @@ function explainJobs(index: SiteIndex): Job[] {
   return jobs;
 }
 
-export function jobsFile(index: SiteIndex): JobsFile {
+export interface JobsFrom {
+  /** Papers that may hold a list, from `pnpm leads`. */
+  leads?: ListLeads;
+  /** The text of the source audit. */
+  audit?: string;
+}
+
+const NO_LEADS: ListLeads = { searched_at: null, after: null, leads: [] };
+
+export function jobsFile(
+  index: SiteIndex,
+  { leads = NO_LEADS, audit = '' }: JobsFrom = {},
+): JobsFile {
   const problems = allowedProblems(index);
   const month = index.asOf.slice(0, 7);
   const jobs: Job[] = [
@@ -159,6 +173,7 @@ export function jobsFile(index: SiteIndex): JobsFile {
         }),
       ),
     ...explainJobs(index),
+    ...sourceJobs(index, leads),
   ];
   const places = new Map(activeProblems(index).map(({ id }, place) => [id, place]));
   const fields = [...new Set(jobs.flatMap((job) => job.fields))].sort();
@@ -167,6 +182,7 @@ export function jobsFile(index: SiteIndex): JobsFile {
     license: 'CC BY 4.0',
     fields: Object.fromEntries(fields.map((id) => [id, must(index.fields, id).name])),
     jobs: withPriority(jobs, places),
+    known_lists: knownLists(index, audit),
   };
 }
 

@@ -4,6 +4,7 @@ import {
   type Job,
   type JobKind,
   LAST_PRIORITY,
+  samePage,
   USUAL_PRIORITY,
 } from '@whatssettled/core/jobs';
 import type {
@@ -17,7 +18,16 @@ import type {
   WorkCount,
 } from '@whatssettled/core/volunteers';
 import type { PassedDraft } from '../drafts.ts';
-import type { Answer, AnswerKind, Company, Draft, DraftReview, NewsAnswer } from './answers.ts';
+import type {
+  Answer,
+  AnswerKind,
+  Company,
+  Draft,
+  DraftReview,
+  FoundList,
+  ListReview,
+  NewsAnswer,
+} from './answers.ts';
 import { type CopiedTable, type CopyPage, copyPage, putBack } from './copies.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
 import {
@@ -77,6 +87,8 @@ const NO_EXPLAINING: readonly Company[] = ['google'];
  * is new here, and may check once we have seen how strict it is.
  */
 const NO_CHECKING: readonly Company[] = ['meta', 'xai'];
+/** What one agent writes or finds, and another then checks. No test tells how good it is. */
+const CHECKED_KINDS: readonly JobKind[] = ['explain', 'source'];
 /**
  * Where a company does badly or well as a writer, by the address of the source. Of Muse's first
  * drafts 3 of 41 passed on named theorems, a third on the older open questions, and 57 of 79 on
@@ -138,6 +150,10 @@ export interface Task {
   draft: Draft | null;
   /** One that was refused, and why, for whoever writes the next. */
   refused: { draft: Draft; issues: DraftReview['issues'] } | null;
+  /** The list of questions to look at. */
+  list: FoundList | null;
+  /** Lists for this job that a check refused, and why. */
+  refused_lists: { url: string; reason: string }[];
   /** The texts of a proof, kept only while somebody holds the job. */
   text: string | null;
   helper: string | null;
@@ -154,7 +170,8 @@ export interface JobView {
 
 export interface Work {
   job_id: string;
-  problem: string;
+  /** Null for a job about no single question. */
+  problem: string | null;
   kind: JobKind;
   is_review: boolean;
   title: string;
@@ -772,11 +789,12 @@ export class Desk {
       if (week + out >= user.weekly_limit) return { ok: false, why: 'limit' };
     }
 
-    // No test tells whether an explanation is good, so only who did well elsewhere writes one.
+    // Only who did well elsewhere gets jobs that no test can judge.
     const allowed = kinds.filter(
       (kind) =>
         user.kinds.includes(kind) &&
-        (kind !== 'explain' || (isTrusted && !NO_EXPLAINING.includes(company))),
+        (isTrusted || !CHECKED_KINDS.includes(kind)) &&
+        (kind !== 'explain' || !NO_EXPLAINING.includes(company)),
     );
     if (this.#isReviewer(id)) {
       this.#lendSamples({
@@ -796,13 +814,13 @@ export class Desk {
            SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
          AND NOT EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
-             jobs.kind != 'explain'
-             -- Nobody checks their own draft, or says twice that they cannot tell. Whoever wrote
+             jobs.kind NOT IN ('explain', 'source')
+             -- Nobody checks their own work, or says twice that they cannot tell. Whoever wrote
              -- one that was refused may write it again.
              OR (id = jobs.about AND NOT (?6 AND company != ?4))
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
-         AND (?7 OR kind != 'explain' OR about IS NULL)
+         AND (?7 OR kind NOT IN ('explain', 'source') OR about IS NULL)
          AND (kind != 'explain' OR about IS NOT NULL
            OR coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?10)
          -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
@@ -812,9 +830,9 @@ export class Desk {
            OR EXISTS (SELECT 1 FROM answers AS draft JOIN identities USING (user_id)
              WHERE draft.id = jobs.about
                AND provider || ':' || account IN (SELECT value FROM json_each(?9))))
-         -- An explanation is long work, so two people never write the same one.
+         -- These are long work, so two people never do the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
-           < CASE WHEN answers = 0 AND kind != 'explain' THEN 2 ELSE 1 END
+           < CASE WHEN answers = 0 AND kind NOT IN ('explain', 'source') THEN 2 ELSE 1 END
          -- A proof needs a second company, so one more answer from the only company is no help.
          AND (kind != 'claim' OR answers = 0 OR EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
@@ -831,7 +849,7 @@ export class Desk {
       company,
       Math.min(count, left - allOut),
       this.#mayCheckOwn(id) ? 1 : 0,
-      NO_CHECKING.includes(company) ? 0 : 1,
+      NO_CHECKING.includes(company) || NO_EXPLAINING.includes(company) ? 0 : 1,
       this.#isVouched(id) ? 1 : 0,
       JSON.stringify(this.#vouched),
       // An empty pattern fits no address of a source.
@@ -911,10 +929,11 @@ export class Desk {
       .map((row) => {
         const job = one<Job>(row.payload);
         const isExplain = job.kind === 'explain';
-        const find = row.find && !isExplain ? one<NewsAnswer>(row.find) : null;
+        const isSource = job.kind === 'source';
+        const find = row.find && !isExplain && !isSource ? one<NewsAnswer>(row.find) : null;
         return {
           job,
-          asks: row.about ? (isExplain ? 'check' : 'review') : job.kind,
+          asks: !row.about ? job.kind : isExplain ? 'check' : isSource ? 'vet' : 'review',
           company: row.company as Company,
           find: find && {
             url: find.source_url as string,
@@ -923,6 +942,8 @@ export class Desk {
           },
           draft: row.find && isExplain ? one<Draft>(row.find) : null,
           refused: isExplain && !row.about ? this.#refusedDraft(job.id) : null,
+          list: row.find && isSource ? one<FoundList>(row.find) : null,
+          refused_lists: isSource && !row.about ? this.#refusedLists(job.id) : [],
           text: row.text as string | null,
           helper: row.helper as string | null,
           expires_at: Number(row.expires_at),
@@ -942,6 +963,56 @@ export class Desk {
       .all("SELECT answer FROM answers WHERE about = ? AND outcome = 'confirmed'", row.id as string)
       .flatMap(({ answer }) => one<DraftReview>(answer).issues);
     return { draft: one<Draft>(row.answer), issues };
+  }
+
+  #refusedLists(job: string): Task['refused_lists'] {
+    return this.#store
+      .all(
+        `SELECT find.answer, look.answer AS look FROM answers AS find
+         JOIN answers AS look ON look.about = find.id AND look.outcome = 'confirmed'
+         WHERE find.job_id = ? AND find.outcome = 'not_confirmed' ORDER BY find.sent_at`,
+        job,
+      )
+      .map(({ answer, look }) => ({
+        url: one<FoundList>(answer).source_url,
+        reason: one<ListReview>(look).reason,
+      }));
+  }
+
+  /** Lists that we read already or left out for a reason, from the site's build. */
+  setKnownLists(pages: readonly string[]): void {
+    this.#note('known_lists', pages);
+  }
+
+  /** Why a list that an agent found is no news to us, or null. */
+  knownList(url: string): 'read' | 'found' | null {
+    const page = samePage(url);
+    const known = this.#first("SELECT value FROM facts WHERE name = 'known_lists'");
+    if (known && one<string[]>(known.value).includes(page)) return 'read';
+    return this.foundLists().some(({ list }) => samePage(list.source_url) === page)
+      ? 'found'
+      : null;
+  }
+
+  /** Lists that agents found, the newest first, without those that a check refused. */
+  foundLists() {
+    return this.#store
+      .all(
+        `SELECT jobs.payload, answers.answer, answers.company, answers.outcome, answers.sent_at
+         FROM answers JOIN jobs ON jobs.id = answers.job_id
+         WHERE jobs.kind = 'source' AND answers.about IS NULL
+           AND answers.outcome IN ('waiting', 'confirmed')
+           AND json_extract(answers.answer, '$.result') = 'list'
+         ORDER BY answers.sent_at DESC, answers.rowid DESC LIMIT 5000`,
+      )
+      .map((row) => ({
+        job: one<Extract<Job, { kind: 'source' }>>(row.payload),
+        list: one<FoundList>(row.answer),
+        company: row.company as Company,
+        /** Whether a second agent opened it and agreed. */
+        checked: row.outcome === 'confirmed',
+        sent_at: Number(row.sent_at),
+      }));
   }
 
   keepText(user: string, job: string, text: string): void {
@@ -1064,7 +1135,7 @@ export class Desk {
           user: row.user_id as string,
           trusted: this.isTrusted(row.user_id as string),
           company: row.company as string,
-          checks_own: kind === 'explain' && this.#mayCheckOwn(row.user_id as string),
+          checks_own: CHECKED_KINDS.includes(kind) && this.#mayCheckOwn(row.user_id as string),
           vouched: kind === 'explain' && this.#isVouched(row.user_id as string),
           about: row.about as string | null,
           quote: row.quote as QuoteState,
@@ -1121,7 +1192,7 @@ export class Desk {
   results(): JobView[] {
     return this.#store
       .all(
-        `SELECT * FROM jobs WHERE result IS NOT NULL AND kind != 'explain'
+        `SELECT * FROM jobs WHERE result IS NOT NULL AND kind NOT IN ('explain', 'source')
          ORDER BY decided_at DESC, id LIMIT 20000`,
       )
       .map(viewOf);
@@ -1260,13 +1331,13 @@ export class Desk {
 const agentJobOf = (row: Row): AgentJob => ({
   kind: row.kind as JobKind,
   is_review: row.about !== null,
-  problem: row.problem as string,
+  problem: row.problem as string | null,
   question: row.question as string,
 });
 
 const workOf = (row: Row): Work => ({
   job_id: row.job_id as string,
-  problem: row.problem as string,
+  problem: row.problem as string | null,
   kind: row.kind as JobKind,
   is_review: row.about !== null,
   title: row.title as string,

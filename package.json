@@ -23,6 +23,7 @@
     "resolve": "node packages/pipeline/src/cli.ts resolve",
     "claims": "node packages/pipeline/src/cli.ts claims",
     "discover": "node packages/pipeline/src/cli.ts discover",
+    "leads": "node packages/pipeline/src/cli.ts leads",
     "scout": "node packages/pipeline/src/cli.ts scout",
     "derive": "node packages/pipeline/src/cli.ts derive",
     "preview": "node packages/pipeline/src/cli.ts preview",

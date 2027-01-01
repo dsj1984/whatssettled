@@ -509,6 +509,7 @@ describe('the overview of jobs', () => {
       { ...none, kind: 'year', done: 1 },
       { ...none, kind: 'news' },
       { ...none, kind: 'explain' },
+      { ...none, kind: 'source' },
     ]);
     expect(during.out).toEqual([
       { user: second, app: null, company: 'google', kind: 'claim', n: 2, until: NOW + 2 * DAY },

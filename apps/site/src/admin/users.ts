@@ -27,12 +27,14 @@ export const KINDS: Record<JobKind, string> = {
   year: 'Years',
   news: 'News',
   explain: 'Explanations',
+  source: 'Sources',
 };
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
   year: 'Looked for a year',
   news: 'Looked for news',
   explain: 'Drafted an explanation',
+  source: 'Looked for a list',
 };
 export const AIS: Record<string, string> = {
   openai: 'OpenAI',

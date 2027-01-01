@@ -4,16 +4,15 @@ import { ID_PATTERNS } from './ids.ts';
 // The small jobs that volunteers' agents can do. The site's build picks them from the record
 // and publishes them at /data/jobs.json. apps/my reads that file and hands them out.
 
-export const JOB_KINDS = ['claim', 'year', 'news', 'explain'] as const;
+export const JOB_KINDS = ['claim', 'year', 'news', 'explain', 'source'] as const;
 export type JobKind = (typeof JOB_KINDS)[number];
 
 /** Work of priority 1 goes first. A job that names none stands at `USUAL_PRIORITY`. */
 export const LAST_PRIORITY = 4;
 export const USUAL_PRIORITY = 3;
 
-const shared = {
-  id: z.string().regex(/^(?:claim|year|news|explain)-[A-Za-z0-9.-]{1,120}$/),
-  problem: z.string().regex(ID_PATTERNS.problem),
+const about = {
+  id: z.string().regex(/^(?:claim|year|news|explain|source)-[A-Za-z0-9.-]{1,120}$/),
   title: z.string().min(1),
   /** The question in one plain line, where we have one. */
   question: z.string().min(1).nullable(),
@@ -21,6 +20,12 @@ const shared = {
   fields: z.array(z.string().min(1)),
   priority: z.int().min(1).max(LAST_PRIORITY).optional(),
 };
+const shared = { ...about, problem: z.string().regex(ID_PATTERNS.problem) };
+
+const pageSchema = z.strictObject({
+  name: z.string().min(1),
+  url: z.url({ protocol: /^https?$/ }),
+});
 
 export const jobSchema = z.discriminatedUnion('kind', [
   z.strictObject({
@@ -54,6 +59,25 @@ export const jobSchema = z.discriminatedUnion('kind', [
     /** A finding is what one paper reported, and the text explains that study. */
     about: z.enum(['question', 'finding']).default('question'),
   }),
+  /** Looks for a list of questions that could become a source, so it has no page of ours. */
+  z.strictObject({
+    ...about,
+    kind: z.literal('source'),
+    problem: z.null(),
+    /**
+     * `search`: look for a list on this subject. `links`: follow what a source of ours links
+     * and cites. `judge`: see whether a paper that our papers lead to holds a list.
+     */
+    way: z.enum(['search', 'links', 'judge']),
+    /** What the list should hold. */
+    holds: z.enum(['open', 'settled', 'any']),
+    /** The subject, or the kind of list, in words. */
+    subject: z.string().min(1),
+    /** Where to start: our source, or the paper. */
+    page: pageSchema.nullable(),
+    /** Sources on this subject that we read already. */
+    known: z.array(pageSchema).max(20),
+  }),
 ]);
 export type Job = z.infer<typeof jobSchema>;
 
@@ -64,6 +88,8 @@ export const jobsFileSchema = z.strictObject({
   fields: z.record(z.string(), z.string()),
   /** The most useful of each kind first. */
   jobs: z.array(jobSchema),
+  /** Pages and papers that we read already or left out for a reason, as `samePage` writes them. */
+  known_lists: z.array(z.string()).default([]),
 });
 export type JobsFile = z.infer<typeof jobsFileSchema>;
 
@@ -73,12 +99,12 @@ export type JobsFile = z.infer<typeof jobsFileSchema>;
  */
 export function readJobsFile(
   value: unknown,
-): Pick<JobsFile, 'fields' | 'jobs'> & { skipped: number } {
-  const { fields, jobs } = z
-    .object({ fields: jobsFileSchema.shape.fields, jobs: z.array(z.unknown()) })
+): Pick<JobsFile, 'fields' | 'jobs' | 'known_lists'> & { skipped: number } {
+  const { fields, known_lists, jobs } = z
+    .object({ ...jobsFileSchema.shape, jobs: z.array(z.unknown()) })
     .parse(value);
   const read = jobs.flatMap((job) => jobSchema.safeParse(job).data ?? []);
-  return { fields, jobs: read, skipped: jobs.length - read.length };
+  return { fields, known_lists, jobs: read, skipped: jobs.length - read.length };
 }
 
 /**
@@ -92,3 +118,19 @@ export const samplesFileSchema = z.strictObject({
   proofs: z.array(jobSchema),
 });
 export type SamplesFile = z.infer<typeof samplesFileSchema>;
+
+/** One spelling for the addresses of a page, and for a paper its DOI wherever it is. */
+export function samePage(address: string): string {
+  const { hostname, pathname, search } = new URL(address);
+  const doi = /10\.\d{4,9}\/[^\s?#]+/.exec(decoded(pathname))?.[0];
+  if (doi) return doi.toLowerCase().replace(/\/(?:full|abstract|pdf|epdf|html)?$/, '');
+  return `${hostname.replace(/^www\./, '')}${pathname.replace(/\/$/, '')}${search}`.toLowerCase();
+}
+
+function decoded(path: string): string {
+  try {
+    return decodeURIComponent(path);
+  } catch {
+    return path;
+  }
+}

@@ -5,7 +5,8 @@ export interface AgentJob {
   kind: JobKind;
   /** Whether it checks what another agent found or wrote. */
   is_review: boolean;
-  problem: string;
+  /** Null for a job about no single question. */
+  problem: string | null;
   /** In one plain line, or the title where we have no such line. */
   question: string;
 }
