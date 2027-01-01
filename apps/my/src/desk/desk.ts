@@ -12,6 +12,7 @@ import type {
 } from '@whatssettled/core/volunteers';
 import type { PassedDraft } from '../drafts.ts';
 import type { Answer, AnswerKind, Company, Draft, DraftReview, NewsAnswer } from './answers.ts';
+import { type CopiedTable, type CopyPage, copyPage, putBack } from './copies.ts';
 import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
 import {
   ENOUGH_TESTS,
@@ -612,13 +613,41 @@ export class Desk {
     this.#note('fields', fields);
   }
 
-  /** Whether the list of jobs still arrives. */
-  health(): { open_jobs: number; test_jobs: number; synced_at: number | null } {
-    const synced = this.#first("SELECT value FROM facts WHERE name = 'synced_at'")?.value;
+  // Backups
+
+  copyPage(table: CopiedTable, after: number): CopyPage {
+    return copyPage(this.#store, table, after);
+  }
+
+  /** Only into a desk that nobody has used. */
+  putBack(table: CopiedTable, rows: readonly Row[]): void {
+    putBack(this.#store, table, rows);
+  }
+
+  noteBackup(now: number): void {
+    this.#note('backup_at', now);
+  }
+
+  hasPeople(): boolean {
+    return this.#count('SELECT count(*) AS n FROM users') > 0;
+  }
+
+  /** Whether the list of jobs still arrives, and when the last copy of all this was made. */
+  health(): {
+    open_jobs: number;
+    test_jobs: number;
+    synced_at: number | null;
+    backup_at: number | null;
+  } {
+    const timeOf = (name: string) => {
+      const value = this.#first('SELECT value FROM facts WHERE name = ?', name)?.value;
+      return value ? one<number>(value) : null;
+    };
     return {
       open_jobs: this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'open'"),
       test_jobs: this.#count("SELECT count(*) AS n FROM jobs WHERE state = 'known'"),
-      synced_at: synced ? one<number>(synced) : null,
+      synced_at: timeOf('synced_at'),
+      backup_at: timeOf('backup_at'),
     };
   }
 

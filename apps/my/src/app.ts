@@ -80,6 +80,8 @@ const MONTH = 30 * 86_400;
 const NOW = '/now.json';
 /** How long one answer to it serves everybody, so that visitors do not each ask the desk. */
 const NOW_LASTS = 20_000;
+/** The same for everybody who is not signed in, so one answer may serve them all for a minute. */
+const SHARED = /^\/(?:jobs(?:\/[^/]+)?|(?:results|drafts|health)\.json)$/;
 const COOKIE = { path: '/', secure: true, httpOnly: true, sameSite: 'Lax' } as const;
 
 /** Only a path of our own, so that a link cannot send somebody elsewhere after signing in. */
@@ -145,7 +147,12 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     const token = getCookie(c, SESSION);
     c.set('user', token ? await setup.desk.userBySession(await sha256(token), setup.now()) : null);
     await next();
-    if (c.req.path !== NOW) c.res.headers.set('Cache-Control', 'private, no-store');
+    if (c.req.path !== NOW) {
+      const isShared = c.res.ok && !c.get('user') && SHARED.test(c.req.path);
+      // Only the gate keeps it. A browser asks again, since somebody may sign in meanwhile.
+      const lasts = isShared ? 'public, max-age=0, s-maxage=60' : 'private, no-store';
+      c.res.headers.set('Cache-Control', lasts);
+    }
     if (!setup.open) c.res.headers.set('X-Robots-Tag', 'noindex');
   });
   app.use(csrf());
@@ -217,9 +224,14 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
   // For monitor.yml. Without test jobs nobody's answers would ever count.
   app.get('/health.json', async (c) => {
     const { desk, now } = c.get('setup');
-    const { open_jobs, test_jobs, synced_at } = await desk.health();
-    const minutes = synced_at === null ? null : Math.round((now() - synced_at) / 60_000);
-    return c.json({ open_jobs, test_jobs, minutes_since_sync: minutes });
+    const { open_jobs, test_jobs, synced_at, backup_at } = await desk.health();
+    const minutes = (at: number | null) => (at === null ? null : Math.round((now() - at) / 60_000));
+    return c.json({
+      open_jobs,
+      test_jobs,
+      minutes_since_sync: minutes(synced_at),
+      minutes_since_backup: minutes(backup_at),
+    });
   });
   for (const { path } of POLICIES) app.get(path, (c) => c.redirect(SITE + path, 301));
 

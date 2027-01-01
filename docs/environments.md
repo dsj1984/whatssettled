@@ -47,8 +47,10 @@ configuration from code that is already merged.
 | R2 bucket `whatssettled-downloads` | Public bulk files, and under `assets/` the stylesheets, scripts and fonts of every version. The Worker serves those to a page that loads while a deploy is under way. Under `admin/` one file that is not public: how many pages were complete, by day | `publish-downloads.ts`, at the first deploy |
 | Access application for `whatssettled.com/admin` | Who may sign in, by email address, for 24 hours at a time. The deploy token cannot change it | By hand, in the dashboard under Zero Trust |
 | Durable Object `DeskObject` of `whatssettled-my` | Volunteers' accounts, settings and answers, and the jobs. Cloudflare can restore any moment of the last 30 days | `apps/my/wrangler.jsonc`, at the first deploy |
+| R2 bucket `whatssettled-my-backups` | A copy of `DeskObject` for each of the last 28 days, without sessions. **Private** | `my.yml`, at the first deploy after 2027-01-01 |
 | KV namespace `OAUTH_KV` of `whatssettled-my` | Hashed tokens of the AI apps that volunteers connected | Same |
 | Rate limit namespace `7201` | Forms and sign-ins of `apps/my`, per person or address | Same |
+| Rate limit namespaces `7202`, `7203`, `7204` | Requests of connected agents per person, all other requests per address, and new AI apps per address, in `apps/my` | Same |
 | Rate limit namespaces `7101` and `7102` | API requests per address, in production and in previews | `wrangler.jsonc` |
 
 ## Domains and DNS

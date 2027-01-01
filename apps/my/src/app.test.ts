@@ -230,7 +230,12 @@ describe('before it opens', () => {
 
   it('says whether the jobs still arrive', async () => {
     const health = await (await new Visitor().ask('/health.json')).json();
-    expect(health).toEqual({ open_jobs: 3, test_jobs: 0, minutes_since_sync: 0 });
+    expect(health).toEqual({
+      open_jobs: 3,
+      test_jobs: 0,
+      minutes_since_sync: 0,
+      minutes_since_backup: null,
+    });
   });
 
   it('tells the site what agents do, asking the desk once for many visitors', async () => {
@@ -395,6 +400,19 @@ describe('work', () => {
       web[`https://left.test/api/problems/${entry}`] = () => new Response('', { status: 500 });
     expect(await (await agentOf(await visitor(1))).take(1)).toMatch(/year-P2|news-P3/);
   });
+});
+
+it('lets a copy serve strangers for a minute, and nobody who is signed in', async () => {
+  const [stranger, one] = [new Visitor(), await visitor(1)];
+  const lasts = async (who: Visitor, path: string) =>
+    (await who.ask(path)).headers.get('Cache-Control');
+  for (const path of ['/jobs', '/jobs/claim-P1', '/results.json', '/drafts.json', '/health.json']) {
+    expect(await lasts(stranger, path), path).toBe('public, max-age=0, s-maxage=60');
+    expect(await lasts(one, path), path).toBe('private, no-store');
+  }
+  for (const path of ['/', '/settings', '/jobs/none', '/drafts.json?since=x', '/auth/github']) {
+    expect(await lasts(stranger, path), path).toBe('private, no-store');
+  }
 });
 
 it('takes an explanation, has it checked, and publishes it', async () => {

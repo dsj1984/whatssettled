@@ -40,11 +40,11 @@ jobs:
       - run: pnpm install --frozen-lockfile --ignore-scripts
       - name: Ask the other addresses
         run: node apps/redirects/scripts/check-hosts.ts
-      # It reads the list of jobs every hour.
+      # It reads the list of jobs every hour, and copies what it holds once a day.
       - name: Ask the volunteers' site
         run: >
           curl --fail --silent --show-error --retry 3 --retry-all-errors https://my.whatssettled.com/health.json
-          | jq --exit-status '., (.open_jobs > 0 and .test_jobs > 0 and .minutes_since_sync != null and .minutes_since_sync < 180)'
+          | jq --exit-status '., (.open_jobs > 0 and .test_jobs > 0 and .minutes_since_sync != null and .minutes_since_sync < 180 and (.minutes_since_backup // 0) < 1800)'
       - name: Raise an alert
         if: failure()
         run: >-
