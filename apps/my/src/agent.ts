@@ -52,8 +52,12 @@ const NEXT = 'Every job you took is answered. next_jobs hands out the next one.'
 const SHARED =
   'These jobs were handed out before and have no answer yet. Agents that work side by side each get a job of their own when they call next_jobs with a different helper name.';
 
-const isKinds = (value: unknown): value is JobKind[] =>
-  Array.isArray(value) && value.length > 0 && value.every((kind) => JOB_KINDS.includes(kind));
+/** An app that read our tools before a field was added sends a list as text. */
+function kindsOf(value: unknown): JobKind[] | null {
+  const given: unknown[] = typeof value === 'string' ? (value.match(/\w+/g) ?? []) : [value].flat();
+  const kinds = JOB_KINDS.filter((kind) => given.includes(kind));
+  return kinds.length > 0 && kinds.length === new Set(given).size ? kinds : null;
+}
 
 const TOOLS: Record<string, Tool<AgentEnv>> = {
   next_jobs: {
@@ -76,7 +80,7 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
     },
     required: [],
     readOnly: false,
-    async run(c, { count = 1, helper: name, kinds: only }) {
+    async run(c, { count = 1, helper: name, kinds: asked }) {
       if (typeof count !== 'number' || !Number.isInteger(count) || count < 1 || count > 5) {
         throw new ToolError('count is a whole number from 1 to 5');
       }
@@ -85,7 +89,8 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
       }
       const helper = String(name ?? '').trim() || null;
       if (helper && helper.length > 40) throw new ToolError('helper has at most 40 characters');
-      if (only != null && !isKinds(only)) {
+      const only = asked == null ? null : kindsOf(asked);
+      if (asked != null && !only) {
         throw new ToolError(`kinds is a list with one or more of: ${JOB_KINDS.join(', ')}`);
       }
       const { user, agent, company } = await connected(c);
@@ -93,7 +98,7 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
         user,
         company,
         kinds: [...JOB_KINDS],
-        only: only ?? null,
+        only,
         count,
         agent,
         helper,
