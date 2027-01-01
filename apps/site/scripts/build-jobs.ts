@@ -1,10 +1,12 @@
-import { existsSync, readFileSync } from 'node:fs';
-import { type ListLeads, listLeadsSchema } from '@whatssettled/core';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { type ListLeads, listLeadsSchema, reviewPapersSchema } from '@whatssettled/core';
 import { jobsFile, samplesFile } from '../src/jobs/build.ts';
 import { siteIndex } from '../src/lib/site-data.ts';
 import { writeFiles } from './dist.ts';
 
 const AUDIT = new URL('../../../docs/design/data-source-audit.md', import.meta.url);
+
+const REVIEWS = new URL('../../../curation/review-passages/', import.meta.url);
 
 /** `LEADS_FILE` is state/list-leads.json of the data repository. Before its first search there is none. */
 function leads(): { leads?: ListLeads } {
@@ -16,7 +18,13 @@ function leads(): { leads?: ListLeads } {
 
 /** The small jobs for volunteers' agents. apps/my reads this file every hour. */
 export async function buildJobs(): Promise<void> {
-  const file = jobsFile(siteIndex(), { ...leads(), audit: readFileSync(AUDIT, 'utf8') });
+  const file = jobsFile(siteIndex(), {
+    ...leads(),
+    audit: readFileSync(AUDIT, 'utf8'),
+    reviews: readdirSync(REVIEWS).map((name) =>
+      reviewPapersSchema.parse(JSON.parse(readFileSync(new URL(name, REVIEWS), 'utf8'))),
+    ),
+  });
   const samples = samplesFile(siteIndex());
   // Published again, so that the next build has them when the portal does not answer.
   const { volunteers } = siteIndex();

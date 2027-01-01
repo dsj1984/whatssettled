@@ -1,6 +1,6 @@
 import type { JobKind } from '@whatssettled/core/jobs';
 import type { Answer, ClaimAnswer, NewsAnswer, ReviewAnswer, YearAnswer } from './answers.ts';
-import { decideDraft, decideList } from './drafts.ts';
+import { decideDraft, decideFind } from './drafts.ts';
 
 // When the answers to a job agree. Computed from all of them each time, so an answer never
 // depends on what was decided before it.
@@ -39,6 +39,8 @@ export type Result =
   | { draft: string }
   /** The answer that holds a list of questions, or null when there is none. */
   | { list: string | null }
+  /** The answer that holds a question from a review, or null when it has none for us. */
+  | { asked: string | null }
   | { found: true; date: string; source_url: string; is_quote_found: boolean };
 
 export interface Decision {
@@ -206,7 +208,8 @@ function decideNews(given: readonly Given[]): Decision {
 
 export function decide(kind: JobKind, given: readonly Given[]): Decision {
   if (kind === 'explain') return decideDraft(given);
-  if (kind === 'source') return decideList(given);
+  if (kind === 'source') return decideFind(given, (list) => ({ list }));
+  if (kind === 'passage') return decideFind(given, (asked) => ({ asked }));
   if (kind === 'news') return decideNews(given);
   if (kind === 'year') return decideYear(given);
   return byVotes(given, claimVote, twoCompanies, ([one]) => ({

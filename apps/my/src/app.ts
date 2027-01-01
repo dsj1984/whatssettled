@@ -428,6 +428,23 @@ export function createApp(setupOf: (env: object) => Setup): Hono<AppEnv> {
     return c.json({ license: 'CC BY 4.0', finds });
   });
 
+  /** Open questions from reviews that two agents agree on. None reaches the site by itself. */
+  app.get('/questions.json', whenOpen, async (c) => {
+    const questions = (await c.get('setup').desk.foundQuestions()).map(({ job, asked, ...row }) => {
+      const { summary: _, passages: __, ...paper } = job.paper;
+      return {
+        fields: job.fields,
+        question: asked.question,
+        quote: asked.quote,
+        topic: asked.topic,
+        paper,
+        company: row.company,
+        decided_at: new Date(row.decided_at).toISOString(),
+      };
+    });
+    return c.json({ license: 'CC BY 4.0', questions });
+  });
+
   // Work
 
   app.use('/work/*', signedIn);

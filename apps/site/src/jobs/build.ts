@@ -3,7 +3,9 @@ import {
   type JobsFile,
   type ListLeads,
   type Problem,
+  type ReviewPapers,
   type SamplesFile,
+  samePage,
   shortHash,
 } from '@whatssettled/core';
 import { Wordings } from '@whatssettled/explain/volunteers';
@@ -145,13 +147,33 @@ export interface JobsFrom {
   leads?: ListLeads;
   /** The text of the source audit. */
   audit?: string;
+  /** Reviews that call something open, from curation/review-passages. */
+  reviews?: readonly ReviewPapers[];
+}
+
+/** One for each review that we hold no question of yet. */
+function passageJobs(index: SiteIndex, reviews: readonly ReviewPapers[]): Job[] {
+  const read = new Set(index.data.positions.map(({ source_url }) => samePage(source_url)));
+  return reviews.flatMap(({ field, papers }) =>
+    papers
+      .filter(({ doi }) => !read.has(samePage(`https://doi.org/${doi}`)))
+      .map((paper) => ({
+        id: `passage-${paper.id.toLowerCase()}`,
+        kind: 'passage' as const,
+        problem: null,
+        title: paper.title,
+        question: null,
+        fields: index.fields.has(field) ? [field] : [],
+        paper,
+      })),
+  );
 }
 
 const NO_LEADS: ListLeads = { searched_at: null, after: null, leads: [] };
 
 export function jobsFile(
   index: SiteIndex,
-  { leads = NO_LEADS, audit = '' }: JobsFrom = {},
+  { leads = NO_LEADS, audit = '', reviews = [] }: JobsFrom = {},
 ): JobsFile {
   const problems = allowedProblems(index);
   const month = index.asOf.slice(0, 7);
@@ -174,6 +196,7 @@ export function jobsFile(
       ),
     ...explainJobs(index),
     ...sourceJobs(index, leads),
+    ...passageJobs(index, reviews),
   ];
   const places = new Map(activeProblems(index).map(({ id }, place) => [id, place]));
   const fields = [...new Set(jobs.flatMap((job) => job.fields))].sort();

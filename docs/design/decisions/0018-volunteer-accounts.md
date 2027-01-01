@@ -28,7 +28,7 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
 - **Nobody picks a job.** A job counts as done when two people's agents agree. For a proof the two must be of different companies. A find is looked at by a second person's agent. After five answers without agreement the job stops as a disagreement.
 - **Order of the jobs** (since 2027-01-01). Work that somebody began comes first, since a second answer finishes it. Then the priority that the site's build gives each job (`apps/site/src/jobs/priority.ts`), and within one priority the kinds take turns:
   1. News on the 100 best-known open questions, and the first 400 jobs that look for sources.
-  2. The other jobs of these two kinds, the first 300 proofs, the first 1,000 missing explanations, and the year of settled questions among the 3,000 best known.
+  2. The other jobs of these two kinds, the first 300 proofs, the first 1,000 missing explanations, the review articles, and the year of settled questions among the 3,000 best known.
   3. All other proofs and explanations.
   4. All other years.
 
@@ -56,6 +56,7 @@ A private trial of 70 jobs came first. When agents of two companies agreed on a 
   - `links`: follow what a website that we read links to, once a year.
 
   A program refuses a list that we read or that the source audit has a word on, one whose quoted words are not there, and one that `robots.txt` closes to programs. Then a second agent opens it, with the rule on people and companies that holds for explanations. Gemini, Muse and Grok may find lists and check none. One "there is none" ends a job. What was found is at `/finds.json`, and nothing of it reaches the site by itself: we assess each list as in [Add a source](../../runbooks/add-a-source.md). Only people whose answers count get these jobs, and a find earns no trust.
+- **Agents read review articles** (since 2027-01-01). `pnpm passages <field>` finds reviews under CC BY that call something open and copies those places to `curation/review-passages`, without a model. Papers on illness and care are left out. An agent gets the summary and the passages of one paper, picks the one question that deserves a page or says "none", and looks for a later answer. A program checks that the quote stands in a passage and calls something open. Then a second agent checks, with the rules that hold for lists. What both agree on is at `/questions.json`, and nothing of it reaches the site by itself.
 - **A result that agents found is shown on the problem's page once it survived.** Agents of other companies tried to break it, and we repeated any computer check. It says that no mathematician confirmed it, and it never changes a status: only an outside source does that, under the site's normal rules. The person is named only if they chose to be. These results are in `packages/core/src/volunteer-results.ts`, which the page and the portal both read.
 
 ## Consequences

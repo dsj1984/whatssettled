@@ -13,12 +13,13 @@ const WELL_KNOWN = 3000;
 
 /**
  * 1: could change today what a well-known page says, or bring many questions at once.
- * 2: fills a gap on a page that many read, checks a proof, or looks for more sources.
+ * 2: fills a gap on a page that many read, checks a proof, or looks for more sources or questions.
  * 3: the same for the other pages.
  * 4: the year on a page that few look for, such as an element that was never one.
  */
 function priorityOf({ kind }: Job, nth: number, place: number): number {
   if (kind === 'source') return nth < FIRST_SOURCES ? 1 : 2;
+  if (kind === 'passage') return 2;
   if (kind === 'news') return nth < FIRST_NEWS ? 1 : 2;
   if (kind === 'claim') return nth < FIRST_PROOFS ? 2 : 3;
   if (kind === 'explain') return nth < FIRST_EXPLAINED ? 2 : 3;

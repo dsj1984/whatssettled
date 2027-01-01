@@ -75,6 +75,9 @@ const ILLNESS = new RegExp(
   'iu',
 );
 
+/** Whether a text about people names an illness, so that the rules for medicine hold for it. */
+export const namesIllness = (text: string): boolean => ILLNESS.test(text);
+
 /** Whether a field with this number, such as `fields/27`, is about health itself. */
 export function isMedicalSubject(openalexId: string | null): boolean {
   return openalexId !== null && MEDICAL_SUBJECTS.has(openalexId);
