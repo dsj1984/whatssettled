@@ -152,6 +152,8 @@ it('tells an agent what to answer, in a form that we can read', () => {
     refused: null,
     list: null,
     refused_lists: [],
+    asked: null,
+    refused_questions: [],
     text: null,
     helper: null,
     expires_at: 0,

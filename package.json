@@ -24,6 +24,7 @@
     "claims": "node packages/pipeline/src/cli.ts claims",
     "discover": "node packages/pipeline/src/cli.ts discover",
     "leads": "node packages/pipeline/src/cli.ts leads",
+    "passages": "node packages/pipeline/src/cli.ts passages",
     "scout": "node packages/pipeline/src/cli.ts scout",
     "derive": "node packages/pipeline/src/cli.ts derive",
     "preview": "node packages/pipeline/src/cli.ts preview",

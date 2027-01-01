@@ -1,8 +1,10 @@
+import { existsSync, globSync, readFileSync, writeFileSync } from 'node:fs';
 import { mkdtemp, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { createHttpClient, GitHubIssues } from '@whatssettled/adapter-kit';
+import { reviewPapersSchema } from '@whatssettled/core';
 import { RecordStore } from '@whatssettled/core/record-store';
 import {
   createReferenceReader,
@@ -25,6 +27,7 @@ import { discoverState } from './discover/state.ts';
 import { ingest, type SourceReport } from './ingest.ts';
 import { findLeads } from './leads/index.ts';
 import { leadState } from './leads/state.ts';
+import { findReviews } from './passages/index.ts';
 import { preview } from './preview.ts';
 import { replay } from './replay.ts';
 import {
@@ -54,6 +57,7 @@ const USAGE = `Usage:
   pnpm discover [--data dir] [--send]
   pnpm scout [--data dir]
   pnpm leads [--data dir] [--batches n]
+  pnpm passages <field> [--most n]
   pnpm derive [--data dir]
   pnpm preview --out dir [--data dir]
   pnpm queue [<id> same|variant|different] [--data dir]
@@ -66,6 +70,8 @@ With --send it only sends what waits for the reader, which costs money.
 scout looks once a month for repositories that could become a source, which costs money.
 leads follows once a month the references of the papers that our sources rest on, and keeps
 papers that may hold a list of questions. Volunteers' agents judge them. It costs nothing.
+passages adds review articles of a field that call something open to curation/review-passages.
+Volunteers' agents say whether a question there deserves a page. It costs nothing.
 derive computes disagreements, headlines and changes from what is saved.
 preview writes a copy where sources in shadow and closed fields have their pages, to look
 at them before they are published. Then: pnpm build:db <dir> <file>, and build the site with
@@ -344,6 +350,40 @@ async function runLeads(args: string[]): Promise<void> {
   await alert([report]);
 }
 
+async function runPassages(args: string[]): Promise<void> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { most: { type: 'string', default: '100' } },
+  });
+  const [field] = positionals;
+  if (!field) throw new Error(USAGE);
+  const file = path.join(repoRoot, 'curation/review-passages', `${field}.json`);
+  const papers = existsSync(file)
+    ? reviewPapersSchema.parse(JSON.parse(readFileSync(file, 'utf8'))).papers
+    : [];
+  // A paper that an adapter quotes already is named after its number.
+  const quoted = globSync('packages/adapters/*/papers/PMC*.json', { cwd: repoRoot });
+  const known = new Set([
+    ...papers.map(({ id }) => id),
+    ...quoted.map((name) => path.basename(name, '.json')),
+  ]);
+  const found = await findReviews(
+    {
+      search: createHttpClient({ minIntervalMs: 10_000 }),
+      texts: createHttpClient({ minIntervalMs: 200 }),
+      log: console.log,
+    },
+    field,
+    known,
+    Number(values.most),
+    new Date().getUTCFullYear(),
+  );
+  const all = { field, papers: [...papers, ...found] };
+  writeFileSync(file, `${JSON.stringify(all, null, 2)}\n`);
+  console.log(`Added ${found.length} papers, ${all.papers.length} in all.`);
+}
+
 async function runDerive(args: string[]): Promise<void> {
   console.log(formatDerive(await derive(readDataArgs(args).store)));
 }
@@ -386,6 +426,7 @@ try {
   else if (command === 'discover') await runDiscover(rest);
   else if (command === 'scout') await runScout(rest);
   else if (command === 'leads') await runLeads(rest);
+  else if (command === 'passages') await runPassages(rest);
   else if (command === 'derive') await runDerive(rest);
   else if (command === 'preview') await runPreview(rest);
   else if (command === 'queue') await runQueue(rest);

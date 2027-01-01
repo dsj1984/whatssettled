@@ -21,6 +21,7 @@ import type { PassedDraft } from '../drafts.ts';
 import type {
   Answer,
   AnswerKind,
+  AskedQuestion,
   Company,
   Draft,
   DraftReview,
@@ -88,7 +89,9 @@ const NO_EXPLAINING: readonly Company[] = ['google'];
  */
 const NO_CHECKING: readonly Company[] = ['meta', 'xai'];
 /** What one agent writes or finds, and another then checks. No test tells how good it is. */
-const CHECKED_KINDS: readonly JobKind[] = ['explain', 'source'];
+const CHECKED_KINDS: readonly JobKind[] = ['explain', 'source', 'passage'];
+/** The same for a query, such as `kind IN ('explain')`. */
+const CHECKED = `(${CHECKED_KINDS.map((kind) => `'${kind}'`).join(', ')})`;
 /**
  * Where a company does badly or well as a writer, by the address of the source. Of Muse's first
  * drafts 3 of 41 passed on named theorems, a third on the older open questions, and 57 of 79 on
@@ -154,6 +157,10 @@ export interface Task {
   list: FoundList | null;
   /** Lists for this job that a check refused, and why. */
   refused_lists: { url: string; reason: string }[];
+  /** The question from a review to look at. */
+  asked: AskedQuestion | null;
+  /** Questions from this review that a check refused, and why. */
+  refused_questions: { question: string; reason: string }[];
   /** The texts of a proof, kept only while somebody holds the job. */
   text: string | null;
   helper: string | null;
@@ -814,13 +821,13 @@ export class Desk {
            SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
          AND NOT EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
-             jobs.kind NOT IN ('explain', 'source')
+             jobs.kind NOT IN ${CHECKED}
              -- Nobody checks their own work, or says twice that they cannot tell. Whoever wrote
              -- one that was refused may write it again.
              OR (id = jobs.about AND NOT (?6 AND company != ?4))
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
-         AND (?7 OR kind NOT IN ('explain', 'source') OR about IS NULL)
+         AND (?7 OR kind NOT IN ${CHECKED} OR about IS NULL)
          AND (kind != 'explain' OR about IS NOT NULL
            OR coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?10)
          -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
@@ -832,7 +839,7 @@ export class Desk {
                AND provider || ':' || account IN (SELECT value FROM json_each(?9))))
          -- These are long work, so two people never do the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
-           < CASE WHEN answers = 0 AND kind NOT IN ('explain', 'source') THEN 2 ELSE 1 END
+           < CASE WHEN answers = 0 AND kind NOT IN ${CHECKED} THEN 2 ELSE 1 END
          -- A proof needs a second company, so one more answer from the only company is no help.
          AND (kind != 'claim' OR answers = 0 OR EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
@@ -930,10 +937,20 @@ export class Desk {
         const job = one<Job>(row.payload);
         const isExplain = job.kind === 'explain';
         const isSource = job.kind === 'source';
-        const find = row.find && !isExplain && !isSource ? one<NewsAnswer>(row.find) : null;
+        const isPassage = job.kind === 'passage';
+        const find =
+          row.find && !CHECKED_KINDS.includes(job.kind) ? one<NewsAnswer>(row.find) : null;
         return {
           job,
-          asks: !row.about ? job.kind : isExplain ? 'check' : isSource ? 'vet' : 'review',
+          asks: !row.about
+            ? job.kind
+            : isExplain
+              ? 'check'
+              : isSource
+                ? 'vet'
+                : isPassage
+                  ? 'weigh'
+                  : 'review',
           company: row.company as Company,
           find: find && {
             url: find.source_url as string,
@@ -943,7 +960,21 @@ export class Desk {
           draft: row.find && isExplain ? one<Draft>(row.find) : null,
           refused: isExplain && !row.about ? this.#refusedDraft(job.id) : null,
           list: row.find && isSource ? one<FoundList>(row.find) : null,
-          refused_lists: isSource && !row.about ? this.#refusedLists(job.id) : [],
+          refused_lists:
+            isSource && !row.about
+              ? this.#refusedFinds<FoundList>(job.id).map(({ find: { source_url }, reason }) => ({
+                  url: source_url,
+                  reason,
+                }))
+              : [],
+          asked: row.find && isPassage ? one<AskedQuestion>(row.find) : null,
+          refused_questions:
+            isPassage && !row.about
+              ? this.#refusedFinds<AskedQuestion>(job.id).map(({ find: { question }, reason }) => ({
+                  question,
+                  reason,
+                }))
+              : [],
           text: row.text as string | null,
           helper: row.helper as string | null,
           expires_at: Number(row.expires_at),
@@ -965,7 +996,8 @@ export class Desk {
     return { draft: one<Draft>(row.answer), issues };
   }
 
-  #refusedLists(job: string): Task['refused_lists'] {
+  /** What agents found for a job and a check refused, with the reason. */
+  #refusedFinds<Find>(job: string): { find: Find; reason: string }[] {
     return this.#store
       .all(
         `SELECT find.answer, look.answer AS look FROM answers AS find
@@ -974,7 +1006,7 @@ export class Desk {
         job,
       )
       .map(({ answer, look }) => ({
-        url: one<FoundList>(answer).source_url,
+        find: one<Find>(answer),
         reason: one<ListReview>(look).reason,
       }));
   }
@@ -992,6 +1024,23 @@ export class Desk {
     return this.foundLists().some(({ list }) => samePage(list.source_url) === page)
       ? 'found'
       : null;
+  }
+
+  /** Questions from reviews that a second agent agreed with, the newest first. */
+  foundQuestions() {
+    return this.#store
+      .all(
+        `SELECT jobs.payload, answers.answer, answers.company, jobs.decided_at
+         FROM answers JOIN jobs ON jobs.id = answers.job_id
+         WHERE jobs.kind = 'passage' AND answers.id = json_extract(jobs.result, '$.asked')
+         ORDER BY jobs.decided_at DESC, jobs.id LIMIT 5000`,
+      )
+      .map((row) => ({
+        job: one<Extract<Job, { kind: 'passage' }>>(row.payload),
+        asked: one<AskedQuestion>(row.answer),
+        company: row.company as Company,
+        decided_at: Number(row.decided_at),
+      }));
   }
 
   /** Lists that agents found, the newest first, without those that a check refused. */
@@ -1192,7 +1241,7 @@ export class Desk {
   results(): JobView[] {
     return this.#store
       .all(
-        `SELECT * FROM jobs WHERE result IS NOT NULL AND kind NOT IN ('explain', 'source')
+        `SELECT * FROM jobs WHERE result IS NOT NULL AND kind NOT IN ${CHECKED}
          ORDER BY decided_at DESC, id LIMIT 20000`,
       )
       .map(viewOf);

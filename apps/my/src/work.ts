@@ -3,6 +3,7 @@ import type { Refusal, RemoteDesk, TakeAsk, Task } from './desk/desk.ts';
 import type { Outcome, QuoteState } from './desk/rules.ts';
 import { draftProblems, reviewProblem, withLine } from './drafts.ts';
 import { listProblem } from './lists.ts';
+import { passageProblem } from './passages.ts';
 import { checkQuote } from './quotes.ts';
 import { readStatement } from './statements.ts';
 
@@ -106,6 +107,14 @@ export async function sendAnswers(
         const problem =
           'result' in answer && answer.result === 'list'
             ? await listProblem(fetch, desk, task.job, answer)
+            : null;
+        return problem ? { job, problem } : { job, model: model ?? null, answer, quote: 'none' };
+      }
+      if (task.job.kind === 'passage') {
+        const { answer } = read;
+        const problem =
+          'result' in answer && answer.result === 'question'
+            ? passageProblem(task.job.paper, answer)
             : null;
         return problem ? { job, problem } : { job, model: model ?? null, answer, quote: 'none' };
       }

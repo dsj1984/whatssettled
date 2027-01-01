@@ -10,6 +10,7 @@ export const KIND: Record<JobKind, string> = {
   news: 'Look for news',
   explain: 'Explain a question',
   source: 'Find a list',
+  passage: 'Read a review',
 };
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
@@ -17,6 +18,7 @@ const DONE: Record<JobKind, string> = {
   news: 'Looked for news',
   explain: 'Drafted an explanation',
   source: 'Looked for a list',
+  passage: 'Read a review',
 };
 export const doneOf = ({ kind, is_review }: Work) =>
   is_review ? (kind === 'explain' ? 'Checked a draft' : 'Checked a find') : DONE[kind];
@@ -28,6 +30,7 @@ export const ASKS: Record<JobKind, string> = {
   news: 'Is there an important new result on this question?',
   explain: 'What does this question ask, and why does it matter? In plain words, with sources.',
   source: 'Is there a good list of open or settled questions here that we do not read yet?',
+  passage: 'Does this review article name an open question that belongs in the record?',
 };
 
 export const STATE: Record<JobState, string> = {
@@ -62,6 +65,7 @@ const VERDICT = {
 export function resultText(result: Result): string {
   if ('draft' in result) return 'An explanation passed its check.';
   if ('list' in result) return result.list ? 'A list was found.' : 'No list found.';
+  if ('asked' in result) return result.asked ? 'A question was found.' : 'No question found.';
   if ('verdict' in result) return VERDICT[result.verdict];
   if ('year' in result) {
     if (result.year === null) return 'No single year.';

@@ -85,6 +85,10 @@ const STEPS: readonly (readonly string[])[] = [
     `UPDATE users SET kinds = json_insert(kinds, '$[#]', 'source')
      WHERE json_array_length(kinds) = 4`,
   ],
+  [
+    `UPDATE users SET kinds = json_insert(kinds, '$[#]', 'passage')
+     WHERE json_array_length(kinds) = 5`,
+  ],
 ];
 
 export function migrate(store: Store): void {

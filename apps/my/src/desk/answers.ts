@@ -186,7 +186,34 @@ const vet = z.object({
   reason,
 });
 
-export const ANSWERS = { claim, year, news, review, explain, check, source: list, vet };
+/** One open question that a review names, in plain words, or the word that it has none for us. */
+const passage = z.discriminatedUnion('result', [
+  z.object({
+    result: z.literal('question'),
+    question: text(200)
+      .endsWith('?', 'The question ends with a question mark')
+      .refine((words) => words.split(/\s+/).length <= 25, 'The question has at most 25 words'),
+    /** From the passages in the job, not from a page. */
+    quote,
+    topic: text(60),
+    looked_at: pages.refine((all) => all.length > 0, 'List the pages that you opened'),
+    reason,
+  }),
+  z.object({ result: z.literal('none'), reason }),
+]);
+
+export const ANSWERS = {
+  claim,
+  year,
+  news,
+  review,
+  explain,
+  check,
+  source: list,
+  vet,
+  passage,
+  weigh: vet,
+};
 export type AnswerKind = keyof typeof ANSWERS;
 
 export type ClaimAnswer = z.infer<typeof claim>;
@@ -199,6 +226,8 @@ export type DraftReview = z.infer<typeof check>;
 export type ListAnswer = z.infer<typeof list>;
 export type FoundList = Extract<ListAnswer, { result: 'list' }>;
 export type ListReview = z.infer<typeof vet>;
+export type PassageAnswer = z.infer<typeof passage>;
+export type AskedQuestion = Extract<PassageAnswer, { result: 'question' }>;
 export type Answer =
   | ClaimAnswer
   | YearAnswer
@@ -207,7 +236,8 @@ export type Answer =
   | ExplainAnswer
   | DraftReview
   | ListAnswer
-  | ListReview;
+  | ListReview
+  | PassageAnswer;
 
 /** The fields that go around every answer. */
 export const envelopeSchema = z.object({

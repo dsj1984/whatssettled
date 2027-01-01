@@ -4,7 +4,7 @@ import { ID_PATTERNS } from './ids.ts';
 // The small jobs that volunteers' agents can do. The site's build picks them from the record
 // and publishes them at /data/jobs.json. apps/my reads that file and hands them out.
 
-export const JOB_KINDS = ['claim', 'year', 'news', 'explain', 'source'] as const;
+export const JOB_KINDS = ['claim', 'year', 'news', 'explain', 'source', 'passage'] as const;
 export type JobKind = (typeof JOB_KINDS)[number];
 
 /** Work of priority 1 goes first. A job that names none stands at `USUAL_PRIORITY`. */
@@ -12,7 +12,7 @@ export const LAST_PRIORITY = 4;
 export const USUAL_PRIORITY = 3;
 
 const about = {
-  id: z.string().regex(/^(?:claim|year|news|explain|source)-[A-Za-z0-9.-]{1,120}$/),
+  id: z.string().regex(/^(?:claim|year|news|explain|source|passage)-[A-Za-z0-9.-]{1,120}$/),
   title: z.string().min(1),
   /** The question in one plain line, where we have one. */
   question: z.string().min(1).nullable(),
@@ -26,6 +26,32 @@ const pageSchema = z.strictObject({
   name: z.string().min(1),
   url: z.url({ protocol: /^https?$/ }),
 });
+
+/** A review article that calls something open, and the places where it does. All of it is CC BY. */
+export const reviewPaperSchema = z.strictObject({
+  /** Its number at PubMed Central. */
+  id: z.string().regex(/^PMC\d+$/),
+  doi: z.string().startsWith('10.'),
+  title: z.string().min(1),
+  authors: z.string().min(1),
+  published: z.iso.date(),
+  license: z.string().regex(/^CC-BY-\d\.\d$/),
+  summary: z.string().min(1),
+  passages: z.array(z.string().min(1)).min(1).max(5),
+});
+export type ReviewPaper = z.infer<typeof reviewPaperSchema>;
+
+/** One file for each field, in curation/review-passages. `pnpm passages` writes it. */
+export const reviewPapersSchema = z.strictObject({
+  /** A whole field of ours, such as `psychology`. */
+  field: z.string().min(1),
+  papers: z.array(reviewPaperSchema),
+});
+export type ReviewPapers = z.infer<typeof reviewPapersSchema>;
+
+/** Words that call something open. Where none of them stands, a quote proves nothing. */
+export const CALLS_OPEN =
+  /\b(?:open (?:\w+ ){0,2}questions?|(?:outstanding|unanswered|unresolved) (?:\w+ )?(?:questions?|issues?|problems?)|(?:remains?|is|are|still) (?:(?:an|largely|still|to be|yet|relatively|currently|poorly|somewhat|as yet) )*(?:open|unclear|unknown|unresolved|uncertain|unanswered|unexplored|debated|elusive|determined|established)|not (?:yet |been |fully |well |currently )*(?:known|understood|clear)|little is known|question remains|leav(?:es|ing) (?:open|unclear))\b/i;
 
 export const jobSchema = z.discriminatedUnion('kind', [
   z.strictObject({
@@ -77,6 +103,13 @@ export const jobSchema = z.discriminatedUnion('kind', [
     page: pageSchema.nullable(),
     /** Sources on this subject that we read already. */
     known: z.array(pageSchema).max(20),
+  }),
+  /** Reads what a review calls open, and words the one question that is worth a page. */
+  z.strictObject({
+    ...about,
+    kind: z.literal('passage'),
+    problem: z.null(),
+    paper: reviewPaperSchema,
   }),
 ]);
 export type Job = z.infer<typeof jobSchema>;

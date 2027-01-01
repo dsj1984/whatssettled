@@ -1,5 +1,5 @@
-import type { Company, ExplainAnswer, ListAnswer, ReviewAnswer } from './answers.ts';
-import type { Decision, Given, Outcome } from './rules.ts';
+import type { Company, ExplainAnswer, ListAnswer, PassageAnswer, ReviewAnswer } from './answers.ts';
+import type { Decision, Given, Outcome, Result } from './rules.ts';
 
 // When an explanation that an agent wrote may go on its page. One agent writes it and another
 // tries to prove it wrong. A refused one goes back to be written again.
@@ -70,21 +70,24 @@ export function decideDraft(given: readonly Given[]): Decision {
 }
 
 /**
- * When a list of questions holds: once a second agent, far enough from the finder, opened it and
- * says so. One "there is none" is enough. It costs little to miss a list, and a subject that
- * still lacks one comes again the next month.
+ * When a list of questions, or a question from a review, holds: once a second agent, far enough
+ * from the finder, looked at it and says so. One "there is none" is enough, since it costs little
+ * to miss one. A subject that still lacks a list comes again the next month.
  */
-export function decideList(given: readonly Given[]): Decision {
+export function decideFind(
+  given: readonly Given[],
+  resultOf: (find: string | null) => Result,
+): Decision {
   const outcomes = new Map<string, Outcome>(given.map(({ id }) => [id, 'waiting']));
   const says = (one: Given) => (one.answer as ReviewAnswer).holds;
   let failed = 0;
   let waiting: Given | null = null;
   for (const find of given) {
     if (find.about) continue;
-    if ((find.answer as ListAnswer).result === 'none') {
+    if ((find.answer as ListAnswer | PassageAnswer).result === 'none') {
       if (!find.trusted) continue;
       outcomes.set(find.id, 'confirmed');
-      return { state: 'confirmed', result: { list: null }, about: null, outcomes };
+      return { state: 'confirmed', result: resultOf(null), about: null, outcomes };
     }
     const looks = given.filter(({ about }) => about === find.id);
     const unsure = looks.filter((look) => says(look) === 'unsure');
@@ -98,7 +101,7 @@ export function decideList(given: readonly Given[]): Decision {
       }
     }
     if (verdict === 'yes') {
-      return { state: 'confirmed', result: { list: find.id }, about: null, outcomes };
+      return { state: 'confirmed', result: resultOf(find.id), about: null, outcomes };
     }
     if (verdict === 'no') failed += 1;
     else if (unsure.length >= MOST_UNSURE) {

@@ -28,6 +28,7 @@ export const KINDS: Record<JobKind, string> = {
   news: 'News',
   explain: 'Explanations',
   source: 'Sources',
+  passage: 'Reviews',
 };
 const DONE: Record<JobKind, string> = {
   claim: 'Checked a proof',
@@ -35,6 +36,7 @@ const DONE: Record<JobKind, string> = {
   news: 'Looked for news',
   explain: 'Drafted an explanation',
   source: 'Looked for a list',
+  passage: 'Read a review',
 };
 export const AIS: Record<string, string> = {
   openai: 'OpenAI',

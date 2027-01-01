@@ -235,3 +235,23 @@ describe('the jobs that look for more sources', () => {
     }
   });
 });
+
+it('hands out a review once, and never one that we quote already', () => {
+  const quoted = states.data.positions.find(({ source_url }) => source_url.includes('doi.org/10.'));
+  const paper = {
+    id: 'PMC1',
+    doi: '10.1000/voices',
+    title: 'Voices of machines',
+    authors: 'Wu and Cai',
+    published: '2026-04-14',
+    license: 'CC-BY-4.0',
+    summary: 'We review voices.',
+    passages: ['Whether voices differ remains an open question.'],
+  };
+  const papers = [paper];
+  if (quoted) papers.push({ ...paper, id: 'PMC2', doi: samePage(quoted.source_url) });
+  const { jobs } = jobsFile(states, { reviews: [{ field: 'nowhere', papers }] });
+  expect(jobs.filter(({ kind }) => kind === 'passage')).toEqual([
+    expect.objectContaining({ id: 'passage-pmc1', problem: null, fields: [], priority: 2, paper }),
+  ]);
+});
