@@ -162,7 +162,7 @@ export function samePage(address: string): string {
     return `10.48550/arxiv.${preprint.toLowerCase()}`;
   }
   const copy = /\/articles\/(pmc\d+)/i.exec(pathname)?.[1];
-  if (copy && hostname.endsWith('ncbi.nlm.nih.gov')) {
+  if (copy && /(?:^|\.)ncbi\.nlm\.nih\.gov$/.test(hostname)) {
     return `pmc.ncbi.nlm.nih.gov/articles/${copy.toLowerCase()}`;
   }
   const doi = /10\.\d{4,9}\/[^\s?#]+/.exec(decoded(pathname))?.[0];
