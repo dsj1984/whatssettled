@@ -1,5 +1,11 @@
 import type { AgentJob, AtWork } from '@whatssettled/core/at-work';
-import { JOB_KINDS, type Job, type JobKind } from '@whatssettled/core/jobs';
+import {
+  JOB_KINDS,
+  type Job,
+  type JobKind,
+  LAST_PRIORITY,
+  USUAL_PRIORITY,
+} from '@whatssettled/core/jobs';
 import type {
   JobCount,
   JobDay,
@@ -79,6 +85,11 @@ const NO_CHECKING: readonly Company[] = ['meta', 'xai'];
 const WRITES: Partial<Record<Company, { never: string; first: string }>> = {
   meta: { never: '%://1000-plus.github.io/%', first: '%/FormalConjectures/Mathoverflow/%' },
 };
+/**
+ * When so many explanations by AIs of one company wait for a check that they cannot give
+ * themselves, more of them help least. Until fewer wait, these AIs write new ones last.
+ */
+export const MANY_WAITING = 100;
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
 const RULES = 4;
 /** The share of all tests of a person that must be right for more than the first step. */
@@ -449,7 +460,7 @@ export class Desk {
       const known = new Map(
         this.#store
           .all(
-            "SELECT id, rank, payload, state FROM jobs WHERE state NOT IN ('closed', 'gone', 'known')",
+            "SELECT id, rank, priority, payload, state FROM jobs WHERE state NOT IN ('closed', 'gone', 'known')",
           )
           .map((row) => [row.id as string, row]),
       );
@@ -461,19 +472,23 @@ export class Desk {
         throw new Error(`The new list keeps only ${kept} of ${before} jobs`);
       }
       const totals = { added: 0, changed: 0, gone: 0 };
-      const ranks = new Map<JobKind, number>();
+      const ranks = new Map<string, number>();
       for (const job of jobs) {
-        // Counted within its kind, so that the kinds take turns.
-        const rank = ranks.get(job.kind) ?? 0;
-        ranks.set(job.kind, rank + 1);
+        const { priority = USUAL_PRIORITY } = job;
+        // Counted within its kind, so that the kinds of one priority take turns.
+        const line = `${priority} ${job.kind}`;
+        const rank = ranks.get(line) ?? 0;
+        ranks.set(line, rank + 1);
         const payload = JSON.stringify(job);
         const before = known.get(job.id);
         known.delete(job.id);
-        if (before?.payload === payload && before.rank === rank) continue;
+        const isSame = before?.payload === payload && before.priority === priority;
+        if (isSame && before.rank === rank) continue;
         this.#store.all(
-          `INSERT INTO jobs (id, kind, title, fields, rank, payload) VALUES (?, ?, ?, ?, ?, ?)
+          `INSERT INTO jobs (id, kind, title, fields, rank, payload, priority)
+           VALUES (?, ?, ?, ?, ?, ?, ?)
            ON CONFLICT (id) DO UPDATE SET title = excluded.title, fields = excluded.fields,
-             rank = excluded.rank, payload = excluded.payload, known = NULL,
+             rank = excluded.rank, priority = excluded.priority, payload = excluded.payload, known = NULL,
              state = CASE WHEN jobs.state IN ('gone', 'known') THEN 'open' ELSE jobs.state END`,
           job.id,
           job.kind,
@@ -481,6 +496,7 @@ export class Desk {
           JSON.stringify(job.fields),
           rank,
           payload,
+          priority,
         );
         totals[before ? 'changed' : 'added'] += 1;
       }
@@ -725,7 +741,8 @@ export class Desk {
 
   /**
    * Hands out jobs. Nobody picks a certain one, because then two accounts of one person could
-   * confirm each other. Jobs that wait for a second answer come first.
+   * confirm each other. Jobs that wait for a second answer come first, then those that the site
+   * says help most.
    */
   take({ user: id, company, kinds, count: wanted, agent, helper = null, now }: TakeAsk): Taken {
     const user = this.user(id);
@@ -802,6 +819,10 @@ export class Desk {
          AND (kind != 'claim' OR answers = 0 OR EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
        ORDER BY answers > 0 DESC,
+         CASE WHEN kind = 'explain' AND ?12 THEN ${LAST_PRIORITY + 1}
+           -- What a company does less well comes one step later.
+           ELSE priority + (kind = 'explain' AND ?11 != ''
+             AND coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?11) END,
          kind = 'explain' AND coalesce(json_extract(payload, '$.source.url'), '') LIKE ?11 DESC,
          rank, kind LIMIT ?5`,
       JSON.stringify(allowed),
@@ -816,6 +837,7 @@ export class Desk {
       // An empty pattern fits no address of a source.
       WRITES[company]?.never ?? '',
       WRITES[company]?.first ?? '',
+      this.#waitingDrafts(company) >= MANY_WAITING ? 1 : 0,
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
@@ -825,6 +847,15 @@ export class Desk {
       this.#lend(sample ?? (row.id as string), about, { user: id, company, agent, helper, now });
     }
     return { ok: true, tasks: own() };
+  }
+
+  /** Explanations by AIs of this company that wait for a check by another. */
+  #waitingDrafts(company: Company): number {
+    return this.#count(
+      `SELECT count(*) AS n FROM jobs JOIN answers ON answers.id = jobs.about
+       WHERE jobs.kind = 'explain' AND jobs.state = 'open' AND answers.company = ?`,
+      company,
+    );
   }
 
   #lend(
@@ -923,9 +954,13 @@ export class Desk {
     else this.#store.all('DELETE FROM leases WHERE user_id = ?', user);
   }
 
-  /** Puts a job further back in line, until the next list from the site puts it in its place. */
+  /** Puts a job at the end of the line, until the next list from the site puts it in its place. */
   postpone(job: string): void {
-    this.#store.all('UPDATE jobs SET rank = rank + 1000 WHERE id = ?', job);
+    this.#store.all(
+      'UPDATE jobs SET rank = rank + 1000, priority = ? WHERE id = ?',
+      LAST_PRIORITY,
+      job,
+    );
     this.#store.all('DELETE FROM leases WHERE job_id = ?', job);
   }
 
@@ -1063,7 +1098,8 @@ export class Desk {
   listJobs({ kind, state, page }: { kind: JobKind | null; state: JobState; page: number }) {
     const where = 'state = ?1 AND (?2 IS NULL OR kind = ?2)';
     const total = this.#count(`SELECT count(*) AS n FROM jobs WHERE ${where}`, state, kind);
-    const order = state === 'open' ? 'answers > 0 DESC, rank, kind' : 'decided_at DESC, id';
+    const order =
+      state === 'open' ? 'answers > 0 DESC, priority, rank, kind' : 'decided_at DESC, id';
     const jobs = this.#store
       .all(
         `SELECT * FROM jobs WHERE ${where} ORDER BY ${order} LIMIT ?3 OFFSET ?4`,

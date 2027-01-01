@@ -275,6 +275,38 @@ describe('handing out jobs', () => {
     expect(ids(take(user, 'openai', { count: 5 }))).toEqual(['claim-P2', 'year-P2']);
   });
 
+  it('hands out the highest priority first, and begun work before that', () => {
+    const jobs = [yearJob(1), yearJob(2), claimJob(3), claimJob(4)];
+    const sync = (priorities: number[]) =>
+      desk.sync(
+        jobs.map((job, n) => ({ ...job, priority: priorities[n] ?? 3 })),
+        NOW,
+      );
+    sync([4, 2, 2, 1]);
+    const first = person();
+    expect(ids(take(first, 'openai', { count: 4 }))).toEqual([
+      'claim-P4',
+      'claim-P3',
+      'year-P2',
+      'year-P1',
+    ]);
+    desk.giveBack(first);
+    // A new list can change the order.
+    sync([1, 2, 3, 4]);
+    expect(ids(take(first, 'openai', { count: 1 }))).toEqual(['year-P1']);
+    desk.giveBack(first);
+    take(first, 'openai', { count: 4 });
+    desk.answer({
+      user: first,
+      job: 'claim-P4',
+      model: null,
+      answer: verdict('full'),
+      quote: 'none',
+      now: NOW,
+    });
+    expect(ids(take(person(), 'anthropic', { count: 2 }))).toEqual(['claim-P4', 'year-P1']);
+  });
+
   it('puts jobs that wait for a second answer first', () => {
     desk.sync([yearJob(1), yearJob(2)], NOW);
     const early = person();
@@ -422,7 +454,7 @@ describe('people', () => {
       answers: 'id job_id user_id company model agent_id about answer quote outcome sent_at test',
       facts: 'name value',
       identities: 'provider account user_id',
-      jobs: 'id kind title fields rank payload state about result answers decided_at known',
+      jobs: 'id kind title fields rank payload state about result answers decided_at known priority',
       leases: 'job_id user_id about company agent_id text expires_at helper',
       sessions: 'token_hash user_id expires_at',
       steps: 'step',

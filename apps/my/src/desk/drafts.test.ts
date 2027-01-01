@@ -1,7 +1,8 @@
+import type { Job } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { EXPLAIN_JOB, SAMPLE_DRAFT, SAMPLE_JOBS } from '../testing.ts';
 import type { Answer, Company } from './answers.ts';
-import { Desk } from './desk.ts';
+import { Desk, MANY_WAITING } from './desk.ts';
 import { decideDraft } from './drafts.ts';
 import type { Given } from './rules.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
@@ -190,6 +191,38 @@ describe('an explanation', () => {
     drafted();
     expect(take(checker, 'google')).toEqual([]);
     expect(take(checker, 'anthropic')).toMatchObject([{ asks: 'check' }]);
+  });
+
+  it('comes last for a company whose explanations pile up without a check', () => {
+    const jobs = Array.from({ length: MANY_WAITING + 1 }, (_, n) => ({
+      ...EXPLAIN_JOB,
+      id: `explain-P${n + 1}-aaaaaaaa`,
+      problem: `P${n + 1}`,
+      priority: 1,
+    }));
+    const other = { ...(SAMPLE_JOBS.find(({ kind }) => kind === 'year') as Job), priority: 4 };
+    desk.sync([...jobs, other], NOW);
+    const writer = person();
+    const next = (company: Company) => {
+      const ask = { user: writer, company, count: 1, agent: null, now: NOW };
+      const taken = desk.take({ ...ask, kinds: ['explain', 'year'] });
+      return taken.ok ? taken.tasks[0]?.job.id : undefined;
+    };
+    for (let n = 0; n < MANY_WAITING; n++) {
+      const job = next('openai') ?? '';
+      expect(job).toMatch(/^explain/);
+      desk.answer({
+        user: writer,
+        job,
+        model: null,
+        answer: SAMPLE_DRAFT,
+        quote: 'none',
+        now: NOW,
+      });
+    }
+    expect(next('openai')).toBe(other.id);
+    desk.giveBack(writer);
+    expect(next('meta')).toMatch(/^explain/);
   });
 
   it('stays open for the others when one agent cannot write it', () => {
