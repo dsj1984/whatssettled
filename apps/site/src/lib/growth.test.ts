@@ -1,5 +1,14 @@
 import { expect, it } from 'vitest';
-import { growthOf, HEIGHT, inPercent, scaleText, shareAt, topOf } from './growth.ts';
+import {
+  growthOf,
+  HEIGHT,
+  inPercent,
+  marksOf,
+  scaleText,
+  shareAt,
+  since,
+  topOf,
+} from './growth.ts';
 
 const history = { undated: 10, years: [0, 10, 30] };
 
@@ -23,4 +32,11 @@ it('draws from the undated floor to the share of today', () => {
 
 it('says nothing or everything only when it is so', () => {
   expect([0, 0.2, 0.5, 36.6, 99.8].map(inPercent)).toEqual(['0%', '<1%', '1%', '37%', '99%']);
+});
+
+it('starts a chart at a later year', () => {
+  expect(since(history, 1)).toEqual({ undated: 10, years: [10, 30] });
+  expect(marksOf(2000, 2027)).toEqual([2000, 2005, 2010, 2015, 2020]);
+  expect(marksOf(2010, 2027)).toEqual([2010, 2015, 2020, 2025]);
+  expect(marksOf(2020, 2027)).toEqual([2020, 2022, 2024, 2026]);
 });

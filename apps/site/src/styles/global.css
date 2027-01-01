@@ -660,6 +660,17 @@ body[data-area="all"] {
     padding-inline: 1.75rem;
     font-size: 1.0625rem;
   }
+  /* A page whose first action stands beside its title. */
+  .with-act {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem 2rem;
+  }
+  .with-act .join {
+    margin: 0;
+  }
   .give {
     margin: 1.75rem 0 0.875rem;
   }
@@ -2032,6 +2043,10 @@ body[data-area="all"] {
   .discs .on + .on + .on {
     animation-delay: 1.8s;
   }
+  .at-work .agents a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+  }
   .at-work .doing {
     grid-row: 2;
     grid-column: 1 / -1;
@@ -2212,9 +2227,6 @@ body[data-area="all"] {
     font-size: 0.9375rem;
     line-height: 1.35;
   }
-  .after-rings {
-    margin-top: 1.5rem;
-  }
   .settled {
     margin-bottom: 1.75rem;
     padding: 1.5rem 1.75rem;
@@ -2358,7 +2370,7 @@ body[data-area="all"] {
     stroke-width: 2;
   }
 
-  /* How the settled share grew: one large chart, and a small one for each domain or field. */
+  /* How the settled share grew. */
   .overtime {
     --area: var(--math);
     padding-block: 1.5rem 1rem;
@@ -2384,12 +2396,6 @@ body[data-area="all"] {
     display: grid;
     grid-template-columns: 16.5rem minmax(0, 1fr);
     gap: 2.25rem;
-  }
-  .overtime-up {
-    min-height: 1.5rem;
-    margin: 0;
-    font-size: 0.9375rem;
-    color: var(--ink-2);
   }
   .overtime-says h2 {
     margin: 0;
@@ -2481,42 +2487,6 @@ body[data-area="all"] {
     stroke: var(--paper);
     stroke-width: 2.5;
   }
-  .overtime-move {
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
-  }
-  .overtime-move button {
-    flex: none;
-    display: grid;
-    place-items: center;
-    width: 2.75rem;
-    height: 2.75rem;
-    padding: 0;
-    border: 0;
-    border-radius: 50%;
-    background: var(--ink);
-    color: var(--paper);
-    cursor: pointer;
-  }
-  .overtime-move button svg {
-    width: 1.125rem;
-    height: 1.125rem;
-    fill: currentColor;
-    stroke: none;
-  }
-  .overtime-move [aria-label="Play"] .pause,
-  .overtime-move [aria-label="Pause"] .play {
-    display: none;
-  }
-  .overtime-move input {
-    flex: 1;
-    height: 2.75rem;
-    margin: 0;
-    padding: 0;
-    accent-color: var(--area);
-    cursor: pointer;
-  }
   .overtime-key {
     display: flex;
     flex-wrap: wrap;
@@ -2544,113 +2514,349 @@ body[data-area="all"] {
   .overtime-key .undated {
     background: color-mix(in srgb, var(--area) 32%, var(--paper));
   }
-  .overtime-group {
-    margin-top: 2rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--line);
+  .overtime-plot .overtime-key {
+    margin: 2.5rem 0 0 3rem;
   }
-  .overtime-tiles {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2rem 2.25rem;
-    margin: 0 0 1.5rem;
-    padding: 0;
-    list-style: none;
-  }
-  .overtime-tile {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-content: end;
-    column-gap: 0.75rem;
-    margin: 0;
-  }
-  .overtime-tile .title {
-    align-self: end;
+  .overtime-key a {
+    display: inline-block;
     min-height: 1.5rem;
-    padding-block: 0.125rem;
-    font-size: 1rem;
-    line-height: 1.3;
   }
-  /* The whole tile opens its large chart. The links to its lists lie above that. */
-  .overtime-tile .title::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 0.5rem;
-  }
-  .overtime-tile .title[aria-current] {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-  }
-  .overtime-tile :is(.overtime-count, .overtime-percent) a {
-    position: relative;
-    z-index: 1;
-  }
-  .overtime .overtime-up a,
   .stack th a {
     display: inline-block;
     min-height: 1.5rem;
   }
-  .overtime-tile .overtime-count a:not(:hover) {
-    text-decoration: none;
+  /* Another year has no parts of its own, and says what became of it in their place. */
+  .overtime-parts {
+    position: relative;
   }
-  .overtime-percent {
-    align-self: end;
-    font-size: 1.75rem;
-    line-height: 1.1;
-    letter-spacing: -0.03em;
-    color: var(--ink);
-    font-variant-numeric: tabular-nums;
+  .overtime-parts[data-past] .ring-parts {
+    visibility: hidden;
   }
-  .overtime-percent a {
-    display: inline-block;
-    min-height: 1.5rem;
-    color: inherit;
-    text-decoration: none;
-  }
-  .overtime-percent a:hover {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-  }
-  .overtime-note {
-    margin: 0.75rem 0 0;
+  .overtime-today {
+    position: absolute;
+    top: 0;
+    margin: 0;
     font-size: 0.9375rem;
-    color: var(--ink-2);
   }
-  .to-ai {
-    max-width: none;
-    margin: 1.5rem 0 0;
-    text-align: center;
+  .overtime #filters {
+    margin-bottom: 1.5rem;
   }
-  .overtime-tile > :is(.overtime-count, .growth) {
-    grid-column: 1 / -1;
+  .overtime .off[hidden] {
+    display: none;
   }
-  .overtime-tile .overtime-count {
-    font-size: 0.875rem;
+  /* The domains, and beside them the fields of one. */
+  .by-domain {
+    display: grid;
+    grid-template-columns: 18.5rem minmax(0, 1fr);
+    gap: 0.5rem;
   }
-  .overtime-tile .overtime-count a {
-    white-space: nowrap;
+  .by-domain > ul:first-child {
+    --area: var(--ink);
   }
-  .overtime-tile .growth {
-    margin-block: 0.5rem 0.25rem;
-    border-bottom: 1px solid var(--line);
+  .by-domain :is(a, button) {
+    align-items: center;
   }
-  @media (scripting: enabled) {
-    .overtime-group.shut {
-      display: none;
-    }
-    .overtime-title {
-      position: absolute;
-      clip-path: inset(50%);
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
+  .by-domain > .many {
+    columns: 2;
+    border-left: 1px solid var(--line);
+    padding-left: 0.5rem;
+  }
+  .by-domain > [hidden] {
+    display: none;
+  }
+  .by-domain > .many li:first-child {
+    column-span: all;
+  }
+  .overtime .panel.short {
+    width: 12rem;
   }
   @media (scripting: none) {
-    .overtime-move {
+    .overtime #filters,
+    .queue {
       display: none;
+    }
+  }
+
+  /* The job queue: a dot for each job. What goes first is in the middle, larger and stronger. */
+  .queue {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38rem);
+    align-items: center;
+    gap: 2.5rem 4rem;
+    margin-top: 1.5rem;
+    padding-block: 2.5rem 1rem;
+    border-top: 1px solid var(--line);
+  }
+  .queue[hidden] {
+    display: none;
+  }
+  .queue h2 {
+    margin: 0;
+    font-size: 2.25rem;
+    line-height: 1.15;
+  }
+  .queue-lead {
+    margin: 0.5rem 0 0;
+    font-size: 1.125rem;
+    color: var(--ink-2);
+  }
+  .queue :is(ul, li) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .queue .queue-rings {
+    margin-block: 1.375rem;
+  }
+  .queue-rings li {
+    border-top: 1px solid var(--line);
+  }
+  .queue-rings :is(button, p) {
+    display: grid;
+    grid-template-columns: 1.625rem minmax(0, 1fr) auto;
+    gap: 0 0.875rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0.6875rem 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: 1.125rem;
+    line-height: 1.625rem;
+    text-align: left;
+  }
+  .queue-rings button {
+    cursor: pointer;
+  }
+  .queue-rings button span {
+    grid-column: 2;
+    color: var(--ink-2);
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+  .queue-rings .n {
+    color: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .queue-rings .mark {
+    display: grid;
+    place-items: center;
+    width: 1.625rem;
+    height: 1.625rem;
+    border-radius: 50%;
+    background: var(--ring);
+    color: var(--paper);
+    font-size: 0.9375rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .queue-now .mark {
+    border: 2px solid var(--ink);
+    background: radial-gradient(circle closest-side, var(--ink) 62%, transparent 66%);
+  }
+  :is(.queue-rings button, .queue .number) {
+    --ring: var(--ink);
+  }
+  :is(.queue-rings [data-ring="1"], .queue .number[data-in="1"]) {
+    --ring: color-mix(in srgb, var(--ink) 80%, var(--paper));
+  }
+  :is(.queue-rings [data-ring="2"], .queue .number[data-in="2"]) {
+    --ring: color-mix(in srgb, var(--ink) 65%, var(--paper));
+  }
+  :is(.queue-rings [data-ring="3"], .queue .number[data-in="3"]) {
+    --ring: color-mix(in srgb, var(--ink) 60%, var(--paper));
+  }
+  .queue-areas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.125rem;
+  }
+  .queue-areas li {
+    font-size: 0.875rem;
+    color: var(--ink-2);
+  }
+  .queue-areas i {
+    display: inline-block;
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-right: 0.4375rem;
+    border-radius: 50%;
+    background: var(--area);
+  }
+  .queue-areas li:last-child,
+  .queue [data-area="any"] {
+    --area: var(--edge);
+  }
+  .queue svg {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: visible;
+  }
+  .queue .ring path {
+    fill: none;
+    stroke: var(--area);
+    stroke-linecap: round;
+  }
+  .queue .ring {
+    transition: opacity 0.25s;
+    animation: arrive 0.6s;
+  }
+  .queue .ring[data-in="1"] {
+    opacity: 0.72;
+  }
+  .queue .ring[data-in="2"] {
+    opacity: 0.46;
+  }
+  .queue .ring[data-in="3"] {
+    opacity: 0.3;
+  }
+  .queue .ring.dim {
+    opacity: 0.12;
+  }
+  .queue-rings .dim .mark,
+  .queue .number.dim {
+    opacity: 0.35;
+  }
+  .queue .number circle {
+    r: 13px;
+    fill: var(--ring);
+    stroke: var(--paper);
+    stroke-width: 3;
+  }
+  .queue .number text {
+    fill: var(--paper);
+    font-size: 15px;
+    font-weight: 700;
+    text-anchor: middle;
+  }
+  .queue .reach {
+    r: 22px;
+    fill: transparent;
+  }
+  .queue .edge {
+    r: 11.5px;
+    fill: var(--card);
+    stroke: var(--ink);
+    stroke-width: 2;
+  }
+  .queue .core {
+    r: 6.5px;
+    fill: var(--area);
+  }
+  .queue .job:is(:hover, :focus-visible) .edge {
+    stroke-width: 4;
+  }
+  /* Three waves, and then it rests. */
+  .queue .wave {
+    r: 11.5px;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2;
+    opacity: 0;
+    animation: wave 1.5s ease-out 3;
+  }
+  @keyframes wave {
+    from {
+      opacity: 0.7;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(2.4);
+    }
+  }
+  .queue-job {
+    min-height: 3em;
+    max-width: 32rem;
+    margin: 1.25rem auto 0;
+    color: var(--ink-2);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .queue-job b {
+    color: var(--ink);
+  }
+  .queue-job a {
+    display: block;
+    padding-block: 0.5rem;
+    font-weight: 600;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .queue :is(.ring, .wave) {
+      transition: none;
+      animation: none;
+    }
+  }
+  @media (max-width: 1000px) {
+    .queue {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+    }
+    .queue-says {
+      display: contents;
+    }
+    .queue-drawing {
+      order: 1;
+      width: min(100%, 38rem);
+      margin-inline: auto;
+    }
+    .queue :is(.queue-rings, .queue-areas) {
+      order: 2;
+      margin-block: 0;
+    }
+  }
+  @media (max-width: 760px) {
+    .queue {
+      padding-top: 1.75rem;
+    }
+    .queue h2 {
+      font-size: 1.75rem;
+    }
+    .queue .number circle {
+      r: 16px;
+    }
+    .queue .number text {
+      font-size: 20px;
+    }
+    .queue .edge,
+    .queue .wave {
+      r: 13px;
+    }
+    .queue .core {
+      r: 7.5px;
+    }
+    .queue-job {
+      min-height: 6.5em;
+    }
+    .with-act .join,
+    .with-act .btn {
+      width: 100%;
+      justify-content: center;
+    }
+    .overtime-plot .overtime-key {
+      margin-left: 0;
+    }
+    .by-domain {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .by-domain > .many {
+      columns: auto;
+      border-left: 0;
+      border-top: 1px solid var(--line);
+      padding: 0.5rem 0 0;
+    }
+    .overtime .panel.short {
+      width: auto;
     }
   }
 
@@ -2987,13 +3193,19 @@ body[data-area="all"] {
     margin: 0;
     break-inside: avoid;
   }
-  .options a {
+  .options :is(a, button) {
     display: flex;
     gap: 0.75rem;
+    width: 100%;
     padding: 0.5rem 0.75rem;
+    border: 0;
     border-radius: 0.875rem;
+    background: none;
     color: var(--ink);
+    font-family: inherit;
     font-size: 0.9375rem;
+    text-align: left;
+    cursor: pointer;
     font-weight: 600;
     line-height: 1.35;
     text-decoration: none;
@@ -3022,7 +3234,8 @@ body[data-area="all"] {
   .options.many .sub a {
     padding-left: 1.75rem;
   }
-  .options a:hover {
+  .options :is(a, button):hover,
+  .options [aria-expanded="true"] {
     background: color-mix(in srgb, var(--ink) 5%, transparent);
   }
   .options [aria-current] {
@@ -3033,7 +3246,7 @@ body[data-area="all"] {
     content: "✓" / "";
     margin-left: auto;
   }
-  .options a:has(.n)::after {
+  .options :is(a, button):has(.n)::after {
     margin-left: 0;
   }
   .panel .label {
@@ -3511,16 +3724,6 @@ body[data-area="all"] {
     }
     .overtime-chart .growth {
       height: 13rem;
-    }
-    .overtime-tiles {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.75rem 1.25rem;
-    }
-    .overtime-percent {
-      font-size: 1.375rem;
-    }
-    .overtime-tile .overtime-count {
-      font-size: 0.8125rem;
     }
     .evidence-groups > li {
       grid-template-columns: minmax(0, 1fr) auto;

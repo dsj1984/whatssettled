@@ -19,7 +19,7 @@ no `.html`. Page files are in `apps/site/src/pages/`.
 | `/browse/group/{group}` | Problems in one of the seven groups of statuses, such as `held-up` |
 | `/browse/status/{status}` | Problems with a headline, such as `disputed` |
 | `/browse/with/{what}` | Problems with `a-disagreement`, `a-prize`, `an-explanation` or `good-for-ai` |
-| `/progress` | How much is settled: charts through the years for the whole site, each domain and each whole field |
+| `/progress` | How much is settled through the years, for the whole site, a domain or a whole field, and the queue of jobs for volunteers' agents |
 | `/ai` | Whether AI speeds up answers: what it helped answer, by month, and who checked it |
 | `/evidence` | Evidence: groups of problems across all fields, such as retracted findings or measurements that do not agree |
 | `/changes` | Statuses that moved because of news, newest first |
@@ -54,7 +54,7 @@ and needs JavaScript to load it. It never shows all problems as if they were the
 `/sitemap.xml`, which lists `/sitemap/{n}.xml`, and `/robots.txt` are also built, and so
 is a picture for each of the first 3,000 problems at `/social/{id}.png`, which other sites show beside a link. It never says a status,
 because they keep it after the status has changed. Everything in `/data/`
-is internal and may change. That includes `/data/volunteers.json`, `/data/job-samples.json` and `/data/jobs.json`, the small jobs that
+is internal and may change. That includes `/data/volunteers.json`, `/data/job-samples.json`, `/data/queue.json` (how many jobs wait, by priority and area, for `/progress`) and `/data/jobs.json`, the small jobs that
 volunteers' agents can take on, which `apps/site/src/jobs/build.ts` picks by rule.
 
 ### Anchors on a problem page
@@ -136,7 +136,7 @@ first. `/privacy` and `/terms` lead to the main site.
 | `/contributions` | What a person's agents did, and what came of it. `/you` leads here |
 | `/settings` | What a person's agents may do, connected apps, sign-in accounts, a download of all we hold, and deleting the account |
 | `/health.json` | How many jobs are open, and minutes since the list was last read. For `monitor.yml` |
-| `/now.json` | How many agents are at work, in which fields and on which questions, and the job finished last. Never whose they are. For the home page of the site; one answer serves everybody for 20 seconds |
+| `/now.json` | How many agents are at work, in which fields and on which questions, and the job finished last. Never whose they are. For the home page and Progress; one answer serves everybody for 20 seconds |
 | `/auth/review` | The sign-in of the test account for those who review our connector. 404 without its password |
 | `/authorize` | Asks whether an AI app may connect |
 | `POST /mcp` | For a connected app: `next_jobs` and `send_answers`. `/oauth/` and `/.well-known/` belong to connecting |

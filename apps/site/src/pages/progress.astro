@@ -1,32 +1,21 @@
 ---
 import Contribute from '../components/Contribute.astro';
+import JobQueue from '../components/JobQueue.astro';
 import OverTime from '../components/OverTime.astro';
 import Page from '../layouts/Page.astro';
-import { allShares, LEAST_PROBLEMS } from '../lib/settled-share.ts';
-import { siteIndex } from '../lib/site-data.ts';
-
-const { tooFew } = allShares(siteIndex());
 ---
 <Page
   section="progress"
   title="Progress | What’s Settled"
   description="The share of the problems on this site with a clear answer, for each field and over the years."
 >
-  <div class="band full">
-    <h1>Progress</h1>
-    <p class="ask">How much of what people ask has a clear answer, and how that grows.</p>
+  <div class="band full with-act">
+    <div>
+      <h1>Progress</h1>
+      <p class="ask">How much of what people ask has a clear answer, and how that grows.</p>
+    </div>
+    <Contribute />
   </div>
   <OverTime />
-  {
-    tooFew.length > 0 && (
-      <p class="dim after-rings">
-        Fields with fewer than {LEAST_PROBLEMS} problems have no chart yet:{' '}
-        {tooFew.map(({ id, name }, i) => (
-          <Fragment>{i > 0 && ', '}<a href={`/browse/field/${id}`}>{name}</a></Fragment>
-        ))}.
-      </p>
-    )
-  }
-  <p class="to-ai"><a href="/ai">How AI speeds up answers</a></p>
-  <Contribute />
+  <JobQueue />
 </Page>

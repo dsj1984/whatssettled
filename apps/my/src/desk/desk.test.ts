@@ -124,6 +124,7 @@ describe('who is at work', () => {
       is_review: false,
       problem: 'P1',
       question: 'A question',
+      field: 'mathematics',
     });
   });
 

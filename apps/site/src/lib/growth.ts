@@ -51,3 +51,16 @@ export function growthOf(history: History, top: number): Growth {
   const floor = y(history.undated);
   return { line, dated: `${line}V${floor}H0Z`, floor };
 }
+
+/** The same from a later year on. */
+export const since = ({ undated, years }: History, skip: number): History => ({
+  undated,
+  years: years.slice(skip),
+});
+
+/** The years that stand below a chart. "Today" stands at its end, so none comes close to that. */
+export function marksOf(from: number, last: number): number[] {
+  const step = last - from > 12 ? 5 : 2;
+  const years = Array.from({ length: Math.ceil((last - from) / step) }, (_, i) => from + i * step);
+  return years.filter((year) => (last - year) / (last - from) > 0.09);
+}

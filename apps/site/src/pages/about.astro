@@ -7,11 +7,14 @@ import { MOST_WITHOUT_GROUPS } from '../lib/groups.ts';
 import { INTRO_LINE } from '../lib/intro.ts';
 import { PORTAL_URL, REPOSITORY, reportUrl } from '../lib/links.ts';
 import { familyGroups } from '../lib/lists.ts';
+import { allShares, plainShare, settledText } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
 // Problem pages, the API and other sites link to the ids on this page, and to the same ones on
 // /how-it-works, which was folded into it on 2026-12-26. Move an id with its text; never drop one.
-const families = familyGroups(siteIndex()).filter(({ problems }) => problems.length > 0);
+const index = siteIndex();
+const { period } = allShares(index);
+const families = familyGroups(index).filter(({ problems }) => problems.length > 0);
 ---
 <Page
   section="about"
@@ -63,11 +66,12 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
           by, so each counts as at most {MOST_WITHOUT_GROUPS} problems.
         </p>
         <p>
-          A problem in two fields counts in both, and once in the overall number.
-          <a href="/progress">Progress</a> also shows the overall percentage with every entry counted on
-          its own. The striped part of a ring was settled recently, and that page says since when. Its
-          charts go by the year in which a source gave its answer, and measure every year against the
-          problems that we list today. An answer without a year counts from the start.
+          A problem in two fields counts in both, and once in the overall number. With every entry
+          counted on its own, that number would be {settledText(plainShare(index))}. The striped part of
+          a ring was settled recently, which now means {period}. The charts on
+          <a href="/progress">Progress</a> go by the year in which a source gave its answer, or for a
+          species the year when it was first described. They measure every year against the problems that
+          we list today. An answer without a year counts from the start.
         </p>
       </div>
     </details>

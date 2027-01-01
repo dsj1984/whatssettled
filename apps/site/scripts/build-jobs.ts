@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { type ListLeads, listLeadsSchema, reviewPapersSchema } from '@whatssettled/core';
 import { jobsFile, samplesFile } from '../src/jobs/build.ts';
+import { queueFile } from '../src/jobs/queue.ts';
 import { siteIndex } from '../src/lib/site-data.ts';
 import { writeFiles } from './dist.ts';
 
@@ -43,6 +44,7 @@ export async function buildJobs(): Promise<void> {
   const { volunteers } = siteIndex();
   await writeFiles([
     ['data/jobs.json', JSON.stringify(file)],
+    ['data/queue.json', JSON.stringify(queueFile(siteIndex(), file.jobs))],
     ['data/job-samples.json', JSON.stringify(samples)],
     ['data/volunteers.json', JSON.stringify({ license: 'CC BY 4.0', results: volunteers })],
   ]);
