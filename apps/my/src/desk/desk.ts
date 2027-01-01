@@ -68,7 +68,7 @@ const NO_EXPLAINING: readonly Company[] = ['google'];
 /** Writes explanations and checks none: it passed all of 42 drafts of which Codex refused 15. */
 const NO_CHECKING: readonly Company[] = ['meta'];
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
-const RULES = 3;
+const RULES = 4;
 /** The share of all tests of a person that must be right for more than the first step. */
 const NEARLY_ALL = 0.9;
 export const PAGE_SIZE = 50;
@@ -183,6 +183,8 @@ export class Desk {
   readonly #top: readonly string[];
   /** Accounts whose AI of one company may check an explanation by their AI of another. */
   readonly #checksOwn: readonly string[];
+  /** Accounts of which one has to write or check every explanation that passes. */
+  readonly #vouched: readonly string[];
 
   constructor(
     store: Store,
@@ -191,10 +193,12 @@ export class Desk {
       random = Math.random,
       top = [] as readonly string[],
       checksOwn = [] as readonly string[],
+      vouched = [] as readonly string[],
     } = {},
   ) {
     this.#top = top;
     this.#checksOwn = checksOwn;
+    this.#vouched = vouched;
     this.#store = store;
     this.#needed = needed;
     this.#random = random;
@@ -362,6 +366,10 @@ export class Desk {
     return this.accounts(user).some((account) => this.#checksOwn.includes(account));
   }
 
+  #isVouched(user: string): boolean {
+    return this.accounts(user).some((account) => this.#vouched.includes(account));
+  }
+
   /** Everything we hold about one person, but for the answers. */
   exportUser(id: string) {
     return {
@@ -392,9 +400,19 @@ export class Desk {
       }));
   }
 
-  /** The answers stay, because others were checked against them, under a name that leads nowhere. */
-  deleteUser(id: string): void {
+  /**
+   * The answers stay, because others were checked against them, under a name that leads nowhere.
+   * Those that still wait go, or somebody could come back as another person and confirm them.
+   */
+  deleteUser(id: string, now: number): void {
     this.#store.transaction(() => {
+      const waiting = "user_id = ? AND outcome = 'waiting' AND test IS NULL";
+      const jobs = this.#store.all(`SELECT DISTINCT job_id FROM answers WHERE ${waiting}`, id);
+      this.#store.all(
+        `DELETE FROM leases WHERE about IN (SELECT id FROM answers WHERE ${waiting})`,
+        id,
+      );
+      this.#store.all(`DELETE FROM answers WHERE ${waiting}`, id);
       this.#store.all(
         'UPDATE answers SET user_id = ?, agent_id = NULL WHERE user_id = ?',
         crypto.randomUUID(),
@@ -404,6 +422,7 @@ export class Desk {
         this.#store.all(`DELETE FROM ${table} WHERE user_id = ?`, id);
       }
       this.#store.all('DELETE FROM users WHERE id = ?', id);
+      for (const { job_id } of jobs) this.#decide(job_id as string, now);
     });
   }
 
@@ -727,6 +746,13 @@ export class Desk {
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
          AND (?7 OR kind != 'explain' OR about IS NULL)
+         -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
+         AND (?8 OR kind != 'explain' OR about IS NULL
+           OR NOT EXISTS (SELECT 1 FROM answers AS looked WHERE looked.about = jobs.about
+             AND json_extract(looked.answer, '$.holds') = 'yes')
+           OR EXISTS (SELECT 1 FROM answers AS draft JOIN identities USING (user_id)
+             WHERE draft.id = jobs.about
+               AND provider || ':' || account IN (SELECT value FROM json_each(?9))))
          -- An explanation is long work, so two people never write the same one.
          AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
            < CASE WHEN answers = 0 AND kind != 'explain' THEN 2 ELSE 1 END
@@ -741,6 +767,8 @@ export class Desk {
       Math.min(count, left - allOut),
       this.#mayCheckOwn(id) ? 1 : 0,
       NO_CHECKING.includes(company) ? 0 : 1,
+      this.#isVouched(id) ? 1 : 0,
+      JSON.stringify(this.#vouched),
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
@@ -955,6 +983,7 @@ export class Desk {
           trusted: this.isTrusted(row.user_id as string),
           company: row.company as string,
           checks_own: kind === 'explain' && this.#mayCheckOwn(row.user_id as string),
+          vouched: kind === 'explain' && this.#isVouched(row.user_id as string),
           about: row.about as string | null,
           quote: row.quote as QuoteState,
           answer: one(row.answer),
@@ -972,6 +1001,11 @@ export class Desk {
       now,
       job,
     );
+    const ids = new Set(given.map((one) => one.id));
+    for (const one of given) {
+      // What it was about was deleted with its writer's account.
+      if (one.about && !ids.has(one.about)) outcomes.set(one.id, 'no_vote');
+    }
     for (const [id, outcome] of outcomes) {
       this.#store.all('UPDATE answers SET outcome = ? WHERE id = ?', outcome, id);
     }

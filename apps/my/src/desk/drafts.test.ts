@@ -8,6 +8,7 @@ import { memoryDesk, memoryStore } from './testing.ts';
 
 const NOW = Date.UTC(2026, 11, 30);
 const { id } = EXPLAIN_JOB;
+const EVERYBODY = Array.from({ length: 20 }, (_, n) => `github:${n + 1}`);
 let desk: Desk;
 let accounts: number;
 
@@ -49,7 +50,7 @@ const drafted = (company?: Company) => {
 
 beforeEach(() => {
   accounts = 0;
-  desk = memoryDesk({ checksOwn: ['github:1'] });
+  desk = memoryDesk({ checksOwn: ['github:1'], vouched: EVERYBODY });
   desk.sync([EXPLAIN_JOB], NOW);
 });
 
@@ -78,6 +79,51 @@ describe('an explanation', () => {
     expect(send(owner, yes)).toBe('confirmed');
   });
 
+  it('passes only when the owner vouches for its writer or its checker', () => {
+    desk = memoryDesk({ vouched: ['github:1'] });
+    desk.sync([EXPLAIN_JOB], NOW);
+    const owner = person();
+    drafted();
+    const friend = person();
+    expect(take(friend)).toMatchObject([{ asks: 'check' }]);
+    expect(send(friend, yes)).toBe('waiting');
+    expect(desk.passedDrafts(0, 1)).toEqual([]);
+    // Another yes from a stranger would change nothing.
+    expect(take(person())).toEqual([]);
+    expect(take(owner)).toMatchObject([{ asks: 'check' }]);
+    expect(send(owner, yes)).toBe('confirmed');
+    expect(desk.passedDrafts(0, 1)).toHaveLength(1);
+  });
+
+  it('by the owner passes with the yes of anybody trusted', () => {
+    desk = memoryDesk({ vouched: ['github:1'] });
+    desk.sync([EXPLAIN_JOB], NOW);
+    drafted();
+    const friend = person();
+    take(friend);
+    expect(send(friend, yes)).toBe('confirmed');
+  });
+
+  it('goes with its writer while it waits, so nobody comes back to pass their own', () => {
+    const writer = drafted();
+    const checker = person();
+    take(checker);
+    desk.deleteUser(writer, NOW);
+    expect(send(checker, yes)).toBeNull();
+    accounts = 0;
+    expect(take(person())).toMatchObject([{ asks: 'explain', draft: null }]);
+  });
+
+  it('leaves the check of a deleted text without a vote', () => {
+    const writer = drafted();
+    const checker = person();
+    take(checker);
+    send(checker, unsure);
+    desk.deleteUser(writer, NOW);
+    expect(desk.history(checker, 1)[0]?.outcome).toBe('no_vote');
+    expect(desk.job(id)?.state).toBe('open');
+  });
+
   it('is written by Muse too, and never checked by it', () => {
     drafted('meta');
     const checker = person();
@@ -95,6 +141,7 @@ describe('an explanation', () => {
       id: at,
       user: at,
       trusted: true,
+      vouched: true,
       company,
       about,
       quote: 'none',

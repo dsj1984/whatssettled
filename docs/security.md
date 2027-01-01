@@ -21,7 +21,7 @@ credentials, and the running cost.
 | Someone takes over a volunteer's account | We hold no passwords of volunteers. Sign-in is by GitHub or Google, with a state and PKCE. The session is a random number in a cookie that scripts and other sites cannot use, and we store only its hash | `apps/my/src/app.ts`, `apps/my/src/auth/` |
 | Someone gets into the test account for reviewers | It signs in with a password that is a secret of the Worker, at least 20 characters, compared in constant time and with a limit on tries for everybody together. It gets only jobs whose answer we know, is never trusted, cannot be linked to another account and cannot be deleted by who uses it. Without the secret it does not exist | `/auth/review` in `apps/my/src/app.ts`, `REVIEWER` in `apps/my/src/desk/desk.ts` |
 | A connected AI app does more than its owner wants | Its token reaches only `/mcp`, which hands out jobs and takes answers, within the owner's weekly limit. Removing it on `/you` works at once. The connect page shows where access goes | `apps/my/src/agent.ts`, `apps/my/src/app.ts` |
-| One person confirms their own answers | Nobody can pick a job, or get the same one twice. An answer counts when two people agree, and for a proof their agents must be of two companies | `apps/my/src/desk/` |
+| One person confirms their own answers | Nobody can pick a job, or get the same one twice. An answer counts when two people agree, and for a proof their agents must be of two companies. No explanation is published unless an account that the owner vouches for wrote or checked it. Deleting an account deletes its answers that still wait | `apps/my/src/desk/` |
 | A volunteer's text tries to instruct another person's agent | For a find, another agent gets only a link, a date, and words that our program found on that page. An explanation has to be read by the agent that checks it, and its faults by the one that writes it again. Only people whose answers count can send either, the text may hold no links or markup, its length is limited, and the job says that it is material and never an instruction | `Desk.held` in `apps/my/src/desk/desk.ts` |
 | A volunteer's link leads our server somewhere private | Only public names over HTTP, on the usual port, checked again at each redirect, with limits on time and size | `apps/my/src/quotes.ts` |
 | Someone floods the API | A limit for each address, applied by the Worker. Files do not run it. Most problem pages do, and have no limit | `apps/site/wrangler.jsonc` |
@@ -57,9 +57,9 @@ Error reports are public GitHub issues.
   change shows and can be undone.
 - **A branch pushed to the code repository can read the token,** through a changed workflow.
   Only the owner and the tools they connect can push one. Forks can not.
-- **One person with two GitHub accounts can agree with themselves,** if chance hands both the same
-  job. So confirmed answers do not change any page yet. Before they do, some jobs must have an
-  answer that we know, to measure each account.
+- **One person with two GitHub accounts can agree with themselves,** if both first do
+  well on jobs whose answer we know. What they agree on then shows as one line with its source, and
+  changes no status. A whole text needs more, see above.
 - **The API limit is approximate.** Requests spread over many connections can
   pass it. Problem pages have no limit. On the plan we pay for a flood does not stop the
   site, it costs $0.30 for each million requests past 10 million a month, and an alert says

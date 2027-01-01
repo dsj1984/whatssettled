@@ -445,11 +445,16 @@ describe('people', () => {
     const { user } = give(year(1999));
     expect(desk.exportAnswers(user, 1)).toHaveLength(1);
     expect(desk.exportUser(user).joined_at).toBe(NOW);
-    desk.deleteUser(user);
+    desk.deleteUser(user, NOW);
     expect(desk.user(user)).toBeNull();
     expect(desk.history(user, 1)).toEqual([]);
-    expect(desk.job('year-P1')?.answers).toBe(1);
-    expect(give(year(1999)).outcome).toBe('confirmed');
+    // It waited for a second one, which its sender could now give as another person.
+    expect(desk.job('year-P1')?.answers).toBe(0);
+    expect(give(year(1999)).outcome).toBe('waiting');
+    const last = give(year(1999));
+    expect(last.outcome).toBe('confirmed');
+    desk.deleteUser(last.user, NOW);
+    expect(desk.job('year-P1')).toMatchObject({ state: 'confirmed', answers: 2 });
   });
 });
 

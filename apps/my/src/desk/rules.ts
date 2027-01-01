@@ -17,6 +17,8 @@ export interface Given {
   company: string;
   /** Whether this person's agent of one company may check that of another. */
   checks_own?: boolean;
+  /** An account that the owner vouches for. No explanation passes without one. */
+  vouched?: boolean;
   /** The find that a second look is about. */
   about: string | null;
   quote: QuoteState;
