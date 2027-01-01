@@ -23,8 +23,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   "Sign in" or "Sign out" in the portal.
 - A page in the menu has its menu name as its title, one sentence below it, and no small notes
   there (the owner, 2027-01-01).
-- The footer has two short lines and repeats nothing from the menu of the main site (the
-  owner's choice, 2026-12-31).
+- The footer is one line on a desktop, two on a tablet, and repeats nothing from the menu of the main site (the
+  owner's choices, 2026-12-31 and 2027-01-01).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
   page a tall desktop window also shares its spare height between the parts (`--air`),
   and a shorter one takes a little out of every gap (`--snug`), so that all of it fits 1179 pixels.

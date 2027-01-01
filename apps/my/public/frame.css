@@ -37,7 +37,7 @@
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: center;
-  gap: var(--foot-gap, 0.5rem) 2rem;
+  gap: 0.5rem 2rem;
   padding-block: var(--foot-pad, 1.5rem);
 }
 .foot-band ul {
@@ -201,6 +201,25 @@
   .brand > :is(svg, img) {
     width: 1.75rem;
     height: 1.75rem;
+  }
+}
+/* One line, with the license and the date beside the logo. */
+@media (min-width: 72rem) {
+  .foot-band .wrap {
+    display: flex;
+    gap: 1.75rem;
+  }
+  .foot-band ul {
+    flex-wrap: nowrap;
+    column-gap: 1.25rem;
+    white-space: nowrap;
+  }
+  .foot-band .main {
+    order: 1;
+    margin-left: auto;
+  }
+  .foot-band ul:last-of-type {
+    order: 2;
   }
 }
 @media (max-width: 760px) {
