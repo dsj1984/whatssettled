@@ -6,9 +6,9 @@ Do this at once when a key may have leaked. Make the new one first, so nothing s
 
 1. Make a new key at the vendor. For Cloudflare use the same template and limits as in
    [Environments](../environments.md#variables-and-secrets).
-2. Paste it over the old secret of the environment `production`. `CLOUDFLARE_API_TOKEN` is in
-   both repositories: [code](https://github.com/dsj1984/whatssettled/settings/environments) and
-   [data](https://github.com/dsj1984/whatssettled-data/settings/environments). The
+2. Paste it over the old secret. `CLOUDFLARE_API_TOKEN` is in both repositories:
+   [code](https://github.com/dsj1984/whatssettled/settings/secrets/actions) and
+   [data](https://github.com/dsj1984/whatssettled-data/settings/secrets/actions). The
    Anthropic key is in the data repository only.
 3. Check it. For Cloudflare, run the
    [Deploy workflow](https://github.com/dsj1984/whatssettled/actions/workflows/deploy.yml),
