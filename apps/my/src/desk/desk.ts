@@ -68,6 +68,14 @@ export const PACE = {
 const NO_EXPLAINING: readonly Company[] = ['google'];
 /** Writes explanations and checks none: it passed all of 42 drafts of which Codex refused 15. */
 const NO_CHECKING: readonly Company[] = ['meta'];
+/**
+ * Where a company does badly or well as a writer, by the address of the source. Of Muse's first
+ * drafts 3 of 41 passed on named theorems, a third on the older open questions, and 57 of 79 on
+ * the newest short ones, most of them from this folder.
+ */
+const WRITES: Partial<Record<Company, { never: string; first: string }>> = {
+  meta: { never: '%://1000-plus.github.io/%', first: '%/FormalConjectures/Mathoverflow/%' },
+};
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
 const RULES = 4;
 /** The share of all tests of a person that must be right for more than the first step. */
@@ -775,6 +783,8 @@ export class Desk {
              OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
          AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
          AND (?7 OR kind != 'explain' OR about IS NULL)
+         AND (kind != 'explain' OR about IS NOT NULL
+           OR coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?10)
          -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
          AND (?8 OR kind != 'explain' OR about IS NULL
            OR NOT EXISTS (SELECT 1 FROM answers AS looked WHERE looked.about = jobs.about
@@ -788,7 +798,9 @@ export class Desk {
          -- A proof needs a second company, so one more answer from the only company is no help.
          AND (kind != 'claim' OR answers = 0 OR EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
-       ORDER BY answers > 0 DESC, rank, kind LIMIT ?5`,
+       ORDER BY answers > 0 DESC,
+         kind = 'explain' AND coalesce(json_extract(payload, '$.source.url'), '') LIKE ?11 DESC,
+         rank, kind LIMIT ?5`,
       JSON.stringify(allowed),
       JSON.stringify(user.fields),
       id,
@@ -798,6 +810,9 @@ export class Desk {
       NO_CHECKING.includes(company) ? 0 : 1,
       this.#isVouched(id) ? 1 : 0,
       JSON.stringify(this.#vouched),
+      // An empty pattern fits no address of a source.
+      WRITES[company]?.never ?? '',
+      WRITES[company]?.first ?? '',
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
