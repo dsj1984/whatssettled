@@ -50,7 +50,7 @@ it('asks nothing twice, and nothing with an open bracket', () => {
 
 it('takes no paper whose license forbids sharing', () => {
   for (const item of items) {
-    const body = item.body.replace(/"CC-BY-/, '"CC-BY-NC-');
+    const body = item.body.replace(/"CC-BY/, '"CC-BY-NC');
     expect(() => adapter.parse({ ...item, body })).toThrow('license');
   }
 });

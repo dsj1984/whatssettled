@@ -1,0 +1,22 @@
+{
+  "year": "2026",
+  "doi": "10.1021/acs.est.5c15572",
+  "title": "Toward “Safe” Chemicals and Materials on Mars: Knowledge Gaps for Expanding Planetary Protection Requirements",
+  "authors": "Hader et al.",
+  "published": "2026-03-27",
+  "license": "CC-BY-4.0",
+  "word": "knowledge gaps",
+  "topic": "Chemicals that missions bring to Mars",
+  "subfield": "1912",
+  "questions": {
+    "1": "How will exposure to deep-space radiation affect emissions potential of chemicals and micro- and nanoparticles from [spacecraft] materials, as well as the characteristics of these emissions?",
+    "2": "How will the Martian environment affect emissions of chemicals and micro- and nanoparticles?",
+    "3": "Can partition ratios [how a chemical divides between air, water and solids] measured at Earth conditions be extrapolated to Mars conditions?",
+    "4": "How will chemicals partition between the unique media in the Martian environment, especially dust and CO2 ice?",
+    "6": "How will the radiation, oxidation, and physical conditions before and after entry into the Martian environment affect the persistence of chemical and material contamination?",
+    "7": "How would chemical and material persistence vary spatially and temporally around Mars?",
+    "8": "What characteristics (if any) of micro- and nanoparticles would be more conducive to long-range transport [on Mars] (considering lower atmospheric density, gravity, etc., compared to Earth)?",
+    "9": "What are the spatiotemporal patterns of chemical and particle transport around Mars?",
+    "10": "Are there regions of Mars that would preferentially accumulate chemicals or micro- or nanoparticles with certain characteristics?"
+  }
+}
