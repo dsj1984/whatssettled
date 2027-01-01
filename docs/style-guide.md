@@ -164,7 +164,7 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   collections count in small groups. `RingNote` links to the explanation on
   field pages, and "How we count" on Progress. The solid part is
   settled, the striped part was settled recently, and the color is the area.
-- The charts on `/progress` show the same share through the years, in the color of the area.
+- The chart on `/progress` shows the same share through the years, in the color of the area.
   Pale is settled in a year that nobody recorded.
 - Every ring has its own key beside it: `RingParts`, or one line in a row of rings
   (`RingRow`). The home page has no words about how we count, to stay calm.

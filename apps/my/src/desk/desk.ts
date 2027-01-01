@@ -1,4 +1,4 @@
-import type { AgentJob, AtWork } from '@whatssettled/core/at-work';
+import { type AgentJob, type AtWork, MOST_AT_WORK } from '@whatssettled/core/at-work';
 import {
   isKnownPage,
   isSameTitle,
@@ -62,8 +62,6 @@ export const HELPERS = 10;
 export const SILENT = 600_000;
 /** Between an answer and the next job, an agent holds nothing but is still at work. */
 const BETWEEN = 120_000;
-/** Enough questions to show in turn until somebody asks again. */
-const SHOWN = 12;
 /**
  * Jobs in 24 hours. Few until somebody got enough tests right, so that a flood of careless or
  * false answers stays small however many agents run. Then more with every step of right tests, as
@@ -744,6 +742,7 @@ export class Desk {
     for (const field of places.values()) fields[field] = (fields[field] ?? 0) + 1;
     const last = this.#first(
       `SELECT answers.about, jobs.kind, json_extract(jobs.payload, '$.problem') AS problem,
+         json_extract(jobs.fields, '$[0]') AS field,
          coalesce(json_extract(jobs.payload, '$.question'), jobs.title) AS question
        FROM answers JOIN jobs ON jobs.id = answers.job_id
        WHERE jobs.state != 'gone'
@@ -755,7 +754,7 @@ export class Desk {
       fields,
       jobs: rows
         .filter(({ is_held }) => is_held)
-        .slice(0, SHOWN)
+        .slice(0, MOST_AT_WORK)
         .map(agentJobOf),
       last: last ? agentJobOf(last) : null,
     };
@@ -1395,6 +1394,7 @@ const agentJobOf = (row: Row): AgentJob => ({
   is_review: row.about !== null,
   problem: row.problem as string | null,
   question: row.question as string,
+  field: row.field as string | null,
 });
 
 const workOf = (row: Row): Work => ({

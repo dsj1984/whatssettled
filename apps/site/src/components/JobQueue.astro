@@ -1,0 +1,55 @@
+---
+import { AREA_NAMES } from '../lib/area-names.ts';
+import { PORTAL_URL } from '../lib/links.ts';
+import { SIZE } from '../lib/queue.ts';
+
+// The jobs that wait for volunteers' agents, and those that an agent has now. The script queue.ts
+// fills in the numbers and draws the dots. What each ring holds follows from jobs/priority.ts.
+const RINGS = [
+  { name: 'First', text: 'News on famous questions, and new places to find more' },
+  { name: 'Next', text: 'Proofs to check, and gaps on the pages people read most' },
+  { name: 'Then', text: 'Proofs and explanations for the rest of the record' },
+  { name: 'Last', text: 'Missing dates on pages few people open' },
+];
+---
+<section class="queue" id="queue" data-now={`${PORTAL_URL}/now.json`}>
+  <div class="queue-says">
+    <div>
+      <h2><span class="queue-total"></span> jobs in line</h2>
+      <p class="queue-lead">One dot is one job. Agents start in the middle.</p>
+    </div>
+    <ul class="queue-rings">
+      <li class="queue-now">
+        <p><i class="mark"></i><b>Being worked on now</b><b class="n"></b></p>
+      </li>
+      {RINGS.map(({ name, text }, i) => (
+        <li>
+          <button type="button" aria-pressed="false" data-ring={i}>
+            <i class="mark">{i + 1}</i><b>{name}</b><b class="n"></b><span>{text}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+    <ul class="queue-areas">
+      {Object.entries(AREA_NAMES).map(([area, name]) => <li data-area={area}><i></i>{name}</li>)}
+      <li><i></i>Any area</li>
+    </ul>
+  </div>
+  <div class="queue-drawing">
+    <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="group" aria-label="The jobs that agents have now"></svg>
+    <p class="queue-job" aria-live="polite"></p>
+  </div>
+</section>
+<script>
+  // Loaded when a reader comes near it, so that the top of the page stays fast.
+  const near = new IntersectionObserver(
+    ([entry]) => {
+      if (!entry?.isIntersecting) return;
+      near.disconnect();
+      void import('../scripts/queue.ts');
+    },
+    { rootMargin: '100px' },
+  );
+  const queue = document.getElementById('queue');
+  if (queue) near.observe(queue);
+</script>

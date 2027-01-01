@@ -2,7 +2,13 @@ import type { AgentJob } from '@whatssettled/core/at-work';
 import { expect, it } from 'vitest';
 import { countOf, dotsFor, linesOf } from './at-work.ts';
 
-const job: AgentJob = { kind: 'explain', is_review: false, problem: 'P1', question: 'Why?' };
+const job: AgentJob = {
+  kind: 'explain',
+  is_review: false,
+  problem: 'P1',
+  question: 'Why?',
+  field: 'physics',
+};
 const work = { agents: 1, fields: {}, jobs: [job], last: { ...job, problem: 'P2' } };
 
 it('says what agents do, and what they did last when none has a job', () => {

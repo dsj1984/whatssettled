@@ -1,11 +1,11 @@
 ---
-import { inPercent, STEPS, scaleText, shareAt, shareToday, topOf } from '../lib/growth.ts';
+import { AREA_NAMES } from '../lib/area-names.ts';
+import { marksOf, STEPS, scaleText, shareToday, topOf } from '../lib/growth.ts';
 import {
   allShares,
   areaShares,
   everyShare,
   FIRST_YEAR,
-  plainShare,
   type SettledShare,
   settledText,
 } from '../lib/settled-share.ts';
@@ -13,8 +13,8 @@ import { siteIndex } from '../lib/site-data.ts';
 import GrowthChart from './GrowthChart.astro';
 import RingParts from './RingParts.astro';
 
-// One large chart, and a small one for each domain. A domain opens its fields. The script
-// overtime.ts moves the year and fills the large chart. Without it every chart is on the page.
+// One chart. A menu puts a domain or a field in it, and another lets it start at a later year.
+// The script overtime.ts does both. Without it the page has the chart of all problems.
 interface Chart {
   key: string;
   name: string;
@@ -24,146 +24,124 @@ interface Chart {
 
 const index = siteIndex();
 const every = everyShare(index);
-const { period } = allShares(index);
-const fieldsIn = new Map(allShares(index).areas.map((area) => [area.slug, area]));
-const domains = areaShares(index).flatMap((share) => {
-  const area = fieldsIn.get(share.area);
-  return area
-    ? [{ key: area.slug, name: area.name, area: area.slug, share, fields: area.shares }]
-    : [];
-});
+const fieldsIn = new Map(allShares(index).areas.map((area) => [area.slug, area.shares]));
 const everything: Chart = { key: 'all', name: 'All problems', area: null, share: every };
-const groups = [
-  { of: everything, title: 'Domains', charts: domains },
-  ...domains.map((domain) => ({
-    of: domain,
-    title: domain.name,
-    charts: domain.fields.map(
-      (share): Chart => ({
+const domains = areaShares(index).flatMap((share) => {
+  const fields = fieldsIn.get(share.area);
+  if (!fields) return [];
+  return {
+    chart: { key: share.area, name: AREA_NAMES[share.area], area: share.area, share },
+    fields: fields
+      .map((field) => ({
         // A field and a domain can have the same name.
-        key: `field-${share.field}`,
-        name: share.name,
-        area: domain.key,
-        share,
-      }),
-    ),
-  })),
-].map((group) => ({
-  ...group,
-  top: topOf([group.of, ...group.charts].map(({ share }) => share.history)),
-}));
+        key: `field-${field.field}`,
+        name: field.name,
+        area: share.area,
+        share: field,
+      }))
+      .toSorted((a, b) => a.name.localeCompare(b.name)),
+  };
+});
 
-const last = FIRST_YEAR + every.history.years.length - 1;
-const marks = [2000, 2005, 2010, 2015, 2020, 2025].filter((year) => year < last - 2);
-const inTable = [2010, 2020].filter((year) => year < last);
-
-/** What the large chart needs of each. */
+/** What the script needs of each. */
 const known = Object.fromEntries(
-  groups.flatMap(({ of, charts }) =>
-    [of, ...charts].map(({ key, name, area, share }) => [
+  [everything, ...domains.flatMap(({ chart, fields }) => [chart, ...fields])].map(
+    ({ key, name, area, share }) => [
       key,
       {
         name,
         area,
-        up: key === 'all' ? null : of.key === key ? 'all' : of.key,
         problems: share.problems,
         href: share.href,
         settled: settledText(share),
         parts: share.parts.map(({ text, href }) => ({ text, href })),
         history: share.history,
       },
-    ]),
+    ],
   ),
 );
-const recentOf = ({ parts }: SettledShare) => parts.find(({ part }) => part === 'fresh');
+const last = FIRST_YEAR + every.history.years.length - 1;
+const starts = [2000, 2010, 2020];
+const top = topOf([every.history]);
 ---
 <section class="overtime" id="over-time" data-known={JSON.stringify(known)} data-first={FIRST_YEAR}>
+  <nav id="filters" aria-label="Filters">
+    <div id="facet-field">
+      <div class="filter">
+        <details name="filter">
+          <summary><span class="vh" hidden>Field: </span><span class="what">Field</span></summary>
+          <div class="panel">
+            <p class="narrow">Field<button type="button" class="done">Done</button></p>
+            <div class="by-domain">
+              <ul class="options">
+                <li><a href="#all" aria-current="true"><i class="dot"></i><span>All problems</span><span class="n">{settledText(every)}</span></a></li>
+                {domains.map(({ chart }, i) => (
+                  <li>
+                    <button type="button" data-opens={chart.key} aria-expanded={i === 0 ? 'true' : 'false'}>
+                      <i class="dot" data-area={chart.area}></i><span>{chart.name}</span><span class="n">{settledText(chart.share)}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+              {domains.map(({ chart, fields }, i) => (
+                <ul class="options many" data-in={chart.key} hidden={i > 0}>
+                  {[{ ...chart, name: `All of ${chart.name}` }, ...fields].map(({ key, name, share }) => (
+                    <li><a href={`#${key}`}><span>{name}</span><span class="n">{settledText(share)}</span></a></li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          </div>
+        </details>
+        <a class="off" href="#all" hidden><span class="vh">Remove filter: Field</span><span aria-hidden="true">×</span></a>
+      </div>
+    </div>
+    <div class="filter">
+      <details name="filter">
+        <summary><span class="since">Since {FIRST_YEAR}</span></summary>
+        <div class="panel short">
+          <p class="narrow">Since<button type="button" class="done">Done</button></p>
+          <ul class="options">
+            {starts.map((year) => (
+              <li><button type="button" data-since={year} aria-current={year === FIRST_YEAR ? 'true' : undefined}>Since {year}</button></li>
+            ))}
+          </ul>
+        </div>
+      </details>
+    </div>
+  </nav>
   <div class="overtime-top">
     <div class="overtime-says">
-      <p class="overtime-up"></p>
       <h2 tabindex="-1">{everything.name}</h2>
       <p class="overtime-count"><a href={every.href}>{every.problems}</a></p>
       <p class="overtime-share"><strong>{settledText(every)}</strong> <span>settled today</span></p>
-      <div class="overtime-parts"><RingParts share={every} /></div>
-      <p class="overtime-note">
-        <span class="overtime-plain">{settledText(plainShare(index))} when every entry counts on its own.</span>
-        <a href="/about#percentages">How we count</a>
-      </p>
+      <div class="overtime-parts"><RingParts share={every} /><p class="overtime-today"></p></div>
     </div>
     <div class="overtime-plot">
       <div class="overtime-chart">
-        <GrowthChart history={every.history} top={groups[0]?.top ?? 100} />
+        <GrowthChart history={every.history} top={top} />
         <svg class="overtime-axes" aria-hidden="true">
           {Array.from({ length: STEPS + 1 }, (_, step) => (
             <line class="grid" x2="100%" y1={`${(100 * step) / STEPS}%`} y2={`${(100 * step) / STEPS}%`} />
-            <text class="percent" x="-10" y={`${(100 * step) / STEPS}%`} dy="4">{scaleText(groups[0]?.top ?? 100, STEPS - step)}</text>
+            <text class="percent" x="-10" y={`${(100 * step) / STEPS}%`} dy="4">{scaleText(top, STEPS - step)}</text>
           ))}
-          {marks.map((year) => (
-            <text class="year" x={`${(100 * (year - FIRST_YEAR)) / (last - FIRST_YEAR)}%`} y="100%" dy="22">{year}</text>
-          ))}
+          <g class="years">
+            {marksOf(FIRST_YEAR, last).map((year) => (
+              <text class="year" x={`${(100 * (year - FIRST_YEAR)) / (last - FIRST_YEAR)}%`} y="100%" dy="22">{year}</text>
+            ))}
+          </g>
           <text class="year today" x="100%" y="100%" dy="22">Today</text>
           <line class="now" x1="100%" x2="100%" y2="100%" />
-          <circle cx="100%" cy={`${100 - (100 * shareToday(every.history)) / (groups[0]?.top ?? 100)}%`} r="6" />
+          <circle cx="100%" cy={`${100 - (100 * shareToday(every.history)) / top}%`} r="6" />
         </svg>
-      </div>
-      <div class="overtime-move">
-        <button type="button" aria-label="Play">
-          <svg viewBox="0 0 18 18" aria-hidden="true"><path class="play" d="M5 2.2v13.6L16 9z" /><path class="pause" d="M4 2h3.5v14H4zM10.5 2H14v14h-3.5z" /></svg>
-        </button>
-        <input type="range" min={FIRST_YEAR} max={last} value={last} step="1" aria-label="Year" autocomplete="off" />
       </div>
       <ul class="overtime-key">
         <li><i class="dated"></i>Settled</li>
         <li><i class="undated"></i>Settled, year not recorded</li>
-        <li>The year is when a source gave its answer. For a species, it is when it was first described. Recently means {period}.</li>
+        <li><a href="/about#percentages">How we count</a></li>
+        <li><a href="/ai">How AI speeds up answers</a></li>
       </ul>
     </div>
   </div>
-  {
-    groups.map(({ of, title, charts, top }) => (
-      <div class:list={['overtime-group', { shut: of.key !== 'all' }]} data-of={of.key} data-top={top} id={of.key === 'all' ? undefined : of.key}>
-        <h2 class="overtime-title">{title}</h2>
-        <ul class="overtime-tiles">
-          {charts.map(({ key, name, area, share }) => {
-            const recent = recentOf(share);
-            return (
-              <li class="overtime-tile" data-key={key} data-area={area}>
-                <a class="title" href={`#${key}`}>{name}</a>
-                <strong class="overtime-percent"><a href={share.settledHref}><b>{settledText(share)}</b><span class="vh"> settled</span></a></strong>
-                <p class="overtime-count">
-                  <a href={share.href}>{share.problems}</a>
-                  {recent?.href && <> · <a href={recent.href}>{recent.text.replace('recently settled', 'recently')}</a></>}
-                </p>
-                <GrowthChart history={share.history} top={top} />
-              </li>
-            );
-          })}
-        </ul>
-        <details class="fold">
-          <summary>Show as a table</summary>
-          <table class="stack" role="table">
-            <caption class="vh">{title}: the share settled by the end of each year</caption>
-            <thead role="rowgroup">
-              <tr role="row">
-                {['Name', 'Problems', ...inTable, 'Today'].map((text) => <th role="columnheader" scope="col">{text}</th>)}
-              </tr>
-            </thead>
-            <tbody role="rowgroup">
-              {charts.map(({ name, share }) => (
-                <tr role="row">
-                  <th role="rowheader" scope="row"><a href={share.href}>{name}</a></th>
-                  <td role="cell" data-l="Problems">{share.count.toLocaleString('en-US')}</td>
-                  {inTable.map((year) => (
-                    <td role="cell" data-l={year}>{inPercent(shareAt(share.history, year - FIRST_YEAR))}</td>
-                  ))}
-                  <td role="cell" data-l="Today">{settledText(share)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </details>
-      </div>
-    ))
-  }
 </section>
 <script src="../scripts/overtime.ts"></script>

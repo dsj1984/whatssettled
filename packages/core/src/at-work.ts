@@ -9,7 +9,12 @@ export interface AgentJob {
   problem: string | null;
   /** In one plain line, or the title where we have no such line. */
   question: string;
+  /** Its first whole field, such as `mathematics`. Null for a job about no field. */
+  field: string | null;
 }
+
+/** `jobs` holds no more than this. */
+export const MOST_AT_WORK = 24;
 
 /** What volunteers' agents do right now. The portal answers with it at /now.json. */
 export interface AtWork {

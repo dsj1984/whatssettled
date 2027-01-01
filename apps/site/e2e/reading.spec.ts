@@ -569,32 +569,75 @@ test('the old addresses of disagreements lead to the filter', async ({ page }) =
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sources disagree');
 });
 
-test('the charts on Progress move through the years and lead to every list', async ({ page }) => {
+test('the chart on Progress shows every year and every field, and leads to the lists', async ({
+  page,
+}) => {
   await page.goto(PAGES.progress);
-  const charts = page.locator('#over-time');
-  const share = charts.locator('.overtime-share');
+  const section = page.locator('#over-time');
+  const share = section.locator('.overtime-share');
   await expect(share).toContainText('settled today');
-  const today = await share.locator('strong').textContent();
-  await charts.getByRole('slider').fill('2001');
-  await expect(share).toContainText('settled by 2001');
-  await charts.getByRole('slider').press('End');
-  await expect(share.locator('strong')).toHaveText(today ?? '');
+  const today = (await share.locator('strong').textContent()) ?? '';
+  const year = section.getByRole('slider', { name: 'Year' });
+  await year.press('Home');
+  await expect(share).toContainText('settled by the end of 2000');
+  await expect(section).toContainText(`${today} today`);
+  await year.press('End');
+  await expect(share.locator('strong')).toHaveText(today);
 
-  // A domain opens its fields, a field its chart, and the way back stays open.
-  await charts.getByRole('link', { name: 'Mathematics and Computing', exact: true }).click();
-  await expect(page).toHaveURL(/#math$/);
-  await charts.getByRole('link', { name: 'Mathematics', exact: true }).click();
-  const says = charts.locator('.overtime-says');
-  await expect(says.getByRole('heading')).toHaveText('Mathematics');
+  // A domain shows its fields, a field its chart, and the way back stays open.
+  const menu = section.locator('#facet-field');
+  const heading = section.getByRole('heading', { level: 2 });
+  await menu.locator('summary').click();
+  await menu.getByRole('button', { name: /^Mind and Society/ }).click();
+  await menu.getByRole('link', { name: /^Psychology/ }).click();
+  await expect(page).toHaveURL(/#field-psychology$/);
+  await expect(heading).toHaveText('Psychology');
+  await expect(menu.locator('.panel')).toBeHidden();
+  await menu.getByRole('link', { name: 'Remove filter: Field' }).click();
+  await expect(heading).toHaveText('All problems');
   await page.goBack();
-  await expect(says.getByRole('heading')).toHaveText('Mathematics and Computing');
-  await page.goForward();
-  await says.getByRole('link', { name: /not settled/ }).click();
-  await expect(page).toHaveURL(/field=mathematics&ring=open$/);
-  await page.goBack();
-  await expect(says.getByRole('heading')).toHaveText('Mathematics');
-  await says.getByRole('link', { name: /\d problems$/ }).click();
-  await expect(page).toHaveURL(/browse\/field\/mathematics$/);
+  await expect(heading).toHaveText('Psychology');
+
+  await section.getByText('Since 2000').first().click();
+  await section.getByRole('button', { name: 'Since 2020' }).click();
+  await year.press('Home');
+  await expect(share).toContainText('settled by the end of 2020');
+
+  await section.getByRole('link', { name: /\d problems$/ }).click();
+  await expect(page).toHaveURL(/browse\/field\/psychology$/);
+});
+
+test('the job queue has a dot for each job, and marks those that agents have', async ({
+  page,
+  viewport,
+}) => {
+  await page.goto('/progress#queue');
+  const queue = page.locator('#queue');
+  await expect(queue.getByRole('heading')).toHaveText(/^\d+ jobs in line$/);
+  await expect(queue.locator('.queue-now .n')).toHaveText('2');
+  const jobs = queue.locator('svg').getByRole('link');
+  await expect(jobs).toHaveCount(2);
+  const job = jobs.and(page.getByLabel(/counting remainders/));
+  await job.hover({ force: true });
+  await expect(queue.locator('.queue-job')).toContainText('Explaining Can counting remainders');
+  const next = queue.getByRole('button', { name: /^2 ?Next/ });
+  await next.click();
+  await expect(next).toHaveAttribute('aria-pressed', 'true');
+  await expect(queue.locator('.ring.dim')).toHaveCount(3);
+  await next.click();
+  await expect(queue.locator('.ring.dim')).toHaveCount(0);
+  if (viewport?.width === 390) return;
+  await job.click({ force: true });
+  await expect(page).toHaveURL(/\/p\/P7/);
+});
+
+test('the job queue marks nothing when the portal is down', async ({ page }) => {
+  await page.route('https://my.whatssettled.com/now.json', (route) => route.abort());
+  await page.goto('/progress#queue');
+  const queue = page.locator('#queue');
+  await expect(queue.getByRole('heading')).toHaveText(/^\d+ jobs in line$/);
+  await expect(queue.locator('.queue-now')).toBeHidden();
+  await expect(queue.locator('.job')).toHaveCount(0);
 });
 
 test.describe('agents at work on the home page', () => {
@@ -604,7 +647,11 @@ test.describe('agents at work on the home page', () => {
     await page.goto('/');
     const line = page.locator('#at-work');
     await expect(line).toContainText('3 agents at work');
-    await expect(line.getByRole('link')).toHaveAttribute('href', '/p/P7');
+    await expect(line.getByRole('link', { name: '3 agents at work' })).toHaveAttribute(
+      'href',
+      '/progress#queue',
+    );
+    await expect(line.locator('.doing a')).toHaveAttribute('href', '/p/P7');
     await expect(page.locator('[data-area="math"] .agent')).toHaveCount(1);
     await expect(page.locator('[data-area="society"] .agent')).toHaveCount(2);
     await expect(page.locator('.areas .orbit')).toHaveCount(2);

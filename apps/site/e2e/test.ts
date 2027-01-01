@@ -9,6 +9,7 @@ const job = (problem: string, question: string): AgentJob => ({
   is_review: false,
   problem,
   question,
+  field: 'mathematics',
 });
 export const AT_WORK: AtWork = {
   agents: 3,
