@@ -2402,41 +2402,27 @@ body[data-area="all"] {
   }
   .overtime-top {
     display: grid;
-    grid-template-columns: 16.5rem minmax(0, 1fr);
-    gap: 2.25rem;
-  }
-  .overtime-says h2 {
-    margin: 0;
-    font-size: 1.5rem;
-    line-height: 1.2;
-  }
-  .overtime-count {
-    margin: 0;
-    font-size: 0.9375rem;
-    line-height: 1.5rem;
-    color: var(--ink-2);
-  }
-  .overtime-count a {
-    display: inline-block;
-    min-height: 1.5rem;
-    color: inherit;
-    font-variant-numeric: tabular-nums;
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 1.5rem;
   }
   .overtime-share {
-    margin: 0.75rem 0;
-  }
-  .overtime-share :is(strong, span) {
-    display: block;
+    margin: 1.25rem 0 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.4;
+    color: var(--ink-2);
     font-variant-numeric: tabular-nums;
   }
   .overtime-share strong {
+    display: block;
+    margin-bottom: 0.375rem;
     font-size: 5.5rem;
     line-height: 1;
     letter-spacing: -0.05em;
+    color: var(--ink);
   }
-  .overtime-share span {
-    font-size: 1.125rem;
-    color: var(--ink-2);
+  .overtime-share a {
+    color: inherit;
+    text-underline-offset: 0.2em;
   }
   .growth {
     display: block;
@@ -2546,8 +2532,17 @@ body[data-area="all"] {
     margin: 0;
     font-size: 0.9375rem;
   }
+  /* Both menus stay on one line, and the words below say the whole name. */
   .overtime #filters {
-    margin-bottom: 1.5rem;
+    flex-wrap: nowrap;
+  }
+  .overtime .filter {
+    flex: none;
+  }
+  @media (min-width: 761px) {
+    .overtime .filter .what {
+      max-width: 6.5rem;
+    }
   }
   .overtime .off[hidden] {
     display: none;
@@ -3729,6 +3724,11 @@ body[data-area="all"] {
     }
     .overtime-share strong {
       font-size: 4.25rem;
+    }
+    /* A name takes two lines with or without a year, so the chart stays where it is. */
+    .overtime[data-area] .overtime-share > span {
+      display: inline-block;
+      min-height: 2.8em;
     }
     .overtime-chart .growth {
       height: 13rem;
