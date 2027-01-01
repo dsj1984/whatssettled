@@ -1,4 +1,4 @@
-import { footerLinks, LICENSE_URL, POLICIES, PORTAL_URL } from '@whatssettled/core/frame';
+import { footerLinks, PORTAL_URL } from '@whatssettled/core/frame';
 import { html, raw } from 'hono/html';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import type { Provider, User } from '../desk/desk.ts';
@@ -32,12 +32,10 @@ function footer(path: string): Html {
   const links = footerLinks({ site: SITE, page: PORTAL_URL + path });
   return html`<footer class="foot-band"><div class="wrap">
 <a class="brand" href="${SITE}">${LOGO}What’s Settled</a>
-<!--email_off--><ul class="main">${links.map(
+<!--email_off--><ul>${links.map(
     ({ text, href }) =>
       html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
   )}</ul><!--/email_off-->
-<ul><li>Data <a class="license" href="${LICENSE_URL}"${OUTSIDE}>CC BY 4.0</a></li></ul>
-<ul>${POLICIES.map(({ text, path }) => html`<li><a href="${SITE}${path}">${text}</a></li>`)}</ul>
 </div></footer>
 <p id="new-tab" hidden>Opens in a new tab</p>`;
 }

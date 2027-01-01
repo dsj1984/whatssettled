@@ -139,7 +139,7 @@ const canonical = new URL(
     }
     <p id="late" class="bar" role="status" hidden data-as-of={asOf}></p>
     <main id="main"><div class="wrap"><slot /></div></main>
-    <Footer path={canonical.pathname} asOf={asOf} />
+    <Footer path={canonical.pathname} />
     <p id={NEW_TAB_NOTE} hidden>Opens in a new tab</p>
     <script src="../scripts/page.ts"></script>
     {

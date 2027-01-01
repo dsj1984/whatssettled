@@ -7,7 +7,7 @@ interface Props {
   checks: readonly SourceCheck[];
   lastChanged?: string;
 }
-// On the page of one problem. The footer has the last check of the whole site.
+// On the page of one problem. Sources has the last check of the whole site.
 const { checks, lastChanged } = Astro.props;
 const oldest = checks[0]?.at;
 ---

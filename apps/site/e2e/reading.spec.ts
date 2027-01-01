@@ -558,10 +558,11 @@ test('a page says when its sources were checked and when it last changed', async
   await dates.getByRole('link').click();
   await expect(page.locator('#checked')).toContainText('Formal Conjectures: ');
 
-  // The date for the whole site is in the footer alone.
+  // The date for the whole site is on Sources alone.
   await page.goto(PAGES.field);
   await expect(page.locator('.dates')).toHaveCount(0);
-  await expect(page.getByRole('contentinfo')).toContainText('Last checked');
+  await page.goto('/sources');
+  await expect(page.getByRole('main')).toContainText('Our last run was');
 });
 
 test('a reader copies the BibTeX entry of a problem', async ({ page, context }) => {

@@ -23,7 +23,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   "Sign in" or "Sign out" in the portal.
 - A page in the menu has its menu name as its title, one sentence below it, and no small notes
   there (the owner, 2027-01-01).
-- The footer is one line on a desktop, two on a tablet and three on a phone, each using both edges there. It
+- The footer is the logo and six links of one size, on one line on a desktop. On a phone the
+  links stand in two rows of three. It has no license and no date (the owner, 2027-01-01), and
   repeats nothing from the menu of the main site (the owner's choices, 2026-12-31 and 2027-01-01).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
   page a tall desktop window also shares its spare height between the parts (`--air`),
@@ -108,7 +109,7 @@ Every page about something is built the same way, whatever its field.
    its sources was last read, and how to report an error.
 
 A note says something that the name of the section does not. Leave it out otherwise. When
-the whole site was last checked is in the footer and on Sources, and not on other pages.
+the whole site was last checked is on Sources, and not on other pages.
 
 Add no notes about our own process, such as who wrote a text or that nobody has reviewed a
 page. About says it once, and every page has "Report an error".
