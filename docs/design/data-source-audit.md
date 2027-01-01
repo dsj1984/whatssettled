@@ -1680,6 +1680,15 @@ For phase 9: [issikebrokenyet](https://issikebrokenyet.github.io) states no lice
 
 [ReScience C](https://rescience.github.io) publishes repeats of computational papers. Of its 66 articles, 17 have metadata that does not parse and many carry the unfilled template, which names the wrong paper. About 20 are usable, few of them in computer science.
 
+**[72 candidate cancer molecules](https://zenodo.org/records/25833927)** is a preprint by one author, Anton Shuravin, from 2026-12-31. Its [GitHub repository](https://github.com/anton-shuravin/anticancer-molecules-72) holds the files behind it, so the two links are one source. Checked 2027-01-01, from the Zenodo record and the repository's list of files. Left out, for four reasons:
+
+- **Nothing is tested.** The record says that all structures are computed and still need to be made and tested in a laboratory. It is not peer reviewed.
+- **It settles no question.** A page could only say that a computer proposed a molecule, or suggest that a treatment works, which our rules for medicine forbid.
+- **The license is the author's own** (`LicenseRef-AS-HAM-1.0`), not a standard open one. Its text was not assessed, because the first two reasons already decide.
+- **Nothing would update.** It is one release, and later laboratory results would have to be followed by hand.
+
+Look again if independent laboratory results on these molecules are published. Those results would then be the source.
+
 ## Additional sources found
 
 None of these is added to MVP scope except where stated.
