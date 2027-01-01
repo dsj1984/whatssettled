@@ -1,4 +1,4 @@
-import { type HttpClient, HttpError } from '@whatssettled/adapter-kit';
+import { type HttpClient, HttpError, stripTags } from '@whatssettled/adapter-kit';
 import {
   type Dataset,
   type ListLead,
@@ -82,8 +82,7 @@ export function papersOfSources({ positions }: Pick<Dataset, 'positions'>): stri
 }
 
 function leadOf(work: Work, found: ListLead['found']): ListLead | null {
-  const title = work.title
-    ?.replace(/<[^>]*>/g, '')
+  const title = stripTags(work.title ?? '')
     .replace(/\s+/g, ' ')
     .trim();
   const license = LICENSES[work.best_oa_location?.license ?? ''];
