@@ -1,14 +1,11 @@
 ---
-import { footerLinks, LICENSE_URL, POLICIES, SITE_ORIGIN } from '@whatssettled/core';
-import { formatDate } from '../lib/text.ts';
+import { footerLinks, SITE_ORIGIN } from '@whatssettled/core';
 import Logo from './Logo.astro';
 
 interface Props {
   path: string;
-  /** When the sources were last read. */
-  asOf: string;
 }
-const { path, asOf } = Astro.props;
+const { path } = Astro.props;
 const links = footerLinks({ site: '', page: SITE_ORIGIN + path });
 // The comments stop Cloudflare from replacing the address with a script that
 // decodes it, which would hide it from readers without JavaScript.
@@ -18,16 +15,9 @@ const links = footerLinks({ site: '', page: SITE_ORIGIN + path });
   <div class="wrap">
     <a class="brand" href="/"><Logo id="foot" />What’s Settled</a>
     <!--email_off-->
-    <ul class="main">
+    <ul>
       {links.map(({ text, href }) => <li><a href={href}>{text}</a></li>)}
     </ul>
     <!--/email_off-->
-    <ul>
-      <li>Data <a class="license" href={LICENSE_URL}>CC BY 4.0</a></li>
-      <li class="checked">Last checked <time datetime={asOf}>{formatDate(asOf)}</time></li>
-    </ul>
-    <ul>
-      {POLICIES.map(({ text, path }) => <li><a href={path}>{text}</a></li>)}
-    </ul>
   </div>
 </footer>

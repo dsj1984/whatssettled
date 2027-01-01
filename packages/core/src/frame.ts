@@ -23,7 +23,7 @@ export function reportAbout(page: string): string {
   return url.href;
 }
 
-/** In the footer. Their addresses are also in the sign-in forms at Google and GitHub. */
+/** Their addresses are also in the sign-in forms at Google and GitHub. */
 export const POLICIES = [
   { text: 'Privacy', path: '/privacy' },
   { text: 'Terms', path: '/terms' },
@@ -39,5 +39,6 @@ export function footerLinks(at: { site: string; page: string }): { text: string;
     { text: 'API and data', href: `${at.site}/api` },
     { text: 'Report an error', href: reportAbout(at.page) },
     { text: 'Contact', href: `mailto:${CONTACT_EMAIL}` },
+    ...POLICIES.map(({ text, path }) => ({ text, href: at.site + path })),
   ];
 }
