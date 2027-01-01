@@ -226,12 +226,15 @@ const WIDE = new Set([
   'wmo.int',
 ]);
 
-/** Names of our sources and of all that the source audit links to, as `plainWords` writes them. */
-export function knownTitles(index: SiteIndex, audit: string): string[] {
+/**
+ * Names of our sources, of the papers that they copy questions from, and of all that the source
+ * audit links to, as `plainWords` writes them.
+ */
+export function knownTitles(index: SiteIndex, audit: string, papers: readonly string[]): string[] {
   const names = [...index.sources.values()].map(({ name }) => name);
   const assessed = [...audit.matchAll(/\[([^\]]+)\]\(https?:/g)].map(([, text = '']) => text);
   // Too short a title matches not even itself.
-  return [...new Set([...names, ...assessed].map(plainWords))]
+  return [...new Set([...names, ...papers, ...assessed].map(plainWords))]
     .filter((title) => isSameTitle(title, title))
     .sort();
 }

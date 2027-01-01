@@ -209,6 +209,7 @@ describe('the jobs that look for more sources', () => {
   const leads = { searched_at: null, after: null, leads: [lead] };
   const all = jobsFile(states, {
     leads,
+    papers: ['Open questions of the fungi of Europe'],
     audit:
       'Left out: [a list](https://www.Example.org/list/), [23 unsolved problems in hydrology](https://iahs.example/), [lists](https://www.nhtsa.gov/).',
   });
@@ -234,6 +235,7 @@ describe('the jobs that look for more sources', () => {
     expect(all.known_lists).toContain('iahs.example/*');
     expect(all.known_lists).not.toContain('nhtsa.gov/*');
     expect(all.known_titles).toContain('23 unsolved problems in hydrology');
+    expect(all.known_titles).toContain('open questions of the fungi of europe');
     expect(all.known_titles).not.toContain('a list');
     for (const { home_url } of states.sources.values()) {
       expect(all.known_lists).toContain(samePage(home_url));
