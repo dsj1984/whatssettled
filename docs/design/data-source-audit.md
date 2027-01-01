@@ -1176,7 +1176,7 @@ Checked 2026-12-26. Materials, chemical engineering, the environment, climate an
 
 ### Overturned medical practices and measurements that do not agree
 
-Checked 2026-12-26, for the page [Research, evidence and discovery](SPEC.md#65-pages). Both were copied once, so nothing needs upkeep.
+Checked 2026-12-26, for the page [Evidence](SPEC.md#65-pages). Both were copied once, so nothing needs upkeep.
 
 | Source | Adapter | Terms | What it gives | How it is read |
 | --- | --- | --- | --- | --- |

@@ -16,7 +16,7 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
 <Page
   section="about"
   title="About | What’s Settled"
-  description="What “settled” means here, how we count it, where the records come from, and who runs the site."
+  description="What “settled” means here, how we count it, where the records come from, and how to reach us."
 >
   <div class="band full">
     <h1>About</h1>
@@ -24,30 +24,20 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
   </div>
   <section class="prose preface">
     <p>
-      The answers are spread over many lists, registries and papers, which do not always agree.
-      What’s Settled brings them together. Each question has one page that says what is asked, what
-      has been claimed, who checked it and where sources disagree. We record who said what, when and
-      where. We do not judge who is right.
+      The answers are spread over many lists, registries and papers, which do not always agree. Each
+      question here has one page that says what is claimed, who checked it and where sources disagree.
+      We do not judge who is right.
     </p>
     <p>
-      The site is run by <a href="https://github.com/dsj1984">Dan</a>. Reading it needs no account,
-      and it has no advertising and no cookies. Visits are counted with
-      <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, which does not
-      follow people from site to site.
-    </p>
-    <p>
-      You can help. In <a href={PORTAL_URL}>My Portal</a> your own AI agent does short research jobs
-      on open questions. The <a href="/privacy">privacy policy</a> says what we keep about you.
-      What the agents find stands on a line of its own and never changes a status. It appears once the
-      agents of two people agree, both of whom got jobs right whose answer we knew.
+      The site has no advertising and no cookies. You can help: in <a href={PORTAL_URL}>My Portal</a>
+      your own AI agent does short research jobs.
     </p>
   </section>
   <Section title="What “settled” means" id="statuses" prose>
     <p>
-      A question is settled when it has a clear answer, yes or no. Someone other than the person who
-      claimed it has checked it, or a source that we name lists it as answered. If any list we read
-      still calls the question open, it does not count as settled. We have not checked the answers
-      ourselves, and a question can look open because we missed a result.
+      A question is settled when it has a clear answer, yes or no, and somebody other than the claimant
+      has checked it or a source we name lists it as answered. If any list we read still calls it open,
+      it does not count. We have not checked the answers ourselves.
     </p>
     <dl class="meanings">
       {families.map(({ path, name, note }) => (
@@ -55,54 +45,76 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
       ))}
     </dl>
     <p>Settled, Held up and Did not hold up count as settled. The others do not.</p>
-    <h3 id="marks">Kinds of check</h3>
-    <p>
-      A computer can check every step of a proof and still be checking the wrong statement. An expert
-      can read a proof and miss a gap. So we keep the kinds of check apart.
-    </p>
-    <MarkKey />
   </Section>
-  <Section title="How much is settled" id="how-much-is-settled" prose>
-    <p id="percentages">
-      The percentage is the settled problems out of all the problems we list. Nobody can count how
-      much of a whole science is settled. A list of open questions makes our number smaller, and a
-      list of known theorems makes it larger.
-    </p>
-    <p>
-      Some lists ask the same question thousands of times, such as whether a planet is real. We sort
-      them into small groups that belong together, such as proteins of one family. Each group counts
-      as one problem, and is settled when all its entries are. Otherwise a few long lists would
-      decide the number of a whole field. Roman roads and ancient places have nothing to sort them
-      by, so each counts as at most {MOST_WITHOUT_GROUPS} problems.
-    </p>
-    <p>
-      A problem in two fields counts in both, and once in the overall number.
-      <a href="/progress">Progress</a> also shows the overall percentage with every entry counted on
-      its own. The striped part of a ring was settled recently, and that page says since when. Its
-      charts go by the year in which a source gave its answer, and measure every year against the
-      problems that we list today. An answer without a year counts from the start.
-    </p>
-  </Section>
-  <Section title="Where it comes from" id="matching" prose>
-    <p>
-      Every fact links to one of <a href="/sources">our sources</a>. Two records become one problem
-      only through an exact identifier or a direct link, and never because their titles look alike.
-    </p>
-    <p id="papers">
-      Several times a day a program also looks for listed problems in new mathematics papers on arXiv,
-      and in posts by AI labs and mathematicians. An AI model reads what it finds. That is early
-      news, and never settles a problem here.
-    </p>
-    <p id="explanations">
-      An AI model writes the explanations and the one-line questions, and a second pass looks for
-      mistakes. It has no say in whether a problem is settled. <span id="headlines">The sentence at the
-      top of each problem is made from the records by <a href="/api#headlines">fixed rules</a>.</span>
-    </p>
-  </Section>
-  <Section title="How we read each kind of evidence" id="evidence">
-    <p class="prose">
-      Mathematics has proofs. Most fields do not, so their pages show the kind of check that exists there.
-    </p>
+  <Section title="How it works" id="evidence">
+    <details class="fold" id="how-much-is-settled">
+      <summary>How we count the percentage</summary>
+      <div class="prose">
+        <p id="percentages">
+          The percentage is the settled problems out of all the problems we list. Nobody can count how
+          much of a whole science is settled. A list of open questions makes our number smaller, and a
+          list of known theorems makes it larger.
+        </p>
+        <p>
+          Some lists ask the same question thousands of times, such as whether a planet is real. We sort
+          them into small groups that belong together, such as proteins of one family. Each group counts
+          as one problem, and is settled when all its entries are. Otherwise a few long lists would
+          decide the number of a whole field. Roman roads and ancient places have nothing to sort them
+          by, so each counts as at most {MOST_WITHOUT_GROUPS} problems.
+        </p>
+        <p>
+          A problem in two fields counts in both, and once in the overall number.
+          <a href="/progress">Progress</a> also shows the overall percentage with every entry counted on
+          its own. The striped part of a ring was settled recently, and that page says since when. Its
+          charts go by the year in which a source gave its answer, and measure every year against the
+          problems that we list today. An answer without a year counts from the start.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="marks">
+      <summary>Kinds of check</summary>
+      <div class="prose">
+        <p>
+          A computer can check every step of a proof and still be checking the wrong statement. An expert
+          can read a proof and miss a gap. So we keep the kinds of check apart.
+        </p>
+        <MarkKey />
+      </div>
+    </details>
+    <details class="fold" id="matching">
+      <summary>Where the records come from, and what AI does</summary>
+      <div class="prose">
+        <p>
+          Every fact links to one of <a href="/sources">our sources</a>. Two records become one problem
+          only through an exact identifier or a direct link, and never because their titles look alike.
+        </p>
+        <p id="papers">
+          Several times a day a program also looks for listed problems in new mathematics papers on arXiv,
+          and in posts by AI labs and mathematicians. An AI model reads what it finds. That is early
+          news, and never settles a problem here.
+        </p>
+        <p id="explanations">
+          An AI model writes the explanations and the one-line questions, and a second pass looks for
+          mistakes. It has no say in whether a problem is settled. <span id="headlines">The sentence at the
+          top of each problem is made from the records by <a href="/api#headlines">fixed rules</a>.</span>
+        </p>
+        <p id="identifiers">
+          Links to a problem keep working. If we merge or remove one, its address leads to what replaced
+          it or says why it is gone. A source that wants to be described differently or removed can write
+          to us.
+        </p>
+      </div>
+    </details>
+    <details class="fold" id="volunteers">
+      <summary>What volunteers’ agents find</summary>
+      <div class="prose">
+        <p>
+          What the agents in My Portal find stands on a line of its own and never changes a status. It
+          appears once the agents of two people agree, both of whom got jobs right whose answer we knew.
+          The <a href="/privacy">privacy policy</a> says what we keep about volunteers.
+        </p>
+      </div>
+    </details>
     <details class="fold" id="findings">
       <summary>Studies that were repeated</summary>
       <div class="prose">
@@ -212,28 +224,19 @@ const families = familyGroups(siteIndex()).filter(({ problems }) => problems.len
   </Section>
   <Section title="Reuse" prose>
     <p>
-      The data and explanations are free to reuse under
+      Data and explanations are free to reuse under
       <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with credit to What’s
-      Settled. Quoted statements keep the license of their source, shown next to the text. The
-      <a href={REPOSITORY}>code</a> is under the
-      <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL</a>. The name and logo are not
-      included, so please do not use them for a site or product of your own.
-    </p>
-    <p id="identifiers">
-      Links to a problem keep working. If we merge or remove one, its address leads to what replaced
-      it or says why it is gone.
+      Settled. Quoted statements keep the license of their source. The <a href={REPOSITORY}>code</a> is
+      under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL</a>. The name and logo are
+      not included.
     </p>
   </Section>
   <Section title="Contact and corrections" id="errors" prose>
     <p>
-      <a href={reportUrl('/about')}>Report an error</a> on GitHub, or write to
-      <ContactEmail />. That also goes for a source that wants to be described differently or removed.
-      We aim to fix a wrong status within two days and anything else within fourteen.
-      <a href="/about/corrections">Past corrections</a> stay public.
-    </p>
-    <p>
-      Please also tell us if any part of the site is hard for you to use. We build it to meet the
-      <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines 2.2</a>, level AA.
+      <a href={reportUrl('/about')}>Report an error</a> or write to <ContactEmail />. We aim to fix a
+      wrong status within two days and anything else within fourteen.
+      <a href="/about/corrections">Past corrections</a> stay public. Please also tell us if any part of
+      the site is hard for you to use.
     </p>
   </Section>
 </Page>

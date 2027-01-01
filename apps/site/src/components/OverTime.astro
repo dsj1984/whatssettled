@@ -1,11 +1,11 @@
 ---
-import { NOT_MEDICAL_ADVICE } from '@whatssettled/core';
 import { inPercent, STEPS, scaleText, shareAt, shareToday, topOf } from '../lib/growth.ts';
 import {
   allShares,
   areaShares,
   everyShare,
   FIRST_YEAR,
+  plainShare,
   type SettledShare,
   settledText,
 } from '../lib/settled-share.ts';
@@ -24,6 +24,7 @@ interface Chart {
 
 const index = siteIndex();
 const every = everyShare(index);
+const { period } = allShares(index);
 const fieldsIn = new Map(allShares(index).areas.map((area) => [area.slug, area]));
 const domains = areaShares(index).flatMap((share) => {
   const area = fieldsIn.get(share.area);
@@ -50,7 +51,6 @@ const groups = [
 ].map((group) => ({
   ...group,
   top: topOf([group.of, ...group.charts].map(({ share }) => share.history)),
-  most: Math.max(...group.charts.map(({ share }) => share.count)),
 }));
 
 const last = FIRST_YEAR + every.history.years.length - 1;
@@ -85,6 +85,10 @@ const recentOf = ({ parts }: SettledShare) => parts.find(({ part }) => part === 
       <p class="overtime-count"><a href={every.href}>{every.problems}</a></p>
       <p class="overtime-share"><strong>{settledText(every)}</strong> <span>settled today</span></p>
       <div class="overtime-parts"><RingParts share={every} /></div>
+      <p class="overtime-note">
+        <span class="overtime-plain">{settledText(plainShare(index))} when every entry counts on its own.</span>
+        <a href="/about#percentages">How we count</a>
+      </p>
     </div>
     <div class="overtime-plot">
       <div class="overtime-chart">
@@ -111,12 +115,12 @@ const recentOf = ({ parts }: SettledShare) => parts.find(({ part }) => part === 
       <ul class="overtime-key">
         <li><i class="dated"></i>Settled</li>
         <li><i class="undated"></i>Settled, year not recorded</li>
-        <li>The year is when a source gave its answer. For a species, it is when it was first described.</li>
+        <li>The year is when a source gave its answer. For a species, it is when it was first described. Recently means {period}.</li>
       </ul>
     </div>
   </div>
   {
-    groups.map(({ of, title, charts, top, most }) => (
+    groups.map(({ of, title, charts, top }) => (
       <div class:list={['overtime-group', { shut: of.key !== 'all' }]} data-of={of.key} data-top={top} id={of.key === 'all' ? undefined : of.key}>
         <h2 class="overtime-title">{title}</h2>
         <ul class="overtime-tiles">
@@ -125,24 +129,16 @@ const recentOf = ({ parts }: SettledShare) => parts.find(({ part }) => part === 
             return (
               <li class="overtime-tile" data-key={key} data-area={area}>
                 <a class="title" href={`#${key}`}>{name}</a>
-                <strong class="overtime-percent">{settledText(share)}</strong>
+                <strong class="overtime-percent"><a href={share.settledHref}><b>{settledText(share)}</b><span class="vh"> settled</span></a></strong>
                 <p class="overtime-count">
                   <a href={share.href}>{share.problems}</a>
-                  <svg viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">
-                    <rect width={Math.max(1, (100 * share.count) / most).toFixed(1)} height="4" />
-                  </svg>
+                  {recent?.href && <> · <a href={recent.href}>{recent.text.replace('recently settled', 'recently')}</a></>}
                 </p>
                 <GrowthChart history={share.history} top={top} />
-                <p class="ring-line">
-                  <a href={share.settledHref}>{settledText(share)} settled</a>{recent?.href && (
-                    <>, <a href={recent.href}>{recent.text.replace('recently settled', 'recently')}</a></>
-                  )}
-                </p>
               </li>
             );
           })}
         </ul>
-        {charts.some(({ share }) => share.medical) && <p class="fine dim">{NOT_MEDICAL_ADVICE}</p>}
         <details class="fold">
           <summary>Show as a table</summary>
           <table class="stack" role="table">

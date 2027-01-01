@@ -1,42 +1,24 @@
 ---
 import Contribute from '../components/Contribute.astro';
 import OverTime from '../components/OverTime.astro';
-import RingNote from '../components/RingNote.astro';
 import Section from '../components/Section.astro';
 import { count } from '../explore/view.ts';
 import Page from '../layouts/Page.astro';
 import { coverage, LEAST_OF_EACH } from '../lib/coverage.ts';
-import {
-  allShares,
-  LEAST_PROBLEMS,
-  overallShare,
-  plainShare,
-  settledText,
-} from '../lib/settled-share.ts';
+import { allShares, LEAST_PROBLEMS } from '../lib/settled-share.ts';
 import { siteIndex } from '../lib/site-data.ts';
 
-const { period, tooFew } = allShares(siteIndex());
-const grouped = settledText(overallShare(siteIndex()));
-const plain = settledText(plainShare(siteIndex()));
+const { tooFew } = allShares(siteIndex());
 const covered = coverage(siteIndex());
 ---
 <Page
   section="progress"
-  title="How much is settled? | What’s Settled"
+  title="Progress | What’s Settled"
   description="The share of the problems on this site with a clear answer, for each field and over the years."
 >
   <div class="band full">
-    <h1>How much is settled?</h1>
-    <p class="ask">
-      {grouped} of the problems on this site are settled, or {plain} when long lists of similar entries, such as
-      planets, count one by one.
-    </p>
-    <div class="band-links">
-      <p><RingNote /></p>
-      <p><a href="/ai">How AI speeds up answers</a></p>
-      <p>Recently settled means {period}.</p>
-      <p>Claims that did not hold up count as settled.</p>
-    </div>
+    <h1>Progress</h1>
+    <p class="ask">How much of what people ask has a clear answer, and how that grows.</p>
   </div>
   <OverTime />
   {
@@ -49,39 +31,43 @@ const covered = coverage(siteIndex());
       </p>
     )
   }
+  <p class="to-ai"><a href="/ai">How AI speeds up answers</a></p>
   <Contribute />
-  <Section
-    title="How much do we cover?"
-    id="coverage"
-    note={`We cover a subject well when it has at least ${LEAST_OF_EACH} open problems, ${LEAST_OF_EACH} settled ones and two independent sources. ${count(covered.whole.all)} of our ${count(covered.whole.subjects)} subjects do.`}
-  >
-    <p class="dim">
-      Open means what the filter <a href="/browse?group=open">Open</a> shows. A claim that waits for a
-      check is neither open nor settled, and neither is a question on which sources differ.
+  <Section title="How much do we cover?" id="coverage">
+    <p>
+      <strong>{count(covered.whole.all)} of our {count(covered.whole.subjects)} subjects</strong> are well
+      covered: at least {LEAST_OF_EACH} open problems, {LEAST_OF_EACH} settled ones and two independent sources.
     </p>
-    <table class="stack" role="table">
-      <caption class="vh">Subjects in each domain, and how many of them have enough of each</caption>
-      <thead role="rowgroup">
-        <tr role="row">
-          {['Domain', 'Subjects', 'With open problems', 'With settled ones', 'With two sources', 'With all three'].map((text) => (
-            <th role="columnheader" scope="col">{text}</th>
-          ))}
-        </tr>
-      </thead>
-      <tbody role="rowgroup">
-        {
-          covered.areas.map(({ slug, name, subjects, open, settled, sources, all }) => (
-            <tr role="row">
-              <th role="rowheader" scope="row"><a href={`#${slug}`}>{name}</a></th>
-              <td role="cell" data-l="Subjects">{count(subjects)}</td>
-              <td role="cell" data-l="With open problems">{count(open)}</td>
-              <td role="cell" data-l="With settled ones">{count(settled)}</td>
-              <td role="cell" data-l="With two sources">{count(sources)}</td>
-              <td role="cell" data-l="With all three"><strong>{count(all)}</strong></td>
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
+    <details class="fold">
+      <summary>Show by domain</summary>
+      <table class="stack" role="table">
+        <caption class="vh">Subjects in each domain, and how many of them have enough of each</caption>
+        <thead role="rowgroup">
+          <tr role="row">
+            {['Domain', 'Subjects', 'With open problems', 'With settled ones', 'With two sources', 'With all three'].map((text) => (
+              <th role="columnheader" scope="col">{text}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          {
+            covered.areas.map(({ slug, name, subjects, open, settled, sources, all }) => (
+              <tr role="row">
+                <th role="rowheader" scope="row"><a href={`#${slug}`}>{name}</a></th>
+                <td role="cell" data-l="Subjects">{count(subjects)}</td>
+                <td role="cell" data-l="With open problems">{count(open)}</td>
+                <td role="cell" data-l="With settled ones">{count(settled)}</td>
+                <td role="cell" data-l="With two sources">{count(sources)}</td>
+                <td role="cell" data-l="With all three"><strong>{count(all)}</strong></td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+      <p class="dim">
+        Open means what the filter <a href="/browse?group=open">Open</a> shows. A claim that waits for a
+        check is neither open nor settled, and neither is a question on which sources differ.
+      </p>
+    </details>
   </Section>
 </Page>

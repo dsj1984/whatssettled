@@ -2,7 +2,7 @@ import { type Problem, problemPath } from '@whatssettled/core';
 import { z } from 'zod';
 import { type EvidenceFile, toGaps } from '../explore/files.ts';
 import { EVERYTHING, hrefOf } from '../explore/state.ts';
-import { must, type SiteIndex } from './dataset.ts';
+import type { SiteIndex } from './dataset.ts';
 import { activeProblems, fieldsWithParents } from './lists.ts';
 import { perIndex } from './per-index.ts';
 import { headlineOf, leadStatements } from './status.ts';
@@ -260,29 +260,18 @@ const PARTS: readonly { title: string; note: string; groups: readonly EvidenceSl
   },
 ];
 
-const MOST_EXAMPLES = 3;
+/** A longer title does not fit beside the name of its group. */
+const LONGEST_EXAMPLE = 62;
 
 /**
  * Problems that many readers know, by title, for the groups whose first entries say little.
  * One that leaves its group gives way to the next, so nobody has to keep this up.
  */
 const KNOWN: Partial<Record<EvidenceSlug, readonly string[]>> = {
-  repeated: [
-    'Power Posing',
-    'Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect.',
-    'BetrFS: A Compleat File System for Commodity SSDs',
-  ],
+  repeated: ['Power Posing', 'BetrFS: A Compleat File System for Commodity SSDs'],
   disproved: ['Jacobian conjecture', "Borsuk's conjecture", "Euler's sum of powers conjecture"],
-  'medical-reversals': [
-    'Does ginkgo prevent dementia?',
-    'Do hip protectors prevent broken hips in older people at high risk?',
-    'Does early goal-directed therapy save more people in septic shock?',
-  ],
-  'false-discoveries': [
-    'Fomalhaut b',
-    'Is Sandy Island in the Coral Sea, reported in 1774, really there?',
-    'Is coronium a chemical element?',
-  ],
+  'medical-reversals': ['Does ginkgo prevent dementia?'],
+  'false-discoveries': ['Fomalhaut b', 'Is coronium a chemical element?'],
   'abandoned-theories': ['Luminiferous aether', 'Phlogiston theory', 'Altaic language family'],
   disputed: ['Do bicycle lanes reduce crashes?', 'Aldebaran c'],
   'rival-answers': [
@@ -291,7 +280,6 @@ const KNOWN: Partial<Record<EvidenceSlug, readonly string[]>> = {
     'Bronze Age (United Kingdom)',
   ],
   'old-debates': [
-    'Did the Moon form when a body the size of Mars hit the young Earth?',
     'Did bats fly before they found their way by echo?',
     'Faster-than-light neutrino anomaly',
   ],
@@ -304,23 +292,19 @@ export interface EvidenceGroup {
   note: string;
   href: string;
   total: number;
-  /** The first of its problems, from different fields where it has some. */
-  examples: { title: string; path: string; field: string }[];
+  /** One of its problems, a well-known one where we named some. None when every title is long. */
+  example: { title: string; path: string } | null;
 }
 
-function examplesOf(index: SiteIndex, slug: EvidenceSlug, problems: readonly Problem[]): Problem[] {
+function exampleOf(slug: EvidenceSlug, problems: readonly Problem[]): EvidenceGroup['example'] {
+  const short = problems
+    .map((problem) => ({ title: inlineToText(problem.title), path: problemPath(problem), problem }))
+    .filter(({ title }) => title.length <= LONGEST_EXAMPLE);
   const known = (KNOWN[slug] ?? []).flatMap(
-    (title) => problems.find((problem) => problem.title === title) ?? [],
+    (name) => short.find(({ problem }) => problem.title === name) ?? [],
   );
-  const scienceOf = ({ id }: Problem) =>
-    index.fieldsByProblem.get(id)?.[0]?.field_id.split('/')[0] ?? '';
-  const seen = new Set<string>();
-  const firsts = problems.filter((problem) => {
-    const science = scienceOf(problem);
-    return !seen.has(science) && seen.add(science);
-  });
-  const inOrder = [...known, ...firsts, ...problems.slice(0, MOST_EXAMPLES)];
-  return [...new Set(inOrder)].slice(0, MOST_EXAMPLES);
+  const found = known[0] ?? short[0];
+  return found ? { title: found.title, path: found.path } : null;
 }
 
 /** What /evidence shows. A group without problems is left out, and so is an empty part. */
@@ -330,13 +314,9 @@ export const evidenceParts = perIndex((index) => {
     const { name, note } = GROUPS.find((g) => g.slug === slug) ?? { name: '', note: '' };
     const problems = (placesByGroup(index).get(slug) ?? []).flatMap((i) => all[i] ?? []);
     if (problems.length === 0) return [];
-    const examples = examplesOf(index, slug, problems).map((problem) => ({
-      title: inlineToText(problem.title),
-      path: problemPath(problem),
-      field: must(index.fields, index.fieldsByProblem.get(problem.id)?.[0]?.field_id ?? '').name,
-    }));
+    const example = exampleOf(slug, problems);
     const href = hrefOf({ ...EVERYTHING, evidence: slug });
-    return [{ slug, name, note, href, total: problems.length, examples }];
+    return [{ slug, name, note, href, total: problems.length, example }];
   };
   return PARTS.map(({ title, note, groups }) => ({
     title,

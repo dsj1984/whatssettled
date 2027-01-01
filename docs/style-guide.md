@@ -21,6 +21,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   has their look and `packages/core/src/frame.ts` the footer's links, for both. The header
   is plain text on the page, with one outlined button at the end: "My Portal" on the site, and
   "Sign in" or "Sign out" in the portal.
+- A page in the menu has its menu name as its title, one sentence below it, and no small notes
+  there (the owner, 2027-01-01).
 - The footer has two short lines and repeats nothing from the menu of the main site (the
   owner's choice, 2026-12-31).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
@@ -158,8 +160,8 @@ the logo. A new picture is lines 1.6 wide on a square of 24, and has to be clear
   rings, the bars under the fields on the home page and the answers on `/ai`, are in [SPEC 6.5](design/SPEC.md#65-pages).
 - A ring (`Ring`) shows how many of the problems on this site are settled, in an area or a
   field. Say near it that it counts our problems, not a whole science, and that
-  collections count in small groups. `RingNote` links to the explanation, once on
-  field pages and on Progress. The solid part is
+  collections count in small groups. `RingNote` links to the explanation on
+  field pages, and "How we count" on Progress. The solid part is
   settled, the striped part was settled recently, and the color is the area.
 - The charts on `/progress` show the same share through the years, in the color of the area.
   Pale is settled in a year that nobody recorded.
