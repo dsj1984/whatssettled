@@ -103,6 +103,9 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await expect(page.getByText('3 jobs')).toBeVisible();
   await sound(page);
   await page.getByRole('link', { name: 'Are four colors enough for every map?' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    'Are four colors enough for every map?',
+  );
   await sound(page);
 
   await page.goto('/work');

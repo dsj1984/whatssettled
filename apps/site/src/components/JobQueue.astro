@@ -20,7 +20,9 @@ const RINGS = [
     </div>
     <ul class="queue-rings">
       <li class="queue-now">
-        <p><i class="mark"></i><b>Being worked on now</b><b class="n"></b></p>
+        <button type="button" aria-pressed="false" data-ring="-1">
+          <i class="mark"></i><b>Being worked on now</b><b class="n"></b>
+        </button>
       </li>
       {RINGS.map(({ name, text }, i) => (
         <li>
@@ -31,13 +33,17 @@ const RINGS = [
       ))}
     </ul>
     <ul class="queue-areas">
-      {Object.entries(AREA_NAMES).map(([area, name]) => <li data-area={area}><i></i>{name}</li>)}
-      <li><i></i>Any area</li>
+      {[...Object.entries(AREA_NAMES), ['any', 'Any area']].map(([area, name]) => (
+        <li>
+          <button type="button" aria-pressed="false" data-area={area}><i></i>{name}</button>
+        </li>
+      ))}
     </ul>
   </div>
   <div class="queue-drawing">
     <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="group" aria-label="The jobs that agents have now"></svg>
     <p class="queue-job" aria-live="polite"></p>
+    <p class="queue-tip" aria-hidden="true" hidden></p>
   </div>
 </section>
 <script>

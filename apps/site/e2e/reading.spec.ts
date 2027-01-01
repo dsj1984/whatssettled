@@ -620,6 +620,50 @@ test('the chart on Progress shows every year and every field, and leads to the l
   await expect(page).toHaveURL(/browse\/field\/psychology$/);
 });
 
+test('every dot of the job queue says its question, out to the last ring', async ({
+  browser,
+  viewport,
+}) => {
+  const isPhone = viewport?.width === 390;
+  const context = await browser.newContext({ hasTouch: isPhone, isMobile: isPhone });
+  const page = await context.newPage();
+  const rings = [{ math: 50 }, { math: 100, life: 100 }, { math: 300 }, { math: 200, life: 1 }];
+  const math = Array.from({ length: 200 }, (_, i) => ['claim', 'P7', `Question ${i}?`, null]);
+  await page.route('**/data/queue.json', (route) => route.fulfill({ json: { rings, fields: {} } }));
+  await page.route('**/data/queue-4.json', (route) => route.fulfill({ json: { math } }));
+  await page.goto('/progress#queue');
+  const queue = page.locator('#queue');
+  const says = queue.locator('.queue-job');
+  const drawing = queue.locator('svg');
+  await expect(queue.locator('.ring')).toHaveCount(4);
+  const { width = 0, height = 0 } = (await drawing.boundingBox()) ?? {};
+  const edge = { position: { x: width / 2, y: height * 0.98 } };
+  const last = queue.getByRole('button', { name: /^4 ?Last/ });
+
+  // A ring and an area go together.
+  const life = queue.getByRole('button', { name: 'Life and Health' });
+  await life.click();
+  await expect(says).toHaveText('101 jobs in Life and Health');
+  await last.click();
+  await expect(says).toHaveText('1 job in ring 4, Life and Health');
+  await last.click();
+  await life.click();
+
+  const words = /^Check a proof for Question \d+\?/;
+  if (isPhone) {
+    await drawing.tap(edge);
+    await expect(says).toHaveText(words);
+    await says.getByRole('link', { name: 'Open the question' }).click();
+  } else {
+    await drawing.hover(edge);
+    await expect(queue.locator('.queue-tip')).toHaveText(words);
+    await expect(queue.locator('.ring.dim')).toHaveCount(3);
+    await drawing.click(edge);
+  }
+  await expect(page).toHaveURL(/\/p\/P7/);
+  await context.close();
+});
+
 test('the job queue has a dot for each job, and marks those that agents have', async ({
   page,
   viewport,
@@ -632,7 +676,7 @@ test('the job queue has a dot for each job, and marks those that agents have', a
   await expect(jobs).toHaveCount(2);
   const job = jobs.and(page.getByLabel(/counting remainders/));
   await job.hover({ force: true });
-  await expect(queue.locator('.queue-job')).toContainText('Explaining Can counting remainders');
+  await expect(queue.locator('.queue-tip')).toContainText('Explaining Can counting remainders');
   const next = queue.getByRole('button', { name: /^2 ?Next/ });
   await next.click();
   await expect(next).toHaveAttribute('aria-pressed', 'true');
