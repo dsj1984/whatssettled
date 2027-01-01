@@ -1,0 +1,69 @@
+{
+  "list": "aim-albertson",
+  "title": "Albertson conjecture and related problems",
+  "url": "https://web.archive.org/web/http://aimpl.org/albertson/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Does adding an edge raise the crossing number by at most a fixed fraction of the number of edges?",
+      "subfields": ["msc:05"],
+      "quote": "Is there a constant $c < 1$ such that any graph $G$ with $m$ edges and any two non-adjacent vertices $u,v$ in $G$ satisfy $\\text{cr}(G + uv) \\leq \\text{cr}(G) + c \\cdot m$?",
+      "asked_by": "Jacob Fox",
+      "status": "open"
+    },
+    {
+      "place": "3.1",
+      "title": "Can every graph be split into two graphs that together have less than 3/8 of its crossings?",
+      "subfields": ["msc:05"],
+      "quote": "Is there a constant $c < 3/8$ such that any graph $G$ can be decomposed as a union of two subgraphs $G = G_1 \\cup G_2$ with $\\text{cr}(G_1) + \\text{cr}(G_2) \\leq c\\cdot\\text{cr}(G)$?",
+      "asked_by": "Laszlo Szekely",
+      "status": "open"
+    },
+    {
+      "place": "9.1",
+      "title": "Are any two proper 8-colorings of a planar graph only linearly many steps apart?",
+      "subfields": ["msc:05"],
+      "quote": "Fix a planar graph $G$ and $k=8$, is it true that the distance between any two proper $k$-colorings of $G$ is at most $O(n)$?",
+      "asked_by": "Dan Cranston",
+      "status": "open"
+    },
+    {
+      "place": "10.1",
+      "title": "Is the distance between two colorings with Δ+2 colors at most n plus the matching number?",
+      "subfields": ["msc:05"],
+      "quote": "For a fixed graph $G$ with $n$ vertices and $k = \\Delta(G) + 2$, is it true that the distance between any two proper $k$-colorings of $G$ is at most $n + \\mu(G)$?",
+      "asked_by": "Dan Cranston",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Wouter Cames van Batenburg",
+          "on": "2026-11-12",
+          "url": "https://arxiv.org/abs/2611.17022",
+          "says": "Says that the distance can be larger"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Large diameter for $(Δ+2)$-colouring reconfiguration"
+      }
+    },
+    {
+      "place": "11.1",
+      "title": "Is every 1-planar-critical graph k-planar for one fixed k?",
+      "subfields": ["msc:05"],
+      "quote": "Is there a constant $k$ such that every $1$-planar-critical graph is $k$-planar?",
+      "asked_by": "Geza Toth",
+      "status": "open"
+    },
+    {
+      "place": "12.1",
+      "title": "Does the genus of k-quasi-planar graphs grow at most linearly?",
+      "subfields": ["msc:05"],
+      "quote": "Is it true that for every fixed $k$ the genus $g(G)$ (Euler or orientable) of all $k$-quasi-planar graphs $G$ is in $O(n)$?",
+      "asked_by": "Radoslav Fulek",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "list": "aim-rationalityag",
+  "title": "Rationality problems in algebraic geometry",
+  "url": "https://web.archive.org/web/http://aimpl.org/rationalityag/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.08",
+      "title": "Is there an irrational unirational variety with parametrizations of coprime degrees?",
+      "subfields": ["msc:14"],
+      "quote": "Does there exist an irrational unirational variety with unirational parametrizations of coprime degrees?",
+      "asked_by": "Asher Auel",
+      "status": "open"
+    },
+    {
+      "place": "1.18",
+      "title": "Is there a smooth rational quartic hypersurface?",
+      "subfields": ["msc:14"],
+      "quote": "Is there a smooth rational quartic hypersurface of some dimension?",
+      "status": "open"
+    },
+    {
+      "place": "1.06",
+      "title": "Does unirationality specialize in smooth projective families?",
+      "subfields": ["msc:14"],
+      "quote": "Does unirationality specialize in smooth projective families?",
+      "asked_by": "Alex Perry",
+      "status": "open"
+    },
+    {
+      "place": "1.1",
+      "title": "Can a rationally connected variety decompose its diagonal without being stably rational?",
+      "subfields": ["msc:14"],
+      "quote": "Does there exist a rationally connected smooth complex projective variety, not stably rational, that has an integral decomposition of the diagonal?",
+      "asked_by": "Stefan Schreieder",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Nuno Filipe Cardoso",
+          "on": "2026-12-11",
+          "url": "https://hexagonmath.org/2612.01202",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Integral decompositions of the diagonal and retract rationality"
+      }
+    },
+    {
+      "place": "1.16",
+      "title": "Is there a smooth rational cubic hypersurface of odd dimension?",
+      "subfields": ["msc:14"],
+      "quote": "Is there a smooth rational cubic hypersurface of odd dimension?",
+      "asked_by": "Christian Böhning",
+      "status": "open"
+    },
+    {
+      "place": "1.22",
+      "title": "Is every smooth rational variety uniformly rational?",
+      "subfields": ["msc:14"],
+      "quote": "If $X$ is a smooth rational variety of dimension $n$ and $p \\in X$ is a point, is there a Zariski open $U \\subset X$ with $p \\in U$ such that $U$ is isomorphic to a Zariski open subset of $\\mathbb P^n$?",
+      "asked_by": "Gromov",
+      "status": "open"
+    },
+    {
+      "place": "1.36",
+      "title": "Does the Kuznetsov component of a very general cubic fourfold embed into the category of a surface?",
+      "subfields": ["msc:14"],
+      "quote": "For a very general cubic fourfold $X$, is there a surface $S$ such that the Kuznetsov component $Ku(X) \\subset D(X)$ has an embedding $Ku(X) \\hookrightarrow D(S)$?",
+      "asked_by": "Christian Böhning",
+      "status": "open"
+    },
+    {
+      "place": "1.38",
+      "title": "Are cubic fourfolds with equivalent Kuznetsov components birational?",
+      "subfields": ["msc:14"],
+      "quote": "Let $X$ and $Y$ be cubic fourfolds. If $Ku(X) \\simeq Ku(Y)$, is $X$ birational to $Y$?",
+      "asked_by": "Alex Perry",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Buer Baji",
+          "on": "2026-12-16",
+          "url": "https://hexagonmath.org/2612.02803",
+          "says": "Says that the answer is no"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Nonbirational Fourier-Mukai partners of cubic fourfolds"
+      }
+    },
+    {
+      "place": "1.4",
+      "title": "Do K-equivalent varieties have isomorphic Grothendieck groups?",
+      "subfields": ["msc:14"],
+      "quote": "If two smooth projective varieties $X$ and $Y$ are K-equivalent, is the Grothendieck group $K_0(X)$ isomorphic to $K_0(Y)$?",
+      "asked_by": "Sho Tanimoto",
+      "status": "open"
+    },
+    {
+      "place": "1.52",
+      "title": "Does top unramified cohomology vanish for rationally connected varieties?",
+      "subfields": ["msc:14"],
+      "quote": "Let $X$ be a rationally connected smooth projective variety of dimension $n$. Is $H^n_{nr}(k(X)/k, \\mathbb Q/\\mathbb Z) = 0$?",
+      "asked_by": "Stefan Schreieder",
+      "status": "open"
+    },
+    {
+      "place": "1.5",
+      "title": "Is the unramified cohomology of a smooth projective variety always finite?",
+      "subfields": ["msc:14"],
+      "quote": "Let $X$ be a smooth projective complex variety. For a finite abelian group $M$, is unramified cohomology $H^i_{nr}(k(X)/k, M)$ always finite?",
+      "asked_by": "Stefan Schreieder",
+      "status": "disproved",
+      "note": "Burt Totaro: no, by results of Chad Schoen and Totaro"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "list": "aim-mappingmetric",
+  "title": "Mapping theory in metric spaces",
+  "url": "https://web.archive.org/web/http://aimpl.org/mappingmetric/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.6",
+      "title": "Are all Hadamard manifolds absolute Lipschitz retracts?",
+      "subfields": ["msc:53"],
+      "quote": "Are all Hadamard manifolds absolute Lipschitz retracts?",
+      "asked_by": "Urs Lang",
+      "status": "open"
+    },
+    {
+      "place": "2.4",
+      "title": "Does a doubling space that embeds into Hilbert space also embed into a finite dimensional one?",
+      "subfields": ["msc:30"],
+      "quote": "Suppose that $X$ is a doubling space which admits a bi-Lipschitz embedding into Hilbert space. Does $X$ necessarily admit a bi-Lipschitz embedding into some finite-dimensional Euclidean space?",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "OpenAI",
+          "on": "2026-10-06",
+          "url": "https://doi.org/10.83295/yvhh-4rkv",
+          "says": "Says that the answer is no"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "A doubling Hilbert subset with no finite-dimensional bi-Lipschitz embedding"
+      }
+    },
+    {
+      "place": "2.4b",
+      "title": "Can a snowflake of the Heisenberg group be embedded into five-dimensional space?",
+      "subfields": ["msc:30"],
+      "quote": "Does there exist $\\epsilon<1$ so that the first Heisenberg group ${\\mathbb H}^1$ equipped with the metric $d_{cc}^\\epsilon$ bi-Lipschitz embeds into ${\\mathbb R}^5$?",
+      "asked_by": "Enrico Le Donne",
+      "status": "open"
+    },
+    {
+      "place": "5.3",
+      "title": "Can a quasiconformal map of the plane destroy the rectifiable curves of uncountably many parallel lines?",
+      "subfields": ["msc:30"],
+      "quote": "Is there a quasiconformal map $f$ of the plane and an uncountable set $E\\subset{\\mathbb R}$ so that $f(E\\times{\\mathbb R})$ contains no rectifiable curves?",
+      "asked_by": "Hrant Hakobyan, Leonid Kovalev and Jeremy Tyson",
+      "status": "open"
+    },
+    {
+      "place": "5.7",
+      "title": "Is every bi-Lipschitz embedding of the Sierpiński carpet into itself affine?",
+      "subfields": ["msc:30"],
+      "quote": "Is every bi-Lipschitz embedding of the $\\tfrac13$ Sierpiński carpet $S_3$ into itself the restriction of an affine mapping?",
+      "asked_by": "Hrant Hakobyan and Enrico Le Donne",
+      "status": "open"
+    }
+  ]
+}

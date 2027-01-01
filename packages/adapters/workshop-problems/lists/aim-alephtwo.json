@@ -1,0 +1,17 @@
+{
+  "list": "aim-alephtwo",
+  "title": "From ℵ2 to infinity",
+  "url": "https://web.archive.org/web/http://aimpl.org/alephtwo/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "3.35",
+      "title": "Must weak square at ω₁ hold when the successor of a singular cardinal of cofinality ω₁ is collapsed to ℵ₂?",
+      "subfields": ["msc:03"],
+      "quote": "Suppose $\\kappa$ is singular with cofinality $\\omega_1$. Let $\\lambda=\\kappa^+$. Must $\\square_{\\omega_1}^*$ hold in a forcing extension where $\\lambda$ is $\\aleph_2$?",
+      "asked_by": "Unger",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "list": "aim-stekloveigen",
+  "title": "Steklov eigenproblems",
+  "url": "https://web.archive.org/web/http://aimpl.org/stekloveigen/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "3.2",
+      "title": "Is the disk the only planar domain whose Steklov eigenfunctions are all polynomials?",
+      "subfields": ["msc:35"],
+      "quote": "If all Steklov eigenfunctions are polynomials on a planar domain then that domain is a disk.",
+      "asked_by": "Mihai Putinar",
+      "status": "open"
+    },
+    {
+      "place": "4.6",
+      "title": "Do regular polygons maximize the first Steklov eigenvalue among polygons?",
+      "subfields": ["msc:35"],
+      "quote": "Do regular $n$-gons maximise $\\sigma_1$ among all $n$-gons for given area or perimeter?",
+      "asked_by": "Édouard Oudet",
+      "status": "open",
+      "papers": [
+        {
+          "by": "Senping Luo and Bingbing Xie",
+          "on": "2026-11-24",
+          "url": "https://arxiv.org/abs/2611.33253",
+          "says": "Says so for five or more sides, at a fixed area"
+        }
+      ]
+    }
+  ]
+}

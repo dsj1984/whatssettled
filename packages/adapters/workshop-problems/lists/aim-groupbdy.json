@@ -1,0 +1,49 @@
+{
+  "list": "aim-groupbdy",
+  "title": "Boundaries of groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/groupbdy/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.8",
+      "title": "Can closed negatively curved manifolds of one dimension have boundaries of unbounded conformal dimension?",
+      "subfields": ["msc:20"],
+      "quote": "Fix $n\\ge4$. Does there exist a closed, negatively curved $n$-manifolds $M_i$ such that the conformal dimension of $\\partial\\widetilde M_i$ goes to infinity?",
+      "asked_by": "Lafont",
+      "status": "open"
+    },
+    {
+      "place": "2.6",
+      "title": "Is the conformal dimension below 2 when the boundary of a hyperbolic group is a proper part of the sphere?",
+      "subfields": ["msc:20"],
+      "quote": "Let $G$ be hyperbolic with $\\partial G\\subsetneq S^2$. Is its (Ahlfors regular) conformal dimension less than 2?",
+      "asked_by": "Haissinsky",
+      "status": "open"
+    },
+    {
+      "place": "3.2",
+      "title": "Is a hyperbolic group with a Sierpiński carpet boundary virtually a Kleinian group?",
+      "subfields": ["msc:20"],
+      "quote": "If $G$ is hyperbolic and $\\partial G\\simeq\\mathscr{S}$ is a Sierpinski curve, then $G$ is virtually a Kleinian group.",
+      "asked_by": "Kapovich-Kleiner",
+      "status": "open"
+    },
+    {
+      "place": "4.25",
+      "title": "Is a finitely presented group with a large Morse boundary acylindrically hyperbolic?",
+      "subfields": ["msc:20"],
+      "quote": "Let $G$ be a finitely presented group with Morse boundary with at least 3 points. Must $G$ be acylindrically hyperbolic?",
+      "asked_by": "Cordes",
+      "status": "open"
+    },
+    {
+      "place": "5.55",
+      "title": "Does a closed locally CAT(−1) manifold with a sphere at infinity carry a negatively curved metric?",
+      "subfields": ["msc:53"],
+      "quote": "Let $M$ be a locally CAT($-1$) closed manifold with $\\partial\\widetilde M=S^{n-1}$. Does $M$ admit a Riemannian metric with $K<0$?",
+      "asked_by": "Lafont",
+      "status": "open"
+    }
+  ]
+}

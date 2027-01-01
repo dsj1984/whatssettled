@@ -1,0 +1,33 @@
+{
+  "list": "aim-jsjdecomp",
+  "title": "JSJ Decompositions",
+  "url": "https://web.archive.org/web/http://aimpl.org/jsjdecomp/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.3",
+      "title": "Is the isomorphism problem solvable for generalized Baumslag–Solitar groups?",
+      "subfields": ["msc:20"],
+      "quote": "Is the isomorphism problem solvable for the graphs of groups for which all edges and vertices are labelled by $\\mathbb Z$?",
+      "asked_by": "Levitt",
+      "status": "open"
+    },
+    {
+      "place": "1.4",
+      "title": "Does a CAT(0) group with infinite outer automorphism group have a Dehn twist of infinite order?",
+      "subfields": ["msc:20"],
+      "quote": "Let $G$ be a $CAT(0)$ group with $Out(G)$ infinite. Is it true that $G$ admits a Dehn twist of infinite order?",
+      "asked_by": "Swarup",
+      "status": "open"
+    },
+    {
+      "place": "3.3",
+      "title": "Are one-ended CAT(0) groups semistable at infinity?",
+      "subfields": ["msc:20"],
+      "quote": "Are one-ended CAT(0) groups semi-stable at infinity?",
+      "asked_by": "Geoghegan",
+      "status": "open"
+    }
+  ]
+}

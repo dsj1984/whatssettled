@@ -1,0 +1,58 @@
+{
+  "list": "2409.07216",
+  "title": "Problems from BCC30",
+  "url": "https://arxiv.org/abs/2409.07216",
+  "by": "Peter J. Cameron",
+  "on": "2024-09-11",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "1",
+      "title": "Does the number of permutations avoiding 1324 with k inversions never fall as the length grows?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "2",
+      "title": "Is the inversion number of a dijoin of tournaments at least the sum of the two, less a constant?",
+      "subfields": ["msc:05"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Natalie C. Behague and Jack Cromwell",
+          "on": "2026-10-09",
+          "url": "https://arxiv.org/abs/2610.13798",
+          "says": "Says that the gap has no bound"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "On the failure of additivity of inversion numbers for dijoins"
+      }
+    },
+    {
+      "place": "13",
+      "title": "Is there a tree of nearly linear size that contracts to every tree with n vertices?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "16",
+      "title": "Is there a Latin square with only about 3n⁴ cuboctahedra?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "19",
+      "title": "Does a bipartite graph in which every set has enough double neighbours contain a cycle through that whole side?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "21",
+      "title": "Can every cap set be beaten by a denser one in a higher dimension?",
+      "subfields": ["msc:11"],
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "list": "aim-symplecticfour",
+  "title": "Symplectic four-manifolds through branched coverings",
+  "url": "https://web.archive.org/web/http://aimpl.org/symplecticfour/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Do symplectic 4-manifolds satisfy the Bogomolov–Miyaoka–Yau inequality?",
+      "subfields": ["msc:53"],
+      "quote": "If $(X,\\omega)$ satisfies $c_1^2 \\geq 0$, then $c_1^2 \\leq 3 c_2$.",
+      "status": "open"
+    },
+    {
+      "place": "3.1",
+      "title": "Is there one singular symplectic curve over which every symplectic 4-manifold is a branched cover?",
+      "subfields": ["msc:53"],
+      "quote": "Is there a “universal” singular symplectic curve in $\\mathbb{C}P^2$ over which all symplectic four-manifolds can be realized as branched covers?",
+      "asked_by": "Casals",
+      "status": "open"
+    }
+  ]
+}

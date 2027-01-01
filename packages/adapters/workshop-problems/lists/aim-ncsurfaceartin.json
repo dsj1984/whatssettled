@@ -1,0 +1,25 @@
+{
+  "list": "aim-ncsurfaceartin",
+  "title": "Noncommutative surfaces and Artin’s conjecture",
+  "url": "https://web.archive.org/web/http://aimpl.org/ncsurfaceartin/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "6.1",
+      "title": "Is every division subring of the first Weyl field the whole field up to isomorphism, or PI?",
+      "subfields": ["msc:16"],
+      "quote": "Suppose that $D$ is a sub-division ring of $Q(A_1)$, where $A_1$ is the first Weyl algebra. Is it necessarily the case that either $D$ is isomorphic to $Q(A_1)$ or that $D$ is PI?",
+      "asked_by": "James Zhang",
+      "status": "open"
+    },
+    {
+      "place": "9.1",
+      "title": "Is every finitely generated division algebra of transcendence degree 2 over a finite field PI?",
+      "subfields": ["msc:16"],
+      "quote": "Suppose that $D$ is a finitely generated division algebra over a finite field $k$ of GK-transcendence degree 2. Is $D$ PI (or finite over its centre)?",
+      "asked_by": "Paul Smith",
+      "status": "open"
+    }
+  ]
+}

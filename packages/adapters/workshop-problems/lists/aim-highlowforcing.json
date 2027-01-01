@@ -1,0 +1,47 @@
+{
+  "list": "aim-highlowforcing",
+  "title": "High and Low forcing",
+  "url": "https://web.archive.org/web/http://aimpl.org/highlowforcing/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.6",
+      "title": "Is a compact space of tightness and density ℵ₁ at most of size 2^ℵ₁?",
+      "subfields": ["msc:54"],
+      "quote": "Suppose $X$ is a compact Hausdorff space of tightness $\\aleph_1$ (i.e. there are no $\\omega_2$-free sequences) and density $\\aleph_1$. Is it true that $|X| \\le 2^{\\aleph_1}$?",
+      "asked_by": "Stevo Todorčević",
+      "status": "open"
+    },
+    {
+      "place": "2.2",
+      "title": "Can a forcing turn ℵ_{ω+1} into ℵ₂?",
+      "subfields": ["msc:03"],
+      "quote": "Is it consistent that there is a poset turning $\\aleph_{\\omega+1}$ into $\\aleph_2$?",
+      "status": "open"
+    },
+    {
+      "place": "1.15",
+      "title": "Can strong homology be additive for closed subsets of Euclidean space?",
+      "subfields": ["msc:03"],
+      "quote": "Is strong homology consistently additive for closed subspaces of Euclidean space, or more generally for locally compact metric spaces?",
+      "asked_by": "Justin Moore",
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Nathaniel Bannister, Jeffrey Bergfalk and Justin Tatch Moore",
+          "on": "2022-12-27",
+          "url": "https://doi.org/10.1007/s11856-022-2452-x",
+          "says": "Shows that it is consistent"
+        }
+      ]
+    },
+    {
+      "place": "2.3",
+      "title": "Can every forcing either add a real or collapse a cardinal?",
+      "subfields": ["msc:03"],
+      "quote": "Is it consistent that every poset either adds a real or collapses a cardinal?",
+      "status": "open"
+    }
+  ]
+}

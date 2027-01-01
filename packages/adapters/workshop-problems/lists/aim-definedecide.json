@@ -1,0 +1,24 @@
+{
+  "list": "aim-definedecide",
+  "title": "Definability and decidability problems in number theory",
+  "url": "https://web.archive.org/web/http://aimpl.org/definedecide/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "4.3",
+      "title": "Can the integers be defined by first-order formulas in a field of rational functions over ℂ?",
+      "subfields": ["msc:03"],
+      "quote": "Is $(\\mathbb Z, +, \\cdot)$ definable as a subring by first-order formulas in $\\mathbb C(t_1,\\dots, t_k)$?",
+      "status": "open"
+    },
+    {
+      "place": "5.2",
+      "title": "Can a diophantine set of rational numbers have a transcendental supremum?",
+      "subfields": ["msc:03"],
+      "quote": "Is there a diophantine subset $X$ of $\\mathbb Q$ such that $\\sup\\{x\\mid x\\in X\\}$ is transcendental?",
+      "asked_by": "Hector Pasten",
+      "status": "open"
+    }
+  ]
+}

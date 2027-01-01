@@ -1,0 +1,17 @@
+{
+  "list": "aim-groupvonneumann",
+  "title": "Classification of group von Neumann algebras",
+  "url": "https://web.archive.org/web/http://aimpl.org/groupvonneumann/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.7",
+      "title": "Are the free group factors elementarily equivalent?",
+      "subfields": ["msc:46"],
+      "quote": "Is $L(\\mathbb{F}_n) $ elementarily equivalent to $L(\\mathbb{F}_\\infty) $?",
+      "asked_by": "T. Sinclair",
+      "status": "open"
+    }
+  ]
+}

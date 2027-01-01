@@ -1,0 +1,24 @@
+{
+  "list": "aim-polypartition",
+  "title": "Polyhedral geometry and partition theory",
+  "url": "https://web.archive.org/web/http://aimpl.org/polypartition/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "5.2",
+      "title": "Is a hyperplane arrangement with congruent chambers always a Coxeter arrangement?",
+      "subfields": ["msc:52"],
+      "quote": "Let $A$ be a finite, real, linear hyperplane arrangement with isometric chambers. Is $A$ a Coxeter arrangment?",
+      "status": "open"
+    },
+    {
+      "place": "2.4",
+      "title": "Are all coefficients of this eta quotient non-negative?",
+      "subfields": ["msc:11"],
+      "quote": "Let $s(q):=\\prod_{j=1}^\\infty\\frac{(1-q^{2j})^2}{1-q^j}$. Suppose that $s(q)=\\sum_{n\\geq 0}s_n q^n$, is $s_n\\geq 0$ for all $n$?",
+      "status": "proved",
+      "note": "The coefficients are non-negative, which is due to Euler"
+    }
+  ]
+}

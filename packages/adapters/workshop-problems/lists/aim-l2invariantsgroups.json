@@ -1,0 +1,37 @@
+{
+  "list": "aim-l2invariantsgroups",
+  "title": "L² invariants for finitely generated groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/l2invariantsgroups/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "3.2",
+      "title": "Is an extension of a sofic group by a group of order two sofic?",
+      "subfields": ["msc:20"],
+      "quote": "Let $\\Gamma/\\mathbb{Z}_2$ be a sofic group. Is $\\Gamma$ sofic?",
+      "asked_by": "Miklos Abert",
+      "status": "open"
+    },
+    {
+      "place": "2.1",
+      "title": "Do products of two infinite groups have fixed price 1?",
+      "subfields": ["msc:37"],
+      "quote": "Let $\\Gamma_1$ and $\\Gamma_2$ be infinite countable groups. Does $\\Gamma_1\\times\\Gamma_2$ have fixed price $1$?",
+      "asked_by": "Miklos Abert",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Ali Khezeli",
+          "on": "2025-09-10",
+          "url": "https://arxiv.org/abs/2509.08325",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Products of Infinite Countable Groups Have Fixed Price One"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "list": "aim-graphstructureapp",
+  "title": "Graph Theory: structural properties, labelings, and connections to applications",
+  "url": "https://web.archive.org/web/http://aimpl.org/graphstructureapp/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.45",
+      "title": "Is a graph distance antimagic exactly when its vertices have distinct neighborhoods?",
+      "subfields": ["msc:05"],
+      "quote": "A graph is distance antimagic if and only if all the vertices have a distinct neighborhood.",
+      "status": "open"
+    }
+  ]
+}

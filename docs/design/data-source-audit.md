@@ -1657,6 +1657,54 @@ Two more things to know:
 - **The Lean files of Left to Solve for these entries are not used.** It has "disproofs" of the Bermond–Thomassen conjecture and of Mader's conjecture that contradict papers of December 2026. The formal statements probably differ from the conjectures.
 - **The disproof of the Erdős–Guy conjecture** is about their exact formula. The Garden states a weaker form, about the limit, and the page asks about the formula.
 
+## Prize, priority and conference lists
+
+Checked on 2027-01-01: places where researchers announce problems. That means prizes and grand challenges, the priorities of funders, and the problem sessions of workshops and conferences. No paid AI text was written. The question titles of `workshop-problems` and `prize-problems` are in our words.
+
+**Added.**
+
+| Source | What it gives | License |
+| --- | --- | --- |
+| `workshop-problems`: [American Institute of Mathematics](http://aimpl.org/), problem lists of its workshops | 157 of 3,409 problems, from 56 lists, quoted. Its certificate has expired, so links go to an archived copy | CC BY-SA 3.0 |
+| `workshop-problems`: six collections on arXiv ([2310.18163](https://arxiv.org/abs/2310.18163), [2409.07216](https://arxiv.org/abs/2409.07216), [2411.10046](https://arxiv.org/abs/2411.10046), [2503.18274](https://arxiv.org/abs/2503.18274), [2511.02892](https://arxiv.org/abs/2511.02892), [2604.04763](https://arxiv.org/abs/2604.04763)) | 37 problems, in our words, because the formulas of the PDF do not copy well | CC BY 4.0 |
+| `workshop-problems`: open problems of the [Conference on Learning Theory](https://proceedings.mlr.press/) | 18 of 75 problems. Title, authors and link only | The authors keep their rights |
+| `cancer-questions`: [Provocative Questions](https://www.cancer.gov/about-nci/organization/cssi/resources/evaluation-reports/nci-pq-final-report-2020-for-web-508.pdf) of the National Cancer Institute, 2011 to 2018 | 34 questions, quoted, each in its last wording | Public domain |
+| `prize-problems`: [Cooperative Computing Awards](https://www.eff.org/awards/coop) | Two primes found, two still wanted | CC BY |
+| `prize-problems`: [RSA numbers](https://en.wikipedia.org/wiki/RSA_numbers) | One page for all 54 numbers, 26 of them factored | Facts only |
+
+**A list that calls a problem open is no evidence that it still is.** Most of these lists are never updated. So each of the 212 problems of `workshop-problems` was searched for at OpenAlex, in papers since 2019: 19 turned out to be settled, and 28 have a claimed answer, most of them from the second half of 2026. Settled means a paper in a journal or at a conference, or a note of the list itself about the answer. A preprint is a claim.
+
+**Left out of the lists above.**
+
+- **American Institute of Mathematics, 3,252 problems.** Most ask to find, study or classify something, use symbols that only the workshop explains, or are answered. Of those that were first chosen, 12 went out after the search: the K(π,1) conjecture for Artin groups, the billiard flow on the triangle with sides 3, 4 and 5, round handles and links, surface groups and quasi-circles, maps of Hilbert space without distortion, and the walk on triangulations of a polygon, because newer papers may answer them or the question asks for a rate. The Sierpiński carpet and Loewner spaces, because the answer follows from a newer paper only by our own reasoning. Rational curves on a quintic threefold, because the list words it wrongly. Points on elliptic curves, because its note contradicts itself. The factorization of modular categories, because its note gives no source. The mean width of a simplex, the torsion of free-by-cyclic groups and Turán's density conjecture have a page already.
+- **The arXiv collections.** Strong edge colorings of cubic graphs, because the paper words it in two ways that differ. Colorings of the integers modulo a power of two, because a newer paper answers part of it. Chain rank of semigroups, because the only answer is by an author without a name. Problems that ask for a construction or a bound, and three that Formal Conjectures has.
+- **Conference on Learning Theory, 57 problems.** They ask for a rate or an algorithm and have no yes or no, or it is unclear whether a newer paper answers them.
+- **National Cancer Institute, about 20 questions.** They ask for a tool or a method, such as better imaging, or for how to run care. One asks about doses, which our rules hold back.
+
+**Left out whole.**
+
+| Source | Reason |
+| --- | --- |
+| [Cancer Grand Challenges](https://cancergrandchallenges.org/) | Its terms forbid storing or reproducing the text |
+| [XPRIZE](https://www.xprize.org/) | All rights reserved, and its goals are contests, not questions |
+| [Gates Foundation Grand Challenges](https://gcgh.grandchallenges.org/) | All rights reserved. 254 calls for grants, not questions |
+| evaluation.gov, learning agendas | The dashboard is gone (404) |
+| Learning agendas of the EPA and the NRC | Questions about how the agency runs |
+| NIOSH and other lists on cdc.gov | Access denied to programs |
+| FDA Human Foods Program, research needs | 20 to 25 needs for data and methods, not questions with an answer |
+| Strategic plans of NSF, NOAA, USGS and USDA | Areas of work, not questions |
+| challenge.gov | The site was replaced and has no list of past challenges |
+| Longitude Prize | The connection failed |
+| Kaggle, ARC Prize, Vesuvius Challenge, Hutter Prize | Contests for a score, with no question that gets settled |
+| DARPA's mathematical challenges | No official list found |
+| Wolfram's Rule 30 prizes | Formal Conjectures has them |
+| MathWorld's list of prize problems | Proprietary, and the prizes are here from Clay and others |
+| IWOCA open problems | The pages are gone (404) |
+| Peter Cameron's problems of the British Combinatorial Conference | The server closes the connection. The newest ones are in arXiv 2409.07216 |
+| American Mathematical Society, International Association of Mathematical Physics | Their robots.txt reserves the content |
+
+**Found, and not assessed yet.** Problem sessions in the Oberwolfach Reports, the problem column of the EMS Magazine, the Certicom and TU Darmstadt challenges in cryptography, a list of past prizes at AI Impacts, and nine more collections on arXiv under CC BY: 2312.07754, 2312.03907, 2504.20539, 2603.29571, 1703.04931, 1901.10122, 2405.03641, 2505.01143 and 2410.09897.
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:

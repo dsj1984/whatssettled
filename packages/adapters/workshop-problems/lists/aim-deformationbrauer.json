@@ -1,0 +1,16 @@
+{
+  "list": "aim-deformationbrauer",
+  "title": "Deformation theory and the Brauer group",
+  "url": "https://web.archive.org/web/http://aimpl.org/deformationbrauer/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.2",
+      "title": "Is every Brauer class over ℂ(s,t) cyclic?",
+      "subfields": ["msc:16"],
+      "quote": "Is every Brauer class over $\\mathbb{C}(s,t)$ cyclic?",
+      "status": "open"
+    }
+  ]
+}

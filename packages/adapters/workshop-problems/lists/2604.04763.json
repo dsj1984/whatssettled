@@ -1,0 +1,70 @@
+{
+  "list": "2604.04763",
+  "title": "The Lyapin's notebook: a collection of unsolved problems in Semigroup Theory",
+  "url": "https://arxiv.org/abs/2604.04763",
+  "by": "S. G. Bershadsky, Stanislav Kublanovsky and Grigory Mashevitzky",
+  "on": "2026-04-06",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "1.3",
+      "title": "Is there an algorithm that decides whether a finite semigroup embeds into a power semigroup over a finite group?",
+      "subfields": ["msc:20"],
+      "status": "open"
+    },
+    {
+      "place": "2.6",
+      "title": "Can an algorithm tell which completely 0-simple semigroups over abelian groups have a finite basis of identities?",
+      "subfields": ["msc:20"],
+      "status": "open"
+    },
+    {
+      "place": "5.1",
+      "title": "Are finite semigroups isomorphic when their power semigroups are?",
+      "subfields": ["msc:20"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Lingxi Li, Salvatore Tringali and Chen Wang",
+          "on": "2026-12-18",
+          "url": "https://arxiv.org/abs/2612.29842",
+          "says": "Gives a counterexample"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "On the isomorphism problem for finite power semigroups"
+      }
+    },
+    {
+      "place": "5.3",
+      "title": "Does every periodic commutative semigroup embed into the power semigroup of a periodic abelian group?",
+      "subfields": ["msc:20"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Keito Takeyama",
+          "on": "2026-12-11",
+          "url": "https://doi.org/10.5281/zenodo.25075918",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Affirmative Resolution of Lyapin's Notebook Problem 5.3 (MATH-10008): Every Periodic Commutative Semigroup Embeds in the Power Semigroup of a Periodic Abelian Group"
+      }
+    },
+    {
+      "place": "6.7",
+      "title": "Is there a nonelementary inclusive variety of idempotent semigroups?",
+      "subfields": ["msc:20"],
+      "status": "open"
+    },
+    {
+      "place": "6.9",
+      "title": "Can a finite semigroup generate an inclusive variety with infinitely many inclusive subvarieties?",
+      "subfields": ["msc:20"],
+      "status": "open"
+    }
+  ]
+}

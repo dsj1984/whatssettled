@@ -1,0 +1,26 @@
+{
+  "list": "aim-markovmixing",
+  "title": "Markov chain mixing times",
+  "url": "https://web.archive.org/web/http://aimpl.org/markovmixing/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.2",
+      "title": "Does the edge-flip chain on lattice triangulations mix in polynomial time?",
+      "subfields": ["msc:60"],
+      "quote": "Consider the chain over triangulations of $[0,n]^2$, in which, at each step, an edge is randomly chosen and, if it is the diagonal of convex quadrilateral, flipped to the opposite diagonal. Does this chain have polynomial mixing time?",
+      "asked_by": "Alexandre Stauffer",
+      "status": "open"
+    },
+    {
+      "place": "3.4",
+      "title": "Does a walk that never turns back always mix faster than the simple random walk?",
+      "subfields": ["msc:60"],
+      "quote": "Is it true that the lazy non-backtracking random walk (NBRW) mixes faster than the lazy simple random walk (SRW)?",
+      "asked_by": "Yuval Peres",
+      "status": "disproved",
+      "note": "Hubert Lacoin and Jonathan Hermon gave a counterexample"
+    }
+  ]
+}

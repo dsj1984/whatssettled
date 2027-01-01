@@ -1,0 +1,17 @@
+{
+  "list": "aim-algorandom",
+  "title": "Effective methods in measure and dimension",
+  "url": "https://web.archive.org/web/http://aimpl.org/algorandom/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Can a plane set keep dimension 1+s while every continuous image on the line has dimension at most s?",
+      "subfields": ["msc:28"],
+      "quote": "Assume $CH$ and fix $s \\in [0, 1)$. Is there a set $E \\subseteq \\mathbb{R}^2$ such that $\\text{dim}_H(E) = 1 + s$ and for every continuous function $f \\colon \\mathbb{R}^2 \\to \\mathbb{R}$, $\\text{dim}_H(f(E)) \\leq s$?",
+      "asked_by": "Joe Miller",
+      "status": "open"
+    }
+  ]
+}

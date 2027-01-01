@@ -1,0 +1,37 @@
+{
+  "list": "aim-descriptgraph",
+  "title": "Descriptive graph theory",
+  "url": "https://web.archive.org/web/http://aimpl.org/descriptgraph/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "5.2",
+      "title": "Does every Borel graphing of a measure-preserving relation contain subgraphings of nearly minimal cost?",
+      "subfields": ["msc:03"],
+      "quote": "Let $E$ be pmp and $G$ a Borel graphing of $E$. Does $G$ contain Borel subgraphings (of $E$) whose cost is arbitrarily close to the cost of $E$?",
+      "status": "open"
+    },
+    {
+      "place": "5.3",
+      "title": "Is every finite index extension of a hypersmooth equivalence relation hypersmooth?",
+      "subfields": ["msc:03"],
+      "quote": "Is every finite index extension of a hypersmooth equivalence relation hypersmooth?",
+      "status": "open"
+    },
+    {
+      "place": "6.2",
+      "title": "Are all Borel actions of the Grigorchuk group hyperfinite?",
+      "subfields": ["msc:03"],
+      "quote": "Is every orbit equivalence relation induced by a Borel action of the Grigorchuk group hyperfinite?",
+      "status": "open"
+    },
+    {
+      "place": "6.3",
+      "title": "Is a Borel equivalence relation hyperfinite when its classes are ordered as lines of lines of integers?",
+      "subfields": ["msc:03"],
+      "quote": "Let $E$ be a CBER on $X$. Suppose there is a Borel binary relation $<$ on $X$ such that the restriction of $<$ to each $E$-class is a linear order isomorphic to $\\mathbb{Z}^2$ with the lexicographic order (“A $\\mathbb{Z}$-line of $\\mathbb{Z}$-lines”). Is $E$ hyperfinite?",
+      "status": "open"
+    }
+  ]
+}

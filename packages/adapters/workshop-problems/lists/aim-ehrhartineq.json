@@ -1,0 +1,35 @@
+{
+  "list": "aim-ehrhartineq",
+  "title": "Ehrhart polynomials: inequalities and extremal constructions",
+  "url": "https://web.archive.org/web/http://aimpl.org/ehrhartineq/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.4",
+      "title": "Do the stretched Clebsch–Gordan coefficients of types B, C and D always have positive coefficients?",
+      "subfields": ["msc:52"],
+      "quote": "In types B, C, and D, the stretched Clebsch-Gordon coefficients are period-2 quasi-polynomials. Are the coefficients of the constituent polynomials always positive?",
+      "status": "open"
+    },
+    {
+      "place": "2.02",
+      "title": "Do the Ehrhart h*-polynomials of Pitman–Stanley polytopes have only real roots?",
+      "subfields": ["msc:52"],
+      "quote": "Does the Pitman-Stanley polytope have real-rooted $h^*$-polynomial?",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Nicolas Avila, Luis Ferroni and Alejandro H. Morales",
+          "on": "2026-03-19",
+          "url": "https://arxiv.org/abs/2603.19194",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Luck and magic for Pitman-Stanley polytopes and parking functions"
+      }
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "list": "colt",
+  "title": "Open problems of the Conference on Learning Theory",
+  "url": "https://proceedings.mlr.press/",
+  "by": "the authors of each problem",
+  "license": null,
+  "questions": [
+    {
+      "place": "178-blanc22a",
+      "title": "Can decision trees be learned properly in polynomial time?",
+      "subfields": ["msc:68"],
+      "asked_by": "Guy Blanc, Jane Lange, Mingda Qiao, Li-Yang Tan, 2022",
+      "url": "https://proceedings.mlr.press/v178/open-problem-blanc22a.html",
+      "names": ["Properly learning decision trees in polynomial time?"],
+      "status": "open"
+    },
+    {
+      "place": "178-fountoulakis22a",
+      "title": "Can accelerated gradient descent compute sparse PageRank faster?",
+      "subfields": ["msc:68"],
+      "asked_by": "Kimon Fountoulakis, Shenghao Yang, 2022",
+      "url": "https://proceedings.mlr.press/v178/open-problem-fountoulakis22a.html",
+      "names": ["Running time complexity of accelerated ℓ₁-regularized PageRank"],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "David Martínez-Rubio, Elias Wirth and Sebastian Pokutta",
+          "on": "2023-07-12",
+          "url": "https://arxiv.org/abs/2303.12875",
+          "says": "Gives a faster algorithm"
+        }
+      ]
+    },
+    {
+      "place": "336-lau26a",
+      "title": "Does estimating a mean from one-bit samples need interaction to be optimal?",
+      "subfields": ["msc:68"],
+      "asked_by": "Ivan Lau, Jonathan Scarlett, 2026",
+      "url": "https://proceedings.mlr.press/v336/lau26a.html",
+      "names": ["Is Interaction Necessary for Order-Optimal 1-bit Mean Estimation?"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Jiachen Hu and Han Zhong",
+          "on": "2026-08-03",
+          "url": "https://arxiv.org/abs/2608.02538",
+          "says": "Says that it does not"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Interaction Is Not Necessary for Order-Optimal 1-Bit Mean Estimation"
+      }
+    },
+    {
+      "place": "40-simon15b",
+      "title": "Is the recursive teaching dimension at most linear in the VC dimension?",
+      "subfields": ["msc:68"],
+      "asked_by": "Hans U. Simon, Sandra Zilles, 2015",
+      "url": "https://proceedings.mlr.press/v40/Simon15b.html",
+      "names": ["Recursive Teaching Dimension Versus VC Dimension"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Fabrício Siqueira Benevides, Arthur da Cunha, Allen Ibiapina and Rafael Fernandes Moura",
+          "on": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.21318",
+          "says": "Says that it can grow with the square"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Quadratic lower bounds for recursive teaching, no-clash teaching and stable sample compression"
+      }
+    },
+    {
+      "place": "195-cohen23b",
+      "title": "Is the extra logarithm needed in the local Glivenko–Cantelli bound?",
+      "subfields": ["msc:68"],
+      "asked_by": "Doron Cohen, Aryeh Kontorovich, 2023",
+      "url": "https://proceedings.mlr.press/v195/cohen23b.html",
+      "names": ["log(n) factor in \"Local Glivenko-Cantelli\""],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Moïse Blanchard and Václav Voràček",
+          "on": "2024-03-15",
+          "url": "https://arxiv.org/abs/2308.01896",
+          "says": "Gives the exact bound, for product distributions"
+        }
+      ]
+    },
+    {
+      "place": "195-criscitiello23b",
+      "title": "Is there a polynomial, linearly convergent method for geodesically convex optimization?",
+      "subfields": ["msc:68"],
+      "asked_by": "Christopher Criscitiello, David Martínez-Rubio, Nicolas Boumal, 2023",
+      "url": "https://proceedings.mlr.press/v195/criscitiello23b.html",
+      "names": ["Polynomial linearly-convergent method for g-convex optimization?"],
+      "status": "open",
+      "papers": [
+        {
+          "by": "Haichen Hu and David Simchi‐Levi",
+          "on": "2026-12-16",
+          "url": "https://arxiv.org/abs/2612.25727",
+          "says": "Gives one for locally symmetric spaces"
+        }
+      ]
+    },
+    {
+      "place": "195-chae23a",
+      "title": "Is there a first-order method that only converges to local minimax points?",
+      "subfields": ["msc:68"],
+      "asked_by": "Jiseok Chae, Kyuwon Kim, Donghwan Kim, 2023",
+      "url": "https://proceedings.mlr.press/v195/chae23a.html",
+      "names": ["Is There a First-Order Method that Only Converges to Local Minimax Optima?"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Yixuan Chen, Kangning Cui, Jeonseong Kim and Wei Tang",
+          "on": "2026-12-14",
+          "url": "https://arxiv.org/abs/2612.22308",
+          "says": "Says that there is one"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "First-Order Convergence to Local Minimax Points"
+      }
+    },
+    {
+      "place": "23-mcmahan12",
+      "title": "Can online logistic regression have regret that is logarithmic in time and polynomial in the norm?",
+      "subfields": ["msc:68"],
+      "asked_by": "H. Brendan McMahan, Matthew Streeter, 2012",
+      "url": "https://proceedings.mlr.press/v23/mcmahan12.html",
+      "names": ["Better Bounds for Online Logistic Regression"],
+      "status": "disproved",
+      "papers": [
+        {
+          "by": "Elad Hazan, Tomer Koren and Kfir Yehuda Levy",
+          "on": "2014-05-29",
+          "url": "https://arxiv.org/abs/1405.3843",
+          "says": "Shows that it cannot"
+        }
+      ]
+    },
+    {
+      "place": "23-rudin12",
+      "title": "Does AdaBoost always end in a cycle?",
+      "subfields": ["msc:68"],
+      "asked_by": "Cynthia Rudin, Robert E. Schapire, Ingrid Daubechies, 2012",
+      "url": "https://proceedings.mlr.press/v23/rudin12.html",
+      "names": ["Does AdaBoost Always Cycle?"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Erik Y. Wang",
+          "on": "2026-04-08",
+          "url": "https://arxiv.org/abs/2604.07055",
+          "says": "Gives a counterexample, checked by computer"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Resolving AdaBoost Cycling with LLMs: A Computer-Assisted Counterexample"
+      }
+    },
+    {
+      "place": "23-shamir12",
+      "title": "Is averaging needed for the best rate of gradient descent on strongly convex functions?",
+      "subfields": ["msc:68"],
+      "asked_by": "Ohad Shamir, 2012",
+      "url": "https://proceedings.mlr.press/v23/shamir12.html",
+      "names": ["Is Averaging Needed for Strongly Convex Stochastic Gradient Descent?"],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Nicholas J. A. Harvey, Christopher Liaw, Yaniv Plan and Sikander Randhawa",
+          "on": "2018-12-13",
+          "url": "https://arxiv.org/abs/1812.05217",
+          "says": "Shows that the last step alone is slower"
+        }
+      ]
+    },
+    {
+      "place": "247-asilis24b",
+      "title": "Can local regularization learn every learnable multiclass problem?",
+      "subfields": ["msc:68"],
+      "asked_by": "Julian Asilis, Siddartha Devic, Shaddin Dughmi, Vatsal Sharan, Shang-Hua Teng, 2024",
+      "url": "https://proceedings.mlr.press/v247/asilis24b.html",
+      "names": ["Can Local Regularization Learn All Multiclass Problems?"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Julian Asilis, Shaddin Dughmi, Vatsal Sharan, Alec Sun, Shang‐Hua Teng and Chang Wang",
+          "on": "2026-08-27",
+          "url": "https://arxiv.org/abs/2608.26516",
+          "says": "Says that it cannot"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Algorithmic Principles For Multiclass Learning Are Hard To Come By: Limits of Regularization and Proper Learning"
+      }
+    },
+    {
+      "place": "247-kornowski24a",
+      "title": "Can gradient descent beat the rate 1/T at every stopping time?",
+      "subfields": ["msc:68"],
+      "asked_by": "Guy Kornowski, Ohad Shamir, 2024",
+      "url": "https://proceedings.mlr.press/v247/kornowski24a.html",
+      "names": ["Anytime Convergence Rate of Gradient Descent"],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Zihan Zhang, Jason D. Lee, Simon Shaolei Du and Yuxin Chen",
+          "on": "2025-07-02",
+          "url": "https://arxiv.org/abs/2411.17668",
+          "says": "Gives step sizes that do"
+        }
+      ]
+    },
+    {
+      "place": "49-chen16b",
+      "title": "Does the gap entropy conjecture hold for finding the best arm?",
+      "subfields": ["msc:68"],
+      "asked_by": "Lijie Chen, Jian Li, 2016",
+      "url": "https://proceedings.mlr.press/v49/chen16b.html",
+      "names": [
+        "Best Arm Identification: Almost Instance-Wise Optimality and the Gap Entropy Conjecture"
+      ],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "P. M. Aronow, Nathan Kallus and Patrick Lopatto",
+          "on": "2026-09-09",
+          "url": "https://arxiv.org/abs/2609.10529",
+          "says": "Says that it holds"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "A positive resolution of the gap-entropy conjecture"
+      }
+    },
+    {
+      "place": "35-kale14b",
+      "title": "Is there an efficient algorithm for online sparse regression?",
+      "subfields": ["msc:68"],
+      "asked_by": "Satyen Kale, 2014",
+      "url": "https://proceedings.mlr.press/v35/kale14b.html",
+      "names": ["Efficient Online Sparse Regression"],
+      "status": "disproved",
+      "papers": [
+        {
+          "by": "Dean P. Foster, Satyen Kale and Howard J. Karloff",
+          "on": "2016-06-06",
+          "url": "https://arxiv.org/abs/1603.02250",
+          "says": "Shows that there is none unless NP is in BPP"
+        }
+      ]
+    },
+    {
+      "place": "134-agarwal21b",
+      "title": "Is every decidable class of finite VC dimension learnable by a computable learner?",
+      "subfields": ["msc:68"],
+      "asked_by": "Sushant Agarwal, Nivasini Ananthakrishnan, Shai Ben-David, Tosca Lechner, Ruth Urner, 2021",
+      "url": "https://proceedings.mlr.press/v134/open-problem-agarwal21b.html",
+      "names": ["Are all VC-classes CPAC learnable?"],
+      "status": "disproved",
+      "papers": [
+        {
+          "by": "Tom F. Sterkenburg",
+          "on": "2022-06-28",
+          "url": "https://arxiv.org/abs/2202.05041",
+          "says": "Gives a counterexample"
+        }
+      ]
+    },
+    {
+      "place": "134-hanneke21b",
+      "title": "Is there one online algorithm that learns whenever learning is possible?",
+      "subfields": ["msc:68"],
+      "asked_by": "Steve Hanneke, 2021",
+      "url": "https://proceedings.mlr.press/v134/open-problem-hanneke21b.html",
+      "names": [
+        "Is There an Online Learning Algorithm That Learns Whenever Online Learning Is Possible?"
+      ],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Moïse Blanchard",
+          "on": "2022-06-28",
+          "url": "https://arxiv.org/abs/2201.05947",
+          "says": "Gives one"
+        }
+      ]
+    },
+    {
+      "place": "134-yun21a",
+      "title": "Is single-shuffle SGD always at least as good as reshuffling SGD?",
+      "subfields": ["msc:68"],
+      "asked_by": "Chulhee Yun, Suvrit Sra, Ali Jadbabaie, 2021",
+      "url": "https://proceedings.mlr.press/v134/open-problem-yun21a.html",
+      "names": ["Can Single-Shuffle SGD be Better than Reshuffling SGD and GD?"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Binghui Peng",
+          "on": "2026-06-16",
+          "url": "https://arxiv.org/abs/2607.22620",
+          "says": "Says that it can be worse"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "A Resolution of the SS--RS--GD Inequalities"
+      }
+    },
+    {
+      "place": "75-jiang18a",
+      "title": "Must planning over longer horizons take polynomially more samples?",
+      "subfields": ["msc:68"],
+      "asked_by": "Nan Jiang, Alekh Agarwal, 2018",
+      "url": "https://proceedings.mlr.press/v75/jiang18a.html",
+      "names": ["The Dependence of Sample Complexity Lower Bounds on Planning Horizon"],
+      "status": "disproved",
+      "papers": [
+        {
+          "by": "Ruosong Wang, Simon Shaolei Du, Lin Forrest Yang and Sham M. Kakade",
+          "on": "2020-12-06",
+          "url": "https://arxiv.org/abs/2005.00527",
+          "says": "Shows that the need grows only with the logarithm"
+        }
+      ]
+    }
+  ]
+}

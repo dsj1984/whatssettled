@@ -1,0 +1,16 @@
+{
+  "list": "aim-trisections",
+  "title": "Trisections and low-dimensional topology",
+  "url": "https://web.archive.org/web/http://aimpl.org/trisections/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.06",
+      "title": "Is every trisection of the 4-sphere standard?",
+      "subfields": ["msc:57"],
+      "quote": "A trisection of $S^4$ is called standard if it is a stabilization of the genus zero trisection. Is there a non-standard balanced or unbalanced trisection of $S^4$?",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "list": "aim-concordsliceknot",
+  "title": "Smooth concordance classes of topologically slice knots",
+  "url": "https://web.archive.org/web/http://aimpl.org/concordsliceknot/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.2",
+      "title": "Can a knot bound a disc in a homology ball but in no contractible 4-manifold?",
+      "subfields": ["msc:57"],
+      "quote": "Fix an integer homology sphere $Y$ which bounds a contractible 4-manifold $W$. Is there a knot $K$ in $Y$ such that $K$ bounds a disc in some integer homology ball $W'$, but $K$ does not bound a disc in any contractible 4-manifold?",
+      "asked_by": "Clayton McDonald",
+      "status": "open"
+    },
+    {
+      "place": "5.1",
+      "title": "Is every knot that is slice in a rational homology ball slice in a ℤ[1/2]-homology ball?",
+      "subfields": ["msc:57"],
+      "quote": "Is every knot in $S^3$ which is slice in some rational homology ball actually slice in some $\\mathbb{Z}[1/2]$-homology ball?",
+      "asked_by": "Jae Choon Cha",
+      "status": "open"
+    },
+    {
+      "place": "3.4",
+      "title": "Is there a winding number zero satellite operator that gives a slice knot only for slice knots?",
+      "subfields": ["msc:57"],
+      "quote": "Is there a pattern $P$ with winding number 0 such that $P(K)$ is slice if and only if $K$ is slice, in either category?",
+      "asked_by": "Shelly Harvey",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "list": "aim-ratsubvarpos",
+  "title": "Rational subvarieties in positive characteristic",
+  "url": "https://web.archive.org/web/http://aimpl.org/ratsubvarpos/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Does the cohomology of the structure sheaf vanish for separably rationally connected varieties?",
+      "subfields": ["msc:14"],
+      "quote": "Let $X$ be a separably rationally connected variety. Does $H^{i}(X,\\mathcal{O}_{X})=0$ for $i>0$?",
+      "status": "open"
+    },
+    {
+      "place": "8.44",
+      "title": "Is every smooth Fano hypersurface separably rationally connected?",
+      "subfields": ["msc:14"],
+      "quote": "Is every smooth Fano hypersurface / variety separably rationally connected?",
+      "status": "open"
+    },
+    {
+      "place": "9.2",
+      "title": "Is there a supersingular hypersurface of every degree, dimension and characteristic?",
+      "subfields": ["msc:14"],
+      "quote": "Is there a supersingular hypersurface of every degree, dimension and char. $p$?",
+      "status": "open"
+    },
+    {
+      "place": "9.4",
+      "title": "Does every automorphism of a separably rationally connected variety have a fixed point?",
+      "subfields": ["msc:14"],
+      "quote": "Does an automorphism of a separably rationally connected variety necessarily have a fixed point?",
+      "status": "open"
+    },
+    {
+      "place": "9.8",
+      "title": "Is the Brauer–Manin obstruction the only one for separably rationally connected varieties?",
+      "subfields": ["msc:14"],
+      "quote": "For separably rationally connected varieties, is the Brauer-Manin obstruction the only obstruction for the Hasse principle?",
+      "asked_by": "Colliot-thélène",
+      "status": "open"
+    }
+  ]
+}

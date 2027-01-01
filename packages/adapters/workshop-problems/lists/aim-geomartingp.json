@@ -1,0 +1,73 @@
+{
+  "list": "aim-geomartingp",
+  "title": "Geometry and topology of Artin groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/geomartingp/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Is the word problem solvable for all Artin groups?",
+      "subfields": ["msc:20"],
+      "quote": "Is the word problem solvable for all Artin groups?",
+      "status": "open"
+    },
+    {
+      "place": "4.05",
+      "title": "Are the braid groups CAT(0)?",
+      "subfields": ["msc:20"],
+      "quote": "Are the braid groups $\\mathrm{CAT}(0)$?",
+      "status": "open"
+    },
+    {
+      "place": "8.05",
+      "title": "Are all Artin groups virtually residually finite?",
+      "subfields": ["msc:20"],
+      "quote": "Are all Artin groups virtually residually finite?",
+      "status": "open"
+    },
+    {
+      "place": "8.1",
+      "title": "Are all Artin groups good in the sense of Serre?",
+      "subfields": ["msc:20"],
+      "quote": "Are all Artin groups good in the sense of Serre?",
+      "status": "open"
+    },
+    {
+      "place": "8.35",
+      "title": "Does the Tits alternative hold for all Artin groups?",
+      "subfields": ["msc:20"],
+      "quote": "Does the Tits alternative hold for all Artin groups?",
+      "status": "open"
+    },
+    {
+      "place": "2.4",
+      "title": "Does the algorithm of Dehornoy and Godelle solve the word problem for all Artin groups?",
+      "subfields": ["msc:20"],
+      "quote": "Does Dehornoy-Godelle’s algorithm solve the word problem for all Artin groups?",
+      "status": "open"
+    },
+    {
+      "place": "4.4",
+      "title": "Are all non-spherical irreducible Artin groups acylindrically hyperbolic?",
+      "subfields": ["msc:20"],
+      "quote": "All non-spherical irreducible Artin groups are acylindrically hyperbolic.",
+      "status": "open"
+    },
+    {
+      "place": "8.25",
+      "title": "Do the group rings of Artin groups have zero divisors?",
+      "subfields": ["msc:20"],
+      "quote": "Does the group ring of an Artin group have zero divisors?",
+      "status": "open"
+    },
+    {
+      "place": "5.6",
+      "title": "Is the Moussong metric on the spherical Deligne complex of type B₃ CAT(1)?",
+      "subfields": ["msc:20"],
+      "quote": "Is the Moussong metric on the spherical Deligne complex for the type $B_3$ Artin group $\\mathrm{CAT}(1)$?",
+      "status": "proved",
+      "note": "March 2025: answered positively by Katherine Goldman and Amy Herron"
+    }
+  ]
+}

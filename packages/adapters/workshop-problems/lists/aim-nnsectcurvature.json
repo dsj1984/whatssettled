@@ -1,0 +1,79 @@
+{
+  "list": "aim-nnsectcurvature",
+  "title": "Manifolds with non-negative sectional curvature",
+  "url": "https://web.archive.org/web/http://aimpl.org/nnsectcurvature/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.2",
+      "title": "Is a manifold with curvature at least 1 and diameter over π/2 diffeomorphic to a sphere?",
+      "subfields": ["msc:53"],
+      "quote": "If $\\sec_M \\geq 1$ and $\\operatorname{diam}(M) > \\frac{\\pi}{2}$, must $M$ be diffeomorphic to $S^n$?",
+      "status": "open"
+    },
+    {
+      "place": "2.6",
+      "title": "Is every finite dimensional Alexandrov space a limit of Riemannian manifolds with curvature bounded below?",
+      "subfields": ["msc:53"],
+      "quote": "Is every finite dimensional Alexandrov space a limit of Riemannian manifolds with $\\sec \\geq K$?",
+      "status": "open"
+    },
+    {
+      "place": "3.1",
+      "title": "Is there a principal T²-bundle with positive sectional curvature?",
+      "subfields": ["msc:53"],
+      "quote": "Is there a principal $T^2$-bundle whose total space admits $\\sec > 0$?",
+      "status": "open"
+    },
+    {
+      "place": "3.15",
+      "title": "Must the group of a fat principal bundle be S¹, S³ or SO(3)?",
+      "subfields": ["msc:53"],
+      "quote": "Given a fat $G$-principal bundle, must $G$ be $S^1$, $S^3$ or $SO(3)$?",
+      "status": "open"
+    },
+    {
+      "place": "3.3",
+      "title": "Is there a positively curved 5-manifold with a free isometric action of S³ or SO(3)?",
+      "subfields": ["msc:53"],
+      "quote": "Is there a positively curved $5$-manifold with a free isometric $S^3$ or $SO(3)$ action?",
+      "status": "open"
+    },
+    {
+      "place": "3.45",
+      "title": "Is the symmetry rank of a simply connected manifold of non-negative curvature at most 2n/3?",
+      "subfields": ["msc:53"],
+      "quote": "Suppose $(M^n,g)$ is simply-connected and $\\sec_M \\geq 0$. Is $\\operatorname{rank}( {Iso}(M^n,g) ) \\leq \\frac{2}{3}n$?",
+      "status": "open"
+    },
+    {
+      "place": "3.55",
+      "title": "Is a circle of fixed points in a manifold of curvature at least 1 never longer than 2π?",
+      "subfields": ["msc:53"],
+      "quote": "If a group acts isometrically on a manifold of $\\sec \\geq 1$ and the fixed point set is a circle, is it’s length $\\leq 2 \\pi$?",
+      "status": "open"
+    },
+    {
+      "place": "4.6",
+      "title": "Is every polar manifold of positive curvature a compact rank-one symmetric space?",
+      "subfields": ["msc:53"],
+      "quote": "Suppose $M$ is a polar manifold with $\\sec > 0$. Must $M$ be diffeomorphic to a compact rank-one symmetric space?",
+      "status": "open"
+    },
+    {
+      "place": "8.4",
+      "title": "Are there only finitely many positively curved n-manifolds with trivial first and second homotopy groups?",
+      "subfields": ["msc:53"],
+      "quote": "Is there a finiteness result for $n$-dimensional, positively curved manifolds with $\\pi_1 = \\pi_2 = 0$?",
+      "status": "open"
+    },
+    {
+      "place": "8.5",
+      "title": "Does a pinching constant exist for the positively curved manifolds of each dimension?",
+      "subfields": ["msc:53"],
+      "quote": "Is there a $\\delta(n) > 0$ such that any $n$-dimensional, positively curved manifold carries a $\\delta(n)$-pinched metric?",
+      "status": "open"
+    }
+  ]
+}

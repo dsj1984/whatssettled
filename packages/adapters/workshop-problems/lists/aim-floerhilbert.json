@@ -1,0 +1,33 @@
+{
+  "list": "aim-floerhilbert",
+  "title": "Floer theory of symmetric products and Hilbert schemes",
+  "url": "https://web.archive.org/web/http://aimpl.org/floerhilbert/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "3.3",
+      "title": "Is the group of area-preserving diffeomorphisms of the plane perfect?",
+      "subfields": ["msc:57"],
+      "quote": "Is the volume preserving diffeomorphism group of $\\mathbb{R}^2$ with respect to the standard volume form $dx \\wedge dy$ perfect?",
+      "asked_by": "Dusa McDuff",
+      "status": "open"
+    },
+    {
+      "place": "3.6",
+      "title": "Is the group of C² diffeomorphisms of the circle simple?",
+      "subfields": ["msc:57"],
+      "quote": "Is the group of $C^2$ diffeomorphisms of $S^1$ simple?",
+      "asked_by": "Sobhan Seyfaddini",
+      "status": "open"
+    },
+    {
+      "place": "3.8",
+      "title": "Is the commutator length of volume-preserving diffeomorphisms of the 3-sphere bounded?",
+      "subfields": ["msc:57"],
+      "quote": "It’s known that the group of volume-preserving diffeomorphisms on $S^3$ is perfect. Is the commutator length uniformly bounded?",
+      "asked_by": "Tsuboi-Polterovich",
+      "status": "open"
+    }
+  ]
+}

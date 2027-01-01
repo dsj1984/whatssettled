@@ -1,0 +1,321 @@
+[
+  {
+    "id": "prime-1000000",
+    "title": "A prime number with 1,000,000 digits",
+    "question": "Can anyone find a prime number with at least 1,000,000 digits?",
+    "subfields": ["msc:11", "msc:68"],
+    "status": "proved",
+    "on": "2000-04-06",
+    "word": "awarded",
+    "url": "https://www.eff.org/awards/coop",
+    "facts": [
+      {
+        "name": "Prize",
+        "value": "$50,000, offered by the Electronic Frontier Foundation"
+      },
+      {
+        "name": "Found by",
+        "value": "Nayan Hajratwala, with the Great Internet Mersenne Prime Search"
+      }
+    ]
+  },
+  {
+    "id": "prime-10000000",
+    "title": "A prime number with 10,000,000 digits",
+    "question": "Can anyone find a prime number with at least 10,000,000 digits?",
+    "subfields": ["msc:11", "msc:68"],
+    "status": "proved",
+    "on": "2009-10-22",
+    "word": "awarded",
+    "url": "https://www.eff.org/awards/coop",
+    "facts": [
+      {
+        "name": "Prize",
+        "value": "$100,000, offered by the Electronic Frontier Foundation"
+      },
+      {
+        "name": "Found by",
+        "value": "The Great Internet Mersenne Prime Search"
+      }
+    ]
+  },
+  {
+    "id": "prime-100000000",
+    "title": "A prime number with 100,000,000 digits",
+    "question": "Can anyone find a prime number with at least 100,000,000 digits?",
+    "subfields": ["msc:11", "msc:68"],
+    "status": "open",
+    "on": null,
+    "word": "not awarded",
+    "url": "https://www.eff.org/awards/coop",
+    "facts": [
+      {
+        "name": "Prize",
+        "value": "$150,000, offered by the Electronic Frontier Foundation"
+      }
+    ]
+  },
+  {
+    "id": "prime-1000000000",
+    "title": "A prime number with 1,000,000,000 digits",
+    "question": "Can anyone find a prime number with at least 1,000,000,000 digits?",
+    "subfields": ["msc:11", "msc:68"],
+    "status": "open",
+    "on": null,
+    "word": "not awarded",
+    "url": "https://www.eff.org/awards/coop",
+    "facts": [
+      {
+        "name": "Prize",
+        "value": "$250,000, offered by the Electronic Frontier Foundation"
+      }
+    ]
+  },
+  {
+    "id": "rsa-numbers",
+    "title": "The RSA factoring challenge",
+    "question": "Can all 54 numbers of the RSA factoring challenge be split into their two prime factors?",
+    "subfields": ["msc:11", "msc:94"],
+    "status": "partly_settled",
+    "on": null,
+    "word": "26 of 54 factored",
+    "url": "https://en.wikipedia.org/wiki/RSA_numbers",
+    "facts": [
+      {
+        "name": "Asked by",
+        "value": "RSA Laboratories, which offered prizes from 1991 to 2007"
+      }
+    ],
+    "topic": {
+      "title": "The numbers",
+      "lists": [
+        {
+          "name": "Not factored: 28",
+          "entries": [
+            {
+              "name": "RSA-280",
+              "text": "280 digits"
+            },
+            {
+              "name": "RSA-290",
+              "text": "290 digits"
+            },
+            {
+              "name": "RSA-300",
+              "text": "300 digits"
+            },
+            {
+              "name": "RSA-309",
+              "text": "309 digits"
+            },
+            {
+              "name": "RSA-1024",
+              "text": "309 digits"
+            },
+            {
+              "name": "RSA-310",
+              "text": "310 digits"
+            },
+            {
+              "name": "RSA-320",
+              "text": "320 digits"
+            },
+            {
+              "name": "RSA-330",
+              "text": "330 digits"
+            },
+            {
+              "name": "RSA-340",
+              "text": "340 digits"
+            },
+            {
+              "name": "RSA-350",
+              "text": "350 digits"
+            },
+            {
+              "name": "RSA-360",
+              "text": "360 digits"
+            },
+            {
+              "name": "RSA-370",
+              "text": "370 digits"
+            },
+            {
+              "name": "RSA-380",
+              "text": "380 digits"
+            },
+            {
+              "name": "RSA-390",
+              "text": "390 digits"
+            },
+            {
+              "name": "RSA-400",
+              "text": "400 digits"
+            },
+            {
+              "name": "RSA-410",
+              "text": "410 digits"
+            },
+            {
+              "name": "RSA-420",
+              "text": "420 digits"
+            },
+            {
+              "name": "RSA-430",
+              "text": "430 digits"
+            },
+            {
+              "name": "RSA-440",
+              "text": "440 digits"
+            },
+            {
+              "name": "RSA-450",
+              "text": "450 digits"
+            },
+            {
+              "name": "RSA-460",
+              "text": "460 digits"
+            },
+            {
+              "name": "RSA-1536",
+              "text": "463 digits"
+            },
+            {
+              "name": "RSA-470",
+              "text": "470 digits"
+            },
+            {
+              "name": "RSA-480",
+              "text": "480 digits"
+            },
+            {
+              "name": "RSA-490",
+              "text": "490 digits"
+            },
+            {
+              "name": "RSA-500",
+              "text": "500 digits"
+            },
+            {
+              "name": "RSA-617",
+              "text": "617 digits"
+            },
+            {
+              "name": "RSA-2048",
+              "text": "617 digits"
+            }
+          ]
+        },
+        {
+          "name": "Factored: 26",
+          "entries": [
+            {
+              "name": "RSA-100",
+              "text": "Factored 1991"
+            },
+            {
+              "name": "RSA-110",
+              "text": "Factored 1992"
+            },
+            {
+              "name": "RSA-120",
+              "text": "Factored 1993"
+            },
+            {
+              "name": "RSA-129",
+              "text": "Factored 1994"
+            },
+            {
+              "name": "RSA-130",
+              "text": "Factored 1996"
+            },
+            {
+              "name": "RSA-140",
+              "text": "Factored 1999"
+            },
+            {
+              "name": "RSA-150",
+              "text": "Factored 2004"
+            },
+            {
+              "name": "RSA-155",
+              "text": "Factored 1999"
+            },
+            {
+              "name": "RSA-160",
+              "text": "Factored 2003"
+            },
+            {
+              "name": "RSA-170",
+              "text": "Factored 2009"
+            },
+            {
+              "name": "RSA-576",
+              "text": "Factored 2003"
+            },
+            {
+              "name": "RSA-180",
+              "text": "Factored 2010"
+            },
+            {
+              "name": "RSA-190",
+              "text": "Factored 2010"
+            },
+            {
+              "name": "RSA-640",
+              "text": "Factored 2005"
+            },
+            {
+              "name": "RSA-200",
+              "text": "Factored 2005"
+            },
+            {
+              "name": "RSA-210",
+              "text": "Factored 2013"
+            },
+            {
+              "name": "RSA-704",
+              "text": "Factored 2012"
+            },
+            {
+              "name": "RSA-220",
+              "text": "Factored 2016"
+            },
+            {
+              "name": "RSA-230",
+              "text": "Factored 2018"
+            },
+            {
+              "name": "RSA-232",
+              "text": "Factored 2020"
+            },
+            {
+              "name": "RSA-768",
+              "text": "Factored 2009"
+            },
+            {
+              "name": "RSA-240",
+              "text": "Factored 2019"
+            },
+            {
+              "name": "RSA-250",
+              "text": "Factored 2020"
+            },
+            {
+              "name": "RSA-260",
+              "text": "Factored 2026"
+            },
+            {
+              "name": "RSA-270",
+              "text": "Factored 2026"
+            },
+            {
+              "name": "RSA-896",
+              "text": "Factored 2026"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

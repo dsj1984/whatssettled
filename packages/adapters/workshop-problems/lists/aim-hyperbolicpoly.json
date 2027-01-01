@@ -1,0 +1,17 @@
+{
+  "list": "aim-hyperbolicpoly",
+  "title": "Stability and hyperbolicity",
+  "url": "https://web.archive.org/web/http://aimpl.org/hyperbolicpoly/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "9.1",
+      "title": "Can a function without zeros on the interior be approximated by polynomials without zeros on the set?",
+      "subfields": ["msc:30"],
+      "quote": "Let be $K\\subset\\mathbb{C}$ be compact, let $\\mathbb{C}\\setminus K$ be connected, and let $f$ be a continuous function on $K$ which is holomorphic and non-zero on the interior of $K$. Is there a sequence of polynomials $\\{p_n\\}_{n=1}^\\infty$ with no zeros in $K$ such that $p_n\\to f$?",
+      "asked_by": "P. Gauthier",
+      "status": "open"
+    }
+  ]
+}

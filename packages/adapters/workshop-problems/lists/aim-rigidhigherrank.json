@@ -1,0 +1,32 @@
+{
+  "list": "aim-rigidhigherrank",
+  "title": "Global rigidity of actions by higher-rank groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/rigidhigherrank/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.25",
+      "title": "Can a lattice in SLₙ over the p-adic numbers act smoothly on a closed manifold without preserving a metric?",
+      "subfields": ["msc:22"],
+      "quote": "Let $\\Gamma$ be a lattice in $\\textrm{SL}_{n}(\\mathbb{Q}_{p})$ with $n\\ge 3$. Does $\\Gamma$ act smoothly non-isometrically on a closed manifold?",
+      "asked_by": "A. Brown",
+      "status": "open"
+    },
+    {
+      "place": "2.55",
+      "title": "Is there a locally free SL₃(ℝ) action on a closed 9-manifold with an orbit that is not closed?",
+      "subfields": ["msc:37"],
+      "quote": "Is there a locally free $\\textrm{SL}_{3}(\\mathbb{R})$ action on a closed $9$ dimensional manifold $X$ with at least one non-closed orbit?",
+      "asked_by": "B. Deroin",
+      "status": "open"
+    },
+    {
+      "place": "2.6",
+      "title": "Do groups with property (T) act on surfaces only through finite groups when they preserve area?",
+      "subfields": ["msc:37"],
+      "quote": "Let $\\Gamma$ be a discrete group with Kazhdan’s property (T). Let $\\Sigma$ be a smooth surface and $\\alpha\\colon \\Gamma\\to \\textrm{Diff}^{\\infty}_{vol}(\\Sigma)$ be a smooth volume preserving action on $\\Sigma$ by $\\Gamma$. Is $\\alpha(\\Gamma)$ finite?",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "list": "aim-combhomotop",
+  "title": "Discrete and combinatorial homotopy theory",
+  "url": "https://web.archive.org/web/http://aimpl.org/combhomotop/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "6.2",
+      "title": "Are the free groups of rank 2 and rank 3 quasi-isometric in the conjugation-invariant word metric?",
+      "subfields": ["msc:20"],
+      "quote": "For the free group $F_k$ on $k$ generators, consider the generating set given by the closure of the standard generating set under conjugation. When considered with the word metric, are $F_2$ and $F_3$ quasi-isometric?",
+      "asked_by": "Federico Vigolo",
+      "status": "open"
+    }
+  ]
+}

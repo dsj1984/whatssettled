@@ -1,0 +1,23 @@
+{
+  "list": "aim-higherdimlogcy",
+  "title": "Higher-dimensional log Calabi-Yau pairs",
+  "url": "https://web.archive.org/web/http://aimpl.org/higherdimlogcy/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.2",
+      "title": "Is the Poincaré homology sphere the dual complex of a log Calabi–Yau pair?",
+      "subfields": ["msc:14"],
+      "quote": "Does the Poincare homology $\\mathbb{S}^3$ arise as the dual complex of a log Calabi–Yau pair?",
+      "status": "open"
+    },
+    {
+      "place": "1.3",
+      "title": "Is the Wu manifold the dual complex of a log Calabi–Yau pair?",
+      "subfields": ["msc:14"],
+      "quote": "Does the Wu manifold appear as the dual complex of a log Calabi-Yau pair?",
+      "status": "open"
+    }
+  ]
+}

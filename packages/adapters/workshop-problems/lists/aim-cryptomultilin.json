@@ -1,0 +1,17 @@
+{
+  "list": "aim-cryptomultilin",
+  "title": "Constructing cryptographic multilinear maps",
+  "url": "https://web.archive.org/web/http://aimpl.org/cryptomultilin/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.2",
+      "title": "Is there a bilinear map for cryptography that withstands quantum computers?",
+      "subfields": ["msc:94"],
+      "quote": "Does there exist a quantum-resistant bilinear map?",
+      "asked_by": "Amit Sahai",
+      "status": "open"
+    }
+  ]
+}

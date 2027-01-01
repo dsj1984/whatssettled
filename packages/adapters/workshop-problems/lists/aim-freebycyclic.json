@@ -1,0 +1,95 @@
+{
+  "list": "aim-freebycyclic",
+  "title": "Rigidity properties of free-by-cyclic groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/freebycyclic/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Does every distorted subgroup of a hyperbolic free-by-cyclic group contain a fibre of a free-by-cyclic subgroup?",
+      "subfields": ["msc:20"],
+      "quote": "Let $G$ be a hyperbolic free-by-cyclic group and $H$ a non-quasiconvex subgroup of $G$. Then $H$ contains a subgroup $F$ which is a virtual fibre or a virtual semi-fibre of a free-by-cyclic subgroup of $G$.",
+      "status": "open"
+    },
+    {
+      "place": "1.3",
+      "title": "Does every hyperbolic free-by-cyclic group contain a surface subgroup?",
+      "subfields": ["msc:20"],
+      "quote": "If $G$ is a hyperbolic free-by-cyclic group then does $G$ contain a closed surface subgroup?",
+      "asked_by": "Yassine Guerch",
+      "status": "open"
+    },
+    {
+      "place": "2.1",
+      "title": "Are separable relatively hyperbolic free-by-cyclic groups fundamental groups of hyperbolic 3-manifolds?",
+      "subfields": ["msc:20"],
+      "quote": "If $G$ is a LERF relatively hyperbolic free-by-cyclic group which is not hyperbolic then $G$ is the fundamental group of a hyperbolic 3-manifold.",
+      "status": "open"
+    },
+    {
+      "place": "4.2",
+      "title": "Do free-by-cyclic groups of exponential growth have non-zero homology torsion growth?",
+      "subfields": ["msc:20"],
+      "quote": "If $G$ is a free-by-cyclic group with exponentially growing monodromy then does it have non-vashing homology torsion growth?",
+      "asked_by": "Sam Hughes",
+      "status": "open"
+    },
+    {
+      "place": "4.3",
+      "title": "Does every finitely generated abelian group appear in the homology of a finite index subgroup of a free-by-cyclic group?",
+      "subfields": ["msc:20"],
+      "quote": "Let $G$ be a non-geometric free-by-cyclic group and $A$ a finitely generated abelian group. Does there exist a finite index subgroup $G'$ of $G$ such that $A$ is isomorphic to a direct summand of the abelianisation of $G'$?",
+      "asked_by": "Tam Cheetham-West",
+      "status": "open"
+    },
+    {
+      "place": "7.1",
+      "title": "Are the outer automorphism groups of free-by-cyclic groups of type VF?",
+      "subfields": ["msc:20"],
+      "quote": "If $G$ is a free-by-cyclic group then $\\mathrm{Out}(G)$ is of type $VF$.",
+      "asked_by": "Naomi Andrew",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Naomi Andrew, Yassine Guerch, Camille Horbez and Richard D. Wade",
+          "on": "2026-11-03",
+          "url": "https://arxiv.org/abs/2611.04581",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Finiteness properties of centralisers in $\\mathrm{Out}(F_N)$ and automorphisms of free-by-cyclic groups"
+      }
+    },
+    {
+      "place": "3.2",
+      "title": "Is a group virtually free-by-cyclic when it is quasi-isometric to a free-by-cyclic group?",
+      "subfields": ["msc:20"],
+      "quote": "If a group $G$ is quasi-isometric to a free-by-cyclic group then is it true that $G$ is virtually free-by-cyclic?",
+      "asked_by": "Genevieve Walsh",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Hoang Thanh Nguyen",
+          "on": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10791",
+          "says": "Says that the answer is no"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Free-by-cyclic groups are not quasi-isometrically rigid"
+      }
+    },
+    {
+      "place": "4.5",
+      "title": "Are all free-by-cyclic groups virtually residually torsion-free nilpotent?",
+      "subfields": ["msc:20"],
+      "quote": "Are all free-by-cyclic groups virtually (residually torsion-free nilpotent)?",
+      "asked_by": "Sam Hughes",
+      "status": "open"
+    }
+  ]
+}

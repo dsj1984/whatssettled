@@ -1,0 +1,104 @@
+{
+  "list": "2310.18163",
+  "title": "A collection of open problems in celebration of Imre Leader's 60th birthday",
+  "url": "https://arxiv.org/abs/2310.18163",
+  "by": "Rahil Baber, Natalie C. Behague, Asier Calbet, Ellis, David, Joshua Erde, Ron Gray, Maria‐Romina Ivan, Barnabás Janzer, Robert B. Johnson, Luka Milićević, John Talbot, Ta Sheng Tan and Belinda Wickes",
+  "on": "2023-10-27",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "4.1",
+      "title": "Is fixing one clique the best way to make a large family of graphs that all share a clique?",
+      "subfields": ["msc:05"],
+      "status": "open",
+      "papers": [
+        {
+          "by": "Yijia Fang and Hao Huang",
+          "on": "2026-11-20",
+          "url": "https://arxiv.org/abs/2611.27793",
+          "says": "Says so for large cliques"
+        }
+      ]
+    },
+    {
+      "place": "4.5",
+      "title": "Must a family of graphs that pairwise share a path of three edges stay below half of all graphs?",
+      "subfields": ["msc:05"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Jie Han and Bin Wang",
+          "on": "2026-09-11",
+          "url": "https://arxiv.org/abs/2609.13145",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Alon's conjecture on intersecting families of graphs"
+      }
+    },
+    {
+      "place": "5.1",
+      "title": "Must an infinite set in the grid with no three points on a line thin out?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "7.2",
+      "title": "Does every finite coloring of the integers have infinite sets with all sums and products of one color?",
+      "subfields": ["msc:05"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Hui Zhang and Yuxiao Zhuge",
+          "on": "2026-12-19",
+          "url": "https://arxiv.org/abs/2612.32334",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Infinite sets with monochromatic sums and products"
+      }
+    },
+    {
+      "place": "7.3",
+      "title": "Is the saturation number of the diamond linear?",
+      "subfields": ["msc:05"],
+      "status": "proved",
+      "papers": [
+        {
+          "by": "Maria‐Romina Ivan and Sean Jaffe",
+          "on": "2026-02-25",
+          "url": "https://doi.org/10.1112/blms.70305",
+          "says": "Proves it"
+        }
+      ]
+    },
+    {
+      "place": "7.4",
+      "title": "Can the edges of every properly colored graph be covered by linearly many rainbow paths?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "8.1",
+      "title": "Does every 2-coloring of the cube have a shortest antipodal path with at most one color change?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "9.2",
+      "title": "Is there a convex body in space without the Kakeya rotation property?",
+      "subfields": ["msc:52"],
+      "status": "open"
+    },
+    {
+      "place": "12.1",
+      "title": "Does the dimension that forces a one-color copy of a Ramsey set depend only on its size?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    }
+  ]
+}
