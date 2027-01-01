@@ -2,15 +2,10 @@
 import AreaCards from '../components/AreaCards.astro';
 import Contribute from '../components/Contribute.astro';
 import SearchForm from '../components/SearchForm.astro';
-import StatusIcon from '../components/StatusIcon.astro';
 import Page from '../layouts/Page.astro';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
-import { topChanges } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
 import { areaMenu } from '../lib/site-info.ts';
-
-const index = siteIndex();
-const changes = topChanges(index, 6);
 ---
 <Page
   title="What’s Settled"
@@ -22,23 +17,6 @@ const changes = topChanges(index, 6);
     <h1>{INTRO}</h1>
     <SearchForm big />
   </div>
-  <AreaCards areas={areaMenu(index)} />
+  <AreaCards areas={areaMenu(siteIndex())} />
   <Contribute />
-  <section>
-    <h2 class="news-title">Recent changes</h2>
-    {changes.length === 0 && <p class="dim">Nothing has moved since we began to watch.</p>}
-    <ul class="news">
-      {
-        changes.map(({ iso, date, title, path, text, state }) => (
-          <li>
-            <a class="title" href={path}>{title}</a>
-            <span class="dim">{text}</span>
-            <span class="now"><StatusIcon slug={state.icon} />{state.text}</span>
-            <time class="when" datetime={iso}>{date}</time>
-          </li>
-        ))
-      }
-    </ul>
-    <p class="news-more"><a href="/changes">See more<span class="vh"> recent changes</span></a></p>
-  </section>
 </Page>
