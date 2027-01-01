@@ -123,6 +123,8 @@ export const jobsFileSchema = z.strictObject({
   jobs: z.array(jobSchema),
   /** Pages and papers that we read already or left out for a reason, as `samePage` writes them. */
   known_lists: z.array(z.string()).default([]),
+  /** What such lists are called, as `plainWords` writes it, to know one at another address. */
+  known_titles: z.array(z.string()).default([]),
 });
 export type JobsFile = z.infer<typeof jobsFileSchema>;
 
@@ -132,12 +134,12 @@ export type JobsFile = z.infer<typeof jobsFileSchema>;
  */
 export function readJobsFile(
   value: unknown,
-): Pick<JobsFile, 'fields' | 'jobs' | 'known_lists'> & { skipped: number } {
-  const { fields, known_lists, jobs } = z
+): Pick<JobsFile, 'fields' | 'jobs' | 'known_lists' | 'known_titles'> & { skipped: number } {
+  const { fields, known_lists, known_titles, jobs } = z
     .object({ ...jobsFileSchema.shape, jobs: z.array(z.unknown()) })
     .parse(value);
   const read = jobs.flatMap((job) => jobSchema.safeParse(job).data ?? []);
-  return { fields, known_lists, jobs: read, skipped: jobs.length - read.length };
+  return { fields, known_lists, known_titles, jobs: read, skipped: jobs.length - read.length };
 }
 
 /**
@@ -155,9 +157,41 @@ export type SamplesFile = z.infer<typeof samplesFileSchema>;
 /** One spelling for the addresses of a page, and for a paper its DOI wherever it is. */
 export function samePage(address: string): string {
   const { hostname, pathname, search } = new URL(address);
+  const preprint = /^\/(?:abs|pdf|html)\/(.+?)(?:v\d+)?(?:\.pdf)?\/?$/.exec(pathname)?.[1];
+  if (preprint && /(?:^|\.)arxiv\.org$/.test(hostname)) {
+    return `10.48550/arxiv.${preprint.toLowerCase()}`;
+  }
+  const copy = /\/articles\/(pmc\d+)/i.exec(pathname)?.[1];
+  if (copy && /(?:^|\.)ncbi\.nlm\.nih\.gov$/.test(hostname)) {
+    return `pmc.ncbi.nlm.nih.gov/articles/${copy.toLowerCase()}`;
+  }
   const doi = /10\.\d{4,9}\/[^\s?#]+/.exec(decoded(pathname))?.[0];
   if (doi) return doi.toLowerCase().replace(/\/(?:full|abstract|pdf|epdf|html)?$/, '');
   return `${hostname.replace(/^www\./, '')}${pathname.replace(/\/$/, '')}${search}`.toLowerCase();
+}
+
+/** A page that we know, or one of a website that we know as a whole, listed as `host/*`. */
+export function isKnownPage(known: ReadonlySet<string>, address: string): boolean {
+  const page = samePage(address);
+  return known.has(page) || known.has(`${page.split(/[/?]/)[0]}/*`);
+}
+
+export const plainWords = (title: string): string =>
+  title
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+
+/** Shorter names, such as "Open problems in physics", fit too many lists. */
+const WORDS_OF_A_TITLE = 5;
+
+/** Whether one title holds all words of the other in a row. */
+export function isSameTitle(one: string, other: string): boolean {
+  const [short, long] = [plainWords(one), plainWords(other)].sort((a, b) => a.length - b.length);
+  if (!short || !long || short.split(' ').length < WORDS_OF_A_TITLE) return false;
+  return ` ${long} `.includes(` ${short} `);
 }
 
 function decoded(path: string): string {

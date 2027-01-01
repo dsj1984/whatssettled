@@ -19,7 +19,7 @@ import { headlineOf, isOpen, leadStatements } from '../lib/status.ts';
 import { inlineToText } from '../lib/text.ts';
 import { healthOfPage } from '../problem-pages/build.ts';
 import { withPriority } from './priority.ts';
-import { knownLists, sourceJobs } from './sources.ts';
+import { knownLists, knownTitles, sourceJobs } from './sources.ts';
 
 // Which jobs there are follows from the record, so nobody has to keep a list.
 
@@ -147,6 +147,8 @@ export interface JobsFrom {
   leads?: ListLeads;
   /** The text of the source audit. */
   audit?: string;
+  /** Titles of the papers that our sources copy questions from. */
+  papers?: readonly string[];
   /** Reviews that call something open, from curation/review-passages. */
   reviews?: readonly ReviewPapers[];
 }
@@ -173,7 +175,7 @@ const NO_LEADS: ListLeads = { searched_at: null, after: null, leads: [] };
 
 export function jobsFile(
   index: SiteIndex,
-  { leads = NO_LEADS, audit = '', reviews = [] }: JobsFrom = {},
+  { leads = NO_LEADS, audit = '', papers = [], reviews = [] }: JobsFrom = {},
 ): JobsFile {
   const problems = allowedProblems(index);
   const month = index.asOf.slice(0, 7);
@@ -206,6 +208,7 @@ export function jobsFile(
     fields: Object.fromEntries(fields.map((id) => [id, must(index.fields, id).name])),
     jobs: withPriority(jobs, places),
     known_lists: knownLists(index, audit),
+    known_titles: knownTitles(index, audit, papers),
   };
 }
 

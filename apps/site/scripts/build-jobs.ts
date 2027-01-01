@@ -6,6 +6,7 @@ import { writeFiles } from './dist.ts';
 
 const AUDIT = new URL('../../../docs/design/data-source-audit.md', import.meta.url);
 
+const ADAPTERS = new URL('../../../packages/adapters/', import.meta.url);
 const REVIEWS = new URL('../../../curation/review-passages/', import.meta.url);
 
 /** `LEADS_FILE` is state/list-leads.json of the data repository. Before its first search there is none. */
@@ -16,11 +17,23 @@ function leads(): { leads?: ListLeads } {
     : {};
 }
 
+/** The papers that our sources copy from have a file each, and most of those say the title. */
+function paperTitles(): string[] {
+  return readdirSync(ADAPTERS, { recursive: true, encoding: 'utf8' })
+    .filter((path) => /^[^/]+\/(?:papers|answers|results)\/[^/]+\.json$/.test(path))
+    .flatMap((path) => {
+      const file: unknown = JSON.parse(readFileSync(new URL(path, ADAPTERS), 'utf8'));
+      const hasTitle = typeof file === 'object' && file !== null && 'title' in file;
+      return hasTitle && typeof file.title === 'string' ? [file.title] : [];
+    });
+}
+
 /** The small jobs for volunteers' agents. apps/my reads this file every hour. */
 export async function buildJobs(): Promise<void> {
   const file = jobsFile(siteIndex(), {
     ...leads(),
     audit: readFileSync(AUDIT, 'utf8'),
+    papers: paperTitles(),
     reviews: readdirSync(REVIEWS).map((name) =>
       reviewPapersSchema.parse(JSON.parse(readFileSync(new URL(name, REVIEWS), 'utf8'))),
     ),

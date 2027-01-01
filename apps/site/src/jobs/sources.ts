@@ -1,4 +1,4 @@
-import { type Job, type ListLeads, samePage } from '@whatssettled/core';
+import { isSameTitle, type Job, type ListLeads, plainWords, samePage } from '@whatssettled/core';
 import { AREAS } from '../lib/areas.ts';
 import { subjectCoverage } from '../lib/coverage.ts';
 import { must, type SiteIndex } from '../lib/dataset.ts';
@@ -210,14 +210,48 @@ export function sourceJobs(index: SiteIndex, leads: ListLeads): SourceJob[] {
   return jobs.map((job) => ({ ...job, fields: job.fields.filter((id) => index.fields.has(id)) }));
 }
 
-/** Every page and paper that we read, and every one that the source audit has a word on. */
+/** Websites with so many lists that knowing one page says nothing about the next. */
+const WIDE = new Set([
+  'ari.org.uk',
+  'csb.gov',
+  'europepmc.org',
+  'frontiersin.org',
+  'gilkalai.wordpress.com',
+  'ieg.worldbankgroup.org',
+  'mathoverflow.net',
+  'nhtsa.gov',
+  'ntsb.gov',
+  'science.osti.gov',
+  'terrytao.wordpress.com',
+  'wmo.int',
+]);
+
+/**
+ * Names of our sources, of the papers that they copy questions from, and of all that the source
+ * audit links to, as `plainWords` writes them.
+ */
+export function knownTitles(index: SiteIndex, audit: string, papers: readonly string[]): string[] {
+  const names = [...index.sources.values()].map(({ name }) => name);
+  const assessed = [...audit.matchAll(/\[([^\]]+)\]\(https?:/g)].map(([, text = '']) => text);
+  // Too short a title matches not even itself.
+  return [...new Set([...names, ...papers, ...assessed].map(plainWords))]
+    .filter((title) => isSameTitle(title, title))
+    .sort();
+}
+
+/**
+ * Every page and paper that we read, and every one that the source audit has a word on. One that we
+ * know by its front page stands for the whole website.
+ */
 export function knownLists(index: SiteIndex, audit: string): string[] {
   const papers = index.data.positions
     .map(({ source_url }) => samePage(source_url))
-    .filter((page) => IS_PAPER.test(page));
+    .filter((page) => IS_PAPER.test(page) || page.startsWith('pmc.ncbi.nlm.nih.gov/'));
   const homes = [...index.sources.values()].map(({ home_url }) => samePage(home_url));
   const assessed = [...audit.matchAll(/https?:\/\/[^\s)<>"'`]+/g)].flatMap(([url]) =>
     URL.canParse(url) ? samePage(url) : [],
   );
-  return [...new Set([...homes, ...papers, ...assessed])].sort();
+  const fronts = [...homes, ...assessed].filter((page) => !page.includes('/') && !WIDE.has(page));
+  const websites = fronts.map((host) => `${host}/*`);
+  return [...new Set([...homes, ...papers, ...assessed, ...websites])].sort();
 }
