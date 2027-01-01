@@ -20,16 +20,16 @@ Pull requests from forks get no preview.
 
 ## Variables and secrets
 
-The keys that cost money or change something belong to the GitHub environment `production`,
-which exists in the code and in the data repository and serves only the branch `main`. A job gets
-them only if it names that environment, so a workflow changed on another branch cannot read them.
-Put a new key there. A plain repository secret can be read by every branch.
+All secrets are repository secrets, so every branch of their repository can read them. See
+[Accepted risks](security.md#accepted-risks). A job that uses one still names the GitHub
+environment `production`, which serves only `main`: a secret saved there instead would reach no
+other branch, and would win over the repository secret of the same name.
 
 | Name | Purpose | Where |
 | --- | --- | --- |
-| `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones, with **Account Analytics: Read** added for counting requests | Secret of `production`, in the code and the data repository |
+| `CLOUDFLARE_API_TOKEN` | Deploys the Workers and writes to R2. From the "Edit Cloudflare Workers" template, limited to this account and its three zones, with **Account Analytics: Read** added for counting requests | Repository secret, in the code and the data repository |
 | `CLOUDFLARE_ACCOUNT_ID` | Names the account. Not secret | Repository secret, in both |
-| `ANTHROPIC_API_KEY` | Pays for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Secret of `production`, in the data repository only |
+| `ANTHROPIC_API_KEY` | Pays for all writing and reading by a model, up to $200 a month in code. See [Scheduled jobs](scheduled-jobs.md#what-they-may-cost) | Repository secret, in the data repository only |
 | `ALERTS_TOKEN` | The token that GitHub gives each job, for opening and closing `alert` issues | Set by the jobs in the data repository |
 | `SITE_DATABASE` | Absolute path of the SQLite file a build shows. Unset means the hand-read sample, labeled as one. A file with no problems fails the build | Set by the build |
 | `SITE_FIXTURE` | `states` adds invented problems to the sample | Set by `pnpm run e2e` |

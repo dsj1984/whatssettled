@@ -98,10 +98,9 @@ gh api --silent -X "$method" "$endpoint" --input - <<'JSON'
 }
 JSON
 
-# The keys are secrets of this environment, so a workflow changed on another branch cannot read
-# them. Their values are pasted by hand, see docs/environments.md.
+# Jobs that use a key name this environment. A secret saved in it reaches no branch but main.
 for name in "$repo" "$data"; do
-  echo "$name production: only main may use its secrets"
+  echo "$name production: only main may use it"
   gh api --silent -X PUT "repos/$name/environments/production" --input - <<'JSON'
 { "deployment_branch_policy": { "protected_branches": false, "custom_branch_policies": true } }
 JSON
