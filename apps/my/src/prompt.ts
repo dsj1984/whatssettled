@@ -50,6 +50,7 @@ const HOW: Record<AnswerKind, string> = {
   "sources": one to six pages, each with a short "id" such as "s1", its "title", "url", and a "quote" of at most 60 words from it that supports your text.
   Before you send it, go through your text once more as the one who will try to prove it wrong:
   - For each sentence, find the words on a cited page that state it. If none do, cut it or say something that they state. Most refused texts fail here, in a last sentence such as "People study it to understand …" or "The same ideas appear in …" that sounds right and that no page says. In its place, say what a yes and what a no would each tell, which follows from the question itself.
+  - Keep that to what the exact question gives. A no to "every" means that at least one exception exists: it need not name one. A yes to "is there another" means one more, and says nothing about how many or how rare. Write "either answer" only for what both answers would show, and draw no general lesson from one exact case.
   - Work out every example, number and comparison yourself, and try the smallest cases, such as 0, 1 and 2. A claim about "every" or "always" is wrong if one case breaks it.
   - Compare "what_is_asked" with the question word by word: which things are fixed, which may be chosen, whether it says "for every" or "there is", "at least" or "exactly".
   - Look for a word that gives the answer away, such as "the sharp limit" or "must contain", also in the quotes of your sources.
