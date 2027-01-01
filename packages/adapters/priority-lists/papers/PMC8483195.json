@@ -1,0 +1,23 @@
+{
+  "year": "2021",
+  "doi": "10.1111/hex.13276",
+  "title": "Reporting the whole story: Analysis of the ‘out-of-scope’ questions from the James Lind Alliance Teenage and Young Adult Cancer Priority Setting Partnership Survey",
+  "authors": "Gibson et al.",
+  "published": "2021-07-10",
+  "license": "CC-BY-4.0",
+  "word": "research priorities",
+  "topic": "Cancer in teenagers and young adults",
+  "subfield": "2730",
+  "questions": {
+    "1": "Cancer in teenagers and young adults: what psychological support package improves psychological well-being, social functioning and mental health during and after treatment?",
+    "2": "What interventions, including self-care, can reduce or reverse adverse short- and long-term effects of cancer treatment?",
+    "3": "Cancer in teenagers and young adults: what are the best strategies to improve access to clinical trials?",
+    "4": "What general practitioner or young person strategies, such as awareness campaigns and education, improve early diagnosis for young people with suspected cancer?",
+    "5": "What are the best ways of supporting a young person who has incurable cancer?",
+    "6": "What are the most effective strategies to ensure that young people who are treated outside of a young person's Principal Treatment Centre receive appropriate practical and emotional support?",
+    "7": "What interventions are most effective in supporting young people [with cancer] when returning to education or work?",
+    "8": "How can parents/carers/siblings/partners be best supported following the death of a young person with cancer?",
+    "9": "Cancer in teenagers and young adults: what is the best method of follow-up and timing that causes the least psychological and physical harm, while ensuring relapse/complications are detected early?",
+    "10": "Cancer in teenagers and young adults: what targeted treatments are effective and have fewer short- and long-term side-effects?"
+  }
+}

@@ -1707,6 +1707,30 @@ Checked on 2027-01-01: places where researchers announce problems. That means pr
 
 **Found, and not assessed yet.** Problem sessions in the Oberwolfach Reports, the problem column of the EMS Magazine, the Certicom and TU Darmstadt challenges in cryptography, a list of past prizes at AI Impacts, and nine more collections on arXiv under CC BY: 2312.07754, 2312.03907, 2504.20539, 2603.29571, 1703.04931, 1901.10122, 2405.03641, 2505.01143 and 2410.09897.
 
+### Lists that volunteers' agents found, first round, 2027-01-01
+
+Agents of volunteers look for lists since that day, and each find is read before anything is added. These seven were added to `priority-lists`, all under CC BY 4.0. Numbers are the questions used and the questions in the paper.
+
+| List | Used | Left out of it, and notes |
+| --- | --- | --- |
+| [Climate change and water in the Upper Indus Basin](https://doi.org/10.1029/2021EF002619), 2022 | 87 of 100 | What governments should do, and questions that need the text around them |
+| [Marine heatwaves around the UK](https://doi.org/10.1038/s44183-025-00171-0), 2025 | 28 of 40 | How to use social media for research, and what is known already |
+| [Medically unexplained symptoms, the Netherlands](https://doi.org/10.1016/j.jpsychores.2024.111890), 2024 | 19 of 37 | Close copies of the British list on the same subject, which was here before |
+| [LGBTQIA+ perinatal care](https://doi.org/10.21203/rs.3.rs-10867771/v1), 2026 | 20 of 24 | When to pause hormones. It is a preprint: when the article comes out, change the DOI and keep the file name |
+| [Medicines for older adults with type 2 diabetes](https://doi.org/10.1016/j.diabres.2026.113430), 2026 | 14 of 23 | Two groups ranked nearly the same questions |
+| [Social needs of emergency patients](https://doi.org/10.5811/westjem.2022.11.57293), 2023 | 6 of 9 | The three ranked low or too vague |
+| [Cancer in teenagers and young adults](https://doi.org/10.1111/hex.13276), 2021 | 10 of 10 | The paper is about other questions, and repeats the ten in its tables |
+
+Left out:
+
+- **The list is a picture or only a set of topics:** [cystic fibrosis, second top ten](https://doi.org/10.1136/thorax-2023-220100), [idiopathic intracranial hypertension](https://doi.org/10.1136/bmjopen-2018-026573) and [rice](https://doi.org/10.1017/sus.2024.17).
+- **One author's own questions, many of which take a benefit for granted:** [100 questions about Bitcoin's energy use](https://doi.org/10.3390/challe14010001).
+- **All rights reserved, or personal use only:** the Scottish and East Midlands archaeological research frameworks, Mount Vernon's spurious quotations, the South American Classification Committee, XPRIZE, Galtung's hypotheses on foreign news, and the table on [Heteroptera](https://pmc.ncbi.nlm.nih.gov/articles/PMC2880160/).
+- **No license stated:** the [2002 MTNS problem book](https://perso.uclouvain.be/vincent.blondel/op/opmtns.pdf) and the book *Open Problems in Mathematical Systems and Control Theory*.
+- **Terms that contradict each other:** [critical care of burns](https://doi.org/10.1016/j.bjps.2026.03.026). A university library gives its copy as CC BY, while the paper and its publisher reserve all rights.
+- **A license without changes or without commercial use:** priorities for digital technology in mental health care (CC BY-NC-ND), the review of Aegean scripts (CC BY-NC-ND), and the research agenda of Brazil's health ministry (CC BY-NC-ND).
+- **Answers to common questions, with nothing that was ever in doubt:** the FAQ pages on NMR, corrosion, FFTW, freezing food, green roofs, battery storage, steel and ResStock. Since then the job asks for questions that were in doubt and were tested.
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:
