@@ -5,7 +5,6 @@ import {
   chipsHtml,
   count,
   crumbHtml,
-  familyFacets,
   fieldFacets,
   rowHtml,
   statusFacets,
@@ -13,6 +12,7 @@ import {
 } from '../explore/view.ts';
 import { type BrowseGroup, buildRow, everything, offeredIn, type PageSlice } from '../lib/lists.ts';
 import { siteIndex } from '../lib/site-data.ts';
+import { FAMILY_NOTES } from '../lib/status-kinds.ts';
 import FieldRings from './FieldRings.astro';
 import Pagination from './Pagination.astro';
 import SearchForm from './SearchForm.astro';
@@ -29,6 +29,9 @@ const { title, note = null, group = everything(index), slice } = Astro.props;
 const total = group.problems.length;
 const state: ExploreState = { ...EVERYTHING, ...group.filter, page: slice?.page ?? 1 };
 const { fields, empty } = offeredIn(index, group);
+const notes = Object.fromEntries(
+  Object.entries(FAMILY_NOTES).map(([slug, text]) => [`group/${slug}`, text]),
+);
 ---
 <section class="explore" id="explore">
   <div class="band">
@@ -41,21 +44,17 @@ const { fields, empty } = offeredIn(index, group);
   <div id="explore-settled">
     {state.field && state.page === 1 && <FieldRings field={state.field} />}
   </div>
-  <nav id="filters" aria-label="Filters">
-    <h2 class="vh">Field</h2>
-    <div id="facet-field" set:html={fieldFacets(state, fields)} />
-    <h2 class="vh">Status</h2>
-    <ul class="tabs" id="facet-group" set:html={familyFacets(state, empty)} />
-    <ul class="picks" id="facet-status" aria-label="Exact status" set:html={statusFacets(state, empty)} />
-    <h2 class="vh">Only show</h2>
-    <ul class="picks" id="facet-with" set:html={withFacets(state)} />
-  </nav>
   <div class="found">
     <div class="found-top">
+      <nav id="filters" aria-label="Filters">
+        <div id="facet-field" set:html={fieldFacets(state, fields)} />
+        <div id="facet-status" set:html={statusFacets(state, empty, notes)} />
+        <div id="facet-with" set:html={withFacets(state)} />
+        <ul id="explore-chips" class="chips" set:html={chipsHtml(state)} />
+      </nav>
       <p id="explore-count" role="status">
         {slice && `${count(total)} ${total === 1 ? 'problem' : 'problems'}`}
       </p>
-      <ul id="explore-chips" class="chips" aria-label="Filters that are on" set:html={chipsHtml(state, fields)} />
       <label class="sort" hidden>
         <span>Sort by</span>
         <select id="explore-sort">

@@ -6,7 +6,7 @@ import {
   WITH_GROUPS,
   type WithSlug,
 } from '../lib/status-groups.ts';
-import { type ExploreState, hrefOf } from './state.ts';
+import { EVERYTHING, type ExploreState, hrefOf } from './state.ts';
 
 // The build and the browser draw the same lists, so both call these functions.
 // They return HTML. Every value goes through `escapeHtml`.
@@ -92,63 +92,102 @@ export function rowHtml(row: Row): string {
   }<p class="meta">${areaDot(row.area)}${meta.join('<span class="sep"> · </span>')}</p></div>${statesHtml(row)}</li>`;
 }
 
-function facet(text: string, href: string, on: boolean, extra = '', kind = ''): string {
+interface Option {
+  name: string;
+  href: string;
+  on: boolean;
+  /** HTML before the name: an icon or the color of an area. */
+  mark?: string;
+  note?: string | undefined;
+  /** HTML after the name. */
+  extra?: string;
+  /** A part of the one above it. */
+  isPart?: boolean;
+}
+
+function optionHtml({ name, href, on, mark = '', note, extra = '', isPart }: Option): string {
   // Following a filter that is on takes it off.
   const current = on ? ' aria-current="true"' : '';
-  const off = on
-    ? '<span class="vh"> (on, follow to remove)</span><span class="off" aria-hidden="true">×</span>'
-    : '';
-  return `<li${kind ? ` class="${kind}"` : ''}><a href="${escapeHtml(href)}"${current}>${text}${extra}${off}</a></li>`;
+  const off = on ? '<span class="vh"> (on, follow to remove)</span>' : '';
+  const below = note ? `<small>${escapeHtml(note)}</small>` : '';
+  const tip = note ? ` data-tip="${escapeHtml(`${name}\n${note}`)}"` : '';
+  return `<li${isPart ? ' class="sub"' : ''}><a href="${escapeHtml(href)}"${current}${tip}>${mark}<span>${escapeHtml(name)}${off}${below}</span>${extra}</a></li>`;
+}
+
+const optionsHtml = (options: readonly Option[], kind = '') =>
+  `<ul class="options${kind}">${options.map(optionHtml).join('')}</ul>`;
+
+/**
+ * One button of the filter bar with its menu. It opens without a script. The button names
+ * what is chosen, and the link beside it takes that off.
+ */
+function menuHtml(label: string, chosen: readonly string[], without: string, body: string): string {
+  const [only = ''] = chosen;
+  const text =
+    chosen.length === 1
+      ? `<span class="vh">${label}: </span><span class="what">${escapeHtml(only)}</span>`
+      : `${label}${chosen.length > 0 ? ` <span class="n">${chosen.length}<span class="vh"> chosen</span></span>` : ''}`;
+  const off =
+    chosen.length > 0
+      ? `<a class="off" href="${escapeHtml(without)}"><span class="vh">Remove filter: ${escapeHtml(chosen.join(', '))}</span><span aria-hidden="true">×</span></a>`
+      : '';
+  return `<div class="filter${off && ' on'}"><details name="filter"><summary>${text}</summary><div class="panel"><p class="narrow">${label}<button type="button" class="done">Done</button></p>${body}</div></details>${off}</div>`;
 }
 
 const isEmpty = (groups: readonly string[], empty: ReadonlySet<string>) =>
   groups.every((slug) => empty.has(slug));
 
-/** The families of statuses. Leaves out what would show nothing beside the other filters. */
-export function familyFacets(state: ExploreState, empty: ReadonlySet<string>): string {
-  const chosen = state.group ?? familyOf(state.status)?.slug;
-  const plain = { ...state, group: null, status: null, page: 1 };
-  const all = `<li><a href="${escapeHtml(hrefOf(plain))}"${chosen ? '' : ' aria-current="true"'}>All</a></li>`;
-  return (
-    all +
-    STATUS_FAMILIES.filter(({ slug, groups }) => slug === chosen || !isEmpty(groups, empty))
-      .map(({ slug, name, groups }) => {
-        const href = escapeHtml(hrefOf({ ...plain, group: slug }));
-        const current = slug === chosen ? ' aria-current="true"' : '';
-        return `<li><a href="${href}"${current}>${iconSvg(groups[0])}${escapeHtml(name)}</a></li>`;
-      })
-      .join('')
-  );
-}
-
-/** The exact statuses in the chosen family, when it has more than one to choose from. */
-export function statusFacets(state: ExploreState, empty: ReadonlySet<string>): string {
+/**
+ * The families of statuses, and below the chosen one its exact statuses. Leaves out what would
+ * show nothing beside the other filters. `notes` has the meaning of each, by `group/` and its slug.
+ */
+export function statusFacets(
+  state: ExploreState,
+  empty: ReadonlySet<string>,
+  notes: Readonly<Record<string, string>>,
+): string {
+  const exact = STATUS_GROUPS.find(({ slug }) => slug === state.status);
   const family = STATUS_FAMILIES.find(({ slug }) => slug === state.group) ?? familyOf(state.status);
-  const shown = STATUS_GROUPS.filter(
-    ({ slug }) => family?.groups.includes(slug) && (slug === state.status || !empty.has(slug)),
-  );
-  if (!family || (shown.length < 2 && !state.status)) return '';
-  return shown
-    .map((group) => {
-      const on = state.status === group.slug;
-      const next = on ? { status: null, group: family.slug } : { status: group.slug, group: null };
-      const href = hrefOf({ ...state, ...next, page: 1 });
-      return facet(`${iconSvg(group.slug)}${escapeHtml(group.short)}`, href, on);
-    })
-    .join('');
+  const plain = { ...state, group: null, status: null, page: 1 };
+  const options = STATUS_FAMILIES.filter(
+    ({ slug, groups }) => slug === family?.slug || !isEmpty(groups, empty),
+  ).flatMap(({ slug, name, groups }): Option[] => {
+    const on = slug === state.group;
+    const option = {
+      name,
+      href: hrefOf(on ? plain : { ...plain, group: slug }),
+      on,
+      mark: iconSvg(groups[0]),
+      note: notes[`group/${slug}`],
+    };
+    if (slug !== family?.slug) return [option];
+    const shown = STATUS_GROUPS.filter(
+      (group) => groups.includes(group.slug) && (group === exact || !empty.has(group.slug)),
+    );
+    if (shown.length < 2 && !exact) return [option];
+    const parts = shown.map((group) => ({
+      name: group.short,
+      href: hrefOf({ ...plain, ...(group === exact ? { group: slug } : { status: group.slug }) }),
+      on: group === exact,
+      mark: iconSvg(group.slug),
+      isPart: true,
+    }));
+    return [option, ...parts];
+  });
+  const chosen = exact?.short ?? family?.name;
+  return menuHtml('Status', chosen ? [chosen] : [], hrefOf(plain), optionsHtml(options));
 }
 
 export function withFacets(state: ExploreState): string {
-  return WITH_GROUPS.map(({ slug, name }) => {
+  const options = WITH_GROUPS.map(({ slug, name, note }): Option => {
     const on = state.with.includes(slug);
     const rest: WithSlug[] = state.with.filter((other) => other !== slug);
     const href = hrefOf({ ...state, with: on ? rest : [...rest, slug], page: 1 });
-    return facet(`${iconSvg(slug)}${escapeHtml(name)}`, href, on);
-  }).join('');
+    return { name, href, on, mark: iconSvg(slug), note };
+  });
+  const chosen = options.filter(({ on }) => on).map(({ name }) => name);
+  return menuHtml('More', chosen, hrefOf({ ...state, with: [], page: 1 }), optionsHtml(options));
 }
-
-/** More would push the list itself off a small screen. */
-const FIRST_FIELDS = 5;
 
 /**
  * Where a reader can go from here: the whole fields, then the parts of the one they
@@ -166,27 +205,43 @@ export function nextFields(fields: readonly FieldCount[], chosen: string | null)
   return parent ? partsOf(parent) : [];
 }
 
+/** The parts of the chosen field, then every whole one. */
 export function fieldFacets(state: ExploreState, fields: readonly FieldCount[]): string {
-  const next = nextFields(fields, state.field).filter((f) => f.count > 0 || f.id === state.field);
-  // With no field chosen they are whole fields of different areas, so show which.
-  const dots = state.field === null;
-  const items = next.map((field) => {
+  const option = (field: FieldCount, isPart = false): Option => {
     const on = state.field === field.id;
-    const href = hrefOf({ ...state, field: on ? field.parent : field.id, page: 1 });
-    const number = ` <span class="n">${count(field.count)}<span class="vh"> problems</span></span>`;
-    const name = `${dots ? areaDot(field.area) : ''}${escapeHtml(field.name)}`;
-    return { on, html: facet(name, href, on, number) };
-  });
-  if (items.length === 0) return '';
-  // The chosen one stays in sight, however few problems it has.
-  const first = items.filter((item, i) => i < FIRST_FIELDS || item.on);
-  const rest = items.filter((item) => !first.includes(item));
-  const more =
-    rest.length > 2
-      ? `<details class="more"><summary>${rest.length} more</summary><ul class="picks">${rest.map((i) => i.html).join('')}</ul></details>`
+    return {
+      name: field.name,
+      href: hrefOf({ ...state, field: on ? field.parent : field.id, page: 1 }),
+      on,
+      mark: isPart ? '' : areaDot(field.area),
+      extra: `<span class="n">${count(field.count)}<span class="vh"> problems</span></span>`,
+      isPart,
+    };
+  };
+  // By name, because a reader looks for one they know.
+  const shown = (some: readonly FieldCount[]) =>
+    some
+      .filter((f) => f.count > 0 || f.id === state.field)
+      .toSorted((a, b) => a.name.localeCompare(b.name));
+  const chosen = fields.find((f) => f.id === state.field);
+  const whole = chosen?.parent ? fields.find((f) => f.id === chosen.parent) : chosen;
+  const others = shown(nextFields(fields, null)).filter((f) => f !== whole);
+  const near = whole
+    ? optionsHtml(
+        [option(whole), ...shown(nextFields(fields, state.field)).map((f) => option(f, true))],
+        ' many',
+      )
+    : '';
+  const rest =
+    others.length > 0
+      ? optionsHtml(
+          others.map((f) => option(f)),
+          ' many',
+        )
       : '';
-  const shown = more ? first : items;
-  return `<ul class="picks">${shown.map((i) => i.html).join('')}</ul>${more}`;
+  const body = `${near}${near && rest ? '<p class="label">Other fields</p>' : ''}${rest}`;
+  const without = hrefOf({ ...state, field: null, page: 1 });
+  return menuHtml('Field', chosen ? [chosen.name] : [], without, body);
 }
 
 /** Where the list belongs: every field, the area, and the field above a part. */
@@ -203,48 +258,28 @@ export function crumbHtml(state: ExploreState, fields: readonly FieldCount[]): s
   ].join('');
 }
 
-/** The filters that are on, each a link that takes it off. */
+/** The filters that are on and have no button of their own, and a link that takes all off. */
 export function chipsHtml(
   state: ExploreState,
-  fields: readonly FieldCount[],
   ring?: string,
   kind?: string,
   evidence?: string,
 ): string {
-  const chips: [string, ExploreState][] = [];
-  const field = fields.find((f) => f.id === state.field);
-  if (field) chips.push([field.name, { ...state, field: null, page: 1 }]);
-  const status =
-    STATUS_GROUPS.find((g) => g.slug === state.status) ??
-    STATUS_FAMILIES.find((f) => f.slug === state.group);
-  if (status) chips.push([status.name, { ...state, group: null, status: null, page: 1 }]);
-  for (const { slug, name } of WITH_GROUPS.filter((g) => state.with.includes(g.slug))) {
-    chips.push([name, { ...state, with: state.with.filter((s) => s !== slug), page: 1 }]);
-  }
-  if (kind) chips.push([kind, { ...state, kind: null, page: 1 }]);
-  if (evidence) chips.push([evidence, { ...state, evidence: null, page: 1 }]);
-  if (ring) chips.push([ring, { ...state, ring: null, page: 1 }]);
-  // The title already names a single one, and the filters above it can take it off.
-  if (chips.length === 1 && !state.q && !ring && !kind && !evidence) return '';
-  const html = chips.map(
-    ([name, without]) =>
-      `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`,
+  const chips: [string | undefined, ExploreState][] = [
+    [kind, { ...state, kind: null, page: 1 }],
+    [evidence, { ...state, evidence: null, page: 1 }],
+    [ring, { ...state, ring: null, page: 1 }],
+  ];
+  const named = chips.flatMap(([name, without]) =>
+    name
+      ? `<li><a class="chip" href="${escapeHtml(hrefOf(without))}"><span class="vh">Remove filter: </span>${escapeHtml(name)}<span aria-hidden="true">×</span></a></li>`
+      : [],
   );
-  if (chips.length > 1) {
-    const clear = {
-      ...state,
-      field: null,
-      group: null,
-      status: null,
-      with: [],
-      ring: null,
-      kind: null,
-      evidence: null,
-      page: 1,
-    };
-    html.push(`<li><a href="${escapeHtml(hrefOf(clear))}">Clear all</a></li>`);
-  }
-  return html.join('');
+  const on =
+    named.length + [state.field, state.group ?? state.status, state.with[0]].filter(Boolean).length;
+  const { q, sort } = state;
+  const clear = `<li><a href="${escapeHtml(hrefOf({ ...EVERYTHING, q, sort }))}">Clear</a></li>`;
+  return named.join('') + (on > 1 ? clear : '');
 }
 
 /** First, last, and the pages around this one. Null stands for a gap. */

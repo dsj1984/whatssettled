@@ -36,6 +36,8 @@ export interface ExploreResult {
   fields: FieldCount[];
   /** Statuses that would show nothing beside the other filters. */
   emptyStatuses: Set<string>;
+  /** What statuses and their families mean. */
+  notes: CatalogMeta['notes'];
   heading: { name: string; text: string };
   /** Kinds of pages folded into one line, each behind a place in `rows`. */
   folds: Folded['folds'];
@@ -351,6 +353,7 @@ export class Catalog {
       evidence: evidence?.name,
       kind: kindName && `${kindName.charAt(0).toUpperCase()}${kindName.slice(1)}`,
       fields: fields.map((f, i) => ({ ...f, count: perField[i] ?? 0 })),
+      notes: this.meta.notes,
       emptyStatuses: new Set(
         STATUS_GROUPS.filter((_, i) => ((seenStatuses[i >> 5] ?? 0) & (1 << (i & 31))) === 0).map(
           (g) => g.slug,

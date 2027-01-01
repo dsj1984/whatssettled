@@ -62,7 +62,11 @@ function point({ target, pointerType }: PointerEvent): void {
 
 function focus({ target }: Event): void {
   const reached = within(target, '.tip, a, summary');
-  const mark = reached?.matches(':focus-visible') ? reached.querySelector('.mk') : null;
+  // The menus of the filters say it in words below each name.
+  const mark =
+    reached?.matches(':focus-visible') && !reached.closest('.filter')
+      ? reached.querySelector('.mk')
+      : null;
   if (mark) show(mark);
   else hide();
 }
