@@ -661,6 +661,41 @@ test.describe('agents at work on the home page', () => {
     await expect(page.locator('.orbit').first()).toHaveCSS('animation-play-state', 'paused');
   });
 
+  test('stay inside their box with a long title that has no page', async ({ page }) => {
+    const question = 'A very long title of a roadmap that compares many technologies '.repeat(4);
+    const jobs = [{ ...AT_WORK.jobs[0], kind: 'source', problem: null, question }];
+    await page.route(NOW_JSON, (route) =>
+      route.fulfill({
+        json: { ...AT_WORK, jobs },
+        headers: { 'Access-Control-Allow-Origin': '*' },
+      }),
+    );
+    await page.goto('/');
+    for (const size of ['100%', '200%']) {
+      await page.evaluate((value) => {
+        document.documentElement.style.fontSize = value;
+      }, size);
+      const text = page.locator('#at-work .doing');
+      await expect(text).toContainText('Looking for a list of questions:');
+      const spills = await text.evaluate((p) => {
+        const box = p.closest('.at-work');
+        const pause = box?.querySelector('button')?.getBoundingClientRect();
+        const count = box?.querySelector('.agents a')?.getBoundingClientRect();
+        const title = p.querySelector('.job-title')?.getBoundingClientRect();
+        const edge = box?.getBoundingClientRect();
+        if (!edge || !title || !count || !pause) return true;
+        const line = Number.parseFloat(getComputedStyle(p).lineHeight);
+        return (
+          title.bottom > edge.bottom ||
+          title.right > edge.right ||
+          count.right > pause.left ||
+          p.getBoundingClientRect().height > line * 1.5
+        );
+      });
+      expect(spills, size).toBe(false);
+    }
+  });
+
   test('stand still for readers who asked for less motion', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
