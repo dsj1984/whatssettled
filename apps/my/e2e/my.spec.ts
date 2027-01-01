@@ -82,6 +82,11 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await expect(
     page.getByRole('radio', { name: 'In parallel' }).filter({ visible: true }),
   ).toHaveCount(0);
+  await page.getByRole('radio', { name: 'Grok' }).check();
+  await expect(start).toHaveValue(/^Keep doing jobs/);
+  await expect(
+    page.getByRole('link', { name: 'Connectors' }).filter({ visible: true }),
+  ).toHaveAttribute('href', 'https://grok.com/connectors');
   await page.getByRole('radio', { name: 'Another' }).check();
   await expect(start).toHaveValue(/^Keep doing jobs/);
   await sound(page);
