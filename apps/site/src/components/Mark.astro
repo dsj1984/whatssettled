@@ -1,11 +1,21 @@
 ---
 import { type Glyph, markSvg } from '../brand/status-icons.ts';
+import { MARK_MEANINGS } from '../lib/status.ts';
 import type { StatusMark } from '../lib/status-kinds.ts';
 
 interface Props {
   mark: StatusMark;
   /** What the mark is about. Without it, a check or nothing. */
   icon?: Glyph;
+  /** What it means here. Null where the words beside it are the meaning. */
+  tip?: string | null;
 }
+const { mark, icon, tip = MARK_MEANINGS.find((m) => m.mark === mark)?.text } = Astro.props;
 ---
-<Fragment set:html={markSvg(Astro.props.mark, Astro.props.icon)} />
+{
+  tip ? (
+    <button type="button" class="tip" aria-label="What this means" data-tip={tip} set:html={markSvg(mark, icon)} />
+  ) : (
+    <Fragment set:html={markSvg(mark, icon)} />
+  )
+}

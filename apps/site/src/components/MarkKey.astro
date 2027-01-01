@@ -3,5 +3,5 @@ import { MARK_MEANINGS } from '../lib/status.ts';
 import Mark from './Mark.astro';
 ---
 <ul class="key" aria-label="What the marks mean">
-  {MARK_MEANINGS.map(({ mark, text }) => <li><Mark mark={mark} />{text}</li>)}
+  {MARK_MEANINGS.map(({ mark, text }) => <li><Mark mark={mark} tip={null} />{text}</li>)}
 </ul>

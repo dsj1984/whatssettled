@@ -22,8 +22,8 @@ import {
 } from './files.ts';
 import type { Folded, Ranked } from './searching.ts';
 import { SERIES } from './series.ts';
-import { type ExploreState, hrefOf, PAGE_SIZE } from './state.ts';
-import { type FieldCount, type Row, resultsFor } from './view.ts';
+import { type ExploreState, hrefOf, PAGE_SIZE, resultsFor } from './state.ts';
+import type { FieldCount, Row } from './view.ts';
 
 export interface ExploreResult {
   total: number;

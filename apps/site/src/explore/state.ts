@@ -5,6 +5,9 @@ import {
   type WithSlug,
 } from '../lib/status-groups.ts';
 
+/** Here and not in `view.ts`, which a page then loads only to draw another list. */
+export const resultsFor = (q: string) => `Results for “${q}”`;
+
 /** Problems on one page of a list. */
 export const PAGE_SIZE = 50;
 /**
