@@ -131,6 +131,34 @@ describe('an explanation', () => {
     expect(take(checker, 'openai')).toMatchObject([{ asks: 'check' }]);
   });
 
+  it('goes to Muse for short questions first, and never for a named theorem', () => {
+    const from = (name: string, url: string) => ({
+      ...EXPLAIN_JOB,
+      id: `explain-P${name}-00000000`,
+      source: { name, url },
+    });
+    const folder =
+      'https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures';
+    const theorem = from('1', 'https://1000-plus.github.io/all#Q1');
+    const older = from('2', `${folder}/OEIS/1.lean`);
+    const short = from('3', `${folder}/Mathoverflow/1.lean`);
+    desk = memoryDesk({ vouched: EVERYBODY });
+    desk.sync([theorem, older, short], NOW);
+    const first = (company: Company) =>
+      desk.take({
+        user: person(),
+        company,
+        kinds: ['explain'],
+        count: 1,
+        agent: null,
+        now: NOW,
+      });
+    expect(first('meta')).toMatchObject({ tasks: [{ job: { id: short.id } }] });
+    expect(first('meta')).toMatchObject({ tasks: [{ job: { id: older.id } }] });
+    expect(first('meta')).toMatchObject({ tasks: [] });
+    expect(first('openai')).toMatchObject({ tasks: [{ job: { id: theorem.id } }] });
+  });
+
   it.each([
     [[yes], 'open'],
     [[no], 'open'],
