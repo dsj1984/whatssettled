@@ -1,5 +1,4 @@
 ---
-import ContactEmail from '../components/ContactEmail.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
 import { DONATE_URL } from '../lib/links.ts';
@@ -7,30 +6,33 @@ import { DONATE_URL } from '../lib/links.ts';
 <Page section="donate" title="Donate | What’s Settled" description="How to support What’s Settled, and what donations pay for.">
   <div class="band">
     <h1>Donate</h1>
-    <p class="ask">What’s Settled is free to read and reuse.</p>
+    <p class="ask">Our goal is to keep What’s Settled free for everyone.</p>
     <p class="give">
       <a class="btn main" href={DONATE_URL} target="_blank" rel="noopener" aria-describedby="terms">Donate with Stripe</a>
     </p>
     <p class="fine dim" id="terms">
-      Opens in a new page, where you choose the amount. Donations are non-refundable.
+      Opens in a new page, where you choose the amount. Donations are non-refundable and not
+      tax-deductible.
     </p>
   </div>
   <Section title="What it pays for" prose>
     <ul>
-      <li>Writing plain-language explanations, which costs about $0.15 each in AI use</li>
-      <li>Hosting, which costs more as problems and readers are added</li>
+      <li><b>The records:</b> a page for every problem, with its claims, its checks and its sources</li>
+      <li><b>Daily updates:</b> programs that read our sources again and recount what is settled</li>
+      <li><b>New results:</b> a search through new papers and posts for news on listed problems</li>
+      <li><b>New sources and fields:</b> finding them, checking them and adding them</li>
+      <li><b>Plain-language writing:</b> AI that writes and checks the questions and explanations</li>
+      <li><b>Search and charts:</b> finding any problem, and showing how much of each field is settled</li>
+      <li><b>Free data:</b> an API and downloads that anyone can use</li>
+      <li><b>My Portal:</b> where volunteers’ AI agents help with the research</li>
+      <li><b>Corrections:</b> looking into errors that readers report, and fixing them</li>
+      <li><b>Hosting and upkeep:</b> servers, web addresses, security, backups and monitoring</li>
     </ul>
   </Section>
   <Section title="What it does not change" prose>
     <p>
       What a page says, which problems are listed and how a claim is described. Those follow the
       <a href="/about#headlines">same rules</a> for everyone.
-    </p>
-  </Section>
-  <Section title="Who receives it" prose>
-    <p>
-      The business behind this site, not a charity, so donations are not tax-deductible. Questions:
-      <ContactEmail />
     </p>
   </Section>
 </Page>
