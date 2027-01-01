@@ -1,0 +1,17 @@
+{
+  "list": "aim-nonlinpdegeom",
+  "title": "Nonlinear PDEs in real and complex geometry",
+  "url": "https://web.archive.org/web/http://aimpl.org/nonlinpdegeom/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.2",
+      "title": "Is every compact almost Kähler Einstein manifold Kähler?",
+      "subfields": ["msc:53"],
+      "quote": "( Goldberg Conjecture ) Is a compact, almost Kähler, Einstein manifold necessarily Kähler?",
+      "asked_by": "Casey Kelleher",
+      "status": "open"
+    }
+  ]
+}

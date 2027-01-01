@@ -1,0 +1,29 @@
+{
+  "list": "aim-shapesurface",
+  "title": "Shape optimization with surface interactions",
+  "url": "https://web.archive.org/web/http://aimpl.org/shapesurface/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.3",
+      "title": "Does the regular polygon have the lowest first Dirichlet eigenvalue among polygons with N sides?",
+      "subfields": ["msc:49"],
+      "quote": "Among all polygons of a given area and having not more than $N$ edges the lowest Dirichlet eigenvalue $\\lambda_1(\\Omega)$ is minimized by the regular $N$-gon.",
+      "asked_by": "D. Bucur",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Hedong Wang",
+          "on": "2026-11-17",
+          "url": "https://arxiv.org/abs/2611.22305",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "The Pólya-Szegő inequalities for polygons"
+      }
+    }
+  ]
+}

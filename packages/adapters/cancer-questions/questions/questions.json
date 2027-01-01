@@ -1,0 +1,172 @@
+[
+  {
+    "place": "2012-A2",
+    "subfield": "1306",
+    "question": "How does obesity contribute to cancer risk?"
+  },
+  {
+    "place": "2011-2",
+    "subfield": "1306",
+    "question": "What environmental factors change the risk of various cancers when people move from one geographic region to another?"
+  },
+  {
+    "place": "2012-A1",
+    "subfield": "1306",
+    "question": "What is the molecular mechanism by which a drug (such as aspirin or metformin) that is chronically used for other indications protects against cancer incidence and mortality?"
+  },
+  {
+    "place": "2012-B4",
+    "subfield": "1306",
+    "question": "What mechanisms of aging, beyond the accumulation of mutations, promote or protect against cancer development?"
+  },
+  {
+    "place": "2011-8",
+    "subfield": "1306",
+    "question": "Why do certain mutational events promote cancer phenotypes in some tissues and not in others?"
+  },
+  {
+    "place": "2011-11",
+    "subfield": "1306",
+    "question": "How do changes in RNA processing contribute to tumor development?"
+  },
+  {
+    "place": "2013-C1",
+    "subfield": "1306",
+    "question": "What properties of pre-cancerous lesions or their microenvironment predict the likelihood of progression to malignant disease?"
+  },
+  {
+    "place": "2013-B1",
+    "subfield": "2730",
+    "question": "Why do second, independent cancers occur at higher rates in patients who have survived a primary cancer than in a cancer-naïve population?"
+  },
+  {
+    "place": "2013-D1",
+    "subfield": "2730",
+    "question": "What molecular properties make some cancers curable with conventional chemotherapy?"
+  },
+  {
+    "place": "2011-22",
+    "subfield": "1306",
+    "question": "Why do many cancer cells die when suddenly deprived of a protein encoded by an oncogene?"
+  },
+  {
+    "place": "2012-C1",
+    "subfield": "1306",
+    "question": "Can we determine why some tumors evolve to aggressive malignancy after years of indolence?"
+  },
+  {
+    "place": "2013-A2",
+    "subfield": "2730",
+    "question": "How does the level, type, or duration of physical activity influence cancer risk and prognosis?"
+  },
+  {
+    "place": "2013-A3",
+    "subfield": "1306",
+    "question": "What biological mechanisms influence susceptibility to cancer risk factors at various stages of life?"
+  },
+  {
+    "place": "2013-B2",
+    "subfield": "1306",
+    "question": "What molecular and cellular events in the tumor microenvironment (for example, the local immune response) determine if a tumor at the earliest stages of malignant transformation is eliminated, stimulated for further development, or made indolent?"
+  },
+  {
+    "place": "2012-B5",
+    "subfield": "1306",
+    "question": "How does the order in which mutations or epigenetic changes occur alter cancer phenotypes or affect the efficacy of targeted therapies?"
+  },
+  {
+    "place": "2013-C2",
+    "subfield": "1306",
+    "question": "What molecular or cellular events establish tumor dormancy after treatment and what leads to recurrence?"
+  },
+  {
+    "place": "2012-D3",
+    "subfield": "2730",
+    "question": "What underlying causal events—e.g., genetic, epigenetic, biologic, behavioral, or environmental—allow certain individuals to survive beyond the expected limits of otherwise highly lethal cancers?"
+  },
+  {
+    "place": "2013-B3",
+    "subfield": "2730",
+    "question": "What mechanisms initiate or sustain cancer cachexia, and can we target them to extend lifespan and quality of life for cancer patients?"
+  },
+  {
+    "place": "2015-3",
+    "subfield": "1306",
+    "question": "How do variations in tumor-associated immune responses contribute to differences in cancer risk, incidence, or progression?"
+  },
+  {
+    "place": "2015-11",
+    "subfield": "2730",
+    "question": "What mechanisms of action of standard-of-care cytotoxic, radiologic, or targeted therapies affect the efficacy of immunotherapy?"
+  },
+  {
+    "place": "2013-D3",
+    "subfield": "1306",
+    "question": "Do tumors evolve common features that could act as new therapeutic targets when they metastasize to the same secondary site?"
+  },
+  {
+    "place": "2013-D4",
+    "subfield": "2730",
+    "question": "What are the mechanistic bases for differences in cancer drug metabolism and toxicity at various stages of life?"
+  },
+  {
+    "place": "2017-1",
+    "subfield": "1306",
+    "question": "What molecular mechanisms influence disease penetrance in individuals who inherit a cancer susceptibility gene?"
+  },
+  {
+    "place": "2015-4",
+    "subfield": "1306",
+    "question": "Why do some closely related tissues exhibit dramatically different cancer incidence?"
+  },
+  {
+    "place": "2017-5",
+    "subfield": "1306",
+    "question": "How does mitochondrial heterogeneity influence tumorigenesis or progression?"
+  },
+  {
+    "place": "2015-6",
+    "subfield": "1306",
+    "question": "What are the underlying molecular mechanisms that are responsible for the functional differences between benign proliferative diseases and premalignant states?"
+  },
+  {
+    "place": "2017-12",
+    "subfield": "2730",
+    "question": "What are the molecular and/or cellular mechanisms that underlie the development of cancer therapy-induced severe adverse sequelae?"
+  },
+  {
+    "place": "2017-10",
+    "subfield": "2730",
+    "question": "How do microbiota affect the response to cancer therapies?"
+  },
+  {
+    "place": "2017-2",
+    "subfield": "2730",
+    "question": "How do variations in immune function caused by comorbidities or observed among different populations affect response to cancer therapy?"
+  },
+  {
+    "place": "2017-3",
+    "subfield": "1306",
+    "question": "Do genetic interactions between germline variations and somatic mutations contribute to differences in tumor evolution or response to therapy?"
+  },
+  {
+    "place": "2017-6",
+    "subfield": "1306",
+    "question": "How do circadian processes affect tumor development, progression, and response to therapy?"
+  },
+  {
+    "place": "2017-7",
+    "subfield": "1306",
+    "question": "How do cancer-specific subcellular pathognomonic structures develop, what is their function, and can they be a source of novel therapeutic targets?"
+  },
+  {
+    "place": "2017-8",
+    "subfield": "2730",
+    "question": "What are the predictive biomarkers for the onset of immune-related adverse events associated with checkpoint inhibition, and are they related to markers for efficacy?"
+  },
+  {
+    "place": "2017-11",
+    "subfield": "2730",
+    "question": "Through what mechanisms do diet and nutritional interventions affect the response to cancer treatment?"
+  }
+]

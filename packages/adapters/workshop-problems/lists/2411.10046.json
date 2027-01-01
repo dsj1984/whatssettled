@@ -1,0 +1,58 @@
+{
+  "list": "2411.10046",
+  "title": "Open problems of the 32nd Workshop on Cycles and Colourings",
+  "url": "https://arxiv.org/abs/2411.10046",
+  "by": "János Barát, Stijn Cambie, Geňa Hahn, Davide Mattiolo, Alfréd Onderko, Ingo Schiermeyer and Źsolt Tuza",
+  "on": "2024-11-15",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Can the list packing number of a graph exceed its list chromatic number by more than one?",
+      "subfields": ["msc:05"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Linh V. H. Le",
+          "on": "2026-12-07",
+          "url": "https://doi.org/10.5281/zenodo.24918303",
+          "says": "Says that the gap has no bound"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Linear Separation Between the List Packing Number and the List Chromatic Number"
+      }
+    },
+    {
+      "place": "2.5",
+      "title": "Is the list packing number of a graph at most its maximum degree plus one?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "3.1",
+      "title": "Is the Petersen graph the only extended Petersen graph whose edges need an extra color?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "4.1",
+      "title": "Do graphs with minimum degree about n/2 have rainbow connection number two?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "5.1",
+      "title": "Is there a 5-edge-connected 5-regular graph whose edges need six colors?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "5.2",
+      "title": "Is there a poorly matchable 5-edge-connected 5-graph?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    }
+  ]
+}

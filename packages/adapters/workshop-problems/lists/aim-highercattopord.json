@@ -1,0 +1,29 @@
+{
+  "list": "aim-highercattopord",
+  "title": "Higher categories and topological order",
+  "url": "https://web.archive.org/web/http://aimpl.org/highercattopord/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.2",
+      "title": "Does every fusion category have a Hermitian structure?",
+      "subfields": ["msc:18"],
+      "quote": "Do all fusion categories admit a Hermitian structure (a $\\dagger$-structure which is positive) ?",
+      "asked_by": "David Reutter",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Hanshi Yang",
+          "on": "2026-11-30",
+          "url": "https://arxiv.org/abs/2611.40415",
+          "says": "Says that one has none"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "A Fusion Category Admitting No Hermitian Structure"
+      }
+    }
+  ]
+}

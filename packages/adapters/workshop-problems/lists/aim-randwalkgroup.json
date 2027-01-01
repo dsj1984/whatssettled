@@ -1,0 +1,53 @@
+{
+  "list": "aim-randwalkgroup",
+  "title": "Random walks beyond hyperbolic groups",
+  "url": "https://web.archive.org/web/http://aimpl.org/randwalkgroup/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Does the Liouville property of a group depend on the choice of a symmetric finitely supported random walk?",
+      "subfields": ["msc:60"],
+      "quote": "For any group $G$ and two measures $\\mu_1$, $\\mu_2$ which are symmetric and finitely supported, the Poisson boundary for $(G, \\mu_1)$ is trivial if and only if the Poisson boundary for $(G, \\mu_2)$ is trivial.",
+      "asked_by": "Vadim Kaimanovich",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Ian D'Ambrosio",
+          "on": "2026-12-26",
+          "url": "https://doi.org/10.5281/zenodo.25663615",
+          "says": "Says that it does"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "The Liouville property of Cayley graphs is not stable under a change of generators"
+      }
+    },
+    {
+      "place": "2.1",
+      "title": "Is the harmonic measure of a finitely supported random walk on a Fuchsian group always singular?",
+      "subfields": ["msc:60"],
+      "quote": "Let $\\Gamma$ be a Fuchsian group, and let $\\mu$ be a finitely supported measure on $\\Gamma$. Is the harmonic measure singular with respect to the Lebesgue measure on the circle?",
+      "asked_by": "Vadim Kaimanovich",
+      "status": "open",
+      "papers": [
+        {
+          "by": "Petr Kosenko and Giulio Tiozzo",
+          "on": "2026-09-16",
+          "url": "https://arxiv.org/abs/2609.19115",
+          "says": "Says so for the groups with a compact quotient"
+        }
+      ]
+    },
+    {
+      "place": "3.1",
+      "title": "Are pseudo-Anosov elements exponentially generic in the word metric of the mapping class group?",
+      "subfields": ["msc:20"],
+      "quote": "Let $S$ be a generating set for the mapping class group. Does the number of non-pseudo-Anosov elements in the R-ball with respect to S converge exponentially to 0 as $R$ goes to infinity?",
+      "asked_by": "Inhyeok Choi",
+      "status": "open"
+    }
+  ]
+}

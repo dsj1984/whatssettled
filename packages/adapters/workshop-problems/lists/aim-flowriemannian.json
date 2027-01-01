@@ -1,0 +1,25 @@
+{
+  "list": "aim-flowriemannian",
+  "title": "Geometric flows and Riemannian geometry",
+  "url": "https://web.archive.org/web/http://aimpl.org/flowriemannian/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "6.1",
+      "title": "Do four-dimensional shrinking Ricci solitons have bounded scalar curvature?",
+      "subfields": ["msc:53"],
+      "quote": "Do $4$-dimension shrinkers have bounded scalar curvature?",
+      "asked_by": "O. Munteanu",
+      "status": "open"
+    },
+    {
+      "place": "6.6",
+      "title": "Is every compact shrinking Ricci soliton with positive sectional curvature Einstein?",
+      "subfields": ["msc:53"],
+      "quote": "Are compact shrinkers with positive sectional curvature Einstein?",
+      "asked_by": "O. Munteanu",
+      "status": "open"
+    }
+  ]
+}

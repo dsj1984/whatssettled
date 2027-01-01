@@ -1,0 +1,17 @@
+{
+  "list": "aim-highdimdiscrete",
+  "title": "High-dimensional phenomena in discrete analysis",
+  "url": "https://web.archive.org/web/http://aimpl.org/highdimdiscrete/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "4.3",
+      "title": "Can points in space always be split evenly, up to a constant, by a plane through two of them?",
+      "subfields": ["msc:52"],
+      "quote": "Given $n$ points in $\\mathbb{R}^3$, is there always a plane through at least two points, such that the number of points on each side differ by $O(1)$?",
+      "asked_by": "Jeck Lim",
+      "status": "open"
+    }
+  ]
+}

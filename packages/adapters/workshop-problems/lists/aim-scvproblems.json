@@ -1,0 +1,42 @@
+{
+  "list": "aim-scvproblems",
+  "title": "Problems on holomorphic function spaces and complex dynamics",
+  "url": "https://web.archive.org/web/http://aimpl.org/scvproblems/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.05",
+      "title": "Can a pseudoconvex domain have a Bergman space of finite but non-zero dimension?",
+      "subfields": ["msc:32"],
+      "quote": "Is there a pseudoconvex domain $\\Omega \\subset \\mathbb{C}^n$ with $0 < {\\rm dim} \\, A^2(\\Omega) < \\infty$?",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Yuan Yuan",
+          "on": "2026-10-15",
+          "url": "https://arxiv.org/abs/2610.21749",
+          "says": "Says that there is one"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Pseudoconvex domains in complex Euclidean space with finite-dimensional Bergman spaces"
+      }
+    },
+    {
+      "place": "1.55",
+      "title": "Is there a Fatou–Bieberbach domain with real analytic boundary?",
+      "subfields": ["msc:32"],
+      "quote": "Is there a Fatou–Bieberbach domain with real analytic boundary?",
+      "status": "open"
+    },
+    {
+      "place": "1.65",
+      "title": "Is there a Fatou–Bieberbach domain that avoids both coordinate axes?",
+      "subfields": ["msc:32"],
+      "quote": "Is there a Fatou–Bieberbach domain contained in $\\mathbb{C}^* \\times \\mathbb{C}^*$?",
+      "status": "open"
+    }
+  ]
+}

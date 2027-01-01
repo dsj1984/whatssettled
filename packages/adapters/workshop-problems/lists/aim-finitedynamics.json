@@ -1,0 +1,16 @@
+{
+  "list": "aim-finitedynamics",
+  "title": "Postcritically finite maps in complex and arithmetic dynamics",
+  "url": "https://web.archive.org/web/http://aimpl.org/finitedynamics/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "3.1",
+      "title": "Are the Gleason polynomials irreducible?",
+      "subfields": ["msc:37"],
+      "quote": "Define the Gleason polynomials as the polynomials in $c$ such that $f_c(x) = x^2+c$ is post-critically finite. Are the Gleason polynomials irreducible?",
+      "status": "open"
+    }
+  ]
+}

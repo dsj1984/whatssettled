@@ -1,0 +1,70 @@
+{
+  "list": "2503.18274",
+  "title": "Problem list on Foliations and Diffeomorphism groups",
+  "url": "https://arxiv.org/abs/2503.18274",
+  "by": "Sam Nariman and Mehdi Yazdi",
+  "on": "2025-03-24",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Is every even class of dual Thurston norm one the Euler class of a taut foliation in a finite cover?",
+      "subfields": ["msc:57"],
+      "status": "open"
+    },
+    {
+      "place": "2.11",
+      "title": "Is every even class of dual Thurston norm one the Euler class of a tight contact structure?",
+      "subfields": ["msc:57"],
+      "status": "open"
+    },
+    {
+      "place": "2.16",
+      "title": "Can a foliation of a 4-manifold by surfaces be perturbed to an Engel structure?",
+      "subfields": ["msc:53"],
+      "status": "open"
+    },
+    {
+      "place": "3.2",
+      "title": "Is there only one homogeneous quasimorphism on diffeomorphisms of the disk that fix a point?",
+      "subfields": ["msc:57"],
+      "status": "open"
+    },
+    {
+      "place": "3.4",
+      "title": "Is there a simple orderable group of each finiteness type?",
+      "subfields": ["msc:20"],
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Martino Lupini",
+          "on": "2026-10-21",
+          "url": "https://doi.org/10.5281/zenodo.23523090",
+          "says": "Says that the answer is yes"
+        }
+      ],
+      "claim": {
+        "effect": "proves",
+        "title": "Simple left-orderable groups with prescribed finiteness length"
+      }
+    },
+    {
+      "place": "3.6",
+      "title": "Are the simple groups of Burger and Mozes orderable?",
+      "subfields": ["msc:20"],
+      "status": "open"
+    },
+    {
+      "place": "3.14",
+      "title": "Is every class of dual Thurston norm one the Euler class of a circle action of the 3-manifold group?",
+      "subfields": ["msc:57"],
+      "status": "open"
+    },
+    {
+      "place": "3.17",
+      "title": "Do analytic actions of surface groups on the plane satisfy the Milnor–Wood inequality?",
+      "subfields": ["msc:57"],
+      "status": "open"
+    }
+  ]
+}

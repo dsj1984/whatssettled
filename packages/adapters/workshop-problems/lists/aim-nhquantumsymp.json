@@ -1,0 +1,17 @@
+{
+  "list": "aim-nhquantumsymp",
+  "title": "Non-Hermitian quantum mechanics and symplectic geometry",
+  "url": "https://web.archive.org/web/http://aimpl.org/nhquantumsymp/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Must the cotangent bundle of a Kähler manifold be hyper-Kähler?",
+      "subfields": ["msc:53"],
+      "quote": "Let $M$ be a Kähler manifold. Must $T^*M$ admit a hyper-Kähler structure?",
+      "status": "disproved",
+      "note": "Counterexamples have been found"
+    }
+  ]
+}

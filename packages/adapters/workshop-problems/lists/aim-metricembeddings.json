@@ -1,0 +1,57 @@
+{
+  "list": "aim-metricembeddings",
+  "title": "Metric embeddings",
+  "url": "https://web.archive.org/web/http://aimpl.org/metricembeddings/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.7",
+      "title": "Does the unit ball of every superreflexive Banach space uniformly embed into a Hilbert space?",
+      "subfields": ["msc:46"],
+      "quote": "Does the unit ball of every superreflexive Banach space uniformly embed into some Hilbert space?",
+      "asked_by": "Florent Baudier",
+      "status": "open"
+    },
+    {
+      "place": "3.2",
+      "title": "Is Markov type 2 the same as maximal Markov type 2 for metric spaces?",
+      "subfields": ["msc:46"],
+      "quote": "Is Markov type 2 equivalent to maximal Markov type 2 for general metrics spaces?",
+      "asked_by": "Tom Hutchcroft",
+      "status": "open"
+    },
+    {
+      "place": "4.2",
+      "title": "Can the balls of an infinite transitive graph be expanders?",
+      "subfields": ["msc:05"],
+      "quote": "Does there exist a locally finite transitive graph whose balls (or some subsequence of balls) are expanders?",
+      "asked_by": "Tom Hutchcroft",
+      "status": "open"
+    },
+    {
+      "place": "7.2",
+      "title": "Does SL₃(ℤ) embed into L₁ with bounded distortion?",
+      "subfields": ["msc:20"],
+      "quote": "Does $\\mathrm{SL}_3(\\mathbb{Z})$ biLipschitzly embed into $L_1$?",
+      "asked_by": "Chris Gartland",
+      "status": "open"
+    },
+    {
+      "place": "8.1",
+      "title": "Do mapping class groups act properly by isometries on an L^p space?",
+      "subfields": ["msc:20"],
+      "quote": "Does the mapping class group over any closed surface act properly and isometrically on some $L_p$-space for $p < \\infty$?",
+      "asked_by": "Piotr Nowak",
+      "status": "open"
+    },
+    {
+      "place": "1.1",
+      "title": "Does a union of two sets that embed into L₁ also embed into L₁?",
+      "subfields": ["msc:46"],
+      "quote": "Suppose $A$ and $B$ are subsets of some metric space such that both $A$ and $B$ biLipschitzly embed into $L_1$. Does $A \\cup B$ biLipschitzly embed into $L_1$?",
+      "asked_by": "Bill Johnson",
+      "status": "open"
+    }
+  ]
+}

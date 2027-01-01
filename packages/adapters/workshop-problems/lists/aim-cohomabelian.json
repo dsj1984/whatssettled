@@ -1,0 +1,25 @@
+{
+  "list": "aim-cohomabelian",
+  "title": "Cohomological methods in abelian varieties",
+  "url": "https://web.archive.org/web/http://aimpl.org/cohomabelian/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.1",
+      "title": "Does every abelian variety over a number field have ordinary reduction at almost all primes after an extension?",
+      "subfields": ["msc:11"],
+      "quote": "Let $A$ be an abelian variety over a number field $K$. Does there exist a finite extension $K'/K$ such that for a set of primes $v$ of $K'$ of density $1$, $A/\\mathbb{F}_v$ is ordinary?",
+      "asked_by": "Y. Zahrin",
+      "status": "open"
+    },
+    {
+      "place": "1.6",
+      "title": "Is every abelian variety a quotient of the Jacobian of a smooth plane curve?",
+      "subfields": ["msc:14"],
+      "quote": "Is every abelian variety the quotient of $\\textrm{Jac}(C)$, where $C$ is a smooth plane curve?",
+      "asked_by": "C. Voisin",
+      "status": "open"
+    }
+  ]
+}

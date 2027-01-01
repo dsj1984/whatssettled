@@ -1,0 +1,16 @@
+{
+  "list": "aim-geompolysampling",
+  "title": "The geometry of polynomials in combinatorics and sampling",
+  "url": "https://web.archive.org/web/http://aimpl.org/geompolysampling/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Does every highly connected graph have a thin spanning tree?",
+      "subfields": ["msc:05"],
+      "quote": "There is a $k_0$ (independent of $|V|$) so that every $k_0$-edge connected graph has a $\\frac{1}{2}$-thin spanning tree.",
+      "status": "open"
+    }
+  ]
+}

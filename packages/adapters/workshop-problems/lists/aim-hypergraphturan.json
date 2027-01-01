@@ -1,0 +1,24 @@
+{
+  "list": "aim-hypergraphturan",
+  "title": "Hypergraph Turán problem",
+  "url": "https://web.archive.org/web/http://aimpl.org/hypergraphturan/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.3",
+      "title": "Does the gap below full Turán density shrink more slowly than 1/k?",
+      "subfields": ["msc:05"],
+      "quote": "Does $k(1-\\pi(K_{k+1}^k))$ tend to $\\infty$ as $k\\to\\infty$?",
+      "status": "disproved",
+      "papers": [
+        {
+          "by": "Oleg Pikhurko",
+          "on": "2025-02-12",
+          "url": "https://doi.org/10.1016/j.aim.2025.110148",
+          "says": "Shows that the gap can shrink as fast as 1/k²"
+        }
+      ]
+    }
+  ]
+}

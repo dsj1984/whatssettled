@@ -1,0 +1,17 @@
+{
+  "list": "aim-discreteaf",
+  "title": "Discrete geometry and automorphic forms",
+  "url": "https://web.archive.org/web/http://aimpl.org/discreteaf/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.08",
+      "title": "Do the best sphere packings in dimensions 8 and 24 have the smallest possible Voronoi cells?",
+      "subfields": ["msc:52"],
+      "quote": "Are the Voronoi cells of the optimal $8$ or $24$ dimensional sphere packings as small as possible by volume?",
+      "asked_by": "Musin",
+      "status": "open"
+    }
+  ]
+}

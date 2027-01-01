@@ -1,0 +1,22 @@
+{
+  "list": "2511.02892",
+  "title": "Open problems of the 33rd Workshop on Cycles and Colourings",
+  "url": "https://arxiv.org/abs/2511.02892",
+  "by": "János Barát, Zdeněk Dvořák, Penny E. Haxell, František Kardoš, Borut Lužar, Alfréd Onderko, Jozef Rajník, Roman Soták and Nikolay Ulyanov",
+  "on": "2025-11-04",
+  "license": "CC-BY-4.0",
+  "questions": [
+    {
+      "place": "3.1",
+      "title": "Is a union of disjoint cycles and disjoint copies of K₄ always 4-colorable?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    },
+    {
+      "place": "6.1",
+      "title": "Does every bridgeless graph have a 2-flow and a 4-flow that are never both small?",
+      "subfields": ["msc:05"],
+      "status": "open"
+    }
+  ]
+}

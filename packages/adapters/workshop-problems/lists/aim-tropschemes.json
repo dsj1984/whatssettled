@@ -1,0 +1,16 @@
+{
+  "list": "aim-tropschemes",
+  "title": "Foundations of tropical schemes",
+  "url": "https://web.archive.org/web/http://aimpl.org/tropschemes/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.15",
+      "title": "Does every rank 2 vector bundle on a large projective space split?",
+      "subfields": ["msc:14"],
+      "quote": "Every rank $2$ vector bundle on $\\mathbb{P}^n$, $n \\geq 7$, splits as a sum of line bundles.",
+      "status": "open"
+    }
+  ]
+}

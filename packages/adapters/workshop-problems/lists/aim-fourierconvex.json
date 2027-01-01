@@ -1,0 +1,29 @@
+{
+  "list": "aim-fourierconvex",
+  "title": "Fourier analytic methods in convex geometry",
+  "url": "https://web.archive.org/web/http://aimpl.org/fourierconvex/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.02",
+      "title": "Do zonoids whose polar bodies are also zonoids approach balls in high dimension?",
+      "subfields": ["msc:52"],
+      "quote": "Let $Z_n \\subset \\mathbb{R}^n$ be a zonoid whose polar $Z_n^o$ is also a zonoid. Let $d$ denote the Banach-Mazur distance. Does $d(Z_n,B^n_2)$ converge to 1 as the dimension $n$ tends to infinity?",
+      "asked_by": "R. Schneider",
+      "status": "claimed",
+      "papers": [
+        {
+          "by": "Dmitry Ryabogin and Artem Zvavitch",
+          "on": "2026-09-09",
+          "url": "https://arxiv.org/abs/2609.10852",
+          "says": "Says that the answer is no"
+        }
+      ],
+      "claim": {
+        "effect": "disproves",
+        "title": "Zonoids whose polars are zonoids: the Banach--Mazur distance need not tend to one"
+      }
+    }
+  ]
+}

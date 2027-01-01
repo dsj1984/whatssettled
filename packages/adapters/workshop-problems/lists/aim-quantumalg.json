@@ -1,0 +1,17 @@
+{
+  "list": "aim-quantumalg",
+  "title": "Quantum algorithms for analysis of public-key crypto",
+  "url": "https://web.archive.org/web/http://aimpl.org/quantumalg/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "4.3",
+      "title": "Is there a fast quantum algorithm for the hidden shift problem in Heisenberg groups?",
+      "subfields": ["msc:81"],
+      "quote": "Is there a fast hidden shift algorithm for Heisenberg group over $\\mathbb F_p$?",
+      "asked_by": "Greg Kuperberg",
+      "status": "open"
+    }
+  ]
+}

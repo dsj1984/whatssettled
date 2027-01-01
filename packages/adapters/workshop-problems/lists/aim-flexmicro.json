@@ -1,0 +1,41 @@
+{
+  "list": "aim-flexmicro",
+  "title": "Rigidity and flexibility of microstructures",
+  "url": "https://web.archive.org/web/http://aimpl.org/flexmicro/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.3",
+      "title": "Is every flexible packing of small enough discs on the sphere unjammed?",
+      "subfields": ["msc:52"],
+      "quote": "Given a packing of disks on the unit sphere, each with radius $\\leq \\epsilon$, such that the packing has a nontrivial infinitesimal flex, is the packing unjammed for some $\\epsilon$?",
+      "asked_by": "Robert Connelly",
+      "status": "open"
+    },
+    {
+      "place": "1.2",
+      "title": "Is every planar Laman graph the contact graph of a disk packing with generic radii?",
+      "subfields": ["msc:52"],
+      "quote": "Let $G$ be a planar Laman graph. Does there exist a packing of disks with contact graph $G$ that has generic radii?",
+      "asked_by": "Louis Theran",
+      "status": "open"
+    },
+    {
+      "place": "3.2",
+      "title": "Are 4-connected triangulations of closed surfaces other than the sphere globally rigid in space?",
+      "subfields": ["msc:52"],
+      "quote": "If $G$ is a 4-connected triangulation of a non-spherical closed 2-surface then is $G$ generically globally rigid in dimension 3?",
+      "asked_by": "Shin-ichi Tanigawa",
+      "status": "proved",
+      "papers": [
+        {
+          "by": "James G. Cruickshank, Bill Jackson and Shin‐ichi Tanigawa",
+          "on": "2024-09-24",
+          "url": "https://doi.org/10.1016/j.aim.2024.109953",
+          "says": "Proves it"
+        }
+      ]
+    }
+  ]
+}

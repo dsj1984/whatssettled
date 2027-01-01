@@ -1,0 +1,23 @@
+{
+  "list": "aim-fusioncat",
+  "title": "Classifying fusion categories",
+  "url": "https://web.archive.org/web/http://aimpl.org/fusioncat/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.2",
+      "title": "Is every integral fusion category weakly group-theoretical?",
+      "subfields": ["msc:18"],
+      "quote": "Is every integral fusion category weakly group theoretical?",
+      "status": "open"
+    },
+    {
+      "place": "1.1",
+      "title": "Is every integral fusion category unitarizable?",
+      "subfields": ["msc:18"],
+      "quote": "Is any integral fusion category unitarizable?",
+      "status": "open"
+    }
+  ]
+}

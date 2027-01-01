@@ -1,0 +1,23 @@
+{
+  "list": "aim-hilbertschemes",
+  "title": "Components of Hilbert schemes",
+  "url": "https://web.archive.org/web/http://aimpl.org/hilbertschemes/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "2.1",
+      "title": "Is the Hilbert scheme of locally Cohen–Macaulay space curves connected?",
+      "subfields": ["msc:14"],
+      "quote": "Is the Hilbert scheme of local Cohen-Macaulay curves in $\\mathbb{P}^3$ connected?",
+      "status": "open"
+    },
+    {
+      "place": "3.4",
+      "title": "Is the rational normal curve the only rigid nondegenerate curve in projective space?",
+      "subfields": ["msc:14"],
+      "quote": "Does there exist a nondegenerate rigid curve in $\\mathbb{P}^n$ other than the rational normal curve?",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "list": "aim-engelstr",
+  "title": "Engel structures",
+  "url": "https://web.archive.org/web/http://aimpl.org/engelstr/",
+  "by": "American Institute of Mathematics",
+  "license": "CC-BY-SA-3.0",
+  "questions": [
+    {
+      "place": "1.3",
+      "title": "Are two Engel structures always homotopic when they are formally homotopic?",
+      "subfields": ["msc:53"],
+      "quote": "Do there exist two Engel structures that are formally homotopic but not homotopic?",
+      "status": "open"
+    },
+    {
+      "place": "3.6",
+      "title": "Is there an Engel structure with trivial automorphism group?",
+      "subfields": ["msc:53"],
+      "quote": "Is there an Engel structure with trivial automorphism group?",
+      "status": "open"
+    },
+    {
+      "place": "4.1",
+      "title": "Is every compact holomorphic Engel manifold a Cartan or a Lorentz prolongation?",
+      "subfields": ["msc:53"],
+      "quote": "Is every compact holomorphic Engel manifold $X^4$ either a Cartan prolongation of a holomorphic contact 3 manifold or a Lorentz prolongation of a holomorphic conformal 3 manifold?",
+      "status": "open"
+    }
+  ]
+}
