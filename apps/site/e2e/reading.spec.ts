@@ -620,6 +620,30 @@ test('the chart on Progress shows every year and every field, and leads to the l
   await expect(page).toHaveURL(/browse\/field\/psychology$/);
 });
 
+test('every part of the job queue answers, out to the last ring', async ({ page }) => {
+  const rings = [{ math: 50 }, { math: 100, life: 100 }, { math: 300 }, { math: 200, life: 1 }];
+  await page.route('**/data/queue.json', (route) => route.fulfill({ json: { rings, fields: {} } }));
+  await page.goto('/progress#queue');
+  const queue = page.locator('#queue');
+  const says = queue.locator('.queue-job');
+  const drawing = queue.locator('svg');
+  await expect(queue.locator('.ring')).toHaveCount(4);
+  const { width = 0, height = 0 } = (await drawing.boundingBox()) ?? {};
+  const edge = { position: { x: width / 2, y: height * 0.98 } };
+  await drawing.click(edge);
+  const last = queue.getByRole('button', { name: /^4 ?Last/ });
+  await expect(last).toHaveAttribute('aria-pressed', 'true');
+  await expect(says).toHaveText('200 jobs in ring 4, Mathematics and Computing');
+  await drawing.click(edge);
+  await expect(queue.locator('.ring.dim')).toHaveCount(0);
+
+  // A ring and an area go together.
+  await queue.getByRole('button', { name: 'Life and Health' }).click();
+  await expect(says).toHaveText('101 jobs in Life and Health');
+  await last.click();
+  await expect(says).toHaveText('1 job in ring 4, Life and Health');
+});
+
 test('the job queue has a dot for each job, and marks those that agents have', async ({
   page,
   viewport,

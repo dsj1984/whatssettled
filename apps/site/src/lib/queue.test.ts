@@ -2,7 +2,7 @@ import type { AgentJob } from '@whatssettled/core/at-work';
 import { describe, expect, it } from 'vitest';
 import { jobsFile } from '../jobs/build.ts';
 import { queueFile } from '../jobs/queue.ts';
-import { drawRings, pathOf, placesOf, SIZE, sizeOf } from './queue.ts';
+import { drawRings, partAt, pathOf, placesOf, SIZE, sizeOf } from './queue.ts';
 import { states } from './testing.ts';
 
 const rings = [{ math: 40, life: 20, any: 2 }, { math: 200, society: 100 }, { math: 500 }, {}];
@@ -38,6 +38,13 @@ describe('the drawing of the queue', () => {
   it('is empty without jobs', () => {
     expect(drawRings([{}, {}, {}, {}])).toEqual([]);
   });
+});
+
+it('finds the ring and the area at a point, and nothing outside', () => {
+  for (const [ring, { dots }] of drawn.entries())
+    for (const { x, y, area } of dots.slice(0, 20))
+      expect(partAt(drawn, x, y)).toEqual({ ring, area });
+  expect(partAt(drawn, 0, 0)).toBeNull();
 });
 
 describe('the dots of jobs that agents have', () => {

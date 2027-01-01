@@ -3,11 +3,13 @@ import { linesOf } from '../lib/at-work.ts';
 import {
   type DrawnRing,
   drawRings,
+  partAt,
   pathOf,
   placesOf,
   QUEUE_AREAS,
   type QueueArea,
   type QueueFile,
+  SIZE,
   sizeOf,
 } from '../lib/queue.ts';
 
@@ -20,13 +22,23 @@ const root = document.getElementById('queue') as HTMLElement;
 const find = <T extends Element>(selector: string) => root.querySelector(selector) as T;
 const svg = find<SVGSVGElement>('svg');
 const says = find<HTMLElement>('.queue-job');
-const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-ring]')];
+const ringButtons = [...root.querySelectorAll<HTMLButtonElement>('button[data-ring]')];
+const areaButtons = [...root.querySelectorAll<HTMLButtonElement>('button[data-area]')];
 const isTouch = matchMedia('(hover: none)');
 
 let file: QueueFile = { rings: [], fields: {} };
 let drawn: DrawnRing[] = [];
-/** The ring that stays in front after a press. */
-let pressed: number | null = null;
+/** What stands in front: a ring, an area, the part where they meet, or everything. */
+interface Part {
+  /** NO_RING leaves only the jobs that agents have. */
+  ring: number | null;
+  area: QueueArea | null;
+}
+const NO_RING = -1;
+const ALL: Part = { ring: null, area: null };
+/** The part that stays in front after a press. */
+let pressed = ALL;
+let shown = ALL;
 let before = '';
 
 function draw<K extends keyof SVGElementTagNameMap>(
@@ -62,20 +74,34 @@ function drawQueue(): void {
   );
   const dots = draw('g', { 'aria-hidden': 'true' }, ...rings, ...marks);
   svg.replaceChildren(dots, draw('g', { class: 'jobs' }));
-  for (const [i, button] of buttons.entries()) {
+  for (const button of ringButtons) {
+    const ring = file.rings[Number(button.dataset.ring)];
     const n = button.querySelector('.n');
-    if (n) n.textContent = sizeOf(file.rings[i] ?? {}).toLocaleString('en-US');
+    if (n && ring) n.textContent = sizeOf(ring).toLocaleString('en-US');
   }
   const total = file.rings.reduce((sum, ring) => sum + sizeOf(ring), 0);
   find('.queue-total').textContent = total.toLocaleString('en-US');
 }
 
-/** Brings one ring to the front. Without one, all stand as they are. */
-function showRing(ring: number | null): void {
-  for (const part of svg.querySelectorAll<SVGElement>('[data-in]'))
-    part.classList.toggle('dim', ring !== null && part.dataset.in !== String(ring));
-  for (const [i, button] of buttons.entries())
-    button.classList.toggle('dim', ring !== null && i !== ring);
+const isSame = (a: Part, b: Part) => a.ring === b.ring && a.area === b.area;
+
+/** Brings a part to the front, and says how many jobs it has. */
+function show(part: Part): void {
+  shown = part;
+  const isAll = isSame(part, ALL);
+  const has = (ring: number) => part.ring === null || part.ring === ring;
+  for (const each of svg.querySelectorAll<SVGElement>('[data-in]')) {
+    const isIn = has(Number(each.dataset.in));
+    each.classList.toggle('dim', !isIn);
+    each.classList.toggle('front', isIn && !isAll);
+  }
+  for (const path of svg.querySelectorAll<SVGElement>('.ring path'))
+    path.classList.toggle('dim', part.area !== null && path.dataset.area !== part.area);
+  for (const button of ringButtons)
+    button.classList.toggle('dim', !has(Number(button.dataset.ring)));
+  for (const button of areaButtons)
+    button.classList.toggle('dim', part.area !== null && button.dataset.area !== part.area);
+  sayPart();
 }
 
 const areaOfJob = ({ field }: AgentJob): QueueArea => file.fields[field ?? '']?.area ?? 'any';
@@ -87,13 +113,25 @@ function pageOf({ problem, field }: AgentJob): { href: string; text: string } | 
   return name ? { href: `/browse/field/${field}`, text: `Open ${name}` } : null;
 }
 
-function sayNothing(): void {
-  const isIdle = svg.querySelector('.job') === null;
-  says.textContent = isIdle
-    ? ''
-    : isTouch.matches
-      ? 'Touch a marked dot to see what an agent is working on.'
-      : 'Point at a marked dot to see the job. Click it to open its page.';
+function sayPart(): void {
+  const { ring, area } = shown;
+  if (ring === NO_RING || isSame(shown, ALL)) {
+    const how = isTouch.matches ? 'Touch' : 'Point at';
+    const jobs = svg.querySelector('.job')
+      ? ', or a marked dot to see what an agent is working on'
+      : '';
+    says.textContent = `${how} any part to see how many jobs it has${jobs}.`;
+    return;
+  }
+  const rings = ring === null ? file.rings : [file.rings[ring] ?? {}];
+  const count = rings.reduce((sum, each) => sum + (area ? (each[area] ?? 0) : sizeOf(each)), 0);
+  const lead = document.createElement('b');
+  lead.textContent = `${count.toLocaleString('en-US')} ${count === 1 ? 'job' : 'jobs'}`;
+  const places = [
+    ring === null ? '' : `ring ${ring + 1}`,
+    area ? (areaButtons.find((each) => each.dataset.area === area)?.textContent?.trim() ?? '') : '',
+  ];
+  says.replaceChildren(lead, ` in ${places.filter(Boolean).join(', ')}`);
 }
 
 function say(verb: string, job: AgentJob): void {
@@ -139,8 +177,8 @@ function showJobs({ jobs }: AtWork): void {
       say(verb, job);
     });
     if (!isTouch.matches) {
-      each.addEventListener('pointerleave', sayNothing);
-      each.addEventListener('blur', sayNothing);
+      each.addEventListener('pointerleave', sayPart);
+      each.addEventListener('blur', sayPart);
     }
     return each;
   });
@@ -149,7 +187,7 @@ function showJobs({ jobs }: AtWork): void {
   row.hidden = false;
   const n = row.querySelector('.n');
   if (n) n.textContent = jobs.length < MOST_AT_WORK ? String(jobs.length) : `${MOST_AT_WORK}+`;
-  sayNothing();
+  sayPart();
 }
 
 /** Without an answer nobody knows how many there are, so the line goes until one comes. */
@@ -169,18 +207,53 @@ async function ask(): Promise<void> {
   }
 }
 
-for (const [i, button] of buttons.entries()) {
+function press(part: Part): void {
+  pressed = part;
+  for (const button of ringButtons)
+    button.setAttribute('aria-pressed', String(button.dataset.ring === String(part.ring)));
+  for (const button of areaButtons)
+    button.setAttribute('aria-pressed', String(button.dataset.area === part.area));
+  show(part);
+}
+
+/** A mouse shows what it points at. A press keeps it, and a second press lets it go. */
+function listen(button: HTMLButtonElement, own: Partial<Part>): void {
   button.addEventListener('click', () => {
-    pressed = pressed === i ? null : i;
-    for (const [other, each] of buttons.entries())
-      each.setAttribute('aria-pressed', String(other === pressed));
-    showRing(pressed);
+    const next = { ...pressed, ...own };
+    press(
+      isSame(next, pressed)
+        ? { ...pressed, ...('ring' in own ? { ring: null } : { area: null }) }
+        : next,
+    );
   });
   button.addEventListener('pointerenter', ({ pointerType }) => {
-    if (pointerType === 'mouse') showRing(i);
+    if (pointerType === 'mouse') show({ ...pressed, ...own });
   });
-  button.addEventListener('pointerleave', () => showRing(pressed));
+  button.addEventListener('pointerleave', () => show(pressed));
 }
+for (const button of ringButtons) listen(button, { ring: Number(button.dataset.ring) });
+for (const button of areaButtons) listen(button, { area: button.dataset.area as QueueArea });
+
+const isJob = ({ target }: Event) => (target as Element).closest('.job') !== null;
+function partUnder({ clientX, clientY, target }: MouseEvent): Part {
+  const number = (target as Element).closest<SVGElement>('.number');
+  if (number) return { ring: Number(number.dataset.in), area: null };
+  const { left, top, width } = svg.getBoundingClientRect();
+  const scale = SIZE / width;
+  return partAt(drawn, (clientX - left) * scale, (clientY - top) * scale) ?? ALL;
+}
+svg.addEventListener('pointermove', (event) => {
+  if (event.pointerType !== 'mouse' || isJob(event)) return;
+  const part = partUnder(event);
+  const next = isSame(part, ALL) ? pressed : part;
+  if (!isSame(next, shown)) show(next);
+});
+svg.addEventListener('pointerleave', () => show(pressed));
+svg.addEventListener('click', (event) => {
+  if (isJob(event)) return;
+  const part = partUnder(event);
+  press(isSame(part, pressed) ? ALL : part);
+});
 
 const response = await fetch('/data/queue.json').catch(() => null);
 if (response?.ok) {

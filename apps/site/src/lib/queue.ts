@@ -77,6 +77,26 @@ export function drawRings(rings: readonly Ring[]): DrawnRing[] {
 export const pathOf = (dots: readonly Dot[]): string =>
   dots.map(({ x, y }) => `M${x.toFixed(1)} ${y.toFixed(1)}h0`).join('');
 
+/** The ring and the area at a point. Between two rings or outside, it is the nearest dot's. */
+export function partAt(
+  rings: readonly DrawnRing[],
+  x: number,
+  y: number,
+): { ring: number; area: QueueArea } | null {
+  let nearest = GAP + 3;
+  let part: { ring: number; area: QueueArea } | null = null;
+  for (const [ring, { dots }] of rings.entries()) {
+    for (const dot of dots) {
+      const far = Math.hypot(dot.x - x, dot.y - y);
+      if (far < nearest) {
+        nearest = far;
+        part = { ring, area: dot.area };
+      }
+    }
+  }
+  return part;
+}
+
 /**
  * The ring that a kind of job usually is in. It follows from the kind alone: the real place of a
  * job would tell which ones are tests, because those have none.

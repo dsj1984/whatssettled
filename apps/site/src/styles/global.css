@@ -2685,9 +2685,21 @@ body[data-area="all"] {
     flex-wrap: wrap;
     gap: 0.25rem 1.125rem;
   }
-  .queue-areas li {
-    font-size: 0.875rem;
+  .queue-areas button {
+    min-height: 1.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
     color: var(--ink-2);
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+  .queue-areas button:is(:hover, [aria-pressed="true"]) {
+    color: var(--ink);
+  }
+  .queue-areas [aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
   }
   .queue-areas i {
     display: inline-block;
@@ -2697,7 +2709,6 @@ body[data-area="all"] {
     border-radius: 50%;
     background: var(--area);
   }
-  .queue-areas li:last-child,
   .queue [data-area="any"] {
     --area: var(--edge);
   }
@@ -2725,9 +2736,17 @@ body[data-area="all"] {
   .queue .ring[data-in="3"] {
     opacity: 0.3;
   }
-  .queue .ring.dim {
+  .queue .ring.front {
+    opacity: 0.9;
+  }
+  .queue .ring.dim,
+  .queue .ring.front path.dim {
     opacity: 0.12;
   }
+  .queue .ring path {
+    transition: opacity 0.25s;
+  }
+  .queue-areas .dim i,
   .queue-rings .dim .mark,
   .queue .number.dim {
     opacity: 0.35;
@@ -2799,7 +2818,7 @@ body[data-area="all"] {
     font-weight: 600;
   }
   @media (prefers-reduced-motion: reduce) {
-    .queue :is(.ring, .wave) {
+    .queue :is(.ring, .ring path, .wave) {
       transition: none;
       animation: none;
     }
