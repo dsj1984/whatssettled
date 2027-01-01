@@ -229,15 +229,50 @@
   .top .wrap {
     min-height: 4rem;
   }
+}
+/* On a phone three rows use both edges: the logo and the date, the links, then the small print. */
+@media (max-width: 640px) {
   .foot-band .wrap {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.625rem;
+    position: relative;
+    gap: 0.625rem 1rem;
+    padding-block: 1.25rem 1rem;
   }
-  .foot-band ul:nth-of-type(odd) {
-    justify-content: flex-start;
+  .foot-band .brand,
+  .foot-band .main {
+    grid-column: 1 / -1;
+  }
+  .foot-band ul.main:nth-of-type(odd) {
+    justify-content: space-between;
+    padding-bottom: 0.625rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .foot-band ul {
+    column-gap: 1.25rem;
+    font-size: 0.8125rem;
   }
   .foot-band .main {
-    column-gap: 1rem;
+    column-gap: 0.5rem;
+    font-size: 0.9375rem;
+  }
+  .foot-band li a {
+    padding-block: 0.5rem;
+  }
+  .foot-band .checked {
+    position: absolute;
+    top: 1.25rem;
+    right: 1rem;
+    line-height: 2rem;
+  }
+}
+/* Too narrow for four links in a row. */
+@media (max-width: 350px) {
+  .foot-band .main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .foot-band .checked {
+    position: static;
+    line-height: inherit;
   }
 }
 @media (max-width: 360px) {

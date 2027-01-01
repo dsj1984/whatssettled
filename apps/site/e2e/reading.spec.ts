@@ -88,11 +88,18 @@ test('the menu leads to every field, and the page takes the color of its area', 
   await page.goto(PAGES.about);
   const menu = page.locator('#menu');
   await menu.locator('summary').click();
-  await expect(menu.getByText('Mind and Society')).toBeVisible();
+  await expect(menu.getByText('Mind and Society').filter({ visible: true })).toBeVisible();
+  const psychology = menu.getByRole('link', { name: /^Psychology/ });
+  // On a phone the fields of an area are folded.
+  const area = menu.getByRole('button', { name: 'Mind and Society' });
+  if (await area.isVisible()) {
+    await expect(psychology).toBeHidden();
+    await area.click();
+  }
   await page.keyboard.press('Escape');
   await expect(menu).not.toHaveAttribute('open');
   await page.keyboard.press('Enter');
-  await menu.getByRole('link', { name: /^Psychology/ }).click();
+  await psychology.click();
   await expect(page).toHaveURL(PAGES.findings);
   await expect(page.locator('body')).toHaveAttribute('data-area', 'society');
   await page.getByRole('link', { name: 'All fields' }).click();
@@ -177,14 +184,19 @@ test('the parts of the header never touch', async ({ page }) => {
     await page.setViewportSize({ width, height: 800 });
     const box = async (part: string) =>
       (await page.locator(part).boundingBox()) ?? { x: 0, width: 0 };
-    const brand = await box('.top .brand');
-    const menu = await box('.top nav');
-    const search = await box('.top form');
-    expect(brand.x + brand.width, `${width} px`).toBeLessThan(menu.x);
-    expect(menu.x + menu.width, `${width} px`).toBeLessThan(search.x);
-    // On a phone the button is in the menu.
-    const portal = await box('.top .end');
-    if (portal.width) expect(search.x + search.width, `${width} px`).toBeLessThan(portal.x);
+    // On a phone the portal is an icon, and the menu comes last.
+    const order =
+      width < 760
+        ? ['.top .brand', '.top form', '.top .person', '.top nav']
+        : ['.top .brand', '.top nav', '.top form', '.top .end'];
+    let end = 0;
+    for (const part of order) {
+      const { x, width: size } = await box(part);
+      expect(size, `${part} at ${width} px`).toBeGreaterThan(0);
+      expect(x, `${part} at ${width} px`).toBeGreaterThanOrEqual(end);
+      end = x + size;
+    }
+    expect(end, `${width} px`).toBeLessThanOrEqual(width);
   }
 });
 

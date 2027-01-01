@@ -24,7 +24,7 @@ const links = footerLinks({ site: '', page: SITE_ORIGIN + path });
     <!--/email_off-->
     <ul>
       <li>Data <a class="license" href={LICENSE_URL}>CC BY 4.0</a></li>
-      <li>Last checked <time datetime={asOf}>{formatDate(asOf)}</time></li>
+      <li class="checked">Last checked <time datetime={asOf}>{formatDate(asOf)}</time></li>
     </ul>
     <ul>
       {POLICIES.map(({ text, path }) => <li><a href={path}>{text}</a></li>)}

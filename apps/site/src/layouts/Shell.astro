@@ -93,7 +93,7 @@ const canonical = new URL(
               </ul>
             ) : (
           <ul>
-            <li><FieldsMenu areas={menu} current={section === 'browse'} others={links} /></li>
+            <li><FieldsMenu areas={menu} current={section === 'browse'} others={links} section={section} /></li>
             {
               links.map(({ id, text }) => (
                 <li class="wide">
@@ -112,6 +112,7 @@ const canonical = new URL(
             <>
               {search && <SearchForm />}
               <a class="end wide" href={PORTAL_URL}>My Portal</a>
+              <a class="person narrow" href={PORTAL_URL} aria-label="My Portal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5c.6-4 3.7-6 7.5-6s6.9 2 7.5 6" /></svg></a>
             </>
           )
         }

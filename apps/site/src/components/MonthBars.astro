@@ -22,6 +22,9 @@ const percent = (n: number) => `${n.toFixed(2)}%`;
 const height = (n: number) => (HEIGHT * n) / tallest;
 const says = (each: MonthCount) =>
   `${monthName(each.month)}: ${count(each.count)}${partLabel ? `, ${count(each.part ?? 0)} ${partLabel}` : ''}${middleLabel ? `, ${count(each.middle ?? 0)} ${middleLabel}` : ''}`;
+/** A phone has room for the numbers of the highest bars only. */
+const isMinor = (i: number) =>
+  i > 0 && [i - 1, i + 1].some((near) => (months[near]?.count ?? 0) > (months[i]?.count ?? 0));
 const short = (month: string) => monthName(month).slice(0, 3);
 /** The first month and each January also name the year. */
 const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
@@ -53,7 +56,7 @@ const yearAt = (month: string, i: number) => i === 0 || month.endsWith('-01');
             <rect x={x} width={width} y={(BASE - height(dark)).toFixed(1)} height={height(dark).toFixed(1)} />
           )}
           {each.count > 0 && (
-            <text class="n" x={middle} y={(BASE - height(each.count) - 6).toFixed(1)} text-anchor="middle">
+            <text class:list={['n', { minor: isMinor(i) }]} x={middle} y={(BASE - height(each.count) - 6).toFixed(1)} text-anchor="middle">
               {count(each.count)}
             </text>
           )}
