@@ -5,7 +5,9 @@ import { jobsFileSchema } from '@whatssettled/core/jobs';
 import { createAdmin } from './admin.ts';
 import { answerAgent, type Caller } from './agent.ts';
 import { createApp, type Setup } from './app.ts';
+import { type Bucket, backUp, restore } from './backup.ts';
 import type { Desk, RemoteDesk } from './desk/desk.ts';
+import { type Gate, throughGate } from './gate.ts';
 import { refreshSamples } from './samples.ts';
 
 export { DeskObject } from './desk-object.ts';
@@ -18,9 +20,18 @@ interface Bindings extends AccessBindings {
   DESK: {
     getByName: (name: string) => { call: (name: keyof Desk, args: unknown[]) => Promise<unknown> };
   };
+  /** Which of the objects holds the accounts. Another name is another, empty one. */
+  DESK_NAME: string;
+  /** Private, with a copy of the desk for each of the last days. */
+  BACKUPS: Bucket;
+  /** The day, such as `2027-01-31`, of the copy that an empty desk is filled from. */
+  RESTORE?: string;
   LIMIT?: Limit;
   /** For connected agents, of which one person may have many at work. */
   AGENT_LIMIT?: Limit;
+  /** For every request but those of agents, by address. */
+  READ_LIMIT?: Limit;
+  REGISTER_LIMIT?: Limit;
   /** Where this runs, such as `https://my.whatssettled.com`. */
   ORIGIN: string;
   /** `yes` lets everybody in. */
@@ -41,8 +52,8 @@ interface Bindings extends AccessBindings {
   STATEMENTS?: string;
 }
 
-function deskOf({ DESK }: Bindings): RemoteDesk {
-  const stub = DESK.getByName('desk');
+function deskOf({ DESK, DESK_NAME }: Bindings): RemoteDesk {
+  const stub = DESK.getByName(DESK_NAME);
   return new Proxy({} as RemoteDesk, {
     get:
       (_, name) =>
@@ -130,6 +141,20 @@ async function syncJobs(env: Bindings): Promise<void> {
   await refreshSamples(desk, { fetch: ask, statements, samplesUrl: env.SAMPLES_URL }, now());
 }
 
+async function everyHour(env: Bindings): Promise<void> {
+  const desk = deskOf(env);
+  if (env.RESTORE && !(await desk.hasPeople())) {
+    console.log(`Restored: ${JSON.stringify(await restore(desk, env.BACKUPS, env.RESTORE))}`);
+  }
+  // Each goes on when the other fails, and a failure of either shows in the logs of Cloudflare.
+  const [backup, jobs] = await Promise.allSettled([
+    // An empty desk would take the place of the last good copies.
+    desk.hasPeople().then((has) => has && backUp(desk, env.BACKUPS, Date.now())),
+    syncJobs(env),
+  ]);
+  for (const one of [backup, jobs]) if (one.status === 'rejected') throw one.reason;
+}
+
 const admin = createAdmin((env) => deskOf(env as Bindings));
 
 /** For the site's /admin. No address leads here, only the binding of a Worker of ours. */
@@ -142,7 +167,17 @@ export class Admin extends WorkerEntrypoint<Bindings> {
 export default {
   fetch(request: Request, env: Bindings, context: Context) {
     provider ??= providerOf(env);
-    return provider.fetch(request, env, context);
+    const behind = provider;
+    const limits = { read: overLimit(env.READ_LIMIT), register: overLimit(env.REGISTER_LIMIT) };
+    return throughGate(
+      request,
+      {
+        isOverLimit: (limit, key) => limits[limit](key),
+        cache: (globalThis as unknown as { caches: { default: Gate['cache'] } }).caches.default,
+        waitUntil: (work) => context.waitUntil(work),
+      },
+      () => behind.fetch(request, env, context),
+    );
   },
-  scheduled: (_event: unknown, env: Bindings) => syncJobs(env),
+  scheduled: (_event: unknown, env: Bindings) => everyHour(env),
 };

@@ -17,12 +17,14 @@ sometimes skips one. Minutes are odd on purpose, because full hours are busy.
 | **Publish volunteers' explanations** ([`publish-volunteers.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/publish-volunteers.yml)): when 50 or more passed and wait, and none were published in the last 3 hours, starts "Explain" for them alone | Every 30 minutes, at :09 and :39 | The same | Data | No |
 | **Check that the site is up** ([`monitor.yml`](../.github/workflows/monitor.yml)), that its data is fresh, and that search finds famous problems | 00:41, 06:41, 12:41, 18:41 | 1:41 and 7:41, AM and PM | Code | No |
 | **Count Worker requests** ([`requests.yml`](../.github/workflows/requests.yml)), and warn at 500,000 a day | Every 15 minutes | Every 15 minutes | Code | No |
+| **Try the backup of volunteers' work** ([`backup.yml`](../.github/workflows/backup.yml)): puts the newest copy into an empty database | The 3rd of each month, 09:23 | The 3rd of each month, 4:23 AM | Code | No |
 | **Security scan** ([`codeql.yml`](../.github/workflows/codeql.yml)), also on every pull request | Mondays, 09:23 | Mondays, 4:23 AM | Code | No |
 | **Explain new problems** ([`explain-new.yml`](https://github.com/dsj1984/whatssettled-data/blob/main/.github/workflows/explain-new.yml)): explains notable new problems and newly settled ones, then says what the answers are | Mondays, 12:47 | Mondays, 7:47 AM | Data | Yes, if there is work |
 | **Update dependencies**, by Renovate ([`renovate.json`](../renovate.json)) | Mondays, Eastern time | Mondays, any hour | Code | No |
 
 `apps/my` also reads the list of jobs from the site at 17 minutes past every hour, by its own
-schedule at Cloudflare. It costs nothing.
+schedule at Cloudflare. Once a day it also copies volunteers' accounts and work to a private bucket.
+Neither costs anything worth counting.
 
 How they fit together:
 

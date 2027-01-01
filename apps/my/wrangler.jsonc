@@ -16,6 +16,8 @@
   "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "DeskObject" }] },
   // Hashed tokens of connected apps. Without an ID, the first deploy makes the namespace.
   "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  // A copy of the desk for each of the last 28 days. Nothing public reads it.
+  "r2_buckets": [{ "binding": "BACKUPS", "bucket_name": "whatssettled-my-backups" }],
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DeskObject"] }],
   // After the site's builds, which publish the list.
   "triggers": { "crons": ["17 * * * *"] },
@@ -23,10 +25,17 @@
   "ratelimits": [
     { "name": "LIMIT", "namespace_id": "7201", "simple": { "limit": 30, "period": 60 } },
     // All connected agents of one person together.
-    { "name": "AGENT_LIMIT", "namespace_id": "7202", "simple": { "limit": 240, "period": 60 } }
+    { "name": "AGENT_LIMIT", "namespace_id": "7202", "simple": { "limit": 240, "period": 60 } },
+    // All requests from one address but those to /mcp. Many people may share one, and the daily
+    // job that reads /drafts.json asks for a page after the other.
+    { "name": "READ_LIMIT", "namespace_id": "7203", "simple": { "limit": 300, "period": 60 } },
+    // New apps that register themselves, from one address.
+    { "name": "REGISTER_LIMIT", "namespace_id": "7204", "simple": { "limit": 30, "period": 60 } }
   ],
   "vars": {
     "ORIGIN": "https://my.whatssettled.com",
+    // To put a backup back, see docs/runbooks/credentials-and-backups.md.
+    "DESK_NAME": "desk",
     "JOBS_URL": "https://whatssettled.com/data/jobs.json",
     "SAMPLES_URL": "https://whatssettled.com/data/job-samples.json",
     // "no" closes it again to all but these accounts.
