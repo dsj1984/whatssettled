@@ -1481,9 +1481,18 @@ Checked 2026-12-26. The review found crime and policing to be 81% of law and pol
 | Source | Adapter | Terms | What it gives | Trap |
 | --- | --- | --- | --- | --- |
 | 334 systematic reviews and meta-analyses, found through [OpenAlex](https://openalex.org) | `society-reviews` | CC BY 3.0 or 4.0, by Crossref, Europe PMC or the publisher's copy at OpenAlex | 364 answers: confirmed, likely, mixed, not found, or too little evidence. The largest parts are cities, jobs, behavioral economics, public policy, media, human factors and organizations | OpenAlex can mark a paper as CC BY because its preprint or its data file is. 26 reviews were left out for that, or because we could not vouch for the journal |
-| 151 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 171 open questions | Many papers call a question open and then answer it. Those were left out |
+| 172 papers under CC BY, found through [Europe PMC](https://europepmc.org) | `society-questions` | CC BY 3.0 or 4.0, by Crossref or the notice in the paper | 193 open questions | Many papers call a question open and then answer it. Those were left out |
 
 **Second round, 2026-12-26.** 96 papers and 20 reviews were added for subjects of mind and society that lacked open questions or settled answers. Each open question was read in its paper first.
+
+**Fourth round, 2027-01-01, a trial of reading reviews in bulk.** It asked how many open questions the review articles of one field hold, and what it costs to get them. The field was psychology without its clinical part, because earlier searches had covered it least.
+
+- **What was searched:** reviews under CC BY in 20 psychology journals, 5,450 by the search of Europe PMC. 977 of them use words such as "open question" or "remains unclear". The search is `ebi.ac.uk/europepmc/webservices`, which its robots.txt allows. The texts are from the open bucket of PubMed Central. The website europepmc.org turns away several AI readers, so its pages were not read.
+- **What was read:** 60 of the 977 and 24 of the rest, both drawn by chance. A program took the sentences that call something open. Claude read those, and then the summary and the text around each question that looked good.
+- **What it gave:** 19 usable questions. 16 of the 60 papers had one (27%), and 2 of the other 24 (8%). So it pays to read only papers that use those words.
+- **What was added:** 9 questions from 8 papers. Left out were 7 from papers of 2013 to 2015, which may have been answered since, 2 on health and 1 on farm animals.
+- **Usual reasons to refuse a sentence:** it describes a flaw of a study, it announces what the paper itself then answers, or only a specialist could follow it. One question looked good and was answered in the summary of its own paper, so the summary must always be read.
+- **None of the 9 was on the site before,** by a search of its titles for the main words. Whether later papers answer them was not checked.
 
 **Third round, 2026-12-27, from an outside review.** A wider search, by the words "tutoring" and "culture" in titles of every subject, found 6 reviews on tutoring and 8 on how people differ between cultures. The last are filed under cultural studies, because culture is what they ask about. The review also suggested the sources below, which are not used:
 
