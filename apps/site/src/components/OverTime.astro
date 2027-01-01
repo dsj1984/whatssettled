@@ -53,6 +53,7 @@ const known = Object.fromEntries(
         area,
         problems: share.problems,
         href: share.href,
+        settledHref: share.settledHref,
         settled: settledText(share),
         parts: share.parts.map(({ text, href }) => ({ text, href })),
         history: share.history,
@@ -65,6 +66,8 @@ const starts = [2000, 2010, 2020];
 const top = topOf([every.history]);
 ---
 <section class="overtime" id="over-time" data-known={JSON.stringify(known)} data-first={FIRST_YEAR}>
+  <div class="overtime-top">
+    <div class="overtime-says">
   <nav id="filters" aria-label="Filters">
     <div id="facet-field">
       <div class="filter">
@@ -110,11 +113,11 @@ const top = topOf([every.history]);
       </details>
     </div>
   </nav>
-  <div class="overtime-top">
-    <div class="overtime-says">
-      <h2 tabindex="-1">{everything.name}</h2>
-      <p class="overtime-count"><a href={every.href}>{every.problems}</a></p>
-      <p class="overtime-share"><strong>{settledText(every)}</strong> <span>settled today</span></p>
+      <h2 class="vh" tabindex="-1">{everything.name}</h2>
+      <p class="overtime-share">
+        <strong>{settledText(every)}</strong>
+        <span>of <a class="of" href={every.href}>{every.problems}</a><span class="in"></span> <a class="settled-now" href={every.settledHref}>settled</a><span class="by"></span></span>
+      </p>
       <div class="overtime-parts"><RingParts share={every} /><p class="overtime-today"></p></div>
     </div>
     <div class="overtime-plot">

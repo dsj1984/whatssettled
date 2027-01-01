@@ -587,11 +587,11 @@ test('the chart on Progress shows every year and every field, and leads to the l
   await page.goto(PAGES.progress);
   const section = page.locator('#over-time');
   const share = section.locator('.overtime-share');
-  await expect(share).toContainText('settled today');
+  await expect(share).toContainText(/of \d+ problems settled\s*$/);
   const today = (await share.locator('strong').textContent()) ?? '';
   const year = section.getByRole('slider', { name: 'Year' });
   await year.press('Home');
-  await expect(share).toContainText('settled by the end of 2000');
+  await expect(share).toContainText('problems settled by 2000');
   await expect(section).toContainText(`${today} today`);
   await year.press('End');
   await expect(share.locator('strong')).toHaveText(today);
@@ -613,7 +613,7 @@ test('the chart on Progress shows every year and every field, and leads to the l
   await section.getByText('Since 2000').first().click();
   await section.getByRole('button', { name: 'Since 2020' }).click();
   await year.press('Home');
-  await expect(share).toContainText('settled by the end of 2020');
+  await expect(share).toContainText('problems in Psychology settled by 2020');
 
   await section.getByRole('link', { name: /\d problems$/ }).click();
   await expect(page).toHaveURL(/browse\/field\/psychology$/);

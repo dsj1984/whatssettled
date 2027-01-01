@@ -19,6 +19,7 @@ interface Known {
   area: string | null;
   problems: string;
   href: string;
+  settledHref: string;
   settled: string;
   parts: { text: string; href: string | null }[];
   history: History;
@@ -53,8 +54,7 @@ function drawYear(): void {
   const text = year === last ? settled : inPercent(share);
   const x = (year - first) / (last - first);
   find('.overtime-share strong').textContent = text;
-  find('.overtime-share span').textContent =
-    year === last ? 'settled today' : `settled by the end of ${year}`;
+  find('.overtime-share .by').textContent = year === last ? '' : ` by ${year}`;
   // The parts are those of today, so another year has only what became of it.
   parts.toggleAttribute('data-past', year !== last);
   find('.overtime-today').textContent = year === last ? '' : `${settled} today`;
@@ -127,7 +127,11 @@ function open(next: string): void {
     else a.removeAttribute('aria-current');
   }
   heading.textContent = now.name;
-  find('.overtime-count').replaceChildren(link(now.href, now.problems));
+  const all = find<HTMLAnchorElement>('.of');
+  all.href = now.href;
+  all.textContent = now.problems;
+  find('.in').textContent = isAll ? '' : ` in ${now.name}`;
+  find<HTMLAnchorElement>('.settled-now').href = now.settledHref;
   for (const [i, li] of [...parts.querySelectorAll('li')].entries()) {
     const part = now.parts[i];
     if (!part) continue;
