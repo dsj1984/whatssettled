@@ -26,7 +26,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
 - The footer has two short lines and repeats nothing from the menu of the main site (the
   owner's choice, 2026-12-31).
 - The footer rests at the bottom of the window when a page is shorter than it. On the home
-  page a tall desktop window also shares its spare height between the parts (`--air`).
+  page a tall desktop window also shares its spare height between the parts (`--air`),
+  and a shorter one takes a little out of every gap (`--snug`), so that all of it fits 1179 pixels.
 - Only the agents at work on the home page move (`AtWork.astro`): the question changes every six
   seconds and dots circle the rings. One button stops both, and nothing moves for readers who ask
   for less motion. Anything else that moves for more than five seconds needs the same.
