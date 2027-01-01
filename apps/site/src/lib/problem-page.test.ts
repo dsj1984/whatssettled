@@ -96,6 +96,16 @@ describe('the first screen of a problem page', () => {
     ]);
   });
 
+  it('knows when an open part has a partial claim', () => {
+    expect(pageOf('P7').claimedPartly).toBe(true);
+    const data = structuredClone(states.data);
+    for (const row of data.statement_status) {
+      if (row.headline_rule === 'H12') row.headline_rule = 'H13';
+    }
+    const index = indexDataset(data, { asOf: SAMPLE_AS_OF, sample: true });
+    expect(pageOf('P7', index).claimedPartly).toBe(false);
+  });
+
   it('opens with the group of the part that the page is about', () => {
     expect(pageOf('P7').openFirst).toBe(false);
     const data = structuredClone(states.data);

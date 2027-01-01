@@ -177,6 +177,8 @@ export interface ProblemPage {
   openElsewhere: boolean;
   /** The same, for one that somebody claims or a source lists as settled. */
   claimedElsewhere: boolean;
+  /** Somebody claims a part of an answer, and the row of the open part says so. */
+  claimedPartly: boolean;
   glance: { title: string; items: GlanceItem[] } | null;
   contested: boolean;
   differ: DifferNote[];
@@ -714,6 +716,7 @@ export function buildProblemPage(index: SiteIndex, problem: Problem): ProblemPag
     claimedElsewhere: statements.some(
       (s) => !lead.includes(s) && !isOpen(headlineOf(index, s).headline_rule),
     ),
+    claimedPartly: lead.some((s) => headlineOf(index, s).headline_rule === 'H12'),
     glance:
       shown && shownClaim
         ? {
