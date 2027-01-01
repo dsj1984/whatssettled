@@ -76,7 +76,8 @@ const numberOf = (id: string) => id.split('/').at(-1) ?? id;
 /** The DOI of every paper that a source of ours takes a position from. */
 export function papersOfSources({ positions }: Pick<Dataset, 'positions'>): string[] {
   const dois = positions
-    .map(({ source_url }) => samePage(source_url))
+    // Problems from preprints are too many to follow.
+    .flatMap(({ source_url }) => (/arxiv/i.test(source_url) ? [] : samePage(source_url)))
     .filter((page) => /^10\.\d{4,9}\//.test(page) && !/[,|]/.test(page));
   return [...new Set(dois)].sort();
 }

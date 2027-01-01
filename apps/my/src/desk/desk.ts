@@ -1,5 +1,7 @@
 import type { AgentJob, AtWork } from '@whatssettled/core/at-work';
 import {
+  isKnownPage,
+  isSameTitle,
   JOB_KINDS,
   type Job,
   type JobKind,
@@ -1012,16 +1014,27 @@ export class Desk {
   }
 
   /** Lists that we read already or left out for a reason, from the site's build. */
-  setKnownLists(pages: readonly string[]): void {
+  setKnownLists(pages: readonly string[], titles: readonly string[] = []): void {
     this.#note('known_lists', pages);
+    this.#note('known_titles', titles);
   }
 
   /** Why a list that an agent found is no news to us, or null. */
-  knownList(url: string): 'read' | 'found' | null {
+  knownList(url: string, name: string): 'read' | 'found' | null {
+    const noted = (fact: string) => {
+      const row = this.#first('SELECT value FROM facts WHERE name = ?', fact);
+      return row ? one<string[]>(row.value) : [];
+    };
+    if (
+      isKnownPage(new Set(noted('known_lists')), url) ||
+      noted('known_titles').some((title) => isSameTitle(title, name))
+    ) {
+      return 'read';
+    }
     const page = samePage(url);
-    const known = this.#first("SELECT value FROM facts WHERE name = 'known_lists'");
-    if (known && one<string[]>(known.value).includes(page)) return 'read';
-    return this.foundLists().some(({ list }) => samePage(list.source_url) === page)
+    return this.foundLists().some(
+      ({ list }) => samePage(list.source_url) === page || isSameTitle(list.name, name),
+    )
       ? 'found'
       : null;
   }

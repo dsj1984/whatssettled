@@ -57,12 +57,15 @@ export async function listProblem(
   fetcher: typeof fetch,
   desk: RemoteDesk,
   job: SourceJob,
-  { source_url, quote }: FoundList,
+  { name, source_url, quote }: FoundList,
 ): Promise<string | null> {
   if (job.way !== 'judge') {
-    const known = await desk.knownList(source_url);
+    const known = await desk.knownList(source_url, name);
     if (known) {
-      const why = known === 'read' ? 'We know this list already' : 'Another agent found this list';
+      const why =
+        known === 'read'
+          ? 'We read this list already, or left it out for a reason'
+          : 'Another agent found this list';
       return `${why}. Look for another one, or answer "none"`;
     }
   }
