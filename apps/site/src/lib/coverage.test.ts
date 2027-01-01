@@ -1,7 +1,6 @@
 import type { Source } from '@whatssettled/core';
 import { expect, it } from 'vitest';
-import { AREAS, areaOf } from './areas.ts';
-import { coverage, LEAST_OF_EACH, publisherOf, subjectCoverage } from './coverage.ts';
+import { LEAST_OF_EACH, publisherOf, subjectCoverage } from './coverage.ts';
 import { familyGroups, fieldGroups } from './lists.ts';
 import { states } from './testing.ts';
 
@@ -25,20 +24,13 @@ it('takes the lists of one publisher as one, and papers on a shared site as many
   expect(by('copy')).toBe(by('guides'));
 });
 
-it('counts a subject once, and as covered only with enough of all three', () => {
+it('counts a subject once, and a publisher only with enough problems', () => {
   const subjects = subjectCoverage(states);
   const ids = subjects.map(({ field }) => field);
   expect(new Set(ids).size).toBe(ids.length);
   // A field with parts is counted by its parts.
   expect(ids).toContain('mathematics/number-theory');
   expect(ids).not.toContain('mathematics');
-  const { whole, areas } = coverage(states);
-  expect(whole.subjects).toBe(subjects.length);
-  // The test data has a field that no area lists.
-  const placed = subjects.filter(({ field }) => areaOf(field));
-  expect(areas.reduce((sum, area) => sum + area.subjects, 0)).toBe(placed.length);
-  expect(areas.every(({ slug }) => AREAS.some((area) => area.slug === slug))).toBe(true);
-  expect(whole.all).toBeLessThanOrEqual(Math.min(whole.open, whole.settled, whole.sources));
   for (const { publishers } of subjects)
     for (const count of publishers.values()) expect(count).toBeGreaterThanOrEqual(LEAST_OF_EACH);
 });

@@ -2262,12 +2262,12 @@ Pages about a finding or an entry on a list follow the same order with their own
 
 #### How much we cover
 
-- **Purpose:** show how broad the site is, because the number of problems hides that a few large collections hold most of them. An outside review asked for this on 2026-12-26.
-- **What it counts:** subjects, which are the parts of fields, and the fields without parts. A subject is well covered when it has at least five open problems, five settled ones and two independent sources with five problems each. Five, so that one stray problem does not count.
-- **Open** means the family "Open" of the filters, since a review on 2026-12-26 found that the page counted everything unsettled. Readers can check each number with the filters now. A claim that waits for a check, a mixed result and a dispute between sources count as neither open nor settled, so psychology, whose pages are tested claims, needs open questions to be well covered.
+- **Purpose:** show where the site is thin, because the number of problems hides that a few large collections hold most of them. An outside review asked for this on 2026-12-26.
+- **Where:** on no page, since the owner had the section removed from `/progress` on 2027-01-01. The portal uses the counts to send agents after new sources, the thinnest subjects first (`apps/site/src/jobs/sources.ts`).
+- **What it counts:** subjects, which are the parts of fields, and the fields without parts. For each: open problems, settled ones, and independent sources with at least five problems there. Five, so that one stray problem does not count.
+- **Open** means the family "Open" of the filters. A claim that waits for a check, a mixed result and a dispute between sources count as neither open nor settled.
 - **Once:** two parts with exactly the same problems count as one subject, such as probability in mathematics and in statistics.
 - **Independent:** two lists of one publisher count as one source, and so does a list with the one it copies. `publisherOf` in `apps/site/src/lib/coverage.ts` tells them apart by address.
-- **Where:** one sentence at the end of `/progress`, with a table by domain folded below it (the owner, 2027-01-01). It is no target. A subject without a good open source stays thin, and the table says so.
 
 #### How AI is speeding up answers
 
