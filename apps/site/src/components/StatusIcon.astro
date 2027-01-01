@@ -1,9 +1,11 @@
 ---
-import { iconSvg } from '../explore/view.ts';
+import { iconSvg, tipHtml } from '../explore/view.ts';
 
 interface Props {
   /** Of a status group, or of a yes-or-no filter. */
   slug: string;
+  /** Inside something that opens or leads somewhere, which cannot hold a button. */
+  plain?: boolean;
 }
 ---
-<Fragment set:html={iconSvg(Astro.props.slug)} />
+<Fragment set:html={(Astro.props.plain ? iconSvg : tipHtml)(Astro.props.slug)} />

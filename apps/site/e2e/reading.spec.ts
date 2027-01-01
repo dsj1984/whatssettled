@@ -442,6 +442,37 @@ test('each source shows its license and credit on request', async ({ page }) => 
   await expect(terms).toContainText(/License|license/);
 });
 
+test('every mark says what it means, by mouse, touch and keyboard', async ({ page }, {
+  project,
+}) => {
+  await page.goto(PAGES.status);
+  const tip = page.getByRole('tooltip');
+  const mark = page.locator('#explore-rows .tip').first();
+  if (project.use.hasTouch) await mark.tap();
+  else await mark.hover();
+  await expect(tip).toContainText('Claimed, and disputed');
+  await expect(tip).toContainText('Someone has raised a problem that is not resolved.');
+  await page.keyboard.press('Escape');
+  await expect(tip).toBeHidden();
+  await page.locator('#explore-rows h3 a').first().focus();
+  await page.keyboard.press('Tab');
+  await expect(mark).toHaveAccessibleDescription(/Someone has raised a problem/);
+
+  for (const path of Object.values(PAGES)) {
+    await page.goto(path);
+    const silent = await page.locator('main .mk').evaluateAll((marks) =>
+      marks
+        .filter((m) => !m.closest('.key'))
+        .filter((m) => {
+          const drawing = m.querySelector('use')?.getAttribute('href') ?? '#none';
+          return !m.closest('[data-tip]') && !document.querySelector(`${drawing}[data-tip]`);
+        })
+        .map((m) => m.parentElement?.outerHTML.slice(0, 200)),
+    );
+    expect(silent, path).toEqual([]);
+  }
+});
+
 test('the rings of a field leave when another filter joins, and come back', async ({ page }) => {
   await page.goto('/browse/field/physics');
   const rings = page.locator('#explore-settled .share');

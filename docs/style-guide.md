@@ -12,6 +12,8 @@ A well-kept public record: calm, exact, readable. Nothing moves.
   own page.
 - Titles in lists, filters and menus are in ink. The link color is for links inside
   text, which are also underlined.
+- Every mark says what it means in a tooltip, by mouse, touch and keyboard
+  (`src/scripts/tips.ts`). So no list links to a page that explains the marks.
 - Group with space first, then a card or a panel. No heavy borders.
 - The main site and the portal have the same header and footer. `apps/my/public/frame.css`
   has their look and `packages/core/src/frame.ts` the footer's links, for both. The header
@@ -173,8 +175,8 @@ These are in `apps/site/src/components/`.
 | `RichText` | A sentence with links to its sources |
 | `Inline` | Stored text that holds mathematics or code |
 | `Logo` | The site's own mark. Hidden from screen readers, so the name goes beside it |
-| `StatusIcon` | The icon of a status, as lists show it |
-| `Mark`, `MarkKey` | The mark for one kind of check, and the key to all four |
+| `StatusIcon` | The icon of a status, as lists show it, with a tooltip. `plain` inside a link or a summary |
+| `Mark`, `MarkKey` | The mark for one kind of check, with a tooltip, and the key to all four |
 | `FieldsMenu` | The menu of every field in the header |
 | `Picks` | A row of links to choose from |
 | `Explorer` | A list of problems with search and filters. `src/explore/view.ts` draws it, in the build and in the browser |

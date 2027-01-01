@@ -24,6 +24,19 @@ interface Props {
 const { listed, answer, news, id, hasStatement, volunteers, found } = Astro.props;
 const { says, abstract, lines, facts, papers, reading, isQuestion, topic, answers } = listed;
 const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none' } as const;
+const ANSWERS = {
+  yes: 'The source says yes',
+  partly: 'The source says yes, in part',
+  no: 'The source says no',
+  unknown: 'The source gives no clear answer',
+} as const;
+const SAID = {
+  listed: 'The source lists this as its answer',
+  other: 'A prize or an office recognized it',
+  claimant: 'Only the people behind it say so',
+  problem: 'The source names a problem, or says that it did not hold up',
+  none: 'The source gives no final answer',
+} as const;
 ---
 <Answer id={id} answer={answer} news={news} volunteers={volunteers} found={found} verdict={{ status: listed.status, text: listed.headline }} />
 {/* The answer in our own words, for a settled question. */}
@@ -62,7 +75,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
           <div>
             <dt>{question}</dt>
             <dd>
-              <span class="cell"><Mark mark={SIGNS[kind]} /><span>{answer}</span></span>
+              <span class="cell"><Mark mark={SIGNS[kind]} tip={ANSWERS[kind]} /><span>{answer}</span></span>
               {quote && <q class="block">{quote}</q>}
               <a class="small" href={url}>{source}</a>
             </dd>
@@ -92,7 +105,7 @@ const SIGNS = { yes: 'other', partly: 'claimant', no: 'problem', unknown: 'none'
               <a href={line.url}>{line.who}</a>
               {line.through && <span class="block small dim font-normal">Listed by {line.through}</span>}
             </th>
-            <td role="cell" data-l="It says"><span class="cell"><Mark mark={line.mark} /><span>{line.says}</span></span></td>
+            <td role="cell" data-l="It says"><span class="cell"><Mark mark={line.mark} tip={SAID[line.mark]} /><span>{line.says}</span></span></td>
             <td role="cell" data-l={reading.words}>{line.isQuote ? `“${line.word}”` : line.word}</td>
             <td role="cell" data-l="When">{line.when}</td>
           </tr>

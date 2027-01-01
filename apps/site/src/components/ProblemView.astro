@@ -277,7 +277,7 @@ const ENOUGH_TO_JUMP = 4;
               several ? (
                 <details class="part" id={s.id}>
                   <summary>
-                    <StatusIcon slug={s.status} />
+                    <StatusIcon slug={s.status} plain />
                     <span class="grow">
                       {!s.isCodeName && <b>{s.label}</b>}
                       {s.plain && <span class="block"><Inline text={s.plain} /></span>}

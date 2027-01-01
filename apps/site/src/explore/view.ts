@@ -54,11 +54,14 @@ export function escapeHtml(text: string): string {
 
 export const count = (n: number): string => n.toLocaleString('en-US');
 
-export const resultsFor = (q: string) => `Results for “${q}”`;
-
 /** The icon of a status or a yes-or-no filter. Page.astro puts the drawings in every page. */
 export function iconSvg(slug: string): string {
   return `<svg class="mk" width="20" height="20" aria-hidden="true"><use href="#i-${slug}"/></svg>`;
+}
+
+/** The same, as a button that says what it means. Not inside a link, which cannot hold one. */
+export function tipHtml(slug: string): string {
+  return `<button type="button" class="tip" aria-label="What this means">${iconSvg(slug)}</button>`;
 }
 
 /** The color of an area. The name of the field is always beside it. */
@@ -69,9 +72,9 @@ export function areaDot(area: AreaSlug | null): string {
 function statesHtml(row: Row): string {
   const { icon, text, note } = row.state;
   const below = note ? `<small>${escapeHtml(note)}</small>` : '';
-  return `<ul class="states" aria-label="Status"><li>${iconSvg(icon)}<span>${escapeHtml(text)}${below}</span></li>${
+  return `<ul class="states" aria-label="Status"><li>${tipHtml(icon)}<span>${escapeHtml(text)}${below}</span></li>${
     row.disagreement
-      ? `<li class="kind">${iconSvg('a-disagreement')}${escapeHtml(row.disagreement)}</li>`
+      ? `<li class="kind">${tipHtml('a-disagreement')}${escapeHtml(row.disagreement)}</li>`
       : ''
   }</ul>`;
 }

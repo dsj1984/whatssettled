@@ -1,3 +1,4 @@
+import { escapeHtml } from '../explore/view.ts';
 import { STATUS_GROUPS, WITH_GROUPS } from '../lib/status-groups.ts';
 import { kindOf, type StatusMark } from '../lib/status-kinds.ts';
 
@@ -191,17 +192,18 @@ const ABOUT: Record<string, Glyph> = {
   'good-for-ai': 'spark',
 };
 
-function symbol(slug: string, mark: StatusMark): string {
+function symbol({ slug, name }: { slug: string; name: string }, mark: StatusMark, note: string) {
   const glyph = ABOUT[slug];
   if (!glyph) throw new Error(`No icon for ${slug}`);
-  return `<symbol id="i-${slug}" viewBox="0 0 24 24" ${STROKE}>${draw(mark, glyph)}</symbol>`;
+  return `<symbol id="i-${slug}" data-tip="${escapeHtml(`${name}\n${note}`)}" viewBox="0 0 24 24" ${STROKE}>${draw(mark, glyph)}</symbol>`;
 }
 
 /**
  * Every page carries these once, and lists point to them. So a long list stays
- * small, and so does the code that draws it in the browser.
+ * small, and so does the code that draws it in the browser. `scripts/tips.ts` reads what
+ * each one means here.
  */
 export const ICON_SHEET = `<svg hidden aria-hidden="true">${[
-  ...STATUS_GROUPS.map((group) => symbol(group.slug, kindOf(group).mark)),
-  ...WITH_GROUPS.map(({ slug }) => symbol(slug, 'claimant')),
+  ...STATUS_GROUPS.map((group) => symbol(group, kindOf(group).mark, kindOf(group).note)),
+  ...WITH_GROUPS.map((group) => symbol(group, 'claimant', group.note)),
 ].join('')}</svg>`;

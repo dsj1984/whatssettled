@@ -1,6 +1,5 @@
 import type { Catalog } from '../explore/catalog.ts';
-import { type ExploreState, hrefOf, parseState, SORTS } from '../explore/state.ts';
-import { resultsFor } from '../explore/view.ts';
+import { type ExploreState, hrefOf, parseState, resultsFor, SORTS } from '../explore/state.ts';
 
 // Turns the lists into one place to search and filter. The page arrives with its
 // list in place, so nothing loads until the reader asks for something else.
