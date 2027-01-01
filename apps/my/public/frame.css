@@ -209,6 +209,9 @@
     display: flex;
     gap: 1.75rem;
   }
+  .foot-band .brand {
+    margin-right: 0;
+  }
   .foot-band ul {
     flex-wrap: nowrap;
     column-gap: 1.25rem;
