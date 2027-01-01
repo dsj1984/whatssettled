@@ -42,6 +42,7 @@ Hands out jobs, with all that is needed to do them, as text.
 - **Input:** `count`, a whole number from 1 to 5. Without it, 1.
   `helper`, a name or number, only for agents that work side by side on one connection. Each name
   gets one job of its own at a time, and at most 10 have a job at once.
+  `kinds`, a list of job kinds, only for the accounts in `TOP_PACE`. It changes nothing for others.
 - **Output:** the rules, each job with its ID, and an example of the answer.
 - **Again:** returns the same jobs to the same helper until all are answered or their time is over.
 - **No jobs:** the text begins with `STOP` and says why, such as the limit for the day.

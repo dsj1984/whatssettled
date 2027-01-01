@@ -193,6 +193,8 @@ export interface TakeAsk {
   company: Company;
   /** Narrows what the person allows, never widens it. */
   kinds: JobKind[];
+  /** Real jobs of these kinds only. Just for the `top` accounts, or people could pick easy jobs. */
+  only?: readonly JobKind[] | null;
   count: number;
   /** The connected agent that asks, or null when a person copies and pastes. */
   agent: string | null;
@@ -614,10 +616,14 @@ export class Desk {
     return right >= this.#needed && right >= SHARE * all && latest.right >= latest.all / 2;
   }
 
+  #isTop(user: string): boolean {
+    return this.accounts(user).some((account) => this.#top.includes(account));
+  }
+
   /** How many jobs this person gets in 24 hours. */
   pace(user: string): number {
     if (!this.isTrusted(user)) return PACE.new;
-    if (this.accounts(user).some((account) => this.#top.includes(account))) return PACE.top;
+    if (this.#isTop(user)) return PACE.top;
     const count = 'SELECT count(*) AS n FROM answers WHERE user_id = ? AND test = ?';
     const right = this.#count(count, user, 'right');
     const isSteady = right >= NEARLY_ALL * (right + this.#count(count, user, 'wrong'));
@@ -769,7 +775,8 @@ export class Desk {
    * confirm each other. Jobs that wait for a second answer come first, then those that the site
    * says help most.
    */
-  take({ user: id, company, kinds, count: wanted, agent, helper = null, now }: TakeAsk): Taken {
+  take(ask: TakeAsk): Taken {
+    const { user: id, company, kinds, only = null, count: wanted, agent, helper = null, now } = ask;
     const user = this.user(id);
     if (!user || user.paused) return { ok: false, why: 'paused' };
     this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
@@ -815,6 +822,9 @@ export class Desk {
       });
       return { ok: true, tasks: own() };
     }
+    // Hidden tests still come from all that is allowed.
+    const chosen =
+      only && this.#isTop(id) ? allowed.filter((kind) => only.includes(kind)) : allowed;
     const rows = this.#store.all(
       `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
@@ -851,7 +861,7 @@ export class Desk {
              AND coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?11) END,
          kind = 'explain' AND coalesce(json_extract(payload, '$.source.url'), '') LIKE ?11 DESC,
          rank, kind LIMIT ?5`,
-      JSON.stringify(allowed),
+      JSON.stringify(chosen),
       JSON.stringify(user.fields),
       id,
       company,
