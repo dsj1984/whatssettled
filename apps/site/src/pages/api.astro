@@ -4,11 +4,11 @@ import { ADVICE } from '../api/advice.ts';
 import { ERROR_TABLE } from '../api/errors.ts';
 import { statusExample } from '../api/example.ts';
 import { TOOL_TABLE } from '../api/mcp.ts';
-import ContactEmail from '../components/ContactEmail.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
 import { DISAGREEMENT_TYPES } from '../lib/disagreements.ts';
 import { ALL_HEADLINES } from '../lib/headline-rules.ts';
+import { reportUrl } from '../lib/links.ts';
 import { DIMENSION_TABLE, POSITION_TABLE } from '../lib/value-tables.ts';
 
 const base = `${SITE_ORIGIN}/api/v1`;
@@ -279,7 +279,7 @@ const FILES = [
       explains the tables. The history of every record is in the
       <a href="https://github.com/dsj1984/whatssettled-data">data repository</a>.
     </p>
-    <p>Something missing or wrong? Write to <ContactEmail />.</p>
+    <p>Something missing or wrong? <a href={reportUrl('/api')}>Report an error</a>.</p>
   </Section>
   <script src="../scripts/copy.ts"></script>
 </Page>

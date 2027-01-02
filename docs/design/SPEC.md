@@ -2381,7 +2381,7 @@ The methodology page says this in those words.
 
 ### 7.2 Errors and corrections
 
-- **Report an error** is on every problem page and in the section Contact on About, which every footer leads to (the owner's choice, 2027-01-02). It opens a GitHub issue form filled in with the page and statement ID. Beside it, "send an email" opens an email that names the page, for people without GitHub. A problem page shows the address in the text too.
+- **Report an error** is on every problem page and in the section Contact on About, which every footer leads to (the owner's choice, 2027-01-02). It opens a GitHub issue form filled in with the page and statement ID. It needs a GitHub account. The owner had the email address taken off the pages on 2027-01-02. Privacy and Terms still give it as the contact.
 - **Targets:** a wrong status or a wrong match is hidden or fixed within 2 days. Everything else within 14 days. These are targets for one person, and the page says so.
 - **Visible:** each correction is a record with what was wrong and what changed. It appears on the problem's timeline and on the corrections page. Nothing is changed silently.
 - If a source's own data was wrong, we say so and link their fix.

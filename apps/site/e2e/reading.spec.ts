@@ -312,16 +312,15 @@ test('only links to other sites open in a new tab, and they say so', async ({ pa
   }
 });
 
-test('a reader can report an error with or without a GitHub account', async ({ page }) => {
+test('a reader can report an error, and no address stands on the page', async ({ page }) => {
   // Every footer leads to About, which says how to reach us.
   await page.goto(PAGES.sources);
   await page.getByRole('contentinfo').getByRole('link', { name: 'About' }).click();
   const report = page.getByRole('link', { name: 'Report an error' });
   await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fabout$/);
-  await expect(page.locator('#errors a[href^="mailto:"]')).toBeVisible();
   await page.goto(PAGES.problem);
   await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fp%2F/);
-  await expect(page.locator('main a[href*="?subject="]')).toBeVisible();
+  await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
 });
 
 test.describe('without scripts', () => {

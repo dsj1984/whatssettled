@@ -1,5 +1,4 @@
 ---
-import ContactEmail from '../components/ContactEmail.astro';
 import MarkKey from '../components/MarkKey.astro';
 import Section from '../components/Section.astro';
 import Page from '../layouts/Page.astro';
@@ -238,8 +237,8 @@ const families = familyGroups(index).filter(({ problems }) => problems.length > 
   </Section>
   <Section title="Contact" id="errors" prose>
     <p>
-      <a href={reportUrl('/about')}>Report an error</a> or write to <ContactEmail />. We aim to fix a
-      wrong status within two days and anything else within fourteen.
+      <a href={reportUrl('/about')}>Report an error</a>. We aim to fix a wrong status within
+      two days and anything else within fourteen.
       <a href="/about/corrections">Past corrections</a> stay public. Please also tell us if any part of
       the site is hard for you to use.
     </p>
