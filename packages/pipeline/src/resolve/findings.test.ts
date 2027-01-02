@@ -253,7 +253,7 @@ describe('the field of a paper', () => {
     const biomaterials = subject('25', '2502');
     expect(fieldIds(biomaterials)).toEqual(['materials', 'materials/biomaterials']);
     expect(fieldIds(biomaterials, subject('27'))).toBe('another field');
-    expect(fieldIds(biomaterials, subject('13', '1306'))[0]).toBe('biology');
+    expect(fieldIds(biomaterials, subject('13', '1306'))[0]).toBe('cancer');
   });
 
   it('is its best subject in a field that is open', () => {
@@ -280,7 +280,7 @@ describe('the field of a paper', () => {
   it('is medicine and not engineering when a paper is about both', () => {
     const biomedical = subject('22', '2204');
     expect(fieldIds(biomedical)[0]).toBe('engineering');
-    expect(fieldIds(biomedical, subject('27', '2730'))[0]).toBe('medicine');
+    expect(fieldIds(biomedical, subject('27', '2705'))[0]).toBe('medicine');
   });
 
   it('is the narrower of two subjects when the first is a broad one', () => {

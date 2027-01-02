@@ -36,9 +36,9 @@
 /browse/field/social-sciences/anthropology /browse/field/archaeology/anthropology 301
 /browse/field/decision-sciences/statistics-probability-and-uncertainty /browse/field/statistics/statistical-methods 301
 # The arts became a field of their own on 2026-12-26.
-/browse/field/arts-and-humanities/literature-and-literary-theory /browse/field/arts/literature 301
+/browse/field/arts-and-humanities/literature-and-literary-theory /browse/field/literature 301
 /browse/field/arts-and-humanities/museology /browse/field/art-history/museums 301
-/browse/field/arts-and-humanities/music /browse/field/arts/music 301
+/browse/field/arts-and-humanities/music /browse/field/music 301
 /browse/field/arts-and-humanities/visual-arts-and-performing-arts /browse/field/art-history 301
 # Subjects that became fields of their own on 2026-12-26.
 /browse/field/psychology/decisions /browse/field/decision-sciences/decisions 301
@@ -88,6 +88,42 @@
 /browse/field/energy/energy-engineering-and-power-technology /browse/field/electrical-engineering/power 301
 /browse/field/energy/energy-storage /browse/field/electrical-engineering/energy-storage 301
 /browse/field/history/historical-events /browse/field/historical-events 301
+# Subjects that became fields on 2027-01-02. Short lists name their later pages, to save rules with a *.
+/browse/field/arts/literature /browse/field/literature 301
+/browse/field/arts/literature/2 /browse/field/literature 301
+/browse/field/arts/music /browse/field/music 301
+/browse/field/arts/film /browse/field/film 301
+/browse/field/arts /browse/field/literature 301
+/browse/field/medicine/genetics-clinical /browse/field/genetic-conditions 301
+/browse/field/medicine/oncology /browse/field/cancer/oncology 301
+/browse/field/biology/cancer-research /browse/field/cancer/cancer-research 301
+/browse/field/medicine/infectious-diseases /browse/field/infectious-diseases 301
+/browse/field/biology/biochemistry /browse/field/biochemistry-and-biophysics/biochemistry 301
+/browse/field/biology/biophysics /browse/field/biochemistry-and-biophysics/biophysics 301
+/browse/field/biology/biological-design /browse/field/biochemistry-and-biophysics/biological-design 301
+/browse/field/biology/biological-design/2 /browse/field/biochemistry-and-biophysics/biological-design 301
+/browse/field/biology/biological-design/3 /browse/field/biochemistry-and-biophysics/biological-design 301
+/browse/field/history/coded-documents /browse/field/decipherment/coded-documents 301
+/browse/field/linguistics/writing-systems /browse/field/decipherment/writing-systems 301
+/browse/field/linguistics/writing-systems/2 /browse/field/decipherment/writing-systems 301
+/browse/field/law-and-politics/conflict /browse/field/conflict 301
+/browse/field/physics/nuclear-and-high-energy-physics /browse/field/particle-physics 301
+/browse/field/physics/condensed-matter-physics /browse/field/condensed-matter-and-optics/condensed-matter 301
+/browse/field/physics/condensed-matter-physics/2 /browse/field/condensed-matter-and-optics/condensed-matter 301
+/browse/field/physics/atomic-and-molecular-physics-and-optics /browse/field/condensed-matter-and-optics/optics 301
+/browse/field/physics/atomic-and-molecular-physics-and-optics/2 /browse/field/condensed-matter-and-optics/optics 301
+/browse/field/social-sciences/geography-planning-and-development /browse/field/urban-planning/geography 301
+/browse/field/social-sciences/geography-planning-and-development/2 /browse/field/urban-planning/geography 301
+/browse/field/social-sciences/geography-planning-and-development/3 /browse/field/urban-planning/geography 301
+/browse/field/social-sciences/urban-studies /browse/field/urban-planning/cities 301
+/browse/field/social-sciences/urban-studies/2 /browse/field/urban-planning/cities 301
+/browse/field/engineering/mechanical-engineering /browse/field/mechanical-and-manufacturing/mechanical-engineering 301
+/browse/field/engineering/industrial-and-manufacturing-engineering /browse/field/mechanical-and-manufacturing/manufacturing 301
+/browse/field/engineering/safety-risk-reliability-and-quality /browse/field/mechanical-and-manufacturing/safety-and-reliability 301
+/browse/field/computer-science/robotics /browse/field/robotics 301
+/browse/field/computer-science/robotics/2 /browse/field/robotics 301
+/browse/field/computer-science/robotics/3 /browse/field/robotics 301
+/changes/feed/arts.xml /changes/feed/literature.xml 301
 # How long answers took became a part of the page about AI on 2026-12-26.
 /waits /ai 301
 # The page of disagreements became a filter on 2026-12-26.
@@ -128,9 +164,9 @@
 /browse/field/social-sciences/anthropology/* /browse/field/archaeology/anthropology 301
 /browse/field/decision-sciences/statistics-probability-and-uncertainty/* /browse/field/statistics/statistical-methods 301
 # The arts became a field of their own on 2026-12-26.
-/browse/field/arts-and-humanities/literature-and-literary-theory/* /browse/field/arts/literature 301
+/browse/field/arts-and-humanities/literature-and-literary-theory/* /browse/field/literature 301
 /browse/field/arts-and-humanities/museology/* /browse/field/art-history/museums 301
-/browse/field/arts-and-humanities/music/* /browse/field/arts/music 301
+/browse/field/arts-and-humanities/music/* /browse/field/music 301
 /browse/field/arts-and-humanities/visual-arts-and-performing-arts/* /browse/field/art-history 301
 # Subjects that became fields of their own on 2026-12-26.
 /browse/field/psychology/decisions/* /browse/field/decision-sciences/decisions 301
@@ -180,5 +216,16 @@
 /browse/field/energy/energy-engineering-and-power-technology/* /browse/field/electrical-engineering/power 301
 /browse/field/energy/energy-storage/* /browse/field/electrical-engineering/energy-storage 301
 /browse/field/history/historical-events/* /browse/field/historical-events 301
+# Subjects that became fields on 2027-01-02.
+/browse/field/arts/music/* /browse/field/music/:splat 301
+/browse/field/arts/film/* /browse/field/film/:splat 301
+/browse/field/arts/* /browse/field/literature 301
+/browse/field/medicine/genetics-clinical/* /browse/field/genetic-conditions/:splat 301
+/browse/field/medicine/oncology/* /browse/field/cancer/oncology/:splat 301
+/browse/field/biology/cancer-research/* /browse/field/cancer/cancer-research/:splat 301
+/browse/field/medicine/infectious-diseases/* /browse/field/infectious-diseases/:splat 301
+/browse/field/history/coded-documents/* /browse/field/decipherment/coded-documents/:splat 301
+/browse/field/law-and-politics/conflict/* /browse/field/conflict/:splat 301
+/browse/field/physics/nuclear-and-high-energy-physics/* /browse/field/particle-physics/:splat 301
 # The page of disagreements became a filter on 2026-12-26.
 /disagreements/* /browse/with/a-disagreement 301

@@ -27,9 +27,9 @@ it('has artificial intelligence as a field, which OpenAlex files under computer 
 
 it('has history as a field with parts of our own, and archaeology beside it', () => {
   expect(placeOfSubfield('1202')?.rows).toMatchObject([{ id: 'history' }]);
-  expect(placeOfOwnField('coded-documents')?.rows).toMatchObject([
+  expect(placeOfOwnField('manuscripts')?.rows).toMatchObject([
     { id: 'history' },
-    { id: 'history/coded-documents', parent_id: 'history' },
+    { id: 'history/manuscripts', parent_id: 'history' },
   ]);
   expect(placeOfSubfield('1204')).toMatchObject({ field: 'archaeology', tier: 'interpretive' });
   expect(OPEN_FIELDS.has('history')).toBe(true);
@@ -44,9 +44,9 @@ it('has linguistics as one field, which OpenAlex files in two places', () => {
   expect(OPEN_FIELDS.has('linguistics')).toBe(true);
   // Scholars argue for a reading of a script, and test a rule of grammar.
   expect(placeOfOwnField('writing-systems')).toMatchObject({
-    field: 'linguistics',
+    field: 'decipherment',
     tier: 'interpretive',
-    rows: [{ id: 'linguistics' }, { id: 'linguistics/writing-systems', parent_id: 'linguistics' }],
+    rows: [{ id: 'decipherment' }, { id: 'decipherment/writing-systems' }],
   });
   expect(placeOfOwnField('grammar')?.tier).toBe('empirical');
 });
@@ -62,7 +62,7 @@ it('has astronomy as a field with parts, which OpenAlex files under physics', ()
     rows: [{ id: 'astronomy' }, { id: 'astronomy/cosmology', parent_id: 'astronomy' }],
   });
   expect(placeOfCode('1912')?.rows.at(-1)?.id).toBe('astronomy/solar-system');
-  expect(placeOfCode('3106')?.rows[0]).toMatchObject({ id: 'physics', name: 'Physics' });
+  expect(placeOfCode('3109')?.rows[0]).toMatchObject({ id: 'physics', name: 'Physics' });
   expect(OPEN_FIELDS.has('astronomy')).toBe(true);
 });
 
@@ -76,11 +76,10 @@ it('has fluids and soft matter as parts of physics', () => {
 });
 
 it('has parts for the branches of computing and AI that OpenAlex lacks or files elsewhere', () => {
-  for (const id of ['robotics', 'databases'])
-    expect(placeOfCode(`own:${id}`)).toMatchObject({
-      field: '17',
-      rows: [{ id: 'computer-science' }, { id: `computer-science/${id}` }],
-    });
+  expect(placeOfCode('own:databases')).toMatchObject({
+    field: '17',
+    rows: [{ id: 'computer-science' }, { id: 'computer-science/databases' }],
+  });
   for (const id of ['machine-learning', 'ai-language', 'computer-vision'])
     expect(placeOfCode(`own:${id}`)?.rows).toMatchObject([
       { id: 'artificial-intelligence' },
@@ -90,9 +89,8 @@ it('has parts for the branches of computing and AI that OpenAlex lacks or files 
   expect(placeOfCode('1707')).toEqual(placeOfCode('own:computer-vision'));
 });
 
-it('files gene regulation and design under genetics, with its rules', () => {
-  for (const id of ['gene-regulation', 'biological-design'])
-    expect(placeOfCode(`own:${id}`)).toMatchObject({ field: '13', tier: 'empirical' });
+it('files gene regulation under genetics', () => {
+  expect(placeOfCode('own:gene-regulation')).toMatchObject({ field: '13', tier: 'empirical' });
 });
 
 it('files research on research as a part of the social sciences', () => {
@@ -125,15 +123,22 @@ it('files small fields about care as parts of a larger one, which keep the rules
 
 it('has fields that readers look for, and keeps the rules for medicine in those about health', () => {
   const lists = {
+    '1303': 'biochemistry-and-biophysics/biochemistry',
+    '1304': 'biochemistry-and-biophysics/biophysics',
+    '1306': 'cancer/cancer-research',
     '1307': 'cell-biology/cells',
     '2307': 'pharmacology/chemical-hazards',
+    '2716': 'genetic-conditions',
+    '2725': 'infectious-diseases',
+    '2730': 'cancer/oncology',
     '2738': 'mental-health/psychiatry',
     '3004': 'pharmacology/drugs',
     '3005': 'pharmacology/toxicology',
     '3203': 'mental-health/clinical-psychology',
+    'own:biological-design': 'biochemistry-and-biophysics/biological-design',
   };
-  for (const [subfield, id] of Object.entries(lists)) {
-    const place = placeOfSubfield(subfield);
+  for (const [code, id] of Object.entries(lists)) {
+    const place = placeOfCode(code);
     expect(place?.rows.at(-1)?.id).toBe(id);
     const follows = place?.rows.some((row) => followsMedicalRules(row.openalex_id));
     expect(follows, id).toBe(true);
@@ -176,7 +181,19 @@ it('lifts a subject to a field of its own, with its parts and its old numbers', 
     '2205': 'civil-engineering/structures',
     '2208': 'electrical-engineering/electronics',
     '2215': 'civil-engineering/buildings',
+    '2209': 'mechanical-and-manufacturing/manufacturing',
+    '2210': 'mechanical-and-manufacturing/mechanical-engineering',
+    '2213': 'mechanical-and-manufacturing/safety-and-reliability',
     '2216': 'civil-engineering/architecture',
+    '3104': 'condensed-matter-and-optics/condensed-matter',
+    '3106': 'particle-physics',
+    '3107': 'condensed-matter-and-optics/optics',
+    '3305': 'urban-planning/geography',
+    '3322': 'urban-planning/cities',
+    'own:coded-documents': 'decipherment/coded-documents',
+    'own:conflict': 'conflict',
+    'own:film': 'film',
+    'own:robotics': 'robotics',
     'own:historical-events': 'historical-events',
     'own:software-verification': 'software/software-verification',
   };
@@ -215,8 +232,8 @@ it('has a place for the subjects of the third outside review', () => {
 
 it('has the arts beside philosophy and religion', () => {
   for (const [subfield, id] of [
-    ['1208', 'arts/literature'],
-    ['1210', 'arts/music'],
+    ['1208', 'literature'],
+    ['1210', 'music'],
     ['1213', 'art-history/works-of-art'],
     ['1211', 'arts-and-humanities/philosophy'],
   ] as const) {

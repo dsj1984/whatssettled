@@ -71,6 +71,13 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
       /\b(?:rivers?|riverine|riverbed|streams?|lakes?|\w*hydropeak\w*|environmental flows|macroinvertebrates)\b/i,
     ],
   ],
+  // Lands that old maps show and nobody finds say nothing about cities or maps of today.
+  'urban-planning/geography': [
+    [
+      'phantom-islands',
+      /\breally there\?$|^(?:Buenaventura River|Inland sea of Australia|Island of California|Mountains of Kong|Strait of Anian|Terra Australis)$/,
+    ],
+  ],
   'transportation/travel': [
     ['road-safety', /\b(?:red light cameras|road accidents|road user safety)\b/i],
   ],
@@ -122,7 +129,7 @@ const ALSO_BY_TITLE: readonly {
   {
     part: 'own:soft-matter',
     words: /\b(?:liquid crystals?|colloid\w*)\b/i,
-    from: ['physics/condensed-matter-physics'],
+    from: ['condensed-matter-and-optics/condensed-matter'],
   },
   {
     part: 'own:architecture',
@@ -223,8 +230,8 @@ const ALSO_BY_TITLE: readonly {
       'chemistry',
       'electrical-engineering',
       'materials/electronic-optical-and-magnetic-materials',
-      'physics/atomic-and-molecular-physics-and-optics',
-      'physics/condensed-matter-physics',
+      'condensed-matter-and-optics/optics',
+      'condensed-matter-and-optics/condensed-matter',
     ],
   },
   {
@@ -238,7 +245,7 @@ const ALSO_BY_TITLE: readonly {
       'environment',
       'materials',
       'pharmacology/chemical-hazards',
-      'physics/condensed-matter-physics',
+      'condensed-matter-and-optics/condensed-matter',
     ],
   },
   {
@@ -278,7 +285,7 @@ const ALSO_BY_TITLE: readonly {
   {
     part: '2504',
     words: /\b(?:superconduct\w+|ferro(?:electric|magnet)\w*|semiconductor\w*|dielectric\w*)\b/i,
-    from: ['chemistry', 'electrical-engineering', 'physics/condensed-matter-physics'],
+    from: ['chemistry', 'electrical-engineering', 'condensed-matter-and-optics/condensed-matter'],
   },
   {
     part: 'own:fluids',
@@ -478,23 +485,19 @@ const ALSO_BY_TITLE: readonly {
       'agriculture-and-biology/veterinary-medicine',
       'biology',
       'medicine/dentistry',
-      'medicine/infectious-diseases',
+      'infectious-diseases',
     ],
   },
   {
     part: '2405',
     words:
       /\b(?:malaria|(?<!brood )parasit\w+|schistosom\w+|leishman\w+|hookworms?|Chagas|sleeping sickness)\b/i,
-    from: [
-      'agriculture-and-biology/veterinary-medicine',
-      'medicine/infectious-diseases',
-      'zoology/animals',
-    ],
+    from: ['agriculture-and-biology/veterinary-medicine', 'infectious-diseases', 'zoology/animals'],
   },
   {
     part: '2406',
     words: /\b(?:virus\w*|viral|HIV|influenza|COVID-19|SARS-CoV-2|measles|hepatitis [BC])\b/i,
-    from: ['biology', 'medicine/infectious-diseases'],
+    from: ['biology', 'infectious-diseases'],
   },
   // Studies of robots, AI and screens come from every field that uses them.
   {
@@ -629,7 +632,7 @@ const ALSO_BY_TITLE: readonly {
       'business',
       'climate',
       'energy',
-      'engineering/industrial-and-manufacturing-engineering',
+      'mechanical-and-manufacturing/manufacturing',
       'immunology-and-microbiology',
       'medicine',
       'public-health',
@@ -670,7 +673,11 @@ const ALSO_BY_TITLE: readonly {
     part: '1507',
     words:
       /\b(?:bubbles?|boiling well|cooling by evaporation|heat transfer|jets of fluid|jet of liquid|tiny jets)\b/i,
-    from: ['civil-engineering/buildings', 'engineering/mechanical-engineering', 'physics/fluids'],
+    from: [
+      'civil-engineering/buildings',
+      'mechanical-and-manufacturing/mechanical-engineering',
+      'physics/fluids',
+    ],
   },
   {
     part: '2206',
@@ -681,7 +688,7 @@ const ALSO_BY_TITLE: readonly {
       'chemical-engineering/filtration-and-separation',
       'civil-engineering/architecture',
       'electrical-engineering/energy-storage',
-      'engineering/mechanical-engineering',
+      'mechanical-and-manufacturing/mechanical-engineering',
       'physics/measurement',
     ],
   },
@@ -768,16 +775,31 @@ const ALSO_BY_TITLE: readonly {
   },
 ];
 
-const isIn = (id: string, from: readonly string[]) =>
-  from.some((each) => id === each || id.startsWith(`${each}/`));
+/** Fields that were a part of a larger one. A rule that looks in the larger one means them too. */
+const LIFTED: Readonly<Record<string, string>> = {
+  'biochemistry-and-biophysics': 'biology',
+  cancer: 'medicine',
+  'condensed-matter-and-optics': 'physics',
+  conflict: 'law-and-politics',
+  'infectious-diseases': 'medicine',
+  'mechanical-and-manufacturing': 'engineering',
+  'particle-physics': 'physics',
+  robotics: 'computer-science',
+  'urban-planning': 'social-sciences',
+};
+
+const isIn = (id: string, from: readonly string[]) => {
+  const larger = LIFTED[id.split('/')[0] ?? ''];
+  return from.some((each) => id === each || id.startsWith(`${each}/`) || larger === each);
+};
 
 /** Lists of thousands of names, where a word is part of the name of a gene or an animal. */
 const NAMES = [
-  'biology/cancer-research',
+  'cancer/cancer-research',
   'biology/genetics',
   'biology/molecular-biology',
   'conservation/lost-species',
-  'medicine/genetics-clinical',
+  'genetic-conditions',
 ];
 
 /**

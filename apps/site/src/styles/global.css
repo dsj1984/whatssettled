@@ -1819,8 +1819,8 @@ body[data-area="all"] {
 
   /* home */
   /*
-   * The page is about 82.25rem tall on a desktop while agents work. A taller window shares
-   * its spare height between the parts. A shorter one takes up to 9.75rem out of them, a
+   * The page is about 85.75rem tall on a desktop while agents work. A taller window shares
+   * its spare height between the parts. A shorter one takes up to 13.25rem out of them, a
    * little from each, so that the whole page with its footer fits a window of 73.7rem.
    */
   body:has(.hero) {
@@ -1831,12 +1831,12 @@ body[data-area="all"] {
   }
   @media (min-width: 72rem) {
     body:has(.hero) {
-      --snug: clamp(0rem, 83.5rem - 100vh, 9.75rem);
+      --snug: clamp(0rem, 87rem - 100vh, 13.25rem);
       --foot-above: calc(3rem - var(--snug) * 0.14);
       --foot-pad: calc(1.5rem - var(--snug) * 0.027);
     }
     main:has(.hero) {
-      --air: clamp(0rem, (100vh - 82.25rem) * 0.4, 3.5rem);
+      --air: clamp(0rem, (100vh - 85.75rem) * 0.4, 3.5rem);
     }
   }
   .hero {
