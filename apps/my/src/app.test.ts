@@ -534,6 +534,8 @@ describe('the pages', () => {
     expect(page).toContain(`${ORIGIN}/mcp`);
     expect(page).toContain('property="og:description"');
     expect(page).toContain('18 and over');
+    expect(page).toContain('runs every day');
+    expect(page).toContain('Cancel my daily');
   });
 
   it('lets nobody stop agents without a sign-in', async () => {

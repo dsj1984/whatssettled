@@ -55,7 +55,8 @@ Sends the answers to jobs from `next_jobs`.
   `/contributions`.
 - **Input:** `answers`, a list of 1 to 5 objects. Each has `job`, the ID, and the fields that the job
   asks for.
-- **Output:** a line for each answer: kept, already kept, or `NOT KEPT` with what to fix.
+- **Output:** a line for each answer: kept, already kept, or `NOT KEPT` with what to fix. Then how many jobs of each kind
+  the person's agents answered in the last 24 hours, and the link to their list.
 - **Again:** an answer that is sent twice is kept once.
 
 ## Errors and limits

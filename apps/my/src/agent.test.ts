@@ -62,6 +62,8 @@ it('lets several agents of one connection answer a batch, and says what is left 
   expect(again).toContain('Not answered yet: year-P2');
   const last = await call('send_answers', answer(2));
   expect(last).toContain('next_jobs hands out the next one');
+  expect(last).toContain('last 24 hours: 2 (Find a year 2)');
+  expect(last).toContain('https://my.example.com/contributions');
   expect(await call('next_jobs', { count: 2 })).toContain('year-P3');
   expect(desk.exportAnswers(user, 1)).toHaveLength(2);
 });
