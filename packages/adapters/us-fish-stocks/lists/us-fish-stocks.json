@@ -1,0 +1,3385 @@
+{
+  "stocks": [
+    {
+      "stock": "Atlantic sharpnose shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.08"
+    },
+    {
+      "stock": "Atlantic sharpnose shark - Gulf of America",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.02"
+    },
+    {
+      "stock": "Blacknose shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.43-0.64"
+    },
+    {
+      "stock": "Blacktip shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.16"
+    },
+    {
+      "stock": "Blacktip shark - Gulf of America",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.62"
+    },
+    {
+      "stock": "Finetooth shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.30"
+    },
+    {
+      "stock": "Great hammerhead - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Lemon shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Sandbar shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.774"
+    },
+    {
+      "stock": "Scalloped hammerhead - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.45"
+    },
+    {
+      "stock": "Smooth dogfish - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.286"
+    },
+    {
+      "stock": "Smooth hammerhead - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Caribbean spiny lobster - Puerto Rico",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "No",
+      "overfishing": "Yes",
+      "ratio": "1.07"
+    },
+    {
+      "stock": "Caribbean spiny lobster - St. Croix",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.961"
+    },
+    {
+      "stock": "Caribbean spiny lobster - St. Thomas / St. John",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.549"
+    },
+    {
+      "stock": "Gag - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.068"
+    },
+    {
+      "stock": "Gray snapper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.845"
+    },
+    {
+      "stock": "Gray triggerfish - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.58"
+    },
+    {
+      "stock": "Greater amberjack - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.34"
+    },
+    {
+      "stock": "Hogfish - Eastern Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.359"
+    },
+    {
+      "stock": "Lane snapper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "Yes",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Red grouper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.8"
+    },
+    {
+      "stock": "Red snapper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.70"
+    },
+    {
+      "stock": "Tilefish - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Vermilion snapper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.748"
+    },
+    {
+      "stock": "Yellowedge grouper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.106"
+    },
+    {
+      "stock": "Brown shrimp - Gulf of America",
+      "plan": "Shrimp Fishery of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "4.393"
+    },
+    {
+      "stock": "Pink shrimp - Gulf of America",
+      "plan": "Shrimp Fishery of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.65"
+    },
+    {
+      "stock": "Royal red shrimp - Gulf of America",
+      "plan": "Shrimp Fishery of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "White shrimp - Gulf of America",
+      "plan": "Shrimp Fishery of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.759"
+    },
+    {
+      "stock": "Atlantic surfclam - Mid-Atlantic Coast",
+      "plan": "Atlantic Surfclam and Ocean Quahog",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.95"
+    },
+    {
+      "stock": "Ocean quahog - Atlantic Coast",
+      "plan": "Atlantic Surfclam and Ocean Quahog",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.08"
+    },
+    {
+      "stock": "Bluefish - Atlantic Coast",
+      "plan": "Bluefish",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.89"
+    },
+    {
+      "stock": "Atlantic mackerel - Gulf of Maine / Cape Hatteras",
+      "plan": "Mackerel, Squid and Butterfish",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.123"
+    },
+    {
+      "stock": "Butterfish - Gulf of Maine / Cape Hatteras",
+      "plan": "Mackerel, Squid and Butterfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.217"
+    },
+    {
+      "stock": "Longfin inshore squid - Georges Bank / Cape Hatteras",
+      "plan": "Mackerel, Squid and Butterfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "2.873"
+    },
+    {
+      "stock": "Northern shortfin squid - Northwestern Atlantic Coast",
+      "plan": "Mackerel, Squid and Butterfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Black sea bass - Mid-Atlantic Coast",
+      "plan": "Summer Flounder, Scup and Black Sea Bass",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.84"
+    },
+    {
+      "stock": "Scup - Atlantic Coast",
+      "plan": "Summer Flounder, Scup and Black Sea Bass",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "3.234"
+    },
+    {
+      "stock": "Summer flounder - Mid-Atlantic Coast",
+      "plan": "Summer Flounder, Scup and Black Sea Bass",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.834"
+    },
+    {
+      "stock": "Tilefish - Mid-Atlantic Coast",
+      "plan": "Tilefish",
+      "overfished": "No",
+      "overfishing": "Yes",
+      "ratio": "0.58"
+    },
+    {
+      "stock": "Atlantic herring - Northwestern Atlantic Coast",
+      "plan": "Atlantic Herring",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.257"
+    },
+    {
+      "stock": "Sea scallop - Northwestern Atlantic Coast",
+      "plan": "Atlantic Sea Scallop",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.433"
+    },
+    {
+      "stock": "Acadian redfish - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.431"
+    },
+    {
+      "stock": "American plaice - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.948"
+    },
+    {
+      "stock": "Atlantic cod - Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.07"
+    },
+    {
+      "stock": "Atlantic cod - Gulf of Maine",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.06-0.09"
+    },
+    {
+      "stock": "Atlantic halibut - Northwestern Atlantic Coast",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Unknown",
+      "ratio": "0.03"
+    },
+    {
+      "stock": "Haddock - Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.351"
+    },
+    {
+      "stock": "Haddock - Gulf of Maine",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.942"
+    },
+    {
+      "stock": "Pollock - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.135"
+    },
+    {
+      "stock": "Red hake - Southern Georges Bank / Mid-Atlantic",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.373"
+    },
+    {
+      "stock": "Silver hake - Gulf of Maine / Northern Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "4.461"
+    },
+    {
+      "stock": "Silver hake - Southern Georges Bank / Mid-Atlantic",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.895"
+    },
+    {
+      "stock": "White hake - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.692"
+    },
+    {
+      "stock": "Winter flounder - Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.600"
+    },
+    {
+      "stock": "Winter flounder - Gulf of Maine",
+      "plan": "Northeast Multispecies",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Winter flounder - Southern New England / Mid-Atlantic",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.01"
+    },
+    {
+      "stock": "Witch flounder - Northwestern Atlantic Coast",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Yellowtail flounder - Cape Cod / Gulf of Maine",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.997"
+    },
+    {
+      "stock": "Yellowtail flounder - Southern New England / Mid-Atlantic",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.04"
+    },
+    {
+      "stock": "Little skate - Georges Bank / Southern New England",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.66"
+    },
+    {
+      "stock": "Winter skate - Georges Bank / Southern New England",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.71"
+    },
+    {
+      "stock": "Goosefish - Gulf of Maine / Northern Georges Bank",
+      "plan": "Monkfish",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Goosefish - Southern Georges Bank / Mid-Atlantic",
+      "plan": "Monkfish",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Spiny dogfish - Atlantic Coast",
+      "plan": "Spiny Dogfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.015"
+    },
+    {
+      "stock": "Golden king crab - Aleutian Islands",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.094 0.827"
+    },
+    {
+      "stock": "Red king crab - Bristol Bay",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.947"
+    },
+    {
+      "stock": "Red king crab - Norton Sound",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.240"
+    },
+    {
+      "stock": "Snow crab - Bering Sea",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.555"
+    },
+    {
+      "stock": "Southern Tanner crab - Bering Sea",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.039"
+    },
+    {
+      "stock": "Alaska plaice - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.422"
+    },
+    {
+      "stock": "Arrowtooth flounder - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.583"
+    },
+    {
+      "stock": "Atka mackerel - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.391"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Flathead Sole Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.077"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Rock Sole Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.612"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Skate Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.065"
+    },
+    {
+      "stock": "Greenland halibut - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.243"
+    },
+    {
+      "stock": "Kamchatka flounder - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.519"
+    },
+    {
+      "stock": "Northern rockfish - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.026"
+    },
+    {
+      "stock": "Pacific cod - Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Pacific cod - Bering Sea",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.135"
+    },
+    {
+      "stock": "Pacific ocean perch - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.507"
+    },
+    {
+      "stock": "Walleye pollock - Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.330"
+    },
+    {
+      "stock": "Walleye pollock - Bogoslof",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Walleye pollock - Eastern Bering Sea",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.641"
+    },
+    {
+      "stock": "Yellowfin sole - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.699"
+    },
+    {
+      "stock": "Sablefish - Eastern Bering Sea / Aleutian Islands / Gulf of Alaska",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area / Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.492"
+    },
+    {
+      "stock": "Arrowtooth flounder - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.050"
+    },
+    {
+      "stock": "Dusky rockfish - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.794"
+    },
+    {
+      "stock": "Flathead sole - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.834"
+    },
+    {
+      "stock": "Gulf of Alaska Blackspotted and Rougheye Rockfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.731"
+    },
+    {
+      "stock": "Gulf of Alaska Demersal Shelf Rockfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Gulf of Alaska Shallow Water Flatfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.438 2.40 1.861 2.191"
+    },
+    {
+      "stock": "Gulf of Alaska Thornyhead Rockfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Northern rockfish - Western / Central Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.458"
+    },
+    {
+      "stock": "Pacific cod - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.909"
+    },
+    {
+      "stock": "Pacific ocean perch - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.914"
+    },
+    {
+      "stock": "Rex sole - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.794 2.19"
+    },
+    {
+      "stock": "Shortraker rockfish - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Walleye pollock - Western / Central / West Yakutat Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.614"
+    },
+    {
+      "stock": "Northern anchovy - Southern Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Pacific chub mackerel - Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Pacific sardine - Northern Subpopulation",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Arrowtooth flounder - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "4.436"
+    },
+    {
+      "stock": "Aurora rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.594"
+    },
+    {
+      "stock": "Big skate - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.980"
+    },
+    {
+      "stock": "Black rockfish - California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.051 0.911"
+    },
+    {
+      "stock": "Black rockfish - Oregon",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.131"
+    },
+    {
+      "stock": "Blackgill rockfish - Southern California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.037"
+    },
+    {
+      "stock": "Bocaccio - Southern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.215"
+    },
+    {
+      "stock": "Brown rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.064"
+    },
+    {
+      "stock": "Cabezon - California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.629 1.234"
+    },
+    {
+      "stock": "Cabezon - Northern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.321"
+    },
+    {
+      "stock": "California Blue and Deacon Rockfish Complex",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "0.933"
+    },
+    {
+      "stock": "California scorpionfish - Southern California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.358"
+    },
+    {
+      "stock": "Canary rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.877"
+    },
+    {
+      "stock": "Chilipepper - Southern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.599"
+    },
+    {
+      "stock": "Cowcod - Southern California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.856"
+    },
+    {
+      "stock": "Darkblotched rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.001"
+    },
+    {
+      "stock": "Dover sole - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "3.123"
+    },
+    {
+      "stock": "English sole - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "3.516"
+    },
+    {
+      "stock": "Kelp greenling - Oregon",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.990"
+    },
+    {
+      "stock": "Lingcod - Northern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.604"
+    },
+    {
+      "stock": "Lingcod - Southern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.985"
+    },
+    {
+      "stock": "Longnose skate - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.825"
+    },
+    {
+      "stock": "Longspine thornyhead - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.880"
+    },
+    {
+      "stock": "Northern California Gopher / Black-and-Yellow Rockfish Complex",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "2.189"
+    },
+    {
+      "stock": "Oregon Blue and Deacon Rockfish Complex",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.714"
+    },
+    {
+      "stock": "Pacific ocean perch - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.916"
+    },
+    {
+      "stock": "Pacific sanddab - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Petrale sole - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.349"
+    },
+    {
+      "stock": "Rex sole - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "3.05"
+    },
+    {
+      "stock": "Sablefish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.575"
+    },
+    {
+      "stock": "Sharpchin rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.7"
+    },
+    {
+      "stock": "Shortbelly rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.667"
+    },
+    {
+      "stock": "Shortspine thornyhead - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.984"
+    },
+    {
+      "stock": "Spiny dogfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.045"
+    },
+    {
+      "stock": "Stripetail rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Vermilion rockfish and Sunset rockfish Complex - California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "1.068 1.205"
+    },
+    {
+      "stock": "Widow rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.299"
+    },
+    {
+      "stock": "Yellowtail rockfish - Northern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.880"
+    },
+    {
+      "stock": "Chinook salmon - California Central Valley: Sacramento River Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.768"
+    },
+    {
+      "stock": "Chinook salmon - Northern California Coast: Klamath (fall)",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.687"
+    },
+    {
+      "stock": "Dolphinfish - Southern Atlantic Coast",
+      "plan": "Dolphin and Wahoo Fishery of the Atlantic",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Brown rock shrimp - Southern Atlantic Coast",
+      "plan": "Shrimp Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Brown shrimp - Southern Atlantic Coast",
+      "plan": "Shrimp Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "6.650"
+    },
+    {
+      "stock": "Pink shrimp - Southern Atlantic Coast",
+      "plan": "Shrimp Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "5.393"
+    },
+    {
+      "stock": "White shrimp - Southern Atlantic Coast",
+      "plan": "Shrimp Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "8.333"
+    },
+    {
+      "stock": "Black sea bass - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.713"
+    },
+    {
+      "stock": "Blueline tilefish - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.056"
+    },
+    {
+      "stock": "Gag - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.150"
+    },
+    {
+      "stock": "Gray triggerfish - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Greater amberjack - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.10"
+    },
+    {
+      "stock": "Red grouper - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.286"
+    },
+    {
+      "stock": "Red porgy - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.27"
+    },
+    {
+      "stock": "Red snapper - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "0.44"
+    },
+    {
+      "stock": "Scamp and Yellowmouth Grouper Complex - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Snowy grouper - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "0.362"
+    },
+    {
+      "stock": "Tilefish - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.945"
+    },
+    {
+      "stock": "Vermilion snapper - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.131"
+    },
+    {
+      "stock": "Cobia - Gulf of America",
+      "plan": "Coastal Migratory Pelagic Resources of the Gulf of America and South Atlantic",
+      "overfished": "No",
+      "overfishing": "Yes",
+      "ratio": "0.689"
+    },
+    {
+      "stock": "King mackerel - Gulf of America",
+      "plan": "Coastal Migratory Pelagic Resources of the Gulf of America and South Atlantic",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.922"
+    },
+    {
+      "stock": "King mackerel - Southern Atlantic Coast",
+      "plan": "Coastal Migratory Pelagic Resources of the Gulf of America and South Atlantic",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.735"
+    },
+    {
+      "stock": "Spanish mackerel - Gulf of America",
+      "plan": "Coastal Migratory Pelagic Resources of the Gulf of America and South Atlantic",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "0.828"
+    },
+    {
+      "stock": "Spanish mackerel - Southern Atlantic Coast",
+      "plan": "Coastal Migratory Pelagic Resources of the Gulf of America and South Atlantic",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.05"
+    },
+    {
+      "stock": "Black grouper - Southern Atlantic Coast / Gulf of America",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region / Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.4"
+    },
+    {
+      "stock": "Mutton snapper - Southern Atlantic Coast / Gulf of America",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region / Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.132"
+    },
+    {
+      "stock": "Yellowtail snapper - Southern Atlantic Coast / Gulf of America",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region / Reef Fish Resources of the Gulf of America",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.386"
+    },
+    {
+      "stock": "Flame snapper and Ruby snapper Complex - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.536"
+    },
+    {
+      "stock": "Green jobfish - Main Hawaiian Islands",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "2.452"
+    },
+    {
+      "stock": "Main Hawaiian Islands Deep 7 Bottomfish Multi-species Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.713"
+    },
+    {
+      "stock": "Spanner crab - Main Hawaiian Islands",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "not estimated"
+    },
+    {
+      "stock": "Guam Bottomfish Multi-species Complex",
+      "plan": "Mariana Archipelago Ecosystem",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "0.80"
+    },
+    {
+      "stock": "Northern Mariana Islands Bottomfish Multi-species Complex",
+      "plan": "Mariana Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "1.08"
+    },
+    {
+      "stock": "Albacore - North Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bigeye tuna - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 27 of plan"
+    },
+    {
+      "stock": "Blacknose shark - Gulf of America",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Blue marlin - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 25 of 28-year plan"
+    },
+    {
+      "stock": "Blue shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bluefin tuna - Western Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bonnethead - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bonnethead - Gulf of America",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bull shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Dusky shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "Year 18 of 100-year plan"
+    },
+    {
+      "stock": "Gulf Smoothhound Complex",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Longbill spearfish - Western Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Nurse shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Oceanic whitetip shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Porbeagle - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 18 of 100-year plan"
+    },
+    {
+      "stock": "Roundscale spearfish - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sailfish - Western Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 27 of plan"
+    },
+    {
+      "stock": "Shortfin mako - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "Year 7 of plan"
+    },
+    {
+      "stock": "Silky shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Skipjack tuna - Western Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Spinner shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Swordfish - North Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Thresher shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Tiger shark - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "White marlin - Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 25 of plan"
+    },
+    {
+      "stock": "Yellowfin tuna - Western Atlantic",
+      "plan": "Consolidated Atlantic Highly Migratory Species",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Great barracuda - Puerto Rico",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Angelfishes Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Coral Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Dolphinfish Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Grouper Unit 3",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Grouper Unit 4",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Grouper Unit 5",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Grouper Unit 6",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Grunts Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Jacks Unit 1",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Jacks Unit 2",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Jacks Unit 3",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Mackerel Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Parrotfish Unit 1",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Parrotfish Unit 2",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Rays Unit 1",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Rays Unit 2",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Rays Unit 3",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Sea Cucumbers Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Sea Urchin Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 1",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 2",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 3",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 4",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 5",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Snapper Unit 6",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Surgeonfishes Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Triggerfishes Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Tuna Complex",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Wrasses Unit 1",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Puerto Rico Wrasses Unit 2",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Tripletail - Puerto Rico",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wahoo - Puerto Rico",
+      "plan": "Puerto Rico Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Dolphinfish - St. Croix",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Angelfishes Complex",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Coral Complex",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Grouper Unit 3",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Grouper Unit 4",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Grouper Unit 5",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Grouper Unit 6",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Grunts",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Parrotfish Unit 1",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Parrotfish Unit 2",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Sea Cucumbers Complex",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Sea Urchin Complex",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 1",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 2",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 3",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 4",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 5",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Snapper Unit 6",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Squirrelfish",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Surgeonfish Complex",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Croix Triggerfish",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wahoo - St. Croix",
+      "plan": "St. Croix Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Dolphinfish - St. Thomas / St. John",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Angelfish",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Coral Complex",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Grouper Unit 3",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Grouper Unit 4",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Grouper Unit 5",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Grunt Unit 1",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Grunt Unit 2",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Jacks",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Parrotfish Unit 1",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Parrotfish Unit 2",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Porgies",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Sea Cucumbers Complex",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Sea Urchins Complex",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Snapper Unit 1",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Snapper Unit 2",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Snapper Unit 3",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Snapper Unit 4",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Surgeonfish",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Triggerfish",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "St. Thomas / St. John Wrasses",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wahoo - St. Thomas / St. John",
+      "plan": "St. Thomas and St. John Fishery Management Plan",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Queen conch - Caribbean",
+      "plan": "Puerto Rico FMP / St. Croix FMP / St. Thomas and St. John FMP",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 21 of 15-year plan"
+    },
+    {
+      "stock": "Goliath grouper - Caribbean",
+      "plan": "Puerto Rico FMP / St. Croix FMP / St. Thomas and St. John FMP",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 21 of 30-year plan"
+    },
+    {
+      "stock": "Nassau grouper - Caribbean",
+      "plan": "Puerto Rico FMP / St. Croix FMP / St. Thomas and St. John FMP",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 21 of 25-year plan"
+    },
+    {
+      "stock": "Black corals (Antipatharia) - Gulf of America",
+      "plan": "Coral and Coral Reefs of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Fire corals (Milleporidae) - Gulf of America",
+      "plan": "Coral and Coral Reefs of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Hydrocorals (Stylasteridae) - Gulf of America",
+      "plan": "Coral and Coral Reefs of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sea fans (Gorgonia spp.) - Gulf of America",
+      "plan": "Coral and Coral Reefs of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Stony corals (Scleractinia) - Gulf of America",
+      "plan": "Coral and Coral Reefs of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Red drum - Gulf of America",
+      "plan": "Red Drum Fishery of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Cubera snapper - Gulf of America",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of America Deep Water Grouper Complex",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of America Jacks Complex",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of America Mid-Water Snapper Complex",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of America Shallow Water Grouper Complex",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of America Tilefishes Complex",
+      "plan": "Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Atlantic chub mackerel - Mid-Atlantic Coast",
+      "plan": "Mackerel, Squid and Butterfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Blueline tilefish - Mid-Atlantic Coast",
+      "plan": "Tilefish",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Atlantic salmon - Gulf of Maine & Status",
+      "plan": "Atlantic Salmon",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Red deepsea crab - Northwestern Atlantic",
+      "plan": "Deep-Sea Red Crab",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Atlantic wolffish - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 16 of plan"
+    },
+    {
+      "stock": "Ocean pout - Northwestern Atlantic Coast",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 7 of 10-year plan"
+    },
+    {
+      "stock": "Offshore hake - Northwestern Atlantic Coast",
+      "plan": "Northeast Multispecies",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Red hake - Gulf of Maine / Northern Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Windowpane - Gulf of Maine / Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 7 of 10-year plan"
+    },
+    {
+      "stock": "Windowpane - Southern New England / Mid-Atlantic",
+      "plan": "Northeast Multispecies",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Yellowtail flounder - Georges Bank",
+      "plan": "Northeast Multispecies",
+      "overfished": "Yes",
+      "overfishing": "Unknown",
+      "ratio": "Year 20 of 26-year plan"
+    },
+    {
+      "stock": "Barndoor skate - Georges Bank / Southern New England",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Clearnose skate - Southern New England / Mid-Atlantic",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Rosette skate - Southern New England / Mid-Atlantic",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Smooth skate - Gulf of Maine",
+      "plan": "Northeast Skate Complex",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Thorny skate - Gulf of Maine",
+      "plan": "Northeast Skate Complex",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 23 of 25-year plan"
+    },
+    {
+      "stock": "Blue king crab - Pribilof Islands",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 11 of plan"
+    },
+    {
+      "stock": "Blue king crab - Saint Matthew Island",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 6 of 26-year plan"
+    },
+    {
+      "stock": "Golden king crab - Pribilof Islands",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Red king crab - Pribilof Islands",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Red king crab - Western Aleutian Islands",
+      "plan": "Bering Sea/Aleutian Islands King and Tanner Crabs",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Arctic cod - Arctic Management Area",
+      "plan": "Fish Resources of the Arctic Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Saffron cod - Arctic Management Area",
+      "plan": "Fish Resources of the Arctic Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Snow crab - Arctic Management Area",
+      "plan": "Fish Resources of the Arctic Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Blackspotted and Rougheye Rockfish Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Octopus Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Other Flatfish Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Other Rockfish Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bering Sea / Aleutian Islands Shark Complex",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Shortraker rockfish - Bering Sea / Aleutian Islands",
+      "plan": "Groundfish of the Bering Sea and Aleutian Islands Management Area",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Atka mackerel - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Big skate - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of Alaska Deepwater Flatfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of Alaska Octopus Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of Alaska Other Rockfish Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of Alaska Shark Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Gulf of Alaska Skate Complex",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Longnose skate - Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Walleye pollock - Southeast Gulf of Alaska",
+      "plan": "Groundfish of the Gulf of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Alaska Coho Salmon Assemblage",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Eastern North Pacific Far North Migrating",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Aggregate Chinook salmon (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sockeye salmon - Kenai Late Run (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sockeye salmon - Kasliof River (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sockeye salmon - Aggregate Other sockeye salmon stock complex (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Aggregate Coho salmon Complex (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Aggregate Chum salmon Complex (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Aggregate Pink salmon Complex (Cook Inlet EEZ)",
+      "plan": "Salmon Fisheries in the EEZ off the Coast of Alaska",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Weathervane scallop - Alaska",
+      "plan": "Scallop Fishery off Alaska",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Jack mackerel - Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Krill (Euphausiacea) - Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Northern anchovy - Northern Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Opalescent inshore squid - Pacific Coast",
+      "plan": "Coastal Pelagic Species",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Black rockfish - Washington",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "China rockfish - Central Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "China rockfish - Northern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "China rockfish - Southern Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Copper rockfish - California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Copper rockfish - Oregon and Washington",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Greenspotted rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Greenstriped rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Nearshore Rockfish North",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Nearshore Rockfish South",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Shelf Rockfish North",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Shelf Rockfish South",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Slope Rockfish North",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Minor Slope Rockfish South",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Other Fish",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Other Flatfish",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Coast Blackspotted and Rougheye Rockfish Complex",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific cod - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific hake - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Quillback rockfish - California",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Quillback rockfish - Oregon",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Quillback rockfish - Washington",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Splitnose rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Squarespot rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Starry flounder - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Vermilion rockfish - Oregon and Washington",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Yelloweye rockfish - Pacific Coast",
+      "plan": "Pacific Coast Groundfish",
+      "overfished": "No - Rebuilding",
+      "overfishing": "No",
+      "ratio": "Year 21 of 25-year plan"
+    },
+    {
+      "stock": "Chinook salmon - Columbia River Basin: Upper River Bright Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Columbia River Basin: Upper River Summer",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Northern California Coast: Klamath River Spring",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Northern California Coast: Smith River",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Oregon Coast: Central and Northern Oregon",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Oregon Coast: Southern Oregon",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Grays Harbor Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Grays Harbor Spring",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Hoh Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Hoh Spring/Summer",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Hoko Summer/Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Queets Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Queets Spring/Summer",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No - Rebuilding",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Quillayute Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Quillayute Spring/Summer",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Chinook salmon - Washington Coast: Willapa Bay Fall Natural",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Puget Sound: Hood Canal",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Puget Sound: Skagit",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Puget Sound: Snohomish",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Puget Sound: Stillaguamish",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Grays Harbor",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Hoh",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Queets",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Quillayute Fall",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Strait of Juan de Fuca",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Coho salmon - Washington Coast: Willapa Bay Natural",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pink salmon - Puget Sound",
+      "plan": "Pacific Coast Salmon",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Albacore - North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bigeye thresher - North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bigeye tuna - Central Western Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bigeye tuna - Eastern Tropical Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Blue shark - Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Dolphinfish - Western Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific bluefin tuna - Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pelagic thresher - North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Shortfin mako - North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Skipjack tuna - Central Western Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Skipjack tuna - Eastern Tropical Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pelagic Fisheries of the Western Pacific Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Striped marlin - Central Western Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No - Rebuilding",
+      "overfishing": "Yes",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Striped marlin - Eastern Tropical Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pelagic Fisheries of the Western Pacific Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Swordfish - Eastern Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "Yes",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Swordfish - Western and Central North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Thresher shark - North Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Yellowfin tuna - Central Western Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Yellowfin tuna - Eastern Tropical Pacific",
+      "plan": "U.S. West Coast Fisheries for Highly Migratory Species / Pelagic Fisheries of the Western Pacific Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Black corals (Antipatharia) - Southern Atlantic Coast",
+      "plan": "Coral, Coral Reefs and Live/Hard Bottom Habitats of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Fire corals (Milleporidae) - Southern Atlantic Coast",
+      "plan": "Coral, Coral Reefs and Live/Hard Bottom Habitats of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Hydrocorals (Stylasteridae) - Southern Atlantic Coast",
+      "plan": "Coral, Coral Reefs and Live/Hard Bottom Habitats of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Soft corals (Octocorallia) - Southern Atlantic Coast",
+      "plan": "Coral, Coral Reefs and Live/Hard Bottom Habitats of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Stony corals (Scleractinia) - Southern Atlantic Coast",
+      "plan": "Coral, Coral Reefs and Live/Hard Bottom Habitats of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wahoo - Southern Atlantic Coast / Gulf of America / Caribbean",
+      "plan": "Dolphin and Wahoo Fishery of the Atlantic",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Golden deepsea crab - Southern Atlantic Coast",
+      "plan": "Golden Crab Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sargassum - Southern Atlantic Coast",
+      "plan": "Pelagic Sargassum Habitat of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Atlantic spadefish - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Bar jack - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Hogfish - Carolinas",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Hogfish - Florida Keys / East Florida",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Yes",
+      "overfishing": "No",
+      "ratio": "Year 9 of 10-year plan"
+    },
+    {
+      "stock": "Nassau grouper - Southern Atlantic Coast / Gulf of America",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Deepwater Snapper-Grouper Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Grunts Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Jacks Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Porgy Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Shallow Water Snapper-Grouper Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "South Atlantic Snappers Complex",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Speckled hind - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Warsaw grouper - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wreckfish - Southern Atlantic Coast",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Goliath grouper - Southern Atlantic Coast / Gulf of America",
+      "plan": "Snapper-Grouper Fishery of the South Atlantic Region / Reef Fish Resources of the Gulf of America",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Caribbean spiny lobster - Southern Atlantic Coast / Gulf of America",
+      "plan": "Spiny Lobster in the Gulf of America and South Atlantic",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Black jack - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Common bluestripe snapper - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Golden eye jobfish and Crimson jobfish Complex - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Green jobfish - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Oblique-banded snapper - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Rusty jobfish - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Spotcheek emperor - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Yellow-edged lyretail - American Samoa",
+      "plan": "American Samoa Archipelago Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "180 Fathom Bank Precious Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Au’Au Bed Black Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Brooks Bank Precious Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Deepwater shrimps (Heterocarpus spp.) - Main Hawaiian Islands",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Hancock Seamount Groundfish Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Yes",
+      "overfishing": "Unknown",
+      "ratio": "Year 40 of plan"
+    },
+    {
+      "stock": "Hawaiian Archipelago Exploratory Area Precious Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Kaena Point Bed Precious Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Keahole Bed Precious Coral Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Makapu’u Bed Precious Corals Multi-species Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Northwestern Hawaiian Islands Bottomfish Multi-species Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Northwestern Hawaiian Islands Lobster Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Westpac Bed Refugium-Precious Corals Complex",
+      "plan": "Hawaii Archipelago Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Albacore - South Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Black marlin - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Indo-Pacific blue marlin - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Kawakawa - Tropical Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Longfin mako - North Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Oceanic whitetip shark - Tropical Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Yes",
+      "overfishing": "Yes",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Opah - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pomfrets (Bramidae) - Western Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Sailfish - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Salmon shark - North Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Shortbill spearfish - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Silky shark - Central and Western Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "No",
+      "overfishing": "No",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Snake mackerels (Gempylidae) - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Tropical Pacific Other Tuna Relatives Complex",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Wahoo - Pacific",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Western Pacific Squid Complex",
+      "plan": "Pacific Pelagic Fisheries of the Western Pacific Region Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Remote Island Areas Black Precious Coral Complex",
+      "plan": "Pacific Remote Island Areas Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Remote Island Areas Bottomfish Complex",
+      "plan": "Pacific Remote Island Areas Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Remote Island Areas Coral Reef Ecosystem Multi-species Complex",
+      "plan": "Pacific Remote Island Areas Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Remote Island Areas Crustacean Complex",
+      "plan": "Pacific Remote Island Areas Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    },
+    {
+      "stock": "Pacific Remote Island Areas Exploratory Area Precious Coral Complex",
+      "plan": "Pacific Remote Island Areas Ecosystem",
+      "overfished": "Unknown",
+      "overfishing": "Unknown",
+      "ratio": "NA"
+    }
+  ]
+}

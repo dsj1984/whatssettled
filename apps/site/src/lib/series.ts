@@ -100,6 +100,13 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'armed-conflicts': 'wars',
   'world-bank-projects': 'bank-projects',
   'uk-competition-cases': 'competition-cases',
+  'us-supreme-court': 'court-cases',
+  'device-recalls': 'device-recalls',
+  'gras-notices': 'food-ingredients',
+  'ices-fish-stocks': 'fish-stocks',
+  'us-fish-stocks': 'fish-stocks',
+  'lifespan-trials': 'mouse-lifespans',
+  'near-stable-nuclides': 'slow-decays',
   'llm-stats': 'test-scores',
   'hugging-face': 'test-scores',
 };

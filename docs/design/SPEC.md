@@ -282,6 +282,13 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `armed-conflicts` | 568 wars since 1946 from the Uppsala Conflict Data Program, in this repository | Copied once | Pages for how a war ended, or that it has not, positions | Root |
 | `world-bank-projects` | About 560 ratings by the World Bank's Independent Evaluation Group, in this repository | Copied once | Pages for whether a project on tourism, housing, floods, energy and other subjects reached its goals, positions | Root |
 | `uk-competition-cases` | Three pages of the search of GOV.UK | Once a week | Pages for whether a merger would harm competition, and how consumer cases ended, positions | Root |
+| `us-supreme-court` | The Court's lists of opinions since 2018 and of this term's arguments, about 10 requests | Once a week | Pages for how the Court ruled in a case, or that it has not, positions | Root |
+| `device-recalls` | openFDA, the most serious recalls of medical devices since 2012, about 65 requests | Once a month | Pages for what went wrong with a device, positions | Root |
+| `gras-notices` | The FDA's list of notices on food ingredients, one file | Once a month | Pages for whether the FDA questions the safety of an ingredient, positions | Root |
+| `ices-fish-stocks` | The assessments of ICES, one request for each of about 230 stocks | Once a month | Pages for whether a stock of fish in the Northeast Atlantic is large enough, positions | Root |
+| `us-fish-stocks` | The tables of NOAA's Status of Stocks 2025, in this repository | Copied once | Pages for whether a US stock of fish is overfished, positions | Root |
+| `lifespan-trials` | One table of the Interventions Testing Program | Once a month | Pages for whether a compound changes how long mice live, positions | Root |
+| `near-stable-nuclides` | 89 atoms of NUBASE2020, in this repository | Copied once | Pages for whether an atom decays very slowly, positions | Root |
 | `exact-numbers` | Four Wikipedia articles | Once a week | Pages for Ramsey numbers, sorting networks, Golomb rulers and kissing numbers, positions | Root |
 | `mathlib`, `metamath`, `isabelle-afp` | The named theorems of three proof libraries, in this repository | Copied once | Pages for well-known theorems that no other source has, positions | Root |
 | `vibemathed` | One file of VibeMathed | Once a week | Pages for questions of mathematics that people and AI models settled, positions. The count of claims on `/ai` | Root |

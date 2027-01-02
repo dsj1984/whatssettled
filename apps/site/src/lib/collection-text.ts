@@ -303,6 +303,30 @@ export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
     how: 'Doctors report liver injury in people who took the drug, and experts judge whether the drug or something else caused it. The injury is often so rare that studies before approval do not find it. The more reports fit the same pattern, the surer the link.',
     why: 'Harm to the liver is one of the main reasons why medicines are withdrawn or get a warning. A known link helps doctors to recognize an injury early. That a drug can harm the liver does not say how often it does, and it is no reason to stop a medicine without asking a doctor.',
   },
+  'court-cases': {
+    how: 'Lower courts can read the same law in different ways. The Supreme Court picks a small share of the cases that it is asked to hear. The judges read written arguments, question both sides in public and then vote. The majority writes down its reasons.',
+    why: 'Every other court in the United States has to follow the rule that the Court sets. So one case can change what the police, companies, schools or the government may do everywhere in the country.',
+  },
+  'device-recalls': {
+    how: 'The company and the FDA look at returned devices, complaints, records from the factory and software logs. They try to make the fault happen again. Several parts can fail together, and the first guess may be wrong.',
+    why: 'The FDA puts a recall in its most serious class when the fault could badly hurt or kill somebody. Knowing the cause shows which other devices are affected, and helps engineers to avoid the same fault in new ones.',
+  },
+  'food-ingredients': {
+    how: 'In the United States a company may decide for itself that an ingredient is safe, and then tell the FDA why. The FDA reads the studies that the company sends and can object, accept the reasons, or stop when the company takes its notice back. It does no tests of its own.',
+    why: 'New proteins, sweeteners, enzymes and bacteria reach food in this way. The answer covers only the use that the company described. Other countries have their own rules.',
+  },
+  'fish-stocks': {
+    how: 'Nobody can count fish in the sea. Scientists combine catches, test hauls, the ages of fish and computer models to work out how many there are, and compare that with the size that can keep up with fishing. For many stocks there are too few data.',
+    why: 'Limits on catches rest on these numbers. If a stock is too small, fishing may have to stop until it grows back. If nobody knows its size, the limit is a cautious guess, and both the fish and the people who live from them carry the risk.',
+  },
+  'mouse-lifespans': {
+    how: 'Three laboratories each give the compound in food to mice that are not all alike, and count how long they live next to mice on plain food. The same test in three places makes a lucky result less likely. Each test takes years, and a small effect can still be missed.',
+    why: 'Many compounds are said to slow aging, and few are tested with this much care. A clear result in mice is a reason to study how the compound works. It does not show that it is safe or works in people.',
+  },
+  'slow-decays': {
+    how: 'The energy of an atom shows whether it could turn into another one. If the decay is slow enough, hardly any atom does so within a human life. Physicists watch a large pure sample for years, deep underground, where little other radiation reaches it.',
+    why: 'Such decays test the theory of the atomic nucleus. One very rare kind, if it is ever seen, would show that neutrinos are their own antiparticles, which could help to explain why the universe has more matter than antimatter.',
+  },
 };
 
 /** The question of an entry whose title only names a thing, for the collections that have such. */
