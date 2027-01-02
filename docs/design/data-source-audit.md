@@ -1752,6 +1752,45 @@ Left out:
 - **An editorial of one journal:** the eight open questions for systems ecology.
 - **About one medicine:** the open questions on [sleep and obesity](https://doi.org/10.1007/s44470-026-00130-7).
 
+### Lists that volunteers' agents found, third round, 2027-01-01
+
+The remaining finds with an open license and questions written as questions were read next. These nine were added to `priority-lists`, all under CC BY.
+
+| List | Used | Left out of it, and notes |
+| --- | --- | --- |
+| [Crops that turn wild](https://doi.org/10.1002/ppp3.10367), 2023 | 34 of 54 | Questions on methods and terms, and ones with several parts. Places count through its seven lists |
+| [The global ocean](https://doi.org/10.3389/fmars.2014.00036), 2014 | 32 of 67 | Questions on how to govern or decide. The paper names no version of its license |
+| [Single-ventricle heart conditions](https://doi.org/10.1017/S104795111800224X), 2018 | 28 of 30 | When an operation is futile, and one that the list on congenital heart disease has |
+| [Chemicals in the environment in Europe](https://doi.org/10.1002/etc.4205), 2018 | 18 of 22 | Questions on sharing data and on telling people about risk |
+| [Young sea turtles](https://doi.org/10.3354/esr00916), 2018 | 18 of 20 | Two on how to manage them. The paper names no version of its license |
+| [Healthy seas and the people who live by them](https://doi.org/10.3389/fmars.2020.00005), 2020 | 15 of 46 | How to persuade or organize people. Only the first question of each entry is used |
+| [Lung cancer screening of veterans](https://doi.org/10.1111/hex.13401), 2021 | 9 of 20 | Questions on how one health system is run |
+| [Menstrual health in poorer countries](https://doi.org/10.1080/16549716.2023.2279396), 2023 | 8 of the ranked 94 | Ones on how governments should organize it |
+| [Information before breast cancer surgery](https://doi.org/10.1007/s10549-024-07413-8), 2024 | 5 of 10 | How staff should support patients, and whether to offer an operation |
+
+Left out:
+
+- **What to do, not what is true:** the [100 opportunities for ocean research](https://doi.org/10.3389/fmars.2020.00576), nearly all "how can we best", and the top 10 on [accountable health institutions](https://pmc.ncbi.nlm.nih.gov/articles/PMC6263024/).
+- **About a research method:** the 18 questions of historical ecology.
+- **A part of a source we have:** the research interests of the Maritime and Coastguard Agency belong to `uk-research-questions`.
+
+### Lists of settled questions that volunteers' agents found, 2027-01-01
+
+Of the finds on settled questions, 88 state an open license. They were gone through by title, license and description, and only the ones named below were opened.
+
+**Added:** an [umbrella review of ten common bone and joint operations](https://doi.org/10.1136/bmj.n1511), CC BY, in `health-reviews`, with three questions. The review does not grade those three, so two give "some evidence" and one stays open. Left out of it: six operations where trials showed no clear benefit, since that gives no answer under our rules, and hip replacement, which no trial has compared with other care.
+
+Left out:
+
+- **We have them already:** the 396 medical reversals, the Spoliation Advisory Panel, Formal Conjectures and Countermeasures That Work.
+- **IARC Monographs.** All rights reserved, as noted before. The find was wrong to count as open.
+- **What Works in Conservation, 2021.** The book is CC BY, but its publisher asks for a check that a person is reading, and the [project behind it](https://www.conservationevidence.com) turns away AI readers and allows no commercial use on its own site. Not read.
+- **Screening of 52 chemicals for effects on hormones, US EPA.** The page lists only files, and each verdict is inside a long report from 2015.
+- **Pages of advice or facts:** earthquakes, acupuncture, dental fillings, forests, genetics, volcanoes and landslides.
+- **The hypotheses of one survey:** papers on chatbots, mobile banking, accounting software, burnout and teamwork.
+
+Not used yet, and worth another look: [28 practices that help autistic children](https://doi.org/10.1007/s10803-020-04844-2) and the [open and answered problems on the Wiener index](https://arxiv.org/abs/2303.11405), both CC BY.
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:

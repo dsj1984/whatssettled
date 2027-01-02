@@ -1,0 +1,31 @@
+{
+  "year": "2018",
+  "doi": "10.1002/etc.4205",
+  "title": "Toward sustainable environmental quality: Priority research questions for Europe",
+  "authors": "Van den Brink et al.",
+  "published": "2018-09-01",
+  "license": "CC-BY-4.0",
+  "word": "priority research questions",
+  "topic": "Chemicals in the environment in Europe",
+  "subfield": "2304",
+  "questions": {
+    "1": "How can interactions among different stress factors operating at different levels of biological organization be accounted for in environmental risk assessment?",
+    "2": "How do we improve risk assessment of environmental stressors to be more predictive across increasing environmental complexity and spatiotemporal scales?",
+    "3": "How can we define, distinguish, and quantify the effects of multiple stressors on ecosystems?",
+    "4": "How can we develop mechanistic modeling to extrapolate adverse effects across levels of biological organization?",
+    "5": "How can we properly characterize the chemical use, emissions, fate, and exposure at different spatial and temporal scales?",
+    "6": "Which chemicals are the main drivers of mixture toxicity in the environment?",
+    "8": "How can we develop, assess, and select the most effective mitigation measures for chemicals in the environment?",
+    "9": "How do sublethal effects [of chemicals] alter individual fitness and propagate to the population and community levels?",
+    "11": "What approaches should be used to prioritize compounds for environmental risk assessment and management?",
+    "12": "How can monitoring data be used to determine whether current regulatory risk-assessment schemes are effective for emerging contaminants?",
+    "13": "How can we improve in silico methods for environmental fate and effects estimation [of chemicals]?",
+    "14": "How can we integrate evolutionary and ecological knowledge to better determine vulnerability of populations and communities to stressors?",
+    "15": "How do we create high-throughput strategies for understanding environmentally relevant effects and processes [of chemicals]?",
+    "17": "Which interactions are not captured by currently accepted mixture toxicity models?",
+    "18": "How can we assess the environmental risk of emerging and future stressors?",
+    "19": "How can we integrate comparative risk assessment, life cycle analysis, and risk–benefit analysis to identify and design more sustainable alternatives [to harmful chemicals]?",
+    "21": "How do we detect and characterize difficult-to-measure substances in the environment?",
+    "22": "Where are the hotspots of key contaminants around the globe?"
+  }
+}
