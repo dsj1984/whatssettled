@@ -443,7 +443,7 @@ const ALSO_BY_TITLE: readonly {
   {
     part: '1302',
     words: /\b(?:ag(?:e)?ing|longevity|lifespans?)\b/i,
-    from: ['biology', 'cell-biology', 'medicine/geriatrics-and-gerontology', 'neuroscience'],
+    from: ['biology', 'cell-biology', 'aging-and-longevity/geriatrics', 'neuroscience'],
   },
   {
     part: '2707',
@@ -676,7 +676,7 @@ const ALSO_BY_TITLE: readonly {
     from: [
       'civil-engineering/buildings',
       'mechanical-and-manufacturing/mechanical-engineering',
-      'physics/fluids',
+      'fluids-and-acoustics/fluids',
     ],
   },
   {
@@ -793,7 +793,7 @@ const ALSO_BY_TITLE: readonly {
       'chemistry/physical-and-theoretical-chemistry',
       'energy',
       'materials',
-      'physics/condensed-matter-physics',
+      'condensed-matter-and-optics/condensed-matter',
       'physics/measurement',
       'physics/plasma',
     ],
@@ -868,7 +868,7 @@ const ALSO_BY_TITLE: readonly {
       'hydrology/water-use',
       'materials/surfaces-coatings-and-films',
       'oceanography',
-      'physics/nuclear-and-high-energy-physics',
+      'particle-physics',
       'physics/plasma',
       'physics/soft-matter',
       'weather',
@@ -948,21 +948,39 @@ const ALSO_BY_TITLE: readonly {
   },
 ];
 
-/** Fields that were a part of a larger one. A rule that looks in the larger one means them too. */
+/**
+ * Fields and parts that were in a larger field. A rule that looks in the larger one means them
+ * too. A part goes before its field, where the parts came from several.
+ */
 const LIFTED: Readonly<Record<string, string>> = {
+  'aging-and-longevity/aging': 'biology',
+  'aging-and-longevity/geriatrics': 'medicine',
   'biochemistry-and-biophysics': 'biology',
+  'biomedical-engineering/bioengineering': 'chemical-engineering',
+  'biomedical-engineering/biomaterials': 'materials',
+  'biomedical-engineering/medical-engineering': 'engineering',
   cancer: 'medicine',
   'condensed-matter-and-optics': 'physics',
   conflict: 'law-and-politics',
+  cybersecurity: 'computer-science',
+  'demography-and-migration': 'social-sciences',
+  'fluids-and-acoustics': 'physics',
+  'fluids-and-acoustics/fluid-flow': 'chemical-engineering',
+  'human-computer-interaction': 'computer-science',
   'infectious-diseases': 'medicine',
+  'life-beyond-earth': 'astronomy',
   'mechanical-and-manufacturing': 'engineering',
+  'media-and-communication': 'social-sciences',
   'particle-physics': 'physics',
   robotics: 'computer-science',
+  'semiconductors-and-nanotechnology/nanotechnology': 'engineering',
+  'semiconductors-and-nanotechnology/semiconductors': 'electrical-engineering',
+  'soil-and-forestry': 'agriculture-and-biology',
   'urban-planning': 'social-sciences',
 };
 
 const isIn = (id: string, from: readonly string[]) => {
-  const larger = LIFTED[id.split('/')[0] ?? ''];
+  const larger = LIFTED[id] ?? LIFTED[id.split('/')[0] ?? ''];
   return from.some((each) => id === each || id.startsWith(`${each}/`) || larger === each);
 };
 
