@@ -566,11 +566,11 @@ A second outside review suggested more sources, mostly for fields with little th
 
 **Not usable:**
 
-- **[IEA](https://www.iea.org/terms/terms-of-use-for-non-cc-material)**, with its guide to clean energy technology. The terms forbid databases made from it, and the site turns away programs.
+- **[IEA](https://www.iea.org/terms/terms-of-use-for-non-cc-material).** Its general terms forbid databases made from its material, and the site turns away programs. Corrected on 2027-01-02: its guide to clean energy technology is under CC BY 4.0. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **NREL's Annual Technology Baseline.** Costs and performance, and no word on what is settled.
 - **NICE.** Its free license holds for use in the United Kingdom only.
 - **[3ie](https://3ieimpact.org/terms-of-use).** For noncommercial use only.
-- **J-PAL.** No terms and no verdicts that a program can read were found.
+- **J-PAL.** No license is stated, so nothing may be copied without asking, and its conclusions are prose. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **WHO's living guidelines.** The platform that holds them, MAGICapp, turns away AI readers.
 - **Epistemonikos.** A catalog of other people's reviews, without a verdict of its own. Its `robots.txt` closes the search.
 - **PubPeer.** Comments, and not verdicts. A paper that is retracted reaches us through Retraction Watch.
@@ -608,10 +608,10 @@ A fourth outside review found that lists of species make up most of ecology, and
 **Not used:**
 
 - **[DIISE](https://diise.islandconservation.org/)**, the database of animals removed from islands. No commercial use and no passing on.
-- **CPIC**, on genes and drugs. Its site reserves its content, and more links to genes would not help.
+- **CPIC**, on genes and drugs. Left out on 2026-12-26 because we thought its content was reserved. That was wrong: it is CC0. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **CDC.** Its site refuses programs.
 - **FDA potential signals of serious risks.** Public domain, but nearly every entry only says that the FDA is evaluating it, and the outcome is free text that a program cannot sort safely.
-- **NOAA stock status.** The recovered fish stocks come in PDF files that change every quarter, so a copy would soon be wrong.
+- **NOAA stock status.** The official list comes in PDF files that change every quarter. The data behind it is also in Stock SMART, which a program can read. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **Moderate certainty that something does not work.** The headline would say "medium confidence" and not in which direction, so such results are left out.
 - **396 medical practices that were reversed** (Herrera-Perez and others, 2019) are a source of their own, `medical-reversals`.
 
@@ -673,14 +673,14 @@ The page on [The Polish Rider](https://whatssettled.com/p/P65290-did-rembrandt-p
 
 - **College of Policing toolkit.** The site turns away programs. CrimeSolutions covers the same ground.
 - **Centre for Homelessness Impact.** Its terms forbid copying. Reviews of the Campbell Collaboration take its place.
-- **Education Endowment Foundation, J-PAL, 3ie.** As in the second review: closed to programs, or not free to reuse.
+- **Education Endowment Foundation, J-PAL, 3ie.** Not free to reuse. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **PhilPapers Survey.** It needs permission.
 - **CLEAR of the US Department of Labor.** It rates studies, and not whether a program works.
 - **What Works Centre for Local Economic Growth.** Its copyright notice forbids reproduction.
 - **Bach Digital.** It answers programs with an error. The **Josquin Research Project** is for noncommercial use only.
 - **Rembrandt Database.** Its documents are for noncommercial use, and it makes no attributions of its own. We link to it.
 - **Replication Wiki** of the University of Göttingen. `robots.txt` closes the whole site.
-- **World Atlas of Language Structures.** It could not be reached.
+- **World Atlas of Language Structures.** It could not be reached that day. It can be read, and is under CC BY 4.0. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 
 ### Health and life sciences, from the third review of 2026-12-26
 
@@ -1445,7 +1445,7 @@ A ship or treasure that is found leaves its list and loses its position. It does
 - **[Grand challenges for archaeology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3903258)**, 25 questions. They are broad, such as why societies collapse, and the paper states no open license.
 - **[Dead Sea Scrolls-like fragments](https://lyingpen.uia.no/databases/post-2002frgs/)** that came on the market after 2002, many of them forged. The copy of the data at DataverseNO is closed to robots, and the entries on the project's own site were not gone through.
 - **[Electronic Sawyer](https://esawyer.lib.cam.ac.uk)**, on charters of Anglo-Saxon England. Its verdicts on forgery are, as far as we saw, comments by many scholars and not a status. Its terms were not checked.
-- **[Lost Plays Database](https://lostplays.folger.edu).** A lost play is rarely a question that somebody works on.
+- **[Lost Plays Database](https://lostplays.folger.edu).** For noncommercial use only, and it turns AI readers away. We do list lost films, so the subject itself would fit. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
 - **[A list of Egyptology problems](https://www.historyandheadlines.com/list-of-unsolved-problems-in-egyptology/) and others like it.** Magazine articles, with no license.
 - **Wikidata**, which has "disputed" authors and dates. Its robots.txt closes the query service.
 
@@ -1830,6 +1830,30 @@ Left out because of what they say:
 - **Wind turbines and health,** [a review of 2014](https://doi.org/10.1371/journal.pone.0114183): `physical-reviews` has one on the same question.
 
 Not read, because neither the text nor the abstract could be opened: 10.1016/j.labeco.2025.102815 (immigration and wages), 10.1016/j.dr.2021.100959 and 10.1111/padr.12717. Not assessed yet, and CC BY: the [agenda on infodemics](https://doi.org/10.2196/30979), a [horizon scan](https://doi.org/10.1007/s11948-025-00546-z), [homecare for older people](https://doi.org/10.1111/hsc.13991) and the articles of soils4europe.
+
+### Sources ruled out, checked again, 2027-01-02
+
+An outside reviewer proposed 33 sources that this file had already left out. The terms, `robots.txt` and data of each were read again where they could be reached. Nothing was added. Sites that refuse programs (IEA, IUCN, ECHA, the College of Policing, the IPCC) were read in stored copies. The terms page of the Materials Project could not be opened, the license of PharmGKB is known only second-hand, and the files of TPTP were not read a second time.
+
+**Our reason was wrong or is out of date:**
+
+- **[CPIC](https://github.com/cpicpgx/cpic-data/blob/main/LICENSE.md)**, on genes and how drugs work. Its content is CC0. Its [API](https://api.cpicpgx.org/v1/pair_view) answers programs and its `robots.txt` closes nothing. It has 574 pairs of a gene and a drug: 135 at level A, A/B or B, where a change in prescribing is advised or possible, 435 at B/C, C, C/D or D, where it is not or the level is mixed, and 4 retired. 255 of the levels are provisional. The rules on medicine hold, so no page may ask about a dose. The newer site, ClinPGx, closes itself to Claude's crawler, and its data policy could not be read.
+- **[Stock SMART](https://apps-st.fisheries.noaa.gov/stocksmart)** of NOAA. Work of the US government, with XLS, JSON and CSV files. NOAA also keeps [a copy on GitHub](https://github.com/NOAA-EDAB/stocksmart), renewed weekly. On 2026-12-26 it held 432 stocks. In the latest assessment of each, 216 have an amount of fish compared with the limit, 29 of them below it. 142 have no such figure against a limit or a target. The word "overfished" itself is only in the quarterly PDF files, so a page may state the comparison and not the official status.
+- **[IEA Clean Energy Technology Guide](https://www.iea.org/data-and-statistics/data-tools/etp-clean-energy-technology-guide).** Its page says CC BY 4.0 and offers a CSV of 640 technologies, updated 2026-07-24. Our old reason quoted the terms for other material. The site turns away programs, so a person would have to download the file. How ready a technology is does not say by itself what is settled. **Not checked:** the file.
+- **[World Atlas of Language Structures](https://github.com/cldf-datasets/wals).** CC BY 4.0, 76,475 values. It can be read. They are single facts about languages, like those of Grambank, which we have, so it adds little.
+
+**The reason changed, and the source stays out:**
+
+- **Education Endowment Foundation.** Its site now answers programs. Its [terms](https://educationendowmentfoundation.org.uk/terms-and-conditions) forbid commercial use and changes to the material.
+- **Lost Plays Database.** Its [terms](https://lostplays.folger.edu/Copyright_Info) allow noncommercial use, and `robots.txt` closes it to Claude's crawler. **Worth asking.**
+- **J-PAL.** `robots.txt` allows reading, and no license was found anywhere on the site.
+- **International Court of Justice.** Its [disclaimer](https://www.icj-cij.org/disclaimer) bars commercial use. Which cases are pending or decided is public, and [Wikipedia lists them](https://en.wikipedia.org/wiki/List_of_International_Court_of_Justice_cases). That way in, facts only, was not tried.
+- **Paleobiology Database.** `robots.txt` still closes the API, although the API's own page invites programs. The Encyclopedia of Life puts [a copy on Zenodo](https://zenodo.org/records/20059160) under CC BY 4.0. Zenodo refused the download that day (error 429), so **it is not known** whether the opinions on names are in it. **Worth asking its team.**
+- **PhilPapers Survey.** No license for the data was found on the survey's own pages. The [paper](https://philarchive.org/archive/BOUPOP-3) is CC BY-NC-ND, and a [copy of the data](https://huggingface.co/datasets/gmpj/philpapers-survey-2020) by someone else says CC BY-NC. It counts opinions.
+- **Minor Planet Center.** `robots.txt` now names Claude's crawler. A provisional name means that an object waits for a number, and not that anyone doubts it.
+- **ECHA.** Its [legal notice](https://echa.europa.eu/legal-notice), read in a stored copy, allows reuse with credit and forbids automated extraction and copies of large parts.
+
+**The reason holds:** 3ie, Metaculus, NICE, WHO's living guidelines (WHO publishes under CC BY-NC-SA), PharmGKB, IARC, IUCN, the College of Policing (noncommercial license), the Kent Clark Center, the Rembrandt Database, GNoME (CC BY-NC), OQMD (CC BY, but `robots.txt` closes everything), the Materials Project, the Cochrane Library, the IPCC's report text, TPTP, the Complexity Zoo, ARC-AGI-2 (also noncommercial), the Vesuvius Challenge (data CC BY-NC) and NIST's constants. The two disputes among constants that the reviewer named, the strength of gravity and the life of the neutron, have pages. So does the Reproducibility Project: Cancer Biology, mostly: OSF still refuses programs, and FLoRA has its repeats of 22 papers.
 
 ## Settled entries that get no page
 
