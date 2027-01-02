@@ -108,6 +108,7 @@ export const AREAS: readonly Area[] = [
       'urban-planning',
       'demography-and-migration',
       'media-and-communication',
+      'metascience',
     ],
   },
   {
@@ -154,6 +155,7 @@ export const SHORT_NAMES: Readonly<Record<string, string>> = {
   'human-computer-interaction': 'Interfaces',
   'life-beyond-earth': 'Astrobiology',
   'media-and-communication': 'Media',
+  metascience: 'Metascience',
   'semiconductors-and-nanotechnology': 'Chips, Nano',
   'soil-and-forestry': 'Soil, Forests',
   decipherment: 'Decipherment',

@@ -46,6 +46,21 @@ it.each([
   ['3313', 'What makes people take the train?', 'transportation/travel'],
   ['3103', 'Solar neutrino problem', 'astronomy/stars'],
   ['2306', 'Is Greenland gaining ice?', 'climate/ice-and-sea-level'],
+  [
+    'own:research-on-research',
+    'Do reviewers write better reviews after training?',
+    'metascience/peer-review',
+  ],
+  [
+    'own:research-on-research',
+    'Do more people return a questionnaire when it is shorter?',
+    'metascience/trials-and-surveys',
+  ],
+  [
+    'own:research-on-research',
+    'Do error prevention workflows reduce errors [in research]?',
+    'metascience/reproducibility',
+  ],
   ['2306', 'Would a long quiet spell of the Sun bring an ice age?', 'climate/warming'],
   ['2306', 'Climate risk: Food security', 'climate/climate-effects'],
   ['2306', 'Does charcoal mixed into soil store more carbon there?', 'climate/climate-action'],
@@ -67,6 +82,13 @@ it.each([
     ['medicine/health-informatics', 'immunology-and-microbiology/virology'],
   ],
   ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
+  [
+    '1804',
+    'Does p-hacking change what science as a whole concludes?',
+    ['metascience/reproducibility'],
+  ],
+  // A study that repeats another is about the subject of both.
+  ['3207', 'A preregistered replication of a study of trust', []],
   ['3313', 'Does building more roads end traffic jams?', ['urban-planning/cities']],
   // About the water of a whole region, and not about cities.
   ['2312', 'How much water do rural and urban areas need?', []],

@@ -69,6 +69,7 @@ const ABOUT_PEOPLE: ReadonlySet<string> = new Set([
   'biomedical-engineering/medical-engineering',
   'labor',
   'media-and-communication',
+  'metascience',
   'psychology',
   'social-sciences',
   'sociology',
