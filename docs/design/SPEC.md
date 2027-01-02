@@ -1263,6 +1263,7 @@ Base: `https://whatssettled.com/api/v1`. JSON only, CORS open, no key.
 | `GET /problems?field=&headline=&cursor=` | List |
 | `GET /discrepancies?type=&source=&cursor=` | List |
 | `GET /changes?since=&cursor=` | Status changes, newest first |
+| `GET /fields` | Every domain, field and subject: ID, one line on what it covers, counts of open and settled problems, and its sources. Made from the same tables as the pages |
 | `GET /sources` | Sources, last run, license |
 | `GET /openapi.json` | Schema |
 

@@ -16,7 +16,7 @@ An agent should ask whether a problem is settled before it starts on it. The API
 
 **Option 3.** `POST /mcp` in the same Worker, for the current version and the three before it.
 
-- `get_status`, `get_problem` and `list_changes` call the API in the same process, so both always say the same.
+- `get_status`, `get_problem`, `list_changes` and `list_fields` call the API in the same process, so both always say the same. `list_fields` gives the fields first and the subjects of one field on request, because all at once is too long for a model.
 - `search_problems` reads the catalog files that search in the browser reads ([0014](0014-catalog-files.md)).
 - It only reads public data and has no accounts, so requests from any website are accepted. The limit is the one of the API: 20 requests in 10 seconds.
 

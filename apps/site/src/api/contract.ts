@@ -324,6 +324,42 @@ export const sourceItem = source
     last_run: run.pick({ finished_at: true, outcome: true, upstream_version: true }).nullable(),
   });
 
+const counts = {
+  problems: z
+    .int()
+    .nonnegative()
+    .describe(
+      'Everything with a page, each entry of a large collection included. Claims that wait for a check, and disputes, are neither open nor settled',
+    ),
+  open: z.int().nonnegative(),
+  settled: z.int().nonnegative().describe('With a clear answer, yes or no'),
+};
+const sourcesHere = z
+  .array(z.strictObject({ id: text, problems: z.int().positive() }))
+  .describe(
+    'What says something about these problems, by the IDs of `/sources`, the one with most first',
+  );
+
+export const domainItem = z.strictObject({
+  id: text.describe('A domain groups fields. It is not a value of the filter `field`'),
+  name: text,
+  description: text,
+  url,
+  ...counts,
+});
+export const fieldItem = z.strictObject({
+  id: text.describe(
+    'A value of the filter `field` of `/problems`. A field includes its subjects. An ID can change when a subject becomes a field of its own, so read this list again instead of keeping it',
+  ),
+  name: text,
+  description: text.nullable(),
+  domain: text.nullable().describe('Null for a field so new that no domain has it yet'),
+  parent: text.nullable().describe('The field that a subject belongs to. Null for a field'),
+  url,
+  ...counts,
+  sources: sourcesHere,
+});
+
 const pageOf = <T extends z.ZodType>(item: T) =>
   z.strictObject({
     items: z.array(item),
@@ -336,6 +372,16 @@ export const problemList = pageOf(problemItem);
 export const discrepancyList = pageOf(discrepancyItem);
 export const changeList = pageOf(changeItem);
 export const sourceList = z.strictObject({ items: z.array(sourceItem), ...stamp });
+
+export const fieldList = z.strictObject({
+  domains: z.array(domainItem),
+  items: z
+    .array(fieldItem)
+    .describe(
+      'Fields and subjects with at least one problem. Each field comes before its subjects. A problem can be in several, so do not add up their counts',
+    ),
+  ...stamp,
+});
 
 /** RFC 9457. */
 export const problemDetails = z.object({
@@ -360,4 +406,7 @@ export type ProblemOut = z.infer<typeof problemOut>;
 export type DiscrepancyItem = z.infer<typeof discrepancyItem>;
 export type ChangeItem = z.infer<typeof changeItem>;
 export type SourceItem = z.infer<typeof sourceItem>;
+export type FieldList = z.infer<typeof fieldList>;
+export type DomainItem = z.infer<typeof domainItem>;
+export type FieldItem = z.infer<typeof fieldItem>;
 export type ProblemDetails = z.infer<typeof problemDetails>;

@@ -1126,6 +1126,12 @@ export function placeOfOwnField(id: string): Place | null {
   return own ? { field: id, tier: own.tier, rows: [own] } : null;
 }
 
+/** Every code that `placeOfCode` knows. */
+export const ALL_CODES: readonly string[] = [
+  ...Object.values(FIELDS).flatMap(({ subfields }) => Object.keys(subfields)),
+  ...[...Object.keys(OWN_FIELDS), ...Object.keys(OWN_PARTS)].map((id) => `own:${id}`),
+];
+
 /** Where a code of an adapter belongs: a subfield such as `3106`, or `own:` and one of our IDs. */
 export function placeOfCode(code: string): Place | null {
   return code.startsWith('own:') ? placeOfOwnField(code.slice(4)) : placeOfSubfield(code);

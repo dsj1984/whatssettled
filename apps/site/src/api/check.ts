@@ -7,6 +7,8 @@ const rows = {
   discrepancies: contract.discrepancyItem,
   changes: contract.changeItem,
   sources: contract.sourceItem,
+  domains: contract.domainItem,
+  fields: contract.fieldItem,
 } as const satisfies Record<keyof (LongLists & ShortLists), z.ZodType>;
 
 function check(schema: z.ZodType, value: { id: string }, what: string): void {
