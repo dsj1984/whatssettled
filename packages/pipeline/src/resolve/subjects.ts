@@ -1,7 +1,6 @@
 import {
   ALL_CODES,
   type Field,
-  fieldByNumber,
   OPEN_FIELDS,
   type Place,
   placeOfCode,
@@ -110,8 +109,8 @@ const ERDOS_TAGS: Readonly<Record<string, string>> = {
   topology: '54',
 };
 
-/** OpenAlex files both under mathematics, where the first has a class already. */
-const SUBFIELD_CLASSES: Readonly<Record<string, string>> = { '2614': '68' };
+/** Subfields that OpenAlex has under mathematics, and the class that holds them already. */
+const SUBFIELD_CLASSES: Readonly<Record<string, string>> = { '2613': '62', '2614': '68' };
 
 export const ROOT_FIELD: Field = {
   id: 'mathematics',
@@ -181,17 +180,11 @@ export function moreClasses(places: readonly Place[], title: string): Place[] {
 export const COGNITIVE_NEUROSCIENCE = '2805';
 export const PSYCHOLOGY = '32';
 
-/** The same part, as a part of psychology. */
-export function inPsychology({ rows }: Place): Place {
-  const parent = fieldByNumber(PSYCHOLOGY);
-  const part = rows.at(-1);
-  if (!parent || !part) throw new Error('Psychology is missing from the fields');
-  const id = `${parent.id}/${part.id.split('/').at(-1)}`;
-  return {
-    field: PSYCHOLOGY,
-    tier: parent.tier,
-    rows: [parent, { ...part, id, parent_id: parent.id }],
-  };
+/** The part of psychology that holds the papers on it. */
+export function inPsychology(): Place {
+  const place = placeOfOwnField('memory-and-perception');
+  if (!place) throw new Error('Psychology is missing from the fields');
+  return place;
 }
 
 /** Where a page belongs, from what an adapter gives under `page.subfields`. */
@@ -202,7 +195,7 @@ export function placesOfCode(code: string): Place[] {
   const place = placeOfCode(code);
   if (!place) throw new Error(`There is no subject called ${code}`);
   // Papers on it are in psychology. The questions join them, so that one list has all.
-  if (code === COGNITIVE_NEUROSCIENCE) return [place, inPsychology(place)];
+  if (code === COGNITIVE_NEUROSCIENCE) return [place, inPsychology()];
   // Mathematics had its row before it had a number, and that row stays as it is.
   return [place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place];
 }

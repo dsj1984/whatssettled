@@ -493,7 +493,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   cancer: { name: 'Cancer', tier: 'empirical', openalex_id: 'subfields/2730' },
   'cell-biology': { name: 'Cell and developmental biology', tier: 'empirical' },
   'civil-engineering': { name: 'Civil engineering and buildings', tier: 'empirical' },
-  climate: { name: 'Climate science', tier: 'empirical' },
+  climate: { name: 'Climate science', tier: 'empirical', openalex_id: 'subfields/2306' },
   'condensed-matter-and-optics': { name: 'Condensed matter and optics', tier: 'empirical' },
   conflict: { name: 'International relations and conflict', tier: 'empirical' },
   conservation: { name: 'Conservation and biodiversity', tier: 'empirical' },
@@ -622,7 +622,7 @@ const OWN_ID_OF_SUBFIELD: Readonly<Record<string, string>> = {
   '2216': 'architecture',
   '2302': 'ecosystems',
   '2303': 'ecosystems',
-  '2306': 'climate-change',
+  '2306': 'climate',
   '2307': 'chemical-hazards',
   '2309': 'nature-conservation',
   '2312': 'water-use',
@@ -793,7 +793,6 @@ const OWN_PARTS: Readonly<
     openalex_id: 'subfields/2213',
   },
   geography: { name: 'Geography', field: 'urban-planning', openalex_id: 'subfields/3305' },
-  'phantom-islands': { name: 'Phantom islands and lands', field: 'urban-planning' },
   cities: { name: 'Cities and planning', field: 'urban-planning', openalex_id: 'subfields/3322' },
   'solar-system': { name: 'Solar System', field: 'astronomy' },
   stars: { name: 'The Sun and other stars', field: 'astronomy' },
@@ -806,6 +805,12 @@ const OWN_PARTS: Readonly<
   'coded-documents': { name: 'Coded documents', field: 'decipherment' },
   'doubtful-finds': { name: 'Doubtful finds', field: 'history' },
   'lost-things': { name: 'Lost ships and treasures', field: 'history' },
+  // Maps and voyages test whether a land is there, where the rest of the field argues from texts.
+  'phantom-islands': {
+    name: 'Phantom islands and lands',
+    field: 'history',
+    tier: 'empirical',
+  },
   grammar: { name: 'Grammar', field: 'linguistics' },
   'language-use': {
     name: 'Words and language use',
@@ -884,7 +889,10 @@ const OWN_PARTS: Readonly<
     tier: 'empirical',
     openalex_id: 'subfields/1804',
   },
-  'climate-change': { name: 'Climate change', field: 'climate', openalex_id: 'subfields/2306' },
+  warming: { name: 'Warming and its causes', field: 'climate' },
+  'climate-effects': { name: 'Risks and effects', field: 'climate' },
+  'ice-and-sea-level': { name: 'Ice and sea level', field: 'climate' },
+  'climate-action': { name: 'Carbon storage and climate action', field: 'climate' },
   atmosphere: {
     name: 'Forecasts and the atmosphere',
     field: 'weather',
@@ -929,6 +937,12 @@ const OWN_PARTS: Readonly<
   },
   drugs: { name: 'Medicines', field: '30', openalex_id: 'subfields/3004' },
   toxicology: { name: 'Toxicology', field: '30', openalex_id: 'subfields/3005' },
+  // Papers that OpenAlex files under cognitive neuroscience. Most of them look at no brain.
+  'memory-and-perception': {
+    name: 'Memory, perception and judgment',
+    field: '32',
+    openalex_id: 'subfields/2805',
+  },
   sleep: { name: 'Sleep', field: '27' },
   psychiatry: { name: 'Psychiatry', field: 'mental-health', openalex_id: 'subfields/2738' },
   'clinical-psychology': {
@@ -1220,7 +1234,12 @@ export const ALL_CODES: readonly string[] = [
   ...[...Object.keys(OWN_FIELDS), ...Object.keys(OWN_PARTS)].map((id) => `own:${id}`),
 ];
 
+/** IDs of ours that sources still use, and the field that took the part over. */
+const OLD_IDS: Readonly<Record<string, string>> = { 'climate-change': 'climate' };
+
 /** Where a code of an adapter belongs: a subfield such as `3106`, or `own:` and one of our IDs. */
 export function placeOfCode(code: string): Place | null {
-  return code.startsWith('own:') ? placeOfOwnField(code.slice(4)) : placeOfSubfield(code);
+  if (!code.startsWith('own:')) return placeOfSubfield(code);
+  const id = code.slice(4);
+  return placeOfOwnField(OLD_IDS[id] ?? id);
 }

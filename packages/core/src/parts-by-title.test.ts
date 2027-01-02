@@ -40,11 +40,15 @@ it.each([
     'What are the most effective indicators for environmental status?',
     'hydrology/water-use',
   ],
-  ['3305', 'Is Nachtegal Rock, reported in 1861, really there?', 'urban-planning/phantom-islands'],
+  ['3305', 'Is Nachtegal Rock, reported in 1861, really there?', 'history/phantom-islands'],
   ['3305', 'Has the Sahara grown since 1950?', 'urban-planning/geography'],
   ['3313', 'Do red light cameras reduce crashes?', 'transportation/road-safety'],
   ['3313', 'What makes people take the train?', 'transportation/travel'],
   ['3103', 'Solar neutrino problem', 'astronomy/stars'],
+  ['2306', 'Is Greenland gaining ice?', 'climate/ice-and-sea-level'],
+  ['2306', 'Would a long quiet spell of the Sun bring an ice age?', 'climate/warming'],
+  ['2306', 'Climate risk: Food security', 'climate/climate-effects'],
+  ['2306', 'Does charcoal mixed into soil store more carbon there?', 'climate/climate-action'],
 ])('finds a part for a title of %s: "%s"', (code, title, id) => {
   expect(partOf(code, title)).toBe(id);
 });
@@ -63,6 +67,15 @@ it.each([
     ['medicine/health-informatics', 'immunology-and-microbiology/virology'],
   ],
   ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
+  ['3313', 'Does building more roads end traffic jams?', ['urban-planning/cities']],
+  // About the water of a whole region, and not about cities.
+  ['2312', 'How much water do rural and urban areas need?', []],
+  // A paper on the mind is in neuroscience too when its title names the brain.
+  [
+    'own:memory-and-perception',
+    'Brain activity while people remember',
+    ['neuroscience/cognitive-neuroscience'],
+  ],
   ['1211', 'May you cause one death to save five people?', ['arts-and-humanities/ethics']],
   ['1211', 'Do we owe less to people who are far away?', ['arts-and-humanities/ethics']],
   ['1205', 'Did Plato write the Seventh Letter?', ['history/authorship']],
