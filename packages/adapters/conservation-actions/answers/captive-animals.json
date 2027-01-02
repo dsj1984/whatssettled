@@ -1,0 +1,679 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.09",
+  "topic": "Captive animals",
+  "decided": "2017",
+  "subfield": "1103",
+  "answers": {
+    "captive-animals-1862": {
+      "title": "Does identifying and breeding a similar species to refine husbandry techniques prior to working with target species help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Identify and breed a similar species to refine husbandry techniques prior to working with target species",
+      "quote": "Two small, replicated interlinked studies in Brazil found that working with a less threatened surrogate species of frog first to establish husbandry interventions promoted successful breeding of a critically endangered species of frog.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "68%",
+        "Certainty of the evidence": "30%",
+        "Harms": "15%"
+      }
+    },
+    "captive-animals-1864": {
+      "title": "Does varying enclosure temperature to simulate seasonal changes in the wild help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Vary enclosure temperature to simulate seasonal changes in the wild",
+      "quote": "One small, replicated study in Italy found that one of six females bred following a drop in temperature from 20-24 to 17°C, and filling of an egg laying pond. One replicated, before-and-after study in 2006-2012 in Australia found that providing a pre-breeding cooling period, alongside allowing females to gain weight before the breeding period, along with separating sexes during the non-breeding period, providing mate choice for females and playing recorded mating calls, increased breeding success.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1865": {
+      "title": "Does varying quality or quantity (UV% or gradients) of enclosure lighting to simulate seasonal changes in the wild help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Vary quality or quantity (UV% or gradients) of enclosure lighting to simulate seasonal changes in the wild",
+      "quote": "One replicated study in the UK found that there was no difference in clutch size between frogs given an ultraviolet (UV) boost compared with those that only received background levels. However, frogs given the UV boost had a significantly greater fungal load than frogs that were not UV-boosted.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "33%",
+        "Harms": "20%"
+      }
+    },
+    "captive-animals-1871": {
+      "title": "Does providing artificial aquifers for species which breed in upwelling springs help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide artificial aquifers for species which breed in upwelling springs",
+      "quote": "One small study in the USA found that salamanders bred in an aquarium fitted with an artificial aquifer.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1872": {
+      "title": "Does varying artificial rainfall to simulate seasonal changes in the wild help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Vary artificial rainfall to simulate seasonal changes in the wild",
+      "quote": "Two replicated, before-and-after studies in Germany and Austria found that simulating a wet and dry season, as well as being moved to an enclosure with more egg laying sites and flowing water in Austria, stimulated breeding and egg deposition. In Germany, no toadlets survived past 142 days old.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "33%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1873": {
+      "title": "Does providing multiple egg laying sites within an enclosure help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide multiple egg laying sites within an enclosure",
+      "quote": "One replicated study in Australia found that frogs only bred once moved into an indoor enclosure which had various types of organic substrate, allowed temporary flooding, and enabled sex ratios to be manipulated along with playing recorded mating calls. One small, replicated, before-and-after study in Fiji found that adding rotting logs and hollow bamboo pipes to an enclosure, as well as a variety of substrates, promoted egg laying in frogs.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1874": {
+      "title": "Does providing natural substrate for species which do not breed in water (e.g. burrowing/tunnel breeders) help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide natural substrate for species which do not breed in water (e.g. burrowing/tunnel breeders)",
+      "quote": "Two replicated studies in Australia and Fiji found that adding a variety of substrates to an enclosure, as well as rotting logs and hollow bamboo pipes in one case, promoted egg laying of frogs. The Australian study also temporarily flooded enclosures, manipulated sex ratios and played recorded mating calls.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1875": {
+      "title": "Does providing particular plants as breeding areas or egg laying sites help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide particular plants as breeding areas or egg laying sites",
+      "quote": "One small, controlled study in the USA found that salamanders bred in an aquarium heavily planted with java moss and swamp-weed.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1879": {
+      "title": "Does manipulating sex ratio within the enclosure help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manipulate sex ratio within the enclosure",
+      "quote": "One replicated study in Australia found that frogs only bred once sex ratios were manipulated, along with playing recorded mating calls and moving frogs into an indoor enclosure which allowed temporary flooding, and had various types of organic substrate.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1880": {
+      "title": "Does separating sexes in non-breeding periods help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Separate sexes in non-breeding periods",
+      "quote": "One replicated, before-and-after study in Australia found that clutch size of frogs increased when sexes were separated in the non-breeding periods, alongside providing female mate choice, playing recorded mating calls and allowing females to increase in weight before breeding.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1881": {
+      "title": "Does playing recordings of breeding calls to simulate breeding season in the wild help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Play recordings of breeding calls to simulate breeding season in the wild",
+      "quote": "One replicated study in Australia found that frogs only bred when recorded mating calls were played, as well as manipulating the sex ratio after frogs were moved into an indoor enclosure that allowed temporary flooding and had various types of organic substrates. One replicated, before-and-after study in Australia found that clutch size of frogs increased when playing recorded mating calls, along with the sexes being separated in the non-breeding periods, providing female mate choice, and allowing females to increase in weight before breeding.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "28%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1882": {
+      "title": "Does allowing female mate choice help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Allow female mate choice",
+      "quote": "One replicated study in Australia found that frogs only bred after females carrying eggs were introduced to males, sex ratios were manipulated, recorded mating calls were played, and after being moved to an indoor enclosure which allowed temporary flooding and had various types of organic substrates. One replicated, before-and-after study in Australia found that clutch size of frogs increased when female mate choice was provided, alongside playing recorded mating calls, sexes being separated in the non-breeding periods, and allowing females to increase in weight before breeding.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1887": {
+      "title": "Does supplementing diets with carotenoids (including for colouration) help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Supplement diets with carotenoids (including for colouration)",
+      "quote": "One study in the USA found that adding carotenoids to fruit flies fed to frogs reduced the number of clutches, but increased the number of tadpoles and successful metamorphs.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "28%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1888": {
+      "title": "Does increasing caloric intake of females in preparation for breeding help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Increase caloric intake of females in preparation for breeding",
+      "quote": "One replicated, before-and-after study in Australia found that clutch size of frogs increased when females increased in weight before breeding, as well as having mate choice, recorded mating calls, and sexes being separated during the non-breeding periods.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "23%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1893": {
+      "title": "Does manipulating temperature of enclosure to improve development or survival to adulthood help amphibians breed in captivity?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Manipulate temperature of enclosure to improve development or survival to adulthood",
+      "quote": "One replicated study in Spain found that salamander larvae had higher survival rates when reared at lower temperatures. One replicated study in Germany found that the growth rate and development stage reached by harlequin toad tadpoles was faster at a higher constant temperature rather than a lower and varied water temperature. One replicated study in Australia found that frog tadpoles took longer to reach metamorphosis when reared at lower temperatures. One replicated, controlled study in Iran found that developing eggs reared within a temperature range of 12-25°C had higher survival rates, higher growth rates and lower abnormalities than those raised outside of that range.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "58%",
+        "Harms": "20%"
+      }
+    },
+    "captive-animals-1889": {
+      "title": "Does formulating larval diets to improve development or survival to adulthood help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Formulate larval diets to improve development or survival to adulthood",
+      "quote": "One randomized, replicated, controlled study in the USA found that tadpoles had higher body mass and reached a more advanced developmental stage when fed a control diet (rabbit chow and fish food) or freshwater algae, compared to those fed pine or oak pollen. One randomized, replicated study in Portugal found that tadpoles reared on a diet containing 46% protein had higher growth rates, survival and body weights at metamorphosis compared to diets containing less protein.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1894": {
+      "title": "Does manipulating larval density within the enclosure help amphibians breed in captivity?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manipulate larval density within the enclosure",
+      "quote": "One randomized study in the USA found that decreasing larval density of salamanders increased larvae survival and body mass.",
+      "topic": "Captive animals: breeding amphibians",
+      "details": {
+        "Effectiveness": "88%",
+        "Certainty of the evidence": "28%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1902": {
+      "title": "Does providing bones, hides or partial carcasses help captive carnivores?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide bones, hides or partial carcasses",
+      "quote": "One replicated, before-and-after study in the USA and one replicated, controlled study in Finland found that the provision of bones decreased the frequency of stereotypic behaviours in lions, tigers and Arctic foxes. Two replicated, before-and-after studies of felids and red foxes in the USA and Norway found that the provision of bones increased activity and manipulation time.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1901": {
+      "title": "Does feeding whole carcasses (with or without organs/gastrointestinal tract) help captive carnivores?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Feed whole carcasses (with or without organs/ gastrointestinal tract)",
+      "quote": "Two replicated, before-and-after studies in the USA found that feeding whole carcasses reduced pacing levels in lions, leopards, snow leopards and cougars. However, it increased pacing in tigers. One replicated, randomized, controlled study in Denmark found that when fed whole rabbit, cheetahs had lower blood protein urea, zinc and vitamin A levels compared to supplemented beef. One replicated before-and-after study in Denmark found that feeding whole rabbit showed lower levels of inflammatory bowel indicators in cheetahs. …",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "70%",
+        "Harms": "25%"
+      }
+    },
+    "captive-animals-1900": {
+      "title": "Does feeding commercially prepared diets help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Feed commercially prepared diets",
+      "quote": "One replicated, before-and-after study in the USA found that providing a commercial diet to maned wolves led to similar dry matter intake and digestibility despite having a lower protein content. One replicated, controlled study in South Africa found that cheetahs fed a commercial diet had a similar likelihood of developing gastritis as those fed horse meat, lower levels of blood protein urea but higher levels of creatine. One study in USA found that cheetahs fed a commercial meat diet or whole chicken carcasses had plasma a-tocopherol, retinol and taurine concentrations within the ranges recommended for domestic cats.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "35%",
+        "Harms": "50%"
+      }
+    },
+    "captive-animals-1903": {
+      "title": "Does feeding plant-derived protein help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Feed plant-derived protein",
+      "quote": "One replicated, randomized, controlled study and one replicated, controlled study in the USA found that a plant-derived protein diet increased digestible energy and dry matter digestibility but decreased mineral retention and plasma taurine levels in maned wolves compared to a (supplemented) animal-based protein diet.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "25%",
+        "Harms": "70%"
+      }
+    },
+    "captive-animals-1905": {
+      "title": "Does supplementing meat-based diets with prebiotic plant material to facilitate digestion help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Supplement meat-based diets with prebiotic plant material to facilitate digestion",
+      "quote": "One replicated, before-and-after study in India found that providing Jerusalem artichoke as a supplement increased two types of gut microbiota, faecal scores and faecal moisture content in leopards.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1908": {
+      "title": "Does supplementing meat-based diet with amino acid help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Supplement meat-based diet with amino acid",
+      "quote": "One replicated, before-and-after study in the USA found that supplementing an animal-protein diet with taurine, increased plasma taurine levels in maned wolves.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1915": {
+      "title": "Does hiding food around enclosure help captive carnivores?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Hide food around enclosure",
+      "quote": "Four replicated, before-and-after studies in the USA, UK and Germany and one before-and-after study of a black bear, leopard cats, bush dogs, maned wolves and Malayan sun bears found that hiding food increased exploring and foraging behaviours. One replicated, before-and-after study and one before-and-after study in the USA found a decrease in stereotypical pacing in leopard cats and black bear. One before-and-after study in the USA found that hiding food reduced the time Canadian lynx spent sleeping during the day.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "70%",
+        "Harms": "10%"
+      }
+    },
+    "captive-animals-1923": {
+      "title": "Does presenting food frozen in ice help captive carnivores?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Present food frozen in ice",
+      "quote": "Two replicated, before-and-after studies in the USA found that when presented with food frozen in ice, abnormal or stereotypic behaviours decreased and activity levels increased in bears and felids. One replicated, before-and-after study in the USA found that manipulation behaviours increased in lions, whereas a replicated study in the USA found that manipulation behaviours decreased in grizzly bears.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "52%",
+        "Harms": "10%"
+      }
+    },
+    "captive-animals-1924": {
+      "title": "Does presenting food inside objects (e.g. Boomer balls) help captive carnivores?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Present food inside objects (e.g. Boomer balls)",
+      "quote": "Two before-and-after studies in Germany and India found that exploratory and foraging behaviours increased and stereotypic behaviours decreased in sloth bears and spectacled bears when presented with food inside objects. One before-and-after study in the USA found that exploring/foraging behaviours decreased in a sloth bear when presented with food inside objects. One replicated study in the USA found that grizzly bears spent a similar time manipulating food in a box and freely available food.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "70%",
+        "Harms": "10%"
+      }
+    },
+    "captive-animals-1927": {
+      "title": "Does providing devices to simulate live prey, including sounds, lures, pulleys and bungees help captive carnivores?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Provide devices to simulate live prey, including sounds, lures, pulleys and bungees",
+      "quote": "Two before-and-after studies in the USA and the UK found that activity levels and behavioural diversity increased in felids when presented with a lure or pulley system. One replicated, before-and-after study in the USA found that pacing behaviour decreased and walking increased in cougars, but pacing initially increased in tigers, when provided with a carcass on a bungee.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "captive-animals-1918": {
+      "title": "Does changing location of food around enclosure help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Change location of food around enclosure",
+      "quote": "One replicated, before-and-after study in Ireland found that altering the location of food decreased pacing behaviours in cheetahs.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1921": {
+      "title": "Does scattering food around enclosure help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Scatter food around enclosure",
+      "quote": "One replicated, before-and-after study in Brazil found that scattered feeding increased locomotion in maned wolves. One replicated study in Brazil found that maned wolves spent more time in the section of their enclosure with scattered food than in a section with food on a tray.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1925": {
+      "title": "Does providing live vertebrate prey help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide live vertebrate prey",
+      "quote": "One small before-and-after study in the USA found that hunting behaviour increased and sleeping decreased when a fishing cat was provided with live fish. One replicated, before-and-after study in the USA found that there was no change in the occurrence of stereotypical behaviours in tigers when provided with live fish.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1926": {
+      "title": "Does providing live invertebrate prey help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide live invertebrate prey",
+      "quote": "One replicated study in the USA found that provision of live prey increased explorative behaviours in fennec foxes compared to other types of enrichment.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1904": {
+      "title": "Does providing food on a random temporal schedule help captive carnivores?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Provide food on a random temporal schedule",
+      "quote": "Three replicated, before-and-after studies and one replicated, controlled study found that an unpredictable feeding schedule reduced the frequency of stereotypic pacing behaviours in tigers and cheetahs. One replicated, before-and-after controlled study in the USA found that an unpredictable feeding schedule increased territorial behaviour in coyotes but did not affect travelling or foraging. One before-and-after study in Switzerland found that an unpredictable feeding schedule increased behavioural diversity in red foxes.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "80%",
+        "Harms": "20%"
+      }
+    },
+    "captive-animals-1906": {
+      "title": "Does allocating fast days help captive carnivores?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Allocate fast days",
+      "quote": "One replicated, before-and-after study in the UK found that large felids fed once every three days paced more frequently on non-feeding days.",
+      "topic": "Captive animals: feeding carnivores",
+      "decided": "2018",
+      "details": {
+        "Effectiveness": "6%",
+        "Certainty of the evidence": "25%",
+        "Harms": "50%"
+      }
+    },
+    "captive-animals-1315": {
+      "title": "Does scattering food throughout enclosure help captive primates feed naturally?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Scatter food throughout enclosure",
+      "quote": "Four studies, including one replicated study, in the USA, found that scattering food throughout enclosures increased overall activity, feeding and exploration and decreased abnormal behaviours and aggression.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "80%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1316": {
+      "title": "Does hiding food in containers (including boxes and bags) help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Hide food in containers (including boxes and bags)",
+      "quote": "Three studies including two before-and-after studies in the USA and Ireland found that the addition of food in boxes, baskets or tubes increased activity levels in lemurs and foraging levels in gibbons.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1321": {
+      "title": "Does presenting food frozen in ice help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Present food frozen in ice",
+      "quote": "Two studies in the USA and Ireland found that when frozen food was presented, feeding time increased and inactivity decreased.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1323": {
+      "title": "Does presenting food items whole instead of processed help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Present food items whole instead of processed",
+      "quote": "One before-and-after study in the USA found that when food items were presented whole instead of chopped, the amount of food consumed and feeding time increased in macaques.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1324": {
+      "title": "Does presenting feeds at different crowd levels help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Present feeds at different crowd levels",
+      "quote": "One before-and-after study in the USA found that when smaller crowds were present foraging and object use in chimpanzees increased.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1328": {
+      "title": "Does maximising both vertical and horizontal presentation locations help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Maximise both vertical and horizontal presentation locations",
+      "quote": "One controlled study in the UK and Madagascar found that less time was spent feeding on provisioned food in the indoor enclosure when food was hung in trees in an outdoor enclosure. One replicated, before-and-after study in the UK reported that when vertical and horizontal food locations were increased feeding time increased.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1318": {
+      "title": "Does presenting food in puzzle feeders help captive primates feed naturally?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Present food in puzzle feeders",
+      "quote": "Three studies including two before-and-after studies in the USA and UK found that presenting food in puzzle feeders, increased foraging behaviour, time spent feeding and tool use but also aggression.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "80%",
+        "Harms": "60%"
+      }
+    },
+    "captive-animals-1320": {
+      "title": "Does presenting food in water (including dishes and ponds) help captive primates feed naturally?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Present food in water (including dishes and ponds)",
+      "quote": "One replicated, before-and-after study in the USA found that when exposed to water filled troughs, rhesus monkeys were more active and increased their use of tools.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1322": {
+      "title": "Does presenting food dipped in food colouring help captive primates feed naturally?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Present food dipped in food colouring",
+      "quote": "One before-and-after study in the USA found that when food was presented after being dipped in food colouring, orangutans ate more and spent less time feeding.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "20%"
+      }
+    },
+    "captive-animals-1327": {
+      "title": "Does providing live vegetation in planters for foraging help captive primates feed naturally?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide live vegetation in planters for foraging",
+      "quote": "One replicated, before-and-after study in the USA reported that chimpanzees spent more time foraging when provided with planted rye grass and scattered sunflower seeds compared to browse and grass added to the enclosure with their normal diet.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1329": {
+      "title": "Does formulating diet to reflect nutritional composition of wild foods (including removal of domestic fruits) help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Formulate diet to reflect nutritional composition of wild foods (including removal of domestic fruits)",
+      "quote": "Two replicated, before-and-after studies in the USA and UK found that when changing the diet of captive primates to reflect nutritional compositions of wild foods, there was a decrease in regurgitation and reingestion, aggression and self-directed behaviours.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1332": {
+      "title": "Does providing cut branches (browse) help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide cut branches (browse)",
+      "quote": "One replicated, before-and-after study in the Netherlands and Germany found that captive gorillas when presented with stinging nettles use the same processing skills as wild gorillas to forage.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1333": {
+      "title": "Does providing live invertebrates help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide live invertebrates",
+      "quote": "One before-and-after study in the UK found that providing live invertebrates to captive lorises increased foraging levels and reduced inactivity.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "85%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1335": {
+      "title": "Does providing fresh produce help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide fresh produce",
+      "quote": "One replicated, before-and-after study in the USA found that when fresh produce was offered feeding time increased and inactivity decreased in rhesus macaques.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "1%"
+      }
+    },
+    "captive-animals-1338": {
+      "title": "Does changing feeding times help captive primates feed naturally?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Change feeding times",
+      "quote": "One controlled study in the USA found that changing feeding times decreased inactivity and abnormal behaviours in chimpanzees.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "captive-animals-1337": {
+      "title": "Does changing the number of feeds per day help captive primates feed naturally?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Change the number of feeds per day",
+      "quote": "Two before-and-after studies in Japan and the USA found that changing the number of feeds per day increased time spent feeding in chimpanzees but also increased hair eating in baboons.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "50%"
+      }
+    },
+    "captive-animals-1343": {
+      "title": "Does feeding individuals in social groups help captive primates feed naturally?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Feed individuals in social groups",
+      "quote": "One replicated, controlled study in the USA found that an enrichment task took less time to complete when monkeys were in social groups than when feeding alone. One before-and-after study in Italy found that in the presence of their groupmates monkeys ate more unfamiliar foods during the first encounter.",
+      "topic": "Captive animals: feeding primates",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    }
+  }
+}

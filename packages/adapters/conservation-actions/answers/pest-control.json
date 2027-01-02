@@ -1,0 +1,273 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.11",
+  "topic": "Natural pest control",
+  "decided": "2014",
+  "subfield": "1102",
+  "answers": {
+    "pest-control-723": {
+      "title": "Does altering the timing of insecticide use control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Alter the timing of insecticide use",
+      "quote": "Natural enemies: One controlled study from the UK reported more natural enemies when insecticides were sprayed earlier rather than later in the growing season. Pests: Two of four studies from Mozambique, the UK and the USA found fewer pests or less disease damage when insecticides were applied early rather than late. Effects on a disease-carrying pest varied with insecticide type. Two studies (including one randomized, replicated, controlled test) found no effect on pests or pest damage. Yield: Four studies (including one randomized, replicated, controlled test) from Mozambique, the Philippines, the UK and the USA measured yields. Two studies found mixed effects and one study found no effect on yield when insecticides were applied early. …",
+      "topic": "Natural pest control: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "28%",
+        "Harms": "13%"
+      }
+    },
+    "pest-control-774": {
+      "title": "Does delaying herbicide use control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Delay herbicide use",
+      "quote": "Natural enemies: Two randomized, replicated, controlled trials from Australia and Denmark found more natural enemies when herbicide treatments were delayed. One of the studies found some but not all natural enemy groups benefited and fewer groups benefitted early in the season. Weeds: One randomized, replicated, controlled study found more weeds when herbicide treatments were delayed. Insect pests and damage: One of two randomized, replicated, controlled studies from Canada and Denmark found more insect pests, but only for some pest groups, and one study found fewer pests in one of two experiments and for one of two crop varieties. One study found lower crop damage in some but not all varieties and study years. Yield: One randomized, replicated, controlled study found lower yields. …",
+      "topic": "Natural pest control: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "25%",
+        "Harms": "50%"
+      }
+    },
+    "pest-control-726": {
+      "title": "Does incorporating parasitism rates when setting thresholds for insecticide use control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Incorporate parasitism rates when setting thresholds for insecticide use",
+      "quote": "Pest damage: One controlled study from New Zealand found using parasitism rates to inform spraying decisions resulted in acceptable levels of crop damage from pests. Effects on natural enemy populations were not monitored. The crop studied was tomato.",
+      "topic": "Natural pest control: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "5%"
+      }
+    },
+    "pest-control-750": {
+      "title": "Does using pesticides only when pests or crop damage reach threshold levels control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use pesticides only when pests or crop damage reach threshold levels",
+      "quote": "Natural enemies: One randomized, replicated, controlled study from Finland found that threshold-based spraying regimes increased numbers of natural enemies in two of three years but effects lasted for as little as three weeks. Pests and disease: Two of four studies from France, Malaysia and the USA reported that pests were satisfactorily controlled. One randomized, replicated, controlled study found pest numbers were similar under threshold-based and conventional spraying regimes and one study reported that pest control was inadequate. A randomized, replicated, controlled study found mixed effects on disease severity. …",
+      "topic": "Natural pest control: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "39%",
+        "Certainty of the evidence": "30%",
+        "Harms": "20%"
+      }
+    },
+    "pest-control-724": {
+      "title": "Does growing non-crop plants that produce chemicals that attract natural enemies control crop pests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Grow non-crop plants that produce chemicals that attract natural enemies",
+      "quote": "Natural enemies: Four studies from China, Germany, India and Kenya tested the effects of growing plants that produce chemicals that attract natural enemies. Three (including one replicated, randomized, controlled trail) found higher numbers of natural enemies in plots with plants that produce attractive chemicals, and one also found that the plant used attracted natural enemies in lab studies. One found no effect on parasitism but the plant used was found not to be attractive to natural enemies in lab studies. Pests: All four studies found a decrease in either pest population or pest damage in plots with plants that produce chemicals that attract natural enemies. …",
+      "topic": "Natural pest control: all farming systems",
+      "details": {
+        "Effectiveness": "68%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "pest-control-754": {
+      "title": "Does using chemicals to attract natural enemies control crop pests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use chemicals to attract natural enemies",
+      "quote": "Parasitism and predation (by natural enemies): One review and two of five studies from Asia, Europe and North America found that attractive chemicals increased parasitism. Two studies, including one randomized, replicated, controlled trial, found greater parasitism for some but not all chemicals, crops, sites or years and one study found no effect. One study showed that parasites found pests more rapidly. One study found lower egg predation by natural predators. Natural enemies: Five of 13 studies from Africa, Asia, Australasia, Europe and North America found more natural enemies while eight (including seven randomized, replicated, controlled trials) found positive effects varied between enemy groups, sites or study dates. …",
+      "topic": "Natural pest control: all farming systems",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%",
+        "Harms": "15%"
+      }
+    },
+    "pest-control-725": {
+      "title": "Does leaving part of the crop or pasture unharvested or uncut control crop pests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Leave part of the crop or pasture unharvested or uncut",
+      "quote": "Natural enemies: We found eight studies from Australia, Germany, Hungary, New Zealand, Switzerland and the USA that tested leaving part of the crop or pasture unharvested or unmown. Three (including one replicated, controlled trial) found an increase in abundance of predatory insects or spiders in the crop field or pasture that was partly uncut, while four (including three replicated, controlled trials), found more predators in the unharvested or unmown area itself. Two studies (one replicated and controlled) found that the ratio of predators to pests was higher in partially cut plots and one replicated, controlled study found the same result in the uncut area. Two replicated, controlled studies found differing effects between species or groups of natural enemies. …",
+      "topic": "Natural pest control: all farming systems",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "pest-control-752": {
+      "title": "Does planting new hedges control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Plant new hedges",
+      "quote": "Natural enemies: One randomized, replicated, controlled study from China compared plots with and without hedges and found no effect on spiders in crops. One of two studies from France and China found more natural enemies in a hedge than in adjacent crops while one study found this effect varied between crop types, hedge species and years. Two randomized, replicated, controlled studies from France and Kenya found natural enemy abundance in hedges was affected by the type of hedge shrub/ tree planted and one also found this effect varied between natural enemy groups. Pests: One randomized, replicated, controlled study from Kenya compared fallow plots with and without hedges and found effects varied between nematode (roundworm) groups. Crops studied: barley, beans, maize and wheat.",
+      "topic": "Natural pest control: all farming systems",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "19%",
+        "Harms": "20%"
+      }
+    },
+    "pest-control-718": {
+      "title": "Does using alley cropping control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use alley cropping",
+      "quote": "Parasitism, infection and predation: Two of four studies from Kenya and the USA (including three randomized, replicated, controlled trials) found that effects of alley cropping on parasitism varied between study sites, sampling dates, pest life stages or the width of crop alleys. Two studies found no effect on parasitism. One study found mixed effects on fungal infections in pests and one study found lower egg predation. Natural enemies: One randomized, replicated, controlled study from Kenya found more wasps and spiders but fewer ladybirds. Some natural enemy groups were affected by the types of trees used in hedges. Pests and crop damage: Two of four replicated, controlled studies (two also randomized) from Kenya, the Philippines and the UK found more pests in alley cropped plots. …",
+      "topic": "Natural pest control: all farming systems",
+      "details": {
+        "Effectiveness": "15%",
+        "Certainty of the evidence": "35%",
+        "Harms": "50%"
+      }
+    },
+    "pest-control-753": {
+      "title": "Does combining trap and repellent crops in a push-pull system control crop pests?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Combine trap and repellent crops in a push-pull system",
+      "quote": "Parasitism: Two randomized, replicated, controlled studies from Kenya found that push-pull cropping systems increased parasitism of stem borer larvae. One of the studies found no effect on egg parasitism. Natural enemies: Two randomized, replicated, controlled studies from Kenya and South Africa found push-pull systems had more natural predators, both in overall totals and the abundance of different predator groups. Pests: Two of three studies (two randomized, replicated, controlled) in Ethiopia, Kenya and South Africa found fewer pests. One study found no effect on pest infestation, but pests were scarce throughout. Two replicated, controlled studies (one also randomized) found fewer witchweeds. …",
+      "topic": "Natural pest control: arable farming",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "68%",
+        "Harms": "5%"
+      }
+    },
+    "pest-control-719": {
+      "title": "Does using crop rotation in potato farming systems control crop pests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use crop rotation in potato farming systems",
+      "quote": "Pests: Nine studies from Canada and the USA and one review investigated the effect of crop rotation on pest or pathogen populations in potato. Three studies (including two replicated studies of which one randomized and one controlled) and a review found crop rotation reduced pest populations and crop diseases in at least one year or at least one site. One paired study found pest populations increased in crop rotation. Four studies (including one replicated, randomized, controlled trial) found increases and decreases in pest populations depending on rotation crops used and other treatments. One replicated, randomized, controlled study found no effect. …",
+      "topic": "Natural pest control: arable farming",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "pest-control-729": {
+      "title": "Does creating beetle banks control crop pests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Create beetle banks",
+      "quote": "Natural enemies in fields: Six studies from Canada, the UK and USA (three replicated, controlled, of which two were also randomized) examined the effects on predator numbers in adjacent crops. A review found that predators increased in adjacent crops, but one study found effects varied with time and another found no effect. Two studies found small or slow movements of predators from banks to crops. One study found greater beetle activity in fields but this did not improve pest predation. Natural enemies on banks: Four studies and a review found more invertebrate predators on beetle banks than in surrounding crops, but one of these found that effects varied with time. …",
+      "topic": "Natural pest control: arable farming",
+      "details": {
+        "Effectiveness": "25%",
+        "Certainty of the evidence": "60%",
+        "Harms": "10%"
+      }
+    },
+    "pest-control-728": {
+      "title": "Does incorporating plant remains into the soil that produce weed-controlling chemicals control crop pests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Incorporate plant remains into the soil that produce weed-controlling chemicals",
+      "quote": "Weeds: Six studies (including six randomized, replicated, controlled tests) from Asia, Europe and North America examined the effect of allelopathic plant residues on weeds by comparing amended soils with weeded controls. Three studies found a reduction in weed growth, and three found effects varied between years, weed groups, or type of weeding method in controls. Four studies from Asia and North America examined the effect on weeds by comparing amended soils with unweeded controls. Two studies found a reduction in weed growth, but one found that residues applied too far in advance of crop planting had the reverse effect. Two studies found that effects varied between trials, weed species or the type of residue used. …",
+      "topic": "Natural pest control: arable farming",
+      "details": {
+        "Effectiveness": "39%",
+        "Certainty of the evidence": "47%",
+        "Harms": "30%"
+      }
+    },
+    "pest-control-886": {
+      "title": "Does excluding ants that protect pests control crop pests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Exclude ants that protect pests",
+      "quote": "Parasitism: One of two replicated, controlled studies (one also randomized) from Japan and the USA found greater parasitism of pests by natural enemies when ants were excluded from trees. The other study found greater parasitism at one site but no effect at another. Natural enemies: Five studies (including four randomized, replicated, controlled trials) from Japan, Switzerland and the USA found effects varied between natural enemy species and groups, sampling dates, sites, crop varieties and ground cover types beneath trees. Pests: Three of seven studies (including four randomized, replicated, controlled trials) found fewer pests and another found fewer pests at times of peak abundance only. …",
+      "topic": "Natural pest control: perennial farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%",
+        "Harms": "12%"
+      }
+    },
+    "pest-control-720": {
+      "title": "Does allowing natural regeneration of ground cover beneath perennial crops control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Allow natural regeneration of ground cover beneath perennial crops",
+      "quote": "Natural enemies on crop trees and vines: Five studies (including one replicated, randomized, controlled test) from Australia, China, Italy and Portugal compared natural and bare ground covers by measuring numbers of natural enemies in fruit tree or vine canopies. Three found effects varied between groups of natural enemies, two found no difference. Two studies from Australia and France compared natural to sown ground cover and found no effect on enemies in crop canopies. Natural enemies on the ground: Five studies (including three replicated, randomized, controlled trials) from Australia, Canada, China, France, and Spain compared natural and bare ground covers by measuring natural enemies on the ground. …",
+      "topic": "Natural pest control: perennial farming",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "29%",
+        "Harms": "20%"
+      }
+    },
+    "pest-control-773": {
+      "title": "Does isolating colonies of beneficial ants control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Isolate colonies of beneficial ants",
+      "quote": "Natural enemies: One replicated, controlled study from Australia found predatory ants occupied more cashew trees when colonies were kept isolated. Pest damage and yield: The same study found lower pest damage to cashews and higher yields. The crop studied was cashew.",
+      "topic": "Natural pest control: perennial farming",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "19%",
+        "Harms": "0%"
+      }
+    },
+    "pest-control-722": {
+      "title": "Does growing plants that compete with damaging weeds control crop pests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Grow plants that compete with damaging weeds",
+      "quote": "Weed weight and cover: Nine studies from Australia, Slovakia, the UK and the USA tested the effects of planting species to compete with weeds. All (including four replicated, randomized, controlled trials) found reduced weed plant weight or ground cover, although two found this only in some years or conditions. Weed reproduction and survival: Five studies (including three replicated, randomized, controlled trials) also found that competition reduced weed reproduction, survival or both. One of these found an effect only in one year only. Crops studied: clovers, fescues, ryegrass, other grasses and turnip.",
+      "topic": "Natural pest control: livestock farming and pasture",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "60%",
+        "Harms": "5%"
+      }
+    },
+    "pest-control-727": {
+      "title": "Does delaying mowing or first grazing date on pasture or grassland control crop pests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Delay mowing or first grazing date on pasture or grassland",
+      "quote": "Natural enemy abundance: One replicated, randomized, controlled study found fewer predatory spiders with delayed cutting. Three studies from the UK (two of them replicated, randomized and controlled) found no change in insect predator numbers and one replicated study from Sweden found mixed effects between different predator groups. Natural enemy diversity: One replicated study from Sweden found a decrease in ant diversity with delayed cutting and one replicated, randomized, controlled study from the UK found no effect on spider and beetle diversity. Pests: One of two replicated, randomized, controlled studies from the UK and USA found more pest insects in late-cut plots and one found no effect. …",
+      "topic": "Natural pest control: livestock farming and pasture",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "20%",
+        "Harms": "15%"
+      }
+    },
+    "pest-control-885": {
+      "title": "Does using grazing instead of cutting for pasture or grassland management control crop pests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use grazing instead of cutting for pasture or grassland management",
+      "quote": "Natural enemies: Two studies (one before-and-after and one replicated trial) from Australia and the UK found grazing instead of cutting had mixed effects on natural enemies, with some species and groups affected on some dates but not others. One replicated study from New Zealand found no effect. Pests and diseases: One of five studies (including three replicated trials) from Australia, New Zealand, the UK and the USA found more pests, and two studies found effects varied between pest groups and sampling dates. Two studies found no effect on pests. One study found no effect on disease when grazing was used in addition to cutting. Pasture damage and plant survival: One randomized study found more ryegrass shoots were attacked by pests. …",
+      "topic": "Natural pest control: livestock farming and pasture",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "45%",
+        "Harms": "40%"
+      }
+    },
+    "pest-control-721": {
+      "title": "Does using mixed pasture control crop pests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use mixed pasture",
+      "quote": "Weeds: Two of two studies (randomized and replicated and one also controlled) from the USA found weeds were negatively affected by mixed compared to monoculture pasture. Pests: Five studies from North America measured pests including four randomized, replicated, controlled tests. One study found fewer pests and two studies found negative or mixed effects depending on different pests groups or pasture mixes. One study found no effect ad another found more pests, although the effect was potentially inseparable from grazing treatments. Crop mortality: One randomized, replicated study from the USA found no effect on forage crop mortality caused by nematodes. …",
+      "topic": "Natural pest control: livestock farming and pasture",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "45%",
+        "Harms": "20%"
+      }
+    }
+  }
+}

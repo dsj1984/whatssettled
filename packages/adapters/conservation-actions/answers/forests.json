@@ -1,0 +1,962 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.05",
+  "topic": "Forests",
+  "decided": "2016",
+  "subfield": "2309",
+  "answers": {
+    "forests-1205": {
+      "title": "Does using wire fences within grazing areas to exclude livestock from specific forest sections help forests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use wire fences within grazing areas to exclude livestock from specific forest sections",
+      "quote": "Three of four studies, including one replicated, randomized, controlled study in Kenya, Israel, Mexico and Panama found that excluding livestock using wire fences increased the size, density or number of regenerating trees. One study found no effect on tree size and decreased tree density. Four of eight studies, including two replicated, randomized, controlled studies across the world found that excluding livestock using increased biomass, species richness, density or cover of understory plants. Four studies found mixed or no effects on understory plants.",
+      "topic": "Forests: livestock farming",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "63%",
+        "Harms": "18%"
+      }
+    },
+    "forests-1206": {
+      "title": "Does preventing livestock grazing in forests help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Prevent livestock grazing in forests",
+      "quote": "One site comparison study in Israel found that preventing cattle grazing increased the density of seedlings and saplings. Two of three studies, including one replicated, controlled study, in Brazil, Costa Rica and the UK found that preventing livestock grazing increased survival, species richness or diversity of understory plants. One study found mixed effects.",
+      "topic": "Forests: livestock farming",
+      "details": {
+        "Effectiveness": "69%",
+        "Certainty of the evidence": "45%",
+        "Harms": "20%"
+      }
+    },
+    "forests-1207": {
+      "title": "Does reducing the intensity of livestock grazing in forests help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Reduce the intensity of livestock grazing in forests",
+      "quote": "Two studies, including one replicated, randomized, controlled study, in the UK and Greece found that reducing grazing intensity increased the number of tree saplings or understory total weight.",
+      "topic": "Forests: livestock farming",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "34%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1208": {
+      "title": "Does shortening livestock grazing period or controlling the grazing season in forests help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Shorten livestock grazing period or control grazing season in forests",
+      "quote": "One of two studies, including one replicated, controlled study, in Spain and Australia found that shortening the grazing period increased the abundance and size of regenerating trees. One found no effect native plant species richness. One replicated study in the UK found that numbers of tree seedlings were higher following summer compared to winter grazing.",
+      "topic": "Forests: livestock farming",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "33%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1273": {
+      "title": "Does logging/removing trees within forests help understory plants there?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Log/remove trees within forests: effects on understory plants",
+      "quote": "Eight of 12 studies, including four replicated, randomized, controlled studies, in India, Australia, Bolivia, Canada and the USA found that logging increased the density and cover or species richness and diversity of understory plants. Two studies found mixed and three found no effect.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "65%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1211": {
+      "title": "Does thinning trees within forests help understory plants there?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Thin trees within forests: effects on understory plants",
+      "quote": "Twenty five of 38 studies, including 12 replicated, randomized, controlled studies, across the world found that thinning trees increased the density and cover or species richness and diversity of understory plants. Nine studies found mixed and two no effects, and one found a decrease the abundance of herbaceous species.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "73%",
+        "Harms": "13%"
+      }
+    },
+    "forests-1210": {
+      "title": "Does thinning trees within forests help young trees there?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Thin trees within forests: effects on young trees",
+      "quote": "Six of 12 studies, including two replicated, randomized, controlled studies, in Japan and the USA found that thinning increased the density of young trees and a study in Peru found it increased the growth rate of young trees. One study found thinning decreased the density and five found mixed or no effect on young trees. One replicated, controlled study in the USA found no effect on the density of oak acorns.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "65%",
+        "Harms": "15%"
+      }
+    },
+    "forests-1214": {
+      "title": "Does using shelterwood harvest instead of clearcutting help forests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use shelterwood harvest instead of clearcutting",
+      "quote": "Three replicated, controlled studies in Sweden and the USA found that shelterwood harvesting increased density of trees or plant diversity, or decreased grass cover compared with clearcutting.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "55%",
+        "Harms": "15%"
+      }
+    },
+    "forests-1209": {
+      "title": "Does thinning trees within forests help mature trees there?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Thin trees within forests: effects on mature trees",
+      "quote": "Eleven of 12 studies, including two replicated, randomized, controlled studies, in Brazil, Canada, and the USA found that thinning trees decreased the density and cover of mature trees and in one case tree species diversity. Five of six studies, including one replicated, controlled, before-and-after study, in Australia, Sweden and the USA found that thinning increased mature tree size, the other found mixed effects. One of three studies, including two replicated controlled studies, in the USA found that thinning reduced the number of trees killed by beetles.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "47%",
+        "Certainty of the evidence": "55%",
+        "Harms": "35%"
+      }
+    },
+    "forests-1272": {
+      "title": "Does logging/removing trees within forests help young trees there?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Log/remove trees within forests: effects on young trees",
+      "quote": "One of two replicated controlled studies in Canada and Costa Rica found that logging increased the density of young trees, the other found mixed effects.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "18%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1215": {
+      "title": "Does using partial retention harvesting instead of clearcutting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use partial retention harvesting instead of clearcutting",
+      "quote": "Three studies, including one replicated, randomized, controlled study, in Canada found that using partial retention harvesting instead of clearcutting decreased the density of young trees.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "35%",
+        "Harms": "45%"
+      }
+    },
+    "forests-1216": {
+      "title": "Does using summer instead of winter harvesting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use summer instead of winter harvesting",
+      "quote": "One replicated study in the USA found no effect of logging season on plant species richness and diversity.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1213": {
+      "title": "Does removing woody debris after timber harvest help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Remove woody debris after timber harvest",
+      "quote": "Two studies, including one replicated, randomized, controlled study, in France and the USA found no effect of woody debris removal on cover or species diversity of trees. One of six studies, including two replicated, randomized, controlled studies, in Ethiopia, Spain, Canada and the USA found that woody debris removal increased young tree density. One found that it decreased young tree density and three found mixed or no effect on density or survival. One of six studies, including two replicated, randomized, controlled studies, in the USA and France found that woody debris removal increased understory vegetation cover. Five studies found mixed or no effects on understory vegetation cover or species richness and diversity.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "23%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1271": {
+      "title": "Does logging/removing trees within forests help mature trees there?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Log/remove trees within forests: effect on mature trees",
+      "quote": "Three of seven studies, including two replicated, controlled studies, across the world found that logging trees decreased the density and cover of mature trees. Two found it increased tree density and two found no effect. Four of nine studies, including one replicated, randomized, controlled study, across the world found that logging increased mature tree size or diversity. Four found it decreased tree size or species richness and diversity, and two found no effect on mature tree size or diversity. One replicated, controlled study in Canada found that logging increased mature tree mortality rate.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "50%",
+        "Harms": "30%"
+      }
+    },
+    "forests-1270": {
+      "title": "Does logging/removing trees within forests help non-vascular plants there?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Log/remove trees within forests: effect on effects on non-vascular plants",
+      "quote": "Two of three studies, including one replicated, paired sites study, in Australia, Norway and Sweden found that logging decreased epiphytic plant abundance and fern fertility. One found mixed effects depending on species.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "18%",
+        "Certainty of the evidence": "40%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1212": {
+      "title": "Does thinning trees within forests help non-vascular plants there?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Thin trees within forests: effects on non-vascular plants",
+      "quote": "Three of four studies, including one replicated, randomized, controlled study, in Canada, Finland and Sweden found that thinning decreased epiphytic plant abundance and species richness. Three found mixed effects depending on thinning method and species.",
+      "topic": "Forests: thinning and wood harvesting",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "48%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1150": {
+      "title": "Does adopting certification help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Adopt certification",
+      "quote": "One replicated, site comparison study in Ethiopia found that deforestation risk was lower in certified than uncertified forests. One controlled, before-and-after trial in Gabon found that, when corrected for logging intensity, although tree damage did not differ, changes in above-ground biomass were smaller in certified than in uncertified forests.",
+      "topic": "Forests: harvest forest products",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "3%"
+      }
+    },
+    "forests-1221": {
+      "title": "Does using prescribed fire help understory plants in forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use prescribed fire: effect on understory plants",
+      "quote": "Eight of 22 studies, including seven replicated, randomized, controlled studies, in Australia, Canada and the USA found that prescribed fire increased the cover, density or biomass of understory plants. Six found it decreased plant cover and eight found mixed or no effect on cover or density. Fourteen of 24 studies, including 10 replicated, randomized, controlled studies, in Australia, France, West Africa and the USA found that fire increased species richness and diversity of understory plants. One found it decreased species richness and nine found mixed or no effect on understory plants.",
+      "topic": "Forests: changing fire frequency",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "70%",
+        "Harms": "25%"
+      }
+    },
+    "forests-1220": {
+      "title": "Does using prescribed fire help young trees in forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use prescribed fire: effect on young trees",
+      "quote": "Five of 15 studies, including four replicated, randomized, controlled studies, in France, Canada and the USA found that prescribed fire increased the density and biomass of young trees. Two found that fire decreased young tree density. Eight found mixed or no effect on density and two found mixed effects on species diversity of young trees. Two replicated, controlled studies in the USA found mixed effects of prescribed fire on young tree survival.",
+      "topic": "Forests: changing fire frequency",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "55%",
+        "Harms": "23%"
+      }
+    },
+    "forests-1217": {
+      "title": "Does using prescribed fire help mature trees in forests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use prescribed fire: effect on mature trees",
+      "quote": "Four of nine studies, including two replicated, randomized, controlled studies, in the USA found that prescribed fire decreased mature tree cover, density or diversity. Two studies found it increased tree cover or size, and four found mixed or no effect. Seven studies, including one replicated, randomized, controlled study, in the USA found that fire increased mature tree mortality.",
+      "topic": "Forests: changing fire frequency",
+      "details": {
+        "Effectiveness": "25%",
+        "Certainty of the evidence": "50%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1222": {
+      "title": "Does using clearcutting to increase understory diversity help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use clearcutting to increase understory diversity",
+      "quote": "Three of nine studies, including four replicated, randomized, controlled studies, in Australia, Japan, Brazil, Canada and the USA found that clearcutting decreased density, species richness or diversity of mature trees. One study found it increased trees species richness and six found mixed or no effect or mixed effect on density, size, species richness or diversity. One replicated, randomized, controlled study in Finland found that clearcutting decreased total forest biomass, particularly of evergreen shrubs. Three of six studies, including five replicated, randomized, controlled studies, in Brazil, Canada and Spain found that clearcutting increased the density and species richness of young trees. One found it decreased young tree density and two found mixed or no effect. …",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "63%",
+        "Certainty of the evidence": "65%",
+        "Harms": "30%"
+      }
+    },
+    "forests-1224": {
+      "title": "Does using group-selection harvesting help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use group-selection harvesting",
+      "quote": "Four of eight studies, including one replicated, controlled study, in Australia, Canada, Costa Rica and the USA found that group-selection harvesting increased cover or diversity of understory plants, or the density of young trees. Two studies found it decreased understory species richness or and biomass. Three studies found no effect on understory species richness or diversity or tree density or growth-rate.",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "58%",
+        "Harms": "30%"
+      }
+    },
+    "forests-1223": {
+      "title": "Does using shelterwood harvesting help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use shelterwood harvesting",
+      "quote": "Six of seven studies, including five replicated, controlled studies, in Australia, Iran, Nepal and the USA found that shelterwood harvesting increased abundance, species richness or diversity or understory plants, as well as the growth and survival rate of young trees. One study found shelterwood harvesting decreased plant species richness and abundance and one found no effect on abundance. One replicated, controlled study in Canada found no effect on oak acorn production.",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "70%",
+        "Harms": "28%"
+      }
+    },
+    "forests-1226": {
+      "title": "Does thinning trees by girdling (cutting rings around tree trunks) help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Thin trees by girdling (cutting rings around tree trunks)",
+      "quote": "One before-and-after study in Canada found that thinning trees by girdling increased understory plant species richness, diversity and cover.",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1225": {
+      "title": "Does using herbicides to thin trees help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use herbicides to thin trees",
+      "quote": "One replicated, controlled study in Canada found no effect of using herbicide to thin trees on total plant species richness.",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1227": {
+      "title": "Does using thinning followed by prescribed fire help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use thinning followed by prescribed fire",
+      "quote": "Three of six studies, including one replicated, randomized, controlled study, in the USA found that thinning followed by prescribed fire increased cover or abundance of understory plants, and density of deciduous trees. One study found it decreased tree density and species richness. Three studies found mixed or no effect or mixed effect on tree growth rate or density of young trees. One replicated, controlled study Australia found no effect of thinning then burning on the genetic diversity of black ash.",
+      "topic": "Forests: changing disturbance regime",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "40%",
+        "Harms": "15%"
+      }
+    },
+    "forests-1228": {
+      "title": "Does manually/mechanically removing invasive plants help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manually/mechanically remove invasive plants",
+      "quote": "Two replicated, controlled studies in Hawaii and Ghana found that removing invasive grass or weed species increased understory plant biomass or tree seedling height. Two replicated, controlled studies in the USA and Hawaii found no effect of removing invasive shrubs or plants on understory plant diversity or growth rate of native species.",
+      "topic": "Forests: invasive plants",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "33%",
+        "Harms": "15%"
+      }
+    },
+    "forests-1229": {
+      "title": "Does using herbicides to remove invasive plant species help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use herbicides to remove invasive plant species",
+      "quote": "One replicated, randomized, controlled study in the USA found no effect of controlling invasive plants using herbicide on native plant species richness.",
+      "topic": "Forests: invasive plants",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1230": {
+      "title": "Does using wire fences to exclude large native herbivores help forests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use wire fences to exclude large native herbivores",
+      "quote": "Two replicated, controlled studies in the USA found that excluding large herbivores increased tree density. One of three studies, including two replicated, paired-sites, before-and-after studies, in Canada, Bhutan and Ireland found that excluding large herbivores increased the biomass of young trees. One found it decreased the density of young trees and one found mixed effects on species. Five of 10 studies, including two replicated, randomized, controlled studies, across the world found that excluding large herbivores increased the cover or and size of understory plants. Six found no effect on the cover, seed density, species richness or diversity of understory plants.",
+      "topic": "Forests: herbivores",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "65%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1231": {
+      "title": "Does using electric fencing to exclude large native herbivores help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use electric fencing to exclude large native herbivores",
+      "quote": "One controlled study in South Africa found that using electric fencing to exclude elephants and nyalas increased tree density.",
+      "topic": "Forests: herbivores",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1232": {
+      "title": "Does controlling rodents help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Control rodents",
+      "quote": "One controlled study in New Zealand found that rodent control decreased native plant species richness and had no effect on total plant species richness.",
+      "topic": "Forests: rodents",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "10%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1151": {
+      "title": "Does controlling birds help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Control birds",
+      "quote": "One controlled study in Australia found that removing birds did not improve the health of the trees in a narrow-leaved peppermint forest.",
+      "topic": "Forests: birds",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1168": {
+      "title": "Does maintaining/creating buffer zones help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Maintain/create buffer zones",
+      "quote": "One site comparison study in Australia found that a forest edge protected by a planted buffer strip had higher canopy cover and lower stem density, but similar understory species richness to an unbuffered forest edge.",
+      "topic": "Forests: pollution",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1152": {
+      "title": "Does adopting community-based management to protect forests help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Adopt community-based management to protect forests",
+      "quote": "Two studies, including one replicated, before-and-after, site comparison, in Ethiopia and Nepal found that forest cover increased more in community-managed forests than in forests not managed by local communities. However, one replicated, site comparison study in Colombia found that deforestation rates in community-managed forests did not differ from deforestation rates in unmanaged forests.",
+      "topic": "Forests: habitat protection",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1233": {
+      "title": "Does legal protection of forests help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Legal protection of forests",
+      "quote": "Two site comparison studies in Nigeria and Iran found that legal protection of forest increased tree species richness and diversity or the density of young trees. One replicated, paired site study in Mexico found no effect of forest protection on seed density and diversity of trees and shrubs.",
+      "topic": "Forests: habitat protection",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1234": {
+      "title": "Does thinning trees after wildfire help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Thin trees after wildfire",
+      "quote": "Four of five replicated, controlled studies in Spain, Israel, Cananda and the USA found that thinning trees in burnt forest areas increased plant species richness, cover or survival of saplings. One study found thinning decreased plant biomass. One paired-site study in Canada found that logging after wildfire decreased species richness and diversity of mosses.",
+      "topic": "Forests: restoration after wildfire",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "38%"
+      }
+    },
+    "forests-1237": {
+      "title": "Does removing burned trees help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Remove burned trees",
+      "quote": "Two replicated, controlled studies in Israel and Spain found that removing burned trees increased total plant species richness or the cover and species richness of some plant species.",
+      "topic": "Forests: restoration after wildfire",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "20%",
+        "Harms": "25%"
+      }
+    },
+    "forests-1236": {
+      "title": "Does sowing tree seeds after wildfire help forests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Sow tree seeds after wildfire",
+      "quote": "Three studies, including one replicated, randomized, controlled study, in the USA found that sowing herbaceous plant seeds in burnt forest areas decreased the density of tree seedlings or the number and cover of native species. All three found no effect of seeding on total plant cover or species richness.",
+      "topic": "Forests: restoration after wildfire",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "43%",
+        "Harms": "40%"
+      }
+    },
+    "forests-1164": {
+      "title": "Does restoring wood pasture (e.g. introduce grazing) help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restore wood pasture (e.g. introduce grazing)",
+      "quote": "One replicated paired study in Sweden found that partial harvesting in abandoned wood pastures increased tree seedling density, survival and growth.",
+      "topic": "Forests: restoration after agriculture",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1241": {
+      "title": "Does applying herbicides after restoration planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Apply herbicides after restoration planting",
+      "quote": "One replicated, randomized, controlled study in the USA found that controlling vegetation using herbicides after restoration planting decreased plant species richness and diversity.",
+      "topic": "Forests: manipulate habitat to increase planted tree survival during restoration",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "25%",
+        "Harms": "40%"
+      }
+    },
+    "forests-1240": {
+      "title": "Does covering the ground using techniques other than plastic mats after restoration planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Cover the ground using techniques other than plastic mats after restoration planting",
+      "quote": "One replicated, randomized, controlled study in the USA found that covering the ground with mulch after planting increased total plant cover.",
+      "topic": "Forests: manipulate habitat to increase planted tree survival during restoration",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "15%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1239": {
+      "title": "Does covering the ground with plastic mats after restoration planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Cover the ground with plastic mats after restoration planting",
+      "quote": "One replicated study in Canada found that covering the ground with plastic mats after restoration planting decreased the cover of herbecous plants and grasses.",
+      "topic": "Forests: manipulate habitat to increase planted tree survival during restoration",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1238": {
+      "title": "Does using selective thinning after restoration planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use selective thinning after restoration planting",
+      "quote": "One replicated, paired sites study in Canada found that selective thinning after restoration planting conifers increased the abundance of herbaceous species.",
+      "topic": "Forests: manipulate habitat to increase planted tree survival during restoration",
+      "details": {
+        "Effectiveness": "43%",
+        "Certainty of the evidence": "18%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1245": {
+      "title": "Does building bird-perches to enhance natural seed dispersal help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Build bird-perches to enhance natural seed dispersal",
+      "quote": "One replicated, randomized, controlled, before-and-after study in Brazil found that sowing tree seeds increased the density and species richness of new trees.",
+      "topic": "Forests: restore forest community",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1243": {
+      "title": "Does planting a mixture of tree species to enhance diversity help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Plant a mixture of tree species to enhance diversity",
+      "quote": "One replicated, randomized, controlled study in Brazil found that planting various tree species increased species richness, but had no effect on the density of new trees. One replicated, controlled study in Greece found that planting native tree species increased total plant species richness, diversity and cover.",
+      "topic": "Forests: restore forest community",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "28%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1244": {
+      "title": "Does sowing tree seeds help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Sow tree seeds",
+      "quote": "One replicated, randomized, controlled, before-and-after study in Brazil found that sowing tree seeds increased the density and species richness of new trees.",
+      "topic": "Forests: restore forest community",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1242": {
+      "title": "Does watering plants to preserve dry tropical forest species help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Water plants to preserve dry tropical forest species",
+      "quote": "One replicated, controlled study in Hawaii found that watering plants increased the abundance and biomass of forest plants.",
+      "topic": "Forests: restore forest community",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "18%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1246": {
+      "title": "Does removing or disturbing leaf litter to enhance germination help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Remove or disturb leaf litter to enhance germination",
+      "quote": "One of two replicated, controlled studies in Poland and Costa Rica found that removing leaf litter increased understory plant species richness. The two studies found that removal decreased understory plant cover or the density of new tree seedlings.",
+      "topic": "Forests: prevent/encourage leaf litter accumulation",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "25%",
+        "Harms": "23%"
+      }
+    },
+    "forests-1274": {
+      "title": "Does using vegetation removal together with mechanical disturbance to the soil help forests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use vegetation removal together with mechanical disturbance to the soil",
+      "quote": "Three studies, including one replicated, randomized, controlled study, in Portugal and France found that vegetation removal together with mechanical disturbance of the soil increased the cover or diversity of understory plants, or density of young trees. One of the studies found it decreased understory shrub cover.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "61%",
+        "Certainty of the evidence": "40%",
+        "Harms": "15%"
+      }
+    },
+    "forests-1250": {
+      "title": "Does adding organic matter help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Add organic matter",
+      "quote": "One of two studies, including one replicated, randomized, controlled study, in Brazil and Costa Rica found that adding leaf litter increased species richness of young trees. One found it decreased young tree density in artificial forest gaps and both found no effect on the density of tree regenerations under intact forest canopy. One of two replicated, controlled study in Portugal and the USA found that adding plant material increased total plant cover. One found mixed effects on cover depending on plant group.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "43%",
+        "Harms": "28%"
+      }
+    },
+    "forests-1248": {
+      "title": "Does using fertilizer help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use fertilizer",
+      "quote": "Six of eight studies, including five replicated, randomized, controlled, in Europe, Brazil, Australia and the USA found that applying fertilizer increased total plant cover, understory plant biomass, size of young trees, biomass of grasses or cover of artificially seeded plant species. Five of the studies found no effect on plant biomass, cover, seedling abundance, tree growth or tree seedling diversity.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "65%",
+        "Harms": "25%"
+      }
+    },
+    "forests-1251": {
+      "title": "Does using soil scarification or ploughing to enhance germination help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use soil scarification or ploughing to enhance germination",
+      "quote": "Two studies, including one replicated, randomized, controlled study, in Portugal and the USA found that ploughing increased the cover or diversity of understory plants. Two of five studies, including two replicated, randomized, controlled, in Canada, Brazil, Ethiopia and Sweden found that ploughing increased the density of young trees. One found a decrease in density and two found mixed effects depending on tree species. One replicated, before-and-after trial in Finland found that ploughing decreased the cover of plants living on wood surface. One replicated, controlled study in the USA found that ploughing did not decrease the spreading distance and density of invasive grass seedlings.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "forests-1249": {
+      "title": "Does adding lime to the soil to increase fertility help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Add lime to the soil to increase fertility",
+      "quote": "One replicated, randomized controlled study in the USA found that adding lime increased vegetation cover.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "18%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1252": {
+      "title": "Does using soil disturbance to enhance germination (excluding scarification or ploughing) help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use soil disturbance to enhance germination (excluding scarification or ploughing)",
+      "quote": "Two replicated, controlled studies in Canada and Finland found that disturbance of the forest floor decreased understory vegetation cover.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "35%",
+        "Harms": "40%"
+      }
+    },
+    "forests-1253": {
+      "title": "Does enhancing soil compaction help forests?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Enhance soil compaction",
+      "quote": "Two of three studies, including two replicated, randomized, controlled studies in Canada and the USA found that soil compaction increased understory plant cover and density. Two found it decreased tree regeneration height or density and understory plant species richness.",
+      "topic": "Forests: increase soil fertility",
+      "details": {
+        "Effectiveness": "28%",
+        "Certainty of the evidence": "40%",
+        "Harms": "45%"
+      }
+    },
+    "forests-1263": {
+      "title": "Does preparing the ground before tree planting help forests?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Prepare the ground before tree planting",
+      "quote": "Six of seven studies, including five replicated, randomized, controlled studies, in Canada and Sweden found that ground preparation increased the survival or growth rate of planted trees. One study found no effect of creating mounds on frost damage to seedlings.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "73%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1261": {
+      "title": "Does using mechanical thinning before or after planting help forests?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Use mechanical thinning before or after planting",
+      "quote": "Five of six studies, including two replicated, randomized, controlled studies, in Brazil, Canada, Finland, France and the USA found that thinning trees after planting increased survival or size of planted trees. One study found mixed effects on survival and size and one found it decreased their density. One replicated study in the USA found that seedling survival rate increased with the size of the thinned area.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "63%",
+        "Harms": "10%"
+      }
+    },
+    "forests-1254": {
+      "title": "Does fencing to prevent grazing after tree planting help forests?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Fence to prevent grazing after tree planting",
+      "quote": "Four of five studies, including two replicated, randomized, controlled studies, in Finland, Australia, Canada and the USA found that using fences to exclude grazing increased the survival, size or cover of planted trees. Two studies found no effect on survival rate and one found mixed effects on planted tree size.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1262": {
+      "title": "Does using herbicide after tree planting help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use herbicide after tree planting",
+      "quote": "Two of three studies, including two replicated, randomized, controlled studies, in Sweden and the USA found that using herbicide increased the size of planted trees. One study found no effect. One replicated, randomized, controlled study in Sweden found no effect of using herbicide on frost damage to seedlings.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "45%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1255": {
+      "title": "Does using prescribed fire after tree planting help forests?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use prescribed fire after tree planting",
+      "quote": "Two of four studies, including one replicated, randomized, controlled study, in Finland, France and the USA found that using prescribed fire after planting increased the survival and sprouting rate of planted trees. One study found fire decreased planted tree size and one found no effect on the size and survival rate.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "43%",
+        "Harms": "20%"
+      }
+    },
+    "forests-1149": {
+      "title": "Does applying insecticide to protect seedlings from invertebrates help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Apply insecticide to protect seedlings from invertebrates",
+      "quote": "One randomized, replicated, controlled study in the USA found that applying insecticide increased tree seedling emergence and survival.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "13%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1259": {
+      "title": "Does adding lime to the soil after tree planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Add lime to the soil after tree planting",
+      "quote": "One of two replicated, randomized, controlled studies in the USA found that adding lime before restoration planting decreased the survival of pine seedlings. One found no effect on seedling growth.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "30%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1258": {
+      "title": "Does adding organic matter after tree planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Add organic matter after tree planting",
+      "quote": "Two replicated, randomized, controlled studies in the USA found that adding organic matter before restoration planting increased seedling biomass, but decreased seedling emergence or survival.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "25%",
+        "Harms": "50%"
+      }
+    },
+    "forests-1266": {
+      "title": "Does covering the ground with straw after tree planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Cover the ground with straw after tree planting",
+      "quote": "One replicated, randomized, controlled study in the Czech Republic found that covering the ground with straw, but not bark or fleece, increased the growth rate of planted trees and shrubs.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1153": {
+      "title": "Does improving soil quality after tree planting (excluding applying fertilizer) help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Improve soil quality after tree planting (excluding applying fertilizer)",
+      "quote": "Two randomized, replicated, controlled studies in Australia found that different soil enhancers had mixed or no effects on tree seedling survival and height, and no effect on diameter or health.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "25%",
+        "Certainty of the evidence": "23%",
+        "Harms": "13%"
+      }
+    },
+    "forests-1257": {
+      "title": "Does managing woody debris before tree planting help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manage woody debris before tree planting",
+      "quote": "One replicated, randomized, controlled study in Canada found that removing woody debris increased the survival rate of planted trees. One replicated, controlled study in the USA found mixed effects on the size of planted trees.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "25%",
+        "Harms": "13%"
+      }
+    },
+    "forests-1269": {
+      "title": "Does using shading for planted trees help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use shading for planted trees",
+      "quote": "One replicated, controlled study in Panama found that shading increased the survival rate of planted native tree seedlings.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "85%",
+        "Certainty of the evidence": "23%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1268": {
+      "title": "Does using tree guards or shelters to protect planted trees help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use tree guards or shelters to protect planted trees",
+      "quote": "One replicated, randomized, controlled study in the USA found that using light but not dark coloured plastic tree shelters increased the survival rate of planted tree seedlings. One replicated, controlled study in Hong Kong found that tree guards increased tree height after 37 but not 44 months.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "28%",
+        "Harms": "20%"
+      }
+    },
+    "forests-1267": {
+      "title": "Does using weed mats to protect planted trees help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use weed mats to protect planted trees",
+      "quote": "One replicated, controlled study in Hong Kong found no effect of using weed mats on seedling height.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "18%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1154": {
+      "title": "Does watering seedlings help forests?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Water seedlings",
+      "quote": "One replicated, randomized, controlled study in Spain found that watering seedlings increased or had no effect on seedling emergence and survival, depending on habitat and water availability.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1256": {
+      "title": "Does mechanically removing understory vegetation after tree planting help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Mechanically remove understory vegetation after tree planting",
+      "quote": "Four of five studies, including three replicated, randomized, controlled studies in France, Sweden, Panama, Canada and the USA found no effect of controlling understory vegetation on the emergence, survival, growth rate or frost damage of planted seedlings. One found that removing shrubs increased the growth rate and height of planted seedlings, and another that removing competing herbs increased seedling biomass.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "forests-1264": {
+      "title": "Does using different planting or seeding methods help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use different planting or seeding methods",
+      "quote": "Four studies, including one replicated, randomized study, in Australia, Brazil, Costa Rica and Mexico found no effect of planting or seeding methods on the size and survival rate of seedlings. One replicated, controlled study in Brazil found that planting early succession pioneer tree species decreased the height of other planted species.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "43%",
+        "Harms": "13%"
+      }
+    },
+    "forests-1260": {
+      "title": "Does using fertilizer after tree planting help forests?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use fertilizer after tree planting",
+      "quote": "Two of five studies, including two randomized, replicated, controlled studies, in Canada, Australia, France and Portugal found that applying fertilizer after planting increased the size of the planted trees. Three studies found no effect on the size, survival rate or health of planted trees. One randomized, replicated, controlled study in Australia found that soil enhancers including fertilizer had mixed effects on seedling survival and height.",
+      "topic": "Forests: actions to improve survival and growth rate of planted trees",
+      "details": {
+        "Effectiveness": "38%",
+        "Certainty of the evidence": "45%",
+        "Harms": "3%"
+      }
+    }
+  }
+}

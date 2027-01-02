@@ -343,7 +343,7 @@ Checked on 2026-12-24.
 
 | Source | Why not |
 | --- | --- |
-| [Conservation Evidence](https://www.conservationevidence.com/content/page/83) | CC BY-NC, which does not fit our CC BY data. Its `robots.txt` also turns away AI readers |
+| [Conservation Evidence](https://www.conservationevidence.com/content/page/83) | CC BY-NC, which does not fit our CC BY data. Its `robots.txt` also turns away AI readers. Its book of 2021 is CC BY, and is used as `conservation-actions` |
 | [Paleobiology Database](https://paleobiodb.org/) | A very good fit: every published opinion on whether an extinct animal is valid. But `robots.txt` closes `/data1.2/`, its API. **Worth asking its team** |
 | [ReproSci](https://reprosci.epfl.ch/workspaces/3tebs5), claims on the immunity of flies | Its page says the data cannot be reused in a publication without the authors' agreement. **Worth asking** |
 | Cancer biology repeat project | OSF answers automated readers with 403. FORRT already lists many of its repeats |
@@ -1780,11 +1780,19 @@ Of the finds on settled questions, 88 state an open license. They were gone thro
 
 **Added:** an [umbrella review of ten common bone and joint operations](https://doi.org/10.1136/bmj.n1511), CC BY, in `health-reviews`, with three questions. The review does not grade those three, so two give "some evidence" and one stays open. Left out of it: six operations where trials showed no clear benefit, since that gives no answer under our rules, and hip replacement, which no trial has compared with other care.
 
+**Added later the same day:** [What Works in Conservation 2021](https://doi.org/10.11647/OBP.0267), as `conservation-actions`. Panels of experts rate what the studies show about each action that should help wildlife.
+
+- **License.** CC BY 4.0, on the copyright page of the book, commercial use included. The website of the project behind it, Conservation Evidence, has other terms (noncommercial, no AI readers). Nothing was read from it, and no page links to it.
+- **The copy.** The publisher's site asks for a check that a person is reading, so it was not used. The publisher's distributor also keeps the book [at the Internet Archive](https://archive.org/details/c79ca878-a17e-4ca5-929f-3b417bcc8d9c), which lets programs read it.
+- **Used:** the 1,423 rated actions of all 15 chapters. Beneficial (99) is found, likely to be beneficial (405) is a candidate, and a trade-off between benefit and harms (95) is mixed. Unlikely to be beneficial (45) is unlikely, and likely to be ineffective or harmful (32) is not found. Unknown effectiveness (747) is open.
+- **Left out:** about 1,100 actions for which the book found no study, and 17 that have studies but no rating. Nobody has judged those.
+- **Dates.** Each chapter counts from the year of its rating, 2014 to 2021, not from the year of the book.
+- **Counting.** The entries are a collection, `wildlife-actions`. They count in small groups, by the heading in the book and then by chapter.
+
 Left out:
 
 - **We have them already:** the 396 medical reversals, the Spoliation Advisory Panel, Formal Conjectures and Countermeasures That Work.
 - **IARC Monographs.** All rights reserved, as noted before. The find was wrong to count as open.
-- **What Works in Conservation, 2021.** The book is CC BY, but its publisher asks for a check that a person is reading, and the [project behind it](https://www.conservationevidence.com) turns away AI readers and allows no commercial use on its own site. Not read.
 - **Screening of 52 chemicals for effects on hormones, US EPA.** The page lists only files, and each verdict is inside a long report from 2015.
 - **Pages of advice or facts:** earthquakes, acupuncture, dental fillings, forests, genetics, volcanoes and landslides.
 - **The hypotheses of one survey:** papers on chatbots, mobile banking, accounting software, burnout and teamwork.

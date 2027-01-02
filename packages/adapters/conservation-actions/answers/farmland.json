@@ -1,0 +1,853 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.04",
+  "topic": "Farmland wildlife",
+  "decided": "2014",
+  "subfield": "2309",
+  "answers": {
+    "farmland-63": {
+      "title": "Does creating uncultivated margins around intensive arable or pasture fields help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create uncultivated margins around intensive arable or pasture fields",
+      "quote": "Twenty studies (including one randomized, replicated, controlled trial) from seven countries found uncultivated margins support more invertebrates, small mammal species or higher plant diversity than other habitats. Four studies (including two replicated studies from the UK) found positive associations between birds and uncultivated margins. Fifteen studies (including one randomized, replicated, controlled trial) from four countries found naturally regenerated margins had lower invertebrate or plant abundance or diversity than conventional fields or sown margins. Six studies (one randomized, replicated, controlled) from three countries found uncultivated margins did not have higher plant or invertebrate abundance or diversity than cropped or sown margins.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "63%"
+      }
+    },
+    "farmland-246": {
+      "title": "Does planting grass buffer strips/margins around arable or pasture fields help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Plant grass buffer strips/margins around arable or pasture fields",
+      "quote": "Twenty studies (including two randomized, replicated, controlled studies) from four countries found grass margins benefited invertebrates, including increases in abundance or diversity. Nine studies (including two replicated, controlled trials) from the UK found grass buffer strips benefit birds, with increased numbers, diversity or use. Seven replicated studies (four controlled, two randomized) from two countries found grass buffer strips increased plant cover and species richness, a review found benefits to plants. Five studies (two replicated, controlled) from two countries found benefits to small mammals. Six (including three replicated, controlled trials) from two countries found no clear effect on invertebrate or bird numbers.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "65%"
+      }
+    },
+    "farmland-442": {
+      "title": "Does planting nectar flower mixture/wildflower strips help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Plant nectar flower mixture/wildflower strips",
+      "quote": "Forty-one studies (including one randomized, replicated, controlled trial) from eight countries found flower strips increased invertebrate numbers or diversity. Ten studies (two replicated, controlled) found invertebrates visited flower strips. Fifteen studies (two randomized, replicated, controlled) found mixed or negative effects on invertebrates. Seventeen studies (one randomized, replicated, controlled) from seven countries found more plants or plant species on flower strips, four did not. Five studies (two randomized, replicated, controlled) from two countries found bird numbers, diversity or use increased in flower strips, two studies did not. Five studies (four replicated) found increases in small mammal abundance or diversity in flower strips.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "75%"
+      }
+    },
+    "farmland-594": {
+      "title": "Does planting wild bird seed or cover mixture help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Plant wild bird seed or cover mixture",
+      "quote": "Fifteen studies (including a systematic review) from the UK found fields sown with wild bird cover mix had more birds or bird species than other farmland habitats. Six studies (including two replicated trials) from the UK found birds used wild bird cover more than other habitats. Nine replicated studies from France and the UK found mixed or negative effects on birds. Eight studies (including two randomized, replicated, controlled studies) from the UK found wild bird cover had more invertebrates, four (including two replicated trials) found mixed or negative effects on invertebrate numbers. Six studies (including two replicated, controlled trials) from the UK found wild bird cover mix benefited plants, two replicated studies did not.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "65%"
+      }
+    },
+    "farmland-156": {
+      "title": "Does providing or retaining set-aside areas in farmland help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Provide or retain set-aside areas in farmland",
+      "quote": "Thirty-seven studies (one systematic review, no randomized, replicated, controlled trials) compared use of set-aside areas with control farmed fields. Twenty-one (including the systematic review) showed benefits to, or higher use by, all wildlife groups considered. Thirteen studies found some species or groups used set-aside more than crops; others did not. Two found higher Eurasian skylark reproductive success and one study found lower success on set-aside than control fields. Four studies found set-aside had no effect on wildlife, one found an adverse effect. Two studies found neither insects nor small mammals preferred set-aside.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "farmland-135": {
+      "title": "Does managing ditches to benefit wildlife help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Manage ditches to benefit wildlife",
+      "quote": "Five studies (including one replicated, controlled study) from the UK and the Netherlands found ditch management had positive effects on numbers, diversity or biomass of some or all invertebrates, amphibians, birds or plants studied. Three studies from the Netherlands and the UK (including two replicated site comparisons) found negative or no clear effects on plants or some birds.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "45%"
+      }
+    },
+    "farmland-116": {
+      "title": "Does managing hedgerows to benefit wildlife (includes no spray, gap-filling and laying) help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Manage hedgerows to benefit wildlife (includes no spray, gap-filling and laying)",
+      "quote": "Ten studies from the UK and Switzerland (including one randomized, replicated, controlled trial) found managing hedges for wildlife increased berry yields, diversity or abundance of plants, invertebrates or birds. Five UK studies (including one randomized, replicated, controlled trial) found plants, bees and farmland birds were unaffected by hedge management. Two replicated studies found hedge management had mixed effects on invertebrates or reduced hawthorn berry yield.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-700": {
+      "title": "Does paying farmers to cover the cost of conservation measures (as in agri-environment schemes) help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Pay farmers to cover the cost of conservation measures (as in agri-environment schemes)",
+      "quote": "For birds, twenty-four studies (including one systematic review) found increases or more favourable trends in bird populations, while eleven studies (including one systematic review) found negative or no effects of agri-environment schemes. For plants, three studies found more plant species, two found fewer plant species and seven found little or no effect of agri-environment schemes. For invertebrates, five studies found increases in abundance or species richness, while six studies found little or no effect of agri-environment schemes. For mammals, one replicated study found positive effects of agri-environment schemes and three studies found mixed effects in different regions or for different species.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-648": {
+      "title": "Does providing supplementary food for birds or mammals help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide supplementary food for birds or mammals",
+      "quote": "Nine studies (two randomized, replicated, controlled) from France, Sweden and the UK found providing supplementary food increased abundance, overwinter survival or productivity of some birds. Two of the studies did not separate the effects of several interventions. Four studies (one replicated, controlled and one randomized, replicated) from Finland and the UK found some birds or mammals used supplementary food. Six replicated studies (three controlled) from Sweden and the UK found no clear effect on some birds or plants.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-579": {
+      "title": "Does connecting areas of natural or semi-natural habitat help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Connect areas of natural or semi-natural habitat",
+      "quote": "All four studies (including two replicated trials) from the Czech Republic, Germany and the Netherlands investigating the effects of linking patches of natural or semi-natural habitat found some colonization by invertebrates or mammals. Colonization by invertebrates was slow or its extent varied between taxa.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-145": {
+      "title": "Does increasing the proportion of semi-natural habitat in the farmed landscape help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Increase the proportion of semi-natural habitat in the farmed landscape",
+      "quote": "Of five studies monitoring the effects of the Swiss Ecological Compensation Areas scheme at a landscape scale (including three replicated site comparisons), one found an increase in numbers of birds of some species, two found no effect on birds and three found some species or groups increasing and others decreasing.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-146": {
+      "title": "Does making direct payments per clutch for farmland birds help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Make direct payments per clutch for farmland birds",
+      "quote": "Two replicated, controlled studies from the Netherlands found per clutch payments did not increase overall bird numbers. A replicated site comparison from the Netherlands found more birds bred on 12.5 ha plots under management including per-clutch payments but there were no differences at the field-scale.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-362": {
+      "title": "Does managing the agricultural landscape to enhance floral resources help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manage the agricultural landscape to enhance floral resources",
+      "quote": "A large replicated, controlled study from the UK found the number of long-tongued bumblebees on field margins was positively correlated with the number of ‘pollen and nectar’ agri-environment agreements in a 10 km square.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-148": {
+      "title": "Does marking bird nests during harvest or mowing help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Mark bird nests during harvest or mowing",
+      "quote": "A replicated study from the Netherlands found that marked northern lapwing nests were less likely to fail as a result of farming operations than unmarked nests.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-538": {
+      "title": "Does planting new hedges help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant new hedges",
+      "quote": "Two studies (including one replicated trial) from France and the UK found new hedges had more invertebrates or plant species than fields or field margins. A review found new hedges had more ground beetles than older hedges. However, an unreplicated site comparison from Germany found only two out of 85 ground beetle species dispersed along new hedges. A review found lower pest outbreaks in areas with new hedges.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "25%"
+      }
+    },
+    "farmland-80": {
+      "title": "Does providing nest boxes for bees (solitary bees or bumblebees) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide nest boxes for bees (solitary bees or bumblebees)",
+      "quote": "Ten studies (nine replicated) from Germany, Poland and the UK found solitary bee nest boxes were used by bees. Two replicated trials from the UK found bumblebee nest boxes had very low uptake. Two replicated studies found the local population size or number of emerging red mason bees increased when nest boxes were provided. A replicated trial in Germany found the number of occupied solitary bee nests almost doubled over three years with repeated nest box provision.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "38%"
+      }
+    },
+    "farmland-155": {
+      "title": "Does providing nest boxes for birds help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide nest boxes for birds",
+      "quote": "Two studies (including one before-and-after trial) from the Netherlands and the UK found providing nest boxes increased the number of clutches or breeding adults of two bird species. A replicated study from Switzerland found nest boxes had mixed effects on the number of broods produced by two species. Eight studies (six replicated) from five countries found nest boxes were used by birds. A controlled study from the UK found one species did not use artificial nest sites. Three replicated studies (one paired) from the UK and Sweden found box location influenced use or nesting success.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "23%"
+      }
+    },
+    "farmland-117": {
+      "title": "Does providing other resources for birds (water, sand for bathing) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide other resources for birds (water, sand for bathing)",
+      "quote": "A small study in France found grey partridge density was higher in areas where water, shelter, sand and food were provided.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "1%"
+      }
+    },
+    "farmland-147": {
+      "title": "Does providing refuges during harvest or mowing help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide refuges during harvest or mowing",
+      "quote": "A replicated study from France found mowing refuges reduced contact between mowing machinery and unfledged quails and corncrakes. A replicated controlled study and a review from the UK found Eurasian skylark did not use nesting refuges more than other areas.",
+      "topic": "Farmland wildlife: all farming systems",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "11%"
+      }
+    },
+    "farmland-540": {
+      "title": "Does creating skylark plots help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create skylark plots",
+      "quote": "All four studies (two replicated, controlled trials) from Switzerland and the UK investigating the effect of skylark plots on Eurasian skylarks found positive effects, including increases in population size. A replicated study from Denmark found skylarks used undrilled patches in cereal fields. Three studies (one replicated, controlled) from the UK found benefits to plants and invertebrates. Two replicated studies (one controlled) from the UK found no significant differences in numbers of invertebrates or seed-eating songbirds.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "80%"
+      }
+    },
+    "farmland-562": {
+      "title": "Does leaving cultivated, uncropped margins or plots (includes ‘lapwing plots’) help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Leave cultivated, uncropped margins or plots (includes ‘lapwing plots’)",
+      "quote": "Seventeen of nineteen individual studies looking at uncropped, cultivated margins or plots (including one replicated, randomized, controlled trial) primarily from the UK found benefits to some or all target farmland bird species, plants, invertebrates or mammals. Two studies (one replicated) from the UK found no effect on ground beetles or most farmland birds. Two replicated site comparisons from the UK found cultivated, uncropped margins were associated with lower numbers of some bird species or age groups in some areas.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "65%"
+      }
+    },
+    "farmland-651": {
+      "title": "Does creating beetle banks help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create beetle banks",
+      "quote": "Five reports from two replicated studies (one controlled) and a review from Denmark and the UK found beetle banks had positive effects on invertebrate numbers, diversity or distributions. Five replicated studies (two controlled) found lower or no difference in invertebrate numbers. Three studies (including a replicated, controlled trial) from the UK found beetle banks, alongside other management, had positive effects on bird numbers or usage. Three studies (one replicated site comparison) from the UK found mixed or no effects on birds, two found negative on no clear effects on plants. Two studies (one controlled) from the UK found harvest mice nested on beetle banks.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-695": {
+      "title": "Does leaving overwinter stubbles help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Leave overwinter stubbles",
+      "quote": "Eighteen studies investigated the effects of overwinter stubbles. Thirteen studies (including two replicated site comparisons and a systematic review) from Finland, Switzerland and the UK found leaving overwinter stubbles benefits some plants, invertebrates, mammals or birds. Three UK studies (one randomized, replicated, controlled) found only certain birds were positively associated with overwinter stubbles.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-126": {
+      "title": "Does reducing tillage help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce tillage",
+      "quote": "Thirty-four studies (including seven randomized, replicated, controlled trials) from nine countries found reducing tillage had some positive effects on invertebrates, weeds or birds. Twenty-seven studies (including three randomized, replicated, controlled trials) from nine countries found reducing tillage had negative or no clear effects on some invertebrates, plants, mammals or birds. Three of the studies did not distinguish between the effects of reducing tillage and reducing chemical inputs.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-136": {
+      "title": "Does undersowing spring cereals, with clover for example help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Undersow spring cereals, with clover for example",
+      "quote": "Eleven studies (including three randomized, replicated, controlled trials) from Denmark, Finland, Switzerland and the UK found undersowing spring cereals benefited some birds, plants or invertebrates, including increases in numbers or species richness. Five studies (including one replicated, randomized, controlled trial) from Austria, Finland and the UK found no benefits to invertebrates, plants or some birds.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "43%"
+      }
+    },
+    "farmland-561": {
+      "title": "Does converting or reverting arable land to permanent grassland help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Convert or revert arable land to permanent grassland",
+      "quote": "All seven individual studies (including two replicated, controlled trials) from the Czech Republic, Denmark and the UK looking at the effects of reverting arable land to grassland found no clear benefits to birds, mammals or plants.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-643": {
+      "title": "Does creating rotational grass or clover leys help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Create rotational grass or clover leys",
+      "quote": "A controlled study from Finland found more spiders and fewer pest insects in clover leys than the crop. A replicated study from the UK found grass leys had fewer plant species than other conservation habitats. A UK study found newer leys had lower earthworm abundance and species richness than older leys.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-560": {
+      "title": "Does increasing crop diversity help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Increase crop diversity",
+      "quote": "Four studies (including one replicated, controlled trial) from Belgium, Germany and Hungary found more ground beetle or plant species or individuals in fields with crop rotations or on farms with more crops in rotation than monoculture fields.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "9%"
+      }
+    },
+    "farmland-564": {
+      "title": "Does planting cereals in wide-spaced rows help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant cereals in wide-spaced rows",
+      "quote": "Two studies (one randomized, replicated, controlled) from the UK found planting cereals in wide-spaced rows had inconsistent, negative or no effects on plant and invertebrate abundance or species richness.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "18%"
+      }
+    },
+    "farmland-137": {
+      "title": "Does planting crops in spring rather than autumn help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant crops in spring rather than autumn",
+      "quote": "Seven studies (including two replicated, controlled trials) from Denmark, Sweden and the UK found sowing crops in spring had positive effects on farmland bird numbers or nesting rates, invertebrate numbers or weed diversity or density. Three of the studies found the effects were seasonal. A review of European studies found fewer invertebrates in spring wheat than winter wheat.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "35%"
+      }
+    },
+    "farmland-118": {
+      "title": "Does planting nettle strips help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant nettle strips",
+      "quote": "A small study from Belgium found nettle strips in field margins had more predatory invertebrate species than the crop, but fewer individuals than the crop or natural nettle stands.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-642": {
+      "title": "Does sowing rare or declining arable weeds help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Sow rare or declining arable weeds",
+      "quote": "Two randomized, replicated, controlled studies from the UK identified factors important in establishing rare or declining arable weeds, including type of cover crop, cultivation and herbicide treatment.",
+      "topic": "Farmland wildlife: arable farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-703": {
+      "title": "Does maintaining traditional orchards help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Maintain traditional orchards",
+      "quote": "A replicated, controlled site comparison from Germany found more plant species in mown orchards than grazed or abandoned ones, but found no effects on wasps or bees. Two replicated site comparisons from Germany and Switzerland found traditional orchards managed under agri-environment schemes either did not have more plant species than controls or offered no clear benefits to birds.",
+      "topic": "Farmland wildlife: perennial (non-timber) crops",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-133": {
+      "title": "Does restoring or creating species-rich, semi-natural grassland help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Restore or create species-rich, semi-natural grassland",
+      "quote": "Twenty studies (including three randomized, replicated, controlled trials) from six countries found restored species-rich, semi-natural grasslands had similar invertebrate, plant or bird diversity or abundance to other grasslands. Seven studies (two randomized, replicated, controlled trials) from five countries found no clear effect on plant or invertebrate numbers, three replicated studies (of which two site comparisons) from two countries found negative effects. Forty studies (including six randomized, replicated, controlled trials) from nine countries identified effective techniques for restoring species-rich grassland.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "73%"
+      }
+    },
+    "farmland-698": {
+      "title": "Does using mowing techniques to reduce mortality help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Use mowing techniques to reduce mortality",
+      "quote": "Seven studies (including two replicated trials, one controlled and one randomized) from Germany, Ireland, Switzerland and the UK found mowing techniques that reduced mortality or injury in amphibians, birds, invertebrates or mammals. A review found the UK corncrake population increased around the same time that Corncrake Friendly Mowing was introduced and a replicated trial found mowing from the field centre outwards reduced corncrake chick mortality.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "78%"
+      }
+    },
+    "farmland-131": {
+      "title": "Does delaying mowing or first grazing date on grasslands help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Delay mowing or first grazing date on grasslands",
+      "quote": "Eight studies (including a European systematic review) from the Netherlands, Sweden and the UK found delaying mowing or grazing benefited some or all plants, invertebrates or birds, including increases in numbers or productivity. Three reviews found the UK corncrake population increased following management that included delayed mowing. Six studies (including a European systematic review) from five countries found no clear effect on some plants, invertebrates or birds.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "45%"
+      }
+    },
+    "farmland-132": {
+      "title": "Does leaving uncut strips of rye grass on silage fields help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Leave uncut strips of rye grass on silage fields",
+      "quote": "Four studies (including two replicated, controlled trials) from the UK found uncut strips of rye grass benefited some birds, with increased numbers. A randomized, replicated, controlled study from the UK found higher ground beetle diversity on uncut silage plots, but only in the third study year.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "49%"
+      }
+    },
+    "farmland-702": {
+      "title": "Does maintaining species-rich, semi-natural grassland help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Maintain species-rich, semi-natural grassland",
+      "quote": "Nine studies (including two randomized, replicated before-and-after trials) from Switzerland and the UK looked at the effectiveness of agri-environment schemes in maintaining species-rich grassland and all except one found mixed results. All twelve studies (including a systematic review) from six countries looking at grassland management options found techniques that improved or maintained vegetation quality. A site comparison from Finland and Russia found butterfly communities were more affected by grassland age and origin than present management.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-696": {
+      "title": "Does maintaining traditional water meadows (includes management for breeding and/or wintering waders/waterfowl) help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Maintain traditional water meadows (includes management for breeding and/or wintering waders/waterfowl)",
+      "quote": "Four studies (including a replicated site comparison) from Belgium, Germany, the Netherlands and the UK found maintaining traditional water meadows increased numbers of some birds or plant diversity. One bird species declined. Two studies (including a replicated site comparison from the Netherlands) found mixed or inconclusive effects on birds, plants or wildlife generally. A replicated study from the UK found productivity of one wading bird was too low to sustain populations in some areas of wet grassland managed for wildlife.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "56%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-647": {
+      "title": "Does maintaining upland heath/moorland help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Maintain upland heath/moorland",
+      "quote": "Eight studies (including one randomized, replicated, controlled trial) from the UK found management, including reducing grazing, can help to maintain the conservation value of upland heath or moorland. Benefits included increased numbers of plants or invertebrates. Three studies (including a before-and-after trial) from the UK found management to maintain upland heath or moorland had mixed effects on some wildlife groups. Four studies (including a controlled site comparison) from the UK found reducing grazing had negative impacts on soil organisms, but a randomized, replicated before-and-after study found heather cover declined where grazing intensity had increased.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-69": {
+      "title": "Does reducing management intensity on permanent grasslands (several interventions at once) help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce management intensity on permanent grasslands (several interventions at once)",
+      "quote": "Eleven studies (including four replicated site comparisons) from three countries found reducing management intensity benefited plants. Sixteen studies (including four paired site comparisons) from four countries found benefits to some or all invertebrates. Five studies (including one paired, replicated site comparison) from four countries found positive effects on some or all birds. Twenty-one studies (including two randomized, replicated, controlled trials) from six countries found no clear effects of reducing management intensity on some or all plants, invertebrates or birds. Five studies (including two paired site comparisons) from four countries found negative effects on plants, invertebrates or birds.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-119": {
+      "title": "Does restoring or creating traditional water meadows help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Restore or create traditional water meadows",
+      "quote": "Three studies (two before-and-after trials) from Sweden and the UK looked at bird numbers following water meadow restoration, one found increases, one found increases and decreases, one found no increases. Seventeen studies (two randomized, replicated, controlled) from six countries found successful techniques for restoring wet meadow plant communities. Three studies (one replicated, controlled) from four countries found restoration of wet meadow plant communities had reduced or limited success.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "farmland-129": {
+      "title": "Does adding yellow rattle seed Rhinanthus minor to hay meadows help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Add yellow rattle seed Rhinanthus minor to hay meadows",
+      "quote": "A review from the UK reported that hay meadows had more plant species when yellow rattle was present. A randomized, replicated controlled trial in the UK found yellow rattle could be established by ‘slot seeding’.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-697": {
+      "title": "Does employing areas of semi-natural habitat for rough grazing (includes salt marsh, lowland heath, bog, fen) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Employ areas of semi-natural habitat for rough grazing (includes salt marsh, lowland heath, bog, fen)",
+      "quote": "Three studies (two replicated) from the UK and unspecified European countries found grazing had positive effects on birds, butterflies or biodiversity generally. A series of site comparisons from the UK found one bird species used heathland managed for grazing as feeding but not nesting sites. Two studies (one replicated site comparison) from the UK found grazing had negative effects on two bird species.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-150": {
+      "title": "Does excluding livestock from semi-natural habitat (including woodland) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Exclude livestock from semi-natural habitat (including woodland)",
+      "quote": "Three studies (including one randomized, replicated, controlled trial) from Ireland and the UK found excluding livestock from semi-natural habitats benefited plants and invertebrates. Three studies (one replicated, controlled and one replicated paired sites comparison) from Ireland and the UK did not find benefits to plants or birds. Two studies (one replicated, controlled and a review) from Poland and the UK found limited or mixed effects.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-649": {
+      "title": "Does maintaining wood pasture and parkland help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Maintain wood pasture and parkland",
+      "quote": "A randomized, replicated, controlled trial in Sweden found annual mowing on wood pasture maintained the highest number of plant species.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-149": {
+      "title": "Does planting cereals for whole crop silage help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant cereals for whole crop silage",
+      "quote": "A replicated study from the UK found cereal-based whole crop silage had higher numbers of some birds than other crops. A review from the UK reported that seed-eating birds avoided cereal-based whole crop silage in winter, but used it as much as spring barley in summer.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "28%"
+      }
+    },
+    "farmland-138": {
+      "title": "Does raising mowing height on grasslands help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Raise mowing height on grasslands",
+      "quote": "Three studies (including one replicated, controlled trial) from the UK or unspecified European countries found raised mowing heights caused less damage to amphibians and invertebrates or increased Eurasian skylark productivity. Two studies (one randomized, replicated, controlled) from the UK found no effect on bird or invertebrate numbers and a replicated study from the UK found young birds had greater foraging success in shorter grass.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "35%"
+      }
+    },
+    "farmland-650": {
+      "title": "Does restoring or creating upland heath/moorland help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Restore or create upland heath/moorland",
+      "quote": "A small trial in northern England found moorland restoration increased the number of breeding northern lapwing. A UK review concluded that vegetation changes were slow during the restoration of heather moorland from upland grassland.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-644": {
+      "title": "Does restoring or creating wood pasture help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Restore or create wood pasture",
+      "quote": "A replicated, controlled trial in Belgium found survival and growth of tree seedlings planted in pasture was enhanced when they were protected from grazing. A replicated study in Switzerland found cattle browsing had negative effects on tree saplings.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "5%"
+      }
+    },
+    "farmland-539": {
+      "title": "Does using traditional breeds of livestock help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use traditional breeds of livestock",
+      "quote": "Three studies (one replicated) from the UK found the breed of livestock affected vegetation structure, invertebrate communities and the amount of plants grazed. A replicated trial from France, Germany and the UK found no difference in the number of plant species or the abundance of birds, invertebrates or mammals between areas grazed by traditional or commercial livestock.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "20%"
+      }
+    },
+    "farmland-704": {
+      "title": "Does reducing grazing intensity on grassland (including seasonal removal of livestock) help farmland wildlife?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective",
+      "entry": "Reduce grazing intensity on grassland (including seasonal removal of livestock)",
+      "quote": "Fifteen studies (including three randomized, replicated, controlled trials) from four countries found reducing grazing intensity benefited birds, invertebrates or plants. Three studies (including one randomized, replicated, controlled trial) from the Netherlands and the UK found no benefit to plants or invertebrates. Nine studies (including a systematic review) from France, Germany and the UK found mixed effects for some or all wildlife groups. The systematic review concluded that intermediate grazing levels are usually optimal but different wildlife groups are likely to have different grazing requirements.",
+      "topic": "Farmland wildlife: livestock farming",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "farmland-154": {
+      "title": "Does providing owl nest boxes (tawny owl, barn owl) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide owl nest boxes (tawny owl, barn owl)",
+      "quote": "Two studies (one before-and-after study) from the Netherlands and the UK found providing nest boxes increased barn owl populations. A replicated study from the UK found a decrease in the proportion of breeding barn owls was not associated with the number of nest boxes.",
+      "topic": "Farmland wildlife: residential and commercial development",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "33%"
+      }
+    },
+    "farmland-652": {
+      "title": "Does leaving headlands in fields unsprayed (conservation headlands) help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Leave headlands in fields unsprayed (conservation headlands)",
+      "quote": "Twenty-two studies from 14 experiments (including two randomized, replicated, controlled) from five countries found conservation headlands had higher invertebrate or plant diversity than other habitats, twelve studies from ten experiments (three randomized, replicated, controlled) did not. Twenty-seven studies from 15 experiments (of which 13 replicated, controlled) from five countries found positive effects on abundance or behaviour of some wildlife groups. Nineteen studies from 13 experiments (12 replicated, controlled) from four countries found similar, or lower, numbers of birds, invertebrates or plants on conservation headlands than other habitats.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "75%"
+      }
+    },
+    "farmland-139": {
+      "title": "Does reducing fertilizer, pesticide or herbicide use generally help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Reduce fertilizer, pesticide or herbicide use generally",
+      "quote": "Thirty-four studies (including a systematic review) from 10 countries found reducing fertilizer, pesticide or herbicide inputs benefited some invertebrates, plants or birds. Twenty-five studies (including seven randomized, replicated, controlled trials) from eight countries found negative or no clear effects on some invertebrates, plants or birds.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "farmland-134": {
+      "title": "Does using organic rather than mineral fertilizers help farmland wildlife?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Use organic rather than mineral fertilizers",
+      "quote": "Fourteen studies (including four randomized, replicated, controlled trials) from six countries found areas treated with organic rather than mineral fertilizers had more plants or invertebrates or higher diversity. A randomized, replicated, controlled trial from the UK found no effect on weed numbers. Two studies (including a small trial from Belgium) found organic fertilizers benefited invertebrates, a UK review found that in large quantities they did not.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "farmland-694": {
+      "title": "Does reducing chemical inputs in grassland management help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce chemical inputs in grassland management",
+      "quote": "Six studies (including a randomized, replicated, controlled before-and-after trial) from three countries found stopping fertilizer inputs on grassland improved plant or invertebrate species richness or abundance. Two reviews from the Netherlands and the UK found no or low fertilizer input grasslands favour some birds and invertebrates. Five studies (two replicated trials of which one randomized and one replicated) from three countries found no clear effects on invertebrates or plants.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-120": {
+      "title": "Does providing buffer strips alongside water courses (rivers and streams) help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide buffer strips alongside water courses (rivers and streams)",
+      "quote": "Three studies (including one replicated site comparison) from the Netherlands and the UK found riparian buffer strips increased diversity or abundance of plants, invertebrates or birds and supported vegetation associated with water vole habitats. Two replicated site comparisons from France and Ireland found farms with buffer strips did not have more plant species than farms without strips.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "15%"
+      }
+    },
+    "farmland-565": {
+      "title": "Does restricting certain pesticides help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Restrict certain pesticides",
+      "quote": "A small UK study found two fungicides that reduced insect abundance less than an alternative. A replicated, controlled trial in Switzerland found applying slug pellets in a band at the field edge was as effective as spreading the pellets across the field.",
+      "topic": "Farmland wildlife: agri-chemicals",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "5%"
+      }
+    },
+    "farmland-101": {
+      "title": "Does enforcing legislation to protect birds against persecution help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Enforce legislation to protect birds against persecution",
+      "quote": "Two before-and-after studies from Denmark and the UK found increased numbers or survival of raptors under legislative protection.",
+      "topic": "Farmland wildlife: hunting and trapping (for pest control, food or sport)",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "18%"
+      }
+    },
+    "farmland-641": {
+      "title": "Does providing ‘sacrificial’ grasslands to reduce the impact of wild geese on crops help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide ‘sacrificial’ grasslands to reduce the impact of wild geese on crops",
+      "quote": "All six studies from the UK (including four replicated, controlled trials) found that managing grasslands for geese increased the number of geese using these areas. Four of these studies found geese were moving within the study sites.",
+      "topic": "Farmland wildlife: hunting and trapping (for pest control, food or sport)",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "5%"
+      }
+    },
+    "farmland-121": {
+      "title": "Does raising water levels in ditches or grassland help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Raise water levels in ditches or grassland",
+      "quote": "Eight studies (including two replicated, controlled trials) from Denmark, the Netherlands and the UK found raising water levels increased numbers of birds, invertebrates or plants or allowed wet grassland plant species to establish more rapidly. Three studies (two replicated) from the Netherlands and the UK found raising water levels had negative, limited or no effects on plants or birds. A replicated study from the UK found unflooded pastures had a greater weight of soil invertebrates than flooded pastures.",
+      "topic": "Farmland wildlife: natural system modification",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "55%"
+      }
+    },
+    "farmland-153": {
+      "title": "Does creating scrapes and pools help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Create scrapes and pools",
+      "quote": "Five studies (including a replicated, controlled, paired trial) from Sweden and the UK found creating scrapes and pools provided habitat for birds, invertebrates or plants or increased invertebrate diversity. Two replicated studies (one controlled, paired) from Ireland and the UK found mixed or no differences in invertebrate numbers between created ponds and controls or natural ponds. A study in Sweden found fewer fish species in constructed than natural wetlands.",
+      "topic": "Farmland wildlife: natural system modification",
+      "details": {
+        "Effectiveness": "100%",
+        "Certainty of the evidence": "28%"
+      }
+    },
+    "farmland-151": {
+      "title": "Does managing heather by swiping to simulate burning help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manage heather by swiping to simulate burning",
+      "quote": "A replicated, controlled trial from the UK found heather moorland subject to flailing had fewer plant species than burned plots but more species than unflailed plots.",
+      "topic": "Farmland wildlife: natural system modification",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "9%"
+      }
+    },
+    "farmland-152": {
+      "title": "Does managing heather, gorse or grass by burning help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manage heather, gorse or grass by burning",
+      "quote": "A long-term replicated, controlled trial in Switzerland found burning of chalk grassland did not increase the number of plant species. A replicated, controlled trial in the UK found more plant species on burned than unburned heather moorland.",
+      "topic": "Farmland wildlife: natural system modification",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "5%"
+      }
+    },
+    "farmland-122": {
+      "title": "Does removing flood defence banks to allow inundation help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Remove flood defence banks to allow inundation",
+      "quote": "A controlled before-and-after study from the UK found a stretch of river that was allowed to flood had more bird species and territories than a channelized section. A study from Belgium found flooding and mowing increased plant species richness in meadow plots.",
+      "topic": "Farmland wildlife: natural system modification",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "10%"
+      }
+    },
+    "farmland-699": {
+      "title": "Does controlling predatory mammals and birds (foxes, crows, stoats and weasels) help farmland wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Control predatory mammals and birds (foxes, crows, stoats and weasels)",
+      "quote": "Eight studies (including a systematic review) from France and the UK found predator control (sometimes alongside other interventions) increased the abundance, population size or productivity of some birds. A randomized, replicated, controlled study from the UK did not.",
+      "topic": "Farmland wildlife: invasive and other problematic species",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "farmland-127": {
+      "title": "Does controlling scrub help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Control scrub",
+      "quote": "A replicated site comparison from the UK found the number of young grey partridge per adult was negatively associated with management that included scrub control.",
+      "topic": "Farmland wildlife: invasive and other problematic species",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "2%"
+      }
+    },
+    "farmland-123": {
+      "title": "Does controlling weeds without damaging other plants in conservation areas help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Control weeds without damaging other plants in conservation areas",
+      "quote": "Two studies (one randomized, replicated, controlled) from the UK found that after specific plants were controlled, new plants established or diversity increased. A replicated, controlled laboratory and grassland study found a specific herbicide had negative impacts on one beetle species. Eleven studies investigated different methods of controlling plants.",
+      "topic": "Farmland wildlife: invasive and other problematic species",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "28%"
+      }
+    },
+    "farmland-108": {
+      "title": "Does protecting individual nests of ground-nesting birds help farmland wildlife?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Protect individual nests of ground-nesting birds",
+      "quote": "Two randomized, replicated, controlled studies from Sweden found nest exclosures increased measures of ground-nesting bird productivity, however both found bird numbers or adult predation rates were unaffected or negatively affected by exclosures.",
+      "topic": "Farmland wildlife: invasive and other problematic species",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "13%"
+      }
+    }
+  }
+}

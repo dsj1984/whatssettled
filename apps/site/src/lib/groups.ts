@@ -145,6 +145,8 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'marine-species': ({ text }) => [text('family'), text('order')],
   programs: ({ text }) => [`${text('review')}, ${text('outcome')}`, text('review')],
   'crime-programs': ({ text }) => [text('subject')],
+  // "Birds: power lines and electricity pylons", then the chapter.
+  'wildlife-actions': ({ text }) => [text('topic'), before(text('topic'), ':')],
   'job-programs': ({ text }) => [`${text('subject')}, ${text('outcome')}`, text('subject')],
   'family-programs': ({ text }) => [text('subject')],
   // By the year of the accident, which ends its ID, and then by the decade.

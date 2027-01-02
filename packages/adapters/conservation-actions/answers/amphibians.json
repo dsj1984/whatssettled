@@ -1,0 +1,1339 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.01",
+  "topic": "Amphibians",
+  "decided": "2014",
+  "subfield": "2309",
+  "answers": {
+    "amphibians-779": {
+      "title": "Does legal protection of species help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Legal protection of species",
+      "quote": "Three reviews, including one systematic review, in the Netherlands and UK found that legal protection of amphibians was not effective at protecting populations during development. Two reviews found that the number of great crested newt mitigation licences issued in England and Wales increased over 10 years.",
+      "topic": "Amphibians: residential and commercial development",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "35%",
+        "Harms": "7%"
+      }
+    },
+    "amphibians-777": {
+      "title": "Does engaging landowners and other volunteers to manage land help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Engage landowners and other volunteers to manage land for amphibians",
+      "quote": "Three studies, including one replicated and one controlled study, in Estonia, Mexico and Taiwan found that engaging landowners and other volunteers in habitat management increased amphibian populations and axolotl weight. Six studies in Estonia, the USA and UK found that up to 41,000 volunteers were engaged in habitat restoration programmes for amphibians and restored up to 1,023 ponds or 11,500 km2 of habitat.",
+      "topic": "Amphibians: engage farmers and other volunteers",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "55%",
+        "Harms": "5%"
+      }
+    },
+    "amphibians-818": {
+      "title": "Does paying farmers to cover the costs of conservation measures help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Pay farmers to cover the costs of conservation measures",
+      "quote": "Four of five studies, including two replicated studies, in Denmark, Sweden and Taiwan found that payments to farmers increased amphibian populations, numbers of species or breeding habitat. One found that amphibian habitat was not maintained.",
+      "topic": "Amphibians: engage farmers and other volunteers",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "53%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-788": {
+      "title": "Does managing cutting regime help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manage cutting regime",
+      "quote": "One before-and-after study in Australia found that restoration that included reduced mowing increased numbers of frog species.",
+      "topic": "Amphibians: terrestrial habitat management",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-780": {
+      "title": "Does managing grazing regime help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Manage grazing regime",
+      "quote": "Two studies, including one replicated, controlled study, in the UK and USA found that grazed plots had lower numbers of toads than ungrazed plots and that grazing, along with burning, decreased numbers of amphibian species. Five studies, including four replicated studies, in Denmark, Estonia and the UK found that habitat management that included reintroduction of grazing maintained or increased toad populations.",
+      "topic": "Amphibians: terrestrial habitat management",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "39%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-749": {
+      "title": "Does managing ditches help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Manage ditches",
+      "quote": "One controlled, before-and-after study in the UK found that managing ditches increased toad numbers. One replicated, site comparison study in the Netherlands found that numbers of amphibians and species were higher in ditches managed under agri-environment schemes compared to those managed conventionally.",
+      "topic": "Amphibians: aquatic habitat management",
+      "details": {
+        "Effectiveness": "71%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-746": {
+      "title": "Does excluding domestic animals or wild hogs from ponds by fencing help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Exclude domestic animals or wild hogs from ponds by fencing",
+      "quote": "Four replicated studies, including one randomized, controlled, before-and-after study, in the USA found that excluding livestock from streams or ponds did not increase overall numbers of amphibians, species, eggs or larval survival, but did increase larval and metamorph abundance. One before-and-after study in the UK found that pond restoration that included livestock exclusion increased pond use by breeding toads.",
+      "topic": "Amphibians: aquatic habitat management",
+      "details": {
+        "Effectiveness": "31%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-755": {
+      "title": "Does artificially misting habitat to keep it damp help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Artificially mist habitat to keep it damp",
+      "quote": "One before-and-after study in Tanzania found that installing a sprinkler system to mitigate against a reduction of river flow did not maintain a population of Kihansi spray toads.",
+      "topic": "Amphibians: energy production and mining",
+      "details": {
+        "Effectiveness": "24%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-842": {
+      "title": "Does closing roads during seasonal amphibian migration help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Close roads during seasonal amphibian migration",
+      "quote": "Two studies, including one replicated study, in Germany found that road closure sites protected large numbers of amphibians from mortality during breeding migrations.",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "85%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-782": {
+      "title": "Does modifying gully pots and kerbs help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Modify gully pots and kerbs",
+      "quote": "One before-and-after study in the UK found that moving gully pots 10 cm away from the kerb decreased the number of great crested newts that fell in by 80%.",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-756": {
+      "title": "Does installing barrier fencing along roads help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Install barrier fencing along roads",
+      "quote": "Seven of eight studies, including one replicated and two controlled studies, in Germany, Canada and the USA found that barrier fencing with culverts decreased amphibian road deaths, in three cases depending on fence design. One study found that few amphibians were diverted by barriers.",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "68%",
+        "Harms": "23%"
+      }
+    },
+    "amphibians-884": {
+      "title": "Does installing culverts or tunnels as road crossings help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Install culverts or tunnels as road crossings",
+      "quote": "Thirty-two studies investigated the effectiveness of installing culverts or tunnels as road crossings for amphibians. Six of seven studies, including three replicated studies, in Canada, Europe and the USA found that installing culverts or tunnels decreased amphibian road deaths. One found no effect on road deaths. Fifteen of 24 studies, including one review, in Australia, Canada, Europe and the USA found that tunnels were used by amphibians. Four found mixed effects depending on species, site or culvert type. Five found that culverts were not used or were used by less than 10% of amphibians. Six studies, including one replicated, controlled study, in Canada, Europe and the USA investigated the use of culverts with flowing water. Two found that they were used by amphibians. …",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "75%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-841": {
+      "title": "Does using signage to warn motorists help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use signage to warn motorists",
+      "quote": "One study in the UK found that despite warning signs and human assistance across roads, some toads were still killed on roads.",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-784": {
+      "title": "Does using humans to assist migrating amphibians across roads help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use humans to assist migrating amphibians across roads",
+      "quote": "Three studies, including one replicated study, in Italy and the UK found that despite assisting toads across roads during breeding migrations, toads were still killed on roads and 64–70% of populations declined. Five studies in Germany, Italy and the UK found that large numbers of amphibians were moved across roads by up to 400 patrols.",
+      "topic": "Amphibians: transportation and service corridors",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "40%",
+        "Harms": "3%"
+      }
+    },
+    "amphibians-824": {
+      "title": "Does reducing impact of amphibian trade help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce impact of amphibian trade",
+      "quote": "One review found that reducing trade through legislation allowed frog populations to recover from over-exploitation.",
+      "topic": "Amphibians: hunting and collecting terrestrial animals",
+      "details": {
+        "Effectiveness": "76%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-785": {
+      "title": "Does using legislative regulation to protect wild populations help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use legislative regulation to protect wild populations",
+      "quote": "One review found that legislation to reduce trade resulted in the recovery of frog populations. One study in South Africa found that the number of permits issued for scientific and educational use of amphibians increased from 1987 to 1990.",
+      "topic": "Amphibians: hunting and collecting terrestrial animals",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "5%"
+      }
+    },
+    "amphibians-747": {
+      "title": "Does retaining riparian buffer strips during timber harvest help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Retain riparian buffer strips during timber harvest",
+      "quote": "Six replicated and/or controlled studies in Canada and the USA compared amphibian numbers following clearcutting with or without riparian buffer strips. Five found mixed effects and one found that abundance was higher with riparian buffers. Two of four replicated studies, including one randomized, controlled, before-and-after study, in Canada and the USA found that numbers of species and abundance were greater in wider buffer strips. Two found no effect of buffer width.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "61%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-851": {
+      "title": "Does using shelterwood harvesting instead of clearcutting help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use shelterwood harvesting instead of clearcutting",
+      "quote": "Three studies, including two randomized, replicated, controlled, before-and-after studies, in the USA found that compared to clearcutting, shelterwood harvesting resulted in higher or similar salamander abundance. One meta-analysis of studies in North America found that partial harvest, which included shelterwood harvesting, resulted in smaller reductions in salamander populations than clearcutting.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "57%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-843": {
+      "title": "Does leaving coarse woody debris in forests help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Leave coarse woody debris in forests",
+      "quote": "Two replicated, controlled studies in the USA found that abundance was similar in clearcuts with woody debris retained or removed for eight of nine amphibian species, but that the overall response of amphibians was more negative where woody debris was retained. Two replicated, controlled studies in the USA and Indonesia found that the removal of coarse woody debris from standing forest did not affect amphibian diversity or overall amphibian abundance, but did reduce species richness. One replicated, controlled study in the USA found that migrating amphibians used clearcuts where woody debris was retained more than where it was removed. …",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "60%",
+        "Harms": "26%"
+      }
+    },
+    "amphibians-847": {
+      "title": "Does using patch retention harvesting instead of clearcutting help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use patch retention harvesting instead of clearcutting",
+      "quote": "We found no evidence for the effect of retaining patches of trees rather than clearcutting on amphibian populations. One replicated study in Canada found that although released red-legged frogs did not move towards retained tree patches, large patches were selected more and moved out of less than small patches.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-845": {
+      "title": "Does leaving standing deadwood/snags in forests help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Leave standing deadwood/snags in forests",
+      "quote": "One randomized, replicated, controlled, before-and-after study in the USA found that compared to total clearcutting, leaving dead and wildlife trees did not result in higher abundances of salamanders. One randomized, replicated, controlled study in the USA found that numbers of amphibians and species were similar with removal or creation of dead trees within forest.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "58%",
+        "Harms": "2%"
+      }
+    },
+    "amphibians-846": {
+      "title": "Does using leave-tree harvesting instead of clearcutting help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use leave-tree harvesting instead of clearcutting",
+      "quote": "Two studies, including one randomized, replicated, controlled, before-and-after study, in the USA found that compared to clearcutting, leaving a low density of trees during harvest did not result in higher salamander abundance.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "48%",
+        "Harms": "11%"
+      }
+    },
+    "amphibians-844": {
+      "title": "Does harvesting groups of trees instead of clearcutting help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Harvest groups of trees instead of clearcutting",
+      "quote": "Three studies, including two randomized, replicated, controlled, before-and-after studies, in the USA found that harvesting trees in small groups resulted in similar amphibian abundance to clearcutting. One meta-analysis and one randomized, replicated, controlled, before-and-after study in North America and the USA found that harvesting, which included harvesting groups of trees, resulted in smaller reductions in salamander populations than clearcutting.",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "33%",
+        "Certainty of the evidence": "60%",
+        "Harms": "23%"
+      }
+    },
+    "amphibians-852": {
+      "title": "Does thinning trees within forests help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Thin trees within forests",
+      "quote": "Six studies, including five replicated and/or controlled studies, in the USA compared amphibians in thinned to unharvested forest. Three found that thinning had mixed effects and one found no effect on abundance. One found that amphibian abundance increased following thinning but the body condition of ensatina salamanders decreased. One found a negative overall response of amphibians. Four studies, including two replicated, controlled studies, in the USA compared amphibians in thinned to clearcut forest. Two found that thinning had mixed effects on abundance and two found higher amphibian abundance or a less negative overall response of amphibians following thinning. …",
+      "topic": "Amphibians: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "60%",
+        "Harms": "40%"
+      }
+    },
+    "amphibians-833": {
+      "title": "Does regulating water levels help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Regulate water levels",
+      "quote": "Three studies, including one replicated, site comparison study, in the UK and USA found that maintaining pond water levels, in two cases with other habitat management, increased or maintained amphibian populations or increased breeding success. One replicated, controlled study in Brazil found that keeping rice fields flooded after harvest did not change amphibian abundance or numbers of species, but changed species composition. One replicated, controlled study in the USA found that draining ponds increased abundance and numbers of amphibian species.",
+      "topic": "Amphibians: natural system modifications",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "65%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-781": {
+      "title": "Does mechanically removing mid-storey or ground vegetation help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Mechanically remove mid-storey or ground vegetation",
+      "quote": "One randomized, replicated, controlled study in the USA found that mechanical understory reduction increased numbers of amphibian species, but not amphibian abundance.",
+      "topic": "Amphibians: natural system modifications",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-778": {
+      "title": "Does using herbicides to control mid-storey or ground vegetation help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use herbicides to control mid-storey or ground vegetation",
+      "quote": "Three studies, including two randomized, replicated, controlled studies, in the USA found that understory removal using herbicide had no effect or negative effects on amphibian abundance. One replicated, site comparison study in Canada found that following logging, abundance was similar or lower in stands with herbicide treatment and planting compared to those left to regenerate naturally.",
+      "topic": "Amphibians: natural system modifications",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "50%",
+        "Harms": "50%"
+      }
+    },
+    "amphibians-877": {
+      "title": "Does using prescribed fire or modifications to burning regime (forests) help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use prescribed fire or modifications to burning regime (forests)",
+      "quote": "Eight of 15 studies, including three randomized, replicated, controlled studies, in Australia, North America and the USA found no effect of prescribed forest fires on amphibian abundance or numbers of species. Four found that fires had mixed effects on abundance. Four found that abundance, numbers of species or hatching success increased and one that abundance decreased.",
+      "topic": "Amphibians: natural system modifications",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "58%",
+        "Harms": "40%"
+      }
+    },
+    "amphibians-862": {
+      "title": "Does using prescribed fire or modifications to burning regime (grassland) help amphibians?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Use prescribed fire or modifications to burning regime (grassland)",
+      "quote": "Two of three studies, including one replicated, before-and-after study, in the USA and Argentina found that prescribed fires in grassland decreased amphibian abundance or numbers of species. One found that spring, but not autumn or winter burns in grassland, decreased abundance.",
+      "topic": "Amphibians: natural system modifications",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "40%",
+        "Harms": "70%"
+      }
+    },
+    "amphibians-826": {
+      "title": "Does removing or controlling fish by drying out ponds help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Remove or control fish by drying out ponds",
+      "quote": "One before-and-after study in the USA found that draining ponds to eliminate fish increased numbers of amphibian species. Four studies, including one review, in Estonia, the UK and USA found that pond drying to eliminate fish, along with other management activities, increased amphibian abundance, numbers of species and breeding success.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "66%",
+        "Harms": "3%"
+      }
+    },
+    "amphibians-827": {
+      "title": "Does removing or controlling fish population by catching help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove or control fish population by catching",
+      "quote": "Four of six studies, including two replicated, controlled studies, in Sweden, the USA and UK found that removing fish by catching them increased amphibian abundance, survival and recruitment. Two found no significant effect on newt populations or toad breeding success.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "52%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-825": {
+      "title": "Does removing or controlling invasive bullfrogs help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove or control invasive bullfrogs",
+      "quote": "Two studies, including one replicated, before-and-after study, in the USA and Mexico found that removing American bullfrogs increased the size and range of frog populations. One replicated, before-and-after study in the USA found that following bullfrog removal, frogs were found out in the open more.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "79%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-830": {
+      "title": "Does removing or controlling invasive viperine snake help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove or control invasive viperine snake",
+      "quote": "One before-and-after study in Mallorca found that numbers of Mallorcan midwife toad larvae increased after intensive, but not less intensive, removal of viperine snakes.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-839": {
+      "title": "Does removing or controlling mammals help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove or control mammals",
+      "quote": "One controlled study in New Zealand found that controlling rats had no significant effect on numbers of Hochstetter’s frog. Two studies, one of which was controlled, in New Zealand found that predator-proof enclosures enabled or increased survival of frog species.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-828": {
+      "title": "Does removing or controlling fish using Rotenone help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Remove or control fish using Rotenone",
+      "quote": "Three studies, including one replicated study, in Sweden, the UK and USA found that eliminating fish using rotenone increased numbers of amphibians, amphibian species and recruitment. One review in Australia, the UK and USA found that fish control that included using rotenone increased breeding success. Two replicated studies in Pakistan and the UK found that rotenone use resulted in frog deaths and negative effects on newts.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "60%",
+        "Harms": "52%"
+      }
+    },
+    "amphibians-829": {
+      "title": "Does excluding fish with barriers help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Exclude fish with barriers",
+      "quote": "One controlled study in Mexico found that excluding fish using a barrier increased weight gain of axolotls.",
+      "topic": "Amphibians: reduce predation by other species",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-821": {
+      "title": "Does reducing competition from native amphibians help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reduce competition from native amphibians",
+      "quote": "One replicated, site comparison study in the UK found that common toad control did not increase natterjack toad populations.",
+      "topic": "Amphibians: reduce competition with other species",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "23%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-822": {
+      "title": "Does removing or controlling invasive Cuban tree frogs help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Remove or control invasive Cuban tree frogs",
+      "quote": "One before-and-after study in the USA found that removal of invasive Cuban tree frogs increased numbers of native frogs.",
+      "topic": "Amphibians: reduce competition with other species",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-823": {
+      "title": "Does controlling invasive plants help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Control invasive plants",
+      "quote": "One before-and-after study in the UK found that habitat and species management that included controlling swamp stonecrop, increased a population of natterjack toads. One replicated, controlled study in the USA found that more Oregon spotted frogs laid eggs in areas where invasive reed canarygrass was mown.",
+      "topic": "Amphibians: reduce adverse habitat alteration by other species",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "47%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-770": {
+      "title": "Does using temperature treatment to reduce infection help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use temperature treatment to reduce infection",
+      "quote": "Four of five studies, including four replicated, controlled studies, in Australia, Switzerland and the USA found that increasing enclosure or water temperature to 30–37°C for over 16 hours cured amphibians of chytridiomycosis. One found that treatment did not cure frogs.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "70%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-882": {
+      "title": "Does using antifungal treatment to reduce infection help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use antifungal treatment to reduce infection",
+      "quote": "Twelve of 16 studies, including four randomized, replicated, controlled studies, in Europe, Australia, Tasmania, Japan and the USA found that antifungal treatment cured or increased survival of amphibians with chytridiomycosis. Four studies found that treatments did not cure chytridiomycosis, but did reduce infection levels or had mixed results. Six of the eight studies testing treatment with itraconazole found that it was effective at curing chytridiomycosis. One found that it reduced infection levels and one found mixed effects. Six studies found that specific fungicides caused death or other negative side effects in amphibians.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "71%",
+        "Certainty of the evidence": "70%",
+        "Harms": "50%"
+      }
+    },
+    "amphibians-762": {
+      "title": "Does adding salt to ponds help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Add salt to ponds",
+      "quote": "One study in Australia found that following addition of salt to a pond containing the chytrid fungus, a population of green and golden bell frogs remained free of chytridiomycosis for over six months.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "41%",
+        "Certainty of the evidence": "25%",
+        "Harms": "50%"
+      }
+    },
+    "amphibians-765": {
+      "title": "Does immunizing amphibians against infection help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Immunize amphibians against infection",
+      "quote": "One randomized, replicated, controlled study in the USA found that vaccinating mountain yellow-legged frogs with formalin-killed chytrid fungus did not significantly reduce chytridiomycosis infection rate or mortality.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-766": {
+      "title": "Does removing the chytrid fungus from ponds help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Remove the chytrid fungus from ponds",
+      "quote": "One before-and-after study in Mallorca found that drying out a pond and treating resident midwife toads with fungicide reduced levels of infection but did not eradicate chytridiomycosis.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "25%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-768": {
+      "title": "Does sterilizing equipment when moving between amphibian sites help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Sterilize equipment when moving between amphibian sites",
+      "quote": "We found no evidence for the effects of sterilizing equipment when moving between amphibian sites on the spread of disease between amphibian populations or individuals. Two randomized, replicated, controlled study in Switzerland and Sweden found that Virkon S disinfectant did not affect survival, mass or behaviour of eggs, tadpoles or hatchlings. However, one of the studies found that bleach significantly reduced tadpole survival.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "30%",
+        "Harms": "40%"
+      }
+    },
+    "amphibians-767": {
+      "title": "Does treating amphibians in the wild or pre-release help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Treating amphibians in the wild or pre-release",
+      "quote": "One before-and-after study in Mallorca found that treating wild toads with fungicide and drying out the pond reduced infection levels but did not eradicate chytridiomycosis.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "27%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-769": {
+      "title": "Does using gloves to handle amphibians help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use gloves to handle amphibians",
+      "quote": "We found no evidence for the effects of using gloves on the spread of disease between amphibian populations or individuals. A review for Canada and the USA found that there were no adverse effects of handling 22 amphibian species using disposable gloves. However, three replicated studies in Australia and Austria found that deaths of tadpoles were caused by latex, vinyl and nitrile gloves for 60–100% of species tested.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "9%",
+        "Certainty of the evidence": "35%",
+        "Harms": "65%"
+      }
+    },
+    "amphibians-763": {
+      "title": "Does using antibacterial treatment to reduce infection help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use antibacterial treatment to reduce infection",
+      "quote": "Two studies, including one randomized, replicated, controlled study, in New Zealand and Australia found that treatment with chloramphenicol antibiotic, with other interventions in some cases, cured frogs of chytridiomycosis. One replicated, controlled study found that treatment with trimethoprim-sulfadiazine increased survival time but did not cure infected frogs.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "38%",
+        "Certainty of the evidence": "45%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-764": {
+      "title": "Does using antifungal skin bacteria or peptides to reduce infection help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use antifungal skin bacteria or peptides to reduce infection",
+      "quote": "Three of four randomized, replicated, controlled studies in the USA found that introducing antifungal bacteria to the skin of chytrid infected amphibians did not reduce infection rate or deaths. One found that it prevented infection and death. One randomized, replicated, controlled study in the USA found that adding antifungal skin bacteria to soil significantly reduced chytridiomycosis infection rate in salamanders. One randomized, replicated, controlled study in Switzerland found that treatment with antimicrobial skin peptides before or after infection with chytridiomycosis did not increase toad survival.",
+      "topic": "Amphibians: reduce parasitism and disease – chytridiomycosis",
+      "details": {
+        "Effectiveness": "29%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-771": {
+      "title": "Does creating walls or barriers to exclude pollutants help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Create walls or barriers to exclude pollutants",
+      "quote": "One controlled study in Mexico found that installing filters across canals to improve water quality and exclude fish increased weight gain in axolotls.",
+      "topic": "Amphibians: agricultural pollution",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "29%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-819": {
+      "title": "Does planting riparian buffer strips help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant riparian buffer strips",
+      "quote": "One replicated, controlled study in the USA found that planting buffer strips along streams did not increase amphibian abundance or numbers of species.",
+      "topic": "Amphibians: agricultural pollution",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-832": {
+      "title": "Does reducing pesticide, herbicide or fertilizer use help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reduce pesticide, herbicide or fertilizer use",
+      "quote": "One study in Taiwan found that halting pesticide use, along with habitat management, increased a population of frogs.",
+      "topic": "Amphibians: agricultural pollution",
+      "details": {
+        "Effectiveness": "71%",
+        "Certainty of the evidence": "26%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-748": {
+      "title": "Does adding limestone to water bodies to reduce acidification help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Add limestone to water bodies to reduce acidification",
+      "quote": "Five before-and-after studies, including one controlled, replicated study, in the Netherlands and UK found that adding limestone to ponds resulted in establishment of one of three translocated amphibian populations, a temporary increase in breeding and metamorphosis by natterjack toads and increased egg and larval survival of frogs. One replicated, site comparison study in the UK found that habitat management that included adding limestone to ponds increased natterjack toad populations. However, two before-and-after studies, including one controlled study, in the UK found that adding limestone to ponds resulted in increased numbers of abnormal eggs, high tadpole mortality and pond abandonment.",
+      "topic": "Amphibians: industrial pollution",
+      "details": {
+        "Effectiveness": "47%",
+        "Certainty of the evidence": "50%",
+        "Harms": "50%"
+      }
+    },
+    "amphibians-806": {
+      "title": "Does deepening ponds to prevent desiccation help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Deepen ponds to prevent desiccation",
+      "quote": "Four studies, including one replicated, controlled study, in France, Denmark and the UK found that pond deepening and enlarging or re-profiling resulted in establishment or increased populations of amphibians. Four before-and-after studies in Denmark and the UK found that pond deepening, along with other interventions, maintained newt or increased toad populations.",
+      "topic": "Amphibians: climate change and severe weather",
+      "details": {
+        "Effectiveness": "71%",
+        "Certainty of the evidence": "65%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-804": {
+      "title": "Does using irrigation systems for amphibian sites help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use irrigation systems for amphibian sites",
+      "quote": "One before-and-after study in Tanzania found that installing a sprinkler system to mitigate against a reduction of river flow did not maintain a population of Kihansi spray toads.",
+      "topic": "Amphibians: climate change and severe weather",
+      "details": {
+        "Effectiveness": "24%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-850": {
+      "title": "Does retaining buffer zones around core habitat help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Retain buffer zones around core habitat",
+      "quote": "Two studies, including one replicated, controlled study, in Australia and the USA found that retaining unmown buffers around ponds increased numbers of frog species, but had mixed effects on tadpole mass and survival. One replicated, site comparison study in the USA found that retaining buffers along ridge tops within harvested forest increased salamander abundance, body condition and genetic diversity. However, one replicated study in the USA found that 30 m buffer zones around wetlands were not sufficient to protect marbled salamanders.",
+      "topic": "Amphibians: habitat protection",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-820": {
+      "title": "Does protecting habitats help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Protect habitats for amphibians",
+      "quote": "One replicated, site comparison study in the UK found that statutory level habitat protection helped protect natterjack toad populations. One before-and-after study in the UK found that protecting a pond during development had mixed effects on populations of amphibians.",
+      "topic": "Amphibians: habitat protection",
+      "details": {
+        "Effectiveness": "51%",
+        "Certainty of the evidence": "31%",
+        "Harms": "9%"
+      }
+    },
+    "amphibians-853": {
+      "title": "Does retaining connectivity between habitat patches help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Retain connectivity between habitat patches",
+      "quote": "One before-and-after study in Australia found that retaining native vegetation corridors maintained populations of frogs over 20 years.",
+      "topic": "Amphibians: habitat protection",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "31%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-849": {
+      "title": "Does replanting vegetation help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Replant vegetation",
+      "quote": "Four studies, including one replicated study, in Australia, Spain and the USA found that amphibians colonized replanted forest, reseeded grassland and seeded and transplanted upland habitat. Three of four studies, including two replicated studies, in Australia, Canada, Spain and the USA found that areas planted with trees or grass had similar amphibian abundance or community composition to natural sites and one found similar or lower abundance compared to naturally regenerated forest. One found that wetlands within reseeded grasslands were used less than those in natural grasslands. One before-and-after study in Australia found that numbers of frog species increased following restoration that included planting shrubs and trees.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "63%",
+        "Harms": "3%"
+      }
+    },
+    "amphibians-761": {
+      "title": "Does clearing vegetation help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Clear vegetation",
+      "quote": "Seven studies, including four replicated studies, in Australia, Estonia and the UK found that vegetation clearance, along with other habitat management and in some cases release of amphibians, increased or maintained amphibian populations or increased numbers of frog species. However, great crested newt populations were only maintained for six years, but not in the longer term.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "54%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-759": {
+      "title": "Does creating artificial hibernacula or aestivation sites help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create artificial hibernacula or aestivation sites",
+      "quote": "Two replicated studies in the UK found that artificial hibernacula were used by two of three amphibian species and along with other terrestrial habitat management maintained populations of great crested newts.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "44%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-772": {
+      "title": "Does creating refuges help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create refuges",
+      "quote": "Two replicated, controlled studies, one of which was randomized, in the USA and Indonesia found that adding coarse woody debris to forest floors had no effect on the number of amphibian species or overall abundance, but had mixed effects on abundance of individual species. One before-and-after study in Australia found that restoration that included reintroducing coarse woody debris to the forest floor increased frog species. Three studies, including two replicated studies, in New Zealand, the UK and USA found that artificial refugia were used by amphibians and, along with other interventions, maintained newt populations.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "55%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-840": {
+      "title": "Does restoring habitat connectivity help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Restore habitat connectivity",
+      "quote": "One before-and-after study in Italy found that restoring habitat connectivity by raising a road on a viaduct significantly decreased amphibian deaths.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-783": {
+      "title": "Does changing mowing regime help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Change mowing regime",
+      "quote": "One before-and-after study in Australia found that restoration that included reduced mowing increased numbers of frog species.",
+      "topic": "Amphibians: terrestrial habitat",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-869": {
+      "title": "Does creating ponds help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create ponds (amphibians in general)",
+      "quote": "Twenty-eight studies investigated the colonization of created ponds by amphibians in general, all of which found that amphibians used all or some of the created ponds. Five of nine studies in Australia, Canada, Spain, the UK and USA found that numbers of species were similar or higher in created compared to natural ponds. Nine studies in Europe and the USA found that amphibians established stable populations, used or reproduced in created ponds. Four found that species composition differed, and abundance, juvenile productivity or size in created ponds depended on species. One study found that numbers of species were similar or lower in created ponds. …",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "80%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-865": {
+      "title": "Does creating ponds help frogs?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create ponds (frogs)",
+      "quote": "Six of nine studies in Australia, Italy, Spain, the UK and USA found that frogs established breeding populations or reproduced in created ponds. One study in Denmark found that frogs colonized created ponds. One study in the Netherlands found that pond creation, along with vegetation clearance, increased frog populations. One study in the USA found that survival increased with age of created ponds.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "70%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-866": {
+      "title": "Does creating ponds help natterjack toads?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create ponds (natterjack toads)",
+      "quote": "Five studies in the UK and Denmark found that pond creation, along with other interventions, maintained or increased populations at 75–100% of sites. One study in the UK found that compared to natural ponds, created ponds had lower tadpole mortality from desiccation, but higher mortality from predation by invertebrates.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "70%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-867": {
+      "title": "Does creating ponds help salamanders including newts?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create ponds (salamanders including newts)",
+      "quote": "Three studies in France, Germany and the USA found that alpine newts, captive-bred smooth newts and translocated spotted salamanders established stable breeding populations in 20–100% of created ponds. Three studies in France, China and the USA found that alpine newts, Chinhai salamanders and translocated spotted salamanders, but not tiger salamanders, reproduced in created ponds.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "65%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-880": {
+      "title": "Does creating wetlands help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Create wetlands",
+      "quote": "Fifteen studies, including one review and seven replicated studies, in Australia, Kenya and the USA, investigated the effectiveness of creating wetlands for amphibians. Six studies found that created wetlands had similar amphibian abundance, numbers of species or communities as natural wetlands or in one case adjacent forest. Two of those studies found that created wetlands had fewer amphibians, amphibian species and different communities compared to natural wetlands. One global review and two other studies combined created and restored wetlands and found that amphibian abundance and numbers of species were similar or higher compared to natural wetlands. Five of the studies found that up to 15 amphibian species used created wetlands. …",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "70%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-817": {
+      "title": "Does deepening, de-silting or re-profiling ponds help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Deepen, de-silt or re-profile ponds",
+      "quote": "Four studies, including one replicated, controlled study, in France, Denmark and the UK found that pond deepening and enlarging or re-profiling resulted in establishment or increased populations of amphibians. Four before-and-after studies in Denmark and the UK found that pond deepening, along with other interventions, maintained newt or increased toad populations.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "71%",
+        "Certainty of the evidence": "65%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-879": {
+      "title": "Does restoring wetlands help amphibians?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Restore wetlands",
+      "quote": "Seventeen studies, including one review and 11 replicated studies, in Canada, Taiwan and the USA, investigated the effectiveness of wetland restoration for amphibians. Seven of ten studies found that amphibian abundance, numbers of species and species composition were similar in restored and natural wetlands. Two found that abundance or numbers of species were lower and species composition different to natural wetlands. One found mixed results. One global review found that in 89% of cases, restored and created wetlands had similar or higher amphibian abundance or numbers of species to natural wetlands. …",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "73%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-863": {
+      "title": "Does creating ponds help great crested newts?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create ponds (great crested newts)",
+      "quote": "Three studies in Germany and the UK found that great crested newts established breeding populations in created ponds. One systematic review in the UK found that there was no conclusive evidence that mitigation, which often included pond creation, resulted in self-sustaining populations. Four studies in the UK found that great crested newts colonized up to 88% of, or reproduced in 38% of created ponds.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "61%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-864": {
+      "title": "Does creating ponds help green toads?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create ponds (green toads)",
+      "quote": "Two studies in Denmark found that pond creation, along with other interventions, significantly increased green toad populations. One study in Sweden found that green toads used or reproduced in 41–59% of created ponds.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "73%",
+        "Certainty of the evidence": "59%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-868": {
+      "title": "Does creating ponds help toads?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create ponds (toads)",
+      "quote": "Five studies in Germany, Switzerland, the UK and USA found that toads established breeding populations or reproduced in 16–100% of created ponds. Two studies in Denmark and Switzerland found that wild but not captive-bred toads colonized 29–100% of created ponds. One study in Denmark found that creating ponds, along with other interventions, increased toad populations.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-815": {
+      "title": "Does removing specific aquatic plants help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove specific aquatic plants",
+      "quote": "One before-and-after study in the UK found that habitat and species management that included controlling swamp stonecrop, increased a population of natterjack toads. One replicated, controlled study in the USA found that more Oregon spotted frogs laid eggs in areas where invasive reed canarygrass was mown.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "47%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-878": {
+      "title": "Does restoring ponds help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Restore ponds",
+      "quote": "Fifteen studies investigated the effectiveness of pond restoration for amphibians. Three studies, including one replicated, controlled, before-and-after study in Denmark, the UK and USA found that pond restoration did not increase or had mixed effects on population numbers and hatching success. One replicated, before-and-after study in the UK found that restoration increased pond use. One replicated study in Sweden found that only 10% of restored ponds were used for breeding. Three before-and-after studies, including one replicated, controlled study, in Denmark and Italy found that restored and created ponds were colonized by up to seven species. …",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "63%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-758": {
+      "title": "Does removing tree canopy to reduce pond shading help amphibians?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Remove tree canopy to reduce pond shading",
+      "quote": "One before-and-after study in the USA found that canopy removal did not increase hatching success of spotted salamanders. One before-and-after study in Denmark found that following pond restoration that included canopy removal, translocated toads established breeding populations.",
+      "topic": "Amphibians: aquatic habitat",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-854": {
+      "title": "Does translocating amphibians help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (amphibians in general)",
+      "quote": "Overall, three global reviews and one study in the USA found that 65% of amphibian translocations that could be assessed resulted in established breeding populations or substantial recruitment to the adult population. A further two translocations resulted in breeding and one in survival following release. One review found that translocations of over 1,000 animals were more successful, but that success was not related to the source of animals (wild or captive), life-stage, continent or reason for translocation.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "19%"
+      }
+    },
+    "amphibians-858": {
+      "title": "Does translocating amphibians help great crested newts?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (great crested newts)",
+      "quote": "Four of six studies in the UK found that translocated great crested newts maintained or established breeding populations. One found that populations survived at least one year in 37% of cases, but one found that within three years breeding failed in 48% of ponds. A systematic review of 31 studies found no conclusive evidence that mitigation that included translocations resulted in self-sustaining populations. One review found that newts reproduced following 56% of translocations, in some cases along with other interventions.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-859": {
+      "title": "Does translocating amphibians help natterjack toads?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (natterjack toads)",
+      "quote": "Three studies in France and the UK found that translocated natterjack toad eggs, tadpoles, juveniles or adults established breeding populations at some sites, although head-started or captive-bred animals were also released at some sites. Re-establishing toads on dune or saltmarsh habitat was more successful than on heathland. One study in the UK found that repeated translocations of wild rather than captive-bred toads were more successful.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "56%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-860": {
+      "title": "Does translocating amphibians help salamanders including newts?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (salamanders including newts)",
+      "quote": "Four studies in the UK and USA found that translocated eggs or adults established breeding populations of salamanders or smooth newts. One study in the USA found that one of two salamander species reproduced following translocation of eggs, tadpoles and metamorphs. One study in the USA found that translocated salamander eggs hatched and tadpoles had similar survival rates as in donor ponds.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "55%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-855": {
+      "title": "Does translocating amphibians help toads?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (toads)",
+      "quote": "Two of four studies in Denmark, Germany, the UK and USA found that translocating eggs and/or adults established common toad breeding populations. One found populations of garlic toads established at two of four sites and one that breeding populations of boreal toads were not established. One study in Denmark found that translocating green toad eggs to existing populations, along with habitat management, increased population numbers. Four studies in Germany, Italy, South Africa and the USA found that translocated adult toads reproduced, survived up to six or 23 years, or some metamorphs survived over winter.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "56%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-856": {
+      "title": "Does translocating amphibians help wood frogs?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Translocate amphibians (wood frogs)",
+      "quote": "Two studies in the USA found that following translocation of wood frog eggs, breeding populations were established in 25–50% of created ponds. One study in the USA found that translocated eggs hatched and up to 57% survived as tadpoles in pond enclosures.",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-861": {
+      "title": "Does translocating amphibians help frogs?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Translocate amphibians (frogs)",
+      "quote": "Eight of ten studies in New Zealand, Spain, Sweden, the UK and USA found that translocating frog eggs, juveniles or adults established breeding populations. Two found that breeding populations went extinct within five years or did not establish. Five studies in Canada, New Zealand and the USA found that translocations of eggs, juveniles or adults resulted in little or no breeding at some sites. Five studies in Italy, New Zealand and the USA found that translocated juveniles or adults survived the winter or up to eight years. One study in the USA found that survival was lower for Oregon spotted frogs translocated as adults compared to eggs. Two studies in the USA found that 60–100% of translocated frogs left the release site and 35–73% returned to their original pond within 32 days. …",
+      "topic": "Amphibians: translocate amphibians",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "65%",
+        "Harms": "20%"
+      }
+    },
+    "amphibians-871": {
+      "title": "Does releasing captive-bred individuals help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Release captive-bred individuals (amphibians in general)",
+      "quote": "One review found that 41% of release programmes of captive-bred or head-started amphibians showed evidence of breeding in the wild for multiple generations, 29% showed some evidence of breeding and 12% evidence of survival following release.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-870": {
+      "title": "Does releasing captive-bred individuals help frogs?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Release captive-bred individuals (frogs)",
+      "quote": "Five of six studies in Europe, Hong Kong and the USA found that captive-bred frogs released as tadpoles, juveniles or adults established breeding populations and in some cases colonized new sites. Three studies in Australia and the USA found that a high proportion of frogs released as eggs survived to metamorphosis, some released tadpoles survived the first few months, but few released froglets survived. Four studies in Australia, Italy, the UK and USA found that captive-bred frogs reproduced at 31–100% of release sites, or that breeding was limited.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "15%"
+      }
+    },
+    "amphibians-835": {
+      "title": "Does breeding amphibians in captivity help frogs?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Breed amphibians in captivity (frogs)",
+      "quote": "Twenty-three of 33 studies across the world found that amphibians produced eggs in captivity. Seven found mixed results, with some species or populations reproducing successfully, but with other species difficult to maintain or raise to adults. Two found that frogs did not breed successfully or died in captivity. Seventeen of the studies found that captive-bred frogs were raised successfully to hatching, tadpoles, froglets or adults in captivity. Four studies in Canada, Fiji, Hong Kong and Italy found that 30–88% of eggs hatched, or survival to metamorphosis was 75%, as froglets was 17–51% or to adults was 50–90%.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "68%",
+        "Harms": "30%"
+      }
+    },
+    "amphibians-836": {
+      "title": "Does breeding amphibians in captivity help harlequin toads?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Breed amphibians in captivity (harlequin toads)",
+      "quote": "Four of five studies in Colombia, Ecuador, Germany and the USA found that harlequin toads reproduced in captivity. One found that eggs were only produced by simulating a dry and wet season and one found that breeding was difficult. One found that captive-bred harlequin toads were raised successfully to metamorphosis in captivity and two found that most toads died before or after hatching.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "44%",
+        "Certainty of the evidence": "50%",
+        "Harms": "28%"
+      }
+    },
+    "amphibians-837": {
+      "title": "Does breeding amphibians in captivity help Mallorcan midwife toads?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Breed amphibians in captivity (Mallorcan midwife toad)",
+      "quote": "Two studies in the UK found that Mallorcan midwife toads produced eggs that were raised to metamorphs or toadlets in captivity. However, clutches dropped by males were not successfully maintained artificially. One study in the UK found that toads bred in captivity for nine or more generations had slower development, reduced genetic diversity and predator defence traits.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "69%",
+        "Certainty of the evidence": "55%",
+        "Harms": "40%"
+      }
+    },
+    "amphibians-838": {
+      "title": "Does breeding amphibians in captivity help salamanders including newts?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Breed amphibians in captivity (salamanders including newts)",
+      "quote": "Four of six studies in Japan, Germany, the UK and USA found that eggs were produced successfully in captivity. Captive-bred salamanders were raised to yearlings, larvae or adults. One review found that four of five salamander species bred successfully in captivity. Four studies in Germany, Mexico and the USA found that egg production, larval development, body condition and survival were affected by water temperature, density or enclosure type.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-848": {
+      "title": "Does breeding amphibians in captivity help toads?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Breed amphibians in captivity (toads)",
+      "quote": "Ten studies in Germany, Italy, Spain, the UK and USA found that toads produced eggs in captivity. Eight found that toads were raised successfully to tadpoles, toadlets or adults in captivity. Two found that most died after hatching or metamorphosis. Two reviews found mixed results with four species of toad or 21% of captive populations of Puerto Rican crested toads breeding successfully. Four studies in Germany, Spain and the USA found that reproductive success was affected by tank location and humidity.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "60%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-881": {
+      "title": "Does head-starting amphibians for release help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Head-start amphibians for release",
+      "quote": "Twenty-two studies head-started amphibians from eggs and monitored them after release. A global review and six of 10 studies in Europe and the USA found that released head-started tadpoles, metamorphs or juveniles established breeding populations or increased existing populations. Two found mixed results with breeding populations established in 71% of studies reviewed or at 50% of sites. Two found that head-started metamorphs or adults did not establish a breeding population or prevent a population decline. An additional 10 studies in Australia, Canada, Europe and the USA measured aspects of survival or breeding success of released head-started amphibians and found mixed results. Three studies in the USA only provided results for head-starting in captivity. …",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "25%"
+      }
+    },
+    "amphibians-873": {
+      "title": "Does releasing captive-bred individuals help Mallorcan midwife toads?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Release captive-bred individuals (Mallorcan midwife toad)",
+      "quote": "Three studies in Mallorca found that captive-bred midwife toads released as tadpoles, toadlets or adults established breeding populations at 38–100% of sites. One study in the UK found that predator defences were maintained, but genetic diversity was reduced in a captive-bred population.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "68%",
+        "Certainty of the evidence": "58%",
+        "Harms": "20%"
+      }
+    },
+    "amphibians-875": {
+      "title": "Does releasing captive-bred individuals help toads?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Release captive-bred individuals (toads)",
+      "quote": "Two of three studies in Denmark, Sweden and the USA found that captive-bred toads released as tadpoles, juveniles or metamorphs established populations. The other found that populations were not established. Two studies in Puerto Rico found that survival of released captive-bred Puerto Rican crested toads was low.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%",
+        "Harms": "20%"
+      }
+    },
+    "amphibians-834": {
+      "title": "Does using artificial fertilization in captive breeding help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use artificial fertilization in captive breeding",
+      "quote": "Three replicated studies, including two randomized studies, in Australia and the USA found that the success of artificial fertilization depended on the type and number of doses of hormones used to stimulate egg production. One replicated study in Australia found that 55% of eggs were fertilized artificially, but soon died.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "40%",
+        "Harms": "20%"
+      }
+    },
+    "amphibians-883": {
+      "title": "Does using hormone treatment to induce sperm and egg release help amphibians?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Use hormone treatment to induce sperm and egg release",
+      "quote": "One review and nine of 10 replicated studies, including two randomized, controlled studies, in Austria, Australia, China, Latvia, Russia and the USA found that hormone treatment of male amphibians stimulated or increased sperm production, or resulted in successful breeding. One found that hormone treatment of males and females did not result in breeding. One review and nine of 14 replicated studies, including six randomized and/ or controlled studies, in Australia, Canada, China, Ecuador, Latvia and the USA found that hormone treatment of female amphibians had mixed results, with 30–71% of females producing viable eggs following treatment, or with egg production depending on the combination, amount or number of doses of hormones. …",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "65%",
+        "Harms": "30%"
+      }
+    },
+    "amphibians-874": {
+      "title": "Does releasing captive-bred individuals help salamanders including newts?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Release captive-bred individuals (salamanders including newts)",
+      "quote": "One study in Germany found that captive-bred great crested newts and smooth newts released as larvae, juveniles and adults established stable breeding populations.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-876": {
+      "title": "Does freezing sperm or eggs for future use help amphibians?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Freeze sperm or eggs for future use",
+      "quote": "Ten replicated studies, including three controlled studies, in Austria, Australia, Russia, the UK and USA found that following freezing, viability of amphibian sperm, and in one case eggs, depended on species, cryoprotectant used, storage temperature or method and freezing or thawing rate. One found that sperm could be frozen for up to 58 weeks.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "amphibians-872": {
+      "title": "Does releasing captive-bred individuals help green and golden bell frogs?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Release captive-bred individuals (green and golden bell frogs)",
+      "quote": "Three studies in Australia found that captive-bred green and golden bell frogs released mainly as tadpoles did not established breeding populations, or only established breeding populations in 25% of release programmes. One study in Australia found that some frogs released as tadpoles survived at least 13 months.",
+      "topic": "Amphibians: captive breeding, rearing and releases",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "50%",
+        "Harms": "20%"
+      }
+    },
+    "amphibians-760": {
+      "title": "Does engaging volunteers to collect amphibian data (citizen science) help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Engage volunteers to collect amphibian data (citizen science)",
+      "quote": "Five studies in Canada, the UK and USA found that amphibian data collection projects engaged up to 10,506 volunteers and were active in 16–17 states in the USA. Five studies in the UK and USA found that volunteers surveyed up to 7,872 sites, swabbed almost 6,000 amphibians and submitted thousands of amphibian records.",
+      "topic": "Amphibians: education and awareness raising",
+      "details": {
+        "Effectiveness": "66%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-776": {
+      "title": "Does providing education programmes about amphibians help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide education programmes about amphibians",
+      "quote": "One study in Taiwan found that education programmes about wetlands and amphibians, along with other interventions, doubled a population of Taipei frogs. Four studies, including one replicated study, in Germany, Mexico, Slovenia, Zimbabwe and the USA found that education programmes increased the amphibian knowledge of students.",
+      "topic": "Amphibians: education and awareness raising",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "55%",
+        "Harms": "0%"
+      }
+    },
+    "amphibians-831": {
+      "title": "Does raising awareness amongst the general public through campaigns and public information help amphibians?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Raise awareness amongst the general public through campaigns and public information",
+      "quote": "Two studies, including one replicated, before-and-after study, in Estonia and the UK found that raising public awareness, along with other interventions, increased amphibian breeding habitat and numbers of toads. One before-and-after study in Mexico found that raising awareness in tourists increased their knowledge of axolotls. However, one study in Taiwan found that holding press conferences had no effect on a frog conservation project.",
+      "topic": "Amphibians: education and awareness raising",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "51%",
+        "Harms": "0%"
+      }
+    }
+  }
+}

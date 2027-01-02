@@ -227,6 +227,7 @@ const DATES: Readonly<Record<string, DateOf>> = {
   civic: itsOwnDate,
   'clingen-variants': itsOwnDate,
   'community-guide': itsOwnDate,
+  'conservation-actions': itsOwnDate,
   'computing-reviews': itsOwnDate,
   'culture-answers': itsOwnDate,
   'earth-answers': itsOwnDate,

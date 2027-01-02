@@ -459,6 +459,15 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/adapters/conservation-actions:
+    dependencies:
+      '@whatssettled/adapter-kit':
+        specifier: workspace:*
+        version: link:../../adapter-kit
+      '@whatssettled/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/adapters/crescent:
     dependencies:
       '@whatssettled/adapter-kit':

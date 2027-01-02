@@ -1,0 +1,1066 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.02",
+  "topic": "Bats",
+  "decided": "2021",
+  "subfield": "2309",
+  "answers": {
+    "bats-947": {
+      "title": "Does retaining existing bat roosts and access points within developments help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Retain existing bat roosts and access points within developments",
+      "quote": "Three studies evaluated the effects of retaining existing bat roosts and access points within developments on bat populations. … One before-and-after study in Ireland found similar numbers of brown long-eared bats roosting within an attic after existing access points were retained during renovations. One replicated, before-and-after study in the UK found that four of nine bat roosts retained within developments were used as maternity colonies, in two cases by similar or greater numbers of bats after development had taken place. One review in the UK found that bats used two-thirds of retained and modified bat roosts after development, and retained roosts were more likely to be used than newly created roosts.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "77%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-950": {
+      "title": "Does changing timing of building work help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Change timing of building work",
+      "quote": "One study evaluated the effects of changing the timing of building work on bat populations. … One before-and-after study in Ireland found that carrying out roofing work outside of the bat maternity season, along with retaining bat access points, resulted in a similar number of brown long-eared bats continuing to use a roost within an attic.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "12%",
+        "Harms": "0%"
+      }
+    },
+    "bats-949": {
+      "title": "Does creating alternative bat roosts within developments help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create alternative bat roosts within developments",
+      "quote": "Eleven studies evaluated the effects of creating alternative bat roosts within developments on bat populations. … Use: (11 studies): Two replicated studies in the USA and UK found that bats did not use any of the alternative roosts provided in bat houses or a purpose-built bat wall after exclusion from buildings. Three studies (two replicated) in the USA and UK and one review in the UK found that bat boxes or bat lofts/barns were used by bats at 13–74% of development sites, and bat lofts/ barns were used by maternity colonies at one of 19 development sites. Three of five before-and-after studies in Portugal, Ireland, Spain and the UK found that bat colonies used purpose-built roosts in higher or similar numbers after the original roosts were destroyed.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "bats-954": {
+      "title": "Does creating or restoring bat foraging habitat in urban areas help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create or restore bat foraging habitat in urban areas",
+      "quote": "Three studies evaluated the effects of creating or restoring bat foraging habitat in urban areas on bat populations. … One replicated, controlled, site comparison study in the USA found no difference in species richness over green roofs and conventional unvegetated roofs. … One site comparison study in the USA found higher bat activity (relative abundance) in two of seven restored forest fragments in urban areas than in two unrestored forest fragments. One replicated, controlled, site comparison study in the UK found greater bat activity over ‘biodiverse’ green roofs than conventional unvegetated roofs, but not over ‘sedum’ green roofs.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "36%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1930": {
+      "title": "Does excluding bats from roosts during building work help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Exclude bats from roosts during building work",
+      "quote": "One study evaluated the effects of excluding bats from roosts during building work on bat populations. … One replicated, before-and-after study in the UK found that excluding bats from roosts within buildings did not change roost switching frequency, core foraging areas or foraging preferences of soprano pipistrelle colonies.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "23%",
+        "Harms": "17%"
+      }
+    },
+    "bats-1935": {
+      "title": "Does legally protecting bats during development help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Legally protect bats during development",
+      "quote": "Four studies evaluated the effects of legally protecting bats by issuing licences during development on bat populations. … One review in the UK found that the number of development licences for bats more than doubled over three years in Scotland. One review in the UK found that 81% of licensees did not carry out post-development monitoring to assess whether bats used the roost structures installed. … One review in the UK found that licenced activities during building developments had a negative impact on bat roosts, with 68% of roosts being destroyed. One replicated, before-and-after study in the UK found that five of 28 compensation roosts provided under licence were used, and two by similar or greater numbers of bats after development.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "35%",
+        "Harms": "10%"
+      }
+    },
+    "bats-953": {
+      "title": "Does protecting brownfield or ex-industrial sites help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Protect brownfield or ex-industrial sites",
+      "quote": "One study evaluated the effects of protecting brownfield or ex-industrial sites on bat populations. … One study in the USA found that five bat species were recorded within a protected urban wildlife refuge on an abandoned manufacturing site.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-946": {
+      "title": "Does relocating access points to bat roosts within developments help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Relocate access points to bat roosts within developments",
+      "quote": "Two studies evaluated the effects of relocating access points to bat roosts within building developments on bat populations. … One before-and-after study in Ireland found that fewer brown long-eared bats used a roost after the access points were relocated, and no bats were observed flying through them. One before-and-after study in the UK found that few lesser horseshoe bats used an alternative access point with a ‘bend’ design to re-enter a roost in a building development, but the number of bats using the roost increased after an access point with a ‘straight’ design was installed.",
+      "topic": "Bats: residential and commercial development",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "32%",
+        "Harms": "10%"
+      }
+    },
+    "bats-963": {
+      "title": "Does retaining or planting native trees and shrubs amongst crops (agroforestry) help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Retain or plant native trees and shrubs amongst crops (agroforestry)",
+      "quote": "Eight studies evaluated the effects of retaining or planting native trees and shrubs amongst crops on bat populations. … One replicated, site comparison study in Tanzania found different compositions of bat species in coffee plantations with different amounts and types of shade cover. … Four of six replicated, site comparison studies in Columbia, Mexico and Costa Rica found a similar number of bat species in shaded and unshaded coffee plantations, and in coffee plantations with different amounts and types of shade cover. The two other studies found more bat species and higher bat diversity in coffee, cacao and banana plantations with varied shade cover, than in plantations with a single shade species or no shade.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "53%",
+        "Harms": "0%"
+      }
+    },
+    "bats-961": {
+      "title": "Does using organic farming instead of conventional farming help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use organic farming instead of conventional farming",
+      "quote": "Twelve studies evaluated the effects of using organic farming instead of conventional farming on bat populations. … One replicated, paired sites study in the USA found that the composition of bat species did not differ between organic and non-organic farms. … Five of seven replicated, paired sites or site comparison studies in Europe, the USA, Canada and Chile found that the number of bat species did not differ between organic and non-organic farms. The other two studies found more bat species on organic farms than non-organic farms. … Five of nine replicated, paired sites or site comparison studies in Europe, the USA, Canada and Chile found that overall bat activity (relative abundance) and common pipistrelle activity did not differ between organic and non-organic farms.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-958": {
+      "title": "Does creating tree plantations on agricultural land help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create tree plantations on agricultural land",
+      "quote": "Three studies evaluated the effects of creating tree plantations on agricultural land on bat populations. … Three replicated, site comparison studies in Australia found no difference in the number of bat species in agricultural areas with and without plantations of native trees. … Two of three replicated, site comparison studies in Australia found no difference in bat activity (relative abundance) in agricultural areas with and without plantations of native trees. The other study found higher bat activity in plantations next to remnant native vegetation than in isolated plantations or over grazing land. In all three studies, bat activity was lower in plantations compared to original forest and woodland remnants.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1936": {
+      "title": "Does engaging farmers and landowners to manage land help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Engage farmers and landowners to manage land for bats",
+      "quote": "One study evaluated the effects of engaging farmers and landowners to manage land for bats on bat populations. … One study in the UK found that during a five-year project to engage farmers and landowners to manage land for bats, the overall population of greater horseshoe bats at four maternity roosts in the area increased (but see summary below). … One study in the UK found that a landowner engagement project resulted in 77 bat-related management agreements covering approximately 6,536 ha of land.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1943": {
+      "title": "Does managing hedges help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manage hedges to benefit bats",
+      "quote": "Two studies evaluated the effects of managing hedges to benefit bat populations. … One replicated, site comparison study in the UK found that hedges trimmed ≥3 years prior had more bat species recorded along them than hedges trimmed during the previous winter. … One replicated, paired sites study in the UK found that pipistrelle activity (relative abundance) did not differ between hedges managed for wildlife on agri-environment scheme farms and hedges on conventional farms. One replicated, site comparison study in the UK found that hedges trimmed ≥3 years prior had higher activity of two of eight bat species/species groups than hedges trimmed during the previous winter.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "36%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1941": {
+      "title": "Does planting field margins with a diverse mix of plant species help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Plant field margins with a diverse mix of plant species",
+      "quote": "One study evaluated the effects of planting field margins with a diverse mix of plant species on bats populations. … One replicated, site comparison study in the UK found that the activity (relative abundance) of soprano pipistrelles and barbastelle bats increased with a greater diversity of plant species within field margins, but there was no effect on common pipistrelle activity nor on the occurrence of any of the six bat species studied.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1939": {
+      "title": "Does reducing field size or keeping fields small help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Reduce field size (or maintain small fields)",
+      "quote": "One study evaluated the effects of maintaining small fields on bat populations. … One replicated, site comparison study in Canada found that agricultural landscapes with smaller fields had higher activity (relative abundance) of six of seven bat species than landscapes with larger fields.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2284": {
+      "title": "Does retaining riparian buffers on agricultural land help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Retain riparian buffers on agricultural land",
+      "quote": "One study evaluated the effects of retaining riparian buffers on agricultural land on bat populations. … One replicated, paired sites study in the UK found that pipistrelle activity (relative abundance) did not differ along waterways with buffers of vegetation on agri-environment scheme farms and waterways on conventional farms.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1940": {
+      "title": "Does retaining unmown field margins help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Retain unmown field margins",
+      "quote": "One study evaluated the effects of retaining unmown field margins on bats populations. … One replicated, paired sites study in the UK found that pipistrelle activity (relative abundance) did not differ between unmown field margins managed for wildlife on agri-environment scheme farms and field margins on conventional farms.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "bats-962": {
+      "title": "Does paying farmers to cover the costs of conservation measures (e.g. agri-environment schemes) help bats?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Pay farmers to cover the costs of conservation measures (e.g. agri-environment schemes)",
+      "quote": "Three studies evaluated the effects of agri-environment schemes on bat populations. … Two of three replicated, paired sites studies in the UK found that overall bat activity (relative abundance) or the occurrence of six bat species did not differ significantly between farms managed under agri-environment schemes and those managed conventionally. One of the studies found that agri-environment scheme farms had similar activity of five bat species, and lower activity of one bat species, compared to conventional farms. The other study found lower overall bat activity and activity of pipistrelle species on agri-environment scheme farms than conventional farms.",
+      "topic": "Bats: all farming systems",
+      "details": {
+        "Effectiveness": "27%",
+        "Certainty of the evidence": "42%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1951": {
+      "title": "Does managing livestock water troughs as a drinking resource help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Manage livestock water troughs as a drinking resource for bats",
+      "quote": "Two studies evaluated the effects of managing livestock water troughs as a drinking resource for bats. … One replicated, paired sites study in the USA found that removing livestock modifications from water troughs resulted in bats drinking from them more frequently. One paired sites study in the USA found that livestock water tanks that were larger, full of water or surrounded by sparse vegetation had more bats drinking from them than smaller, half full tanks surrounded by no or dense vegetation. … One replicated, paired sites study in the USA found that when livestock modifications were removed from water troughs, bats approached troughs fewer times before successfully drinking from them.",
+      "topic": "Bats: livestock farming",
+      "details": {
+        "Effectiveness": "67%",
+        "Certainty of the evidence": "45%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1953": {
+      "title": "Does using non-lethal measures to prevent bats from accessing fruit in orchards reduce conflict between people and wildlife?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use non-lethal measures to prevent bats from accessing fruit in orchards to reduce human-wildlife conflict",
+      "quote": "Two studies evaluated the effects of using non-lethal measures to prevent bats from accessing fruit in orchards to reduce human-wildlife conflict. … Two replicated, controlled studies (including one randomized study) in Madagascar and Mauritius found that using an organic deterrent spray, hanging plastic flags in trees, or covering individual tree branches with nylon net bags reduced damage to lychees caused by Madagascan flying foxes or Mauritius fruit bats. One of the studies found that ringing bells in lychee trees deterred most Madagascan flying foxes.",
+      "topic": "Bats: perennial, non-timber crops",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1960": {
+      "title": "Does increasing the wind speed at which turbines become operational (‘cut-in speed’) help bats?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Increase the wind speed at which turbines become operational (‘cut-in speed’)",
+      "quote": "Twelve studies evaluated the effects of increasing the wind speed at which turbines become operational (‘cut-in speed’) on bat populations. … Ten of 12 studies (including 10 replicated, randomized, controlled studies and one before-and-after study) in the USA and Canada found that increasing the wind speed at which turbines become operational (‘cut-in speed’), or increasing the cut-in speed along with preventing turbine blades from turning at low wind speeds (‘feathering’) resulted in fewer bat fatalities than at conventionally operated turbines. The other two studies found that increasing cut-in speeds did not reduce bat fatalities, but sample sizes were small or treatments were applied for short periods only.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "72%",
+        "Harms": "0%"
+      }
+    },
+    "bats-970": {
+      "title": "Does preventing turbine blades from turning at low wind speeds ('feathering') help bats?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Prevent turbine blades from turning at low wind speeds ('feathering')",
+      "quote": "Six studies evaluated the effects of preventing turbine blades from turning at low wind speeds on bat populations. … Five of six studies (including five replicated, controlled studies and one before-and-after study) in the USA and Canada found that preventing turbine blades from turning at low wind speeds (‘feathering’), or feathering along with increasing the wind speed at which turbines become operational (‘cut-in speed’) resulted in fewer bat fatalities than at conventionally operated turbines. The other study found that automatically feathering turbine blades at low wind speeds did not reduce bat fatalities.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "82%",
+        "Certainty of the evidence": "70%",
+        "Harms": "0%"
+      }
+    },
+    "bats-971": {
+      "title": "Does automatically reducing turbine blade rotation when bat activity is high help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Automatically reduce turbine blade rotation when bat activity is high",
+      "quote": "Two studies evaluated the effects of automatically reducing turbine blade rotation when bat activity is high on bat populations. … Two replicated studies (one randomized, controlled and one paired sites study) in Germany and the USA found that automatically reducing the rotation speed of wind turbine blades when bat activity is predicted to be high resulted in fewer bat fatalities for all bat species combined and for five bat species.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2939": {
+      "title": "Does slowing rotation of turbine blades at low wind speeds help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Slow rotation of turbine blades at low wind speeds",
+      "quote": "One study evaluated the effects of slowing the rotation of turbine blades at low wind speeds on bat populations. … One replicated, randomized, controlled study in Canada found that bat fatalities were reduced when turbine blades were slowed at low wind speeds.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1957": {
+      "title": "Does applying textured coating to turbines help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Apply textured coating to turbines",
+      "quote": "One study evaluated the effects of applying a textured coating to turbines on bat populations. … One paired sites study in the USA found that applying a textured coating to a turbine did not reduce the activity of four bat species or the number of bats observed.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "22%",
+        "Harms": "0%"
+      }
+    },
+    "bats-968": {
+      "title": "Does deterring bats from turbines using ultrasound help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Deter bats from turbines using ultrasound",
+      "quote": "Four studies evaluated the effects of deterring bats from wind turbines using ultrasound on bat populations. … Three replicated, randomized, controlled studies (one with a before-and-after trial in the second year) in the USA found mixed results. In the first year of one study, 21-51% fewer bats were killed at turbines with an ultrasonic deterrent fitted than at control turbines, but in the second year, from 2% more to 64% fewer bats were killed at turbines with ultrasonic deterrents fitted. One study found that using an ultrasonic deterrent emitting a constant or pulsed signal had mixed effects on the fatality rates of three bat species. One study found that using ultrasonic deterrents resulted in fewer fatalities for two of three bat species.",
+      "topic": "Bats: wind turbines",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "35%",
+        "Harms": "10%"
+      }
+    },
+    "bats-1963": {
+      "title": "Does installing and maintaining gates at mine entrances to restrict public access help bats?",
+      "verdict": "mixed",
+      "word": "Trade-off between benefit and harms",
+      "entry": "Install and maintain gates at mine entrances to restrict public access",
+      "quote": "Nine studies evaluated the effects of installing gates at mine entrances on bat populations. … One replicated, before-and-after study in the USA found that fewer bat species entered mines after gates were installed. … Two replicated, site comparison or before-and-after studies in the USA and Australia found fewer bats in mines or at mine entrances after gates were installed. One replicated, controlled, before-and-after study in the USA found that bat activity (relative abundance) remained stable or increased at five of seven gated mines, and decreased at two gated mines. … One before-and-after study in the USA found that 43 of 47 mines continued to be used 12 years after gates were installed, however bats abandoned four mines with ‘ladder’ design gates.",
+      "topic": "Bats: mining",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "46%"
+      }
+    },
+    "bats-1964": {
+      "title": "Does maintaining microclimate in closed/abandoned mines help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Maintain microclimate in closed/abandoned mines",
+      "quote": "One study evaluated the effects of maintaining the microclimate in an abandoned mine on bat populations. … One before-and-after study in the USA found that modifying the microclimate of an abandoned mine by closing a man-made entrance resulted in a greater number of bats hibernating within the mine.",
+      "topic": "Bats: mining",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2286": {
+      "title": "Does restoring bat foraging habitat at ex-quarry sites help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restore bat foraging habitat at ex-quarry sites",
+      "quote": "One study evaluated the effects of restoring bat foraging habitat at ex-quarry sites on bat populations. … One replicated, site comparison study in France found that gravel-sand pits had higher overall bat activity (relative abundance) 10 years after restoration than gravel-sand pit sites before or during quarrying.",
+      "topic": "Bats: mining",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1967": {
+      "title": "Does creating spaces for roosting bats in road/railway bridges and culverts help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create spaces for roosting bats in road/railway bridges and culverts",
+      "quote": "One study evaluated the effects of creating spaces for roosting bats in road bridges. … One review in the USA found that spaces created in road bridges for roosting bats to replace those lost during bridge works were recolonized by bats in similar or greater numbers to the original roosts at four of eight sites.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-977": {
+      "title": "Does installing overpasses as road/railway crossing structures help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Install overpasses as road/railway crossing structures for bats",
+      "quote": "Four studies evaluated the effects of installing overpasses as road crossing structures for bats. … One site comparison study in Australia found that the same number of bat species were recorded at an overpass and in nearby forest and bushland. … Two replicated studies (including one site comparison) in Ireland and France found that two or three bat species/species groups used overpasses but up to three-quarters of bats crossed the road below at traffic height or crossed at other nearby locations. One study in the UK found that an overpass with planters was used by two-thirds of crossing bats, and an unvegetated overpass with a paved road over it was not used by crossing bats.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "46%",
+        "Harms": "0%"
+      }
+    },
+    "bats-976": {
+      "title": "Does installing underpasses or culverts as road/railway crossing structures help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Install underpasses or culverts as road/railway crossing structures for bats",
+      "quote": "Eight studies evaluated the effects of installing underpasses or culverts as road crossing structures for bats. … Eight studies (including six replicated studies) in Germany, Ireland, the UK, Australia and France found that bats used underpasses and culverts below roads, and crossed over the roads above them, in varying proportions. One replicated, site comparison study in Australia found that bat species adapted to cluttered habitats used small culverts and underpasses more than bat species adapted to open or edge habitats. One replicated, site comparison study in France found that the use of underpasses by five bat species was influenced by underpass type and height, road width, and the amount of forest and hedgerows in the surrounding landscape.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1966": {
+      "title": "Does maintaining bat roosts in road/railway bridges and culverts help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Maintain bat roosts in road/railway bridges and culverts",
+      "quote": "Two studies evaluated the effects of maintaining bat roosts within road bridges on bat populations. … One before-and-after study in Ireland found that a maternity colony of Daubenton’s bats continued to roost in a road bridge over a river in similar numbers after crevices were retained during repair work. One review in the USA found that when bat roosts were maintained during bridge replacement works, Yuma myotis and Mexican free-tailed bats recolonised most roosts in similar numbers to before the works, but pallid bats did not return.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "45%",
+        "Harms": "0%"
+      }
+    },
+    "bats-981": {
+      "title": "Does diverting bats to safe crossing points over or under roads/railways with plantings or fencing help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Divert bats to safe crossing points over or under roads/ railways with plantings or fencing",
+      "quote": "One study evaluated the effects of diverting bats using an artificial hedgerow on bat populations. … One controlled, before-and-after study in Switzerland found that up to one fifth of lesser horseshoe bats within a colony flew along an artificial hedgerow to commute.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "10%",
+        "Harms": "5%"
+      }
+    },
+    "bats-979": {
+      "title": "Does installing green bridges as road/railway crossing structures help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Install green bridges as road/railway crossing structures for bats",
+      "quote": "One study evaluated the effects of installing green bridges as road crossing structures for bats. … One study in the UK found that a green bridge was used by 97% of bats crossing a road.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "27%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2942": {
+      "title": "Does providing alternative bat roosts during maintenance work at road/railway bridges and culverts help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Provide alternative bat roosts during maintenance work at road/railway bridges and culverts",
+      "quote": "One study evaluated the effects of providing alternative bat roosts during maintenance work at road bridges. … One review in the USA found that bat houses provided as alternative roosts during bridge replacement works were used by fewer Mexican free-tailed bats than the original roost at one site and were not used by bats at all at three sites.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "22%",
+        "Harms": "0%"
+      }
+    },
+    "bats-978": {
+      "title": "Does installing bat gantries or bat bridges as road/railway crossing structures help bats?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Install bat gantries or bat bridges as road/railway crossing structures for bats",
+      "quote": "Three studies evaluated the effects of installing bat gantries as road crossing structures for bats. … Two replicated studies (including one site comparison) in the UK found that fewer bats used bat gantries than crossed the road below at traffic height, and one bat gantry was not used at all. One replicated study in France found that a temporary bat gantry was used by three bat species/ species groups, but almost half of crossing bats flew over the road at other locations.",
+      "topic": "Bats: roads",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "42%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1974": {
+      "title": "Does informing local communities about disease risks from hunting and eating bat meat to reduce killing of bats help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Inform local communities about disease risks from hunting and eating bat meat to reduce killing of bats",
+      "quote": "One study evaluated the effects of informing local communities about disease risks from hunting and eating bat meat to reduce killing of bats on bat populations. … One before-and-after study in Ghana found that fewer hunters intended to hunt bats in future after they were provided with education about the risks of diseases carried by bats.",
+      "topic": "Bats: hunting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1973": {
+      "title": "Does informing local communities about the negative impacts of bat hunting to reduce killing of bats help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Inform local communities about the negative impacts of bat hunting to reduce killing of bats",
+      "quote": "One study evaluated the effects of informing local communities about the negative impacts of bat hunting to reduce killing of bats on bat populations. … One before-and-after study in Ghana found that after providing education about the ecological roles of bats fewer hunters intended to hunt bats in the future.",
+      "topic": "Bats: hunting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-996": {
+      "title": "Does retaining forested corridors in logged areas help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Retain forested corridors in logged areas",
+      "quote": "Three studies evaluated the effects of retaining forested corridors in logged areas on bat populations. … One replicated, site comparison study in the USA found that bat activity (relative abundance) was significantly higher along the edges of forested corridors than in corridor interiors or in adjacent logged stands, which had similar activity levels. … One replicated, site comparison study in the USA found more Seminole bats roosting in forested corridors than logged stands or mature forest. One replicated, site comparison study in the USA found more male but fewer female evening bats roosting in forested corridors than logged stands.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-991": {
+      "title": "Does thinning trees within forest and woodland help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Thin trees within forest and woodland",
+      "quote": "Eleven studies evaluated the effects of thinning trees within forest and woodland on bat populations. … One replicated, site comparison study in Australia recorded the same bat species in thinned and unthinned forest, except for the chocolate wattled bat, which was not recorded in forests with unthinned regrowth. One replicated, site comparison study in Australia found that forest thinned up to 20 years previously had higher bat diversity than unthinned forest, but sites thinned more than 20 years previously did not differ. … Five of six replicated, site comparison studies (including two paired sites studies and one controlled study) in the USA and Australia found higher overall bat activity (relative abundance) in thinned or thinned and burned forest than unthinned forest.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-989": {
+      "title": "Does using selective or reduced impact logging instead of conventional logging help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use selective or reduced impact logging instead of conventional logging",
+      "quote": "Four studies evaluated the effects of using selective or reduced impact logging instead of conventional logging on bat populations. … One replicated, controlled, site comparison study in Trinidad found that the composition of bat species differed between selectively logged and conventionally logged forest. … One replicated, site comparison study in Germany found similar bat diversity in selectively logged and conventionally logged forest. … One replicated, site comparison study in Germany found similar overall bat activity (relative abundance) in selectively logged and conventionally logged forest. One review of 41 studies in the Neotropics found that reduced impact logging had a smaller effect on bat abundance than conventional logging.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1986": {
+      "title": "Does managing forest and woodland to encourage understorey growth help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manage forest and woodland to encourage understorey growth",
+      "quote": "One study evaluated the effects of managing forest and woodland to encourage understorey growth on bat populations. … One paired sites study in Germany found more bat species and higher bat diversity in a forest managed to encourage understorey growth than in a managed forest without understorey growth. … One paired sites study in Germany found higher overall bat activity (relative abundance) in a forest managed to encourage understorey growth than in a managed forest without understorey growth.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-995": {
+      "title": "Does retaining residual tree patches in logged areas help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Retain residual tree patches in logged areas",
+      "quote": "Three studies evaluated the effects of retaining residual tree patches in logged areas on bat populations. … Two replicated, site comparison studies in Canada found no difference in bat activity (relative abundance) along the edges of residual tree patches and the edges of clearcut blocks. One replicated, site comparison study in Canada found that the activity of smaller bat species was higher along the edge of residual tree patches than in the centre of clearcut blocks, but the activity of larger bat species did not differ. One replicated, controlled study in Canada found that residual tree patches had similar activity of little brown bats and northern long-eared bats and lower activity of silver-haired bats compared to clearcut forest patches.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "35%",
+        "Harms": "0%"
+      }
+    },
+    "bats-990": {
+      "title": "Does using shelterwood cutting instead of clearcutting help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use shelterwood cutting instead of clearcutting",
+      "quote": "One study evaluated the effects of using shelterwood cutting instead of ‘gap release’ cutting on bat populations. … One site comparison study in Australia found more Gould’s long-eared bats roosting in remnant trees within forests that had been shelterwood harvested than in forests harvested using gap release methods. Comparisons were not made with clearcutting.",
+      "topic": "Bats: logging and wood harvesting",
+      "details": {
+        "Effectiveness": "15%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1002": {
+      "title": "Does imposing restrictions on cave visits help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Impose restrictions on cave visits",
+      "quote": "Four studies evaluated the effects of imposing restrictions on cave visits on bat populations. … Two before-and-after studies in Canada and Turkey found that bat populations within caves increased after restrictions on cave visitors were imposed. … One study in the USA found that reducing the number of people within cave tour groups did not have a significant effect on the number of take-offs, landings or overall activity (bat movements) of a cave myotis colony roosting within the cave. One study in Madagascar found that increasing visitor approach distances, along with avoiding direct illumination of bats, reduced the alertness and number of take-offs of Madagascan rousettes during experimental cave tours.",
+      "topic": "Bats: caving and tourism",
+      "details": {
+        "Effectiveness": "67%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "bats-999": {
+      "title": "Does installing and maintaining cave gates to restrict public access help bats?",
+      "verdict": "mixed",
+      "word": "Trade-off between benefit and harms",
+      "entry": "Install and maintain cave gates to restrict public access",
+      "quote": "Eleven studies evaluated the effects of installing cave gates on bat populations. … Three of four before-and-after studies (including one replicated study and one controlled study) in the Netherlands, the USA, Spain and Turkey found more or similar numbers of bats in caves and a bunker after gates were installed to restrict public access. The other study found fewer bats in caves after gates were installed. Two before-and-after studies in the USA and Spain found more bats within two caves after the size of the gated entrances were increased. One replicated, before-and-after study in the USA found that installing cave gates resulted in population increases or decreased rates of decline for 13 of 20 colonies of Indiana bat.",
+      "topic": "Bats: caving and tourism",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "20%"
+      }
+    },
+    "bats-1991": {
+      "title": "Does installing fencing around cave entrances to restrict public access help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Install fencing around cave entrances to restrict public access",
+      "quote": "Two studies evaluated the effects of installing fencing around cave entrances on bat populations. … One replicated, site comparison study in Spain found no difference in the population growth rates of bats roosting in caves with and without fencing or gates installed. … One replicated, site comparison study in Spain found no difference in the occupancy rates of bats roosting in caves with and without fencing or gates installed. … One controlled, before-and-after study in the USA found that significantly more southeastern myotis bats and gray myotis bats emerged from a cave after a steel gate was replaced with a fence.",
+      "topic": "Bats: caving and tourism",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1995": {
+      "title": "Does minimizing noise levels within caves help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Minimize noise levels within caves",
+      "quote": "One study evaluated the effects of minimizing noise levels within caves on bat populations. … One controlled study in the USA found that experimental cave tours with groups that did not talk resulted in fewer bat flights than when groups did talk, but talking did not have an effect on the number of bat movements.",
+      "topic": "Bats: caving and tourism",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "21%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1994": {
+      "title": "Does restricting artificial lighting in caves and around cave entrances help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restrict artificial lighting in caves and around cave entrances",
+      "quote": "One study evaluated the effects of restricting artificial lighting in caves on bat populations. … One controlled study in the USA found that using low intensity white lights or red lights in caves resulted in fewer bat flights than with full white lighting, but the number of bat movements was similar between all three light treatments.",
+      "topic": "Bats: caving and tourism",
+      "details": {
+        "Effectiveness": "15%",
+        "Certainty of the evidence": "12%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1006": {
+      "title": "Does using prescribed burning help bats?",
+      "verdict": "mixed",
+      "word": "Trade-off between benefit and harms",
+      "entry": "Use prescribed burning",
+      "quote": "Fifteen studies evaluated the effects of prescribed burning on bat populations. … One of two replicated studies (one before-and-after with paired sites, one site comparison) in Australia found that the composition of bat species differed between burned and unburned woodland sites. The other study found that the composition of bat species was similar between unlogged forest blocks burned every two or four years and unburned blocks. … One replicated, randomized, site comparison study in Australia found more bat species in unlogged forest blocks burned every four years than in blocks burned every two years or unburned blocks.",
+      "topic": "Bats: fire or fire suppression",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "20%"
+      }
+    },
+    "bats-1997": {
+      "title": "Does creating or maintaining small dams to provide foraging and drinking habitat help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create or maintain small dams to provide foraging and drinking habitat for bats",
+      "quote": "One study evaluated the effects of maintaining small dams as foraging and drinking habitat for bats on bat populations. … One replicated, site comparison study in Portugal found that reservoirs created using small dams had greater activity (relative abundance) of four bat species than the streams feeding into them.",
+      "topic": "Bats: dams and water management/use",
+      "details": {
+        "Effectiveness": "51%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1998": {
+      "title": "Does relocating bat colonies roosting inside dams help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Relocate bat colonies roosting inside dams",
+      "quote": "One study evaluated the effects of relocating bat colonies inside dams on bat populations. … One study in Argentina found that almost two-thirds of a large colony of Brazilian free-tailed bats relocated to a different dam compartment five months after being displaced from six compartments where the colony originally roosted.",
+      "topic": "Bats: dams and water management/use",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "5%",
+        "Harms": "5%"
+      }
+    },
+    "bats-1007": {
+      "title": "Does controlling invasive predators help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Control invasive predators",
+      "quote": "One study evaluated the effects of controlling invasive predators on bat populations. … One replicated, before-and-after study in New Zealand found that controlling ship rats resulted in increased survival probabilities for female long-tailed bats.",
+      "topic": "Bats: invasive species",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1008": {
+      "title": "Does controlling invasive plant species help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Control invasive plant species",
+      "quote": "One study evaluated the effects of controlling invasive plant species on bat populations. … One site comparison study in the USA found that two of seven forest fragments where invasive plant species had been removed alongside other restoration practices had significantly higher bat activity (relative abundance) than two unrestored forest fragments.",
+      "topic": "Bats: invasive species",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1013": {
+      "title": "Does modifying bat hibernacula environments to increase survival of bats infected with white-nose syndrome help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Modify bat hibernacula environments to increase survival of bats infected with white-nose syndrome",
+      "quote": "One study evaluated the effects of modifying hibernacula environments to increase the survival of bats infected with white-nose syndrome. … One randomized, replicated, controlled study in the USA found that a greater number of little brown bats infected with the white-nose syndrome fungus survived in hibernation chambers at 4°C than at 10° … One randomized, replicated, controlled study in the USA found that little brown bats infected with the white-nose syndrome fungus stayed in hibernation for longer in hibernation chambers at 4°C than at 10°",
+      "topic": "Bats: White-nose syndrome",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "10%"
+      }
+    },
+    "bats-2008": {
+      "title": "Does treating bats for infection with white-nose syndrome help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Treat bats for infection with white-nose syndrome",
+      "quote": "Two studies evaluated the effects of treating bats with a probiotic bacterium to reduce white-nose syndrome infection. … One randomized, controlled study in Canada found that treating little brown bats with a probiotic bacterium at the time of infection with white-nose syndrome (but not 21 days prior) increased survival within cages in a laboratory. One randomized, controlled study in the USA found that treating little brown bats with a probiotic bacterium within a mine increased survival for free-flying bats, but not caged bats.",
+      "topic": "Bats: White-nose syndrome",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "35%",
+        "Harms": "15%"
+      }
+    },
+    "bats-1014": {
+      "title": "Does changing effluent treatments of domestic and urban waste water help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Change effluent treatments of domestic and urban waste water",
+      "quote": "One study evaluated the effects of different sewage treatments on the activity of foraging bats. … One replicated, site comparison study in the UK found higher activity (relative abundance) of foraging bats over filter bed sewage treatment works than over active sludge systems.",
+      "topic": "Bats: domestic and urban waste water",
+      "details": {
+        "Effectiveness": "25%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2013": {
+      "title": "Does reducing pesticide, herbicide or fertiliser use help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce pesticide, herbicide or fertiliser use",
+      "quote": "Four studies evaluated the effects of reducing pesticide, herbicide and fertiliser use on bat populations. … One replicated, site comparison study in Portugal found that farms using few or no chemicals had different compositions of bat species to farms using high chemical inputs. … One site comparison study in Mexico found that coffee agroforestry plantations using few or no chemicals had a higher diversity of insect-eating bat species than plantations with high chemical inputs, but the diversity of fruit and nectar-eating bat species did not differ. One paired sites study in Germany recorded more bat species over grassland with moderate or no fertiliser applications than grassland with high fertiliser applications.",
+      "topic": "Bats: agricultural and forestry effluents",
+      "details": {
+        "Effectiveness": "77%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1017": {
+      "title": "Does leaving bat roosts and roost entrances unlit help bats?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Leave bat roosts and roost entrances unlit",
+      "quote": "Five studies evaluated the effects of leaving bat roosts and roost entrances unlit on bat populations. … One replicated, controlled study in Canada found that numbers of big brown bats and little brown bats roosting in buildings increased when roosts were left unlit and decreased when roosts were illuminated with artificial lights. … One replicated, controlled study in Hungary found that juvenile bats had a higher body mass and greater forearm length at unlit roosts than at roosts with artificial lighting. … One replicated, before-and-after study in Sweden found that all of 13 unlit churches continued to be used by brown long-eared bat colonies over 25 years, but bat colonies abandoned their roosts at 14 of 23 churches that were either partly or fully lit with floodlights.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "80%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2017": {
+      "title": "Does avoiding illumination of bat commuting routes help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Avoid illumination of bat commuting routes",
+      "quote": "Three studies evaluated the effects of avoiding the illumination of bat commuting routes on bat populations. … One replicated, before-and-after study in the Netherlands found similar numbers of pond bats flying along unlit canals and canals illuminated with lamps. Two replicated, controlled studies in the UK found greater activity (relative abundance) of lesser horseshoe bats and myotis bats along unlit hedges than along hedges illuminated with street lights, but activity was similar for common and soprano pipistrelles and Nyctalus/Eptesicus species along unlit and illuminated hedges. … One replicated, before-and-after study in the Netherlands found that 28–96% of pond bats changed their flight paths along canals to avoid light spill from lamps.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2018": {
+      "title": "Does avoiding illumination of bat foraging, drinking and swarming sites help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Avoid illumination of bat foraging, drinking and swarming sites",
+      "quote": "Two studies evaluated the effects of avoiding the illumination of bat drinking sites on bat populations. … Two replicated before-and-after studies (one randomized) in Italy found that unlit water troughs had greater activity (relative abundance) of five of six bat species/species groups and six of eight bat species/species groups than troughs illuminated with artificial light. One of the studies also found that unlit desert ponds in Israel had greater activity (relative abundance) of three bat species than illuminated ponds.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "52%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1018": {
+      "title": "Does using low intensity lighting help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use low intensity lighting",
+      "quote": "Three studies evaluated the effects of using low intensity lighting on bat populations. … One replicated, randomized, controlled study in the UK found that activity (relative abundance) of lesser horseshoe bats, but not myotis bats, was higher along hedges with medium or low intensity lighting than hedges with high intensity lighting. One replicated, randomized, controlled study in the UK found that activity of myotis bats, but not common pipistrelles, was higher along treelined roads with street lights dimmed to an intensity of 25% than roads with streetlights dimmed to 50% or left undimmed. … One replicated, controlled study in the UK found that more soprano pipistrelles emerged from two roosts when the intensity of red lights was reduced by placing filters over them.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "50%",
+        "Harms": "5%"
+      }
+    },
+    "bats-2021": {
+      "title": "Does using red lighting rather than other lighting colours help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use red lighting rather than other lighting colours",
+      "quote": "Three studies evaluated the effects of red lighting on bat populations. … One replicated, controlled, site comparison study in the Netherlands found that red lighting resulted in higher activity (relative abundance) for one of three bat species groups than white or green lighting. One site comparison study in the Netherlands found that culverts illuminated with red light had similar activity of commuting Daubenton’s bats as culverts illuminated with white or green light. … One replicated, controlled study in the UK found that more soprano pipistrelles emerged from a roost when lit with red light than when lit with white light, but no difference was found between red and blue lights.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1019": {
+      "title": "Does restricting timing of lighting help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restrict timing of lighting",
+      "quote": "One study evaluated the effects of restricting the timing of lighting on bat populations. … One replicated, paired sites study in France found that turning off streetlights for part of the night resulted in mixed results for activity (relative abundance), depending on bat species, when compared with leaving streetlights switched on all night.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "38%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1020": {
+      "title": "Does using ultraviolet filters on lights help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use ultraviolet filters on lights",
+      "quote": "One study evaluated the effects of using ultraviolet filters on lights on bat populations. … One randomized, replicated, controlled study in the UK found that hedges lit with ultraviolet filtered lights had higher soprano pipistrelle, but not common pipistrelle activity (relative abundance) than hedges lit with unfiltered light.",
+      "topic": "Bats: light pollution",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "22%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1023": {
+      "title": "Does restricting timing of timber treatment application help bats?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Restrict timing of timber treatment application",
+      "quote": "One study evaluated the effects of restricting the timing of timber treatment application on bat populations. … One replicated, controlled laboratory study in the UK found that treating timber with lindane and pentachlorophenol 14 months prior to exposure by bats increased survival but did not prevent death.",
+      "topic": "Bats: timber treatments",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "55%",
+        "Harms": "50%"
+      }
+    },
+    "bats-2046": {
+      "title": "Does conserving roosting sites for bats in old structures or buildings help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Conserve roosting sites for bats in old structures or buildings",
+      "quote": "Three studies evaluated the effects of conserving roosting sites for bats in old structures or buildings on bat populations. … One before-and-after study in the UK found that a greater number of bats hibernated in a railway tunnel after walls with access grilles were installed at the tunnel entrances and wood was attached to the tunnel walls. … One before-and-after study in Germany found that numbers of bats hibernating in a disused cellar after it was emptied of rubbish increased over 11 years. … One before-and-after study in Germany found that a disused cellar that was emptied of rubbish was used by hibernating bats of four species.",
+      "topic": "Bats: habitat protection",
+      "details": {
+        "Effectiveness": "72%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2045": {
+      "title": "Does legally protecting bat habitats help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Legally protect bat habitats",
+      "quote": "Five studies evaluated the effects of legally protecting bat habitats on bat populations. … One replicated, site comparison study in India found that the composition of bat species was similar in protected forest and unprotected forest fragments. … Two replicated, site comparison or paired sites studies in Europe and India found that the number of bat species did not differ between protected and unprotected forests or forest fragments. One replicated, site comparison study in France found that protected sites had a greater number of bat species than unprotected sites. … One replicated, site comparison study in the UK found that the activity (relative abundance) of Daubenton’s bats was higher over rivers on farms in protected areas than in unprotected areas.",
+      "topic": "Bats: habitat protection",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "41%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2049": {
+      "title": "Does creating artificial caves or hibernacula help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create artificial caves or hibernacula for bats",
+      "quote": "Four studies evaluated the effects of creating artificial caves or hibernacula for bats on bat populations. … One study in the UK found that the number of bats using an artificial hibernaculum increased in each of nine years after it was built. … One study in the UK found that an artificial cave was used by a small number of brown long-eared bats. Three studies in Germany and the UK found that artificial hibernacula were used by up to four bat species.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "72%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-959": {
+      "title": "Does creating artificial water sources help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create artificial water sources",
+      "quote": "Five studies evaluated the effects of creating artificial water sources for bats on bat populations. … One replicated, paired sites study in South Africa found a similar number of bat species over farm ponds and in grassland/ crops, trees, vineyards or orchards. … Five replicated studies (including four site comparisons and one paired sites study) in Israel, the USA, Germany, South Africa and Mexico found that bat activity (relative abundance) was similar or higher over reservoirs and waste water treatment pools, heliponds and drainage ditches, retention ponds and farm/cattle ponds compared to over natural wetlands, nearby vineyards, surrounding forest or grassland/crops, trees and orchards.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "55%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2036": {
+      "title": "Does restoring or creating wetlands help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Restore or create wetlands",
+      "quote": "One study evaluated the effects of restoring wetlands on bat populations. … One replicated, controlled, before-and-after study in the USA found that restoring wetlands increased overall bat activity (relative abundance), and restored wetlands had similar bat activity to undisturbed wetlands.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "62%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2047": {
+      "title": "Does creating artificial hollows and cracks in trees for roosting bats help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create artificial hollows and cracks in trees for roosting bats",
+      "quote": "One study evaluated the effects of creating artificial hollows and cracks in trees for roosting bats. … One replicated study in Australia found that eight of 16 artificial hollows cut into trees for bats, birds and marsupials with two different entrance designs were used by roosting long-eared bats.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "23%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2048": {
+      "title": "Does reinstating bat roosts in felled tree trunks help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Reinstate bat roosts in felled tree trunks",
+      "quote": "One study evaluated the effects of reinstating a bat roost within a felled tree trunk on bat populations. … One before-and-after study in the UK found that a roost reinstated by attaching the felled tree trunk to a nearby tree continued to be used by common noctule bats as a maternity roost.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2050": {
+      "title": "Does restoring or creating forest or woodland help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restore or create forest or woodland",
+      "quote": "Two studies evaluated the effects of restoring forests on bat populations. … One site comparison study in Brazil found that a reforested area had significantly lower bat diversity than a native forest fragment. … One replicated, controlled, site comparison study in Australia found that forests restored after mining had significantly higher or similar bat activity (relative abundance) as unmined forests for five of seven bat species.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2051": {
+      "title": "Does restoring or creating grassland help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Restore or create grassland",
+      "quote": "One study evaluated the effects of creating grassland on bat populations. … One replicated, paired sites study in the UK found that pipistrelle activity (relative abundance) did not differ between species-rich grassland created on agri-environment scheme farms and improved pasture or crop fields on conventional farms.",
+      "topic": "Bats: habitat restoration and creation",
+      "details": {
+        "Effectiveness": "2%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1024": {
+      "title": "Does providing bat boxes for roosting bats help bats?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide bat boxes for roosting bats",
+      "quote": "Forty-four studies evaluated the effects of providing bat boxes for roosting bats on bat populations. … Nine replicated studies in Europe and the USA found that the number of bats using bat boxes increased by 2–10 times up to 10 years after installation. … Forty-one of 43 studies (including 34 replicated studies and two reviews) in Europe, the USA, South America, and Australia found that bats used bat boxes installed in forest or woodland, forestry plantations, farmland, pasture, wetlands, urban areas and buildings, bridges, underpasses or unknown habitats. The other two studies in the USA and UK found that bats displaced from buildings did not use any of 43 bat houses of four different designs or 12 heated bat boxes of one design.",
+      "topic": "Bats: species management",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2052": {
+      "title": "Does managing microclimate of artificial bat roosts help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Manage microclimate of artificial bat roosts",
+      "quote": "Three studies evaluated the effects of managing the microclimate of artificial bat roosts on bat populations. … One before-and-after study in Spain found more bats in two artificial roosts within buildings after they had been modified to reduce internal roost temperatures. … One replicated, before-and-after study in the UK found that heated bat boxes were used by common pipistrelle bats at one of seven sites, but none were used by maternity colonies. One replicated study in the UK found that none of the 12 heated bat boxes installed within churches were used by displaced Natterer’s bats.",
+      "topic": "Bats: species management",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "bats-2053": {
+      "title": "Does breeding bats in captivity help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Breed bats in captivity",
+      "quote": "Eight studies evaluated the effects of breeding bats in captivity on bat populations. … Six studies in the USA, UK, Italy and Brazil found that 6–100% of female bats captured in the wild successfully conceived, gave birth and reared young in captivity. Two studies in the UK and Brazil found that two of five and two of three bats born in captivity successfully gave birth to live young. … Seven studies in the USA, UK, Italy and Brazil found that 20–100% of bat pups born in captivity survived from between 10 days to adulthood. One study in New Zealand found that two of five New Zealand lesser short-tailed bat pups born in captivity survived, both of which were hand-reared.",
+      "topic": "Bats: ex-situ conservation",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "10%"
+      }
+    },
+    "bats-2054": {
+      "title": "Does rehabilitating injured/orphaned bats to maintain wild bat populations help bats?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Rehabilitate injured/orphaned bats to maintain wild bat populations",
+      "quote": "Four studies evaluated the effects of rehabilitating injured/orphaned bats on bat populations. … One study in Brazil found that two hand-reared orphaned greater spear-nosed bats survived for over three months in captivity. Two studies in the UK and Italy found that 70–90% of hand-reared pipistrelle bats survived for at least 4–14 days after release into the wild, and six of 21 bats joined wild bat colonies. One study in the UK found that pipistrelle bats that flew in a large flight cage for long periods before release survived for longer and were more active than bats that flew for short periods or in a small enclosure. One study in the UK found that 13% of ringed hand-reared pipstrelle bats were found alive in bat boxes 38 days to almost four years after release into the wild.",
+      "topic": "Bats: ex-situ conservation",
+      "details": {
+        "Effectiveness": "47%",
+        "Certainty of the evidence": "27%",
+        "Harms": "0%"
+      }
+    },
+    "bats-1009": {
+      "title": "Does translocating bats help bats?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Translocate bats",
+      "quote": "Two studies evaluated the effects of translocating bats on bat populations. … One study in Switzerland found that a female greater horseshoe bat that settled at a release site after translocation had a failed pregnancy. … One study in Switzerland found that four of 18 bats died after translocation. … One study in New Zealand found that lesser short-tailed bats captured at release sites eight months after translocation were balding and had damaged, infected ears. … Two studies in New Zealand and Switzerland found that low numbers of bats remained at release sites after translocation. … One study in Switzerland found that bats homed after release at translocation sites less than 20 km from their original roosts.",
+      "topic": "Bats: translocation",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "40%",
+        "Harms": "80%"
+      }
+    }
+  }
+}
