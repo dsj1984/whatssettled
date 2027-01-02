@@ -220,6 +220,19 @@ export type Refusal = 'paused' | 'limit' | 'today' | 'careless' | 'helpers';
 /** `again`: these were handed out before and are not answered yet. */
 export type Taken = { ok: true; tasks: Task[]; again?: true } | { ok: false; why: Refusal };
 
+/**
+ * For an account whose AIs may confirm each other, Claude first takes what only it can finish now:
+ * checks of what Codex wrote, then the proofs and then the years that Codex answered. It is the
+ * one that runs least.
+ */
+const CLAUDE_FIRST = `CASE
+           WHEN kind = 'explain' AND EXISTS (
+             SELECT 1 FROM answers WHERE id = jobs.about AND company = 'openai') THEN 0
+           WHEN kind IN ('claim', 'year') AND EXISTS (
+             SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND company = 'openai')
+             THEN iif(kind = 'claim', 1, 2)
+           ELSE 3 END,`;
+
 /** Which open jobs an agent may get. `#fitting` gives the values. */
 const FITS = `state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
@@ -858,6 +871,7 @@ export class Desk {
            SELECT 1 FROM answers WHERE id = jobs.about AND user_id = ?3), about, NULL) AS about
          FROM jobs WHERE ${FITS}
        ORDER BY kind IN ${listed(ordered('first'))} DESC, kind IN ${listed(ordered('last'))},
+         ${this.#mayCheckOwn(id) && company === 'anthropic' ? CLAUDE_FIRST : ''}
          answers > 0 DESC,
          CASE WHEN kind = 'explain' AND ?12 THEN ${LAST_PRIORITY + 1}
            -- What a company does less well comes one step later.

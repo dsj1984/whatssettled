@@ -314,6 +314,50 @@ describe('two AIs of the owner', () => {
     expect(give(year(1999)).outcome).toBe('confirmed');
   });
 
+  describe('and the order of jobs', () => {
+    const KINDS: JobKind[] = ['claim', 'year', 'news', 'explain'];
+    const urgent = { ...newsJob, priority: 1 };
+    /** What one agent after the other gets, until nothing is left. */
+    const line = (user: string, company: Company, kinds = KINDS) => {
+      const given: string[] = [];
+      for (let n = 0; n < 9; n += 1) {
+        given.push(...ids(take(user, company, { kinds, agent: `${company}-${n}` })));
+      }
+      desk.giveBack(user);
+      return given;
+    };
+    beforeEach(() => {
+      desk = memoryDesk({
+        checksOwn: [`github:${accounts + 1}`],
+        vouched: [`github:${accounts + 1}`],
+      });
+      owner = person();
+      desk.sync([yearJob(1), claimJob(2), EXPLAIN_JOB], NOW);
+      take(owner, 'openai', { kinds: KINDS, count: 3 });
+      send(owner, EXPLAIN_JOB.id, SAMPLE_DRAFT);
+      send(owner, 'year-P1', year(1999));
+      send(owner, 'claim-P2', verdict('no'));
+      desk.sync([urgent, yearJob(1), yearJob(8), claimJob(2), claimJob(9), EXPLAIN_JOB], NOW);
+    });
+    const begun = ['claim-P2', 'year-P1'];
+    const fresh = [urgent.id, 'claim-P9', 'year-P8'];
+
+    it('gives Claude first what only it can finish', () => {
+      expect(line(owner, 'anthropic')).toEqual([EXPLAIN_JOB.id, ...begun, ...fresh]);
+    });
+
+    it('gives the other AIs of the owner what nobody began', () => {
+      for (const company of ['openai', 'meta'] as const) {
+        expect(line(owner, company)).toEqual(fresh);
+      }
+    });
+
+    it('lets everybody else confirm before they begin something', () => {
+      expect(line(person(), 'meta')).toEqual([...begun, ...fresh]);
+      expect(line(person(), 'openai')).toEqual([EXPLAIN_JOB.id, 'year-P1', ...fresh]);
+    });
+  });
+
   it('are only Codex and Claude', () => {
     desk.sync([yearJob(1)], NOW);
     does('openai', year(1999));
