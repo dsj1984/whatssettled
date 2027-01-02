@@ -627,6 +627,8 @@ test('every dot of the job queue says its question, out to the last ring', async
   const isPhone = viewport?.width === 390;
   const context = await browser.newContext({ hasTouch: isPhone, isMobile: isPhone });
   const page = await context.newPage();
+  // Jobs that somebody really has now would stand on some of the dots.
+  await page.route('https://my.whatssettled.com/now.json', (route) => route.abort());
   const rings = [{ math: 50 }, { math: 100, life: 100 }, { math: 300 }, { math: 200, life: 1 }];
   const math = Array.from({ length: 200 }, (_, i) => ['claim', 'P7', `Question ${i}?`, null]);
   await page.route('**/data/queue.json', (route) => route.fulfill({ json: { rings, fields: {} } }));
