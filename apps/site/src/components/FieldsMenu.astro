@@ -19,28 +19,26 @@ const { areas, current, others, section } = Astro.props;
       {others.map(({ id, text }) => <li><a href={`/${id}`} aria-current={section === id ? 'page' : undefined}>{text}</a></li>)}
     </ul>
     <p class="mega-label narrow">Fields</p>
-    {
-      areas.map((area) => (
-        <div data-area={area.slug}>
-          <p class="area-name wide"><i class="dot" />{area.name}</p>
-          {/* A script folds these on a phone. Without one, every field is in sight. */}
-          <button type="button" class="fold-area narrow" aria-expanded="true"><i class="dot" />{area.name}</button>
-          <ul>
-            {area.fields.map((field) => (
-              <li>
-                <a href={`/browse/field/${field.id}`}>
-                  {field.name}
-                  <span class="n">{count(field.count)}<span class="vh"> problems</span></span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))
-    }
-    <ul class="mega-end">
-      <li><a href="/browse">All problems</a></li>
-      <li class="small dim wide">Some problems are in more than one field.</li>
-    </ul>
+    <div class="mega-areas">
+      {
+        areas.map((area) => (
+          <div data-area={area.slug}>
+            <p class="area-name wide"><i class="dot" />{area.name}</p>
+            {/* A script folds these on a phone. Without one, every field is in sight. */}
+            <button type="button" class="fold-area narrow" aria-expanded="true"><i class="dot" />{area.name}</button>
+            <ul>
+              {area.fields.map((field) => (
+                <li>
+                  <a href={`/browse/field/${field.id}`}>
+                    {field.name}
+                    <span class="n">{count(field.count)}<span class="vh"> problems</span></span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
   </div>
 </details>

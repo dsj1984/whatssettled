@@ -113,7 +113,7 @@ test('the number of fields opens the menu that lists them', async ({ page }) => 
   const menu = page.locator('#menu');
   await number.click();
   await expect(menu).toHaveAttribute('open');
-  await expect(menu.locator('.mega > [data-area] :focus')).toBeInViewport();
+  await expect(menu.locator('.mega-areas > [data-area] :focus')).toBeInViewport();
   await page.keyboard.press('Escape');
   await expect(menu).not.toHaveAttribute('open');
   await expect(number).toBeFocused();
