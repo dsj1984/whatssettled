@@ -26,7 +26,7 @@
 /browse/field/agriculture-and-biology/insect-science /browse/field/zoology/animals 301
 /browse/field/environment/ecology /browse/field/ecology/ecosystems 301
 /browse/field/earth-science/paleontology /browse/field/ancient-life 301
-/browse/field/environment/global-and-planetary-change /browse/field/climate/climate-change 301
+/browse/field/environment/global-and-planetary-change /browse/field/climate 301
 /browse/field/earth-science/atmospheric-science /browse/field/weather/atmosphere 301
 /browse/field/social-sciences/education /browse/field/education 301
 /browse/field/social-sciences/law /browse/field/law-and-politics/law 301
@@ -180,6 +180,26 @@
 /browse/field/computer-science/security/16 /browse/field/cybersecurity/security/16 301
 /browse/field/computer-science/security/17 /browse/field/cybersecurity/security/17 301
 /browse/field/computer-science/security/18 /browse/field/cybersecurity/security/18 301
+# Subjects that were split, renamed, joined or moved to another field on 2027-01-02.
+/browse/field/climate/climate-change /browse/field/climate 301
+/browse/field/climate/climate-change/2 /browse/field/climate/2 301
+/browse/field/climate/climate-change/3 /browse/field/climate/3 301
+/browse/field/climate/climate-change/4 /browse/field/climate/4 301
+/browse/field/climate/climate-change/5 /browse/field/climate/5 301
+/browse/field/climate/climate-change/6 /browse/field/climate/6 301
+/browse/field/psychology/cognitive-neuroscience /browse/field/psychology/memory-and-perception 301
+/browse/field/psychology/cognitive-neuroscience/2 /browse/field/psychology/memory-and-perception/2 301
+/browse/field/psychology/cognitive-neuroscience/3 /browse/field/psychology/memory-and-perception/3 301
+/browse/field/psychology/cognitive-neuroscience/4 /browse/field/psychology/memory-and-perception/4 301
+/browse/field/psychology/cognitive-neuroscience/5 /browse/field/psychology/memory-and-perception/5 301
+/browse/field/psychology/cognitive-neuroscience/6 /browse/field/psychology/memory-and-perception/6 301
+/browse/field/psychology/cognitive-neuroscience/7 /browse/field/psychology/memory-and-perception/7 301
+/browse/field/psychology/cognitive-neuroscience/8 /browse/field/psychology/memory-and-perception/8 301
+/browse/field/psychology/cognitive-neuroscience/9 /browse/field/psychology/memory-and-perception/9 301
+/browse/field/psychology/cognitive-neuroscience/10 /browse/field/psychology/memory-and-perception/10 301
+/browse/field/urban-planning/phantom-islands /browse/field/history/phantom-islands 301
+/browse/field/urban-planning/phantom-islands/2 /browse/field/history/phantom-islands/2 301
+/browse/field/mathematics/statistics-and-probability /browse/field/mathematics/statistics 301
 /changes/feed/arts.xml /changes/feed/literature.xml 301
 # How long answers took became a part of the page about AI on 2026-12-26.
 /waits /ai 301
@@ -211,7 +231,7 @@
 /browse/field/agriculture-and-biology/insect-science/* /browse/field/zoology/animals 301
 /browse/field/environment/ecology/* /browse/field/ecology/ecosystems 301
 /browse/field/earth-science/paleontology/* /browse/field/ancient-life 301
-/browse/field/environment/global-and-planetary-change/* /browse/field/climate/climate-change 301
+/browse/field/environment/global-and-planetary-change/* /browse/field/climate 301
 /browse/field/earth-science/atmospheric-science/* /browse/field/weather/atmosphere 301
 /browse/field/social-sciences/education/* /browse/field/education 301
 /browse/field/social-sciences/law/* /browse/field/law-and-politics/law 301

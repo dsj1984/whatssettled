@@ -88,6 +88,19 @@ it('has parts for the branches of computing and AI that OpenAlex lacks or files 
   expect(placeOfCode('1707')).toEqual(placeOfCode('own:computer-vision'));
 });
 
+it('has climate in parts, and knows the name that sources use for all of it', () => {
+  expect(placeOfCode('own:climate-change')).toEqual(placeOfCode('2306'));
+  expect(placeOfCode('2306')?.rows.map(({ id }) => id)).toEqual(['climate']);
+});
+
+it('has phantom islands under history, where a voyage can still test them', () => {
+  expect(placeOfCode('own:phantom-islands')).toMatchObject({
+    field: 'history',
+    tier: 'empirical',
+    rows: [{ id: 'history' }, { id: 'history/phantom-islands' }],
+  });
+});
+
 it('files gene regulation under genetics', () => {
   expect(placeOfCode('own:gene-regulation')).toMatchObject({ field: '13', tier: 'empirical' });
 });

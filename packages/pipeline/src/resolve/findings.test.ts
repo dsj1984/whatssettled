@@ -272,7 +272,7 @@ describe('the field of a paper', () => {
   it('is psychology for cognitive neuroscience', () => {
     expect(fieldIds(subject('28', '2805', 'Cognitive Neuroscience'))).toEqual([
       'psychology',
-      'psychology/cognitive-neuroscience',
+      'psychology/memory-and-perception',
     ]);
   });
 
