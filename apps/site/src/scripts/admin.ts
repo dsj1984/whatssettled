@@ -377,9 +377,8 @@ async function open(): Promise<void> {
   find('health').hidden = false;
   startAdded(meta, columns);
   start(meta, columns, catalog);
-  const users = startUsers();
-  users.catch(failUsers);
-  startJobs(users);
+  startUsers().catch(failUsers);
+  startJobs();
   // The page is useful without it, and there is none before the first deploy has written it.
   const days = await read(HISTORY).then((response) => response.json() as Promise<HealthDay[]>);
   drawHistory(days);

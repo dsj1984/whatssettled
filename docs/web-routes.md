@@ -73,7 +73,7 @@ volunteers' agents can take on, which `apps/site/src/jobs/build.ts` picks by rul
 `/admin` shows what each page has and lacks, when it last changed, and how many problems were
 added on each day. Its tabs are `#health`, `#added`, `#pages`, `#fields`, `#users` and `#jobs`.
 The last two show the volunteers of `my.whatssettled.com`, their work and what is left to do,
-asked from there each time. It is the one address
+asked from there each time. On `#jobs` the owner also sets which jobs go out, and to which AI. It is the one address
 that is not public: Cloudflare Access asks for a sign-in first, and the Worker answers 404 to
 any request without its signature. Nothing links to it. What makes a page complete is in
 `apps/site/src/lib/page-health.ts`, and only there.

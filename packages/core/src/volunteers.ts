@@ -4,6 +4,8 @@ import type { JobKind } from './jobs.ts';
 
 export const USERS = '/admin/users.json';
 export const JOBS = '/admin/jobs.json';
+/** Takes `JobSettings`, all of them at once. */
+export const SETTINGS = '/admin/job-settings.json';
 export const workPath = (user: string, page: number) => `/admin/users/${user}.json?page=${page}`;
 
 export type WorkOutcome = 'waiting' | 'confirmed' | 'not_confirmed' | 'no_vote' | 'disputed';
@@ -50,13 +52,23 @@ export interface VolunteerWork {
   sent_at: number;
 }
 
+/** What one agent writes or finds, and another then checks. No test tells how good it is. */
+export const CHECKED_KINDS: readonly JobKind[] = ['explain', 'source', 'passage'];
+
 /** The jobs of one kind. Test jobs are never among them. */
 export interface JobCount {
   kind: JobKind;
   /** Still to do, also when somebody has it now. */
   left: number;
-  /** Of those, how many have an answer that waits for another person's. */
-  begun: number;
+  /** What those that are left wait for. Together they are `left`. */
+  waits: {
+    /** An answer, or another one after a check refused the last. */
+    first: number;
+    /** A second look that an AI of the owner can give. */
+    ai: number;
+    /** A second look that only somebody else's can give. */
+    person: number;
+  };
   /** Of those, how many somebody has now. */
   out: number;
   /** Answered, and agreed. */
@@ -65,15 +77,25 @@ export interface JobCount {
   disputed: number;
 }
 
-/** Jobs of one kind that one person's app has now, or that a person copied when `app` is null. */
-export interface JobsOut {
-  user: string;
-  app: string | null;
+/** What the AIs of one company do, whoever runs them. */
+export interface AiWork {
   company: string;
-  kind: JobKind;
-  n: number;
-  /** When the last of them goes back to the others. */
-  until: number;
+  /** Jobs that somebody's AI has now. */
+  now: { kind: JobKind; is_check: boolean; n: number }[];
+  /** Answers in the last 24 hours. */
+  answers: number;
+  last_at: number | null;
+  /** Jobs that the owner's AI of this company would get. */
+  ready: { first: number; checks: number };
+}
+
+export interface JobSettings {
+  /** Kinds that nobody gets. */
+  off: JobKind[];
+  /** Before or after all others. The rest go in the order that the site gives them. */
+  order: Partial<Record<JobKind, 'first' | 'last'>>;
+  /** What AIs of a company do not get, by company. */
+  withheld: Partial<Record<string, { answers: JobKind[]; checks: JobKind[] }>>;
 }
 
 export interface JobDay {
@@ -88,7 +110,8 @@ export interface JobsOverview {
   /** When the list of jobs last came from the site. */
   synced_at: number | null;
   kinds: JobCount[];
-  out: JobsOut[];
+  ais: AiWork[];
+  settings: JobSettings;
   /** Days without any answer are left out. The newest is last. */
   days: JobDay[];
   /** How many jobs were left at the end of each day, by kind. Kept since 2026-12-30. */

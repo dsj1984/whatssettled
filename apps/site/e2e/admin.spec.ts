@@ -1,7 +1,12 @@
 import { readFile } from 'node:fs/promises';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page } from '@playwright/test';
-import type { JobsOverview, Volunteer, VolunteerWork } from '@whatssettled/core/volunteers';
+import type {
+  JobSettings,
+  JobsOverview,
+  Volunteer,
+  VolunteerWork,
+} from '@whatssettled/core/volunteers';
 import { CLIENT } from '../scripts/dist.ts';
 import type { HealthDay } from '../src/admin/files.ts';
 import { test } from './test.ts';
@@ -77,23 +82,36 @@ const WORK: VolunteerWork[] = [
   },
 ];
 
-const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+const waits = { first: 0, ai: 0, person: 0 };
+const none = { left: 0, waits, out: 0, done: 0, disputed: 0 };
 const JOBS: JobsOverview = {
   synced_at: Date.UTC(2026, 11, 30),
   kinds: [
-    { ...none, kind: 'claim', left: 1500, begun: 12, out: 3, done: 40, disputed: 1 },
-    { ...none, kind: 'year', left: 2800 },
-  ],
-  out: [
     {
-      user: 'a-1',
-      app: '<b>Codex</b>',
-      company: 'openai',
       kind: 'claim',
-      n: 3,
-      until: Date.UTC(2026, 11, 30, 2),
+      left: 1500,
+      waits: { first: 1488, ai: 10, person: 2 },
+      out: 3,
+      done: 40,
+      disputed: 1,
     },
+    { ...none, kind: 'year', left: 2800, waits: { ...waits, first: 2800 } },
   ],
+  ais: [
+    {
+      company: 'openai',
+      now: [{ kind: 'claim', is_check: false, n: 3 }],
+      answers: 12,
+      last_at: Date.UTC(2026, 11, 30),
+      ready: { first: 4288, checks: 0 },
+    },
+    { company: 'meta', now: [], answers: 0, last_at: null, ready: { first: 4288, checks: 0 } },
+  ],
+  settings: {
+    off: [],
+    order: {},
+    withheld: { meta: { answers: [], checks: ['explain', 'source', 'passage'] } },
+  },
   days: [
     { date: '2026-12-29', kind: 'claim', answers: 80, done: 40 },
     { date: '2026-12-29', kind: 'year', answers: 5, done: 0 },
@@ -176,14 +194,38 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
 
   await tab('Jobs').click();
   await expect(page.locator('#jobs-summary')).toHaveText(
-    '4,300 jobs are left, 3 of them are being worked on now, and 40 are done.',
+    '4,300 jobs are left. 12 of them have an answer and wait for a check.',
   );
-  await expect(page.locator('#jobs-all tr')).toHaveText(/^All4,300/);
-  await expect(page.locator('#jobs-out')).toBeHidden();
-  await page.getByRole('button', { name: 'Being worked on' }).click();
+  await expect(page.locator('#jobs-all tr')).toHaveText(/^All4,288102/);
+  const sent: JobSettings[] = [];
+  let works = true;
+  await page.route('**/admin/job-settings.json', (route) => {
+    const body = route.request().postDataJSON() as JobSettings;
+    sent.push(body);
+    return works ? route.fulfill({ json: body }) : route.fulfill({ status: 404 });
+  });
+  const proofs = page.getByRole('switch', { name: 'Hand out proofs' });
+  await proofs.uncheck();
+  await expect(page.locator('#jobs-saved')).toHaveText('Saved.');
+  await expect(proofs).not.toBeChecked();
+  await expect(proofs).toBeFocused();
+  await page.getByLabel('Order of years').selectOption('First');
+  await expect.poll(() => sent.at(-1)).toMatchObject({ off: ['claim'], order: { year: 'first' } });
+  works = false;
+  await proofs.click();
+  await expect(page.locator('#jobs-saved')).toContainText('not saved');
+  await expect(proofs).not.toBeChecked();
+  errors.length = 0;
+  works = true;
+
+  await page.getByRole('button', { name: 'AIs', exact: true }).click();
   await expect(page.locator('#jobs-kinds')).toBeHidden();
-  await expect(page.locator('#jobs-out')).toContainText('GitHub 11');
-  await expect(page.locator('#jobs-out')).toContainText('<b>Codex</b>');
+  const ais = page.locator('#jobs-ais');
+  await expect(ais).toContainText('Answering 3 proofs');
+  await expect(ais).toContainText('No checks');
+  await page.getByRole('button', { name: 'Change what Muse gets' }).click();
+  await page.getByRole('group', { name: 'Checks' }).getByLabel('Sources').check();
+  await expect(ais).toContainText('No checks of explanations and reviews');
   await page.getByRole('button', { name: 'By day' }).click();
   await expect(page.locator('#jobs-days tr').nth(1)).toContainText('85');
   await page.locator('#jobs-kind').selectOption('year');

@@ -1,6 +1,5 @@
 ---
 import { AIS, COLUMNS, KINDS, USER_STATUS } from '../admin/users.ts';
-import { TO_EXPLAIN, WATCHED } from '../jobs/build.ts';
 import Page from '../layouts/Page.astro';
 import { PAGE_TYPES, PARTS } from '../lib/page-health.ts';
 
@@ -14,7 +13,7 @@ const TABS = [
 ];
 const JOB_PARTS = [
   { id: 'queue', name: 'Queue' },
-  { id: 'now', name: 'Being worked on' },
+  { id: 'ais', name: 'AIs' },
   { id: 'days', name: 'By day' },
 ];
 // Only the frame. src/scripts/admin.ts fills it from the record that src/admin/build.ts makes.
@@ -190,6 +189,7 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         <p class="ask" id="jobs-status" role="status">Loading…</p>
         <p class="ask" id="jobs-summary"></p>
         <p class="dates" id="jobs-dates"></p>
+        <p class="dates" id="jobs-saved" role="status"></p>
       </div>
       <div id="jobs-body" hidden>
         <ul class="tabs" id="jobs-tabs" aria-label="Parts of the jobs">
@@ -197,19 +197,21 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         </ul>
         <section data-jobs="queue" aria-label="Queue">
           <table class="stack health-table" role="table">
-            <caption class="vh">Jobs of each kind</caption>
-            <thead role="rowgroup"><tr role="row">{['Kind', 'Left', 'Being worked on', 'Need another answer', 'Done', 'No agreement'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+            <caption class="vh">What the jobs of each kind wait for, and how they go out</caption>
+            <thead role="rowgroup">
+              <tr role="row"><th rowspan="2" scope="col">Kind</th><th colspan="3" scope="colgroup" class="over">Waiting for</th>{['Done', 'Order', 'On'].map((name) => <th rowspan="2" scope="col">{name}</th>)}</tr>
+              <tr role="row">{['First answer', 'Another AI', 'Another person'].map((name) => <th scope="col">{name}</th>)}</tr>
+            </thead>
             <tbody role="rowgroup" id="jobs-kinds"></tbody>
             <tfoot role="rowgroup" id="jobs-all"></tfoot>
           </table>
-          <p class="fine dim">At most {TO_EXPLAIN.toLocaleString('en-US')} explanations are on the list at a time, and each finished one makes room for the next. News is searched for {WATCHED} questions each month.</p>
+          <p class="fine dim" id="jobs-disputed"></p>
         </section>
-        <section data-jobs="now" aria-label="Being worked on" hidden>
-          <p class="dim" id="jobs-nobody">Nobody has a job right now.</p>
-          <table class="stack health-table" role="table" id="jobs-at-work">
-            <caption class="vh">Who has jobs now</caption>
-            <thead role="rowgroup"><tr role="row">{['User', 'App', 'Job', 'Jobs', 'Held until'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
-            <tbody role="rowgroup" id="jobs-out"></tbody>
+        <section data-jobs="ais" aria-label="AIs" hidden>
+          <table class="stack health-table" role="table">
+            <caption class="vh">What each AI does, and which jobs it gets</caption>
+            <thead role="rowgroup"><tr role="row">{['AI', 'Now', 'Last 24 hours', 'Ready for yours', 'Gets', 'Change'].map((name) => <th role="columnheader" scope="col">{name === 'Change' ? <span class="vh">{name}</span> : name}</th>)}</tr></thead>
+            <tbody role="rowgroup" id="jobs-ais"></tbody>
           </table>
         </section>
         <section data-jobs="days" aria-label="By day" hidden>

@@ -5,7 +5,8 @@ import { daysOf } from './jobs.ts';
 const overview: JobsOverview = {
   synced_at: null,
   kinds: [],
-  out: [],
+  ais: [],
+  settings: { off: [], order: {}, withheld: {} },
   days: [
     { date: '2026-12-29', kind: 'claim', answers: 4, done: 1 },
     { date: '2026-12-29', kind: 'year', answers: 2, done: 0 },
