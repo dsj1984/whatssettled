@@ -32,7 +32,9 @@ const overall = overallShare(siteIndex());
 const figures = [
   { href: '/browse', figure: count(activeProblems(siteIndex()).length), words: 'problems' },
   {
-    href: '/progress#math',
+    // Opens the menu, which lists every field. Without a script it leads to all problems.
+    href: '/browse',
+    opensMenu: true,
     figure: count(
       new Set(Astro.props.areas.flatMap(({ fields }) => fields.map(({ id }) => id))).size,
     ),
@@ -63,9 +65,9 @@ const cards = Astro.props.areas.map((area) => ({
   <h2 class="vh">Fields, and how much is settled</h2>
   <ul class="figures">
     {
-      figures.map(({ href, figure, words, more, isMain }) => (
+      figures.map(({ href, figure, words, more, isMain, opensMenu }) => (
         <li class:list={{ main: isMain }}>
-          <a href={href}><strong>{figure}</strong> <span>{words}{more && <i> {more}</i>}</span></a>
+          <a href={href} data-opens-menu={opensMenu}><strong>{figure}</strong> <span>{words}{more && <i> {more}</i>}</span></a>
         </li>
       ))
     }

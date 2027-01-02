@@ -107,6 +107,21 @@ test('the menu leads to every field, and the page takes the color of its area', 
   await expect(page.locator('body')).not.toHaveAttribute('data-area');
 });
 
+test('the number of fields opens the menu that lists them', async ({ page }) => {
+  await page.goto(PAGES.home);
+  const number = page.locator('.figures').getByRole('link', { name: /fields/ });
+  const menu = page.locator('#menu');
+  await number.click();
+  await expect(menu).toHaveAttribute('open');
+  await expect(menu.locator('.mega > [data-area] :focus')).toBeInViewport();
+  await page.keyboard.press('Escape');
+  await expect(menu).not.toHaveAttribute('open');
+  await expect(number).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(menu).toHaveAttribute('open');
+  await expect(page).toHaveURL(PAGES.home);
+});
+
 test('About is in sight as soon as the menu opens', async ({ page }) => {
   await page.goto(PAGES.home);
   const about = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'About' });
