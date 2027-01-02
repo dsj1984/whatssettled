@@ -638,6 +638,11 @@ describe('the overview of jobs', () => {
       '2026-12-29': { claim: 2, year: 1 },
       '2026-12-30': { claim: 2 },
     });
+    desk.sync([claimJob(1), claimJob(2)], NOW + DAY + 1);
+    expect(desk.jobsOverview(NOW).counts).toEqual([
+      { at: NOW, open: { claim: 2, year: 1 }, done: {} },
+      { at: NOW + DAY, open: { claim: 2 }, done: { year: 1 } },
+    ]);
   });
 
   it('leaves out test jobs, and jobs whose time is over', () => {
