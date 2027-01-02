@@ -1,6 +1,5 @@
 ---
 import AreaCards from '../components/AreaCards.astro';
-import Contribute from '../components/Contribute.astro';
 import SearchForm from '../components/SearchForm.astro';
 import Page from '../layouts/Page.astro';
 import { INTRO, INTRO_LINE } from '../lib/intro.ts';
@@ -18,5 +17,4 @@ import { areaMenu } from '../lib/site-info.ts';
     <SearchForm big />
   </div>
   <AreaCards areas={areaMenu(siteIndex())} />
-  <Contribute />
 </Page>

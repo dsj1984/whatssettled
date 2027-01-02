@@ -29,16 +29,10 @@ export const POLICIES = [
   { text: 'Terms', path: '/terms' },
 ] as const;
 
-/**
- * What the menu of the main site does not have. `site` is empty on the main site itself, so
- * that its own links are short.
- */
-export function footerLinks(at: { site: string; page: string }): { text: string; href: string }[] {
-  return [
-    { text: 'Sources', href: `${at.site}/sources` },
-    { text: 'API and data', href: `${at.site}/api` },
-    { text: 'Report an error', href: reportAbout(at.page) },
-    { text: 'Contact', href: `mailto:${CONTACT_EMAIL}` },
-    ...POLICIES.map(({ text, path }) => ({ text, href: at.site + path })),
-  ];
-}
+/** What the menu of the main site does not have. About says how to reach us. */
+export const FOOTER_LINKS = [
+  { text: 'About', path: '/about' },
+  { text: 'Sources', path: '/sources' },
+  { text: 'API and data', path: '/api' },
+  ...POLICIES,
+] as const;

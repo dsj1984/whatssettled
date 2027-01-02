@@ -112,7 +112,7 @@ A note says something that the name of the section does not. Leave it out otherw
 the whole site was last checked is on Sources, and not on other pages.
 
 Add no notes about our own process, such as who wrote a text or that nobody has reviewed a
-page. About says it once, and every page has "Report an error".
+page. About says it once, and every problem page has "Report an error".
 
 Leave out a section that has nothing to show, unless its absence is information. Keep the
 order, which is in [SPEC 6.5](design/SPEC.md#65-pages). Do not draw a section by hand.

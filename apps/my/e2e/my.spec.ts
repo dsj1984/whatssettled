@@ -41,7 +41,7 @@ test('a reviewer signs in with a password', async ({ page }) => {
 test('a page has the frame of the main site', async ({ page }) => {
   await page.goto('/');
   const footer = page.getByRole('contentinfo');
-  await expect(footer.getByRole('link')).toHaveCount(7);
+  await expect(footer.getByRole('link')).toHaveCount(6);
   await expect(footer.getByRole('link', { name: 'Sources' })).toHaveAttribute(
     'href',
     'https://whatssettled.com/sources',

@@ -1,23 +1,13 @@
 ---
-import { footerLinks, SITE_ORIGIN } from '@whatssettled/core';
+import { FOOTER_LINKS } from '@whatssettled/core';
 import Logo from './Logo.astro';
-
-interface Props {
-  path: string;
-}
-const { path } = Astro.props;
-const links = footerLinks({ site: '', page: SITE_ORIGIN + path });
-// The comments stop Cloudflare from replacing the address with a script that
-// decodes it, which would hide it from readers without JavaScript.
 ---
 <!-- `shellOf` in apps/my/src/pages/shell.ts has the same markup. -->
 <footer class="foot-band">
   <div class="wrap">
     <a class="brand" href="/"><Logo id="foot" />What’s Settled</a>
-    <!--email_off-->
     <ul>
-      {links.map(({ text, href }) => <li><a href={href}>{text}</a></li>)}
+      {FOOTER_LINKS.map(({ text, path }) => <li><a href={path}>{text}</a></li>)}
     </ul>
-    <!--/email_off-->
   </div>
 </footer>

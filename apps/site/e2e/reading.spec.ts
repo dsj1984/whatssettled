@@ -122,15 +122,6 @@ test('the number of fields opens the menu that lists them', async ({ page }) => 
   await expect(page).toHaveURL(PAGES.home);
 });
 
-test('About is in sight as soon as the menu opens', async ({ page }) => {
-  await page.goto(PAGES.home);
-  const about = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'About' });
-  if (!(await about.isVisible())) await page.locator('#menu summary').click();
-  await expect(about).toBeInViewport({ ratio: 1 });
-  await about.click();
-  await expect(page).toHaveURL(PAGES.about);
-});
-
 test('typing on a list searches inside it', async ({ page }) => {
   await page.goto('/browse/field/mathematics/number-theory');
   await page.getByRole('searchbox').fill('riemann');
@@ -322,14 +313,14 @@ test('only links to other sites open in a new tab, and they say so', async ({ pa
 });
 
 test('a reader can report an error with or without a GitHub account', async ({ page }) => {
+  // Every footer leads to About, which says how to reach us.
   await page.goto(PAGES.sources);
+  await page.getByRole('contentinfo').getByRole('link', { name: 'About' }).click();
   const report = page.getByRole('link', { name: 'Report an error' });
-  await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fsources$/);
-  const contact = page.getByRole('link', { name: 'Contact' });
-  await expect(contact).toHaveAttribute('href', /^mailto:/);
-  await page.goto(PAGES.about);
-  await expect(page.locator('main a[href^="mailto:"]')).toBeVisible();
+  await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fabout$/);
+  await expect(page.locator('#errors a[href^="mailto:"]')).toBeVisible();
   await page.goto(PAGES.problem);
+  await expect(report).toHaveAttribute('href', /error-report\.yml.*%2Fp%2F/);
   await expect(page.locator('main a[href*="?subject="]')).toBeVisible();
 });
 
@@ -745,6 +736,10 @@ test.describe('agents at work on the home page', () => {
       }),
     );
     await page.goto('/');
+    const line = page.locator('#at-work');
+    await expect(line).toHaveAttribute('data-state', 'open');
+    // While the line slides open it is still narrow.
+    await line.evaluate((room) => Promise.all(room.getAnimations().map((each) => each.finished)));
     for (const size of ['100%', '200%']) {
       await page.evaluate((value) => {
         document.documentElement.style.fontSize = value;
