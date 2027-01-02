@@ -222,6 +222,8 @@ const DATES: Readonly<Record<string, DateOf>> = {
   minerals: itsApproval,
   // The day of the study, the report or the decision that answered the question.
   'accident-investigations': itsOwnDate,
+  'uk-accident-reports': itsOwnDate,
+  'esa-reviews': itsOwnDate,
   'body-reviews': itsOwnDate,
   'chemical-accidents': itsOwnDate,
   civic: itsOwnDate,

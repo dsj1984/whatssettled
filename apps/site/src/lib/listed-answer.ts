@@ -22,6 +22,7 @@ type Place =
 
 const PLACES: Readonly<Record<string, Place>> = {
   'accident-investigations': { fact: 'In its words', isQuote: true },
+  'uk-accident-reports': { fact: 'In its words', isQuote: true },
   'chemical-accidents': { fact: 'In its words', isQuote: true },
   'forensic-methods': { fact: 'In its words', isQuote: true },
   'settled-debates': { fact: 'What the review says', isQuote: true },
@@ -48,6 +49,7 @@ const PLACES: Readonly<Record<string, Place>> = {
   'safer-chemicals': { word: 'summary' },
   steinlib: { word: 'summary' },
   'termination-competition': { word: 'summary' },
+  'us-waters': { word: 'summary' },
 };
 
 /** A longer quote would push the rest of the page away. */

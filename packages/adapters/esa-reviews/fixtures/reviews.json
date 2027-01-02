@@ -1,0 +1,2240 @@
+{
+  "species": [
+    [
+      "Indiana bat",
+      {
+        "value": "Myotis sodalis",
+        "url": "https://ecos.fws.gov/ecp/species/5949"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-11-1967",
+      "Mammals",
+      1
+    ],
+    [
+      "Grizzly bear",
+      {
+        "value": "Ursus arctos horribilis",
+        "url": "https://ecos.fws.gov/ecp/species/7642"
+      },
+      "Threatened",
+      "U.S.A., conterminous (lower 48) States, except where listed as an experimental population",
+      "07-28-1975",
+      "Mammals",
+      2
+    ],
+    [
+      "Columbian white-tailed deer",
+      {
+        "value": "Odocoileus virginianus leucurus",
+        "url": "https://ecos.fws.gov/ecp/species/154"
+      },
+      "Threatened",
+      "Columbia River (Clark, Cowliz, Pacific, Skamania, and Wahkiakum Counties, WA., and Clatsop, Columbia, and Multnomah Counties, OR.)",
+      "03-11-1967",
+      "Mammals",
+      3
+    ],
+    [
+      "Key deer",
+      {
+        "value": "Odocoileus virginianus clavium",
+        "url": "https://ecos.fws.gov/ecp/species/6326"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-11-1967",
+      "Mammals",
+      4
+    ],
+    [
+      "San Joaquin kit fox",
+      {
+        "value": "Vulpes macrotis mutica",
+        "url": "https://ecos.fws.gov/ecp/species/2873"
+      },
+      "Endangered",
+      "wherever found",
+      "03-11-1967",
+      "Mammals",
+      6
+    ],
+    [
+      "West Indian Manatee",
+      {
+        "value": "Trichechus manatus",
+        "url": "https://ecos.fws.gov/ecp/species/4469"
+      },
+      "Threatened",
+      "Wherever found",
+      "03-11-1967",
+      "Mammals",
+      7
+    ],
+    [
+      "Florida panther",
+      {
+        "value": "Puma (=Felis) concolor coryi",
+        "url": "https://ecos.fws.gov/ecp/species/1763"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-11-1967",
+      "Mammals",
+      8
+    ],
+    [
+      "Delmarva Peninsula fox squirrel",
+      {
+        "value": "Sciurus niger cinereus",
+        "url": "https://ecos.fws.gov/ecp/species/6364"
+      },
+      "Recovery",
+      "Wherever found, except where listed as an experimental population",
+      "03-11-1967",
+      "Mammals",
+      10
+    ],
+    [
+      "Gray wolf",
+      {
+        "value": "Canis lupus",
+        "url": "https://ecos.fws.gov/ecp/species/4488"
+      },
+      "Threatened",
+      "U.S.A. (MN)",
+      "03-09-1978",
+      "Mammals",
+      12
+    ],
+    [
+      "Jaguar",
+      {
+        "value": "Panthera onca",
+        "url": "https://ecos.fws.gov/ecp/species/3944"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-28-1972",
+      "Mammals",
+      18
+    ],
+    [
+      "Eastern puma (=cougar)",
+      {
+        "value": "Puma (=Felis) concolor couguar",
+        "url": "https://ecos.fws.gov/ecp/species/441"
+      },
+      "Extinction",
+      "Wherever found",
+      "06-04-1973",
+      "Mammals",
+      19
+    ],
+    [
+      "Gulf Coast jaguarundi",
+      {
+        "value": "Puma yagouaroundi cacomitli",
+        "url": "https://ecos.fws.gov/ecp/species/3945"
+      },
+      "Endangered",
+      "Wherever found",
+      "06-14-1976",
+      "Mammals",
+      22
+    ],
+    [
+      "Sinaloan jaguarundi",
+      {
+        "value": "Puma yagouaroundi tolteca",
+        "url": "https://ecos.fws.gov/ecp/species/3080"
+      },
+      "Endangered",
+      "Wherever found",
+      "06-14-1976",
+      "Mammals",
+      23
+    ],
+    [
+      "Canada Lynx",
+      {
+        "value": "Lynx canadensis",
+        "url": "https://ecos.fws.gov/ecp/species/3652"
+      },
+      "Threatened",
+      "Wherever Found in Contiguous U.S.",
+      "03-24-2000",
+      "Mammals",
+      24
+    ],
+    [
+      "Louisiana black bear",
+      {
+        "value": "Ursus americanus luteolus",
+        "url": "https://ecos.fws.gov/ecp/species/8552"
+      },
+      "Recovery",
+      "Wherever found",
+      "01-07-1992",
+      "Mammals",
+      36
+    ],
+    [
+      "Virginia northern flying Squirrel",
+      {
+        "value": "Glaucomys sabrinus fuscus",
+        "url": "https://ecos.fws.gov/ecp/species/2197"
+      },
+      "Recovery",
+      "Wherever found",
+      "07-31-1985",
+      "Mammals",
+      44
+    ],
+    [
+      "Hualapai Mexican vole",
+      {
+        "value": "Microtus mexicanus hualpaiensis",
+        "url": "https://ecos.fws.gov/ecp/species/6762"
+      },
+      "Original Data in Error - Not a listable entity",
+      "Wherever found",
+      "10-01-1987",
+      "Mammals",
+      61
+    ],
+    [
+      "Attwater's greater prairie-chicken",
+      {
+        "value": "Tympanuchus cupido attwateri",
+        "url": "https://ecos.fws.gov/ecp/species/7259"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-11-1967",
+      "Birds",
+      83
+    ],
+    [
+      "Brown Pelican",
+      {
+        "value": "Pelecanus occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/6034"
+      },
+      "Recovery",
+      "Wherever found, except U.S. Atlantic coast, FL, AL",
+      "06-02-1970",
+      "Birds",
+      92
+    ],
+    [
+      "Mexican spotted owl",
+      {
+        "value": "Strix occidentalis lucida",
+        "url": "https://ecos.fws.gov/ecp/species/8196"
+      },
+      "Threatened",
+      "Wherever found",
+      "03-16-1993",
+      "Birds",
+      129
+    ],
+    [
+      "Northern spotted owl",
+      {
+        "value": "Strix occidentalis caurina",
+        "url": "https://ecos.fws.gov/ecp/species/1123"
+      },
+      "Threatened",
+      "Wherever found",
+      "06-26-1990",
+      "Birds",
+      142
+    ],
+    [
+      "Sacramento splittail",
+      {
+        "value": "Pogonichthys macrolepidotus",
+        "url": "https://ecos.fws.gov/ecp/species/4986"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Fishes",
+      302
+    ],
+    [
+      "Atlantic salmon",
+      {
+        "value": "Salmo salar",
+        "url": "https://ecos.fws.gov/ecp/species/2097"
+      },
+      "Resolved Taxon",
+      "U.S.A. ME Gulf of Maine Atlantic Salmon Distinct Population Segment, which includes all naturally reproducing wild populations and those river-specific hatchery populations of Atlantic salmon having historical, river-specific characteristics found north of and including tributaries of the lower Kennebec River to, but not including, the mouth of the St. Croix River at the U.S.-Canda border. To date, the Services have determined that these populations are found in the Dennys, East Machias, Machias, Pleasant, Narraguagus, Sheepscot, and Ducktrap Rivers and in Cove Brook, Maine",
+      "11-17-2000",
+      "Fishes",
+      310
+    ],
+    [
+      "Kanab ambersnail",
+      {
+        "value": "Oxyloma haydeni kanabensis",
+        "url": "https://ecos.fws.gov/ecp/species/6642"
+      },
+      "Original Data in Error - Not a listable entity",
+      "Wherever found",
+      "08-08-1991",
+      "Snails",
+      400
+    ],
+    [
+      "Idaho springsnail",
+      {
+        "value": "Pyrgulopsis idahoensis",
+        "url": "https://ecos.fws.gov/ecp/species/4829"
+      },
+      "Original Data in Error - Taxonomic Revision",
+      "Wherever found",
+      "12-14-1992",
+      "Snails",
+      405
+    ],
+    [
+      "Utah valvata snail",
+      {
+        "value": "Valvata utahensis",
+        "url": "https://ecos.fws.gov/ecp/species/7668"
+      },
+      "Original Data in Error - New Information Discovered",
+      "Wherever found",
+      "12-14-1992",
+      "Snails",
+      410
+    ],
+    [
+      "Hell Creek Cave crayfish",
+      {
+        "value": "Cambarus zophonastes",
+        "url": "https://ecos.fws.gov/ecp/species/1552"
+      },
+      "Endangered",
+      "Wherever found",
+      "04-07-1987",
+      "Crustaceans",
+      488
+    ],
+    [
+      "Benton County cave crayfish",
+      {
+        "value": "Cambarus aculabrum",
+        "url": "https://ecos.fws.gov/ecp/species/5011"
+      },
+      "Endangered",
+      "Wherever found",
+      "04-27-1993",
+      "Crustaceans",
+      489
+    ],
+    [
+      "Arizona agave",
+      {
+        "value": "Agave arizonica",
+        "url": "https://ecos.fws.gov/ecp/species/1708"
+      },
+      "Original Data in Error - Not a listable entity",
+      "",
+      "05-18-1984",
+      "Flowering Plants",
+      877
+    ],
+    [
+      "Mountain Plover",
+      {
+        "value": "Charadrius montanus",
+        "url": "https://ecos.fws.gov/ecp/species/3638"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Birds",
+      1242
+    ],
+    [
+      "Flat-tailed horned lizard",
+      {
+        "value": "Phrynosoma mcallii",
+        "url": "https://ecos.fws.gov/ecp/species/5731"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Reptiles",
+      1243
+    ],
+    [
+      "[Unnamed] checkermallow",
+      {
+        "value": "Sidalcea malvaeflora patula",
+        "url": "https://ecos.fws.gov/ecp/species/2165"
+      },
+      "Species of Concern",
+      "Wherever found",
+      null,
+      "Flowering Plants",
+      1270
+    ],
+    [
+      "Mineral Creek mountainsnail",
+      {
+        "value": "Oreohelix pilsbryi",
+        "url": "https://ecos.fws.gov/ecp/species/2583"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Snails",
+      1284
+    ],
+    [
+      "Grizzly bear",
+      {
+        "value": "Ursus arctos horribilis",
+        "url": "https://ecos.fws.gov/ecp/species/7642"
+      },
+      "Experimental Population, Non-Essential",
+      "Bitterroot Grizzly Bear Nonessential Experimental Population Area",
+      "11-17-2000",
+      "Mammals",
+      1302
+    ],
+    [
+      "West Virginia spring salamander",
+      {
+        "value": "Gyrinophilus subterraneus",
+        "url": "https://ecos.fws.gov/ecp/species/1835"
+      },
+      "Proposed Endangered",
+      "Wherever found",
+      null,
+      "Amphibians",
+      1313
+    ],
+    [
+      "Jefferson County crayfish",
+      {
+        "value": "Fallicambarus gilpini",
+        "url": "https://ecos.fws.gov/ecp/species/2126"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      1325
+    ],
+    [
+      "Alleghany snaketail",
+      {
+        "value": "Ophiogomphus incurvatus alleghaniensis",
+        "url": "https://ecos.fws.gov/ecp/species/3806"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Insects",
+      1326
+    ],
+    [
+      "Southern hognose snake",
+      {
+        "value": "Heterodon simus",
+        "url": "https://ecos.fws.gov/ecp/species/3248"
+      },
+      "Proposed Threatened",
+      "Wherever found",
+      null,
+      "Reptiles",
+      1348
+    ],
+    [
+      "Jamaican kite swallowtail butterfly",
+      {
+        "value": "Eurytides marcellinus",
+        "url": "https://ecos.fws.gov/ecp/species/5303"
+      },
+      "Proposed Endangered",
+      "Wherever found",
+      null,
+      "Insects",
+      1412
+    ],
+    [
+      "Orlando Cave crayfish",
+      {
+        "value": "Procambarus acherontis",
+        "url": "https://ecos.fws.gov/ecp/species/4428"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      1606
+    ],
+    [
+      "Morand's checkerspot",
+      {
+        "value": "Euphydryas anicia morandi",
+        "url": "https://ecos.fws.gov/ecp/species/70"
+      },
+      "Species of Concern",
+      "Wherever found",
+      null,
+      "Insects",
+      1633
+    ],
+    [
+      "Alabama lampmussel",
+      {
+        "value": "Lampsilis virescens",
+        "url": "https://ecos.fws.gov/ecp/species/916"
+      },
+      "Experimental Population, Non-Essential",
+      "U.S.A. (AL;The free-flowing reach of the Tennessee R. from the base of Wilson Dam downstream to the backwaters of Pickwick Reservoir [about 12 RM (19 km)] and the lower 5 RM [8 km] of all tributaries to this reach in Colbert and Lauderdale Cos., see 17.85(a))",
+      "06-14-2001",
+      "Clams",
+      1680
+    ],
+    [
+      "Oklahoma cave crayfish",
+      {
+        "value": "Cambarus tartarus",
+        "url": "https://ecos.fws.gov/ecp/species/4292"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      1697
+    ],
+    [
+      "Panamanian jaguarundi",
+      {
+        "value": "Herpailurus (=Felis) yagouaroundi panamensis",
+        "url": "https://ecos.fws.gov/ecp/species/1124"
+      },
+      "Endangered",
+      "Wherever found",
+      "06-14-1976",
+      "Mammals",
+      1969
+    ],
+    [
+      "Texas salamander",
+      {
+        "value": "Eurycea neotenes",
+        "url": "https://ecos.fws.gov/ecp/species/4098"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Amphibians",
+      2050
+    ],
+    [
+      "Montane peaclam",
+      {
+        "value": "Pisidium ultramontanum",
+        "url": "https://ecos.fws.gov/ecp/species/6112"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Clams",
+      2135
+    ],
+    [
+      "Rydberg milk-vetch",
+      {
+        "value": "Astragalus perianus",
+        "url": "https://ecos.fws.gov/ecp/species/7138"
+      },
+      "Original Data in Error - New Information Discovered",
+      "",
+      "05-27-1978",
+      "Flowering Plants",
+      2170
+    ],
+    [
+      "Desert tortoise",
+      {
+        "value": "Gopherus agassizii",
+        "url": "https://ecos.fws.gov/ecp/species/4481"
+      },
+      "Similarity of Appearance (Threatened)",
+      "AZ south and east of Colorado R., and Mexico, when found outside of Mexico or said range in AZ",
+      "04-02-1990",
+      "Reptiles",
+      2331
+    ],
+    [
+      "Bahama swallowtail butterfly",
+      {
+        "value": "Heraclides andraemon bonhotei",
+        "url": "https://ecos.fws.gov/ecp/species/6072"
+      },
+      "Original Data in Error - Act Amendment",
+      "Wherever found",
+      "04-28-1976",
+      "Insects",
+      2380
+    ],
+    [
+      "Barbour's map turtle",
+      {
+        "value": "Graptemys barbouri",
+        "url": "https://ecos.fws.gov/ecp/species/3085"
+      },
+      "Similarity of Appearance (Threatened)",
+      "Wherever found",
+      null,
+      "Reptiles",
+      2447
+    ],
+    [
+      "Lord Howe pied currawong",
+      {
+        "value": "Strepera graculina crissalis",
+        "url": "https://ecos.fws.gov/ecp/species/8563"
+      },
+      "Candidate",
+      "Wherever found",
+      null,
+      "Birds",
+      2505
+    ],
+    [
+      "Widemouth blindcat",
+      {
+        "value": "Satan eurystomus",
+        "url": "https://ecos.fws.gov/ecp/species/7544"
+      },
+      "Proposed Endangered",
+      "Wherever found",
+      null,
+      "Fishes",
+      2507
+    ],
+    [
+      "Amargosa toad",
+      {
+        "value": "Bufo nelsoni",
+        "url": "https://ecos.fws.gov/ecp/species/8036"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Amphibians",
+      2668
+    ],
+    [
+      "Lesser prairie-chicken",
+      {
+        "value": "Tympanuchus pallidicinctus",
+        "url": "https://ecos.fws.gov/ecp/species/1924"
+      },
+      "Under Review",
+      "Wherever found",
+      "05-12-2014",
+      "Birds",
+      2691
+    ],
+    [
+      "Lake sturgeon",
+      {
+        "value": "Acipenser fulvescens",
+        "url": "https://ecos.fws.gov/ecp/species/462"
+      },
+      "Not Listed",
+      "Wherever found",
+      "08-15-2019",
+      "Fishes",
+      2822
+    ],
+    [
+      "Refugio manzanita",
+      {
+        "value": "Arctostaphylos refugioensis",
+        "url": "https://ecos.fws.gov/ecp/species/821"
+      },
+      "Species of Concern",
+      "Wherever found",
+      null,
+      "Flowering Plants",
+      3543
+    ],
+    [
+      "Dolly Varden",
+      {
+        "value": "Salvelinus malma",
+        "url": "https://ecos.fws.gov/ecp/species/1008"
+      },
+      "Proposed Similarity of Appearance (Threatened)",
+      "Washington Population",
+      null,
+      "Fishes",
+      3928
+    ],
+    [
+      "Barren Valley Collomia",
+      {
+        "value": "Collomia renacta",
+        "url": "https://ecos.fws.gov/ecp/species/4016"
+      },
+      "Species of Concern",
+      "Wherever found",
+      null,
+      "Flowering Plants",
+      4211
+    ],
+    [
+      "Ponape short-eared owl",
+      {
+        "value": "Asio flammeus ponapensis",
+        "url": "https://ecos.fws.gov/ecp/species/4466"
+      },
+      "Pre-Act Delisted Taxon",
+      "Wherever found",
+      null,
+      "Birds",
+      4262
+    ],
+    [
+      "Red wolf",
+      {
+        "value": "Canis rufus",
+        "url": "https://ecos.fws.gov/ecp/species/37"
+      },
+      "Experimental Population, Non-Essential",
+      "U.S.A. (portions of NC and TN see  17.84(c)(9))",
+      "11-19-1986",
+      "Mammals",
+      4369
+    ],
+    [
+      "Texas kangaroo rat",
+      {
+        "value": "Dipodomys elator",
+        "url": "https://ecos.fws.gov/ecp/species/2985"
+      },
+      "Proposed Endangered",
+      "Wherever found",
+      null,
+      "Mammals",
+      4567
+    ],
+    [
+      "Palm Springs little pocket mouse",
+      {
+        "value": "Perognathus longimembris bangsi",
+        "url": "https://ecos.fws.gov/ecp/species/3947"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Mammals",
+      5026
+    ],
+    [
+      "Franklin's bumble bee",
+      {
+        "value": "Bombus franklini",
+        "url": "https://ecos.fws.gov/ecp/species/7022"
+      },
+      "Endangered",
+      "Wherever found",
+      "09-23-2021",
+      "Insects",
+      5066
+    ],
+    [
+      "Marquesan monarch",
+      {
+        "value": "Pomarea mendozae mira",
+        "url": "https://ecos.fws.gov/ecp/species/1770"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Birds",
+      5174
+    ],
+    [
+      "Kaiser-I-Hind swallowtail butterfly",
+      {
+        "value": "Teinopalpus imperialis",
+        "url": "https://ecos.fws.gov/ecp/species/3558"
+      },
+      "Candidate",
+      "Wherever found",
+      null,
+      "Insects",
+      5619
+    ],
+    [
+      "bog turtle",
+      {
+        "value": "Glyptemys muhlenbergii",
+        "url": "https://ecos.fws.gov/ecp/species/6962"
+      },
+      "Similarity of Appearance (Threatened)",
+      "U.S.A. (GA, NC, SC, TN, VA)",
+      "11-04-1997",
+      "Reptiles",
+      5847
+    ],
+    [
+      "Island fox",
+      {
+        "value": "Urocyon littoralis",
+        "url": "https://ecos.fws.gov/ecp/species/7243"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Mammals",
+      6441
+    ],
+    [
+      "Relict dace",
+      {
+        "value": "Relictus solitarius",
+        "url": "https://ecos.fws.gov/ecp/species/3416"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Fishes",
+      6908
+    ],
+    [
+      "Shelta Cave crayfish",
+      {
+        "value": "Orconectes sheltae",
+        "url": "https://ecos.fws.gov/ecp/species/7182"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      7517
+    ],
+    [
+      "Guatemalan jaguarundi",
+      {
+        "value": "Herpailurus (=Felis) yagouaroundi fossata",
+        "url": "https://ecos.fws.gov/ecp/species/3098"
+      },
+      "Endangered",
+      "Mexico,Nicaragua",
+      "06-14-1976",
+      "Mammals",
+      7604
+    ],
+    [
+      "Say's spiketail",
+      {
+        "value": "Cordulegaster sayi",
+        "url": "https://ecos.fws.gov/ecp/species/5005"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Insects",
+      7810
+    ],
+    [
+      "San Joaquin Valley giant flower-loving fly",
+      {
+        "value": "Rhaphiomidas trochilus",
+        "url": "https://ecos.fws.gov/ecp/species/218"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Insects",
+      7845
+    ],
+    [
+      "Indian flap-shelled turtle",
+      {
+        "value": "Lissemys punctata punctata",
+        "url": "https://ecos.fws.gov/ecp/species/3106"
+      },
+      "Original Data in Error - Erroneous Data",
+      "Wherever found",
+      "06-14-1976",
+      "Reptiles",
+      8259
+    ],
+    [
+      "Truk monarch",
+      {
+        "value": "Metabolus rugensis",
+        "url": "https://ecos.fws.gov/ecp/species/3909"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Birds",
+      8337
+    ],
+    [
+      "Tinian Monarch (old world flycatcher)",
+      {
+        "value": "Monarcha takatsukasae",
+        "url": "https://ecos.fws.gov/ecp/species/6613"
+      },
+      "Recovery",
+      "Wherever found",
+      "06-02-1970",
+      "Birds",
+      8387
+    ],
+    [
+      "longnose sucker",
+      {
+        "value": "Catostomus catostomus",
+        "url": "https://ecos.fws.gov/ecp/species/4207"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Fishes",
+      9113
+    ],
+    [
+      "Northern Aplomado Falcon",
+      {
+        "value": "Falco femoralis septentrionalis",
+        "url": "https://ecos.fws.gov/ecp/species/1923"
+      },
+      "Experimental Population, Non-Essential",
+      "U.S.A (AZ, NM)",
+      "07-26-2006",
+      "Birds",
+      9122
+    ],
+    [
+      "Southern cave crayfish",
+      {
+        "value": "orconectes australis ssp. australis",
+        "url": "https://ecos.fws.gov/ecp/species/3226"
+      },
+      "Species of Concern",
+      "Wherever found",
+      null,
+      "Fishes",
+      9313
+    ],
+    [
+      "Greater sage-grouse",
+      {
+        "value": "Centrocercus urophasianus",
+        "url": "https://ecos.fws.gov/ecp/species/8159"
+      },
+      "Proposed Threatened",
+      "Bi-State",
+      null,
+      "Birds",
+      9337
+    ],
+    [
+      "Clear Lake Hitch",
+      {
+        "value": "Lavinia exilicauda chi",
+        "url": "https://ecos.fws.gov/ecp/species/9298"
+      },
+      "Proposed Threatened",
+      "Wherever found",
+      null,
+      "Fishes",
+      10303
+    ],
+    [
+      "Rusty patched bumble bee",
+      {
+        "value": "Bombus affinis",
+        "url": "https://ecos.fws.gov/ecp/species/9383"
+      },
+      "Endangered",
+      "Wherever found",
+      "03-21-2017",
+      "Insects",
+      10383
+    ],
+    [
+      "Monarch butterfly",
+      {
+        "value": "Danaus plexippus",
+        "url": "https://ecos.fws.gov/ecp/species/9743"
+      },
+      "Proposed Threatened",
+      "Wherever found",
+      null,
+      "Insects",
+      10710
+    ],
+    [
+      "Dougherty Plain Cave crayfish",
+      {
+        "value": "Cambarus cryptodytes",
+        "url": "https://ecos.fws.gov/ecp/species/9786"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10751
+    ],
+    [
+      "Alabama Cave crayfish",
+      {
+        "value": "Cambarus jonesi",
+        "url": "https://ecos.fws.gov/ecp/species/9799"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10764
+    ],
+    [
+      "Greenbrier Cave crayfish",
+      {
+        "value": "Cambarus nerterius",
+        "url": "https://ecos.fws.gov/ecp/species/9800"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10765
+    ],
+    [
+      "Tennessee Cave crayfish",
+      {
+        "value": "Orconectes incomptus",
+        "url": "https://ecos.fws.gov/ecp/species/9817"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10781
+    ],
+    [
+      "Appalachian Cave crayfish",
+      {
+        "value": "Orconectes packardi",
+        "url": "https://ecos.fws.gov/ecp/species/9825"
+      },
+      "Status Undefined",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10788
+    ],
+    [
+      "Big Blue Springs Cave crayfish",
+      {
+        "value": "Procambarus horsti",
+        "url": "https://ecos.fws.gov/ecp/species/9827"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10789
+    ],
+    [
+      "Coastal Lowland Cave crayfish",
+      {
+        "value": "Procambarus leitheuseri",
+        "url": "https://ecos.fws.gov/ecp/species/9828"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10790
+    ],
+    [
+      "Florida Cave crayfish",
+      {
+        "value": "Procambarus lucifugus",
+        "url": "https://ecos.fws.gov/ecp/species/9829"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10791
+    ],
+    [
+      "Alachua Light Fleeting Cave crayfish",
+      {
+        "value": "Procambarus lucifugus ssp. alachua",
+        "url": "https://ecos.fws.gov/ecp/species/9830"
+      },
+      "Not Listed",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10792
+    ],
+    [
+      "Florida Cave crayfish",
+      {
+        "value": "Procambarus lucifugus ssp. lucifugus",
+        "url": "https://ecos.fws.gov/ecp/species/9831"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10793
+    ],
+    [
+      "Miami Cave crayfish",
+      {
+        "value": "Procambarus milleri",
+        "url": "https://ecos.fws.gov/ecp/species/9832"
+      },
+      "Proposed Threatened",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10794
+    ],
+    [
+      "Putnam County Cave crayfish",
+      {
+        "value": "Procambarus morrisi",
+        "url": "https://ecos.fws.gov/ecp/species/9833"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10795
+    ],
+    [
+      "Woodville Karst Cave crayfish",
+      {
+        "value": "Procambarus orcinus",
+        "url": "https://ecos.fws.gov/ecp/species/9834"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10796
+    ],
+    [
+      "Pallid Cave crayfish",
+      {
+        "value": "Procambarus pallidus",
+        "url": "https://ecos.fws.gov/ecp/species/9835"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10797
+    ],
+    [
+      "Spider Cave crayfish",
+      {
+        "value": "Troglocambarus maclanei",
+        "url": "https://ecos.fws.gov/ecp/species/9838"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10800
+    ],
+    [
+      "Santa Fe Cave crayfish",
+      {
+        "value": "Procambarus erythrops",
+        "url": "https://ecos.fws.gov/ecp/species/9846"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10807
+    ],
+    [
+      "Orange Lake Cave crayfish",
+      {
+        "value": "Procambarus franzi",
+        "url": "https://ecos.fws.gov/ecp/species/9847"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10808
+    ],
+    [
+      "Bigcheek Cave crayfish",
+      {
+        "value": "Procambarus delicatus",
+        "url": "https://ecos.fws.gov/ecp/species/9859"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      10818
+    ],
+    [
+      "Delaware County Cave Crayfish",
+      {
+        "value": "Cambarus subterraneus",
+        "url": "https://ecos.fws.gov/ecp/species/10190"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Crustaceans",
+      11072
+    ],
+    [
+      "Western Bumble bee",
+      {
+        "value": "Bombus occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/10401"
+      },
+      "Under Review",
+      "Wherever found",
+      null,
+      "Insects",
+      11254
+    ],
+    [
+      "Yellow banded bumble bee",
+      {
+        "value": "Bombus terricola",
+        "url": "https://ecos.fws.gov/ecp/species/10403"
+      },
+      "Resolved Taxon",
+      "Wherever found",
+      null,
+      "Insects",
+      11255
+    ],
+    [
+      "Bethany Beach firefly",
+      {
+        "value": "Photuris bethaniensis",
+        "url": "https://ecos.fws.gov/ecp/species/10773"
+      },
+      "Proposed Threatened",
+      "",
+      null,
+      "Insects",
+      11573
+    ],
+    [
+      "Suckley's cuckoo bumble bee",
+      {
+        "value": "Bombus suckleyi",
+        "url": "https://ecos.fws.gov/ecp/species/10885"
+      },
+      "Proposed Endangered",
+      "",
+      null,
+      "Insects",
+      11651
+    ],
+    [
+      "American bumble bee",
+      {
+        "value": "Bombus pensylvanicus",
+        "url": "https://ecos.fws.gov/ecp/species/10903"
+      },
+      "Under Review",
+      "",
+      null,
+      "Insects",
+      11667
+    ],
+    [
+      "Variable Cuckoo Bumble Bee",
+      {
+        "value": "Bombus variabilis",
+        "url": "https://ecos.fws.gov/ecp/species/10907"
+      },
+      "Under Review",
+      "",
+      null,
+      "Insects",
+      11671
+    ],
+    [
+      "Lesser prairie-chicken",
+      {
+        "value": "Tympanuchus pallidicinctus",
+        "url": "https://ecos.fws.gov/ecp/species/1924"
+      },
+      "Under Review",
+      "Northern DPS: All lesser prairie-chickens north of a line starting at 37.9868 N, 105.0133 W, and ending at 31.7351 N, 98.3773 W, NAD83",
+      "03-27-2023",
+      "Birds",
+      11674
+    ],
+    [
+      "Lesser prairie-chicken",
+      {
+        "value": "Tympanuchus pallidicinctus",
+        "url": "https://ecos.fws.gov/ecp/species/1924"
+      },
+      "Under Review",
+      "Southern DPS: All lesser prairie-chickens south of a line starting at 37.9868 N, 105.0133 W, and ending at 31.7351 N, 98.3773 W, NAD83",
+      "03-27-2023",
+      "Birds",
+      11675
+    ],
+    [
+      "Crotch bumble bee",
+      {
+        "value": "Bombus crotchii",
+        "url": "https://ecos.fws.gov/ecp/species/10933"
+      },
+      "Not Listed",
+      null,
+      null,
+      "Insects",
+      11697
+    ],
+    [
+      "California Spotted Owl",
+      {
+        "value": "Strix occidentalis occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/7266"
+      },
+      "Proposed Endangered",
+      "All California spotted owls in the vicinity of the Coast, Transverse, and Peninsular mountain ranges from Monterey County in the north to San Diego County in the south, and south of the Tehachapi Pass within Kern County.",
+      null,
+      "Birds",
+      11729
+    ],
+    [
+      "California Spotted Owl",
+      {
+        "value": "Strix occidentalis occidentalis",
+        "url": "https://ecos.fws.gov/ecp/species/7266"
+      },
+      "Proposed Threatened",
+      "(All California spotted owls in the vicinity of the Sierra Nevada mountain range and the Sierra Nevada foothills from Shasta and Lassen Counties in the north, but north of the Tehachapi Pass,  Kern County to the south, and east to Carson City, Douglas, and Washoe Counties in Nevada.",
+      null,
+      "Birds",
+      11730
+    ],
+    [
+      "Caney Mountain Cave Crayfish",
+      {
+        "value": "Faxonius stygocaneyi",
+        "url": "https://ecos.fws.gov/ecp/species/11621"
+      },
+      "Not Listed",
+      null,
+      null,
+      "Fishes",
+      12130
+    ],
+    [
+      "White sturgeon",
+      {
+        "value": "Acipenser transmontanus",
+        "url": "https://ecos.fws.gov/ecp/species/8241"
+      },
+      "Candidate",
+      "San Francisco Estuary Distinct Population Segment",
+      null,
+      "Fishes",
+      13267
+    ],
+    [
+      "hellbender",
+      {
+        "value": "Cryptobranchus alleganiensis",
+        "url": "https://ecos.fws.gov/ecp/species/13831"
+      },
+      "Delist, Other",
+      "",
+      null,
+      "Amphibians",
+      14598
+    ]
+  ],
+  "petitions": [
+    {
+      "title": "Petition to Protect Barren Valley Collomia (Collomia renacta) Under the Endangered Species Act and to Concurrently Designate Critical Habitat",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Emergency Petition to Re-List the Louisiana Black Bear (Ursus americanus luteolus) Under the Endangered Species Act as a Threatened or Endangered Species",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": ["90 day petition finding Not Substantial on 07/14/2026"]
+    },
+    {
+      "title": "Petition to Protect the Montane Peaclam (Pisidium ultramontanum) Under the Endangered Species Act",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Substantial on 08/25/2025"]
+    },
+    {
+      "title": "Petition to List the San Francisco Estuary White Sturgeon (Acipenser transmontanus) Population as a Threatened Distinct Population Segment under the Endangered Species Act with Critical Habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 10/08/2024",
+        "12m petition finding Warranted But Precluded on 07/21/2026"
+      ]
+    },
+    {
+      "title": "Petition to Reclassify the Southern Population of the Bog Turtle (Glyptemys muhlenbergii )\nas Endangered or Threatened Under the Endangered Species Act",
+      "asks": [],
+      "findings": []
+    },
+    {
+      "title": "Petition to List the Southern Population of the Bog Turtle (Glyptemys muhlenbergii) Under the ESA as an Endangered or Threatened Species and to Concurrently Designate CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Substantial on 10/19/2022"]
+    },
+    {
+      "title": "A Petition To List The Western North American Population Of Gray Wolves (Canis Lupus) As A Distinct Population Segment",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 09/17/2021",
+        "12m petition finding Not Warranted on 02/07/2024"
+      ]
+    },
+    {
+      "title": "Emergency Petition to Relist Gray Wolves (Canis lupus) in the Northern Rocky Mountains as an Endangered or Threatened “Distinct Population Segment” Under the ESA",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 09/17/2021",
+        "12m petition finding Not Warranted on 02/07/2024"
+      ]
+    },
+    {
+      "title": "Petition to List the Variable Cuckoo Bumble Bee (Bombus variabilis) Under the ESA and Concurrently Designate Critical Habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Substantial on 02/08/2022"]
+    },
+    {
+      "title": "Petition to List the American Bumble Bee (Bombus pensylvanicus) as an Endangered Species under the ESA",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Substantial on 09/29/2021"]
+    },
+    {
+      "title": "Petition to Revise the Critical Habitat for the Jaguar Species (Panthera onca)",
+      "asks": [],
+      "findings": ["90 day petition finding Not Substantial information for revision on 09/07/2021"]
+    },
+    {
+      "title": "PETITION TO LIST SUCKLEY’S CUCKOO BUMBLE BEE (Bombus suckleyi) UNDER THE ENDANGERED SPECIES ACT AND CONCURRENTLY DESIGNATE CRITICAL HABITAT",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 05/11/2021",
+        "12m petition finding Warranted on 12/17/2024"
+      ]
+    },
+    {
+      "title": "Petition for Emergency Listing of the Bethany Beach Firefly (Photuris bethaniensis) Under the Endangered Species Act and to Concurrently Designate Critical Habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 12/19/2019",
+        "12m petition finding Warranted on 10/01/2024"
+      ]
+    },
+    {
+      "title": "Petition to List U.S. Populations of Lake Sturgeon (Acipenser fulvescens) as Endangered or Threatened under the Endangered Species Act",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 08/15/2019",
+        "12m petition finding Not Warranted on 04/23/2024"
+      ]
+    },
+    {
+      "title": "PETITION TO LIST THE REFUGIO MANZANITA (ARCTOSTAPHYLOS REFUGIOENSIS) AS AN ENDANGERED SPECIES AND TO CONCURRENTLY DESIGNATE CRITICAL HABITAT",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Not Substantial on 04/26/2019"]
+    },
+    {
+      "title": "Lesser Prairie Chicken (Tympanuchus pallidicinctus), entire species and 3 DPSs, List as Endangered with CH ",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 07/08/1997",
+        "90 day petition finding Substantial on 11/30/2016",
+        "12m petition finding Warranted on 06/01/2021"
+      ]
+    },
+    {
+      "title": "Bumble bee, Western (Bombus occidentalis); list T/E w/CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Substantial on 03/16/2016"]
+    },
+    {
+      "title": "Bumble bee, Yellow banded (Bombus terricola); list T/E w/ CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 03/16/2016",
+        "12m petition finding Not Warranted on 08/15/2019"
+      ]
+    },
+    {
+      "title": "Wolf, Gray (Canis lupus); Reclassify as Threatened in the Conterminus United States DPS",
+      "asks": ["ESA - Petitioned for Listing: Threatened"],
+      "findings": ["90 day petition finding Not Substantial on 07/01/2015"]
+    },
+    {
+      "title": "California Spotted Owl (Strix occidentalis occidentalis); List T/E",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 10/12/2000",
+        "90 day petition finding Substantial on 09/18/2015",
+        "12m petition finding Not Warranted on 11/08/2019"
+      ]
+    },
+    {
+      "title": "San Joaquin Valley Giant Flower-loving Fly (Rhaphiomidas trochilus); emergency list",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/10/2015",
+        "12m petition finding Not Warranted on 12/19/2018"
+      ]
+    },
+    {
+      "title": "Relict Dace (Relictus solitarius), Big Spring DPS; Emergency List",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/10/2015",
+        "12m petition finding Not Warranted on 12/03/2020"
+      ]
+    },
+    {
+      "title": "Monarch, Tinian (Monarcha takatsukasae)",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 09/18/2015",
+        "12m petition finding Not Warranted on 12/19/2018"
+      ]
+    },
+    {
+      "title": "Bumble bee, rusty patched (Bombus affinis); list E",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 09/18/2015",
+        "Proposed Endangered on 09/22/2016",
+        "12m petition finding Warranted on 09/22/2016"
+      ]
+    },
+    {
+      "title": "Hitch, Clear Lake (Lavinia exilicauda chi); List T/E w/ CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 04/10/2015",
+        "12m petition finding Not Warranted on 12/03/2020"
+      ]
+    },
+    {
+      "title": "Butterfly, Morand's checkerspot ((Euphydryas anicia morandi); List E",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": ["90 day petition finding Not Substantial on 08/07/2012"]
+    },
+    {
+      "title": "Bumble bee, Franklin's (Bombus franklini); List E w/CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 09/13/2011",
+        "12m petition finding Warranted on 08/13/2019"
+      ]
+    },
+    {
+      "title": "Kangaroo rat, Texas (Dipodomys elator); list w/CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 03/08/2011",
+        "12m petition finding Warranted on 08/17/2023"
+      ]
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Northeast DPS (NY, VT, NH, ME, MA); List as E and develop/implement a recovery plan; coyote/5 sp of wolf-coyote hybrids in the northeast; List as E due to similarity of appearance",
+      "asks": [
+        "ESA - Petitioned for Listing: Similarity of Appearance",
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to Produce a New Recovery Plan"
+      ],
+      "findings": []
+    },
+    {
+      "title": "Tortoise, Desert (Gopherus agassizii) - Sonoran DPS; List T/E w/CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened or Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "12m petition finding Warranted But Precluded on 12/05/1985",
+        "12m petition finding Not Warranted on 06/27/1991",
+        "90 day petition finding Substantial on 08/28/2009",
+        "12m petition finding Warranted But Precluded on 12/14/2010",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Warranted But Precluded: Resubmitted on 11/21/2012",
+        "12m petition finding Not Warranted on 10/06/2015"
+      ]
+    },
+    {
+      "title": "Toad, Amargosa (Bufo nelsoni); List T/E w/ CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 03/23/1995",
+        "12m petition finding Not Warranted on 03/01/1996",
+        "90 day petition finding Substantial on 09/10/2009",
+        "12m petition finding Not Warranted on 07/20/2010"
+      ]
+    },
+    {
+      "title": "Lynx, Canada (Lynx canadensis); List as T in New Mexico",
+      "asks": ["ESA - Petitioned for Listing: Threatened or Endangered"],
+      "findings": [
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Warranted But Precluded: Resubmitted on 11/21/2012"
+      ]
+    },
+    {
+      "title": "pocket mouse, Palm Springs (Perognathus longimembris bangsi); emergency list w/ CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": []
+    },
+    {
+      "title": "Bear, grizzly (Ursus arctos horribilis); uplist Yellowstone population to endangered; with CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["90 day petition finding Not Substantial on 03/29/2007"]
+    },
+    {
+      "title": "Sage-grouse (Centrocercus urophasianus) - Mono Basin Area DPS - list",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 04/29/2008",
+        "12m petition finding Warranted But Precluded on 03/23/2010",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Warranted But Precluded: Resubmitted on 11/21/2012"
+      ]
+    },
+    {
+      "title": "California spotted owl (Strix occidentalis occidentalis); list T/E; with CH",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 10/12/2000",
+        "12m petition finding Not Warranted on 02/14/2003",
+        "12m petition finding Not Warranted on 05/24/2006",
+        "90 day petition finding Substantial on 09/18/2015"
+      ]
+    },
+    {
+      "title": "Longnose Sucker (Catostomus catostomus); List DPS as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": ["90 day petition finding Not Substantial on 03/08/2007"]
+    },
+    {
+      "title": "Greater sage-grouse (Centrocercus urophasianus); list as endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/29/2008",
+        "12m petition finding Warranted But Precluded on 03/23/2010",
+        "12m petition finding Not Warranted on 10/02/2015"
+      ]
+    },
+    {
+      "title": "Greater Sage Grouse (Centrocercus urophasianus)Mono Basin DPS, Emergency List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/29/2008",
+        "12m petition finding Warranted But Precluded on 03/23/2010",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Warranted But Precluded: Resubmitted on 11/21/2012"
+      ]
+    },
+    {
+      "title": "San Miguel, Santa Rosa, Santa Cruz, and Santa Catalina island foxes (Urocyon littoralis); List as Endangered with critical habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": []
+    },
+    {
+      "title": "California spotted owl (Strix occidentalis occidentalis); Emergency listing as Threatened or Endangered with critical habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 10/12/2000",
+        "12m petition finding Not Warranted on 02/14/2003",
+        "12m petition finding Not Warranted on 05/24/2006",
+        "90 day petition finding Substantial on 09/18/2015"
+      ]
+    },
+    {
+      "title": "Mountain plover (U.S. population) (Charadrius montanus); List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": []
+    },
+    {
+      "title": "Lesser prairie chicken (Tympanuchus pallidicinctus); List as Threatened",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 07/08/1997",
+        "12m petition finding Warranted But Precluded on 06/09/1998",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Warranted But Precluded: Resubmitted on 11/21/2012",
+        "90 day petition finding Substantial on 11/30/2016"
+      ]
+    },
+    {
+      "title": "Widemouth blindcat (Satan eurystomus); List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Threatened"],
+      "findings": ["90 day petition finding Not Substantial on 09/09/1998"]
+    },
+    {
+      "title": "Amargosa toad (Bufo nelsoni);List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": []
+    },
+    {
+      "title": "Comal Springs salamander (Eurycea neotenes)DPS; List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": []
+    },
+    {
+      "title": "Say's spiketail (dragonfly) (Cordulegaster sayi); List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Threatened"],
+      "findings": [
+        "90 day petition finding Substantial on 10/26/1994",
+        "12m petition finding Not Warranted on 07/17/1995",
+        "90 day petition finding Substantial on 09/27/2011"
+      ]
+    },
+    {
+      "title": "Kaiser-I-Hind swallowtail (Teinopalpus imperialis); List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": ["90 day petition finding Substantial on 05/10/1994"]
+    },
+    {
+      "title": "Jamaican kite swallowtail (Eurytides marcellinus); List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": ["90 day petition finding Substantial on 05/10/1994"]
+    },
+    {
+      "title": "Atlantic salmon (Salmo salar) U.S. population; List as Endangered with critical habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["12m petition finding Not Warranted on 03/17/1995"]
+    },
+    {
+      "title": "Atlantic salmon (Salmo salar) U.S. population (DPS=8 rivers); List as Endangered with critical habitat",
+      "asks": [
+        "ESA - Petitioned for Listing: Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["12m petition finding Not Warranted on 03/17/1995"]
+    },
+    {
+      "title": "White Sturgeon (Acipenser transmontanus) Kootenai River DPS; Emergency list as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": []
+    },
+    {
+      "title": "Sacramento splittail (Pogonichthys macrolepidotus); List as Endangered",
+      "asks": [
+        "ESA - Petitioned for Listing: Threatened",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 07/06/1993",
+        "12m petition finding Warranted on 01/06/1994",
+        "12m petition finding Not Warranted on 10/07/2010"
+      ]
+    },
+    {
+      "title": "Jaguar (Panthera onca) in U.S.; List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/13/1993",
+        "12m petition finding Warranted on 07/13/1994"
+      ]
+    },
+    {
+      "title": "White sturgeon (Acipenser transmontanus) - Kootenai River population; List as Endangered",
+      "asks": ["ESA - Petitioned for Listing: Threatened"],
+      "findings": ["90 day petition finding Substantial on 04/14/1993"]
+    },
+    {
+      "title": "Desert tortoise (Gopherus agassizii) in remainder of range",
+      "asks": ["ESA - Petitioned for Listing: Threatened"],
+      "findings": [
+        "90 day petition finding Substantial on 04/02/1985",
+        "12m petition finding Warranted But Precluded on 12/05/1985"
+      ]
+    },
+    {
+      "title": "PETITION REGARDING THE STATUS OF REMNANT GRAY WOLVES AND REQUESTING THE SERVICE TO RECOGNIZE A WEST COAST WOLF DISTINCT POPULATION SEGMENT (“DPS”) OF THE GRAY WOLF (CANIS LUPUS) AND DOWN-LIST THAT DPS FROM ENDANGERED TO THREATENED",
+      "asks": ["ESA - Reclassify: Petitioned for Downlisting to Threatened"],
+      "findings": ["90 day petition finding Not Substantial on 01/08/2025"]
+    },
+    {
+      "title": "PETITION TO RECLASSIFY THE WEST INDIAN MANATEE (TRICHECHUS MANATUS) AND SUBSPECIES THEREOF, INCLUDING THE FLORIDA MANATEE (TRICHECHUS MANATUS LATIROSTRIS) AND ANTILLEAN MANATEE (TRICHECHUS MANATUS MANATUS), AS ENDANGERED SPECIES UNDER THE ENDANGERED SPECIES ACT",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": ["90 day petition finding Substantial on 10/12/2023"]
+    },
+    {
+      "title": "Cabinet-Yaak DPS Grizzly Bear (Ursus arctos horribilis)",
+      "asks": [
+        "ESA - Reclassify: Petitioned for Uplisting to Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Owl, Northern spotted (Strix occidentalis caurina); uplist to E",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": [
+        "90 day petition finding Substantial on 04/10/2015",
+        "12m petition finding Warranted But Precluded on 12/15/2020"
+      ]
+    },
+    {
+      "title": "Tortoise, desert (Gopherus agassizii)- emergency uplist Mojave population to Endangered",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Cabinet-Yaak Distinct Population Segment of grizzly bears (Ursus arctos horribilis); Petition to reclassify as endangered and designate critical habitat",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": [
+        "12m petition finding Warranted But Precluded on 02/12/1993",
+        "12m petition finding Warranted But Precluded on 06/04/1998",
+        "12m petition finding Warranted But Precluded on 05/17/1999",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Not Warranted on 12/05/2014",
+        "90 day petition finding Not Substantial on 01/12/2016"
+      ]
+    },
+    {
+      "title": "Grizzly bear, Cabinet-Yaak dps (Ursus arctos horribilis);reclassify as Endangered with critical habitat",
+      "asks": [
+        "ESA - Reclassify: Petitioned for Uplisting to Endangered",
+        "APA: Petitioned to designate Critical Habitat"
+      ],
+      "findings": [
+        "12m petition finding Not Warranted on 02/12/1993",
+        "12m petition finding Warranted But Precluded on 02/12/1993",
+        "12m petition finding Warranted But Precluded on 06/04/1998",
+        "12m petition finding Warranted But Precluded on 05/17/1999",
+        "12m petition finding Warranted But Precluded: Resubmitted on 10/26/2011",
+        "12m petition finding Not Warranted on 12/05/2014",
+        "90 day petition finding Not Substantial on 01/12/2016"
+      ]
+    },
+    {
+      "title": "Grizzly bear (Ursus arctos horribilis) Yellowstone  and  Northern Continental Divide pops.; Downlist to Threatened",
+      "asks": ["ESA - Reclassify: Petitioned for Downlisting to Threatened"],
+      "findings": [
+        "90 day petition finding Not Substantial on 07/19/1993",
+        "90 day petition finding Not Substantial on 09/09/1994"
+      ]
+    },
+    {
+      "title": "Grizzly bear (Ursus arctos horribilis) Selkirk Ecosystem; Reclassify from Threatened to Endangered",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": []
+    },
+    {
+      "title": "Grizzly bear (Ursus arctos horribilis) of the Yellowstone",
+      "asks": ["ESA - Reclassify: Petitioned for Uplisting to Endangered"],
+      "findings": [
+        "90 day petition finding Not Substantial on 05/02/1986",
+        "90 day petition finding Not Substantial on 04/20/1992"
+      ]
+    },
+    {
+      "title": "Petition to Delist the Gray Wolf (Canis Lupus) Under Section 4(d) of the Endangered Species Act",
+      "asks": [
+        "ESA - Petitioned for Delisting: New information that has become available since the original listing decision shows the listed entity does not meet the definition of a species"
+      ],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "PETITION TO DESIGNATE A WESTERN GREAT LAKES DISTINCT POPULATION SEGMENT (“DPS”) OF THE GRAY WOLF (CANIS LUPUS) AND REMOVE THAT DPS FROM THE LISTS OF THREATENED AND ENDANGERED SPECIES",
+      "asks": [
+        "ESA - Petitioned for Delisting: The species has recovered to the point at which it no longer meets the definition of an endangered species or a threatened species"
+      ],
+      "findings": ["90 day petition finding Not Substantial on 01/08/2025"]
+    },
+    {
+      "title": "Petition to Delist Grizzly Bear (Ursus arctos horribilis) in the Conterminous \"Lower 48\" US",
+      "asks": [
+        "ESA - Petitioned for Delisting: New information that has become available since the original listing decision shows the listed entity does not meet the definition of a species"
+      ],
+      "findings": ["90 day petition finding Not Substantial on 02/06/2023"]
+    },
+    {
+      "title": "A Petition to Identify and Delist the Northern Continental Divide Distinct Population Segment of the Grizzly Bear (Ursus arctos horribilis) Under the ESA",
+      "asks": [
+        "ESA - Petitioned for Delisting: The species has recovered to the point at which it no longer meets the definition of an endangered species or a threatened species"
+      ],
+      "findings": [
+        "90 day petition finding Substantial on 02/06/2023",
+        "12m petition finding Not Warranted on 01/15/2025"
+      ]
+    },
+    {
+      "title": "Bear, Grizzly (Ursus Arctos Horribilis) Delist in the Cabinet-Yaak DPS",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": ["12m petition finding Warranted But Precluded on 07/24/1991"]
+    },
+    {
+      "title": "Wolf, Gray (Canis lupus); Delist Western Great Lakes wolves",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": [
+        "90 day petition finding Substantial on 08/04/2010",
+        "90 day petition finding Substantial on 09/14/2010",
+        "12m petition finding Not Warranted on 10/09/2012",
+        "90 day petition finding Not Substantial on 07/01/2015"
+      ]
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Delist Great Lakes Area Gray Wolves (MN, WI, MI)",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": [
+        "90 day petition finding Substantial on 08/04/2010",
+        "90 day petition finding Substantial on 09/14/2010",
+        "12m petition finding Not Warranted on 10/09/2012",
+        "90 day petition finding Not Substantial on 07/01/2015"
+      ]
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Delist in MN and WI",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": [
+        "90 day petition finding Substantial on 08/04/2010",
+        "90 day petition finding Substantial on 09/14/2010",
+        "12m petition finding Not Warranted on 10/09/2012",
+        "90 day petition finding Not Substantial on 07/01/2015"
+      ]
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Delist in MN",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": [
+        "90 day petition finding Substantial on 09/14/2010",
+        "90 day petition finding Not Substantial on 07/01/2015"
+      ]
+    },
+    {
+      "title": "Snail, Utah valvata (Valvata utahensis); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": [
+        "90 day petition finding Substantial on 06/06/2007",
+        "12m petition finding Warranted on 07/16/2009"
+      ]
+    },
+    {
+      "title": "Brown pelican (Pelecanus occidentalis); California population; delist",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": []
+    },
+    {
+      "title": "Wolf, Gray (Canis lupus); Delist the Northern Rocky Mountain DPS",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Rocky Mountain DPS; designate and delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Vole, Haulapai Mexican (Microtus mexicanus hualpaiensis); delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": ["12m petition finding Warranted on 06/04/2015"]
+    },
+    {
+      "title": "Monarch, Tinian (Monarcha takatsukasae)by Juan Tenorio  and  Associates, Inc; Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Gray Wolf (Canis lupus); Delist in Nevada",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Gray Wolf (Canis lupus) Rocky Mnt; Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Gray wolf (Canis lupus) in MN, MI, WI; Delist",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": []
+    },
+    {
+      "title": "Gray Wolf (Canis lupus); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Taxonomic revision"],
+      "findings": []
+    },
+    {
+      "title": "Tinian monarch (Monarcha takatsukasae); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Red wolf (Canis rufus); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Taxonomic revision"],
+      "findings": []
+    },
+    {
+      "title": "Grizzly bear (Ursus arctos horribilis) North Continental Divide;Delist",
+      "asks": ["ESA - Petitioned for Delisting: Recovery"],
+      "findings": []
+    },
+    {
+      "title": "Northern spotted owl (Strix occidentalis caurina)CA DPS; Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Not a listable entity"],
+      "findings": ["90 day petition finding Not Substantial on 08/31/1994"]
+    },
+    {
+      "title": "Mexican spotted owl (Strix occidentalis lucida); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Mexican spotted owl (Strix occidentalis lucida); Delisting",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Red wolf (Canis rufus); Delisting",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Taxonomic revision"],
+      "findings": []
+    },
+    {
+      "title": "San Joaquin kit fox (Vulpes macrotis mutica); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Taxonomic revision"],
+      "findings": []
+    },
+    {
+      "title": "Gray wolf (Canis lupus); Delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Gray (timber) wolf (Canis lupus) delist in all States",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - New information"],
+      "findings": []
+    },
+    {
+      "title": "Agave, Arizona (Agave arizonica); delist",
+      "asks": ["ESA - Petitioned for Delisting: Due to error - Taxonomic revision"],
+      "findings": []
+    },
+    {
+      "title": "Petition to Reintroduce Jaguar (Panthera onca) to New Mexico and Designate Additional Critical Habitat in Arizona and New Mexico",
+      "asks": ["APA: Petitioned to Designate an Experimental Population"],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Red Wolf (Canis rufus) Emergency petition to Revise 10(j) rule ",
+      "asks": ["APA: Other"],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Manatee (Trichechus manatus); APA petition to increase sanctuary protections for manatees in and around Kings Bay, Crystal River, Florida.",
+      "asks": ["APA: Other"],
+      "findings": [
+        "Proposed Downlist Threatened on 01/08/2016",
+        "12m petition finding Warranted on 01/08/2016"
+      ]
+    },
+    {
+      "title": "Manatee (Trichechus manatus); APA petition to Increase Manatee Sanctuary Protections in Kings Bay, Crystal\r\nRiver, Fl",
+      "asks": ["APA: Other"],
+      "findings": [
+        "Proposed Downlist Threatened on 01/08/2016",
+        "12m petition finding Warranted on 01/08/2016"
+      ]
+    },
+    {
+      "title": "Petition for a Recovery Plan for the Grizzly Bear (Ursus arctos horribilis) Across Its Native Range in the Conterminous United States",
+      "asks": ["APA: Petitioned to Produce a New Recovery Plan"],
+      "findings": []
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Retain ESA Listing for Northeast Wolves & Write a Recovery Plan",
+      "asks": ["APA: Other"],
+      "findings": ["12m petition finding Not Warranted on 10/09/2012"]
+    },
+    {
+      "title": "Squirrel, Delmarva Peninsula fox (Sciurus niger cinereus); Designate CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Fox, San Joaquin kit (Vulpes macrotis mutica); designate CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Panther, Florida (Puma concolor coryi); revise/designate CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Panther, Florida (Puma concolor coryi); designate/revise CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Manatee, West Indian (Trichechus manatus); Promulgate 4(d) rule (under APA) and revise CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": [
+        "90 day petition finding Substantial on 07/02/2014",
+        "Proposed Downlist Threatened on 01/08/2016",
+        "12m petition finding Warranted on 01/08/2016"
+      ]
+    },
+    {
+      "title": "Panther, Florida (Puma concolor coryi); designate CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Wolf, gray (Canis lupus)- Mexican gray wolf; Revise the 1982 Mexican Wolf Recovery Plan.",
+      "asks": ["APA: Petitioned to Revise a Recovery Plan"],
+      "findings": [
+        "90 day petition finding Substantial on 08/04/2010",
+        "12m petition finding Not Warranted on 10/09/2012",
+        "90 day petition finding Not Substantial on 07/01/2015"
+      ]
+    },
+    {
+      "title": "Wolf, gray (Canis lupus) - Southern Rocky Mtn population- Develop and implement recovery plan; designate CH",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Wolf, gray (Canis lupus); Prepare a recovery plan for the the conterminous United States, or, in the alternative, to revise the recovery plans for the eastern timber wolf, the Mexican gray wolf, and the Northern Rocky Mountain gray wolf.",
+      "asks": ["APA: Petitioned to Revise a Recovery Plan"],
+      "findings": []
+    },
+    {
+      "title": "Indiana Bat (Myotis sodalis); Critical Habitat revision for summer habitat",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    },
+    {
+      "title": "Northern Aplomado Falcon (Falco femoralis septentrionalis); Revise Critical Habitat",
+      "asks": [
+        "APA: Petitioned to designate Critical Habitat",
+        "APA: Petitioned to Revise a Recovery Plan"
+      ],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "Northern Aplomado falcon (Falco femoralis septentrionalis), revise critical habitat; revise recovery plan",
+      "asks": [
+        "APA: Petitioned to designate Critical Habitat",
+        "APA: Petitioned to Revise a Recovery Plan"
+      ],
+      "findings": ["Petition findings not yet made"]
+    },
+    {
+      "title": "CH for Grizzly bear (Ursus arctos horribilis) of theYellowstone",
+      "asks": ["APA: Petitioned to designate Critical Habitat"],
+      "findings": []
+    }
+  ]
+}

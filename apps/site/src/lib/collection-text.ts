@@ -315,6 +315,18 @@ const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> =
   'test-scores': () =>
     'Does somebody else who runs this test get the score that the maker reported?',
   reruns: () => 'When others run the program of this paper again, do they get the same results?',
+  'gene-drugs': {
+    how: 'People carry different versions of the same gene. Researchers compare how much of a drug stays in the blood, how well it works and how often it harms, between people with one version and people with another. Rare versions need very large studies, so many pairs rest on a few small ones.',
+    why: 'The same drug can help one person and harm the next. Where a gene explains that, a test can warn in advance. Where it does not, a test only costs time and money.',
+  },
+  protections: {
+    how: 'Anyone can ask the US Fish and Wildlife Service to protect a species. The service first looks at whether the request holds enough facts. Then biologists gather what is known about its numbers, its home and what threatens it. For many small animals and plants, nobody has counted them for years.',
+    why: 'Protection limits building, logging and hunting where the species lives, and brings money for its recovery. It often comes late. A species that waits for an answer can lose the places it needs in the meantime.',
+  },
+  'polluted-waters': {
+    how: 'Each state measures chemicals, bacteria and life in its waters and compares them with its own standards. A water that fails goes on a list. It leaves the list when new measurements meet the standard. Many stretches are tested only every few years.',
+    why: 'People drink from these waters, swim and fish in them. The list decides where a plan to cut pollution must be made. A water that meets the standards again shows that damage can be undone.',
+  },
 };
 
 export function collectionQuestion(kind: SeriesSlug | null, title: string): string | null {

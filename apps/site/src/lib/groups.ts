@@ -151,8 +151,11 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   'family-programs': ({ text }) => [text('subject')],
   // By the year of the accident, which ends its ID, and then by the decade.
   accidents: ({ id }) => [firstMatch(id, /(\d{4})$/), firstMatch(id, /(\d{3})\d$/)],
-  // What failed, such as "Railroads", by the decade of the report.
-  investigations: ({ text }) => [`${text('topic')}, ${text('decided').slice(0, 3)}`, text('topic')],
+  // What failed, such as "Railroads", by the decade of the report, or of the accident.
+  investigations: ({ text }) => [
+    `${text('topic')}, ${(text('happened') || text('decided')).slice(0, 3)}`,
+    text('topic'),
+  ],
   paintings: ({ text }) => [`${text('museum')}, ${text('culture')}`, text('museum')],
   // The two libraries name the family, or else who sent it in and the kind of mathematics.
   plans({ text }) {
@@ -211,6 +214,12 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   // What the drug is for, then its part of medicine.
   'liver-harm': ({ text }) => [`${text('group')}, ${text('use')}`, text('group')],
   recoveries: ({ text }) => [text('group')],
+  // The kind of animal or plant, by the family of names it belongs to.
+  protections: ({ text }) => [`${text('group')}, ${before(text('species'), ' ')}`, text('group')],
+  // The gene, and then its family: "CYP2D6" and "CYP".
+  'gene-drugs': ({ text }) => [text('gene'), firstMatch(text('gene'), /^([A-Z]+)/)],
+  // By part of the country.
+  'polluted-waters': ({ text }) => [text('group')],
   // The part of the world, and the decade in which it began, from an ID such as "218-1-1948".
   wars: ({ id, text }) => [`${text('topic')}, ${firstMatch(id, /-(\d{3})\d$/)}`, text('topic')],
   // What it is about, by the decade of the rating.
