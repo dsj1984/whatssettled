@@ -1,3 +1,4 @@
+import { SITE_ORIGIN } from '@whatssettled/core/text';
 import type { AnswerKind } from './desk/answers.ts';
 import type { Task } from './desk/desk.ts';
 import { withLine } from './drafts.ts';
@@ -256,6 +257,12 @@ function describeSource(
   if (known.length > 0) {
     lines.push(
       `Sources on this that we know:\n${known.map(({ name, url }) => `- ${name}, ${url}`).join('\n')}`,
+    );
+  }
+  // A job to judge one paper needs no more than that paper.
+  if (job.way !== 'judge') {
+    lines.push(
+      `All sources that we read: ${SITE_ORIGIN}/api/v1/sources. What we hold on each field and subject: ${SITE_ORIGIN}/api/v1/fields`,
     );
   }
   if (refused_lists.length > 0) {
