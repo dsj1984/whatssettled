@@ -12,7 +12,6 @@ import { formatDate, formatDateTime, inlineToText, statementToHtml } from '../li
 import type { ProblemView } from '../problem-pages/stored.ts';
 import Answer from './Answer.astro';
 import Collection from './Collection.astro';
-import ContactEmail from './ContactEmail.astro';
 import DateLine from './DateLine.astro';
 import DifferNotes from './DifferNotes.astro';
 import ExactStatement from './ExactStatement.astro';
@@ -331,10 +330,7 @@ const ENOUGH_TO_JUMP = 4;
           )
         }
       </dl>
-      <p class="report">
-        <a class="btn" href={reportUrl(page.path)}>Report an error</a>
-        <span>or write to <ContactEmail page={page.path} />.</span>
-      </p>
+      <p><a class="btn" href={reportUrl(page.path)}>Report an error</a></p>
     </Section>
   </article>
   <script src="../scripts/details.ts"></script>

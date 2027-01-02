@@ -2,18 +2,13 @@
 // my.whatssettled.com share. `apps/my/public/frame.css` has the look of both frames.
 export const REPOSITORY = 'https://github.com/dsj1984/whatssettled';
 
-/** For readers without a GitHub account. */
+/** On Privacy and Terms only, which say who runs the site (the owner's choice, 2027-01-02). */
 export const CONTACT_EMAIL = 'dan@whatssettled.com';
 
 /** Where volunteers sign in, `apps/my`. */
 export const PORTAL_URL = 'https://my.whatssettled.com';
 
 export const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
-
-/** Opens an email that names the page, for the same thing without an account. */
-export function emailAbout(page: string): string {
-  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Error on ${page}`)}`;
-}
 
 /** Opens the error form with the page filled in. */
 export function reportAbout(page: string): string {
