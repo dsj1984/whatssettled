@@ -1,8 +1,10 @@
 import type { Job, JobKind } from '@whatssettled/core/jobs';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { EXPLAIN_JOB, SAMPLE_DRAFT } from '../testing.ts';
 import { type Answer, type Company, readAnswer } from './answers.ts';
 import { Desk, PACE, REVIEWER } from './desk.ts';
 import { grade, type Known, type Sample } from './samples.ts';
+import { DEFAULTS } from './settings.ts';
 import { migrate } from './store.ts';
 import { memoryDesk, memoryStore } from './testing.ts';
 
@@ -565,18 +567,23 @@ describe('the overview of jobs', () => {
     take(second, 'google', { kinds: ['claim'], count: 2, ...later });
 
     const during = desk.jobsOverview(later.now);
-    const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+    const waits = { first: 0, ai: 0, person: 0 };
+    const none = { left: 0, waits, out: 0, done: 0, disputed: 0 };
     expect(during.kinds).toEqual([
-      { ...none, kind: 'claim', left: 2, out: 2 },
+      { ...none, kind: 'claim', left: 2, waits: { ...waits, first: 2 }, out: 2 },
       { ...none, kind: 'year', done: 1 },
       { ...none, kind: 'news' },
       { ...none, kind: 'explain' },
       { ...none, kind: 'source' },
       { ...none, kind: 'passage' },
     ]);
-    expect(during.out).toEqual([
-      { user: second, app: null, company: 'google', kind: 'claim', n: 2, until: NOW + 2 * DAY },
-    ]);
+    expect(during.ais.find(({ company }) => company === 'google')).toEqual({
+      company: 'google',
+      now: [{ kind: 'claim', is_check: false, n: 2 }],
+      answers: 1,
+      last_at: later.now,
+      ready: { first: 0, checks: 0 },
+    });
     expect(during.days).toEqual([
       { date: '2026-12-29', kind: 'year', answers: 1, done: 0 },
       { date: '2026-12-30', kind: 'year', answers: 1, done: 1 },
@@ -594,19 +601,96 @@ describe('the overview of jobs', () => {
     const user = person();
     const agent = desk.addAgent(user, 'Codex', 'openai', NOW);
     take(user, 'openai', { agent });
-    expect(desk.jobsOverview(NOW).out).toEqual([
-      { user, app: 'Codex', company: 'openai', kind: 'claim', n: 1, until: NOW + 2 * HOUR },
-    ]);
-    expect(desk.jobsOverview(NOW + 2 * HOUR).out).toEqual([]);
+    const nowAt = (at: number) => desk.jobsOverview(at).ais.flatMap(({ now }) => now);
+    expect(nowAt(NOW)).toEqual([{ kind: 'claim', is_check: false, n: 1 }]);
+    expect(nowAt(NOW + 2 * HOUR)).toEqual([]);
     desk = memoryDesk({ random: () => 0 });
     desk.sync([claimJob(1)], NOW);
     desk.setSamples([{ job: claimJob(2), known: { verdict: 'full' } }], NOW);
     const tested = person();
     expect(ids(take(tested))).toEqual(['claim-P2']);
     send(tested, 'claim-P2', verdict('full'));
-    const { kinds, out, days } = desk.jobsOverview(NOW);
-    expect(kinds[0]).toMatchObject({ left: 1, begun: 0, out: 0 });
-    expect([out, days]).toEqual([[], []]);
+    const { kinds, days } = desk.jobsOverview(NOW);
+    expect(kinds[0]).toMatchObject({ left: 1, waits: { first: 1 }, out: 0 });
+    expect([nowAt(NOW), days]).toEqual([[], []]);
+  });
+
+  it('tells what each job waits for, and what the owner’s AIs could do', () => {
+    accounts = 100;
+    desk = memoryDesk({ checksOwn: ['github:101'] });
+    desk.sync([claimJob(1), yearJob(1), newsJob, EXPLAIN_JOB], NOW);
+    const owner = person();
+    const waits = () =>
+      Object.fromEntries(desk.jobsOverview(NOW).kinds.map((each) => [each.kind, each.waits]));
+    const ready = (company: Company) =>
+      desk.jobsOverview(NOW).ais.find((each) => each.company === company)?.ready;
+    expect(ready('anthropic')).toEqual({ first: 4, checks: 0 });
+    expect(ready('google')).toEqual({ first: 3, checks: 0 });
+
+    take(owner, 'openai', { kinds: ['claim'] });
+    send(owner, 'claim-P1', verdict('full'));
+    take(owner, 'openai', { kinds: ['year'] });
+    send(owner, 'year-P1', year(1999));
+    take(owner, 'openai', { kinds: ['explain'] });
+    send(owner, EXPLAIN_JOB.id, SAMPLE_DRAFT);
+    expect(waits()).toMatchObject({
+      claim: { first: 0, ai: 1, person: 0 },
+      year: { first: 0, ai: 1, person: 0 },
+      news: { first: 1, ai: 0, person: 0 },
+      explain: { first: 0, ai: 1, person: 0 },
+    });
+    expect(ready('openai')).toEqual({ first: 1, checks: 0 });
+    expect(ready('anthropic')).toEqual({ first: 1, checks: 3 });
+    expect(ready('meta')).toEqual({ first: 1, checks: 0 });
+
+    // When the two do not agree, only somebody else can help.
+    take(owner, 'anthropic', { kinds: ['year'] });
+    send(owner, 'year-P1', year(2001));
+    expect(waits()).toMatchObject({ year: { first: 0, ai: 0, person: 1 } });
+  });
+});
+
+describe('the settings of the owner', () => {
+  const ready = () => desk.jobsOverview(NOW).settings;
+
+  it('hold a kind back from everybody, and still take the answers that are out', () => {
+    desk.sync([claimJob(1), yearJob(1)], NOW);
+    const user = person();
+    expect(ids(take(user, 'openai', { kinds: ['claim'] }))).toEqual(['claim-P1']);
+    desk.setSettings({ ...DEFAULTS, off: ['claim'] });
+    expect(ready().off).toEqual(['claim']);
+    expect(send(user, 'claim-P1', verdict('full'))).toBe('waiting');
+    expect(ids(take(person(), 'google', { count: 5 }))).toEqual(['year-P1']);
+  });
+
+  it('put a kind before all others, also before work that somebody began, or after them', () => {
+    desk.sync([claimJob(1), yearJob(1), newsJob], NOW);
+    const user = person();
+    take(user, 'openai', { kinds: ['claim'] });
+    send(user, 'claim-P1', verdict('full'));
+    const first = () => {
+      const taken = ids(take(person(), 'google'));
+      desk.sync([claimJob(1), yearJob(1), newsJob], NOW + 2 * DAY);
+      return taken;
+    };
+    expect(first()).toEqual(['claim-P1']);
+    desk.setSettings({ ...DEFAULTS, order: { year: 'first' } });
+    expect(first()).toEqual(['year-P1']);
+    desk.setSettings({ ...DEFAULTS, order: { claim: 'last', year: 'last' } });
+    expect(first()).toEqual(['news-P9-2026-12']);
+  });
+
+  it('decide what the AIs of one company get', () => {
+    desk.sync([claimJob(1), EXPLAIN_JOB], NOW);
+    const all = { kinds: ['claim', 'explain'] as JobKind[], count: 5 };
+    desk.setSettings({ ...DEFAULTS, withheld: { openai: { answers: ['claim'], checks: [] } } });
+    const writer = person();
+    expect(ids(take(writer, 'openai', all))).toEqual([EXPLAIN_JOB.id]);
+    send(writer, EXPLAIN_JOB.id, SAMPLE_DRAFT);
+    expect(ids(take(person(), 'meta', all))).toEqual(['claim-P1', EXPLAIN_JOB.id]);
+    desk.sync([claimJob(1), EXPLAIN_JOB], NOW + 2 * DAY);
+    desk.setSettings({ ...DEFAULTS, withheld: { meta: { answers: [], checks: ['explain'] } } });
+    expect(ids(take(person(), 'meta', all))).toEqual(['claim-P1']);
   });
 });
 

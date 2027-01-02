@@ -10,9 +10,9 @@ export const day = (n: number) =>
     ? '–'
     : new Date(fromDay(n)).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
 
-/** `cells` are HTML already. `label` names a cell on a phone, where the head is hidden. */
+/** `html` is HTML already. `label` names a cell on a phone, where the head is hidden. Empty for none. */
 export const cell = (html: string, label: string, dim = false) =>
-  `<td role="cell" data-l="${escapeHtml(label)}"${dim ? ' class="dim"' : ''}>${html}</td>`;
+  `<td role="cell"${label ? ` data-l="${escapeHtml(label)}"` : ''}${dim ? ' class="dim"' : ''}>${html}</td>`;
 export const line = (head: string, cells: readonly string[]) =>
   `<tr role="row"><th role="rowheader" scope="row">${head}</th>${cells.join('')}</tr>`;
 

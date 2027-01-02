@@ -6,7 +6,7 @@ report a vulnerability, see [`SECURITY.md`](../SECURITY.md).
 
 The site has no accounts for readers, takes no input that it stores, and has no database
 server. Volunteers have accounts in a Worker of their own, `apps/my`, so a flaw there cannot reach
-the site or its record. One page, `/admin`, is for the people who run it. It only shows, and changes nothing. What is left to protect is the accuracy of the record, the publishing
+the site or its record. One page, `/admin`, is for the people who run it. It shows, and changes only which jobs volunteers' agents get. What is left to protect is the accuracy of the record, the publishing
 credentials, and the running cost.
 
 ## Threats and controls
@@ -17,6 +17,7 @@ credentials, and the running cost.
 | A source sends wrong or broken data | Every row is checked against its schema. A run that changes too much, or uses an unknown status word, is held | [A source needs attention](runbooks/source-needs-attention.md) |
 | A source's text tries to instruct the model that writes explanations | The model that writes has no tools and no secrets. The one that looks for news can search and read the web, and has nothing else. Texts are checked by rules and a second pass, and About says that a model writes them | [SPEC 4.6](design/SPEC.md#46-plain-language-pipeline) |
 | Someone opens `/admin` | Cloudflare Access asks for a sign-in on `whatssettled.com`. The Worker checks the signature of Access itself, so the `workers.dev` address and previews, which Access does not guard, answer 404 | `packages/access`, `apps/site/src/admin/serve.ts` |
+| Another site makes the owner's browser change the job settings | The one address that changes something, `/admin/job-settings.json`, takes only a `PUT` whose `Origin` is the site itself, and checks the signature of Access like the rest | `apps/my/src/admin.ts` |
 | The list of volunteers leaks through the site | It is never in a file. The site's Worker asks `apps/my` for it through a binding, and `apps/my` checks the signature of Access again before it answers. No public address leads there, and previews have no such binding | `apps/my/src/admin.ts`, `packages/access` |
 | Someone takes over a volunteer's account | We hold no passwords of volunteers. Sign-in is by GitHub or Google, with a state and PKCE. The session is a random number in a cookie that scripts and other sites cannot use, and we store only its hash | `apps/my/src/app.ts`, `apps/my/src/auth/` |
 | Someone gets into the test account for reviewers | It signs in with a password that is a secret of the Worker, at least 20 characters, compared in constant time and with a limit on tries for everybody together. It gets only jobs whose answer we know, is never trusted, cannot be linked to another account and cannot be deleted by who uses it. Without the secret it does not exist | `/auth/review` in `apps/my/src/app.ts`, `REVIEWER` in `apps/my/src/desk/desk.ts` |

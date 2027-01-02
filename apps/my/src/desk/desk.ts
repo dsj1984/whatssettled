@@ -9,27 +9,30 @@ import {
   samePage,
   USUAL_PRIORITY,
 } from '@whatssettled/core/jobs';
-import type {
-  JobCount,
-  JobDay,
-  JobsOut,
-  JobsOverview,
-  TestGrade,
-  Volunteer,
-  VolunteerWork,
-  WorkCount,
+import {
+  type AiWork,
+  CHECKED_KINDS,
+  type JobCount,
+  type JobDay,
+  type JobSettings,
+  type JobsOverview,
+  type TestGrade,
+  type Volunteer,
+  type VolunteerWork,
+  type WorkCount,
 } from '@whatssettled/core/volunteers';
 import type { PassedDraft } from '../drafts.ts';
-import type {
-  Answer,
-  AnswerKind,
-  AskedQuestion,
-  Company,
-  Draft,
-  DraftReview,
-  FoundList,
-  ListReview,
-  NewsAnswer,
+import {
+  type Answer,
+  type AnswerKind,
+  type AskedQuestion,
+  COMPANIES,
+  type Company,
+  type Draft,
+  type DraftReview,
+  type FoundList,
+  type ListReview,
+  type NewsAnswer,
 } from './answers.ts';
 import { type CopiedTable, type CopyPage, copyPage, putBack } from './copies.ts';
 import {
@@ -53,6 +56,7 @@ import {
   SELDOM,
   SHARE,
 } from './samples.ts';
+import { DEFAULTS, letThrough } from './settings.ts';
 import { migrate, type Row, type Store, type Value } from './store.ts';
 
 const HOUR = 3_600_000;
@@ -84,21 +88,9 @@ export const PACE = {
   ],
   top: 10_000,
 };
-/**
- * Gets no explanations, to write or to check. It passed 10 of the first 11 that it was to prove
- * wrong, where the others passed about half, and none of its own first 4 passed. What it passed
- * until then stays.
- */
-const NO_EXPLAINING: readonly Company[] = ['google'];
-/**
- * Write explanations and check none. Muse passed all of 42 drafts of which Codex refused 15. Grok
- * is new here, and may check once we have seen how strict it is.
- */
-const NO_CHECKING: readonly Company[] = ['meta', 'xai'];
-/** What one agent writes or finds, and another then checks. No test tells how good it is. */
-const CHECKED_KINDS: readonly JobKind[] = ['explain', 'source', 'passage'];
-/** The same for a query, such as `kind IN ('explain')`. */
-const CHECKED = `(${CHECKED_KINDS.map((kind) => `'${kind}'`).join(', ')})`;
+/** For a query, such as `kind IN ('explain')`. */
+const listed = (kinds: readonly JobKind[]) => `(${kinds.map((kind) => `'${kind}'`).join(', ')})`;
+const CHECKED = listed(CHECKED_KINDS);
 /**
  * Where a company does badly or well as a writer, by the address of the source. Of Muse's first
  * drafts 3 of 41 passed on named theorems, a third on the older open questions, and 57 of 79 on
@@ -227,6 +219,38 @@ export interface Agent {
 export type Refusal = 'paused' | 'limit' | 'today' | 'careless' | 'helpers';
 /** `again`: these were handed out before and are not answered yet. */
 export type Taken = { ok: true; tasks: Task[]; again?: true } | { ok: false; why: Refusal };
+
+/** Which open jobs an agent may get. `#fitting` gives the values. */
+const FITS = `state = 'open' AND answers < ${ENOUGH_ANSWERS}
+         AND kind IN (SELECT value FROM json_each(?1))
+         AND (?2 = '[]' OR EXISTS (
+           SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
+         AND NOT EXISTS (
+           SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
+             (jobs.kind NOT IN ${CHECKED}
+               AND NOT (?13 AND company != ?4 AND outcome = 'waiting'))
+             -- Nobody checks their own work, or says twice that they cannot tell. Whoever wrote
+             -- one that was refused may write it again.
+             OR (id = jobs.about AND NOT (?6 AND company != ?4))
+             OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
+         AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
+         AND (kind NOT IN ${CHECKED}
+           OR kind IN (SELECT value FROM json_each(iif(about IS NULL, ?14, ?7))))
+         AND (kind != 'explain' OR about IS NOT NULL
+           OR coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?10)
+         -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
+         AND (?8 OR kind != 'explain' OR about IS NULL
+           OR NOT EXISTS (SELECT 1 FROM answers AS looked WHERE looked.about = jobs.about
+             AND json_extract(looked.answer, '$.holds') = 'yes')
+           OR EXISTS (SELECT 1 FROM answers AS draft JOIN identities USING (user_id)
+             WHERE draft.id = jobs.about
+               AND provider || ':' || account IN (SELECT value FROM json_each(?9))))
+         -- These are long work, so two people never do the same one.
+         AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
+           < CASE WHEN answers = 0 AND kind NOT IN ${CHECKED} THEN 2 ELSE 1 END
+         -- A proof needs a second company, so one more answer from the only company is no help.
+         AND (kind != 'claim' OR answers = 0 OR EXISTS (
+           SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))`;
 
 const one = <T>(value: Value | undefined) => JSON.parse(String(value)) as T;
 
@@ -811,13 +835,7 @@ export class Desk {
       if (week + out >= user.weekly_limit) return { ok: false, why: 'limit' };
     }
 
-    // Only who did well elsewhere gets jobs that no test can judge.
-    const allowed = kinds.filter(
-      (kind) =>
-        user.kinds.includes(kind) &&
-        (isTrusted || !CHECKED_KINDS.includes(kind)) &&
-        (kind !== 'explain' || !NO_EXPLAINING.includes(company)),
-    );
+    const allowed = this.#allowed(user, kinds);
     if (this.#isReviewer(id)) {
       this.#lendSamples({
         user,
@@ -832,60 +850,22 @@ export class Desk {
     // Hidden tests still come from all that is allowed.
     const chosen =
       only && this.#isTop(id) ? allowed.filter((kind) => only.includes(kind)) : allowed;
+    const settings = this.settings();
+    const ordered = (place: string) => JOB_KINDS.filter((kind) => settings.order[kind] === place);
     const rows = this.#store.all(
       // What this person's other AI found stays unsaid, so that this one searches for itself.
       `SELECT id, kind, iif(kind IN ${CHECKED} OR NOT EXISTS (
            SELECT 1 FROM answers WHERE id = jobs.about AND user_id = ?3), about, NULL) AS about
-         FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
-         AND kind IN (SELECT value FROM json_each(?1))
-         AND (?2 = '[]' OR EXISTS (
-           SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
-         AND NOT EXISTS (
-           SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
-             (jobs.kind NOT IN ${CHECKED}
-               AND NOT (?13 AND company != ?4 AND outcome = 'waiting'))
-             -- Nobody checks their own work, or says twice that they cannot tell. Whoever wrote
-             -- one that was refused may write it again.
-             OR (id = jobs.about AND NOT (?6 AND company != ?4))
-             OR (company = ?4 AND (about = jobs.about OR outcome = 'no_vote'))))
-         AND NOT EXISTS (SELECT 1 FROM leases WHERE job_id = jobs.id AND user_id = ?3)
-         AND (?7 OR kind NOT IN ${CHECKED} OR about IS NULL)
-         AND (kind != 'explain' OR about IS NOT NULL
-           OR coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?10)
-         -- After one yes, a text by somebody the owner does not vouch for waits for one they do.
-         AND (?8 OR kind != 'explain' OR about IS NULL
-           OR NOT EXISTS (SELECT 1 FROM answers AS looked WHERE looked.about = jobs.about
-             AND json_extract(looked.answer, '$.holds') = 'yes')
-           OR EXISTS (SELECT 1 FROM answers AS draft JOIN identities USING (user_id)
-             WHERE draft.id = jobs.about
-               AND provider || ':' || account IN (SELECT value FROM json_each(?9))))
-         -- These are long work, so two people never do the same one.
-         AND (SELECT count(*) FROM leases WHERE job_id = jobs.id)
-           < CASE WHEN answers = 0 AND kind NOT IN ${CHECKED} THEN 2 ELSE 1 END
-         -- A proof needs a second company, so one more answer from the only company is no help.
-         AND (kind != 'claim' OR answers = 0 OR EXISTS (
-           SELECT 1 FROM answers WHERE job_id = jobs.id AND company != ?4))
-       ORDER BY answers > 0 DESC,
+         FROM jobs WHERE ${FITS}
+       ORDER BY kind IN ${listed(ordered('first'))} DESC, kind IN ${listed(ordered('last'))},
+         answers > 0 DESC,
          CASE WHEN kind = 'explain' AND ?12 THEN ${LAST_PRIORITY + 1}
            -- What a company does less well comes one step later.
            ELSE priority + (kind = 'explain' AND ?11 != ''
              AND coalesce(json_extract(payload, '$.source.url'), '') NOT LIKE ?11) END,
          kind = 'explain' AND coalesce(json_extract(payload, '$.source.url'), '') LIKE ?11 DESC,
          rank, kind LIMIT ?5`,
-      JSON.stringify(chosen),
-      JSON.stringify(user.fields),
-      id,
-      company,
-      Math.min(count, left - allOut),
-      this.#mayCheckOwn(id) ? 1 : 0,
-      NO_CHECKING.includes(company) || NO_EXPLAINING.includes(company) ? 0 : 1,
-      this.#isVouched(id) ? 1 : 0,
-      JSON.stringify(this.#vouched),
-      // An empty pattern fits no address of a source.
-      WRITES[company]?.never ?? '',
-      WRITES[company]?.first ?? '',
-      this.#waitingDrafts(company) >= MANY_WAITING ? 1 : 0,
-      this.#mayCheckOwn(id) && OWN_PAIR.includes(company) ? 1 : 0,
+      ...this.#fitting(user, company, chosen, settings, Math.min(count, left - allOut)),
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
@@ -895,6 +875,55 @@ export class Desk {
       this.#lend(sample ?? (row.id as string), about, { user: id, company, agent, helper, now });
     }
     return { ok: true, tasks: own() };
+  }
+
+  /** What a person's agents may get. Only who did well elsewhere gets jobs that no test can judge. */
+  #allowed(user: User, kinds: readonly JobKind[]): JobKind[] {
+    const isTrusted = this.isTrusted(user.id);
+    return kinds.filter(
+      (kind) => user.kinds.includes(kind) && (isTrusted || !CHECKED_KINDS.includes(kind)),
+    );
+  }
+
+  /** The values of `FITS`, and of the order in `take`. */
+  #fitting(
+    user: User,
+    company: Company,
+    kinds: readonly JobKind[],
+    settings: JobSettings,
+    limit: number,
+  ): Value[] {
+    const { id, fields } = user;
+    const { answers, checks } = letThrough(settings, company);
+    const mayCheckOwn = this.#mayCheckOwn(id);
+    return [
+      JSON.stringify(kinds.filter((kind) => answers.includes(kind) || checks.includes(kind))),
+      JSON.stringify(fields),
+      id,
+      company,
+      limit,
+      mayCheckOwn ? 1 : 0,
+      JSON.stringify(checks),
+      this.#isVouched(id) ? 1 : 0,
+      JSON.stringify(this.#vouched),
+      // An empty pattern fits no address of a source.
+      WRITES[company]?.never ?? '',
+      WRITES[company]?.first ?? '',
+      this.#waitingDrafts(company) >= MANY_WAITING ? 1 : 0,
+      mayCheckOwn && OWN_PAIR.includes(company) ? 1 : 0,
+      JSON.stringify(answers),
+    ];
+  }
+
+  /** What the owner set, or what stands in the code until then. */
+  settings(): JobSettings {
+    const saved = this.#first("SELECT value FROM facts WHERE name = 'settings'");
+    return saved ? one<JobSettings>(saved.value) : DEFAULTS;
+  }
+
+  /** What is out stays out, so the answers to it still count. */
+  setSettings(settings: JobSettings): void {
+    this.#note('settings', settings);
   }
 
   /** Explanations by AIs of this company that wait for a check by another. */
@@ -1342,28 +1371,43 @@ export class Desk {
   /** How many jobs are left, who has some now, and what was done on each day. */
   jobsOverview(now: number): JobsOverview {
     const counts = this.#store.all(
-      `SELECT kind, sum(state = 'open') AS left, sum(state = 'open' AND answers > 0) AS begun,
-         sum(state = 'open' AND id IN (SELECT job_id FROM leases WHERE expires_at > ?)) AS out,
+      `SELECT kind, sum(wait IS NOT NULL) AS left, sum(wait = 'first') AS first,
+         sum(wait = 'ai') AS ai, sum(wait = 'person') AS person,
+         sum(wait IS NOT NULL AND id IN (SELECT job_id FROM leases WHERE expires_at > ?1)) AS out,
          sum(state = 'confirmed') AS done, sum(state = 'disputed') AS disputed
-       FROM jobs WHERE state != 'known' GROUP BY kind`,
+       FROM (SELECT id, kind, state, CASE
+           WHEN state != 'open' THEN NULL
+           WHEN iif(kind IN ${CHECKED}, about IS NULL, answers = 0) THEN 'first'
+           -- An AI of the owner that has not had its say. The same as in FITS.
+           WHEN ?2 != '[]' AND EXISTS (SELECT 1 FROM json_each(?3) AS ai WHERE NOT EXISTS (
+             SELECT 1 FROM answers WHERE job_id = jobs.id
+               AND user_id IN (SELECT value FROM json_each(?2))
+               AND iif(jobs.kind IN ${CHECKED},
+                 company = ai.value AND (jobs.about IN (id, about) OR outcome = 'no_vote'),
+                 company = ai.value OR outcome != 'waiting'))) THEN 'ai'
+           ELSE 'person' END AS wait
+         FROM jobs WHERE state != 'known')
+       GROUP BY kind`,
       now,
-    ) as unknown as JobCount[];
-    const none = { left: 0, begun: 0, out: 0, done: 0, disputed: 0 };
+      JSON.stringify(this.#owners()),
+      JSON.stringify(OWN_PAIR),
+    );
     return {
       synced_at: this.health().synced_at,
-      kinds: JOB_KINDS.map(
-        (kind) => counts.find((each) => each.kind === kind) ?? { kind, ...none },
-      ),
-      out: this.#store.all(
-        `SELECT leases.user_id AS user, agents.name AS app, leases.company, jobs.kind,
-           count(*) AS n, max(expires_at) AS until
-         FROM leases JOIN jobs ON jobs.id = leases.job_id
-         LEFT JOIN agents ON agents.id = leases.agent_id
-         WHERE expires_at > ? AND jobs.state = 'open'
-         GROUP BY leases.user_id, leases.agent_id, leases.company, jobs.kind
-         ORDER BY n DESC, user, app, jobs.kind`,
-        now,
-      ) as unknown as JobsOut[],
+      kinds: JOB_KINDS.map((kind): JobCount => {
+        const row = counts.find((each) => each.kind === kind);
+        const n = (name: string) => Number(row?.[name] ?? 0);
+        return {
+          kind,
+          left: n('left'),
+          waits: { first: n('first'), ai: n('ai'), person: n('person') },
+          out: n('out'),
+          done: n('done'),
+          disputed: n('disputed'),
+        };
+      }),
+      ais: this.#aisAtWork(now),
+      settings: this.settings(),
       days: this.#store.all(
         `SELECT date, kind, sum(answers) AS answers, sum(done) AS done FROM (
            SELECT date(sent_at / 1000, 'unixepoch') AS date, kind, 1 AS answers, 0 AS done
@@ -1375,6 +1419,58 @@ export class Desk {
       ) as unknown as JobDay[],
       left: this.#left(),
     };
+  }
+
+  /** Whose AIs of two companies may confirm each other. */
+  #owners(): string[] {
+    return this.#store
+      .all(
+        `SELECT DISTINCT user_id FROM identities
+         WHERE provider || ':' || account IN (SELECT value FROM json_each(?))`,
+        JSON.stringify(this.#checksOwn),
+      )
+      .map(({ user_id }) => user_id as string);
+  }
+
+  #aisAtWork(now: number): AiWork[] {
+    const out = this.#store.all(
+      `SELECT company, kind, count(*) AS n,
+         (leases.about IS NOT NULL OR (kind NOT IN ${CHECKED} AND answers > 0)) AS is_check
+       FROM leases JOIN jobs ON jobs.id = leases.job_id
+       WHERE expires_at > ? AND state = 'open' GROUP BY company, kind, is_check ORDER BY n DESC, kind`,
+      now,
+    );
+    const sent = this.#store.all(
+      `SELECT company, sum(sent_at > ?) AS n, max(sent_at) AS last_at
+       FROM answers WHERE test IS NULL GROUP BY company`,
+      now - DAY,
+    );
+    const owner = this.user(this.#owners()[0] ?? '');
+    const settings = this.settings();
+    return (Object.keys(COMPANIES) as Company[]).map((company) => {
+      const ready =
+        owner &&
+        this.#first(
+          `SELECT count(*) AS n, sum(iif(kind IN ${CHECKED}, about IS NULL, answers = 0)) AS first
+           FROM jobs WHERE ${FITS}`,
+          ...this.#fitting(owner, company, this.#allowed(owner, JOB_KINDS), settings, 0),
+        );
+      const first = Number(ready?.first ?? 0);
+      const answered = sent.find((each) => each.company === company);
+      return {
+        company,
+        now: out
+          .filter((each) => each.company === company)
+          .map(({ kind, n, is_check }) => ({
+            kind: kind as JobKind,
+            is_check: is_check === 1,
+            n: Number(n),
+          })),
+        answers: Number(answered?.n ?? 0),
+        last_at: answered ? Number(answered.last_at) : null,
+        ready: { first, checks: Number(ready?.n ?? 0) - first },
+      };
+    });
   }
 
   #left(): JobsOverview['left'] {

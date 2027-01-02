@@ -1,5 +1,5 @@
 import { type AccessBindings, signedIn } from '@whatssettled/access';
-import { JOBS, USERS } from '@whatssettled/core/volunteers';
+import { JOBS, SETTINGS, USERS } from '@whatssettled/core/volunteers';
 import { Hono } from 'hono';
 import type { DownloadBindings } from '../api/downloads.ts';
 import type { Assets } from '../packs/read.ts';
@@ -31,6 +31,11 @@ for (const path of [USERS, JOBS, '/admin/users/*']) {
     return answer?.ok ? new Response(answer.body, answer) : c.notFound();
   });
 }
+
+admin.put(SETTINGS, async (c) => {
+  const answer = await c.env.VOLUNTEERS?.fetch(c.req.raw);
+  return answer ? new Response(answer.body, answer) : c.notFound();
+});
 
 // The files of the build. A response from there cannot be changed, so it is copied.
 admin.get('/admin/*', async (c) => {

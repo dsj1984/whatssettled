@@ -2,13 +2,16 @@ import { ACCESS, type FakeAccess, fakeAccess } from '@whatssettled/access/testin
 import type { Job } from '@whatssettled/core/jobs';
 import {
   JOBS,
+  type JobSettings,
   type JobsOverview,
+  SETTINGS,
   USERS,
   type Volunteer,
   workPath,
 } from '@whatssettled/core/volunteers';
 import { afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { createAdmin } from './admin.ts';
+import { DEFAULTS } from './desk/settings.ts';
 import { memoryDesk, remote } from './desk/testing.ts';
 
 const NOW = Date.UTC(2026, 11, 29);
@@ -97,7 +100,37 @@ it('lists the work of one person', async () => {
 
 it('gives an overview of the jobs', async () => {
   const overview = (await (await get(JOBS, access.good)).json()) as JobsOverview;
-  expect(overview.kinds[0]).toMatchObject({ kind: 'claim', left: 1, begun: 1 });
+  expect(overview.kinds[0]).toMatchObject({
+    kind: 'claim',
+    left: 1,
+    waits: { first: 0, ai: 0, person: 1 },
+  });
+});
+
+it('saves the settings, but only from its own page', async () => {
+  const put = (body: unknown, origin?: string, token?: string) =>
+    admin.request(
+      SETTINGS,
+      {
+        method: 'PUT',
+        headers: {
+          ...(origin && { Origin: origin }),
+          ...(token && { 'Cf-Access-Jwt-Assertion': token }),
+        },
+        body: JSON.stringify(body),
+      },
+      ACCESS,
+    );
+  const settings: JobSettings = { off: ['year'], order: { news: 'first' }, withheld: {} };
+  expect((await put(settings, 'https://evil.example', access.good)).status).toBe(404);
+  expect((await put(settings, undefined, access.good)).status).toBe(404);
+  expect((await put(settings, 'http://localhost')).status).toBe(404);
+  expect((await put({ ...settings, off: ['x'] }, 'http://localhost', access.good)).status).toBe(
+    400,
+  );
+  expect(desk.settings()).toEqual(DEFAULTS);
+  expect((await put(settings, 'http://localhost', access.good)).status).toBe(200);
+  expect(desk.settings()).toEqual(settings);
 });
 
 it('has nothing for anybody else, or without the settings', async () => {
