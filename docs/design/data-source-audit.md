@@ -1774,6 +1774,23 @@ Left out:
 - **About a research method:** the 18 questions of historical ecology.
 - **A part of a source we have:** the research interests of the Maritime and Coastguard Agency belong to `uk-research-questions`.
 
+### Lists of settled questions that volunteers' agents found, 2027-01-01
+
+Of the finds on settled questions, 88 state an open license. They were gone through by title, license and description, and only the ones named below were opened.
+
+**Added:** an [umbrella review of ten common bone and joint operations](https://doi.org/10.1136/bmj.n1511), CC BY, in `health-reviews`, with three questions. The review does not grade those three, so two give "some evidence" and one stays open. Left out of it: six operations where trials showed no clear benefit, since that gives no answer under our rules, and hip replacement, which no trial has compared with other care.
+
+Left out:
+
+- **We have them already:** the 396 medical reversals, the Spoliation Advisory Panel, Formal Conjectures and Countermeasures That Work.
+- **IARC Monographs.** All rights reserved, as noted before. The find was wrong to count as open.
+- **What Works in Conservation, 2021.** The book is CC BY, but its publisher asks for a check that a person is reading, and the [project behind it](https://www.conservationevidence.com) turns away AI readers and allows no commercial use on its own site. Not read.
+- **Screening of 52 chemicals for effects on hormones, US EPA.** The page lists only files, and each verdict is inside a long report from 2015.
+- **Pages of advice or facts:** earthquakes, acupuncture, dental fillings, forests, genetics, volcanoes and landslides.
+- **The hypotheses of one survey:** papers on chatbots, mobile banking, accounting software, burnout and teamwork.
+
+Not used yet, and worth another look: [28 practices that help autistic children](https://doi.org/10.1007/s10803-020-04844-2) and the [open and answered problems on the Wiener index](https://arxiv.org/abs/2303.11405), both CC BY.
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:

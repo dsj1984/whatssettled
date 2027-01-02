@@ -1,0 +1,32 @@
+{
+  "doi": "10.1136/bmj.n1511",
+  "published": "2021-07-08",
+  "title": "Common elective orthopaedic procedures and their clinical effectiveness: umbrella review of level 1 evidence",
+  "authors": "Blom et al. (2021)",
+  "results": {
+    "carpal-tunnel": {
+      "title": "Does surgery relieve carpal tunnel syndrome better than treatment without surgery?",
+      "topic": "Carpal tunnel syndrome",
+      "subfield": "2732",
+      "result": "candidate",
+      "word": "surgical treatment was shown to relieve symptoms significantly better than non-surgical treatment",
+      "finding": "In the single meta-analysis that synthesised four randomised controlled trials comparing surgical versus non-surgical treatment (splinting or local corticosteroid injections), surgical treatment was shown to relieve symptoms significantly better than non-surgical treatment; however, surgical treatment was associated with more complications."
+    },
+    "knee-replacement": {
+      "title": "Does a knee replacement relieve severe arthritis better than treatment without surgery?",
+      "topic": "Arthritis of the knee",
+      "subfield": "2732",
+      "result": "candidate",
+      "word": "resulted in greater pain relief and functional improvement after 12 months",
+      "finding": "Findings showed that treatment with total knee replacement followed by non-surgical treatment resulted in greater pain relief and functional improvement after 12 months compared with non-surgical treatment alone; however, total knee replacement was associated with a high number of serious adverse events."
+    },
+    "meniscus-repair": {
+      "title": "Does stitching a meniscus torn in an accident work better than treatment without surgery?",
+      "topic": "Knee injuries",
+      "subfield": "2732",
+      "result": "stated_open",
+      "word": "no reviews of randomised controlled trials",
+      "finding": "Of 26 retrieved articles, no reviews of randomised controlled trials comparing arthroscopic meniscal repair with no treatment, placebo, or non-operative care were identified."
+    }
+  }
+}

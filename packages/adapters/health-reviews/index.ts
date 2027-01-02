@@ -8,7 +8,7 @@ import { manifest } from './manifest.ts';
  */
 export const adapter = defineReviewAdapter({
   manifest,
-  parserVersion: '6',
+  parserVersion: '7',
   keyPrefix: 'health-review',
   // Each result names its own.
   subfield: null,
