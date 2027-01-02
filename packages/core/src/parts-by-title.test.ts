@@ -101,19 +101,15 @@ it.each([
   [
     '1910',
     'Is there more ambient marine noise than there was?',
-    ['physics/acoustics-and-ultrasonics'],
+    ['fluids-and-acoustics/acoustics'],
   ],
   [
     '2105',
     'How toxic is the lead in perovskite solar cells?',
-    ['electrical-engineering/semiconductors'],
+    ['semiconductors-and-nanotechnology/semiconductors'],
   ],
-  ['2705', 'Does a pacemaker prevent fainting?', ['engineering/biomedical-engineering']],
-  [
-    '1702',
-    'How can we prevent system prompts from being leaked?',
-    ['computer-science/cyber-threats'],
-  ],
+  ['2705', 'Does a pacemaker prevent fainting?', ['biomedical-engineering/medical-engineering']],
+  ['1702', 'How can we prevent system prompts from being leaked?', ['cybersecurity/cyber-threats']],
 ])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
 });
@@ -121,11 +117,7 @@ it.each([
 it.each([
   ['2705', 'Do robots make surgery on the heart safer?', ['robotics']],
   ['3304', 'Does ChatGPT help students learn?', ['artificial-intelligence/ai-in-society']],
-  [
-    '3203',
-    'Does virtual reality calm a fear of heights?',
-    ['computer-science/human-computer-interaction'],
-  ],
+  ['3203', 'Does virtual reality calm a fear of heights?', ['human-computer-interaction']],
   [
     '1408',
     'Do companies with agile supply chains perform better?',
@@ -141,7 +133,7 @@ it.each([
   [
     '2210',
     'How do jets of fluid that hit a wall carry heat away?',
-    ['chemical-engineering/fluid-flow-and-transfer-processes'],
+    ['fluids-and-acoustics/fluid-flow'],
   ],
   [
     'own:measurement',
