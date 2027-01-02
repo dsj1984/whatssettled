@@ -178,12 +178,17 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   await expect(page.locator('#jobs-summary')).toHaveText(
     '4,300 jobs are left, 3 of them are being worked on now, and 40 are done.',
   );
+  await expect(page.locator('#jobs-all tr')).toHaveText(/^All4,300/);
+  await expect(page.locator('#jobs-out')).toBeHidden();
+  await page.getByRole('button', { name: 'Being worked on' }).click();
+  await expect(page.locator('#jobs-kinds')).toBeHidden();
   await expect(page.locator('#jobs-out')).toContainText('GitHub 11');
   await expect(page.locator('#jobs-out')).toContainText('<b>Codex</b>');
+  await page.getByRole('button', { name: 'By day' }).click();
   await expect(page.locator('#jobs-days tr').nth(1)).toContainText('85');
   await page.locator('#jobs-kind').selectOption('year');
   await expect(page.locator('#jobs-days tr').nth(1)).not.toContainText('85');
-  await expect(page).toHaveURL(/kind=year#jobs$/);
+  await expect(page).toHaveURL(/jobs=days&kind=year#jobs$/);
 
   for (const name of ['Health', 'Added', 'Pages', 'Fields', 'Users', 'Jobs']) {
     await tab(name).click();
