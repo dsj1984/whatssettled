@@ -203,6 +203,9 @@ it('tells an agent what to answer, in a form that we can read', () => {
     const filled = JSON.parse(JSON.stringify(example).replaceAll('https://…', 'https://a.example'));
     expect(ANSWERS[one.asks].safeParse(filled).error).toBeUndefined();
   }
+  // Whoever searches may see all that we hold. Whoever judges one paper needs only that.
+  expect(brief([task])).toContain('https://whatssettled.com/api/v1/fields');
+  expect(brief([{ ...task, job: judge }])).not.toContain('/api/v1/fields');
 });
 
 it('reads robots.txt as RFC 9309 says', () => {
