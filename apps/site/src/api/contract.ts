@@ -348,7 +348,9 @@ export const domainItem = z.strictObject({
   ...counts,
 });
 export const fieldItem = z.strictObject({
-  id: text.describe('A value of the filter `field` of `/problems`. A field includes its subjects'),
+  id: text.describe(
+    'A value of the filter `field` of `/problems`. A field includes its subjects. An ID can change when a subject becomes a field of its own, so read this list again instead of keeping it',
+  ),
   name: text,
   description: text.nullable(),
   domain: text.nullable().describe('Null for a field so new that no domain has it yet'),

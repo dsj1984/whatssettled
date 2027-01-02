@@ -1,3 +1,4 @@
+import { SITE_ORIGIN } from '@whatssettled/core/text';
 import { type Context, Hono } from 'hono';
 import { cors } from 'hono/cors';
 import type { Assets } from '../packs/read.ts';
@@ -61,7 +62,8 @@ function knownFilter(
   known: readonly string[] = [],
 ): string | null {
   if (value === null || known.includes(value)) return value;
-  const shown = known.length <= 20 ? ` It can be ${known.join(', ')}.` : '';
+  let shown = known.length <= 20 ? ` It can be ${known.join(', ')}.` : '';
+  if (name === 'field') shown = ` IDs can change. They are listed at ${SITE_ORIGIN}/api/v1/fields`;
   throw new ApiError('bad-request', `${value} is not a ${name}.${shown}`);
 }
 

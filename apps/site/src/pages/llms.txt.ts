@@ -30,7 +30,7 @@ export const GET = () => {
 - [Fields](${url('/api/v1/fields')}): every domain, field and subject, with its ID, what it covers, how many problems are open and settled, and the sources behind it
 - [Sources](${url('/api/v1/sources')}): what we read, when, and under which license
 - [Status of one problem](${url('/api/v1/status?ref=erdos:124')}): by our ID, a name, or the address or number of an entry in a source
-- [Problems of a field](${url('/api/v1/problems?field=physics/plasma')}): takes the ID of a field or a subject
+- [Problems of a field](${url('/api/v1/problems?field=physics/plasma')}): takes the ID of a field or a subject. An ID can change when a subject becomes a field of its own, so read the list of fields again instead of keeping it
 - [Recent changes](${url('/api/v1/changes')}): changes of status, the newest first
 - [Guide](${url('/api')}): how to read an answer, every endpoint, error and limit
 - [OpenAPI description](${url('/api/v1/openapi.json')}): the same for programs
