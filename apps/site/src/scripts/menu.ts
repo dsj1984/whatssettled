@@ -31,7 +31,9 @@ document.addEventListener('click', (event) => {
   menu.open = true;
   opener = link;
   // The first field, or on a phone the first area.
-  const fields = [...menu.querySelectorAll<HTMLElement>('.mega > [data-area] :is(button, a)')];
+  const fields = [
+    ...menu.querySelectorAll<HTMLElement>('.mega-areas > [data-area] :is(button, a)'),
+  ];
   fields.find((each) => each.getClientRects().length > 0)?.focus();
 });
 document.addEventListener('focusin', ({ target }) => closeOthers(target));

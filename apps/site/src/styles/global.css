@@ -395,25 +395,30 @@ body[data-area="all"] {
   .mega {
     position: absolute;
     inset: calc(100% - 0.25rem) 1.5rem auto;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem 1.75rem;
-    max-height: calc(100vh - 6rem);
+    max-height: calc(100vh - 5.5rem);
     overflow-y: auto;
-    padding: 1.75rem;
+    padding: 1.5rem 1.75rem 0.5rem;
     box-shadow:
       inset 0 0 0 1px var(--rim-2),
       inset 0 1.5px 1px var(--rim),
       0 40px 80px -30px var(--shade);
   }
-  details > .mega {
-    padding-bottom: 1.25rem;
+  /* As many columns as fit, filled from top to bottom, so that a long area leaves no gap.
+     They are not on the part that scrolls, where a low window would push columns out of sight. */
+  .mega-areas {
+    columns: 4 14rem;
+    column-gap: 2rem;
+  }
+  .mega-areas > [data-area] {
+    break-inside: avoid;
+    padding-bottom: 1rem;
   }
   .area-name {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
+    font-size: 0.9375rem;
     font-weight: 700;
     letter-spacing: -0.01em;
     color: var(--area-ink);
@@ -423,27 +428,17 @@ body[data-area="all"] {
     justify-content: space-between;
     align-items: baseline;
     gap: 0.75rem;
-    padding-block: 0.3125rem;
-    font-size: 0.9375rem;
-    line-height: 1.35;
+    padding-block: 0.1875rem;
+    font-size: 0.875rem;
+    line-height: 1.3;
     color: var(--ink);
     text-decoration: none;
   }
   .mega li a:hover {
     text-decoration: underline;
   }
-  .mega-end {
-    grid-column: 1 / -1;
-    border-top: 1px solid var(--line);
-    padding-top: 0.75rem;
-  }
-  :is(.mega-end, .mega-top) a {
+  .mega-top a {
     font-weight: 600;
-  }
-  .mega > .mega-top {
-    grid-column: 1 / -1;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 0.5rem;
   }
   .narrow {
     display: none;
@@ -3766,7 +3761,6 @@ body[data-area="all"] {
       max-width: 60ch;
     }
     .mega {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
       inset-inline: 1rem;
     }
   }
@@ -3892,7 +3886,6 @@ body[data-area="all"] {
     .mega {
       --round: 0;
       inset: 100% 0 auto;
-      display: block;
       height: calc(100dvh - 4rem);
       max-height: none;
       padding: 0.5rem 1rem 2rem;
@@ -3905,14 +3898,17 @@ body[data-area="all"] {
     .mega li {
       margin: 0;
     }
+    .mega-areas {
+      columns: auto;
+    }
+    .mega-areas > [data-area] {
+      padding: 0;
+    }
     .mega li a {
       align-items: center;
+      font-size: 0.9375rem;
       min-height: 2.625rem;
       padding-block: 0.25rem;
-    }
-    .mega > .mega-top {
-      padding: 0;
-      border: 0;
     }
     .mega .mega-top a {
       min-height: 3.25rem;
@@ -3961,13 +3957,6 @@ body[data-area="all"] {
     }
     .fold-area[aria-expanded="false"] + ul {
       display: none;
-    }
-    .mega .mega-end {
-      padding: 0;
-      border: 0;
-    }
-    .mega-end a {
-      min-height: 3rem;
     }
     .band {
       padding-block: 1rem 1rem;
