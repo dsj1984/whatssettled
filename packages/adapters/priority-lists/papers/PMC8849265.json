@@ -1,0 +1,22 @@
+{
+  "year": "2021",
+  "doi": "10.1111/hex.13401",
+  "title": "Engaging veteran stakeholders to identify patient‐centred research priorities for optimizing implementation of lung cancer screening",
+  "authors": "Yan et al.",
+  "published": "2021-12-10",
+  "license": "CC-BY",
+  "word": "research questions",
+  "topic": "Lung cancer screening of veterans",
+  "subfield": "2740",
+  "questions": {
+    "1": "Could lung cancer screening navigators increase the number of veterans who receive appropriate [low-dose CT scans]?",
+    "2": "What types of outreach or combination of outreach (e.g., social media, mailers, health fairs) yield the best outcome [in lung cancer screening of veterans]?",
+    "5": "Do [lung cancer] screening results affect smoking?",
+    "6": "Do [lung cancer] screening results affect psychological health?",
+    "7": "What factors influence patients' decisions to follow up or not to follow up on abnormal [lung cancer] screening results?",
+    "8": "Does the way in which [lung cancer screening] results are conveyed to patients affect their response?",
+    "13": "Do more years of [lung cancer] screening for an individual improve outcomes?",
+    "14": "Do patient characteristics affect [the use of low-dose CT scans for lung cancer]?",
+    "15": "Do patient characteristics affect [the outcomes of low-dose CT scans for lung cancer]?"
+  }
+}
