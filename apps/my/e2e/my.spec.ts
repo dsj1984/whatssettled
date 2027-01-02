@@ -92,7 +92,7 @@ test('from signing in to a history, and out again', async ({ page, context, requ
   await sound(page);
 
   await page.getByRole('radio', { name: 'Muse' }).check();
-  await expect(start).toHaveValue(/^Do 10 more/);
+  await expect(start).toHaveValue(/^Every day .*10 What/);
   await page.goto('/muse');
   await page.getByRole('button', { name: 'Copy' }).click();
   expect(await page.evaluate<string>('navigator.clipboard.readText()')).toContain(`${baseURL}/mcp`);

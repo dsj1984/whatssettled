@@ -1312,6 +1312,18 @@ export class Desk {
     return tally;
   }
 
+  /** How many jobs of each kind somebody's agents answered since then. */
+  doneSince(user: string, since: number): [kind: JobKind, count: number][] {
+    return this.#store
+      .all(
+        `SELECT jobs.kind, count(*) AS n FROM answers JOIN jobs ON jobs.id = answers.job_id
+         WHERE user_id = ? AND sent_at > ? GROUP BY jobs.kind ORDER BY n DESC, jobs.kind`,
+        user,
+        since,
+      )
+      .map(({ kind, n }) => [kind as JobKind, Number(n)]);
+  }
+
   history(user: string, page: number): Work[] {
     return this.#work(user, page).map(workOf);
   }

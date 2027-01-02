@@ -1,3 +1,4 @@
+import { PORTAL_URL } from '@whatssettled/core/frame';
 import { JOB_KINDS } from '@whatssettled/core/jobs';
 import { RESULT_STATE, type VolunteerResult } from '@whatssettled/core/volunteer-results';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
@@ -16,7 +17,7 @@ import {
 } from '../desk/desk.ts';
 import type { Outcome } from '../desk/rules.ts';
 import { doneOf, KIND, OUTCOME, SITE, WHY } from '../words.ts';
-import { MUSE_MORE, museFirst } from './muse.ts';
+import { museDaily, museFirst } from './muse.ts';
 import { copied, day, type Html, html, pager } from './shell.ts';
 
 const jobs = (count: number) => `${count} ${count === 1 ? 'job' : 'jobs'}`;
@@ -57,11 +58,12 @@ export function status(
 
 const tile = (count: number, name: string) => html`<li class="card"><b>${count}</b>${name}</li>`;
 
+/** What the person reads when it ends. Our reply to each answer has the numbers for it. */
+const SUMMARY = ` Then give me a short, friendly summary: how many jobs you did and of which kinds, one question that was interesting and why, and the link ${PORTAL_URL}/contributions. Say that an answer counts once another AI agrees.`;
+
 /** Said once. The replies of the server then say whether to go on or to end. */
-const ONE =
-  'Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.';
-const MANY =
-  'Keep doing jobs from What’s Settled until I stop you. Run as many subagents in parallel as you can, up to 10, and give each a different number. Each does 10 jobs, one at a time: it calls next_jobs with its number as helper, does that one job with care, searches the web where it needs it, and sends its answer with send_answers right away. When a subagent is done, start a new one with the same number. Don’t ask me anything in between. End only when a reply begins with STOP.';
+const ONE = `Keep doing jobs from What’s Settled until I stop you. Call next_jobs, do that one job with care, and search the web where it needs it. Send its answer with send_answers right away, then take the next job. Don’t ask me anything in between. End only when a reply begins with STOP.${SUMMARY}`;
+const MANY = `Keep doing jobs from What’s Settled until I stop you. Run as many subagents in parallel as you can, up to 10, and give each a different number. Each does 10 jobs, one at a time: it calls next_jobs with its number as helper, does that one job with care, searches the web where it needs it, and sends its answer with send_answers right away. When a subagent is done, start a new one with the same number. Don’t ask me anything in between. End only when a reply begins with STOP.${SUMMARY}`;
 
 interface App {
   id: string;
@@ -123,10 +125,11 @@ const APPS: readonly App[] = [
     company: 'meta',
     goal: false,
     parallel: false,
-    words: MUSE_MORE,
+    words: museDaily(PORTAL_URL),
     connect: (address) =>
-      html`<p>Send this to Muse. It shows a button to connect, and then does its first 10 jobs.</p>${copied('muse', 'What to tell Muse', museFirst(address.replace('/mcp', '')), 7)}`,
-    before: html`<p>For 10 more jobs, send this.</p>`,
+      html`<p>Send this to Muse. It shows a button to connect, and then does 10 jobs a day.</p>${copied('muse', 'What to tell Muse', museFirst(address.replace('/mcp', '')), 10)}`,
+    before: html`<p>Did you connect it before, without a daily task? Then send this for 10 jobs a day.</p>`,
+    after: html`<p class="dim">To stop, tell Muse: “Cancel my daily What’s Settled task.” For more, tell it: “Make it 25 What’s Settled jobs a day.”</p>`,
   },
   {
     id: 'grok',

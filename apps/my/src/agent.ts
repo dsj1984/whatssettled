@@ -3,7 +3,7 @@ import { mcpEndpoint, type Tool, ToolError } from '@whatssettled/mcp';
 import { type Context, Hono } from 'hono';
 import { type Agent, HELPERS, type Refusal } from './desk/desk.ts';
 import { brief, RULES } from './prompt.ts';
-import { OUTCOME } from './words.ts';
+import { KIND, OUTCOME } from './words.ts';
 import { sendAnswers, type Tools, takeJobs } from './work.ts';
 
 // The same jobs over MCP, for an app that its owner connected once.
@@ -57,6 +57,14 @@ function kindsOf(value: unknown): JobKind[] | null {
   const given: unknown[] = typeof value === 'string' ? (value.match(/\w+/g) ?? []) : [value].flat();
   const kinds = JOB_KINDS.filter((kind) => given.includes(kind));
   return kinds.length > 0 && kinds.length === new Set(given).size ? kinds : null;
+}
+
+/** What an agent can tell its owner at the end, so that it need not count from memory. */
+async function soFar({ desk, now, origin }: AgentSetup, user: string): Promise<string> {
+  const done = await desk.doneSince(user, now() - 24 * 3_600_000);
+  const count = done.reduce((sum, [, n]) => sum + n, 0);
+  const kinds = done.map(([kind, n]) => `${KIND[kind]} ${n}`).join(', ');
+  return `Jobs that all agents of this person answered in the last 24 hours: ${count} (${kinds}). Their list: ${origin}/contributions`;
 }
 
 const TOOLS: Record<string, Tool<AgentEnv>> = {
@@ -142,11 +150,12 @@ const TOOLS: Record<string, Tool<AgentEnv>> = {
         })
         .join('\n');
       if (!sent.some(({ ok }) => ok)) return lines;
-      if (helper) return `${lines}\n\n${NEXT}`;
+      const total = await soFar(c.env.setup, user);
+      if (helper) return `${lines}\n\n${NEXT}\n\n${total}`;
       const left = (await desk.held(user, agent, now()))
         .filter((task) => task.helper === null)
         .map(({ job }) => job.id);
-      return `${lines}\n\nFor an agent that got its job from another agent, the work ends here. ${left.length > 0 ? `Not answered yet: ${left.join(', ')}. New jobs come when these are sent.` : NEXT}`;
+      return `${lines}\n\nFor an agent that got its job from another agent, the work ends here. ${left.length > 0 ? `Not answered yet: ${left.join(', ')}. New jobs come when these are sent.` : NEXT}\n\n${total}`;
     },
   },
 };
