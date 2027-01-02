@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-023-36904-3",
+  "published": "2023-03-21",
+  "title": "Uracil in the carbonaceous asteroid (162173) Ryugu",
+  "authors": "Oba et al. (2023)",
+  "results": {
+    "uracil": {
+      "title": "Is there uracil, a letter of RNA, in the grains brought back from the asteroid Ryugu?",
+      "topic": "Molecules of life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "the detection of uracil",
+      "finding": "Here we report the detection of uracil, one of the four nucleobases in ribonucleic acid, in aqueous extracts from Ryugu samples."
+    }
+  }
+}

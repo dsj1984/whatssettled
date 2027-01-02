@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpsyg.2023.1253549",
+  "published": "2023-10-09",
+  "title": "Examining the effectiveness of gamification as a tool promoting teaching and learning in educational settings: a meta-analysis",
+  "authors": "Li et al. (2023)",
+  "results": {
+    "learning": {
+      "title": "Do students learn more when a lesson is turned into a game with points and badges?",
+      "topic": "Games for serious ends",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "an overall significant large effect size",
+      "finding": "Results from random effects models showed an overall significant large effect size (g = 0.822 [0.567 to 1.078]).",
+      "effect": "Hedges' g 0.822",
+      "studies": 41,
+      "participants": 5071
+    }
+  }
+}

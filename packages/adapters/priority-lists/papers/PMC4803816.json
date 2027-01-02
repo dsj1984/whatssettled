@@ -1,0 +1,18 @@
+{
+  "doi": "10.1007/s10680-015-9362-0",
+  "title": "Decision-Making in Agent-Based Models of Migration: State of the Art and Challenges",
+  "authors": "Klabunde and Willekens",
+  "year": "2016",
+  "published": "2016-02-15",
+  "license": "CC-BY-4.0",
+  "word": "research questions",
+  "topic": "Migration",
+  "subfield": "own:migration",
+  "questions": {
+    "1": "How do changes in social norms related to marriage and fertility affect the timing of migration?",
+    "2": "Do the size, direction, and timing of migration flows depend on whether the decision-making happens on the individual or on the household level?",
+    "3": "What proportion of migrant location decisions can be explained by social effects, and what proportion is attributable to other factors?",
+    "4": "Is the theory of planned behaviour a plausible decision theory for the migration decision?",
+    "5": "How will demographic change alter the composition of the migrant population?"
+  }
+}

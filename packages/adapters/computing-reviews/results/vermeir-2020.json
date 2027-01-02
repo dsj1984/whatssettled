@@ -1,0 +1,25 @@
+{
+  "doi": "10.2196/18644",
+  "published": "2020-08-10",
+  "title": "The Effects of Gamification on Computerized Cognitive Training: Systematic Review and Meta-Analysis",
+  "authors": "Vermeir et al. (2020)",
+  "results": {
+    "motivation": {
+      "title": "Are brain training tasks more motivating when they are made like games?",
+      "topic": "Games for serious ends",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "were more motivating/engaging",
+      "finding": "The meta-analyses showed that gamified training tasks were more motivating/engaging (Hedges g=0.72) and more demanding/difficult (Hedges g=–0.52) than non- or less-gamified tasks, whereas no effects on the training domain were found.",
+      "effect": "Hedges' g 0.72"
+    },
+    "training": {
+      "title": "Does brain training work better when it is made like a game?",
+      "topic": "Games for serious ends",
+      "subfield": "1709",
+      "result": "inconclusive",
+      "word": "no effects on the training domain were found",
+      "finding": "The meta-analyses showed that gamified training tasks were more motivating/engaging (Hedges g=0.72) and more demanding/difficult (Hedges g=–0.52) than non- or less-gamified tasks, whereas no effects on the training domain were found."
+    }
+  }
+}

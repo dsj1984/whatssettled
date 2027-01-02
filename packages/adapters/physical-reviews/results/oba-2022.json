@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-022-29612-x",
+  "published": "2022-04-26",
+  "title": "Identifying the wide diversity of extraterrestrial purine and pyrimidine nucleobases in carbonaceous meteorites",
+  "authors": "Oba et al. (2022)",
+  "results": {
+    "bases": {
+      "title": "Do meteorites hold the building blocks of both DNA and RNA?",
+      "topic": "Molecules of life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "we identify various pyrimidine nucleobases",
+      "finding": "In addition to previously detected purine nucleobases in meteorites such as guanine and adenine, we identify various pyrimidine nucleobases such as cytosine, uracil, and thymine, and their structural isomers such as isocytosine, imidazole-4-carboxylic acid, and 6-methyluracil, respectively."
+    }
+  }
+}

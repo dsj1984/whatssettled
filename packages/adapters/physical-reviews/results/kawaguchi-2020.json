@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmicb.2020.02050",
+  "published": "2020-08-26",
+  "title": "DNA Damage and Survival Time Course of Deinococcal Cell Pellets During 3 Years of Exposure to Outer Space",
+  "authors": "Kawaguchi et al. (2020)",
+  "results": {
+    "survive": {
+      "title": "Can clumps of bacteria survive three years outside a space station?",
+      "topic": "Life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "were alive after 3 years of space exposure",
+      "finding": "Dried deinococcal cell pellets of 500 μm thickness were alive after 3 years of space exposure and repaired DNA damage at cultivation."
+    }
+  }
+}

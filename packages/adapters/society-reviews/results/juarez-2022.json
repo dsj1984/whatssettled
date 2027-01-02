@@ -1,0 +1,43 @@
+{
+  "doi": "10.3389/ijph.2022.1604437",
+  "published": "2022-08-05",
+  "title": "Health Risk Behaviours by Immigrants’ Duration of Residence: A Systematic Review and Meta-Analysis",
+  "authors": "Juárez et al. (2022)",
+  "results": {
+    "smoking": {
+      "title": "Do immigrants smoke less than people born in the country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "lower odds of smoking",
+      "finding": "Random-effects meta-analyses examining the pooled effect across all receiving countries and immigrant groups showed lower odds of smoking (OR 0.54, 0.46–0.63, I² = 68.7%) and alcohol use (OR 0.61, 0.47–0.75, I² = 93.5%) and higher odds of physical inactivity (OR 1.71, 1.40–2.02, I² = 99.1%) among immigrants than natives, but did not provide support for a universal trend by duration of residence.",
+      "effect": "odds ratio 0.54"
+    },
+    "alcohol": {
+      "title": "Do immigrants drink less alcohol than people born in the country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "and alcohol use (OR 0.61",
+      "finding": "Random-effects meta-analyses examining the pooled effect across all receiving countries and immigrant groups showed lower odds of smoking (OR 0.54, 0.46–0.63, I² = 68.7%) and alcohol use (OR 0.61, 0.47–0.75, I² = 93.5%) and higher odds of physical inactivity (OR 1.71, 1.40–2.02, I² = 99.1%) among immigrants than natives, but did not provide support for a universal trend by duration of residence.",
+      "effect": "odds ratio 0.61"
+    },
+    "activity": {
+      "title": "Do immigrants exercise less than people born in the country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "higher odds of physical inactivity",
+      "finding": "Random-effects meta-analyses examining the pooled effect across all receiving countries and immigrant groups showed lower odds of smoking (OR 0.54, 0.46–0.63, I² = 68.7%) and alcohol use (OR 0.61, 0.47–0.75, I² = 93.5%) and higher odds of physical inactivity (OR 1.71, 1.40–2.02, I² = 99.1%) among immigrants than natives, but did not provide support for a universal trend by duration of residence.",
+      "effect": "odds ratio 1.71"
+    },
+    "longer": {
+      "title": "Do immigrants drink, smoke and sit more the longer they live in a country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "inconclusive",
+      "word": "did not provide support for a universal trend",
+      "finding": "Random-effects meta-analyses examining the pooled effect across all receiving countries and immigrant groups showed lower odds of smoking (OR 0.54, 0.46–0.63, I² = 68.7%) and alcohol use (OR 0.61, 0.47–0.75, I² = 93.5%) and higher odds of physical inactivity (OR 1.71, 1.40–2.02, I² = 99.1%) among immigrants than natives, but did not provide support for a universal trend by duration of residence."
+    }
+  }
+}

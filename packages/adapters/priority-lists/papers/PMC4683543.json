@@ -1,0 +1,33 @@
+{
+  "doi": "10.1089/ast.2015.1113",
+  "title": "A Strategy for Origins of Life Research",
+  "authors": "Scharf and others",
+  "year": "2015",
+  "published": "2015-12-01",
+  "license": "CC-BY-4.0",
+  "word": "key questions",
+  "topic": "Origin of life",
+  "subfield": "own:life-beyond-earth",
+  "questions": {
+    "1": "What was the chronology of [the origin of life] on early Earth?",
+    "2": "What were the couplings between the planetary chemical/thermodynamic environment and [origin of life] factors such as early metabolism?",
+    "3": "Are there habitable environments beyond Earth?",
+    "4": "Is life a universal phenomenon?",
+    "5": "What were the first energy sources (disequilibria) for life, and how were they used?",
+    "6": "What were the mechanisms of energy conservation (conversion) used by early life to organize material through the dissipation of disequilibria?",
+    "7": "How stable were the first biomolecules, and in what fraction of contemporary values were these first biomolecules present?",
+    "8": "How did the first organisms accommodate the continual refreshment of unstable molecules within their metabolisms?",
+    "9": "Were early organisms inefficient (requiring large amounts of substrate to survive) or perhaps drastically different?",
+    "10": "How does proto-metabolism (abiotic autocatalytic cycles) connect to the putative RNA world?",
+    "11": "Is there empirical evidence for a diversity of abiotic autocatalytic cycles other than, for example, the classic formose reaction?",
+    "12": "Were the [origins of life] the result of selection within a vast chemo-diversity?",
+    "13": "What is the path for prebiotic RNA monomer synthesis?",
+    "14": "Can we create minimal RNA life in the laboratory?",
+    "15": "Can we select and characterize a replicase composed of alternate biopolymers and test their fitness?",
+    "16": "How does life's information-carrying system emerge?",
+    "17": "How were critical metabolisms autochthonously generated/organized on Hadean Earth?",
+    "18": "Were the first energy transducers (ion pumps, electron bifurcation, phosphorylation complexes) different than today's, or was there preexisting functionality?",
+    "19": "What is the role of death and extinction in emergence of life?",
+    "20": "Were cognition and consciousness inevitable?"
+  }
+}

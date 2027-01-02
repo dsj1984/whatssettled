@@ -1,0 +1,16 @@
+{
+  "doi": "10.1038/s41467-018-02876-y",
+  "published": "2018-02-27",
+  "title": "Biological methane production under putative Enceladus-like conditions",
+  "authors": "Taubner et al. (2018)",
+  "results": {
+    "methane": {
+      "title": "Can microbes from Earth make methane under conditions like those expected on Saturn's moon Enceladus?",
+      "topic": "Life on icy moons",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "can produce CH4 under physicochemical conditions extrapolated for Enceladus",
+      "finding": "Here we show that a methanogenic archaeon, Methanothermococcus okinawensis, can produce CH4 under physicochemical conditions extrapolated for Enceladus."
+    }
+  }
+}

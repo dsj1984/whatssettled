@@ -1,0 +1,19 @@
+{
+  "doi": "10.3389/fpsyg.2018.02580",
+  "published": "2018-12-18",
+  "title": "Can Touchscreen Devices be Used to Facilitate Young Children’s Learning? A Meta-Analysis of Touchscreen Learning Effect",
+  "authors": "Xie et al. (2018)",
+  "results": {
+    "learning": {
+      "title": "Can children under six learn from a touchscreen?",
+      "topic": "Screens",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "a significant touchscreen learning effect",
+      "finding": "The overall analysis showed a significant touchscreen learning effect (d = 0.46), indicating that young children indeed benefited from touchscreen learning.",
+      "effect": "Cohen's d 0.46",
+      "studies": 36,
+      "participants": 4206
+    }
+  }
+}

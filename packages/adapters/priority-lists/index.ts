@@ -45,7 +45,7 @@ function idOf(name: string): string {
 
 export const adapter = defineAdapter({
   manifest,
-  parserVersion: '12',
+  parserVersion: '13',
 
   parse(item) {
     const id = idOf(item.name);

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3389/fmicb.2020.579156",
+  "published": "2020-10-14",
+  "title": "No Effect of Microgravity and Simulated Mars Gravity on Final Bacterial Cell Concentrations on the International Space Station: Applications to Space Bioproduction",
+  "authors": "Santomartino et al. (2020)",
+  "results": {
+    "gravity": {
+      "title": "Do fewer bacteria grow in a culture in space or under the gravity of Mars than on Earth?",
+      "topic": "Life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "no significant differences in final cell counts",
+      "finding": "Despite the different sedimentation rates predicted, we found no significant differences in final cell counts and optical densities between the three gravity regimens on the ISS."
+    }
+  }
+}

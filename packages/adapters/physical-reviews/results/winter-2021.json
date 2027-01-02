@@ -1,0 +1,16 @@
+{
+  "doi": "10.1098/rstb.2020.0400",
+  "published": "2021-11-01",
+  "title": "Rethinking the frequency code: a meta-analytic review of the role of acoustic body size in communicative phenomena",
+  "authors": "Winter et al. (2021)",
+  "results": {
+    "polite": {
+      "title": "Do people raise the pitch of their voice to be polite?",
+      "topic": "Voice",
+      "subfield": "3102",
+      "result": "not_replicated",
+      "word": "voice pitch is on average lower when speakers speak politely",
+      "finding": "While we find evidence for cross-cultural variation, voice pitch is on average lower when speakers speak politely, contrary to what the frequency code predicts."
+    }
+  }
+}

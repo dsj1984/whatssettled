@@ -773,6 +773,179 @@ const ALSO_BY_TITLE: readonly {
       /\b(?:psychotherap\w+|cognitive[- ]behaviou?ral|talking therap\w+|psychological (?:interventions?|treatments?|therap\w+)|exposure therapy)\b/i,
     from: ['medicine', 'mental-health/psychiatry'],
   },
+  {
+    part: 'own:semiconductors',
+    words:
+      /\b(?:perovskite solar|silicon (?!dioxide|carbide|anode)|(?:computer|memory|silicon|brain-like) chips?|quantum dots?|graphene)\b/i,
+    from: [
+      'computer-science/hardware-and-architecture',
+      'electrical-engineering/electronics',
+      'energy/renewable-energy-sustainability-and-the-environment',
+      'materials/electronic-optical-and-magnetic-materials',
+      'materials/materials-chemistry',
+    ],
+  },
+  {
+    part: 'own:nanotechnology',
+    words: /\b(?:nano(?!h|m\b|second)\w+|quantum dots?|graphene)\b/i,
+    from: [
+      'chemical-engineering',
+      'chemistry/physical-and-theoretical-chemistry',
+      'energy',
+      'materials',
+      'physics/condensed-matter-physics',
+      'physics/measurement',
+      'physics/plasma',
+    ],
+  },
+  {
+    // Biomedical engineering.
+    part: '2204',
+    words:
+      /\b(?:stents?|prosthe(?:sis|ses|tic)|pacemakers?|defibrillators?|(?:cochlear|dental|bone conduction|steroid) implants?|hearing aids?|exoskeletons?|insulin pumps?|brain-computer|tissue engineering|heart valves?(?! disease)|braces|aligners|3D[- ]printed (?:dental|zirconia)|microprocessor knees)\b/i,
+    from: ['computer-science', 'medicine', 'neuroscience'],
+  },
+  {
+    // How people use computers.
+    part: '1709',
+    words:
+      /\b(?:chatbots?|social robots?|people and (?:AI|robots)|human-AI|self-driving cars? (?:signal|need)|toward self-driving|charts? (?:placed|that can)|visuali[sz]ations?|trust (?:in AI|an? AI)|(?:robots|AI) .*understandable explanations|understandable explanations|user (?:trust|motivations)|what do users|types of users|health apps?|self-help apps?|an app or the car)\b/i,
+    from: [
+      'artificial-intelligence',
+      'computer-science',
+      'medicine',
+      'mental-health',
+      'psychology',
+      'public-health',
+      'transportation',
+    ],
+  },
+  {
+    // Demography.
+    part: '3317',
+    words:
+      /\b(?:birth rates?|(?:fertility|family) (?:expectations|decline)|contraception on fertility|childless\w*|child marriage|married persons|marriage (?:bans|duration|market|effect|networks)|divorced?|cohabit\w*|having children|family size|(?<!active )life expectancy among|mortality, and migration)\b/i,
+    from: [
+      'economics',
+      'education/college-and-careers',
+      'public-health',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:migration',
+    words:
+      /\b(?:(?:forced|labor|returns to|facilitating) migration|migration (?:bias|processes)|emigrat\w*|immigration|migration, multiculturalism|importan\w+ is migration)\b/i,
+    from: [
+      'criminology',
+      'economics',
+      'environment',
+      'hydrology/water-use',
+      'law-and-politics',
+      'social-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:life-beyond-earth',
+    words:
+      /\b(?:origins? of life|habitab\w+|habitable zone|biosignatures?|biological precursor|alien minds|aliens|life found beyond earth|last universal common ancestor|(?:water|ocean) sterile|molecules of life)\b/i,
+    from: ['aerospace', 'ancient-life', 'astronomy', 'biology', 'decision-sciences', 'ecology'],
+  },
+  {
+    part: 'own:fluids',
+    words:
+      /\b(?:turbulen\w+|hydrodynamic (?!limits)\w*|hydrodynamics|vort(?:ex|ices) in plasma|rogue waves|ocean waves|breaking waves?|boundary layers?(?=\]| over)|cavitation|rising bubbles|supercritical fluids|waves seen on wings|shock wave on a wing|(?:near|at) the speed of sound|stirs the gas|multicomponent fluids|fluid behavior|generate fluid flow|flow simulations|blood flow|flow over|flow-induced|(?:breaking|extreme) wave|wakes of|waves push|active flows|debris flow|drops slide)\b/i,
+    from: [
+      'astronomy',
+      'biology/biophysics',
+      'chemical-engineering',
+      'computer-science/computational-science',
+      'earth-science/geophysics',
+      'energy',
+      'engineering',
+      'hydrology/water-use',
+      'materials/surfaces-coatings-and-films',
+      'oceanography',
+      'physics/nuclear-and-high-energy-physics',
+      'physics/plasma',
+      'physics/soft-matter',
+      'weather',
+    ],
+  },
+  {
+    // Acoustics.
+    part: '3102',
+    words:
+      /\b(?:noise|sonar|acoustic signatures|ultrasonic|mysterious sound|concert hall|violin sounds|sound of a stradivari|sounds of a 3D printer|noisy, echoing|cues in a sound|scores of how close a sound|noisy place)\b/i,
+    from: [
+      'aerospace',
+      'computer-science/signal-processing',
+      'engineering',
+      'music',
+      'public-health',
+      'zoology/animals',
+    ],
+  },
+  {
+    // Communication.
+    part: '3315',
+    words:
+      /\b(?:social media|mass media|media (?:messages|coverage)|news media|television(?! camera|.*surveillance)|messages against|credibility of news|facebook|twitter)\b(?!.*\bCCTV\b)/i,
+    from: [
+      'business/marketing',
+      'criminology',
+      'law-and-politics',
+      'medicine/health-informatics',
+      'mental-health',
+      'psychology',
+      'public-health',
+      'sociology',
+    ],
+  },
+  {
+    // Soil science.
+    part: '1111',
+    words: /\bsoils?\b(?!.* Project”)/i,
+    from: [
+      'climate',
+      'conservation',
+      'ecology',
+      'environment',
+      'hydrology/droughts',
+      'plant-science',
+    ],
+  },
+  {
+    // Forestry.
+    part: '1107',
+    words:
+      /\b(?:(?<!kelp |mangrove |rain)forests?(?! (?:rings|catchment))|logging|planting trees|deforestation)\b/i,
+    from: [
+      'climate',
+      'conservation/nature-conservation',
+      'ecology/ecosystems',
+      'environment',
+      'hydrology/floods',
+      'hydrology/rivers',
+      'hydrology/water-use',
+    ],
+  },
+  {
+    // Questions that studies and trials answer, where the other part holds programs that were run.
+    part: 'own:cyber-threats',
+    words:
+      /\b(?:jailbreak\w*|backdoor(?:s|ed)?|poisoning attacks?|prompt injection|system prompts|cyber(?:attacks?| security)|phishing|watermark\w*|extraction attacks?|inference attacks?|secure code|secure coding|security holes|secure software|security research|security and privacy|information security|algorithmic secrets|AI security|differential privacy|contextual privacy|developer privacy|private data|privacy (?:protection|of users)|carry out an attack|guard a chatbot|resistance to attacks|vulnerable to attacks|against attacks|to attack\?|harder to attack|(?:machine|model) unlearning|unlearn|private photos|resist tampering|resists quantum|reduce fraud|non-robust)\b/i,
+    from: [
+      'artificial-intelligence',
+      'business',
+      'computer-science',
+      'decision-sciences/information-systems-and-management',
+      'software',
+      'sociology/society',
+    ],
+  },
 ];
 
 /** Fields that were a part of a larger one. A rule that looks in the larger one means them too. */
@@ -813,7 +986,13 @@ export function alsoByTitle(places: readonly Place[], title: string): Place[] {
     ({ words, from }) => [...ids].some((id) => isIn(id, from)) && words.test(title),
   )
     .flatMap(({ part }) => placeOfCode(part) ?? [])
-    .filter(({ tier, rows }) => tier === places[0]?.tier && !ids.has(rows.at(-1)?.id ?? ''));
+    .filter(({ tier, rows }) => {
+      const id = rows.at(-1)?.id ?? '';
+      if (tier !== places[0]?.tier || ids.has(id)) return false;
+      // Two rules can lead to the same part.
+      ids.add(id);
+      return true;
+    });
 }
 
 /** The narrower place that a title leads to, or the same place. */
