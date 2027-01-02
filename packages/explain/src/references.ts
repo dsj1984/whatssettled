@@ -165,7 +165,7 @@ export function createReferenceReader(http: HttpClient): ReferenceReader {
     },
 
     async readSourceFile(url, commit) {
-      const match = /^https:\/\/github\.com\/([^/]+\/[^/]+)\/blob\/([^/]+)\/(.+?)(?:#.*)?$/.exec(
+      const match = /^https:\/\/github\.com\/([^/]+\/[^/]+)\/blob\/([^/]+)\/([^#]+)(?:#.*)?$/.exec(
         url,
       );
       if (!match) return null;
