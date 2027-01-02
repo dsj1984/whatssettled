@@ -1,4 +1,5 @@
 import {
+  ALL_CODES,
   type Field,
   fieldByNumber,
   OPEN_FIELDS,
@@ -203,4 +204,11 @@ export function placesOfCode(code: string): Place[] {
   if (code === COGNITIVE_NEUROSCIENCE) return [place, inPsychology(place)];
   // Mathematics had its row before it had a number, and that row stays as it is.
   return [place.field === '26' ? { ...place, rows: [ROOT_FIELD, ...place.rows.slice(1)] } : place];
+}
+
+/** The ID of every field and subject that a page can be in today. */
+export function everyFieldId(): Set<string> {
+  const codes = [...ALL_CODES, ...Object.keys(MSC).map((code) => `msc:${code}`)];
+  const places = codes.flatMap(placesOfCode).filter(({ field }) => isOpenField(field));
+  return new Set(places.flatMap(({ rows }) => rows.map(({ id }) => id)));
 }

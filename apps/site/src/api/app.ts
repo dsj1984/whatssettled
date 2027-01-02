@@ -215,6 +215,15 @@ api.get('/changes', async (c) => {
 
 api.get('/sources', async (c) => reply(c, { items: await c.get('repository').list('sources') }));
 
+api.get('/fields', async (c) => {
+  const repository = c.get('repository');
+  const [domains, items] = await Promise.all([
+    repository.list('domains'),
+    repository.list('fields'),
+  ]);
+  return reply(c, { domains, items });
+});
+
 api.all('/*', () => {
   throw new ApiError(
     'not-found',

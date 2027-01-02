@@ -34,6 +34,7 @@ import type {
   SourceItem,
   StatementOut,
 } from './contract.ts';
+import { domainItems, fieldItems } from './fields.ts';
 import { bitsFile, ROWS_PER_FILE, rowsFile, toBits } from './lists.ts';
 import type { ListMeta, LongLists, Meta, ShortLists } from './stored.ts';
 
@@ -295,9 +296,10 @@ function sourceItems(index: SiteIndex): SourceItem[] {
 }
 
 function* shortLists(lists: ShortLists): Generator<ApiFile> {
-  for (const row of lists.changes) checkRow('changes', row);
-  for (const row of lists.sources) checkRow('sources', row);
-  for (const [name, rows] of Object.entries(lists)) yield [`${name}.json`, JSON.stringify(rows)];
+  for (const name of ['changes', 'sources', 'domains', 'fields'] as const) {
+    for (const row of lists[name]) checkRow(name, row);
+    yield [`${name}.json`, JSON.stringify(lists[name])];
+  }
 }
 
 type Filter<T> = [name: string, values: readonly string[], has: (row: T, value: string) => boolean];
@@ -340,7 +342,12 @@ export function* buildApiFiles(
   const discrepancyRows = listDisagreements(index).map(({ id }) =>
     discrepancyItem(index, must(discrepancies, id)),
   );
-  const short: ShortLists = { changes: changeItems(index), sources: sourceItems(index) };
+  const short: ShortLists = {
+    changes: changeItems(index),
+    sources: sourceItems(index),
+    domains: domainItems(index),
+    fields: fieldItems(index),
+  };
   const problemFilters: Filter<ProblemItem>[] = [
     [
       'field',

@@ -22,6 +22,8 @@ const CHECKS: Check[] = [
   { path: '/p/P999999999', status: 404, type: 'text/html', contains: '</html>' },
   { path: '/api/v1/problems?limit=1', status: 200, type: 'application/json', contains: '"P' },
   { path: '/api/v1/openapi.json', status: 200, type: 'application/json', contains: '/status' },
+  { path: '/api/v1/fields', status: 200, type: 'application/json', contains: '"mathematics"' },
+  { path: '/llms.txt', status: 200, type: 'text/plain', contains: '/api/v1/fields' },
   { path: '/api/v1/not-an-endpoint', status: 404, type: 'application/problem+json' },
 ];
 

@@ -1,4 +1,12 @@
-import type { ChangeItem, DiscrepancyItem, Position, ProblemItem, SourceItem } from './contract.ts';
+import type {
+  ChangeItem,
+  DiscrepancyItem,
+  DomainItem,
+  FieldItem,
+  Position,
+  ProblemItem,
+  SourceItem,
+} from './contract.ts';
 
 // The files that the build writes and the Worker reads. They are not public API
 // and can change with any deploy, because both sides are deployed together.
@@ -53,4 +61,6 @@ export interface LongLists {
 export interface ShortLists {
   changes: ChangeItem[];
   sources: SourceItem[];
+  domains: DomainItem[];
+  fields: FieldItem[];
 }
