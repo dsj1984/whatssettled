@@ -95,6 +95,7 @@ const DESCRIPTIONS: Readonly<Record<string, string>> = {
   theory: 'Algorithms, complexity classes and the limits of computation',
   'computational-theory-and-mathematics': 'Algorithms, complexity and computable problems',
   games: 'Who wins board games with perfect play, and research on games',
+  'cyber-threats': 'What studies found on attacks, privacy and the people who face them',
   security: 'Attacks, defenses and privacy, and whether published results can be reproduced',
   systems: 'Databases, networks and operating systems, and whether results can be reproduced',
   robotics: 'Robots that move, handle things and work with people',
