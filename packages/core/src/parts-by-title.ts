@@ -62,6 +62,21 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
     ['gravitational-waves', /\bbinary black hole\b/i],
     ['space-signals', /\b(?:gamma-ray bursts?|cosmic rays?)\b/i],
   ],
+  climate: [
+    [
+      'climate-action',
+      /\b(?:blue carbon|biochar|charcoal|rock dust|restor(?:ed|ing)|(?:planted|planting) salt marshes|nitrous oxide|covering farm soil|act(?:ing)? on climate change|carbon (?:capture|sequestration)|net zero transition|climate tech|reducing emissions|designating protected)\b/i,
+    ],
+    [
+      'ice-and-sea-level',
+      /\b(?:glaciers?|ice sheets?|ice records|(?:land|sea)[- ]ice|gaining ice|permafrost|snow\w*|skiing|sea[- ]levels?|sea (?:\w+ )?(?:rising|fall)|rise of the sea|clathrates|coastal (?:flooding|erosion|risks)|low-lying)\b/i,
+    ],
+    [
+      'climate-effects',
+      /^Climate risk:|\b(?:ecosystems?|ecological|species|biodiversity|crops?|cropland|agricultur\w+|food|forests?|(?:wild)?fires?|marine|coral|birds|insects|flowers|plants|vegetation|tundra|animals?|droughts?|drylands?|aridity|floods?|flooding|water|rain(?:fall|s)?|precipitation|heat ?waves?|extreme|hurricanes|hazards?|pollen|infrastructure|impacts?|tipping|working lands|supply chains|resilience|economic crime|environmental status)\b/i,
+    ],
+    ['warming', ANY],
+  ],
   'hydrology/water-use': [
     ['oceanography', /\b(?:marine|offshore|oceans?|seas?)\b/i],
     ['droughts', /\bdroughts?\b/i],
@@ -71,7 +86,7 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
       /\b(?:rivers?|riverine|riverbed|streams?|lakes?|\w*hydropeak\w*|environmental flows|macroinvertebrates)\b/i,
     ],
   ],
-  // Lands that old maps show and nobody finds say nothing about cities or maps of today.
+  // Lands that old maps show and nobody finds belong to history.
   'urban-planning/geography': [
     [
       'phantom-islands',
@@ -760,7 +775,7 @@ const ALSO_BY_TITLE: readonly {
     part: '2805',
     words:
       /\b(?:brain|neural|neuro(?:cognitive|imaging)|cort(?:ex|ical)|cortico-limbic|hippocamp\w+|fMRI|EEG|transcranial|error-related)\b/i,
-    from: ['psychology/cognitive-neuroscience'],
+    from: ['psychology/memory-and-perception'],
   },
   {
     part: '2806',
@@ -944,6 +959,21 @@ const ALSO_BY_TITLE: readonly {
       'decision-sciences/information-systems-and-management',
       'software',
       'sociology/society',
+    ],
+  },
+  {
+    // Cities and planning. Animals in cities and the health of their people stay where they are.
+    part: '3322',
+    words:
+      /\b(?:(?:coastal|do) cities|city mobility|(?<!rural and )urban (?:agriculture|air|coastal|experiments|flood|planning|population|regeneration|scale|trail)|spatial planning|housing environment|blue-green infrastructure|streets? (?:is redesigned|are closed|noticeably)|neighborhoods that are|lower the amount of traffic|30 km\/h|speed limits in towns|low emission zones|(?:walking and|walking or) cycling|road space|building more roads|use their cars less|traffic calming)\b/i,
+    from: [
+      'agriculture-and-biology/horticulture',
+      'energy',
+      'hydrology/water-use',
+      'natural-hazards/floods',
+      'public-health/population-health',
+      'transportation',
+      'weather/atmosphere',
     ],
   },
 ];

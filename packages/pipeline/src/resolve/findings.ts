@@ -74,7 +74,7 @@ export function placeOf(
     const subfield =
       subjects.find((each) => NARROWER[broad]?.includes(each.subfield))?.subfield ?? broad;
     const found = placeOfSubfield(subfield);
-    const place = found && subfield === COGNITIVE_NEUROSCIENCE ? inPsychology(found) : found;
+    const place = subfield === COGNITIVE_NEUROSCIENCE ? inPsychology() : found;
     if (!place || !tiers.includes(place.tier) || !isOpen(place.field)) continue;
     if (place.field !== PSYCHOLOGY && isMedical && NEAR_HEALTH.includes(field)) continue;
     return place;

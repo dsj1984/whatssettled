@@ -75,12 +75,12 @@ it('goes by an illness in the title where the subject is people', () => {
     ],
     fields: [
       field('psychology', null, 'fields/32'),
-      field('psychology/cognitive-neuroscience', 'psychology', 'subfields/2805'),
+      field('psychology/memory-and-perception', 'psychology', 'subfields/2805'),
       field('zoology', null, null),
     ],
     problem_fields: [
-      { problem_id: 'P1', field_id: 'psychology/cognitive-neuroscience' },
-      { problem_id: 'P2', field_id: 'psychology/cognitive-neuroscience' },
+      { problem_id: 'P1', field_id: 'psychology/memory-and-perception' },
+      { problem_id: 'P2', field_id: 'psychology/memory-and-perception' },
       { problem_id: 'P3', field_id: 'zoology' },
     ],
   });

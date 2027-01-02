@@ -14,6 +14,7 @@ it('files theoretical computer science in mathematics first, and in computer sci
   const both = ['mathematics/computer-science', 'computer-science/theory'];
   expect(leaves('msc:68')).toEqual(both);
   expect(leaves('2614')).toEqual(both);
+  expect(leaves('2613')).toEqual(leaves('msc:62'));
   expect(new Set(placesOfCode('msc:68').map(({ tier }) => tier))).toEqual(new Set(['formal']));
   expect(leaves('msc:11')).toEqual(['mathematics/number-theory']);
 });
@@ -29,7 +30,7 @@ it('files operations research in mathematics first, and with the science of deci
 it('files questions of cognitive neuroscience beside the papers, which are in psychology', () => {
   expect(leaves('2805')).toEqual([
     'neuroscience/cognitive-neuroscience',
-    'psychology/cognitive-neuroscience',
+    'psychology/memory-and-perception',
   ]);
 });
 
