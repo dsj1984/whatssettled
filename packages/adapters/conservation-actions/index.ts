@@ -6,7 +6,7 @@ import { manifest } from './manifest.ts';
  * that the book gives an action, after the chapter, since one action can be in two chapters. */
 export const adapter = defineAnswerLists({
   manifest,
-  parserVersion: '1',
+  parserVersion: '2',
   keyPrefix: 'conservation-actions',
   guards: { minRecords: 1400, maxChangePct: 10, maxGonePct: 5 },
 });
