@@ -184,10 +184,12 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `health-reviews` | The conclusions of 249 reviews and guidelines, in this repository | Copied once | Pages for what works in health, positions | Root |
 | `va-dod-guidelines` | 727 recommendations of 28 treatment guidelines of the US Departments of Veterans Affairs and Defense, in this repository | Copied once | Pages for whether a treatment helps, positions | Root |
 | `livertox` | 1,070 drugs and herbs of LiverTox, in this repository | Copied once | Pages for whether a drug harms the liver, positions | Root |
+| `cpic` | The pairs of a gene and a drug of the Clinical Pharmacogenetics Implementation Consortium, one request | Once a week | Pages for whether a gene matters for how a drug works, positions | Root |
 | `fda-dilirank` | 958 drugs of the FDA's DILIrank, in this repository | Copied once | Positions on the pages of `livertox` | Root |
 | `life-reviews` | The conclusions of 139 reviews of studies, in this repository | Copied once | Pages for animals, plants, insects and what helps nature recover, positions | Root |
 | `body-reviews` | The conclusions of 25 reviews of studies, in this repository | Copied once | Pages for how the body and the brain are built, grow, work and age, positions | Root |
 | `esa-delistings` | The US Fish and Wildlife Service's list of species taken off the endangered list | Once a month | Pages for species that recovered or died out, positions | Root |
+| `esa-reviews` | Two reports of the US Fish and Wildlife Service: petitions, and the status of species today | Once a week | Pages for whether a species needs protection, positions | Root |
 | `activity-guidelines`, `dietary-guidelines` | The conclusions of the expert panels behind the US guidelines on exercise (2018) and diet (2025), in this repository | Copied once | Pages for what exercise and food do, positions | Root |
 | `ipbes` | The rated statements of the global assessment of nature (2019), in this repository | Copied once | Pages for the state of nature, positions | Root |
 | `epa-lead` | The verdicts of the EPA's assessment of lead (2024), in this repository | Copied once | Pages for what lead does, positions | Root |
@@ -204,6 +206,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `recall-investigations` | 1,416 closed investigations of the US road safety agency, in this repository | Copied once | Pages for parts of a vehicle, with the investigations that led to a recall listed on them, positions | Root |
 | `safer-chemicals` | 984 cleaning ingredients that the US environment agency judged, in this repository | Copied once | Pages for uses of an ingredient, with how each was judged | Root |
 | `england-waters` | The 2025 grades of 4,919 waters in England, in this repository | Copied once | Pages for river catchments, with the grade of each water listed on them, positions | Root |
+| `us-waters` | The US Environmental Protection Agency's findings on polluted waters, counted by state, in this repository | Copied once | Pages for whether the polluted waters of a state recover, positions | Root |
 | `band-gaps` | The measured band gaps of 1,467 compounds, in this repository | Copied once | Pages for kinds of compounds, with each measurement listed on them, positions | Root |
 | `marine-families` | The World Register of Marine Species, from GBIF's interface, about 300 requests | Once a month | Pages for families of marine species, with a count of the species and the names in doubt, positions | Root |
 | `marine-species` | Four groups of the World Register of Marine Species, in this repository | Copied once | Pages for sharks, rays, squids and octopuses, positions | Root |
@@ -245,6 +248,7 @@ The [audit](data-source-audit.md) has the full facts. This table is the build co
 | `particle-measurements` | The database of the [Review of Particle Physics](https://pdg.lbl.gov/2026/api/index.html), in this repository | Copied once | Pages for 54 properties of particles on which experiments do not agree, positions | Root |
 | `physical-reviews` | The conclusions of 153 papers, in this repository | Copied once | Pages for water, carbon removal, materials, chemical engineering, energy, forensic science and how well laboratories agree, positions | Root |
 | `accident-investigations` | The causes in 131 reports of the US National Transportation Safety Board, in this repository | Copied once | Pages for what caused crashes, fires, collapses and leaks of planes, ships, trains, roads, bridges and pipelines, positions | Root |
+| `uk-accident-reports` | The search of GOV.UK, for the reports of the UK's air, rail and marine accident branches | Once a week | Pages for what caused an accident, where the summary says so, positions | Root |
 | `power-failures` | The causes of 35 large blackouts, from Wikipedia, in this repository | Copied once | Pages for why the power failed, positions | Root |
 | `engineering-reviews` | The conclusions of 133 papers, in this repository | Copied once | Pages for the power grid, factories, machines, buildings, transport, road safety, devices for the body and waste, positions | Root |
 | `chemical-accidents` | 58 closed investigations of the US Chemical Safety Board, in this repository | Copied once | Pages for what caused fires, explosions and toxic leaks, positions | Root |

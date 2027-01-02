@@ -303,18 +303,6 @@ export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
     how: 'Doctors report liver injury in people who took the drug, and experts judge whether the drug or something else caused it. The injury is often so rare that studies before approval do not find it. The more reports fit the same pattern, the surer the link.',
     why: 'Harm to the liver is one of the main reasons why medicines are withdrawn or get a warning. A known link helps doctors to recognize an injury early. That a drug can harm the liver does not say how often it does, and it is no reason to stop a medicine without asking a doctor.',
   },
-};
-
-/** The question of an entry whose title only names a thing, for the collections that have such. */
-const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> = {
-  'crime-programs': (title) => {
-    const [, program, outcome] = /^Effect of (“.+”) on (.+)$/.exec(title) ?? [];
-    return program && outcome ? `What effect does ${program} have on ${outcome}?` : null;
-  },
-  'proof-topics': (title) => `Which results about “${title}” have a proof that a computer checked?`,
-  'test-scores': () =>
-    'Does somebody else who runs this test get the score that the maker reported?',
-  reruns: () => 'When others run the program of this paper again, do they get the same results?',
   'gene-drugs': {
     how: 'People carry different versions of the same gene. Researchers compare how much of a drug stays in the blood, how well it works and how often it harms, between people with one version and people with another. Rare versions need very large studies, so many pairs rest on a few small ones.',
     why: 'The same drug can help one person and harm the next. Where a gene explains that, a test can warn in advance. Where it does not, a test only costs time and money.',
@@ -327,6 +315,18 @@ const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> =
     how: 'Each state measures chemicals, bacteria and life in its waters and compares them with its own standards. A water that fails goes on a list. It leaves the list when new measurements meet the standard. Many stretches are tested only every few years.',
     why: 'People drink from these waters, swim and fish in them. The list decides where a plan to cut pollution must be made. A water that meets the standards again shows that damage can be undone.',
   },
+};
+
+/** The question of an entry whose title only names a thing, for the collections that have such. */
+const QUESTIONS: Partial<Record<SeriesSlug, (title: string) => string | null>> = {
+  'crime-programs': (title) => {
+    const [, program, outcome] = /^Effect of (“.+”) on (.+)$/.exec(title) ?? [];
+    return program && outcome ? `What effect does ${program} have on ${outcome}?` : null;
+  },
+  'proof-topics': (title) => `Which results about “${title}” have a proof that a computer checked?`,
+  'test-scores': () =>
+    'Does somebody else who runs this test get the score that the maker reported?',
+  reruns: () => 'When others run the program of this paper again, do they get the same results?',
 };
 
 export function collectionQuestion(kind: SeriesSlug | null, title: string): string | null {
