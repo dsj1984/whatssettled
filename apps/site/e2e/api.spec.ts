@@ -16,6 +16,12 @@ test('the API answers beside the files', async ({ request }) => {
   expect(await schema.json()).toMatchObject({ openapi: '3.1.0' });
 });
 
+test('llms.txt says in plain text what is here', async ({ request }) => {
+  const response = await request.get('/llms.txt');
+  expect(response.headers()['content-type']).toMatch(/^text\/plain/);
+  expect(await response.text()).toContain('https://whatssettled.com/api/v1/fields');
+});
+
 test('unknown API and download addresses answer in JSON', async ({ request }) => {
   for (const path of ['/api/v1/nothing', '/downloads/latest/nothing.gz']) {
     const response = await request.get(path);

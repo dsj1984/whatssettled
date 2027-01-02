@@ -91,10 +91,11 @@ field. Both are made from the code in `apps/site/src/api/`.
 | `/api/v1/problems?field=&headline=` | A list |
 | `/api/v1/discrepancies?type=&source=` | A list |
 | `/api/v1/changes?since=` | A list, newest first |
+| `/api/v1/fields` | Every domain, field and subject, with its ID, counts and sources |
 | `/api/v1/sources` | Sources, last run, license |
 
 `POST /mcp` gives AI agents the same answers, and search, over the Model Context
-Protocol. The tools are in `apps/site/src/api/mcp.ts`, the protocol is in `packages/mcp`, and
+Protocol. `/llms.txt` points agents to all of this in one page. The tools are in `apps/site/src/api/mcp.ts`, the protocol is in `packages/mcp`, and
 [ADR 0017](design/decisions/0017-agent-endpoint.md) says why it has no SDK. Tools
 may be added. Do not rename one, because people list them in their settings.
 

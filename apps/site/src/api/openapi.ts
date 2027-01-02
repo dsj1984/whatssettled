@@ -14,6 +14,7 @@ const NAMES = {
   DiscrepancyList: contract.discrepancyList,
   ChangeList: contract.changeList,
   SourceList: contract.sourceList,
+  FieldList: contract.fieldList,
   ProblemDetails: contract.problemDetails,
   Headline: contract.headline,
   Position: contract.positionOut,
@@ -23,6 +24,8 @@ const NAMES = {
   DiscrepancyItem: contract.discrepancyItem,
   ChangeItem: contract.changeItem,
   SourceItem: contract.sourceItem,
+  DomainItem: contract.domainItem,
+  FieldItem: contract.fieldItem,
 } as const;
 for (const [id, schema] of Object.entries(NAMES)) answers.add(schema, { id });
 
@@ -132,7 +135,12 @@ export function openApiDocument(origin: string) {
         'Problems, the featured ones first',
         'ProblemList',
         [
-          parameter('field', 'query', 'A field such as mathematics/number-theory', text),
+          parameter(
+            'field',
+            'query',
+            'A field or subject such as mathematics/number-theory. `/fields` lists them',
+            text,
+          ),
           parameter('headline', 'query', 'The rule behind the headline of a main statement', {
             type: 'string',
             enum: HEADLINE_RULES,
@@ -195,6 +203,13 @@ export function openApiDocument(origin: string) {
         'ChangeList',
         [parameter('since', 'query', 'A date or time such as 2026-12-24', text), ...paging],
         LIST_ERRORS,
+      ),
+      '/fields': get(
+        'listFields',
+        'Every domain, field and subject, with what we hold on each and from which sources',
+        'FieldList',
+        [],
+        {},
       ),
       '/sources': get('listSources', 'What we read, when, and its license', 'SourceList', [], {}),
     },

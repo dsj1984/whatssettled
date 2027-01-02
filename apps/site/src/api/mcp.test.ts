@@ -151,6 +151,7 @@ describe('earlier protocols', () => {
       'search_problems',
       'get_status',
       'get_problem',
+      'list_fields',
       'list_changes',
     ]);
     const call = request('tools/call', { name: 'get_problem', arguments: { id: 'P903' } });
@@ -189,6 +190,17 @@ describe('tools', () => {
     const none = await use('get_status', { ref: 'nobody:0' });
     expect(none).toMatchObject({ isError: true });
     expect(JSON.parse(none.text).status).toBe(404);
+  });
+
+  it('list the fields first, and the subjects and sources of one on request', async () => {
+    const all = JSON.parse((await use('list_fields', {})).text);
+    expect(all.domains).toHaveLength(6);
+    expect(all.fields.map(({ id }: { id: string }) => id)).toContain('mathematics');
+    expect(all.fields.every(({ parent }: { parent: null }) => parent === null)).toBe(true);
+    const one = JSON.parse((await use('list_fields', { field: 'mathematics' })).text);
+    expect(one.field.sources[0]).toMatchObject({ id: expect.any(String) });
+    expect(one.subjects.map(({ id }: { id: string }) => id)).toContain('mathematics/number-theory');
+    expect(await use('list_fields', { field: 'astrology' })).toMatchObject({ isError: true });
   });
 
   it('say what is wrong with an argument', async () => {

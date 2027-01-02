@@ -6,6 +6,7 @@ import { Catalog } from '../explore/catalog.ts';
 import { inlineToText } from '../lib/text.ts';
 import { readAsset } from '../packs/read.ts';
 import { type ApiBindings, api, isOverLimit } from './app.ts';
+import type { FieldItem, FieldList } from './contract.ts';
 
 // The same answers as /api/v1, for AI agents, over the Model Context Protocol. It only reads.
 // The protocol itself is in packages/mcp. See ADR 0017.
@@ -65,6 +66,25 @@ async function search(c: McpContext, args: JsonObject): Promise<string> {
   });
 }
 
+/** All of it is too long for a model to read at once, so it comes in two steps. */
+async function listFields(c: McpContext, args: JsonObject): Promise<string> {
+  const { domains, items, ...stamp } = JSON.parse(await ask(c, '/fields')) as FieldList;
+  const short = ({ url: _, sources, ...item }: FieldItem) => ({ ...item, sources: sources.length });
+  if (args.field === undefined) {
+    const fields = items.filter(({ parent }) => parent === null).map(short);
+    return JSON.stringify({
+      domains: domains.map(({ url: _, ...item }) => item),
+      fields,
+      ...stamp,
+    });
+  }
+  const id = textOf(args, 'field');
+  const field = items.find((item) => item.id === id);
+  if (!field) throw new ToolError(`There is no field ${id}. Call this without field for the list.`);
+  const subjects = items.filter(({ parent }) => parent === id).map(short);
+  return JSON.stringify({ field, subjects, ...stamp });
+}
+
 const limitSchema = (most: number) => ({
   type: 'integer',
   minimum: 1,
@@ -102,6 +122,21 @@ const TOOLS: Readonly<Record<string, Tool<McpEnv>>> = {
     required: ['id'],
     readOnly: true,
     run: (c, args) => ask(c, `/problems/${encodeURIComponent(textOf(args, 'id'))}`),
+  },
+  list_fields: {
+    title: 'List fields',
+    description:
+      'What the record covers. Without arguments: every domain and field, with how many problems are open and settled and how many sources there are. With a field such as "physics": its subjects, and its sources by name. Use it to see where there is much or little.',
+    properties: {
+      field: {
+        type: 'string',
+        maxLength: 500,
+        description: 'The ID of a field or a subject, such as physics or physics/plasma',
+      },
+    },
+    required: [],
+    readOnly: true,
+    run: listFields,
   },
   list_changes: {
     title: 'List changes',

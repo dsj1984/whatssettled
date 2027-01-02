@@ -363,6 +363,21 @@ describe('lists', () => {
   });
 });
 
+it('lists the fields with the counts of their lists, and sources that exist', async () => {
+  const answer = contract.fieldList.parse(await (await get('/fields')).json());
+  const sources = contract.sourceList.parse(await (await get('/sources')).json());
+  const known = sources.items.map(({ id }) => id);
+  expect(answer.items.length).toBeGreaterThan(3);
+  for (const { id, problems, open, settled, parent, ...item } of answer.items) {
+    const list = contract.problemList.parse(await (await get(`/problems?field=${id}`)).json());
+    expect(list.total, id).toBe(problems);
+    expect(open + settled, id).toBeLessThanOrEqual(problems);
+    expect(parent, id).toBe(id.includes('/') ? id.split('/')[0] : null);
+    expect(known).toEqual(expect.arrayContaining(item.sources.map((source) => source.id)));
+  }
+  expect(answer.domains.find(({ id }) => id === 'math')?.problems).toBeGreaterThan(0);
+});
+
 describe('serving', () => {
   it('is readable from any site, and cheap to ask again', async () => {
     const first = await get('/sources');
@@ -410,7 +425,7 @@ it('describes every endpoint, with every reference resolved', () => {
     expect(names).toContain(name);
   }
   expect(text).not.toContain('"$ref":"#/$defs');
-  expect(Object.keys(document.paths)).toHaveLength(9);
+  expect(Object.keys(document.paths)).toHaveLength(10);
 });
 
 describe('badges', () => {
