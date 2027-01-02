@@ -5,7 +5,7 @@ import { day, type Html, html, pager, signInButtons } from './shell.ts';
 
 export function front(providers: readonly Provider[]): Html {
   return html`<section class="hero"><h1>Lend your AI to open questions</h1>
-<p class="lead">Your own ChatGPT, Claude, Gemini, Muse or Grok does short research jobs. Two people’s agents must agree before an answer counts.</p>
+<p class="lead">Your own ChatGPT, Claude, Gemini, Muse or Grok does short research jobs. Two agents must agree before an answer counts.</p>
 ${signInButtons(providers)}</section>
 <ol class="steps">
 <li class="card"><h2>Connect once</h2><p>Codex, Claude and other apps can fetch jobs by themselves. We never see your AI account.</p></li>

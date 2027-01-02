@@ -112,7 +112,7 @@ export function indexDataset(data: Dataset, info: DataInfo) {
       ...data.guesses
         .filter((row) => row.kind === 'settled_year' && row.confidence >= ENOUGH_CONFIDENCE)
         .map((row) => [row.problem_id, row.best] as const),
-      // Later, so that a year that two people's agents found counts before a guess.
+      // Later, so that a year that two agents found counts before a guess.
       ...shownAnswers.flatMap((one) =>
         one.kind === 'year' && one.year !== null ? [[one.problem, one.year] as const] : [],
       ),

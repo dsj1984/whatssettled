@@ -32,7 +32,14 @@ import type {
   NewsAnswer,
 } from './answers.ts';
 import { type CopiedTable, type CopyPage, copyPage, putBack } from './copies.ts';
-import { decide, type Given, type Outcome, type QuoteState, type Result } from './rules.ts';
+import {
+  decide,
+  type Given,
+  type Outcome,
+  OWN_PAIR,
+  type QuoteState,
+  type Result,
+} from './rules.ts';
 import {
   ENOUGH_TESTS,
   grade,
@@ -106,7 +113,7 @@ const WRITES: Partial<Record<Company, { never: string; first: string }>> = {
  */
 export const MANY_WAITING = 100;
 /** Raise it when a rule changes that decides jobs, and every answered job is decided again. */
-const RULES = 4;
+const RULES = 5;
 /** The share of all tests of a person that must be right for more than the first step. */
 const NEARLY_ALL = 0.9;
 export const PAGE_SIZE = 50;
@@ -826,13 +833,17 @@ export class Desk {
     const chosen =
       only && this.#isTop(id) ? allowed.filter((kind) => only.includes(kind)) : allowed;
     const rows = this.#store.all(
-      `SELECT id, kind, about FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
+      // What this person's other AI found stays unsaid, so that this one searches for itself.
+      `SELECT id, kind, iif(kind IN ${CHECKED} OR NOT EXISTS (
+           SELECT 1 FROM answers WHERE id = jobs.about AND user_id = ?3), about, NULL) AS about
+         FROM jobs WHERE state = 'open' AND answers < ${ENOUGH_ANSWERS}
          AND kind IN (SELECT value FROM json_each(?1))
          AND (?2 = '[]' OR EXISTS (
            SELECT 1 FROM json_each(jobs.fields) WHERE value IN (SELECT value FROM json_each(?2))))
          AND NOT EXISTS (
            SELECT 1 FROM answers WHERE job_id = jobs.id AND user_id = ?3 AND (
-             jobs.kind NOT IN ${CHECKED}
+             (jobs.kind NOT IN ${CHECKED}
+               AND NOT (?13 AND company != ?4 AND outcome = 'waiting'))
              -- Nobody checks their own work, or says twice that they cannot tell. Whoever wrote
              -- one that was refused may write it again.
              OR (id = jobs.about AND NOT (?6 AND company != ?4))
@@ -874,6 +885,7 @@ export class Desk {
       WRITES[company]?.never ?? '',
       WRITES[company]?.first ?? '',
       this.#waitingDrafts(company) >= MANY_WAITING ? 1 : 0,
+      this.#mayCheckOwn(id) && OWN_PAIR.includes(company) ? 1 : 0,
     );
     const often = isTrusted ? SELDOM : OFTEN;
     for (const row of rows) {
@@ -1206,7 +1218,7 @@ export class Desk {
           user: row.user_id as string,
           trusted: this.isTrusted(row.user_id as string),
           company: row.company as string,
-          checks_own: CHECKED_KINDS.includes(kind) && this.#mayCheckOwn(row.user_id as string),
+          checks_own: this.#mayCheckOwn(row.user_id as string),
           vouched: kind === 'explain' && this.#isVouched(row.user_id as string),
           about: row.about as string | null,
           quote: row.quote as QuoteState,
