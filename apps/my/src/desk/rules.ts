@@ -1,5 +1,12 @@
 import type { JobKind } from '@whatssettled/core/jobs';
-import type { Answer, ClaimAnswer, NewsAnswer, ReviewAnswer, YearAnswer } from './answers.ts';
+import type {
+  Answer,
+  ClaimAnswer,
+  Company,
+  NewsAnswer,
+  ReviewAnswer,
+  YearAnswer,
+} from './answers.ts';
 import { decideDraft, decideFind } from './drafts.ts';
 
 // When the answers to a job agree. Computed from all of them each time, so an answer never
@@ -27,7 +34,8 @@ export interface Given {
 
 /** Only facts: a verdict, a year, an address, and words that a program found there. */
 export type Result =
-  | { verdict: 'full' | 'part' | 'no' }
+  /** `people`: 1 when both agents belong to one person, see `ownPair`. */
+  | { verdict: 'full' | 'part' | 'no'; people: number }
   | {
       year: number | null;
       year_published: number | null;
@@ -55,11 +63,22 @@ export interface Decision {
 export const MOST_ANSWERS = 5;
 
 type Apart = (a: Given, b: Given) => boolean;
-const twoPeople: Apart = (a, b) => a.trusted && b.trusted && a.user !== b.user;
+/**
+ * The companies whose AIs may confirm each other for one person that we allow it. Two runs of one
+ * AI tend to make the same mistake. Gemini and Muse were too mild when they checked others.
+ */
+export const OWN_PAIR: readonly string[] = ['openai', 'anthropic'] satisfies Company[];
+const ownPair: Apart = (a, b) =>
+  a.user === b.user &&
+  a.checks_own === true &&
+  a.company !== b.company &&
+  OWN_PAIR.includes(a.company) &&
+  OWN_PAIR.includes(b.company);
+const independent: Apart = (a, b) => a.trusted && b.trusted && (a.user !== b.user || ownPair(a, b));
 /** Two quotes that nobody can find do not hold each other up. */
-const twoPeopleOneQuote: Apart = (a, b) =>
-  twoPeople(a, b) && !(a.quote === 'missing' && b.quote === 'missing');
-const twoCompanies: Apart = (a, b) => twoPeople(a, b) && a.company !== b.company;
+const withOneQuote: Apart = (a, b) =>
+  independent(a, b) && !(a.quote === 'missing' && b.quote === 'missing');
+const twoCompanies: Apart = (a, b) => independent(a, b) && a.company !== b.company;
 
 /** The first vote that two givers who are far enough apart both cast. */
 function agreed(given: readonly Given[], voteOf: (one: Given) => string | null, apart: Apart) {
@@ -121,14 +140,15 @@ const provesYear = ({ quote, answer }: Given) => {
 };
 
 function decideYear(given: readonly Given[]): Decision {
-  return byVotes(given, yearVote, twoPeopleOneQuote, (alike) => {
+  return byVotes(given, yearVote, withOneQuote, (alike) => {
     const winner = alike.find(provesYear) ?? (alike.at(-1) as Given);
     const { result, year_announced, year_published, source_url } = winner.answer as YearAnswer;
     const isYear = result === 'year';
-    // The other year only if somebody else gives it too.
+    // The other year only if another agent gives it too.
     const isShared = given.some(
       (other) =>
-        twoPeople(other, winner) && (other.answer as YearAnswer).year_published === year_published,
+        independent(other, winner) &&
+        (other.answer as YearAnswer).year_published === year_published,
     );
     return {
       year: isYear ? (year_announced ?? null) : null,
@@ -141,10 +161,13 @@ function decideYear(given: readonly Given[]): Decision {
 
 const samePage = (address: string) => {
   const { hostname, pathname } = new URL(address);
+  // One paper has an address for its summary, its text and each version.
+  const paper = /^\/(?:abs|pdf|html)\/(.+?)(?:v\d+)?(?:\.pdf)?\/?$/.exec(pathname);
+  if (paper && /^(?:www\.)?arxiv\.org$/.test(hostname)) return `arxiv.org/${paper[1]}`;
   return `${hostname.replace(/^www\./, '')}${pathname.replace(/\/$/, '')}`;
 };
 
-/** A find holds once a second person says so, or names the same page. "Nothing" needs two. */
+/** A find holds once a second agent says so, or names the same page. "Nothing" needs two. */
 function decideNews(given: readonly Given[]): Decision {
   const finds = given.filter(({ answer, about }) => !about && (answer as NewsAnswer).found);
   const nothings = given.filter(({ answer, about }) => !about && !(answer as NewsAnswer).found);
@@ -162,7 +185,7 @@ function decideNews(given: readonly Given[]): Decision {
     const isRefused = about.some((look) => look.trusted && says(look) === 'no');
     const isBacked =
       (find.trusted && about.some((look) => look.trusted && says(look) === 'yes')) ||
-      finds.some((other) => twoPeople(other, find) && page(other) === page(find));
+      finds.some((other) => independent(other, find) && page(other) === page(find));
     if (isBacked && !confirmed) confirmed = find;
     else if (isRefused) outcomes.set(find.id, 'not_confirmed');
     else if (unsure.length >= 3) outcomes.set(find.id, 'disputed');
@@ -194,7 +217,7 @@ function decideNews(given: readonly Given[]): Decision {
     } as const;
     return { state: 'confirmed', result, about: null, outcomes };
   }
-  if (!waiting && agreed(nothings, () => 'nothing', twoPeople)) {
+  if (!waiting && agreed(nothings, () => 'nothing', independent)) {
     for (const nothing of nothings) outcomes.set(nothing.id, 'confirmed');
     return { state: 'confirmed', result: { found: false }, about: null, outcomes };
   }
@@ -212,7 +235,8 @@ export function decide(kind: JobKind, given: readonly Given[]): Decision {
   if (kind === 'passage') return decideFind(given, (asked) => ({ asked }));
   if (kind === 'news') return decideNews(given);
   if (kind === 'year') return decideYear(given);
-  return byVotes(given, claimVote, twoCompanies, ([one]) => ({
-    verdict: ((one as Given).answer as ClaimAnswer).verdict as 'full' | 'part' | 'no',
+  return byVotes(given, claimVote, twoCompanies, (alike) => ({
+    verdict: ((alike[0] as Given).answer as ClaimAnswer).verdict as 'full' | 'part' | 'no',
+    people: new Set(alike.map(({ user }) => user)).size,
   }));
 }

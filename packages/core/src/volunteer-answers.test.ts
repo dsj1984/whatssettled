@@ -21,6 +21,8 @@ const news = {
 
 it.each([
   ['a comparison', { ...shared, kind: 'claim', verdict: 'no' }, true],
+  ['one of two people', { ...shared, kind: 'claim', verdict: 'no', people: 2 }, true],
+  ['one of one person', { ...shared, kind: 'claim', verdict: 'no', people: 1 }, false],
   ['a year', year, true],
   ['a year without its quote', { ...year, is_quote_found: false }, false],
   ['no single year', { ...year, year: null }, false],

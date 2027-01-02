@@ -13,7 +13,13 @@ const shared = {
 const sourceUrl = z.url({ protocol: /^https?$/ });
 
 export const volunteerAnswerSchema = z.discriminatedUnion('kind', [
-  z.object({ ...shared, kind: z.literal('claim'), verdict: z.enum(['full', 'part', 'no']) }),
+  z.object({
+    ...shared,
+    kind: z.literal('claim'),
+    verdict: z.enum(['full', 'part', 'no']),
+    /** 1 when two AIs of one person agreed. */
+    people: z.int().min(1).optional(),
+  }),
   z.object({
     ...shared,
     kind: z.literal('year'),
@@ -47,10 +53,16 @@ export type VolunteerAnswersFile = z.infer<typeof volunteerAnswersFileSchema>;
 /** Jobs whose agreed answer turned out to be wrong. They stay off the pages. */
 export const WITHDRAWN: ReadonlySet<string> = new Set<string>([]);
 
+/**
+ * Comparisons of proofs that two AIs of one person agreed on stay off the pages until we have read
+ * a sample of the first 50, because a wrong one does the most harm.
+ */
+const SHOWS_PROOFS_OF_ONE = false;
+
 /** Whether an agreed answer may stand on a page: it says something, and its source bears it out. */
 export function isShown(answer: VolunteerAnswer): boolean {
   if (WITHDRAWN.has(answer.job)) return false;
-  if (answer.kind === 'claim') return true;
+  if (answer.kind === 'claim') return answer.people !== 1 || SHOWS_PROOFS_OF_ONE;
   if (!answer.source_url || !answer.is_quote_found) return false;
   return answer.kind === 'year' ? answer.year !== null : answer.found && Boolean(answer.date);
 }

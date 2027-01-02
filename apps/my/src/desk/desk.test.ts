@@ -156,7 +156,10 @@ describe('deciding a proof', () => {
     expect(ids(take(person(), 'openai'))).toEqual([]);
     expect(give(verdict('full'), 'google').outcome).toBe('confirmed');
     expect(outcomeOf(first.user)).toBe('confirmed');
-    expect(desk.job('claim-P1')).toMatchObject({ state: 'confirmed', result: { verdict: 'full' } });
+    expect(desk.job('claim-P1')).toMatchObject({
+      state: 'confirmed',
+      result: { verdict: 'full', people: 2 },
+    });
     expect(ids(take(person(), 'xai'))).toEqual([]);
   });
 
@@ -263,6 +266,64 @@ describe('deciding news', () => {
     });
     const [task] = take(person()) as Exclude<ReturnType<typeof take>, string>;
     expect(task?.find?.quote).toBeNull();
+  });
+});
+
+describe('two AIs of the owner', () => {
+  const MUTE = { model: null, now: NOW } as const;
+  let owner: string;
+  const does = (company: Company, answer: Answer) => {
+    const [task] = take(owner, company) as Exclude<ReturnType<typeof take>, string>;
+    if (!task) return null;
+    expect(task).toMatchObject({ asks: task.job.kind, find: null });
+    return desk.answer({ ...MUTE, user: owner, job: task.job.id, answer, quote: 'found' });
+  };
+  beforeEach(() => {
+    desk = memoryDesk({ checksOwn: [`github:${accounts + 1}`] });
+    owner = person();
+  });
+
+  it.each([
+    ['a proof', claimJob(1), verdict('no'), { verdict: 'no', people: 1 }],
+    ['a year', yearJob(1), year(1999), { year: 1999, year_published: 2000 }],
+    ['nothing new', newsJob, nothing, { found: false }],
+    ['the same find', newsJob, find(), { found: true, date: '2026-12-14' }],
+  ])('confirm %s', (_, job, answer, result) => {
+    desk.sync([job], NOW);
+    expect(does('openai', answer)).toBe('waiting');
+    expect(does('openai', answer)).toBeNull();
+    expect(does('anthropic', answer)).toBe('confirmed');
+    expect(desk.job(job.id)).toMatchObject({ state: 'confirmed', result });
+  });
+
+  it('know one paper at two addresses', () => {
+    desk.sync([newsJob], NOW);
+    does('anthropic', find('https://arxiv.org/abs/2612.00001'));
+    expect(does('openai', find('https://arxiv.org/pdf/2612.00001v2'))).toBe('confirmed');
+  });
+
+  it('leave the job to another person when they disagree', () => {
+    desk.sync([yearJob(1)], NOW);
+    does('openai', year(1998));
+    expect(does('anthropic', year(1999))).toBe('waiting');
+    for (const company of ['openai', 'anthropic'] as const) {
+      expect(ids(take(owner, company))).toEqual([]);
+    }
+    expect(give(year(1999)).outcome).toBe('confirmed');
+  });
+
+  it('are only Codex and Claude', () => {
+    desk.sync([yearJob(1)], NOW);
+    does('openai', year(1999));
+    for (const company of ['google', 'meta', 'xai'] as const) {
+      expect(ids(take(owner, company))).toEqual([]);
+    }
+  });
+
+  it('confirm nothing for anybody else', () => {
+    desk.sync([yearJob(1)], NOW);
+    const { user } = give(year(1999));
+    expect(ids(take(user, 'anthropic'))).toEqual([]);
   });
 });
 
