@@ -2567,6 +2567,50 @@ body[data-area="all"] {
     stroke: var(--paper);
     stroke-width: 2.5;
   }
+  .burndown,
+  .burndown-says {
+    /* On dark, both are deeper than the colors of the areas, which look too much alike side by side. */
+    --open: light-dark(#2f4bd8, #5a6ef0);
+    --done: light-dark(#0096a6, #22a8b6);
+    --area: var(--open);
+  }
+  .burndown .growth {
+    height: 15rem;
+  }
+  .burndown .open-jobs {
+    fill: var(--open);
+  }
+  .burndown .done-jobs {
+    fill: var(--done);
+  }
+  .burndown .gap {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .burndown-says {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin: 1rem 0;
+    font-variant-numeric: tabular-nums;
+  }
+  .burndown-says :is(.open-jobs, .done-jobs)::before {
+    content: "";
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-right: 0.45rem;
+    border-radius: 0.2rem;
+    background: var(--open);
+  }
+  .burndown-says .done-jobs::before {
+    background: var(--done);
+  }
+  .burndown + h2 {
+    margin-top: 3.25rem;
+  }
   .overtime-key {
     display: flex;
     flex-wrap: wrap;

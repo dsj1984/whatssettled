@@ -117,6 +117,7 @@ const JOBS: JobsOverview = {
     { date: '2026-12-29', kind: 'year', answers: 5, done: 0 },
   ],
   left: { '2026-12-30': { claim: 1500, year: 2800 } },
+  counts: [{ at: Date.UTC(2027, 0, 1), open: { claim: 1500, year: 2900 }, done: { claim: 20 } }],
 };
 
 /** Shows the files of the build as the Worker does to whom Access let in. */
@@ -228,7 +229,12 @@ test('/admin lists what pages lack, and filters them', async ({ page }) => {
   await expect(ais).toContainText('No checks of explanations and reviews');
   await page.getByRole('button', { name: 'By day' }).click();
   await expect(page.locator('#jobs-days tr').nth(1)).toContainText('85');
+  await expect(page.locator('#jobs-open-n')).toHaveText('4,300');
+  await expect(page.locator('#jobs-all-n')).toHaveText('4,340');
+  await page.locator('#jobs-stacked').hover({ position: { x: 1, y: 50 } });
+  await expect(page.locator('#jobs-open-n')).toHaveText('5,386');
   await page.locator('#jobs-kind').selectOption('year');
+  await expect(page.locator('#jobs-open-n')).toHaveText('2,800');
   await expect(page.locator('#jobs-days tr').nth(1)).not.toContainText('85');
   await expect(page).toHaveURL(/jobs=days&kind=year#jobs$/);
 

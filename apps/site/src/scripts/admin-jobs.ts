@@ -23,6 +23,7 @@ import {
 import { daysOf } from '../admin/jobs.ts';
 import { KINDS } from '../admin/users.ts';
 import { count } from '../explore/view.ts';
+import { startBurndown } from './admin-burndown.ts';
 import { bar, cell, day, find, keepInAddress, line, read } from './admin-dom.ts';
 
 const DAYS = 90;
@@ -206,7 +207,9 @@ function startDays(overview: JobsOverview): void {
   const menu = find<HTMLSelectElement>('jobs-kind');
   menu.value = new URLSearchParams(location.search).get('kind') ?? '';
   if (menu.selectedIndex < 0) menu.value = '';
+  const drawCharts = startBurndown(overview);
   const draw = () => {
+    drawCharts(menu.value);
     const days = daysOf(overview, menu.value).slice(0, DAYS);
     const most = Math.max(0, ...days.map(({ answers }) => answers));
     find('jobs-days').innerHTML = days

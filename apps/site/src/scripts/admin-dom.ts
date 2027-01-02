@@ -20,6 +20,12 @@ export const line = (head: string, cells: readonly string[]) =>
 export const bar = (n: number, of: number) =>
   `<svg class="health-bar" viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="${of === 0 ? 0 : (100 * n) / of}" height="1"/></svg>`;
 
+/** The first round number that is at least `most`, for the top of a scale of four steps. */
+export function roundUp(most: number): number {
+  const unit = 10 ** Math.max(0, Math.floor(Math.log10(most)) - 1);
+  return Math.ceil(most / unit / 4) * unit * 4;
+}
+
 export async function read(path: string): Promise<Response> {
   const response = await fetch(path);
   // An expired sign-in leads to another site, which the browser refuses to follow, or to a page.
