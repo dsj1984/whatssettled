@@ -475,6 +475,23 @@ const DESCRIPTIONS: Readonly<Record<string, string>> = {
   'language-families': 'Which languages are related to one another',
   'language-use': 'Where words come from, and how people learn and use language',
   'writing-systems': 'Which ancient scripts can be read',
+
+  // Fields and subjects that were parts of others until January 2027
+  'genetic-conditions': 'Inherited conditions, their causes, and whether a medicine is approved',
+  'particle-physics': 'Particles and nuclei: which exist, their masses and decays',
+  'biochemistry-and-biophysics': 'Proteins and other molecules of life, and how to design them',
+  cancer: 'How cancers begin and resist treatment, and which treatments work',
+  'condensed-matter-and-optics': 'Solids, superconductors, magnets, atoms, light and lasers',
+  'condensed-matter': 'Solids, superconductors, magnets and topological materials',
+  optics: 'Atoms, molecules, light, lasers and quantum devices',
+  'mechanical-and-manufacturing': 'Machines, factories, and how to prevent failures',
+  manufacturing: 'Factories, 3D printing and production',
+  'safety-and-reliability': 'Accidents, recalls, failures and how to prevent them',
+  'urban-planning': 'Cities, land use, places and maps',
+  geography: 'Places, regions, land use and development',
+  'phantom-islands': 'Islands on old maps, and whether they are really there',
+  cities: 'City life, green space and planning',
+  decipherment: 'Documents in cipher and ancient scripts, and which can be read',
 };
 
 export function descriptionOf(field: string): string | null {
