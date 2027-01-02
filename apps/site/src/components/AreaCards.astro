@@ -13,6 +13,7 @@ import { siteIndex } from '../lib/site-data.ts';
 import type { AreaMenu } from '../lib/site-info.ts';
 import { sourcesRead } from '../lib/source-health.ts';
 import AtWork from './AtWork.astro';
+import Contribute from './Contribute.astro';
 import Ring from './Ring.astro';
 import RingParts from './RingParts.astro';
 
@@ -72,7 +73,10 @@ const cards = Astro.props.areas.map((area) => ({
       ))
     }
   </ul>
-  <AtWork />
+  <div class="act-row">
+    <AtWork />
+    <Contribute />
+  </div>
   <ul class="areas">
     {
       cards.map(({ slug, name, share, fields }) => (

@@ -1,4 +1,4 @@
-import { footerLinks, PORTAL_URL } from '@whatssettled/core/frame';
+import { FOOTER_LINKS, PORTAL_URL } from '@whatssettled/core/frame';
 import { html, raw } from 'hono/html';
 import { PROVIDER_NAMES } from '../auth/providers.ts';
 import type { Provider, User } from '../desk/desk.ts';
@@ -25,19 +25,13 @@ export interface Frame {
 }
 
 const LOGO = raw('<img src="/favicon.svg" alt="" width="32" height="32">');
-const OUTSIDE = raw(' target="_blank" aria-describedby="new-tab"');
 
 /** `Footer.astro` of the site has the same markup, and `/frame.css` the look of both. */
-function footer(path: string): Html {
-  const links = footerLinks({ site: SITE, page: PORTAL_URL + path });
+function footer(): Html {
   return html`<footer class="foot-band"><div class="wrap">
 <a class="brand" href="${SITE}">${LOGO}What’s Settled</a>
-<!--email_off--><ul>${links.map(
-    ({ text, href }) =>
-      html`<li><a href="${href}"${href.startsWith('https://github.com/') ? OUTSIDE : ''}>${text}</a></li>`,
-  )}</ul><!--/email_off-->
-</div></footer>
-<p id="new-tab" hidden>Opens in a new tab</p>`;
+<ul>${FOOTER_LINKS.map(({ text, path }) => html`<li><a href="${SITE + path}">${text}</a></li>`)}</ul>
+</div></footer>`;
 }
 
 function wayInOrOut(user: User | null, open: boolean): Html | string {
@@ -91,7 +85,7 @@ ${
 ${wayInOrOut(user, open)}
 </div></header>
 <main class="wrap" id="main">${body}</main>
-${footer(path)}
+${footer()}
 </body>
 </html>`;
 }

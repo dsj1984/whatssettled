@@ -43,7 +43,6 @@ const { asOf, sample, hasClaims, menu } = Astro.props.info;
 const links = [
   { id: 'progress', text: 'Progress' },
   { id: 'evidence', text: 'Evidence' },
-  { id: 'about', text: 'About' },
   { id: 'donate', text: 'Donate' },
 ] as const;
 const canonical = new URL(
@@ -139,7 +138,7 @@ const canonical = new URL(
     }
     <p id="late" class="bar" role="status" hidden data-as-of={asOf}></p>
     <main id="main"><div class="wrap"><slot /></div></main>
-    <Footer path={canonical.pathname} />
+    <Footer />
     <p id={NEW_TAB_NOTE} hidden>Opens in a new tab</p>
     <script src="../scripts/page.ts"></script>
     {
