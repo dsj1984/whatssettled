@@ -14,6 +14,7 @@ const FIELDS: ReadonlySet<string> = new Set(['mathematics']);
 /** Their problems are all in mathematics too, so being here says nothing about what was approved. */
 const ALSO_MATHEMATICS: ReadonlySet<string> = new Set([
   'computer-science/theory',
+  'quantum-information',
   'statistics/probability',
   'statistics/statistical-theory',
 ]);

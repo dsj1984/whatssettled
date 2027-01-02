@@ -155,6 +155,7 @@ const ALSO_IN: Readonly<Record<string, string>> = {
   '60': 'probability',
   '62': 'statistical-theory',
   '68': 'theory',
+  '81P': 'quantum-information',
   '90': 'optimization',
 };
 
