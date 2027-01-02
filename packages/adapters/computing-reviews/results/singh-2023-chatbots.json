@@ -1,0 +1,35 @@
+{
+  "doi": "10.1038/s41746-023-00856-1",
+  "published": "2023-06-23",
+  "title": "Systematic review and meta-analysis of the effectiveness of chatbots on lifestyle behaviours",
+  "authors": "Singh et al. (2023)",
+  "results": {
+    "activity": {
+      "title": "Do chatbots get people to be more active?",
+      "topic": "Chatbots",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "efficacious for increasing physical activity",
+      "finding": "Findings from this systematic review and meta-analysis indicate that chatbot interventions are efficacious for increasing physical activity, fruit and vegetable consumption, sleep duration and sleep quality.",
+      "effect": "standardized mean difference 0.28"
+    },
+    "vegetables": {
+      "title": "Do chatbots get people to eat more fruit and vegetables?",
+      "topic": "Chatbots",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "fruit and vegetable consumption",
+      "finding": "Findings from this systematic review and meta-analysis indicate that chatbot interventions are efficacious for increasing physical activity, fruit and vegetable consumption, sleep duration and sleep quality.",
+      "effect": "standardized mean difference 0.59"
+    },
+    "sleep": {
+      "title": "Do chatbots help people sleep longer?",
+      "topic": "Chatbots",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "sleep duration",
+      "finding": "Findings from this systematic review and meta-analysis indicate that chatbot interventions are efficacious for increasing physical activity, fruit and vegetable consumption, sleep duration and sleep quality.",
+      "effect": "standardized mean difference 0.44"
+    }
+  }
+}

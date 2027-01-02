@@ -1,0 +1,28 @@
+{
+  "doi": "10.1371/journal.pone.0023465",
+  "published": "2011-08-17",
+  "title": "Widowhood and Mortality: A Meta-Analysis",
+  "authors": "Moon et al. (2011)",
+  "results": {
+    "deaths": {
+      "title": "Are people more likely to die in the months after they lose their husband or wife?",
+      "topic": "Widowhood",
+      "subfield": "3317",
+      "result": "confirmed",
+      "word": "statistically significant positive association between widowhood and mortality",
+      "finding": "We found a statistically significant positive association between widowhood and mortality, but the widowhood effect was stronger in the period earlier than six months since bereavement (overall RR = 1.41, 95% CI: 1.26, 1.57) compared to the effect after six months (overall RR = 1.14, 95% CI: 1.10, 1.18).",
+      "effect": "relative risk 1.41 in the first six months",
+      "studies": 15,
+      "participants": 2263888
+    },
+    "age": {
+      "title": "Does the risk of death after losing a husband or wife differ between people under and over 65?",
+      "topic": "Widowhood",
+      "subfield": "3317",
+      "result": "inconclusive",
+      "word": "was not different",
+      "finding": "Meta-regression showed that the widowhood effect was not different for those aged younger than 65 years compared to those older than 65 (P = 0.25).",
+      "studies": 15
+    }
+  }
+}

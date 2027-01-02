@@ -1,0 +1,18 @@
+{
+  "doi": "10.3389/fnhum.2020.00096",
+  "published": "2020-03-31",
+  "title": "Factors Associated With Virtual Reality Sickness in Head-Mounted Displays: A Systematic Review and Meta-Analysis",
+  "authors": "Saredakis et al. (2020)",
+  "results": {
+    "women": {
+      "title": "Do women feel sicker than men in virtual reality headsets?",
+      "topic": "Virtual reality",
+      "subfield": "1709",
+      "result": "inconclusive",
+      "word": "No sex differences were found",
+      "finding": "No sex differences were found.",
+      "studies": 55,
+      "participants": 3016
+    }
+  }
+}

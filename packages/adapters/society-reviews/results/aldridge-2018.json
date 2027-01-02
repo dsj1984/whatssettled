@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/S0140-6736(18)32781-8",
+  "published": "2018-12-05",
+  "title": "Global patterns of mortality in international migrants: a systematic review and meta-analysis",
+  "authors": "Aldridge et al. (2018)",
+  "results": {
+    "deaths": {
+      "title": "Are death rates lower among migrants than among other people in the same country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "have a mortality advantage",
+      "finding": "Our study showed that international migrants have a mortality advantage compared with general populations, and that this advantage persisted across the majority of ICD-10 disease categories."
+    },
+    "refugees": {
+      "title": "Are death rates lower among refugees than among other people in the same country?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "A mortality advantage was evident for refugees",
+      "finding": "A mortality advantage was evident for refugees (SMR 0·50 [0·46–0·54]; I²=89·8%), but not for asylum seekers (1·05 [0·89–1·24]; I²=54·4%), although limited data was available on these groups."
+    }
+  }
+}

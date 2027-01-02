@@ -1,0 +1,17 @@
+{
+  "doi": "10.2196/26779",
+  "published": "2022-01-04",
+  "title": "Evaluating the Effectiveness of Gamification on Physical Activity: Systematic Review and Meta-analysis of Randomized Controlled Trials",
+  "authors": "Mazeas et al. (2022)",
+  "results": {
+    "games": {
+      "title": "Do people move more when an exercise program works like a game than when it does not?",
+      "topic": "Games for serious ends",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "not only efficient in changing behavior but also more effective compared with other behavioral interventions",
+      "finding": "This suggests that gamified interventions are not only efficient in changing behavior but also more effective compared with other behavioral interventions.",
+      "effect": "Hedges' g 0.23 against programs without a game"
+    }
+  }
+}

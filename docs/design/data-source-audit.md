@@ -1799,6 +1799,38 @@ Left out:
 
 Not used yet, and worth another look: [28 practices that help autistic children](https://doi.org/10.1007/s10803-020-04844-2) and the [open and answered problems on the Wiener index](https://arxiv.org/abs/2303.11405), both CC BY.
 
+### Ten subjects that were close to being a field, 2027-01-02
+
+The search was for aging, soil and forestry, media, biomedical engineering, semiconductors and nanotechnology, demography and migration, astrobiology, human-computer interaction, fluids and acoustics, and cybersecurity. Each needed about 100 problems, a tenth of them open and a tenth settled, from two sources with five each. Much was here already and stood only under another subject, so `ALSO_BY_TITLE` now files it under both.
+
+Added, all CC BY 4.0, checked at Crossref, PubMed Central or arXiv:
+
+| Source | What it got |
+| --- | --- |
+| `priority-lists` | [Extended reality in healthcare training](https://doi.org/10.1186/s41077-026-00409-y), 23 questions. [Creativity with computers](https://doi.org/10.3390/jintelligence13080103), 15. [Origins of life](https://doi.org/10.1089/ast.2015.1113), 20. [Models of migration](https://doi.org/10.1007/s10680-015-9362-0), 5. [Formal verification and the people who use it](https://arxiv.org/abs/2111.08209), 5 |
+| `computing-papers` | 16 more questions on attacks and defenses from [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981), which the source already read |
+| `society-reviews` | 8 reviews of migration, widowhood, parenthood and births |
+| `physical-reviews` | 8 laboratory and sample studies on life beyond Earth, and 6 reviews of noise and voice |
+| `computing-reviews` | 8 reviews of games, chatbots, touchscreens and virtual reality |
+
+Left out because of the license:
+
+- **Noncommercial or share-alike:** the review of [family policy and fertility](https://doi.org/10.1111/padr.12431) (CC BY-NC-ND), arXiv 2609.08810 (CC BY-NC-SA) and 2611.12100 (CC BY-SA), and the WHO research agenda on health, migration and displacement (CC BY-NC-SA).
+- **arXiv's own license only:** 2505.02077, 2609.23894, 2608.03520, 2411.01604, 2612.11468, 2504.02109 and 1802.07228.
+- **None stated, or all rights reserved:** a list of common questions on SETI, the loneliness agenda of the British Geriatrics Society, and Communicating Science Effectively. [PMC7015304](https://pmc.ncbi.nlm.nih.gov/articles/PMC7015304/) names no version of its license and is about one site.
+
+Left out because of what they say:
+
+- **No questions that stand alone:** arXiv 2607.06608 (headings only) and 2609.16675 (three rhetorical ones), and the [agenda on trusted autonomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4867784/), which asks how to design things in its own terms.
+- **About one place or service:** [digital health around birth in British Columbia](https://pmc.ncbi.nlm.nih.gov/articles/PMC11826941/).
+- **No clear answer in the paper's own words:** the reviews of [immigration and innovation](https://doi.org/10.1007/s41996-023-00135-x), of [what drives migration](https://doi.org/10.1007/s12134-023-01091-z), and of [child marriage](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845223/), which says that evidence on causes is severely limited.
+- **Only a correlation:** the reviews of smartphone addiction.
+- **Medicine, which has stricter rules:** [migration and psychosis](https://doi.org/10.1017/s0033291719000035).
+- **One study that answers its own question, which nobody repeated:** PMC10587819, PMC4954671, PMC12415247, PMC11617814, PMC9463683, PMC6964653, PMC13493869 and PMC7889673.
+- **Wind turbines and health,** [a review of 2014](https://doi.org/10.1371/journal.pone.0114183): `physical-reviews` has one on the same question.
+
+Not read, because neither the text nor the abstract could be opened: 10.1016/j.labeco.2025.102815 (immigration and wages), 10.1016/j.dr.2021.100959 and 10.1111/padr.12717. Not assessed yet, and CC BY: the [agenda on infodemics](https://doi.org/10.2196/30979), a [horizon scan](https://doi.org/10.1007/s11948-025-00546-z), [homecare for older people](https://doi.org/10.1111/hsc.13991) and the articles of soils4europe.
+
 ## Settled entries that get no page
 
 Every source was gone through on 2026-12-25 for entries that it calls settled and that had no page. These stay without one:

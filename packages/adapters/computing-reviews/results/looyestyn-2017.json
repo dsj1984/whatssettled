@@ -1,0 +1,18 @@
+{
+  "doi": "10.1371/journal.pone.0173403",
+  "published": "2017-03-31",
+  "title": "Does gamification increase engagement with online programs? A systematic review",
+  "authors": "Looyestyn et al. (2017)",
+  "results": {
+    "engagement": {
+      "title": "Do points, badges and leaderboards get people to use an online program more?",
+      "topic": "Games for serious ends",
+      "subfield": "1709",
+      "result": "confirmed",
+      "word": "effective in increasing engagement",
+      "finding": "Gamification is effective in increasing engagement in online programs.",
+      "studies": 15,
+      "participants": 10499
+    }
+  }
+}

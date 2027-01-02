@@ -1,0 +1,24 @@
+{
+  "doi": "10.1038/s41550-024-02472-9",
+  "published": "2025-01-29",
+  "title": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu",
+  "authors": "Glavin et al. (2025)",
+  "results": {
+    "amino-acids": {
+      "title": "Are there amino acids of living things in the grains brought back from the asteroid Bennu?",
+      "topic": "Molecules of life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "confirmed",
+      "word": "We detected amino acids",
+      "finding": "We detected amino acids (including 14 of the 20 used in terrestrial biology), amines, formaldehyde, carboxylic acids, polycyclic aromatic hydrocarbons and N-heterocycles (including all five nucleobases found in DNA and RNA), along with ~10,000 N-bearing chemical species."
+    },
+    "left-handed": {
+      "title": "Are the amino acids in the asteroid Bennu mostly left-handed, as in living things?",
+      "topic": "Molecules of life in space",
+      "subfield": "own:life-beyond-earth",
+      "result": "not_replicated",
+      "word": "racemic or nearly so",
+      "finding": "All chiral non-protein amino acids were racemic or nearly so, implying that terrestrial life's left-handed chirality may not be due to bias in prebiotic molecules delivered by impacts."
+    }
+  }
+}

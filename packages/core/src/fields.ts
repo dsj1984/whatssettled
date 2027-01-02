@@ -649,6 +649,8 @@ const OWN_PARTS: Readonly<
   // These hold what a program computed. In the rest of the field, answers come from studies.
   games: { name: 'Games', field: '17', tier: 'computational' },
   security: { name: 'Security and privacy', field: '17', tier: 'computational' },
+  // The same subject where answers come from studies, since a page keeps one tier.
+  'cyber-threats': { name: 'Attacks, privacy and their users', field: '17' },
   systems: { name: 'Computer systems', field: '17', tier: 'computational' },
   'software-verification': { name: 'Software verification', field: 'software', tier: 'formal' },
   'computational-science': {

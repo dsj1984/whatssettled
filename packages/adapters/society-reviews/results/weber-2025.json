@@ -1,0 +1,40 @@
+{
+  "doi": "10.1017/S0007123425101075",
+  "published": "2025-11-24",
+  "title": "A Meta-Analysis of Attitudes Towards Migrants and Displaced Persons",
+  "authors": "Weber et al. (2025)",
+  "results": {
+    "skills": {
+      "title": "Are people more welcoming to migrants with more education or better language skills?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "more welcoming towards migrants who contribute to the economy",
+      "finding": "We find that sociotropic economic concerns play a key role, with individuals being more welcoming towards migrants who contribute to the economy through their professional occupation, education, or language skills."
+    },
+    "wallet": {
+      "title": "Do people judge migrants by what they fear for their own wallet?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "unlikely",
+      "word": "limited evidence",
+      "finding": "In contrast, there is limited evidence that hosts evaluate migrants based on egocentric economic concerns."
+    },
+    "muslims": {
+      "title": "Do people judge Muslim migrants more harshly than other migrants?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "a persistent anti-Muslim bias",
+      "finding": "Cultural concerns are also important; notably, we uncover a persistent anti-Muslim bias."
+    },
+    "displaced": {
+      "title": "Are people who fled seen more favorably than people who move for work?",
+      "topic": "Migration",
+      "subfield": "own:migration",
+      "result": "confirmed",
+      "word": "generally viewed more favorably",
+      "finding": "Humanitarian concerns shape attitudes as well – especially towards forcibly displaced migrants, who are generally viewed more favorably than economic migrants."
+    }
+  }
+}

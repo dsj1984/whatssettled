@@ -18,7 +18,23 @@
     "t": "own:ai-safety",
     "u": "own:ai-safety",
     "v": "own:ai-safety",
-    "w": "own:ai-safety"
+    "w": "own:ai-safety",
+    "aa": "own:cyber-threats",
+    "ab": "own:cyber-threats",
+    "ac": "own:cyber-threats",
+    "ad": "own:cyber-threats",
+    "ae": "own:cyber-threats",
+    "af": "own:cyber-threats",
+    "ag": "own:cyber-threats",
+    "ah": "own:cyber-threats",
+    "ai": "own:cyber-threats",
+    "aj": "own:cyber-threats",
+    "ak": "own:cyber-threats",
+    "al": "own:cyber-threats",
+    "am": "own:cyber-threats",
+    "an": "own:cyber-threats",
+    "ao": "own:cyber-threats",
+    "ap": "own:cyber-threats"
   },
   "questions": {
     "a": "Training data for AI: how can methods for identifying problematic data be scaled to large (on the magnitude of trillions of tokens/samples) datasets?",
@@ -46,6 +62,22 @@
     "w": "How can a model be made resistant to being fine-tuned for malicious tasks, while still allowing for benign fine-tuning?",
     "x": "AI and risk: what system properties (if any) are the most reliable indicators of risk, and thus candidates for serving as regulatory targets?",
     "y": "How can trends and/or properties observed in current systems be extrapolated to make predictions about future systems?",
-    "z": "Given the required information, how can the environmental impact of an AI system be accurately assessed?"
+    "z": "Given the required information, how can the environmental impact of an AI system be accurately assessed?",
+    "aa": "Training data for AI: how can harmful data be removed from a dataset without facilitating its easy identification by malicious actors?",
+    "ab": "Auditing AI: how do different forms of access on the continuum between black- and white-box access affect the risk of model theft or duplication?",
+    "ac": "Checking what an AI was trained on: how can membership inference attacks be optimized for large-scale verification of training data in black-box settings?",
+    "ad": "AI chips: how can on-chip geolocation mechanisms be made robust to existing GPS spoofing methods?",
+    "ae": "AI chips: can [their secure enclaves, or TEEs,] be used to robustly attest to the identity of the specific chip, or the data that it is processing?",
+    "af": "Proof of how an AI was trained: how can proof-of-learning mechanisms be made robust to adversarial spoofing?",
+    "ag": "How can attempted data extraction attacks [on AI models] be reliably identified?",
+    "ah": "AI chips: how can hardware-enabled governance methods be implemented at scale to ensure the security of a compute cluster?",
+    "ai": "AI chips: how can on-chip governance firmware be modified or updated while the chip is in operation while remaining resistant to potential attacks?",
+    "aj": "How secure are existing implementations of [secure enclaves, or TEEs,] on AI accelerators?",
+    "ak": "AI chips: how can methods for tamper-evidence or responsiveness be reconciled with the performance demands of high-end AI accelerators?",
+    "al": "AI chips: how secure are existing approaches to tamper-evidence and responsiveness?",
+    "am": "What cybersecurity measures can be taken at the infrastructure level to protect model weights from theft by an adversary?",
+    "an": "AI models: how can the robustness of methods for detecting adversarial attacks be improved?",
+    "ao": "AI models: what interventions are most effective for handling detected adversarial attacks at inference time?",
+    "ap": "How could secure multi-party computation be leveraged to allow collaborative analysis of user logs across different entities in the AI value chain?"
   }
 }

@@ -1,0 +1,16 @@
+{
+  "doi": "10.3390/ijerph15030519",
+  "published": "2018-03-14",
+  "title": "WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep",
+  "authors": "Basner and McGuire (2018)",
+  "results": {
+    "sleep": {
+      "title": "Does the noise of planes, cars and trains disturb sleep?",
+      "topic": "Noise",
+      "subfield": "3102",
+      "result": "confirmed",
+      "word": "transportation noise affects objectively measured sleep physiology",
+      "finding": "Based on the available evidence, transportation noise affects objectively measured sleep physiology and subjectively assessed sleep disturbance in adults."
+    }
+  }
+}

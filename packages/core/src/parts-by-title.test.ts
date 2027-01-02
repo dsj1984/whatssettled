@@ -103,6 +103,17 @@ it.each([
     'Is there more ambient marine noise than there was?',
     ['physics/acoustics-and-ultrasonics'],
   ],
+  [
+    '2105',
+    'How toxic is the lead in perovskite solar cells?',
+    ['electrical-engineering/semiconductors'],
+  ],
+  ['2705', 'Does a pacemaker prevent fainting?', ['engineering/biomedical-engineering']],
+  [
+    '1702',
+    'How can we prevent system prompts from being leaked?',
+    ['computer-science/cyber-threats'],
+  ],
 ])('adds the subject that a title names, to %s: "%s"', (code, title, ids) => {
   expect(addedTo(code, title)).toEqual(ids);
 });
