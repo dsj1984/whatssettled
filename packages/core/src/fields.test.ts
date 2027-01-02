@@ -3,13 +3,13 @@ import { OPEN_FIELDS, placeOfCode, placeOfOwnField, placeOfSubfield } from './fi
 import { followsMedicalRules, isMedicalSubject } from './medical.ts';
 
 it('files a part that OpenAlex lacks under the field that it belongs to', () => {
-  const place = placeOfOwnField('security');
+  const place = placeOfOwnField('systems');
   expect(place).toMatchObject({
     field: '17',
     tier: 'computational',
     rows: [
       { id: 'computer-science', parent_id: null, openalex_id: 'fields/17' },
-      { id: 'computer-science/security', parent_id: 'computer-science', openalex_id: null },
+      { id: 'computer-science/systems', parent_id: 'computer-science', openalex_id: null },
     ],
   });
   expect(OPEN_FIELDS.has(place?.field ?? '')).toBe(true);
@@ -66,13 +66,12 @@ it('has astronomy as a field with parts, which OpenAlex files under physics', ()
   expect(OPEN_FIELDS.has('astronomy')).toBe(true);
 });
 
-it('has fluids and soft matter as parts of physics', () => {
-  for (const id of ['fluids', 'soft-matter'])
-    expect(placeOfCode(`own:${id}`)).toMatchObject({
-      field: '31',
-      tier: 'empirical',
-      rows: [{ id: 'physics' }, { id: `physics/${id}`, parent_id: 'physics' }],
-    });
+it('has soft matter as a part of physics', () => {
+  expect(placeOfCode('own:soft-matter')).toMatchObject({
+    field: '31',
+    tier: 'empirical',
+    rows: [{ id: 'physics' }, { id: 'physics/soft-matter', parent_id: 'physics' }],
+  });
 });
 
 it('has parts for the branches of computing and AI that OpenAlex lacks or files elsewhere', () => {
@@ -123,12 +122,14 @@ it('files small fields about care as parts of a larger one, which keep the rules
 
 it('has fields that readers look for, and keeps the rules for medicine in those about health', () => {
   const lists = {
+    '1302': 'aging-and-longevity/aging',
     '1303': 'biochemistry-and-biophysics/biochemistry',
     '1304': 'biochemistry-and-biophysics/biophysics',
     '1306': 'cancer/cancer-research',
     '1307': 'cell-biology/cells',
     '2307': 'pharmacology/chemical-hazards',
     '2716': 'genetic-conditions',
+    '2717': 'aging-and-longevity/geriatrics',
     '2725': 'infectious-diseases',
     '2730': 'cancer/oncology',
     '2738': 'mental-health/psychiatry',
@@ -194,6 +195,24 @@ it('lifts a subject to a field of its own, with its parts and its old numbers', 
     'own:conflict': 'conflict',
     'own:film': 'film',
     'own:robotics': 'robotics',
+    '1107': 'soil-and-forestry/forestry',
+    '1111': 'soil-and-forestry/soil-science',
+    '1502': 'biomedical-engineering/bioengineering',
+    '1507': 'fluids-and-acoustics/fluid-flow',
+    '1709': 'human-computer-interaction',
+    '2204': 'biomedical-engineering/medical-engineering',
+    '2502': 'biomedical-engineering/biomaterials',
+    '3102': 'fluids-and-acoustics/acoustics',
+    '3315': 'media-and-communication/communication',
+    '3317': 'demography-and-migration/demography',
+    'own:cyber-threats': 'cybersecurity/cyber-threats',
+    'own:fluids': 'fluids-and-acoustics/fluids',
+    'own:life-beyond-earth': 'life-beyond-earth',
+    'own:migration': 'demography-and-migration/migration',
+    'own:misinformation': 'media-and-communication/misinformation',
+    'own:nanotechnology': 'semiconductors-and-nanotechnology/nanotechnology',
+    'own:security': 'cybersecurity/security',
+    'own:semiconductors': 'semiconductors-and-nanotechnology/semiconductors',
     'own:historical-events': 'historical-events',
     'own:software-verification': 'software/software-verification',
   };
@@ -254,5 +273,5 @@ it('writes every name in Title Case and leaves the IDs alone', () => {
 it('joins two subfields of OpenAlex that cover the same ground', () => {
   const idOf = (code: string) => placeOfCode(code)?.rows.at(-1)?.id;
   expect(idOf('1710')).toBe('decision-sciences/information-systems-and-management');
-  expect(idOf('1706')).toBe('computer-science/human-computer-interaction');
+  expect(idOf('1706')).toBe('human-computer-interaction');
 });

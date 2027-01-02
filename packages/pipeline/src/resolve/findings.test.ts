@@ -251,7 +251,10 @@ describe('the field of a paper', () => {
 
   it('is not materials when a paper is about a medical subject too', () => {
     const biomaterials = subject('25', '2502');
-    expect(fieldIds(biomaterials)).toEqual(['materials', 'materials/biomaterials']);
+    expect(fieldIds(biomaterials)).toEqual([
+      'biomedical-engineering',
+      'biomedical-engineering/biomaterials',
+    ]);
     expect(fieldIds(biomaterials, subject('27'))).toBe('another field');
     expect(fieldIds(biomaterials, subject('13', '1306'))[0]).toBe('cancer');
   });
@@ -279,7 +282,7 @@ describe('the field of a paper', () => {
 
   it('is medicine and not engineering when a paper is about both', () => {
     const biomedical = subject('22', '2204');
-    expect(fieldIds(biomedical)[0]).toBe('engineering');
+    expect(fieldIds(biomedical)[0]).toBe('biomedical-engineering');
     expect(fieldIds(biomedical, subject('27', '2705'))[0]).toBe('medicine');
   });
 

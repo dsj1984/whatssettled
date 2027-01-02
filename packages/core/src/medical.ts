@@ -23,6 +23,7 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
   'subfields/2307', // Health, toxicology and mutagenesis
   'subfields/2713', // Epidemiology
   'subfields/2716', // Genetics (clinical)
+  'subfields/2717', // Geriatrics
   'subfields/2725', // Infectious diseases
   'subfields/2730', // Oncology
   'subfields/2738', // Psychiatry and mental health
@@ -41,6 +42,7 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
 const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
   'fields/13', // Genetics and molecular biology
   'fields/28', // Neuroscience
+  'subfields/1302', // Aging
   'subfields/1303', // Biochemistry
   'subfields/1304', // Biophysics
   'subfields/1307', // Cell biology
@@ -62,9 +64,11 @@ const PURE_MATHEMATICS: ReadonlySet<string> = new Set(['neuroscience/mathematica
 const ABOUT_PEOPLE: ReadonlySet<string> = new Set([
   'business',
   'criminology',
+  'demography-and-migration',
   'education',
-  'engineering/biomedical-engineering',
+  'biomedical-engineering/medical-engineering',
   'labor',
+  'media-and-communication',
   'psychology',
   'social-sciences',
   'sociology',
