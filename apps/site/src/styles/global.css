@@ -1460,6 +1460,12 @@ body[data-area="all"] {
   .health-table {
     font-variant-numeric: tabular-nums;
   }
+  .health-table tfoot :is(th, td) {
+    font-weight: 700;
+    border-top: 2px solid var(--ink);
+    border-bottom: 0;
+    background: var(--card);
+  }
   .health-share b {
     display: inline-block;
     min-width: 3.75rem;
@@ -1519,6 +1525,13 @@ body[data-area="all"] {
   .users-table small,
   .health-list small {
     display: block;
+  }
+  #jobs-tabs {
+    width: max-content;
+    margin-bottom: 1.5rem;
+  }
+  [data-jobs] {
+    padding-block: 0;
   }
   .admin-tools label {
     flex: 1 1 10rem;
@@ -4094,6 +4107,17 @@ body[data-area="all"] {
     .stack td[data-l]::before {
       content: attr(data-l) ": ";
       color: var(--ink-2);
+    }
+    .health-table tfoot {
+      display: block;
+      border-top: 2px solid var(--ink);
+    }
+    .health-table tfoot tr {
+      border-bottom: 0;
+    }
+    .health-table tfoot :is(th, td) {
+      border: 0;
+      background: none;
     }
     .stack .cell {
       display: inline-flex;

@@ -12,6 +12,11 @@ const TABS = [
   { id: 'users', text: 'Users' },
   { id: 'jobs', text: 'Jobs' },
 ];
+const JOB_PARTS = [
+  { id: 'queue', name: 'Queue' },
+  { id: 'now', name: 'Being worked on' },
+  { id: 'days', name: 'By day' },
+];
 // Only the frame. src/scripts/admin.ts fills it from the record that src/admin/build.ts makes.
 // The Worker shows this page to nobody that Cloudflare Access has not let in.
 const TYPE_COLUMNS = ['Type', 'Pages', 'Complete', ...PARTS.map(({ name }) => name)];
@@ -187,32 +192,40 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
         <p class="dates" id="jobs-dates"></p>
       </div>
       <div id="jobs-body" hidden>
-        <table class="stack health-table" role="table">
-          <caption class="vh">Jobs of each kind</caption>
-          <thead role="rowgroup"><tr role="row">{['Kind', 'Left', 'Being worked on', 'Need another answer', 'Done', 'No agreement'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
-          <tbody role="rowgroup" id="jobs-kinds"></tbody>
-        </table>
-        <p class="fine dim">At most {TO_EXPLAIN.toLocaleString('en-US')} explanations are on the list at a time, and each finished one makes room for the next. News is searched for {WATCHED} questions each month.</p>
-        <h2>Being worked on now</h2>
-        <p class="dim" id="jobs-nobody">Nobody has a job right now.</p>
-        <table class="stack health-table" role="table" id="jobs-at-work">
-          <caption class="vh">Who has jobs now</caption>
-          <thead role="rowgroup"><tr role="row">{['User', 'App', 'Job', 'Jobs', 'Held until'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
-          <tbody role="rowgroup" id="jobs-out"></tbody>
-        </table>
-        <h2>By day</h2>
-        <div class="found-top admin-tools">
-          <label><span class="vh">Kind of job</span><select id="jobs-kind" autocomplete="off">
-            <option value="">All jobs</option>
-            {Object.entries(KINDS).map(([id, name]) => <option value={id}>{name}</option>)}
-          </select></label>
-        </div>
-        <table class="stack health-table" role="table">
-          <caption class="vh">Answers and finished jobs on each day, newest first</caption>
-          <thead role="rowgroup"><tr role="row">{['Day', 'Answers', 'Done', 'Left'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
-          <tbody role="rowgroup" id="jobs-days"></tbody>
-        </table>
-        <p class="fine dim">Days are in UTC. Test jobs are left out. What was left is known since December 30, 2026.</p>
+        <ul class="tabs" id="jobs-tabs" aria-label="Parts of the jobs">
+          {JOB_PARTS.map(({ id, name }) => <li><button type="button" data-part={id} aria-pressed="false">{name}</button></li>)}
+        </ul>
+        <section data-jobs="queue" aria-label="Queue">
+          <table class="stack health-table" role="table">
+            <caption class="vh">Jobs of each kind</caption>
+            <thead role="rowgroup"><tr role="row">{['Kind', 'Left', 'Being worked on', 'Need another answer', 'Done', 'No agreement'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+            <tbody role="rowgroup" id="jobs-kinds"></tbody>
+            <tfoot role="rowgroup" id="jobs-all"></tfoot>
+          </table>
+          <p class="fine dim">At most {TO_EXPLAIN.toLocaleString('en-US')} explanations are on the list at a time, and each finished one makes room for the next. News is searched for {WATCHED} questions each month.</p>
+        </section>
+        <section data-jobs="now" aria-label="Being worked on" hidden>
+          <p class="dim" id="jobs-nobody">Nobody has a job right now.</p>
+          <table class="stack health-table" role="table" id="jobs-at-work">
+            <caption class="vh">Who has jobs now</caption>
+            <thead role="rowgroup"><tr role="row">{['User', 'App', 'Job', 'Jobs', 'Held until'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+            <tbody role="rowgroup" id="jobs-out"></tbody>
+          </table>
+        </section>
+        <section data-jobs="days" aria-label="By day" hidden>
+          <div class="found-top admin-tools">
+            <label><span class="vh">Kind of job</span><select id="jobs-kind" autocomplete="off">
+              <option value="">All jobs</option>
+              {Object.entries(KINDS).map(([id, name]) => <option value={id}>{name}</option>)}
+            </select></label>
+          </div>
+          <table class="stack health-table" role="table">
+            <caption class="vh">Answers and finished jobs on each day, newest first</caption>
+            <thead role="rowgroup"><tr role="row">{['Day', 'Answers', 'Done', 'Left'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>
+            <tbody role="rowgroup" id="jobs-days"></tbody>
+          </table>
+          <p class="fine dim">Days are in UTC. Test jobs are left out. What was left is known since December 30, 2026.</p>
+        </section>
       </div>
     </div>
   </div>

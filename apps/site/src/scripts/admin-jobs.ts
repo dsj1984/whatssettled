@@ -26,20 +26,35 @@ function drawKinds(kinds: readonly JobCount[]): void {
   };
   find('jobs-summary').textContent =
     `${count(all.left)} jobs are left, ${count(all.out)} of them are being worked on now, and ${count(all.done)} are done.`;
-  find('jobs-kinds').innerHTML = [
-    ...kinds.map((each) => ({ ...each, name: KINDS[each.kind] })),
-    { ...all, name: 'All' },
-  ]
-    .map(({ name, left, begun, out, done, disputed }) =>
-      line(name, [
-        cell(`<b>${count(left)}</b>`, 'Left'),
-        cell(count(out), 'Being worked on', out === 0),
-        cell(count(begun), 'Need another answer', begun === 0),
-        cell(count(done) + bar(done, done + left), 'Done'),
-        cell(count(disputed), 'No agreement', disputed === 0),
-      ]),
-    )
-    .join('');
+  const row = (name: string, { left, begun, out, done, disputed }: Omit<JobCount, 'kind'>) =>
+    line(name, [
+      cell(`<b>${count(left)}</b>`, 'Left'),
+      cell(count(out), 'Being worked on', out === 0),
+      cell(count(begun), 'Need another answer', begun === 0),
+      cell(count(done) + bar(done, done + left), 'Done'),
+      cell(count(disputed), 'No agreement', disputed === 0),
+    ]);
+  find('jobs-kinds').innerHTML = kinds.map((each) => row(KINDS[each.kind], each)).join('');
+  find('jobs-all').innerHTML = row('All', all);
+}
+
+function startParts(): void {
+  const buttons = [...find('jobs-tabs').querySelectorAll('button')];
+  const show = (part: string | undefined) => {
+    const open = buttons.find(({ dataset }) => dataset.part === part) ?? buttons[0];
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button === open));
+    for (const each of document.querySelectorAll<HTMLElement>('[data-jobs]')) {
+      each.hidden = each.dataset.jobs !== open?.dataset.part;
+    }
+  };
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const part = button.dataset.part ?? '';
+      keepInAddress({ jobs: part === 'queue' ? '' : part });
+      show(part);
+    });
+  }
+  show(new URLSearchParams(location.search).get('jobs') ?? undefined);
 }
 
 function drawOut({ out }: JobsOverview, users: readonly Volunteer[]): void {
@@ -86,6 +101,7 @@ async function open(users: Promise<Volunteer[]>): Promise<void> {
   const overview = (await (await read(JOBS)).json()) as JobsOverview;
   drawKinds(overview.kinds);
   startDays(overview);
+  startParts();
   if (overview.synced_at) {
     find('jobs-dates').textContent = `List of jobs from ${time(overview.synced_at)}`;
   }
