@@ -59,6 +59,7 @@ export const SOURCE_TRAITS = {
   'computing-questions': { isMinor: false, words: 'quoted' },
   'computing-reviews': { isMinor: true, words: 'quoted' },
   crescent: { isMinor: false, words: 'quoted' },
+  'conservation-actions': { isMinor: true, words: 'quoted', verdict: 'evidence' },
   'crime-solutions': { isMinor: true, words: 'quoted', verdict: 'evidence' },
   crossref: { isMinor: false, words: 'quoted' },
   'crypto-status': { isMinor: false, words: 'quoted', verdict: 'regulator' },

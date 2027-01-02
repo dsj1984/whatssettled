@@ -1,0 +1,785 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.10",
+  "topic": "Invasive species in fresh water",
+  "decided": "2016",
+  "subfield": "2303",
+  "answers": {
+    "invasive-species-1606": {
+      "title": "Does chemical control using the herbicide 2,4-D control parrot’s feather?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Chemical control using the herbicide 2,4-D",
+      "quote": "Five laboratory studies (three replicated, controlled and two randomized, controlled) in the USA and Brazil and two replicated, randomized, field studies in Portugal reported that treatment with 2,4-D reduced growth, biomass or cover of parrot’s feather.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "80%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1676": {
+      "title": "Does chemical control using the herbicide carfentrazone-ethyl control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using the herbicide carfentrazone-ethyl",
+      "quote": "Five laboratory studies (one replicated, controlled, before-and-after, three replicated, controlled and one randomized, controlled) in the USA reported that treatment with carfentrazone-ethyl reduced growth.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "5%"
+      }
+    },
+    "invasive-species-1689": {
+      "title": "Does chemical control using the herbicide triclopyr control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using the herbicide triclopyr",
+      "quote": "Three replicated, controlled laboratory studies in the USA and New Zealand reported that treatment with triclopyr reduced growth or that cover was lower than that of plants treated with glyphosate. One replicated, controlled field study and one replicated, before-and-after field study in New Zealand reported that cover was reduced after treatment with triclopyr but one of these studies reported that cover later increased to near pre-treatment levels.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "55%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1680": {
+      "title": "Does chemical control using the herbicide diquat control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using the herbicide diquat",
+      "quote": "Two replicated, controlled laboratory studies in the USA reported reduced growth after exposure to diquat. However, one replicated, randomized, controlled field study in Portugal reported no reduction in biomass following treatment with diquat.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1681": {
+      "title": "Does chemical control using the herbicide endohall control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using the herbicide endohall",
+      "quote": "Two replicated, controlled laboratory studies in the USA and New Zealand reported a reduction in biomass after treatment with endothall. However, one replicated, controlled field study in New Zealand found that cover declined after treatment with endothall but later cover increased close to pre-treatment levels.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1699": {
+      "title": "Does chemical control using other herbicides control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using other herbicides",
+      "quote": "One replicated, randomized, controlled field study in Portugal and one replicated, controlled, laboratory study in the USA reported reduced growth or vegetation cover after treatment with glyphosate. Two replicated, randomized, controlled laboratory studies (one of which was randomized) in the USA have found that the herbicide imazapyr reduced growth. Four replicated, controlled (one of which was randomized) laboratory studies in the USA and New Zealand reported reduced growth after treatment with the herbicides imazamox, flumioxazin, dichlobenil and florpyrauxifen-benzyl. Two replicated, controlled (one of which was randomized) field studies in Portugal and New Zealand reported a decrease in cover after treatment with dichlobenil followed by recovery. …",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1604": {
+      "title": "Does reduction of trade through legislation and codes of conduct control parrot’s feather?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduction of trade through legislation and codes of conduct",
+      "quote": "One randomized, before-and-after trial in the Netherlands reported that the implementation of a code of conduct reduced the trade of invasive aquatic plants banned from sale. One study in the USA found that despite a state-wide trade ban on parrot’s feather plants, these could still be purchased in some stores.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "45%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1599": {
+      "title": "Does biological control using herbivores control parrot’s feather?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Biological control using herbivores",
+      "quote": "Two replicated, randomized studies in Argentina and the USA found that stocking with grass carp reduced the biomass or abundance of parrot’s feather. However, one controlled laboratory study in Portugal found that grass carp did not reduce biomass or cover of parrot’s feather. One field study in South Africa found that one Lysathia beetle species retarded the growth of parrot’s feather.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "20%"
+      }
+    },
+    "invasive-species-1585": {
+      "title": "Does lowering the water level control parrot’s feather?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Water level drawdown",
+      "quote": "One replicated, randomized, controlled laboratory study in the USA found that water removal to expose plants to drying during the summer led to lower survival of parrot’s feather plants than water removal during winter.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1601": {
+      "title": "Does biological control using plant pathogens control parrot’s feather?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Biological control using plant pathogens",
+      "quote": "One study in South Africa found that exposure to a strain of the bacterium Xanthomonas campestris did not affect the survival of parrot’s feather.",
+      "topic": "Invasive species in fresh water: Parrot’s feather Myriophyllum aquaticum",
+      "decided": "2017",
+      "details": {
+        "Effectiveness": "5%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1127": {
+      "title": "Does chemical control using herbicides control floating pennywort?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Chemical control using herbicides",
+      "quote": "A controlled, replicated field study in the UK found that the herbicide 2,4- D amine achieved almost 100% mortality of floating pennywort, compared with the herbicide glyphosate (applied without an adjuvant) which achieved negligible mortality.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "invasive-species-1131": {
+      "title": "Does flame treatment control floating pennywort?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Flame treatment",
+      "quote": "A controlled, replicated study in the Netherlands found that floating pennywort plants were killed by a three second flame treatment with a three second repeat treatment 11 days later.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1126": {
+      "title": "Does physical removal control floating pennywort?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Physical removal",
+      "quote": "Two studies, one in Western Australia and one in the UK, found physical removal did not completely eradicate floating pennywort.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "40%"
+      }
+    },
+    "invasive-species-1128": {
+      "title": "Does combination treatment using herbicides and physical removal control floating pennywort?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Combination treatment using herbicides and physical removal",
+      "quote": "A before-and-after study in Western Australia found that a combination of cutting followed by a glyphosate chemical treatment, removed floating pennywort.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "35%"
+      }
+    },
+    "invasive-species-1123": {
+      "title": "Does biological control using co-evolved, host-specific herbivores control floating pennywort?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Biological control using co-evolved, host-specific herbivores",
+      "quote": "A replicated laboratory and field study in South America found that the South American weevil fed on water pennywort but did not reduce the biomass.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1129": {
+      "title": "Does using hydrogen peroxide control floating pennywort?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use of hydrogen peroxide",
+      "quote": "A controlled, replicated study in the Netherlands found that hydrogen peroxide sprayed on potted floating pennywort plants at 30% concentration resulted in curling and transparency of the leaves but did not kill the plants.",
+      "topic": "Invasive species in fresh water: floating pennywort Hydrocotyle ranunculoides",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "invasive-species-1135": {
+      "title": "Does biological control using co-evolved, host specific herbivores control water primrose?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Biological control using co-evolved, host specific herbivores",
+      "quote": "A controlled, replicated study in China, found a flea beetle caused heavy feeding destruction to the prostrate water primrose. A before-and-after study in the USA found that the introduction of flea beetles to a pond significantly reduced the abundance of large-flower primrose-willow.",
+      "topic": "Invasive species in fresh water: water primrose Ludwigia spp.",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1139": {
+      "title": "Does chemical control using herbicides control water primrose?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using herbicides",
+      "quote": "A controlled, replicated laboratory study in the USA found that the herbicide triclopyr TEA applied at concentrations of 0.25% killed 100% of young cultivated water primrose within two months. A before-and-after field study in the UK found that the herbicide glyphosate caused 97% mortality when mixed with a non-oil based sticking agent and 100% mortality when combined with TopFilm. A controlled, replicated, randomized study in Venezuela, found that use of the herbicide halosulfuron-methyl (Sempra) resulted in a significant reduction in water primrose coverage without apparent toxicity to rice plants.",
+      "topic": "Invasive species in fresh water: water primrose Ludwigia spp.",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "invasive-species-1140": {
+      "title": "Does combination treatment using herbicides and physical removal control water primrose?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Combination treatment using herbicides and physical removal",
+      "quote": "A study in the USA found that application of glyphosate and a surface active agent called Cygnet-Plus followed by removal by mechanical means killed 75% of a long-standing population of water primrose. A study in Australia found that a combination of herbicide application, physical removal, and other actions such as promotion of native plants and mulching reduced the cover of Peruvian primrose-willow by 85–90%.",
+      "topic": "Invasive species in fresh water: water primrose Ludwigia spp.",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "55%"
+      }
+    },
+    "invasive-species-1138": {
+      "title": "Does physical removal control water primrose?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Physical removal",
+      "quote": "A study in the USA found that hand pulling and raking water primrose failed to reduce its abundance at one site, whereas hand-pulling from the margins of a pond eradicated a smaller population of water primrose at a second site.",
+      "topic": "Invasive species in fresh water: water primrose Ludwigia spp.",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1102": {
+      "title": "Does chemical control using herbicides control skunk cabbage?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Chemical control using herbicides",
+      "quote": "Two studies in the UK found that application of the chemical 2,4-D amine appeared to be successful in eradicating skunk cabbage stands. One of these studies also found glyphosate eradicated skunk cabbage. However, a study in the UK found that glyphosate did not eradicate skunk cabbage, but resulted in only limited reduced growth of plants.",
+      "topic": "Invasive species in fresh water: skunk cabbage Lysichiton americanus",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1101": {
+      "title": "Does physical removal control skunk cabbage?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Physical removal",
+      "quote": "Two studies in Switzerland and the Netherlands, reported effective removal of recently established skunk cabbage plants using physical removal, one reporting removal of the entire stock within five years. A third study in Germany reported that after four years of a twice yearly full removal programme, a large number of plants still needed to be removed each year.",
+      "topic": "Invasive species in fresh water: skunk cabbage Lysichiton americanus",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "55%"
+      }
+    },
+    "invasive-species-1279": {
+      "title": "Does chemical control using herbicides control New Zealand pigmyweed?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Chemical control using herbicides",
+      "quote": "Seven studies in the UK, including one replicated, controlled study, found that applying glyphosate reduced Crassula helmsii. Three out of four studies in the UK, including one controlled study, found that applying diquat or diquat alginate reduced or eradicated C. helmsii. One small trial found no effect of diquat on C. helmsii cover. One replicated, controlled study in the UK found dichlobenil reduced biomass of submerged C. helmsii but one small before-and-after study found no effect of dichlobenil on C. helmsii. A replicated, controlled study found that treatment with terbutryne partially reduced biomass of submerged C. helmsii and that asulam, 2,4-D amine and dalapon reduced emergent C. helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "75%"
+      }
+    },
+    "invasive-species-1308": {
+      "title": "Does decontamination to prevent further spread control New Zealand pigmyweed?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Decontamination to prevent further spread",
+      "quote": "One controlled, replicated container trial in the UK found that submerging Crassula helmsii fragments in hot water led to higher mortality than drying out plants or a control.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "invasive-species-1294": {
+      "title": "Does using lightproof barriers control New Zealand pigmyweed?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use lightproof barriers to control plants",
+      "quote": "Five before-and-after studies in the UK found that covering with black sheeting or carpet eradicated or severely reduced cover of Crassula helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1288": {
+      "title": "Does using salt water to kill plants control New Zealand pigmyweed?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use salt water to kill plants",
+      "quote": "Two replicated, controlled container trials and two before-and-after field trials in the UK found that seawater eradicated Crassula helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "45%"
+      }
+    },
+    "invasive-species-1313": {
+      "title": "Does using a combination of control methods control New Zealand pigmyweed?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use a combination of control methods",
+      "quote": "One before-and-after study in the UK found that covering Crassula helmsii with carpet followed by treatment with glyphosate killed 80% of the plant.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "30%"
+      }
+    },
+    "invasive-species-1293": {
+      "title": "Does using dyes to reduce light levels control New Zealand pigmyweed?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use dyes to reduce light levels",
+      "quote": "One replicated, controlled study in the UK found that applying aquatic dye, along with other treatments, did not reduce cover of Crassula helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "53%"
+      }
+    },
+    "invasive-species-1301": {
+      "title": "Does using grazing control New Zealand pigmyweed?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use grazing to control plants",
+      "quote": "One of two replicated, controlled studies in the UK found that excluding grazing reduce abundance and coverage of Crassula helmsii. The other study found that ungrazed areas had higher coverage of C. helmsii than grazed plots.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "23%",
+        "Certainty of the evidence": "43%"
+      }
+    },
+    "invasive-species-1286": {
+      "title": "Does using hot foam control New Zealand pigmyweed?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use hot foam to control plants",
+      "quote": "One replicated, controlled study in the UK found that treatment with hot foam, along with other treatments, did not control Crassula helmsii. A before-and-after study in the UK found that treatment with hot foam partially destroyed C. helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1281": {
+      "title": "Does using hydrogen peroxide control New Zealand pigmyweed?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Use hydrogen peroxide to control plants",
+      "quote": "One controlled tank trial in the UK found that hydrogen peroxide did not control Crassula helmsii.",
+      "topic": "Invasive species in fresh water: New Zealand pigmyweed Crassula helmsii",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1118": {
+      "title": "Does adding chemicals to the water control Asian clams?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Add chemicals to the water",
+      "quote": "Two replicated laboratory studies and one controlled, replicated field study found that chlorine, potassium and copper killed Asian clams. Increasing chemical concentration and water temperature killed more clams in less time. One controlled field trial achieved 80% and 100% mortality of Asian clams using encapsulated control agents (SB1000 and SB2000 respectively) in irrigation systems.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "70%"
+      }
+    },
+    "invasive-species-1115": {
+      "title": "Does changing salinity of water control Asian clams?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Change salinity of water",
+      "quote": "A controlled, replicated laboratory study from the USA found that exposure to saline water killed all Asian clams.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "68%"
+      }
+    },
+    "invasive-species-1120": {
+      "title": "Does mechanical removal control Asian clams?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Mechanical removal",
+      "quote": "A controlled before-and-after study from North America found suction dredging of sediment reduced an Asian clam population by 96%, and these effects persisted for a year. A replicated, controlled, before-and-after field trial in Ireland showed that three types of dredges were effective at removing between 74% and >95% of the Asian clam biomass.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "78%"
+      }
+    },
+    "invasive-species-1116": {
+      "title": "Does changing temperature of water control Asian clams?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Change temperature of water",
+      "quote": "A controlled laboratory study from the USA found that exposure to water at temperatures of 37°C and 36°C killed all Asian clams within 2 and 4 days, respectively.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "55%"
+      }
+    },
+    "invasive-species-1119": {
+      "title": "Does cleaning equipment control Asian clams?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Clean equipment",
+      "quote": "A field study from Portugal found that mechanical removal, followed by regular cleaning and maintenance of industrial pipes at a power plant permanently removed an Asian clam population. A field study from Portugal found that adding a sand filter to a water treatment plant reduced an Asian clam population.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1117": {
+      "title": "Does using gas-impermeable barriers control Asian clams?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use of gas-impermeable barriers",
+      "quote": "One controlled study from North America found that placing gas impermeable fabric barriers on a lake bottom (several small and one large area) reduced populations of Asian clams.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "78%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "invasive-species-1113": {
+      "title": "Does reducing oxygen in water control Asian clams?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Reduce oxygen in water",
+      "quote": "A controlled laboratory study from the USA found that Asian clams were not susceptible to low oxygen levels in the water.",
+      "topic": "Invasive species in fresh water: Asian clams",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1091": {
+      "title": "Does changing salinity of the water control Ponto-Caspian gammarids?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Change salinity of the water",
+      "quote": "One of two replicated studies, including one controlled study, in Canada and the UK found that increasing the salinity level of water killed the majority of invasive shrimp within five hours. One found that increased salinity did not kill invasive killer shrimp.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1092": {
+      "title": "Does changing water temperature control Ponto-Caspian gammarids?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Change water temperature",
+      "quote": "A controlled laboratory study from the UK found that heating water in excess of 40°C killed invasive killer shrimps.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1094": {
+      "title": "Does dewatering (drying out) habitat control Ponto-Caspian gammarids?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Dewatering (drying out) habitat",
+      "quote": "A replicated, controlled laboratory study from Poland found that lowering water levels in sand (dewatering) killed three species of invasive freshwater shrimp, although one species required water content levels of 4% and below before it was killed.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1089": {
+      "title": "Does exposure to parasites control Ponto-Caspian gammarids?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Exposure to parasites",
+      "quote": "A replicated, controlled experimental study in Canada found that a parasitic mould reduced populations of freshwater invasive shrimp.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1095": {
+      "title": "Does adding chemicals to water control Ponto-Caspian gammarids?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Add chemicals to water",
+      "quote": "A controlled laboratory study from the UK found that four of nine substances added to freshwater killed invasive killer shrimp, but were impractical (iodine solution, acetic acid, Virkon S and sodium hypochlorite). Five substances did not kill invasive killer shrimp (methanol, citric acid, urea, hydrogen peroxide and sucrose).",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "60%"
+      }
+    },
+    "invasive-species-1093": {
+      "title": "Does changing water pH control Ponto-Caspian gammarids?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Change water pH",
+      "quote": "A controlled laboratory study from the UK found that lowering the pH of water did not kill invasive killer shrimp.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1088": {
+      "title": "Does controlling movement of gammarids control Ponto-Caspian gammarids?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Control movement of gammarids",
+      "quote": "Two replicated studies, including one controlled study, in the USA and UK found that movements of invasive freshwater shrimp slowed down or were stopped when shrimp were placed in water that had been exposed to predatory fish or was carbonated.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gammarids",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "40%"
+      }
+    },
+    "invasive-species-1036": {
+      "title": "Does adding chemicals to the water control invasive crayfish?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Add chemicals to the water",
+      "quote": "One replicated study in Italy found that natural pyrethrum at concentrations of 0.05 mg/l and above was effective at killing red swamp crayfish both in the laboratory and in a river, but not in drained burrows.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1032": {
+      "title": "Does sterilization of males control invasive crayfish?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Sterilization of males",
+      "quote": "One replicated laboratory study from Italy found that exposing male red swamp crayfish to X-rays reduced the number of offspring they produced.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1029": {
+      "title": "Does trapping and removal control invasive crayfish?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Trapping and removal",
+      "quote": "One controlled, replicated study from Italy found that food (tinned meat) was a more effective bait in trapping red swamp crayfish, than using pheromone treatments or no bait (control). Baiting with food increased trapping success compared to trapping without bait.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1031": {
+      "title": "Does trapping combined with encouragement of predators control invasive crayfish?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Trapping combined with encouragement of predators",
+      "quote": "One before-and-after study in Switzerland and a replicated, paired site study from Italy found that a combination of trapping and predation was more effective at reducing red swamp crayfish populations than predation alone.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1037": {
+      "title": "Does creating barriers control invasive crayfish?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Create barriers",
+      "quote": "One before-and-after study from Italy found that the use of concrete dams across a stream was effective at containing spread of the population upstream.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1030": {
+      "title": "Does encouraging predators control invasive crayfish?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Encouraging predators",
+      "quote": "Two replicated, controlled studies in Italy found that eels fed on the red swamp crayfish and reduced population size. One replicated, controlled study found that pike predated red swamp crayfish.",
+      "topic": "Invasive species in fresh water: Procambarus spp. crayfish",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1050": {
+      "title": "Does application of a biocide control bullhead fish?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Application of a biocide",
+      "quote": "Two studies in the UK and USA found that rotenone successfully eradicated black bullhead.",
+      "topic": "Invasive species in fresh water: brown and black bullheads",
+      "details": {
+        "Effectiveness": "80%",
+        "Certainty of the evidence": "80%"
+      }
+    },
+    "invasive-species-1051": {
+      "title": "Does netting control bullhead fish?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Netting",
+      "quote": "A replicated study in a nature reserve in Belgium found that double fyke nets could be used to significantly reduce the population of large brown bullheads.",
+      "topic": "Invasive species in fresh water: brown and black bullheads",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "55%"
+      }
+    },
+    "invasive-species-1072": {
+      "title": "Does changing salinity control Ponto-Caspian gobies?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Changing salinity",
+      "quote": "A replicated controlled laboratory study in Canada found 100% mortality of round gobies within 48 hours of exposure to water of 30% salinity.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gobies",
+      "details": {
+        "Effectiveness": "90%",
+        "Certainty of the evidence": "75%"
+      }
+    },
+    "invasive-species-1074": {
+      "title": "Does using barriers to prevent migration control Ponto-Caspian gobies?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Use of barriers to prevent migration",
+      "quote": "A controlled, replicated field study in the USA found that an electrical barrier prevented movement of round gobies across it, and that increasing electrical pulse duration and voltage increased the effectiveness of the barrier.",
+      "topic": "Invasive species in fresh water: Ponto-Caspian gobies",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "45%"
+      }
+    },
+    "invasive-species-1055": {
+      "title": "Does directly removing adults control red-eared terrapins?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Direct removal of adults",
+      "quote": "Two studies, a replicated study from Spain using Aranzadi turtle traps, and an un-replicated study in the British Virgin Islands using sein netting, successfully captured but did not eradicate red-eared terrapin populations.",
+      "topic": "Invasive species in fresh water: red-eared terrapin Trachemys scripta",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1059": {
+      "title": "Does application of a biocide control red-eared terrapins?",
+      "verdict": "unlikely",
+      "word": "Unlikely to be beneficial",
+      "entry": "Application of a biocide",
+      "quote": "A replicated, controlled laboratory study in the USA, found that application of glyphosate to the eggs of red-eared terrapins reduced hatching success to 73% but only at the highest experimental concentration of glyphosate and a surface active agent.",
+      "topic": "Invasive species in fresh water: red-eared terrapin Trachemys scripta",
+      "details": {
+        "Effectiveness": "15%",
+        "Certainty of the evidence": "50%"
+      }
+    },
+    "invasive-species-1039": {
+      "title": "Does biological control using native predators control American bullfrogs?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Biological control using native predators",
+      "quote": "One replicated, controlled study conducted in northeast Belgium found the introduction of the northern pike led to a strong decline in bullfrog tadpole numbers.",
+      "topic": "Invasive species in fresh water: American bullfrog Lithobates catesbeiana",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1045": {
+      "title": "Does directly removing adults control American bullfrogs?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Direct removal of adults",
+      "quote": "One replicated study in Belgium found catchability of adult bullfrogs in small shallow ponds using a double fyke net to be very low. One small study in the USA found that adult bullfrogs can be captured overnight in a single trap floating on the water surface. One replicated, controlled study in the USA found that bullfrog populations rapidly rebounded following intensive removal of the adults. One study in France found a significant reduction in the number of recorded adults and juveniles following the shooting of metamorphosed individuals before reproduction, when carried out as part of a combination treatment.",
+      "topic": "Invasive species in fresh water: American bullfrog Lithobates catesbeiana",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "70%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1046": {
+      "title": "Does directly removing juveniles control American bullfrogs?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Direct removal of juveniles",
+      "quote": "One replicated study in Belgium found double fyke nets were effective in catching bullfrog tadpoles in small shallow ponds. One study in France found a significant reduction in the number of recorded adults and juveniles following the removal of juveniles by trapping, when carried out as part of a combination treatment.",
+      "topic": "Invasive species in fresh water: American bullfrog Lithobates catesbeiana",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "60%",
+        "Harms": "0%"
+      }
+    },
+    "invasive-species-1048": {
+      "title": "Does application of a biocide control American bullfrogs?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Application of a biocide",
+      "quote": "One replicated, controlled study in the USA reported a number of chemicals killed American bullfrogs, including caffeine (10% solution), chloroxylenol (5% solution), and a combined treatment of Permethrin (4.6% solution) and Rotenone (1% solution).",
+      "topic": "Invasive species in fresh water: American bullfrog Lithobates catesbeiana",
+      "decided": "2015",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    }
+  }
+}

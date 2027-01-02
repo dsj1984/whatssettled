@@ -54,6 +54,7 @@ const SOURCES: Readonly<Record<string, SeriesSlug>> = {
   'anonymous-masters': 'masters',
   'phantom-islands': 'islands',
   'crime-solutions': 'crime-programs',
+  'conservation-actions': 'wildlife-actions',
   'job-programs': 'job-programs',
   'family-programs': 'family-programs',
   'museum-paintings': 'paintings',

@@ -142,6 +142,10 @@ export const COLLECTION_TEXTS: Readonly<Record<SeriesSlug, CollectionText>> = {
     how: 'Reviewers look for studies that compare people or places with the program and similar ones without it. Crime also rises and falls for other reasons, so a simple before and after can mislead.',
     why: 'Police, courts and cities spend public money on such programs, and people’s safety and freedom depend on them. Some well-meant programs have no effect or do harm. The rating helps to choose, but another city may see a different result.',
   },
+  'wildlife-actions': {
+    how: 'Researchers gather the studies that tested the action, and a panel of experts scores what they show, how certain it is and whether it does harm. Many actions have been tested only once or twice. What works for one species or place may fail for another.',
+    why: 'Money for nature is short, and many measures are used out of habit. Knowing what works helps wardens, farmers and planners to spend it well. An action that does not help can cost a species time that it does not have.',
+  },
   'job-programs': {
     how: 'Reviewers compare people who were offered the program with similar people who were not. Many would have found a job anyway, so only the difference between the groups counts.',
     why: 'Public money pays for such programs, and for the people in them a steady job is at stake. The rating helps agencies to choose what to offer. The result can differ in another place or when jobs are scarce.',

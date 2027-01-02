@@ -1,0 +1,364 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.12",
+  "topic": "Soil fertility",
+  "decided": "2014",
+  "subfield": "1111",
+  "answers": {
+    "soil-893": {
+      "title": "Does changing the timing of manure application improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Change the timing of manure application",
+      "quote": "One controlled, randomized, replicated, site comparison study from the UK found less nitrate was lost from the soil when manure application was delayed from autumn until December or January. Soil types covered: sandy loam.",
+      "topic": "Soil fertility: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "33%",
+        "Harms": "24%"
+      }
+    },
+    "soil-904": {
+      "title": "Does reducing fertilizer, pesticide or herbicide use generally improve the soil?",
+      "verdict": "not_found",
+      "word": "Likely to be ineffective or harmful",
+      "entry": "Reduce fertilizer, pesticide or herbicide use generally",
+      "quote": "Biodiversity: Two site comparison studies from Italy and Pakistan (one also replicated) found a higher diversity of soil invertebrates and microorganisms in low chemical-input systems. Nutrient loss: One study from Canada found lower nutrient levels and yields in low-input systems. Soil types covered: course sandy, loam, sandy loam, and silt.",
+      "topic": "Soil fertility: reducing agricultural pollution",
+      "details": {
+        "Effectiveness": "26%",
+        "Certainty of the evidence": "40%",
+        "Harms": "48%"
+      }
+    },
+    "soil-899": {
+      "title": "Does controlling traffic and traffic timing improve the soil?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Control traffic and traffic timing",
+      "quote": "Biodiversity: One randomised, replicated study from Poland found higher numbers and bacterial activity under controlled traffic. One replicated site comparison study from Denmark found higher microbial biomass when farm traffic was not controlled. Erosion: Five trials from Europe and Australia (including three replicated trials, one controlled before-and-after trial, and one review) found a higher number of pores in the soil, less compaction, reduced runoff and increased water filtration into soil under controlled traffic. One controlled, replicated trial in India found increased soil crack width when traffic was not controlled. Yield: One replicated trial from Australia found increased yield under controlled traffic. …",
+      "topic": "Soil fertility: all farming systems",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "62%",
+        "Harms": "18%"
+      }
+    },
+    "soil-906": {
+      "title": "Does changing tillage practices improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Change tillage practices",
+      "quote": "Biodiversity loss: Nine studies from Canada, Europe, Mexico, or the USA measured effects of reduced tillage on soil animals or microbes. Of these, six (including three replicated trials (two also randomized and one also controlled) found more microbes, more species of earthworm, or higher microbe activity under reduced tillage. One replicated trial found increased numbers of soil animals and earthworms under reduced tillage. Two (including one controlled, replicated trial), found no effect of reduced tillage on earthworm activity or microbe activity. Compaction: Five studies from Australia, Canada, and Europe measured the effect of controlled traffic and reduced tillage on compacted soils. …",
+      "topic": "Soil fertility: all farming systems",
+      "details": {
+        "Effectiveness": "61%",
+        "Certainty of the evidence": "72%",
+        "Harms": "46%"
+      }
+    },
+    "soil-895": {
+      "title": "Does converting to organic farming improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Convert to organic farming",
+      "quote": "Biodiversity: Four studies in Asia, Europe, and the USA (including two site comparison studies and three replicated trials) found higher numbers, diversity, functional diversity (see background) or activity of soil organisms under organic management. Soil organic carbon: Two replicated trials in Italy and the USA showed that organically managed orchards had higher soil carbon levels compared to conventionally managed orchards. One randomised, replicated trial in the USA found soil carbon was lower under organic management compared to alley cropping. Soil organic matter: One replicated trial in Canada found that soil nutrients were lower in organically managed soils. Yield: One replicated trial in Canada found lower yields in organically managed soils. …",
+      "topic": "Soil fertility: all farming systems",
+      "details": {
+        "Effectiveness": "55%",
+        "Certainty of the evidence": "52%",
+        "Harms": "64%"
+      }
+    },
+    "soil-744": {
+      "title": "Does planting new hedges improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Plant new hedges",
+      "quote": "Five studies in Slovakia, Kenya and Thailand measured the effects of planting grass or shrub hedgerows on soil animals and soil fertility. All five found hedgerows to maintain or improve soil fertility and soil animal activity. Of these, three replicated studies found reduced soil erosion and higher soil organic matter levels. Another replicated trial found a higher diversity of soil animals near to the hedgerows. One of the replicated studies and one review found that adding woody species to the hedgerows improved many factors contributing to soil fertility. Soil types covered: alluvial, clay, sandy loam.",
+      "topic": "Soil fertility: all farming systems",
+      "details": {
+        "Effectiveness": "49%",
+        "Certainty of the evidence": "45%",
+        "Harms": "20%"
+      }
+    },
+    "soil-712": {
+      "title": "Does changing the timing of ploughing improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Change the timing of ploughing",
+      "quote": "Nutrient loss: Two replicated site comparison studies from Denmark and Norway (one also randomised) found reduced erosion soil loss and nitrate leaching when ploughing was delayed until spring. Soil types covered: Sandy, sandy loam, silty clay loam.",
+      "topic": "Soil fertility: all farming systems",
+      "details": {
+        "Effectiveness": "46%",
+        "Certainty of the evidence": "38%",
+        "Harms": "33%"
+      }
+    },
+    "soil-902": {
+      "title": "Does amending the soil using a mix of organic and inorganic amendments improve the soil?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Amend the soil using a mix of organic and inorganic amendments",
+      "quote": "Biodiversity: Five controlled trials from China and India (four also randomized and replicated), and one study from Japan found higher microbial biomass and activity in soils with a mix of manure and inorganic fertilizers. Manure alone also increased microbial biomass. One trial found increased microbial diversity. Erosion: One controlled, replicated trial from India found that mixed amendments were more effective at reducing the size of cracks in dry soil than inorganic fertilizers alone or no fertilizer. Soil organic carbon loss: Four controlled, randomized, replicated trials and one controlled trial all from China and India found more organic carbon in soils with mixed fertilizers. Manure alone also increased organic carbon. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "69%",
+        "Certainty of the evidence": "64%",
+        "Harms": "15%"
+      }
+    },
+    "soil-898": {
+      "title": "Does growing cover crops when the field is empty improve the soil?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Grow cover crops when the field is empty",
+      "quote": "Biodiversity: One controlled, randomized, replicated experiment in Martinique found that growing cover crops resulted in more diverse nematode communities. One replicated trial from the USA found greater microbial biomass under ryegrass compared to a ryegrass/ vetch cover crop mix. Soil structure: Three randomized, replicated studies from Denmark, Turkey and the UK found that growing cover crops improved soil structure and nutrient retention. One trial found higher soil porosity, interconnectivity and one lower resistance in soil under cover crops, and one found reduced nitrate leaching. Soil organic carbon: One replicated study from Denmark and one review based mainly in Japan found increased soil carbon levels under cover crops. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "75%",
+        "Certainty of the evidence": "67%",
+        "Harms": "16%"
+      }
+    },
+    "soil-857": {
+      "title": "Does using crop rotation improve the soil?",
+      "verdict": "found",
+      "word": "Beneficial",
+      "entry": "Use crop rotation",
+      "quote": "Biodiversity: Three randomized, replicated trials from Canada and Zambia measured the effect of including legumes in crop rotations and found the number of microbes and diversity of different soil animals increased. Erosion: One randomized, replicated trial from Canada found that including forage crops in crop rotations reduced rainwater runoff and soil loss, and one replicated trial from Syria showed that including legumes in rotation increased water infiltration (movement of water into the soil). Soil organic carbon: Three studies from Australia, Canada, and Denmark (including one controlled replicated trial and one replicated site comparison study), found increased soil organic carbon under crop rotation, particularly when some legumes were included. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "66%",
+        "Certainty of the evidence": "75%",
+        "Harms": "8%"
+      }
+    },
+    "soil-909": {
+      "title": "Does amending the soil with formulated chemical compounds improve the soil?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Amend the soil with formulated chemical compounds",
+      "quote": "Nutrient loss: Three of five replicated trials from New Zealand and the UK measured the effect of applying nitrification inhibitors to the soil and three found reduced nitrate losses and nitrous oxide emissions, although one of these found that the method of application influenced its effect. One trial found no effect on nitrate loss. One trial found reduced nutrient and soil loss when aluminium sulphate was applied to the soil. Soil organic matter: Four of five studies (including two controlled, randomised and replicated and one randomised and replicated) in Australia, China, India, Syria and the UK testing the effects of adding chemical compounds to the soil showed an increase in soil organic matter or carbon when nitrogen or phosphorus fertilizer was applied. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "64%",
+        "Certainty of the evidence": "46%",
+        "Harms": "19%"
+      }
+    },
+    "soil-897": {
+      "title": "Does growing cover crops beneath the main crop (living mulches) or between crop rows improve the soil?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Grow cover crops beneath the main crop (living mulches) or between crop rows",
+      "quote": "Biodiversity: One randomized, replicated study from Spain found that cover crops increased bacterial numbers and activity. Erosion: Two studies from France and the USA showed reduced erosion under cover crops. One controlled study showed that soil stability was highest under a grass cover, and one randomized replicated study found that cover crops reduced soil loss. Soil organic matter: Two controlled trials from India and South Africa (one also randomized and replicated) found that soil organic matter increased under cover crops, and one trial from Germany found no effect on soil organic matter levels. Soil types covered: gravelly sandy loam, sandy loam, sandy, silty loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "54%",
+        "Harms": "19%"
+      }
+    },
+    "soil-887": {
+      "title": "Does adding mulch to crops improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Add mulch to crops",
+      "quote": "Biodiversity: Three replicated trials from Canada, Poland and Spain (including one also controlled, one also randomised and one also controlled and randomised) showed that adding mulch to crops (whether shredded paper, municipal compost or straw) increased soil animal and fungal numbers, diversity and activity. Of these, one trial also showed that mulch improved soil structure and increased soil organic matter. Nutrient loss: One replicated study from Nigeria found higher nutrient levels in continually cropped soil. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "64%",
+        "Harms": "23%"
+      }
+    },
+    "soil-910": {
+      "title": "Does amending the soil with fresh plant material or crop remains improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Amend the soil with fresh plant material or crop remains",
+      "quote": "Biodiversity: One randomized, replicated experiment from Belgium found increased microbial biomass when crop remains and straw were added. Compaction: One before-and-after trial from the UK found that incorporating straw residues by discing (reduced tillage) did not improve anaerobic soils (low oxygen levels) in compacted soils. Erosion: Two randomized, replicated studies from Canada and India measured the effect of incorporating straw on erosion. One found straw addition reduced soil loss, and one found mixed effects depending on soil type. Nutrient loss: Two replicated studies from Belgium and the UK (one also controlled and one also randomized) reported higher soil nitrogen levels when compost or straw was applied, but mixed results when processed wastes were added. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "53%",
+        "Certainty of the evidence": "53%",
+        "Harms": "34%"
+      }
+    },
+    "soil-911": {
+      "title": "Does amending the soil with manures and agricultural composts improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Amend the soil with manures and agricultural composts",
+      "quote": "Biodiversity loss: Three controlled, replicated studies from the UK and USA found higher microbial biomass when manure or compost was applied, and higher microbial respiration when poultry manure was applied. Erosion: One controlled, randomized, replicated study from India found lower soil loss and water runoff with manure application in combination with other treatments. Nutrient management: Two randomized, replicated studies from Canada and the UK (one also controlled) found lower nitrate loss or larger soil aggregates (which hold more nutrients) when manure was applied, compared to broiler (poultry) litter, slurry or synthetic fertilizers. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "59%",
+        "Harms": "26%"
+      }
+    },
+    "soil-890": {
+      "title": "Does amending the soil with municipal wastes or their composts improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Amend the soil with municipal wastes or their composts",
+      "quote": "Erosion: Two controlled, replicated trials in Spain and the UK measured the effect of adding wastes to the soil. One trial found that adding municipal compost to semi-arid soils greatly reduced soil loss and water runoff. One found mixed results of adding composts and wastes. Soil types covered: coarse loamy, sandy loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "45%",
+        "Certainty of the evidence": "44%",
+        "Harms": "54%"
+      }
+    },
+    "soil-900": {
+      "title": "Does incorporating leys into crop rotation improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Incorporate leys into crop rotation",
+      "quote": "Nutrient loss: One replicated study from Denmark showed that reducing the extent of grass pasture in leys reduced the undesirable uptake of nitrogen by grasses, therefore requiring lower rates of fertilizer for subsequent crops. Soil types covered: sandy loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "46%",
+        "Certainty of the evidence": "45%",
+        "Harms": "36%"
+      }
+    },
+    "soil-907": {
+      "title": "Does retaining crop residues improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Retain crop residues",
+      "quote": "Biodiversity: One replicated study from Mexico found higher microbial biomass when crop residues were retained. Erosion: One review found reduced water runoff, increased water storage and reduced soil erosion. One replicated site comparison from Canada found mixed effects on soil physical properties, including penetration resistance and the size of soil aggregates. One replicated study from the USA found that tillage can have mixed results on soil erosion when crop remains are removed. Soil organic matter: One randomized, replicated trial from Australia found higher soil organic carbon and nitrogen when residues were retained, but only when fertilizer was also applied. …",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "63%",
+        "Certainty of the evidence": "54%",
+        "Harms": "29%"
+      }
+    },
+    "soil-888": {
+      "title": "Does amending the soil with bacteria or fungi improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Amend the soil with bacteria or fungi",
+      "quote": "Biodiversity: One randomised, replicated trial from India showed that adding soil bacteria and arbuscular mycorrhizal fungi resulted in higher microbial diversity. Soil organic matter: One controlled, randomised, replicated trial from Turkey found increased soil organic matter content in soil under mycorrhizal-inoculated compost applications. Yield: Two randomised, replicated trials (including one also controlled) from India and Turkey found higher crop yields. Soil types covered: clay-loam, sandy loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "31%",
+        "Harms": "17%"
+      }
+    },
+    "soil-889": {
+      "title": "Does amending the soil with composts not otherwise specified improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Amend the soil with composts not otherwise specified",
+      "quote": "Soil organic matter: One controlled, randomised, replicated trial in Italy found that applying a high rate of compost increased soil organic matter levels, microbial biomass and fruit yield. Soil types covered: silty clay.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "54%",
+        "Certainty of the evidence": "29%",
+        "Harms": "19%"
+      }
+    },
+    "soil-908": {
+      "title": "Does amending the soil with crops grown as green manures improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Amend the soil with crops grown as green manures",
+      "quote": "Soil organic matter: Two controlled, randomized, replicated studies from India and Pakistan found higher soil organic carbon, and one found increased grain yields when green manures were grown. Soil types covered: clay-loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "53%",
+        "Certainty of the evidence": "36%",
+        "Harms": "16%"
+      }
+    },
+    "soil-892": {
+      "title": "Does amending the soil with non-chemical minerals and mineral wastes improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Amend the soil with non-chemical minerals and mineral wastes",
+      "quote": "Nutrient loss: Two replicated studies from Australia and New Zealand measured the effects of adding minerals and mineral wastes to the soil. Both found reduced nutrient loss and one study found reduced erosion. Soil types covered: sandy clay, silt-loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "35%",
+        "Certainty of the evidence": "37%",
+        "Harms": "23%"
+      }
+    },
+    "soil-891": {
+      "title": "Does amending the soil with organic processing wastes or their composts improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Amend the soil with organic processing wastes or their composts",
+      "quote": "Nutrient loss: Two controlled, replicated trials from Spain and the UK (one also randomized) measured the effect of adding composts to soil. One trial found applying high rates of cotton gin compost and poultry manure improved soil structure and reduced soil loss, but increased nutrient loss. One trial found improved nutrient retention and increased barley Hordeum vulgare yield when molasses were added. Soil types covered: sandy clay, sandy loam, silty clay.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "58%",
+        "Certainty of the evidence": "35%",
+        "Harms": "20%"
+      }
+    },
+    "soil-711": {
+      "title": "Does encouraging foraging waterfowl improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Encourage foraging waterfowl",
+      "quote": "Soil organic matter: One controlled, replicated experiment from the USA found increased straw decomposition when ducks were allowed to forage. Soil types covered: silty clay.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "14%",
+        "Certainty of the evidence": "34%",
+        "Harms": "20%"
+      }
+    },
+    "soil-903": {
+      "title": "Does using alley cropping improve the soil?",
+      "verdict": "open",
+      "word": "Unknown effectiveness",
+      "entry": "Use alley cropping",
+      "quote": "Biodiversity: A controlled, randomized, replicated study from Canada found that intercropping with trees resulted in a higher diversity of arbuscular mycorrhizal fungi. Soil types covered: sandy loam.",
+      "topic": "Soil fertility: arable farming",
+      "details": {
+        "Effectiveness": "36%",
+        "Certainty of the evidence": "23%",
+        "Harms": "19%"
+      }
+    },
+    "soil-901": {
+      "title": "Does reducing grazing intensity improve the soil?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reduce grazing intensity",
+      "quote": "Compaction: One replicated study from Australia found compacted soils recovered when sheep were excluded for 2.5 years. Erosion: Two replicated studies from New Zealand, and Syria (one also controlled) measured the effect of grazing animals on soil nutrient and sediment loss. Of these, one trial found increased soil carbon and nitrogen when grazing animals were excluded. One trial found higher soil phosphate levels, and less sediment erosion when grazing time in forage crops was reduced. Soil types covered: clay, clay-loam, loamy, silt-loam.",
+      "topic": "Soil fertility: livestock and pasture farming",
+      "details": {
+        "Effectiveness": "51%",
+        "Certainty of the evidence": "58%",
+        "Harms": "14%"
+      }
+    },
+    "soil-905": {
+      "title": "Does restoring or creating low input grasslands improve the soil?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefit and harms",
+      "entry": "Restore or create low input grasslands",
+      "quote": "Biodiversity: One randomized, replicated trial in the Netherlands and one controlled trial from France found that restoring grasslands increased the diversity of soil animals. One trial also found higher microbial biomass, activity and carbon under grassland. Soil types covered: sandy loam, silty.",
+      "topic": "Soil fertility: livestock and pasture farming",
+      "details": {
+        "Effectiveness": "53%",
+        "Certainty of the evidence": "59%",
+        "Harms": "32%"
+      }
+    }
+  }
+}

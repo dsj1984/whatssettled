@@ -1,0 +1,871 @@
+{
+  "by": {
+    "id": "what-works",
+    "name": "What Works in Conservation, by William Sutherland and colleagues"
+  },
+  "list": "What Works in Conservation 2021",
+  "url": "https://doi.org/10.11647/OBP.0267.07",
+  "topic": "Primates",
+  "decided": "2017",
+  "subfield": "2309",
+  "answers": {
+    "primates-1422": {
+      "title": "Does removing and relocating ‘problem’ animals help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Remove and relocate ‘problem’ animals",
+      "quote": "Three studies, including one replicated, before-and-after trial, in India, Kenya, the Republic of Congo and Gabon found that most primates survived the translocation. One study found that all translocated rhesus monkeys remained at the release site for at least four years. Another study showed that after 16 years, 66% of olive baboons survived and survival rate was similar to wild study groups. The third study showed that 84% of gorillas released in the Republic of Congo and Gabon survived for at least four years.",
+      "topic": "Primates: residential and commercial development",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "50%",
+        "Harms": "10%"
+      }
+    },
+    "primates-1449": {
+      "title": "Does having people chase primates with random loud noise help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Humans chase primates using random loud noise",
+      "quote": "One controlled, replicated, before-and-after study in Indonesia found that in areas where noise deterrents were used, along with tree nets, crop raiding by orangutans was reduced. One study in the Democratic Republic Congo found that chasing gorillas and using random noise resulted in the return of gorillas from plantation to areas close to protected forest.",
+      "topic": "Primates: agriculture",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1432": {
+      "title": "Does prohibiting (livestock) farmers from entering protected areas help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Prohibit (livestock) farmers from entering protected areas",
+      "quote": "One before-and-after site comparison study in Rwanda found that numbers of young gorillas increased after removal of cattle from a protected area, alongside other interventions. One before-and-after study in Rwanda, Uganda, and the Democratic Republic of Congo found that gorilla numbers declined following the removal of livestock, alongside other interventions.",
+      "topic": "Primates: agriculture",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1442": {
+      "title": "Does using nets to keep primates out of fruit trees help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use nets to keep primates out of fruit trees",
+      "quote": "A controlled, replicated, before-and-after study in Indonesia found that areas where nets were used to protect crop trees, crop-raiding by orangutans was reduced.",
+      "topic": "Primates: agriculture",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "30%",
+        "Harms": "20%"
+      }
+    },
+    "primates-1457": {
+      "title": "Does installing rope or pole (canopy) bridges help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Install rope or pole (canopy) bridges",
+      "quote": "One before-and-after study in Belize study found that howler monkey numbers increased after pole bridges were constructed over man-made gaps. Two studies in Brazil and Madagascar found that primates used pole bridges to cross roads and pipelines.",
+      "topic": "Primates: transportation and service corridors",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1471": {
+      "title": "Does conducting regular anti-poaching patrols help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Conduct regular anti-poaching patrols",
+      "quote": "Two of three studies found that gorilla populations increased after regular anti-poaching patrols were conducted, alongside other interventions. One study in Ghana found a decline in gorilla populations. One review on gorillas in Uganda found that no gorillas were killed after an increase in anti-poaching patrols.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1475": {
+      "title": "Does regularly de-activating/removing ground snares help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Regularly de-activate/remove ground snares",
+      "quote": "One of two studies found that the number of gorillas increased in an area patrolled for removing snares, alongside other interventions. One study in the Democratic Republic of Congo, Rwanda, and Uganda found that gorilla populations declined despite snare removal.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1476": {
+      "title": "Does providing better equipment (e.g. guns) to anti-poaching ranger patrols help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Provide better equipment (e.g. guns) to anti-poaching ranger patrols",
+      "quote": "Two studies in the Democratic Republic of Congo and Rwanda found that gorilla populations increased after providing anti-poaching guards with better equipment, alongside other interventions. One study in Uganda found that no gorillas were killed after providing game guards with better equipment.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1478": {
+      "title": "Does implementing local no-hunting community policies/traditional hunting ban help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Implement local no-hunting community policies/traditional hunting ban",
+      "quote": "Four studies, one of which had multiple interventions, in the Democratic Republic of Congo, Belize, Cameroon and Nigeria found that primate populations increased in areas where there were bans on hunting or where hunting was reduced due to local taboos. One study found that very few primates were killed in a sacred site in China where it is forbidden to kill wildlife.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1482": {
+      "title": "Does implementing community control of patrolling, banning hunting and removing snares help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Implement community control of patrolling, banning hunting and removing snares",
+      "quote": "Two site comparison studies found that there were more gorillas and chimpanzees in an area managed by a community conservation organisation than in areas not managed by local communities and community control was more effective at reducing illegal primate hunting compared to the nearby national park. A before-and-after study in Cameroon found that no incidents of gorilla poaching occurred over three years after implementation of community control and monitoring of illegal activities.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "50%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1479": {
+      "title": "Does strengthening/supporting/re-installing traditions/taboos that forbid the killing of primates help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Strengthen/support/re-install traditions/taboos that forbid the killing of primates",
+      "quote": "One site comparison study in Laos found that Laotian black crested gibbons occurred at higher densities in areas where they were protected by a local hunting taboo compared to sites were there was no taboo.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1481": {
+      "title": "Does implementing monitoring surveillance strategies (e.g. SMART) or using monitoring data to improve effectiveness of wildlife law enforcement patrols help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement monitoring surveillance strategies (e.g. SMART) or use monitoring data to improve effectiveness of wildlife law enforcement patrols",
+      "quote": "One before-and-after study in Nigeria found that more gorillas and chimpanzees were observed after the implementation of law enforcement and a monitoring system.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1477": {
+      "title": "Does providing training to anti-poaching ranger patrols help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide training to anti-poaching ranger patrols",
+      "quote": "Two before-and-after studies in Rwanda and India found that primate populations increased in areas where anti-poaching staff received training, alongside other interventions. Two studies in Uganda and Cameroon found that no poaching occurred following training of anti-poaching rangers, alongside other interventions.",
+      "topic": "Primates: hunting",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1485": {
+      "title": "Does using selective logging instead of clear-cutting help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Use selective logging instead of clear-cutting",
+      "quote": "One of two site comparison studies in Africa found that primate abundance was higher in forests that had been logged at low intensity compared to forest logged at high intensity. One study in Uganda found that primate abundances were similar in lightly and heavily logged forests. One study in Madagascar found that the number of lemurs increased following selective logging.",
+      "topic": "Primates: substitution",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "35%",
+        "Harms": "30%"
+      }
+    },
+    "primates-1494": {
+      "title": "Does avoiding/minimizing logging of important food tree species help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Avoid/minimize logging of important food tree species for primates",
+      "quote": "One before-and-after study in Belize found that black howler monkey numbers increased over a 13 year period after trees important for food for the species were preserved, alongside other interventions.",
+      "topic": "Primates: substitution",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1502": {
+      "title": "Does implementing a ‘no-feeding of wild primates’ policy help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement a ‘no-feeding of wild primates’ policy",
+      "quote": "A controlled before-and-after study in Japan found that reducing food provisioning of macaques progressively reduced productivity and reversed population increases and crop and forest damage.",
+      "topic": "Primates: human intrusions and disturbance",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1507": {
+      "title": "Does putting up signs to warn people about not feeding primates help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Put up signs to warn people about not feeding primates",
+      "quote": "One review study in Japan found that after macaque feeding by tourists was banned and advertised, the number of aggressive incidents between people and macaques decreased as well as the number of road collisions with macaques that used to be fed from cars.",
+      "topic": "Primates: human intrusions and disturbance",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1515": {
+      "title": "Does resettling illegal human communities (i.e. in a protected area) to another location help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Resettle illegal human communities (i.e. in a protected area) to another location",
+      "quote": "One review on gorillas in Uganda found that no more gorillas were killed after human settlers were relocated outside the protected area, alongside other interventions. One before-and-after study in the Republic of Congo found that most reintroduced chimpanzees survived over five years after human communities were resettled, alongside other interventions.",
+      "topic": "Primates: human intrusions and disturbance",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1549": {
+      "title": "Does preventively vaccinating habituated or wild primates help primates?",
+      "verdict": "mixed",
+      "word": "Trade-offs between benefits and harms",
+      "entry": "Preventative vaccination of habituated or wild primates",
+      "quote": "Three before-and-after studies in the Republic of Congo and Gabon, two focusing on chimpanzees and one on gorillas, found that most reintroduced individuals survived over 3.5-10 years after being vaccinated, alongside other interventions. One before-and-after study in Puerto Rico found that annual mortality of introduced rhesus macaques decreased after a preventive tetanus vaccine campaign, alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "70%",
+        "Certainty of the evidence": "40%",
+        "Harms": "30%"
+      }
+    },
+    "primates-1537": {
+      "title": "Does wearing face-masks to avoid transmission of viral and bacterial diseases to primates help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Wear face-masks to avoid transmission of viral and bacterial diseases to primates",
+      "quote": "One before-and-after study in Rwanda, Uganda and the Democratic Republic of Congo found that gorilla numbers increased while being visited by researchers and visitors wearing face-masks, alongside other interventions. One study in Uganda found that a confiscated chimpanzee was successfully reunited with his mother after being handled by caretakers wearing face-masks, alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "5%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1538": {
+      "title": "Does keeping a safe distance from habituated animals help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Keep safety distance to habituated animals",
+      "quote": "One before-and-after study in the Republic of Congo found that most reintroduced chimpanzees survived over five years while being routinely followed from a safety distance, alongside other interventions. One before-and-after study in Rwanda, Uganda and the Democratic Republic of Congo found that gorilla numbers increased while being routinely visited from a safety distance, alongside other interventions. However, one study in Malaysia found that orangutan numbers declined while being routinely visited from a safety distance.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1539": {
+      "title": "Does limiting time that researchers/tourists are allowed to spend with habituated animals help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Limit time that researchers/tourists are allowed to spend with habituated animals",
+      "quote": "One before-and-after study in Rwanda, Uganda and the Democratic Republic of Congo found that gorilla numbers increased while being routinely visited during limited time, alongside other interventions. One controlled study in Indonesia found that the behaviour of orangutans that spent limited time with caretakers was more similar to the behaviour of wild orangutans than that of individuals that spent more time with caretakers.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1541": {
+      "title": "Does implementing quarantine for primates before reintroduction/translocation help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement quarantine for primates before reintroduction/ translocation",
+      "quote": "Six studies, including four before-and-after studies, in Brazil, Madagascar, Malaysia and Indonesia have found that most reintroduced primates did not survive or their population size decreased over periods ranging from months up to seven years post-release, despite being quarantined before release, alongside other interventions. However, two before-and-after studies in Indonesia, the Republic of Congo and Gabon found that most orangutans and gorillas that underwent quarantine survived over a period ranging from three months to 10 years. One before-and-after study in Uganda found that one reintroduced chimpanzee repeatedly returned to human settlements after being quarantined before release alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1546": {
+      "title": "Does ensuring that researchers/tourists are up-to-date with vaccinations and healthy help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Ensure that researchers/tourists are up-to-date with vaccinations and healthy",
+      "quote": "One before-and-after study in Rwanda, Uganda and the Republic of Congo found that gorilla numbers increased while being visited by healthy researchers and visitors, alongside other interventions. However, one controlled study in Malaysia found that orangutan numbers decreased despite being visited by healthy researchers and visitors, alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1547": {
+      "title": "Does regularly disinfecting clothes, boots etc help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Regularly disinfect clothes, boots etc",
+      "quote": "One controlled, before-and-after study in Rwanda, Uganda and the Democratic Republic of Congo found that gorilla numbers increased while being regularly visited by researchers and visitors whose clothes were disinfected, alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1550": {
+      "title": "Does treating sick/injured animals help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Treat sick/injured animals",
+      "quote": "Eight studies, including four before-and-after studies, in Brazil, Malaysia, Liberia, the Democratic Republic of Congo, The Gambia and South Africa found that most reintroduced or translocated primates that were treated when sick or injured, alongside other interventions, survived being released and up to at least five years. However, five studies, including one review and four before-and-after studies, in Brazil, Thailand, Malaysia and Madagascar found that most reintroduced or translocated primates did not survive or their numbers declined despite being treated when sick or injured, alongside other interventions. One study in Uganda found that several infected gorillas were medically treated after receiving treatment, alongside other interventions. …",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1551": {
+      "title": "Does removing/treating external/internal parasites to increase reproductive success/survival help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Remove/treat external/internal parasites to increase reproductive success/survival",
+      "quote": "Five studies, including four before-and-after studies, in the Republic of Congo, The Gambia and Gabon found that most reintroduced or translocated primates that were treated for parasites, alongside other interventions, survived periods of at least five years. However, four studies, including one before-and-after study, in Brazil, Gabon and Vietnam found that most reintroduced primates did not survive or their numbers declined after being treated for parasites, alongside other interventions.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "5%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1553": {
+      "title": "Does conducting veterinary screens of animals before reintroducing/translocating them help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Conduct veterinary screens of animals before reintroducing/ translocating them",
+      "quote": "Twelve studies, including seven before-and-after studies, in Brazil, Malaysia, Indonesia, Liberia, the Republic of Congo, Guinea, Belize, French Guiana and Madagascar found that most reintroduced or translocated primates that underwent pre-release veterinary screens, alongside other interventions, survived, in some situations, up to at least five years or increased in population size. However, 10 studies, including six before-and-after studies, in Brazil, Malaysia, French Guiana, Madagascar, Kenya, South Africa and Vietnam found that most reintroduced or translocated primates did not survive or their numbers declined after undergoing pre-release veterinary screens, alongside other interventions. …",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1554": {
+      "title": "Does implementing continuous health monitoring with permanent vet on site help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement continuous health monitoring with permanent vet on site",
+      "quote": "One controlled, before-and-after study in Rwanda, Uganda and the Republic of Congo found that numbers of gorillas that were continuously monitored by vets, alongside other interventions, increased over 41 years.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1556": {
+      "title": "Does detecting and reporting dead primates and clinically determining their cause of death to avoid disease transmission help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Detect and report dead primates and clinically determine their cause of death to avoid disease transmission",
+      "quote": "One controlled, before-and-after study in Rwanda, Uganda and the Republic of Congo found that numbers of gorillas that were continuously monitored by vets, alongside other interventions, increased over 41 years.",
+      "topic": "Primates: disease transmission",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1563": {
+      "title": "Does educating local communities about primates and sustainable use help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Educate local communities about primates and sustainable use",
+      "quote": "One before-and-after study in Cameroon found that numbers of drills increased after the implementation of an education programme, alongside one other intervention.",
+      "topic": "Primates: education and Awareness",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "0%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1565": {
+      "title": "Does involving local community in primate research and conservation management help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Involve local community in primate research and conservation management",
+      "quote": "One before-and-after study in Rwanda, Uganda and the Democratic Republic of Congo found that gorilla numbers decreased despite the implementation of an environmental education programme, alongside other interventions. However, one before-and-after study in Cameroon found that gorilla poaching stopped after the implementation of a community-based monitoring scheme, alongside other interventions. One before-and-after study in Belize found that numbers of howler monkeys increased while local communities were involved in the management of the sanctuary, alongside other interventions. …",
+      "topic": "Primates: education and Awareness",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1569": {
+      "title": "Does regularly playing TV and radio announcements to raise primate conservation awareness help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Regularly play TV and radio announcements to raise primate conservation awareness",
+      "quote": "One before-and-after study in Congo found that most reintroduced chimpanzees whose release was covered by media, alongside other interventions, survived over five years.",
+      "topic": "Primates: education and Awareness",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "5%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1571": {
+      "title": "Does implementing multimedia campaigns using theatre, film, print media, and discussions help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement multimedia campaigns using theatre, film, print media, and discussions",
+      "quote": "Three before-and-after studies in Belize and India found that primate numbers increased after the implementation of education programs, alongside other interventions. Three before-and-after studies found that the knowledge about primates increased after the implementation of education programmes. One before-and-after study in Madagascar found that lemur poaching appeared to have ceased after the distribution of conservation books in schools. One study in four African countries found that large numbers of people were informed about gorillas through multimedia campaigns using theatre and film.",
+      "topic": "Primates: education and Awareness",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1580": {
+      "title": "Does creating/protecting habitat corridors help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Create/protect habitat corridors",
+      "quote": "One before-and-after study in Belize found that howler monkey numbers increased after the protection of a forest corridor, alongside other interventions.",
+      "topic": "Primates: habitat protection",
+      "details": {
+        "Effectiveness": "65%",
+        "Certainty of the evidence": "41%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1578": {
+      "title": "Does legally protecting primate habitat help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Legally protect primate habitat",
+      "quote": "Two reviews and a before-and-after study in China found that primate numbers increased or their killing was halted after their habitat became legally protected, alongside other interventions. However, one before-and-after study in Kenya found that colobus and mangabey numbers decreased despite the area being declared legally protected, alongside other interventions. Two before-and-after studies found that most chimpanzees and gorillas reintroduced to areas that received legal protection, alongside other interventions, survived over 4–5 years. …",
+      "topic": "Primates: habitat protection",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1579": {
+      "title": "Does establishing areas for conservation which are not protected by national or international legislation (e.g. private sector standards and codes) help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Establish areas for conservation which are not protected by national or international legislation (e.g. private sector standards and codes)",
+      "quote": "Two before-and-after studies in Rwanda, Republic of Congo and Belize found that gorilla and howler monkey numbers increased after the implementation of a conservation project funded by a consortium of organizations or after being protected by local communities, alongside other interventions.",
+      "topic": "Primates: habitat protection",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1581": {
+      "title": "Does creating/protecting forest patches in highly fragmented landscapes help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Create/protect forest patches in highly fragmented landscapes",
+      "quote": "One before-and-after study in Belize found that howler monkey numbers increased after the protection of forest along property boundaries and across cleared areas, alongside other interventions.",
+      "topic": "Primates: habitat protection",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1584": {
+      "title": "Does planting indigenous trees to re-establish natural tree communities in clear-cut areas help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Plant indigenous trees to re-establish natural tree communities in clear-cut areas",
+      "quote": "One site comparison study in Kenya found that group densities of two out of three primate species were lower in planted forests than in natural forests.",
+      "topic": "Primates: habitat creation or restoration",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "5%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1523": {
+      "title": "Does guarding habituated primate groups to ensure their safety/well-being help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Guard habituated primate groups to ensure their safety/ well-being",
+      "quote": "One study in Rwanda, Uganda and the Congo found that a population of mountain gorillas increased after being guarded against poachers, alongside other interventions.",
+      "topic": "Primates: species management",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1519": {
+      "title": "Does habituating primates to human presence to reduce stress from tourists or researchers help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Habituate primates to human presence to reduce stress from tourists/researchers etc",
+      "quote": "Two studies in Central Africa and Madagascar found that primate populations increased or were stable following habituation to human presence, alongside other interventions. One study in Brazil found that golden lion tamarin populations declined following habituation to human presence, alongside other interventions.",
+      "topic": "Primates: species management",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "20%",
+        "Harms": "10%"
+      }
+    },
+    "primates-1524": {
+      "title": "Does implementing legal protection for primate species under threat help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Implement legal protection for primate species under threat",
+      "quote": "Three of four studies in India, South East Asia, and West Africa found that primate populations declined after the respective species were legally protected, alongside other interventions. One of four studies in India found that following a ban on export of rhesus macaques, their population increased. One study in Malaysia found that a minority of introduced gibbons survived after implementing legal protection, along with other interventions.",
+      "topic": "Primates: species management",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1526": {
+      "title": "Does regularly and continuously providing supplementary food to primates help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Regularly and continuously provide supplementary food to primates",
+      "quote": "Two of four studies found that primate populations increased after regularly providing supplementary food, alongside other interventions, while two of four studies found that populations declined. Four of four studies found that the majority of primates survived after regularly providing supplementary food, alongside other interventions. One study found that introduced lemurs had different diets to wild primates after regularly being providing supplementary food, along with other interventions.",
+      "topic": "Primates: species recovery",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "60%"
+      }
+    },
+    "primates-1527": {
+      "title": "Does regularly providing supplementary food to primates during resource scarce periods only help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Regularly provide supplementary food to primates during resource scarce periods only",
+      "quote": "Two studies found that the majority of primates survived after supplementary feeding in resource scarce periods, alongside other interventions. One study in Madagascar found that the diet of introduced lemurs was similar to that of wild lemurs after supplementary feeding in resource scarce periods, alongside other interventions.",
+      "topic": "Primates: species recovery",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "10%"
+      }
+    },
+    "primates-1528": {
+      "title": "Does providing supplementary food for a certain period of time only help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide supplementary food for a certain period of time only",
+      "quote": "Six of eleven studies found that a majority of primates survived after supplementary feeding, alongside other interventions. Five of eleven studies found that a minority of primates survived. One of two studies found that a reintroduced population of primates increased after supplementary feeding for two months immediately after reintroduction, alongside other interventions. One study found that a reintroduced population declined. Two studies found that abandoned primates rejoined wild groups after supplementary feeding, alongside other interventions.",
+      "topic": "Primates: species recovery",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "0%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1530": {
+      "title": "Does providing additional sleeping platforms/nesting sites help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide additional sleeping platforms/nesting sites for primates",
+      "quote": "One study found that a translocated golden lion tamarin population declined despite providing artificial nest boxes, alongside other interventions. One of two studies found that the majority of gorillas survived for at least seven years after nesting platforms were provided, alongside other interventions. One of two studies found that a minority of tamarins survived for at least seven years after artificial nest boxes were provided, alongside other interventions.",
+      "topic": "Primates: species recovery",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "0%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1531": {
+      "title": "Does providing artificial water sources help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide artificial water sources",
+      "quote": "Three of five studies found that a minority of primates survived for between 10 months and seven years when provided with supplementary water, alongside other interventions. Two of five studies found that a majority of primates survived for between nine and ten months, when provided with supplementary water, alongside other interventions.",
+      "topic": "Primates: species recovery",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1590": {
+      "title": "Does reintroducing primates into habitat where the species is absent help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Reintroduce primates into habitat where the species is absent",
+      "quote": "One of two studies found that primate populations increased after reintroduction into habitat where the species was absent, alongside other interventions. One study in Thailand found that lar gibbon populations declined post-reintroduction. One study in Indonesia found that a orangutan population persisted for at least four years after reintroduction. Eight of ten studies found that a majority of primates survived after reintroduction into habitat where the species was absent, alongside other interventions. Two studies in Malaysia and Vietnam found that a minority of primates survived after reintroduction into habitat where the species was absent, alongside other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1558": {
+      "title": "Does translocating (capture and release) wild primates from development sites to natural habitat elsewhere help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Translocate (capture and release) wild primates from development sites to natural habitat elsewhere",
+      "quote": "Four studies found that the majority of primates survived following translocation from a development site to natural habitat, alongside other interventions. One study in French Guyana found that a minority of primates survived for at least 18 months. One study in India found that rhesus macaques remained at sites where they were released following translocation from a development site to natural habitat, alongside other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "60%",
+        "Certainty of the evidence": "30%",
+        "Harms": "10%"
+      }
+    },
+    "primates-1559": {
+      "title": "Does translocating (capture and release) wild primates from abundant population areas to non-inhabited environments help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Translocate (capture and release) wild primates from abundant population areas to non-inhabited environments",
+      "quote": "One study in Belize found that he majority of howler monkeys survived for at least 10 months after translocation from abundant population areas to an uninhabited site, along with other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1564": {
+      "title": "Does allowing primates to adapt to local habitat conditions for some time before introduction to the wild help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Allow primates to adapt to local habitat conditions for some time before introduction to the wild",
+      "quote": "Two of three studies found that primate populations declined despite allowing individuals to adapt to local habitat conditions before introduction into the wild, along with other interventions. One study in Belize found an increase in introduced howler monkey populations. Ten of 17 studies found that a majority of primates survived after allowing them to adapt to local habitat conditions before introduction into the wild, along with other interventions. Six studies found that a minority of primates survived and one study found that half of primates survived. One study found that a reintroduced chimpanzee repeatedly returned to human settlements after allowing it to adapt to local habitat conditions before introduction into the wild, along with other interventions. …",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1567": {
+      "title": "Does reintroducing primates in groups help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reintroduce primates in groups",
+      "quote": "Two of four studies found that populations of introduced primates declined after reintroduction in groups, alongside other interventions, while two studies recorded increases in populations. Two studies found that primate populations persisted for at least five to 55 years after reintroduction in groups, alongside other interventions. Seven of fourteen studies found that a majority of primates survived after reintroduction in groups, alongside other interventions. Seven of fourteen studies found that a minority of primates survived after reintroduction in groups, alongside other interventions. One study found that introduced primates had a similar diet to a wild population.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "20%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1589": {
+      "title": "Does reintroducing primates as single/multiple individuals help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reintroduce primates as single/multiple individuals",
+      "quote": "Three of four studies found that populations of reintroduced primates declined after reintroduction as single/multiple individuals, alongside other interventions. One study in Tanzania found that the introduced chimpanzee population increased in size. Three of five studies found that a minority of primates survived after reintroduction as single/multiple individuals, alongside other interventions. One study found that a majority of primates survived and one study found that half of primates survived. Two of two studies in Brazil and Senegal found that abandoned primates were successfully reunited with their mothers after reintroduction as single/multiple individuals, alongside other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "20%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1591": {
+      "title": "Does reintroducing primates into habitat where the species is present help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reintroduce primates into habitat where the species is present",
+      "quote": "One of two studies found that primate populations increased after reintroduction into habitat where the species was absent, alongside other interventions. One study in Malaysia found that an introduced orangutan population declined post-reintroduction. One study found that a primate population persisted for at least four years after reintroduction. Eight of ten studies found that a majority of primates survived after reintroduction into habitat where the species was absent, alongside other interventions. Two studies found that a minority of primates survived after reintroduction into habitat where the species was present, alongside other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1593": {
+      "title": "Does reintroducing primates into habitat with predators help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reintroduce primates into habitat with predators",
+      "quote": "Eight of fourteen studies found that a majority of reintroduced primates survived after reintroduction into habitat with predators, alongside other interventions. Six studies found that a minority of primates survived. One study found that an introduced primate population increased after reintroduction into habitat with predators, alongside other interventions.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1592": {
+      "title": "Does reintroducing primates into habitat without predators help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Reintroduce primates into habitat without predators",
+      "quote": "One study in Tanzania found that a population of reintroduced chimpanzees increased over 16 years following reintroduction into habitat without predators.",
+      "topic": "Primates: species reintroduction",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "5%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1594": {
+      "title": "Does captive breeding and reintroduction of primates into the wild: born and reared in cages help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Captive breeding and reintroduction of primates into the wild: born and reared in cages",
+      "quote": "One study in Brazil found that the majority of reintroduced golden lion tamarins which were born and reared in cages, alongside other interventions, did not survive over seven years. Two of two studies in Brazil and French Guiana found that more reintroduced primates that were born and reared in cages, alongside other interventions, died post-reintroduction compared to wild-born monkeys.",
+      "topic": "Primates: ex-situ conservation",
+      "details": {
+        "Effectiveness": "0%",
+        "Certainty of the evidence": "15%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1595": {
+      "title": "Does captive breeding and reintroduction of primates into the wild: limited free-ranging experience help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Captive breeding and reintroduction of primates into the wild: limited free-ranging experience",
+      "quote": "One of three studies found that the majority of captive-bred primates, with limited free-ranging experience and which were reintroduced in the wild, alongside other interventions, had survived. One study in Madagascar found that a minority of captive-bred lemurs survived reintroduction over five years. One study found that reintroduced lemurs with limited free-ranging experience had a similar diet to wild primates. Reintroduction was undertaken alongside other interventions.",
+      "topic": "Primates: ex-situ conservation",
+      "details": {
+        "Effectiveness": "30%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1596": {
+      "title": "Does captive breeding and reintroduction of primates into the wild: born and raised in a free-ranging environment help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Captive breeding and reintroduction of primates into the wild: born and raised in a free-ranging environment",
+      "quote": "One study in Brazil found that the majority of golden lion tamarins survived for at least four months after being raised in a free-ranging environment, alongside other interventions. One study found that the diet of lemurs that were born and raised in a free-ranging environment alongside other interventions, overlapped with that of wild primates.",
+      "topic": "Primates: ex-situ conservation",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1597": {
+      "title": "Does rehabilitating injured/orphaned primates help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Rehabilitate injured/orphaned primates",
+      "quote": "Six of eight studies found that the majority of introduced primates survived after rehabilitation of injured or orphaned individuals, alongside other interventions. One study found that a minority of introduced primates survived, and one study found that half of primates survived. One of two studies found that an introduced chimpanzee population increased in size after rehabilitation of injured or orphaned individuals, alongside other interventions. One study found that an introduced rehabilitated or injured primate population declined. One review found that primates living in sanctuaries had a low reproduction rate. One study found that introduced primates had similar behaviour to wild primates after rehabilitation of injured or orphaned individuals, alongside other interventions.",
+      "topic": "Primates: ex-situ conservation",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1600": {
+      "title": "Does fostering appropriate behaviour to facilitate rehabilitation help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Fostering appropriate behaviour to facilitate rehabilitation",
+      "quote": "Three of five studies found that a minority of primates survived after they were fostered to encourage behaviour appropriate to facilitate rehabilitation, alongside other interventions. Two studies found that the majority of reintroduced primates fostered to facilitate rehabilitation along other interventions survived. Three studies found that despite fostering to encourage behaviour appropriate to facilitate rehabilitation, alongside other interventions, primates differed in their behaviour to wild primates.",
+      "topic": "Primates: ex-situ conservation",
+      "details": {
+        "Effectiveness": "10%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1509": {
+      "title": "Does providing monetary benefits to local communities for sustainably managing their forest and its wildlife (e.g. REDD, employment) help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide monetary benefits to local communities for sustainably managing their forest and its wildlife (e.g. REDD, employment)",
+      "quote": "One before-and-after study in Belize found that howler monkey numbers increased after the provision of monetary benefits to local communities alongside other interventions. However, one before-and-after study in Rwanda, Uganda and the Congo found that gorilla numbers decreased despite the implementation of development projects in nearby communities, alongside other interventions. One before-and-after study in Congo found that most chimpanzees reintroduced to an area where local communities received monetary benefits, alongside other interventions, survived over five years.",
+      "topic": "Primates: provide benefits to local communities for sustainably managing their forest and its wildlife",
+      "details": {
+        "Effectiveness": "50%",
+        "Certainty of the evidence": "25%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1510": {
+      "title": "Does providing non-monetary benefits to local communities for sustainably managing their forest and its wildlife (e.g. better education, infrastructure development) help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Provide non-monetary benefits to local communities for sustainably managing their forest and its wildlife (e.g. better education, infrastructure development)",
+      "quote": "One before-and-after study India found that numbers of gibbons increased in areas were local communities were provided alternative income, alongside other interventions. One before-and-after study in Congo found that most chimpanzees reintroduced survived over seven years in areas where local communities were provided non-monetary benefits, alongside other interventions.",
+      "topic": "Primates: provide benefits to local communities for sustainably managing their forest and its wildlife",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "10%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1511": {
+      "title": "Does running research project and ensuring permanent human presence at site help primates?",
+      "verdict": "likely",
+      "word": "Likely to be beneficial",
+      "entry": "Run research project and ensure permanent human presence at site",
+      "quote": "Three before-and-after studies, in Rwanda, Uganda, Congo and Belize found that numbers of gorillas and howler monkeys increased while populations were continuously monitored by researchers, alongside other interventions. One before-and-after study in Kenya found that troops of translocated baboons survived over 16 years post-translocation while being continuously monitored by researchers, alongside other interventions. One before-and-after study in the Congo found that most reintroduced chimpanzees survived over 3.5 years while being continuously monitored by researchers, alongside other interventions. …",
+      "topic": "Primates: long-term presence of research/tourism project",
+      "details": {
+        "Effectiveness": "61%",
+        "Certainty of the evidence": "40%",
+        "Harms": "0%"
+      }
+    },
+    "primates-1512": {
+      "title": "Does running tourism project and ensuring permanent human presence at site help primates?",
+      "verdict": "mixed",
+      "word": "Trade-off between benefit and harms",
+      "entry": "Run tourism project and ensure permanent human presence at site",
+      "quote": "Six studies, including four before-and-after studies, in Rwanda, Uganda, Congo and Belize found that numbers of gorillas and howler monkeys increased after local tourism projects were initiated, alongside other interventions. However, two before-and-after studies in Kenya and Madagascar found that numbers of colobus and mangabeys and two of three lemur species decreased after implementing tourism projects, alongside other interventions. One before-and-after study in China found that exposing macaques to intense tourism practices, especially through range restrictions to increase visibility for tourists, had increased stress levels and increased infant mortality, peaking at 100% in some years.",
+      "topic": "Primates: long-term presence of research/tourism project",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "40%",
+        "Harms": "40%"
+      }
+    },
+    "primates-1517": {
+      "title": "Does permanent presence of staff/managers help primates?",
+      "verdict": "open",
+      "word": "Unknown effectiveness — limited evidence",
+      "entry": "Permanent presence of staff/managers",
+      "quote": "Two before-and-after studies in the Congo and Gabon found that most reintroduced chimpanzees and gorillas survived over a period of between nine months to five years while having permanent presence of reserve staff. One before-and-after study in Belize found that numbers of howler monkeys increased after permanent presence of reserve staff, alongside other interventions. However, one before-and-after study in Kenya found that numbers of colobus and mangabeys decreased despite permanent presence of reserve staff, alongside other interventions.",
+      "topic": "Primates: long-term presence of research/tourism project",
+      "details": {
+        "Effectiveness": "40%",
+        "Certainty of the evidence": "30%",
+        "Harms": "0%"
+      }
+    }
+  }
+}
