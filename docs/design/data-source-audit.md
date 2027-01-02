@@ -566,7 +566,7 @@ A second outside review suggested more sources, mostly for fields with little th
 
 **Not usable:**
 
-- **[IEA](https://www.iea.org/terms/terms-of-use-for-non-cc-material).** Its general terms forbid databases made from its material, and the site turns away programs. Corrected on 2027-01-02: its guide to clean energy technology is under CC BY 4.0. See [the recheck](#sources-ruled-out-checked-again-2027-01-02).
+- **[IEA](https://www.iea.org/terms/terms-of-use-for-non-cc-material).** Its general terms forbid databases made from its material, and the site turns away programs. Corrected on 2027-01-02: its guide to clean energy technology is under CC BY 4.0. See [the recheck](#sources-ruled-out-checked-again-2027-01-02). The tables of the yearly report are in since 2027-01-02, as `us-fish-stocks`.
 - **NREL's Annual Technology Baseline.** Costs and performance, and no word on what is settled.
 - **NICE.** Its free license holds for use in the United Kingdom only.
 - **[3ie](https://3ieimpact.org/terms-of-use).** For noncommercial use only.
@@ -1854,6 +1854,30 @@ An outside reviewer proposed 33 sources that this file had already left out. The
 - **ECHA.** Its [legal notice](https://echa.europa.eu/legal-notice), read in a stored copy, allows reuse with credit and forbids automated extraction and copies of large parts.
 
 **The reason holds:** 3ie, Metaculus, NICE, WHO's living guidelines (WHO publishes under CC BY-NC-SA), PharmGKB, IARC, IUCN, the College of Policing (noncommercial license), the Kent Clark Center, the Rembrandt Database, GNoME (CC BY-NC), OQMD (CC BY, but `robots.txt` closes everything), the Materials Project, the Cochrane Library, the IPCC's report text, TPTP, the Complexity Zoo, ARC-AGI-2 (also noncommercial), the Vesuvius Challenge (data CC BY-NC) and NIST's constants. The two disputes among constants that the reviewer named, the strength of gravity and the life of the neutron, have pages. So does the Reproducibility Project: Cancer Biology, mostly: OSF still refuses programs, and FLoRA has its repeats of 22 papers.
+
+### Eight sources from an outside list, 2027-01-02
+
+Terms, `robots.txt` and data were read on 2027-01-02. Added:
+
+| Source | ID | License | Size and what it says | Notes |
+| --- | --- | --- | --- | --- |
+| [Interventions Testing Program](https://phenome.jax.org/projects/ITP1) of the US National Institute on Aging, in the Mouse Phenome Database | `lifespan-trials` | Contributors [waive their copyright](https://phenome.jax.org/about/termsofuse) | 61 compounds, 17 with a difference in how long mice live | The page shows a p-value of at most 0.05 and not which way the difference goes, so the question is whether a compound changes the span. No difference found is "no clear answer", because a small effect can be missed. The page asks robots to follow none of its links, and only this page is read |
+| [Recalls of medical devices](https://open.fda.gov/apis/device/recall/) at openFDA, the most serious class | `device-recalls` | CC0 | About 970 recalls since 2012, 126 of them with no cause found yet | A recall that ended while the list still says "under investigation", or gives "Other" as the cause, has no page |
+| [GRAS notices](https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices) of the FDA | `gras-notices` | Work of the US government | 1,375 notices on about 970 substances. 796 with no questions from the FDA, 30 under review | In place of the EU's reviews, see below. A notice that the company took back counts as no clear answer, and not as open or settled. "No questions" is not an approval, and each page says so |
+| [Stock assessments of ICES](https://standardgraphs.ices.dk/) | `ices-fish-stocks` | CC BY 4.0, by its [data policy](https://www.ices.dk/data/guidelines-and-policy/Pages/ICES-data-policy.aspx) | About 220 stocks in the Northeast Atlantic, compared with the mark that its advice uses | Where a stock is looked at in parts that differ, the answer is mixed |
+| NOAA's [Status of Stocks 2025](https://www.fisheries.noaa.gov/s3/2026-10/2025-sos-stock-status-tables.pdf) | `us-fish-stocks` | Work of the US government | 483 stocks, 42 overfished, 223 not, 218 unknown | Copied once from the tables of the yearly report, because only they give the official word. Stock SMART holds figures for 277 of its 432 stocks and says itself that they are not the official status |
+| [Supreme Court of the United States](https://www.supremecourt.gov/opinions/slipopinion/26) | `us-supreme-court` | Work of the US government | 438 decided cases since 2018 and 20 that were heard and wait | The Court's own sentence on what it held is quoted. Urgent requests, cases sent back without an answer and ties are left out. Questions that it has agreed to hear are only in PDF files |
+| [NUBASE2020](https://doi.org/10.1088/1674-1137/abddae) | `near-stable-nuclides` | CC BY 3.0 | 67 atoms that count as stable and could decay, 22 that were caught decaying over more than a trillion years | Copied once. Which isotopes have been made is left out, because several were found after 2020 |
+
+Left out:
+
+- **EFSA on additives and novel foods.** [OpenFoodTox 3.0](https://zenodo.org/records/19388272) is CC BY-ND 4.0, which bars a changed version, and not CC BY as the list said. The Open EFSA interface turns programs away. No list with a verdict for each substance was found. The Commission's list of applications for novel foods has no status.
+- **WTO disputes.** Its [terms](https://www.wto.org/english/info_e/copyrights_permissions_e.htm) ask for permission for commercial use, which CC BY would allow to everybody. The sites with the documents and the data close themselves to programs.
+- **US antitrust cases.** The Justice Department puts a check for robots in front of its pages. The Federal Trade Commission can be read, and is in the public domain. But only about a tenth of its cases have a status. "Pending" stays for years after a settlement, and "Closed" does not say who was right.
+- **FDA approvals of devices** (PMA, De Novo, Breakthrough). Only devices that were approved are published, so nothing is open or refused. The list of studies ordered after an approval asks programs to come at night and wait 30 seconds between pages, and was not used.
+- **ENSDF and NuDat** of the US National Nuclear Data Center. Measured values without a verdict. NUBASE, built on the same data, has one.
+- **RAM Legacy Stock Assessment Database.** Its stocks are mostly those of NOAA and ICES, as numbers and without a verdict. Its license was not read in full.
+- **Splits between US federal courts.** No public list was found.
 
 ## Settled entries that get no page
 

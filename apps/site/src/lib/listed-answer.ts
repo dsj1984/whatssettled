@@ -24,6 +24,7 @@ const PLACES: Readonly<Record<string, Place>> = {
   'accident-investigations': { fact: 'In its words', isQuote: true },
   'chemical-accidents': { fact: 'In its words', isQuote: true },
   'forensic-methods': { fact: 'In its words', isQuote: true },
+  'us-supreme-court': { fact: 'What the Court held', isQuote: true, label: 'What the Court held' },
   'settled-debates': { fact: 'What the review says', isQuote: true },
   'culture-answers': { fact: 'What the paper says' },
   'fermi-lat': { fact: 'What it is' },

@@ -1,0 +1,2214 @@
+<table class="tablesorter" id="table_white">
+
+  <thead>
+  <th>Compound name and <nobr>(abbreviation)</nobr></th>
+  <th>Year<br>cohort</th>
+  <th data-sorter="false" data-filter="false">Dose in food</th>
+  <th>Age at initiation</th>
+  <th data-sorter="false" data-filter="false">Compound's<br>effect on lifespan*</th>
+  <th width="16%">Other phenotypes</th>
+<th><a href="#bottom">Ref#</a></th>  </thead>
+  <tbody>
+
+      <tr>
+      <td>16-a-hydroxyestriol <nobr>(OH-Est)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+5 ppm        </td>
+      <td>
+12 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=OH-Est" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0004</small>      </td>
+      <td>
+              <a href="/measureset/144883" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>17-a-estradiol <nobr>(17aE2)</nobr></td>
+      <td>
+          <a href="/projects/ITP2009">C2009</a>
+      </td>
+      <td>
+4.8 ppm        </td>
+      <td>
+10 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2009&compound=17aE2" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0025</small>      </td>
+      <td>
+              <a href="/measureset/146186" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[8]        </td>
+      </tr>
+      <tr>
+      <td>17-a-estradiol <nobr>(17aE2)</nobr></td>
+      <td>
+          <a href="/projects/ITP2011">C2011</a>
+      </td>
+      <td>
+14.4 ppm        </td>
+      <td>
+10 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2011&compound=17aE2" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/145982" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+              <a href="/itp/othpheno/17aE2/uterus%20wt/C2011">&bull; uterus weight (OVX)</a><br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>17-a-estradiol <nobr>(17aE2)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+14.4 ppm        </td>
+      <td>
+16 or 20 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=17aE2" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males 16 mo p < 0.0001<br> males 20 mo p = 0.007</small>      </td>
+      <td>
+              <a href="/measureset/145430" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[16]        </td>
+      </tr>
+      <tr>
+      <td>17-dimethylaminoethylamino-17-demethoxygeldanamycin hydrochloride <nobr>(DMAG)</nobr></td>
+      <td>
+          <a href="/projects/ITP2015">C2015</a>
+      </td>
+      <td>
+30 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2015&compound=DMAG" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145586" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[15]        </td>
+      </tr>
+      <tr>
+      <td>2-(2-Hydroxyphenyl)benzoxazole <nobr>(HBX)</nobr></td>
+      <td>
+          <a href="/projects/ITP2012">C2012</a>
+      </td>
+      <td>
+1 ppm        </td>
+      <td>
+15 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2012&compound=HBX" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145910" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[12]        </td>
+      </tr>
+      <tr>
+      <td>2,4-dinitrophenol <nobr>(DNP)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+3 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=DNP" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144907" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>2BAct <nobr>(2BA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+30 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=2BA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144715" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>3-(3-hydroxybenzyl)-5-methylbenzo[d]oxazol-2(3H)-one <nobr>(MIF098)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+240 ppm        </td>
+      <td>
+8 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=MIF098" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145490" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[16]        </td>
+      </tr>
+      <tr>
+      <td>4-OH-a-phenyl-N-tert-butyl nitrone <nobr>(4-OH-PBN)</nobr></td>
+      <td>
+          <a href="/projects/ITP2004">C2004</a>
+      </td>
+      <td>
+350 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2004&compound=4-OH-PBN" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146592" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[2]        </td>
+      </tr>
+      <tr>
+      <td>4-phenylbutyrate <nobr>(PBA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2019">C2019</a>
+      </td>
+      <td>
+1000 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2019&compound=PBA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145039" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>acarbose <nobr>(ACA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2009">C2009</a>
+      </td>
+      <td>
+1000 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2009&compound=ACA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p < 0.0001<br> females p = 0.0048</small>      </td>
+      <td>
+              <a href="/measureset/146210" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[8]        </td>
+      </tr>
+      <tr>
+      <td>acarbose <nobr>(ACA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2012">C2012</a>
+      </td>
+      <td>
+1000 ppm        </td>
+      <td>
+16 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2012&compound=ACA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/145934" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>acarbose <nobr>(ACA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2013">C2013</a>
+      </td>
+      <td>
+400 (lo), 1000 (mid), and 2500 (hi) ppm        </td>
+      <td>
+4 or 8 mo        </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2013&compound=ACA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females 400 ppm p = 0.033<br> females 1000 ppm p = 0.0027<br> females 2500 ppm p = 0.0061<br> males 400 ppm p < 0.0001<br> males 1000 ppm p < 0.0001<br> males 2500 ppm p < 0.0001</small>      </td>
+      <td>
+              <a href="/itp/othpheno/ACA/body%20composition/C2013">&bull; body composition</a><br>
+              <a href="/measureset/145838" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+              <a href="/itp/othpheno/ACA/fat%20pads/C2013">&bull; fat pads</a><br>
+              <a href="/itp/othpheno/ACA/grip%20duration/C2013">&bull; grip duration</a><br>
+              <a href="/itp/othpheno/ACA/grip%20force/C2013">&bull; grip strength</a><br>
+              <a href="/itp/othpheno/ACA/pathology/C2013">&bull; pathology</a><br>
+              <a href="/itp/othpheno/ACA/glucose%20meter/C2013">&bull; postprandial glucose</a><br>
+              <a href="/itp/othpheno/ACA/rotarod/C2013">&bull; rotarod</a><br>
+      </td>
+        <td>
+[12]        </td>
+      </tr>
+      <tr>
+      <td>a-Ketoglutarate <nobr>(AKG)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+20,000 ppm        </td>
+      <td>
+18 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=AKG" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144859" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>aspirin <nobr>(Asp)</nobr></td>
+      <td>
+          <a href="/projects/ITP2004">C2004</a>
+      </td>
+      <td>
+21 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2004&compound=Asp" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0106</small>      </td>
+      <td>
+              <a href="/measureset/146614" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[2]        </td>
+      </tr>
+      <tr>
+      <td>aspirin <nobr>(Asp)</nobr></td>
+      <td>
+          <a href="/projects/ITP2014">C2014</a>
+      </td>
+      <td>
+60 and 200 ppm        </td>
+      <td>
+11 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2014&compound=Asp" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145730" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[13]        </td>
+      </tr>
+      <tr>
+      <td>astaxanthin <nobr>(Asta)</nobr></td>
+      <td>
+          <a href="/projects/ITP2019">C2019</a>
+      </td>
+      <td>
+4000 ppm        </td>
+      <td>
+12 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2019&compound=Asta" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.003</small>      </td>
+      <td>
+              <a href="/measureset/145063" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>b-guanidinopropionic acid <nobr>(bGPA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2015">C2015</a>
+      </td>
+      <td>
+3300 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2015&compound=bGPA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145610" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[15]        </td>
+      </tr>
+      <tr>
+      <td>caffeic acid phenethyl ester <nobr>(CAPE)</nobr></td>
+      <td>
+          <a href="/projects/ITP2005">C2005</a>
+      </td>
+      <td>
+30 (lo) and 300 (hi) ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2005&compound=CAPE" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146522" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[4]        </td>
+      </tr>
+      <tr>
+      <td>canagliflozin <nobr>(Cana)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+180 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=Cana" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/145466" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[14]        </td>
+      </tr>
+      <tr>
+      <td>canagliflozin <nobr>(Cana)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+180 ppm        </td>
+      <td>
+6 or 16 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=Cana" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males 6 mo p = 0.0209<br> males 16 mo p = 0.023</small>      </td>
+      <td>
+              <a href="/measureset/144931" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>candesartan cilexetil <nobr>(CC)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+30 ppm        </td>
+      <td>
+8 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=CC" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145514" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[16]        </td>
+      </tr>
+      <tr>
+      <td>captopril <nobr>(Capt)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+180 ppm        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=Capt" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p = 0.002<br> males p = 0.001</small>      </td>
+      <td>
+              <a href="/measureset/145250" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>curcumin <nobr>(Cur)</nobr></td>
+      <td>
+          <a href="/projects/ITP2007">C2007</a>
+      </td>
+      <td>
+2000 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2007&compound=Cur" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146306" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[6]        </td>
+      </tr>
+      <tr>
+      <td>Dichloroacetate <nobr>(DCA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+30 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=DCA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144739" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>dimethyl fumarate <nobr>(DMF)</nobr></td>
+      <td>
+          <a href="/projects/ITP2019">C2019</a>
+      </td>
+      <td>
+120 ppm        </td>
+      <td>
+9 or 16 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2019&compound=DMF" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145087" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>enalapril <nobr>(Enal)</nobr></td>
+      <td>
+          <a href="/projects/ITP2005">C2005</a>
+      </td>
+      <td>
+120 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2005&compound=Enal" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146552" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[4]        </td>
+      </tr>
+      <tr>
+      <td>Epicatechin <nobr>(Epi)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+60 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=Epi" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0370</small>      </td>
+      <td>
+              <a href="/measureset/144763" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>fisetin <nobr>(Fis)</nobr></td>
+      <td>
+          <a href="/projects/ITP2018">C2018</a>
+      </td>
+      <td>
+600 ppm        </td>
+      <td>
+20 mo (3 days on/11 days off) and 20 mo (continuous)
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2018&compound=Fis" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145195" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>fish oil <nobr>(FO)</nobr></td>
+      <td>
+          <a href="/projects/ITP2010">C2010</a>
+      </td>
+      <td>
+15,000 (lo) and 50,000 (hi) ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2010&compound=FO" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146102" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>Forskolin <nobr>(For)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+5 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=For" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144787" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>geranylgeranyl acetone <nobr>(GGA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+600 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=GGA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145538" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[16]        </td>
+      </tr>
+      <tr>
+      <td>glycine <nobr>(Gly)</nobr></td>
+      <td>
+          <a href="/projects/ITP2014">C2014</a>
+      </td>
+      <td>
+80,000 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2014&compound=Gly" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p = 0.0167<br> males p = 0.0024</small>      </td>
+      <td>
+              <a href="/measureset/145766" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[13]        </td>
+      </tr>
+      <tr>
+      <td>green tea extract <nobr>(GTE)</nobr></td>
+      <td>
+          <a href="/projects/ITP2007">C2007</a>
+      </td>
+      <td>
+2000 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2007&compound=GTE" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146330" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[6]        </td>
+      </tr>
+      <tr>
+      <td>Halofuginone <nobr>(Hal)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+0.6 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=Hal" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0020</small>      </td>
+      <td>
+              <a href="/measureset/144811" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>Hydralazine <nobr>(HYD)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+30 ppm        </td>
+      <td>
+6 or 16 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=HYD" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144955" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>INT-767 <nobr>(I767d)</nobr></td>
+      <td>
+          <a href="/projects/ITP2012">C2012</a>
+      </td>
+      <td>
+180 ppm        </td>
+      <td>
+10 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2012&compound=I767d" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145958" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[12]        </td>
+      </tr>
+      <tr>
+      <td>inulin <nobr>(Inu)</nobr></td>
+      <td>
+          <a href="/projects/ITP2014">C2014</a>
+      </td>
+      <td>
+600 ppm        </td>
+      <td>
+11 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2014&compound=Inu" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145790" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[13]        </td>
+      </tr>
+      <tr>
+      <td>L-Leucine <nobr>(Leu)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+40,000 ppm        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=Leu" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145274" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>medium-chain triglyceride <nobr>(MCTO)</nobr></td>
+      <td>
+          <a href="/projects/ITP2007">C2007</a>
+      </td>
+      <td>
+60,000 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2007&compound=MCTO" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146354" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[6]        </td>
+      </tr>
+      <tr>
+      <td>metformin <nobr>(Met)</nobr></td>
+      <td>
+          <a href="/projects/ITP2011">C2011</a>
+      </td>
+      <td>
+1000 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2011&compound=Met" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146006" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>metformin plus rapamycin <nobr>(MetRapa)</nobr></td>
+      <td>
+          <a href="/projects/ITP2011">C2011</a>
+      </td>
+      <td>
+Met: 1000 ppm and Rapa: 14 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2011&compound=MetRapa" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p < 0.0001<br> males p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/146030" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>methylene blue <nobr>(MB)</nobr></td>
+      <td>
+          <a href="/projects/ITP2009">C2009</a>
+      </td>
+      <td>
+28 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2009&compound=MB" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146234" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[8]        </td>
+      </tr>
+      <tr>
+      <td>minocycline <nobr>(Min)</nobr></td>
+      <td>
+          <a href="/projects/ITP2015">C2015</a>
+      </td>
+      <td>
+300 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2015&compound=Min" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145634" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[15]        </td>
+      </tr>
+      <tr>
+      <td>Mitoglitazone <nobr>(M160)</nobr></td>
+      <td>
+          <a href="/projects/ITP2021">C2021</a>
+      </td>
+      <td>
+300 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2021&compound=M160" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0150</small>      </td>
+      <td>
+              <a href="/measureset/144835" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[20]        </td>
+      </tr>
+      <tr>
+      <td>MitoQ <nobr>(MitoQ)</nobr></td>
+      <td>
+          <a href="/projects/ITP2015">C2015</a>
+      </td>
+      <td>
+100 ppm        </td>
+      <td>
+7 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2015&compound=MitoQ" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145658" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[15]        </td>
+      </tr>
+      <tr>
+      <td>mycophenolic acid <nobr>(MPA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2019">C2019</a>
+      </td>
+      <td>
+6.7 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2019&compound=MPA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145147" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>Nebivolol <nobr>(NEBI)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+60 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=NEBI" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/144991" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>nicotinamide riboside <nobr>(NR)</nobr></td>
+      <td>
+          <a href="/projects/ITP2016">C2016</a>
+      </td>
+      <td>
+1000 ppm        </td>
+      <td>
+8 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2016&compound=NR" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145562" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[16]        </td>
+      </tr>
+      <tr>
+      <td>nitroflurbiprofen <nobr>(NFP)</nobr></td>
+      <td>
+          <a href="/projects/ITP2004">C2004</a>
+      </td>
+      <td>
+200 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2004&compound=NFP" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146658" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[2]        </td>
+      </tr>
+      <tr>
+      <td>nordihydroguaiaretic acid <nobr>(NDGA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2004">C2004</a>
+      </td>
+      <td>
+2500 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2004&compound=NDGA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0006</small>      </td>
+      <td>
+              <a href="/measureset/146636" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[2]        </td>
+      </tr>
+      <tr>
+      <td>nordihydroguaiaretic acid <nobr>(NDGA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2010">C2010</a>
+      </td>
+      <td>
+800 (lo), 2500 (mid), and 5000 (hi) ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2010&compound=NDGA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males 800 ppm p = 0.0228<br> males 2500 ppm p = 0.0147<br> males 5000 ppm p = 0.0028</small>      </td>
+      <td>
+              <a href="/measureset/146138" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+              <a href="/itp/othpheno/NDGA/grip%20duration/C2010">&bull; grip duration</a><br>
+              <a href="/itp/othpheno/NDGA/grip%20force/C2010">&bull; grip strength</a><br>
+              <a href="/itp/othpheno/NDGA/rotarod/C2010">&bull; rotarod</a><br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>oxaloacetic acid <nobr>(OAA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2007">C2007</a>
+      </td>
+      <td>
+2200 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2007&compound=OAA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146378" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[6]        </td>
+      </tr>
+      <tr>
+      <td>PB125 <nobr>(PB125)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+see publication        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=PB125" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145298" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>protandim <nobr>(Prot)</nobr></td>
+      <td>
+          <a href="/projects/ITP2011">C2011</a>
+      </td>
+      <td>
+600, then 1200 ppm        </td>
+      <td>
+10, then 17  mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2011&compound=Prot" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>males p = 0.0095</small>      </td>
+      <td>
+              <a href="/measureset/146054" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>rapamycin <nobr>(Rapa)</nobr></td>
+      <td>
+          <a href="/projects/ITP2005">C2005</a>
+      </td>
+      <td>
+14 ppm        </td>
+      <td>
+20 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2005&compound=Rapa" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p < 0.0001<br> males p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/146572" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[4]        </td>
+      </tr>
+      <tr>
+      <td>rapamycin <nobr>(Rapa)</nobr></td>
+      <td>
+          <a href="/projects/ITP2006">C2006</a>
+      </td>
+      <td>
+14 ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2006&compound=Rapa" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p < 0.0001<br> males p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/146426" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[5]        </td>
+      </tr>
+      <tr>
+      <td>rapamycin <nobr>(Rapa)</nobr></td>
+      <td>
+          <a href="/projects/ITP2009">C2009</a>
+      </td>
+      <td>
+4.7 (lo), 14 (mid), and 42 (hi) ppm        </td>
+      <td>
+9 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2009&compound=Rapa" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females 4.7 ppm p < 0.0001<br> females 14 ppm p < 0.0001<br> females 42 ppm p < 0.0001<br> males 14 ppm p = 0.0034<br> males 42 ppm p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/146258" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[9]        </td>
+      </tr>
+      <tr>
+      <td>rapamycin <nobr>(Rapa)</nobr></td>
+      <td>
+          <a href="/projects/ITP2015">C2015</a>
+      </td>
+      <td>
+42 ppm        </td>
+      <td>
+20 mo (continuous); 20 mo but every other (cycle); 20 thru 23 mo (start_stop)
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2015&compound=Rapa" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females continuous p < 0.0001<br> females cycle p = 0.0001<br> males continuous p = 0.0007<br> males cycle p = 0.0019<br> males start_stop p = 0.0243</small>      </td>
+      <td>
+              <a href="/measureset/145682" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[15]        </td>
+      </tr>
+      <tr>
+      <td>rapamycin plus acarbose <nobr>(RaAc)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+Rapa: 14.7 ppm and ACA: 1000 ppm        </td>
+      <td>
+9 or 16 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=RaAc" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females 9 mo p < 0.0001<br> females 16 mo p < 0.0001<br> males 9 mo p < 0.0001<br> males 16 mo p < 0.0001</small>      </td>
+      <td>
+              <a href="/measureset/145322" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>resveratrol <nobr>(Res)</nobr></td>
+      <td>
+          <a href="/projects/ITP2006">C2006</a>
+      </td>
+      <td>
+300 (lo) and 1200 (hi) ppm        </td>
+      <td>
+12 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2006&compound=Res" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146450" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[5]        </td>
+      </tr>
+      <tr>
+      <td>resveratrol <nobr>(Res)</nobr></td>
+      <td>
+          <a href="/projects/ITP2007">C2007</a>
+      </td>
+      <td>
+300 ppm        </td>
+      <td>
+4 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2007&compound=Res" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146402" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[6]        </td>
+      </tr>
+      <tr>
+      <td>(R/S)-1,3-butanediol <nobr>(BD)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+100,000 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=BD" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+<br><small>females p = 0.0395</small>      </td>
+      <td>
+              <a href="/measureset/145358" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>SG1002 <nobr>(SG1002)</nobr></td>
+      <td>
+          <a href="/projects/ITP2018">C2018</a>
+      </td>
+      <td>
+240 ppm        </td>
+      <td>
+18 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2018&compound=SG1002" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145228" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>SG1002 <nobr>(SG1002)</nobr></td>
+      <td>
+          <a href="/projects/ITP2019">C2019</a>
+      </td>
+      <td>
+240 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2019&compound=SG1002" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145171" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[18]        </td>
+      </tr>
+      <tr>
+      <td>simvastatin <nobr>(Sim)</nobr></td>
+      <td>
+          <a href="/projects/ITP2006">C2006</a>
+      </td>
+      <td>
+12 (lo) and 120 (hi) ppm        </td>
+      <td>
+10 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2006&compound=Sim" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146486" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[5]        </td>
+      </tr>
+      <tr>
+      <td>Sodium thiosulfate <nobr>(THIO)</nobr></td>
+      <td>
+          <a href="/projects/ITP2020">C2020</a>
+      </td>
+      <td>
+10,000 ppm        </td>
+      <td>
+6 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2020&compound=THIO" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145015" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[19]        </td>
+      </tr>
+      <tr>
+      <td>sulindac <nobr>(Sul)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+5 ppm        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=Sul" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145382" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>syringaresinol <nobr>(Syr)</nobr></td>
+      <td>
+          <a href="/projects/ITP2017">C2017</a>
+      </td>
+      <td>
+300 ppm        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2017&compound=Syr" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145406" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[17]        </td>
+      </tr>
+      <tr>
+      <td>TM5441 <nobr>(TM5441)</nobr></td>
+      <td>
+          <a href="/projects/ITP2014">C2014</a>
+      </td>
+      <td>
+60 ppm        </td>
+      <td>
+11 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2014&compound=TM5441" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145814" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[13]        </td>
+      </tr>
+      <tr>
+      <td>ursodeoxycholic acid <nobr>(UDCA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2011">C2011</a>
+      </td>
+      <td>
+5000 ppm        </td>
+      <td>
+5 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2011&compound=UDCA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/146078" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[10]        </td>
+      </tr>
+      <tr>
+      <td>ursolic acid <nobr>(UA)</nobr></td>
+      <td>
+          <a href="/projects/ITP2013">C2013</a>
+      </td>
+      <td>
+2000 ppm        </td>
+      <td>
+10 mo
+      </td>
+      <td><nobr>
+          <a href="https://mpd.jax.org/survival?cohort=C2013&compound=UA" target="_blank">
+            View survival analysis
+          </a>
+          &nbsp;
+          <span class="gray7" title="New interactive visualization available">
+            <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+          </span>
+      </td>
+      <td>
+              <a href="/measureset/145886" target="_blank">&bull; body weight</a>
+              &nbsp;
+              <span class="gray7" title="New interactive visualization available">
+                <i id="gxl-upload-file-tooltip" class="fa fa-info-circle"></i>
+              </span>
+              <br>
+      </td>
+        <td>
+[12]        </td>
+      </tr>
+  </tbody>
+  </table>

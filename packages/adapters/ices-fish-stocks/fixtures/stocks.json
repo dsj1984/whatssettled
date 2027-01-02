@@ -1,0 +1,1088 @@
+{
+  "stocks": [
+    {
+      "key": "22402",
+      "label": "alf.27.nea",
+      "description": "Alfonsinos (Beryx spp.) in subareas 1-10, 12 and 14 (Northeast Atlantic and adjacent waters)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Stable"
+        }
+      ]
+    },
+    {
+      "key": "23766",
+      "label": "anf.27.3a46",
+      "description": "Anglerfish (Lophius budegassa, Lophius piscatorius) in subareas 4 and 6 and in Division 3.a (North Sea, Rockall and West of Scotland, Skagerrak, Kattegat)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22476",
+      "label": "aru.27.5a14",
+      "description": "Greater silver smelt (Argentina silus) in Subarea 14 and in Division 5.a (East Greenland and Iceland grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Above"
+        }
+      ]
+    },
+    {
+      "key": "22409",
+      "label": "bll.27.3a47de",
+      "description": "Brill (Scophthalmus rhombus) in Subarea 4 and in divisions 3.a, 7.d, and 7.e (North Sea, Skagerrak, Kattegat, English Channel)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22538",
+      "label": "bss.27.8ab",
+      "description": "Seabass (Dicentrarchus labrax) in divisions 8.a and 8.b (northern and central Bay of Biscay)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22633",
+      "label": "caa.27.5a",
+      "description": "Atlantic wolffish (Anarhichas lupus) in Division 5.a (Iceland grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22467",
+      "label": "cod.21.1.isc",
+      "description": "Cod (Gadus morhua) in NAFO Subarea 1 (West Greenland inshore spawning cod)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22435",
+      "label": "cod.21.1.isc",
+      "description": "Cod (Gadus morhua) in NAFO Subarea 1 (West Greenland inshore spawning cod)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "22541",
+      "label": "cod.21.1.osc",
+      "description": "Cod (Gadus morhua) in NAFO Subarea 1 (West Greenland offshore spawning cod)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22381",
+      "label": "cod.27.21",
+      "description": "Cod (Gadus morhua) in Subdivision 21 (Kattegat)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Increasing"
+        }
+      ]
+    },
+    {
+      "key": "26010",
+      "label": "cod.27.46a7d20",
+      "description": "Cod (Gadus morhua) in Subarea 4, in divisions 6.a and 7.d, and in Subdivision 20 (North Sea, West of Scotland, eastern English Channel, Skagerrak)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26001",
+      "label": "cod.27.46a7d20",
+      "description": "Cod (Gadus morhua) in Subarea 4, in divisions 6.a and 7.d, and in Subdivision 20 (North Sea, West of Scotland, eastern English Channel, Skagerrak)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Increased risk"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26002",
+      "label": "cod.27.46a7d20",
+      "description": "Cod (Gadus morhua) in Subarea 4, in divisions 6.a and 7.d, and in Subdivision 20 (North Sea, West of Scotland, eastern English Channel, Skagerrak)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26003",
+      "label": "cod.27.46a7d20",
+      "description": "Cod (Gadus morhua) in Subarea 4, in divisions 6.a and 7.d, and in Subdivision 20 (North Sea, West of Scotland, eastern English Channel, Skagerrak)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22684",
+      "label": "cod.27.6b",
+      "description": "Cod (Gadus morhua) in Division 6.b (Rockall)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26005",
+      "label": "ele.2737.nea",
+      "description": "European eel (Anguilla anguilla) throughout its natural range",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Stable"
+        }
+      ]
+    },
+    {
+      "key": "22559",
+      "label": "ghl.27.561214",
+      "description": "Greenland halibut (Reinhardtius hippoglossoides) in subareas 5, 6, 12, and 14 (Iceland and Faroes grounds, West of Scotland, North of Azores, East of Greenland)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26028",
+      "label": "had.27.5b",
+      "description": "Haddock (Melanogrammus aeglefinus) in Division 5.b (Faroes grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "25912",
+      "label": "her.27.1-24a514a",
+      "description": "Herring (Clupea harengus) in subareas 1, 2, and 5 and in divisions 4.a and 14.a; Norwegian spring spawners (the Northeast Atlantic and Arctic Ocean)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Increased risk"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "22377",
+      "label": "her.27.3031",
+      "description": "Herring (Clupea harengus) in subdivisions 30 and 31 (Gulf of Bothnia)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "21289",
+      "label": "her.27.6aS7bc",
+      "description": "Herring (Clupea harengus) in divisions 6.a South (south of 56°00’N and west of 07°00’W), 7.b, and 7.c (northwest and west of Ireland)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below Itrigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Decreasing"
+        }
+      ]
+    },
+    {
+      "key": "23751",
+      "label": "hke.27.8c9a",
+      "description": "Hake (Merluccius merluccius) in divisions 8.c and 9.a; Southern stock (Cantabrian Sea and Atlantic Iberian waters)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26040",
+      "label": "jaa.27.10a2",
+      "description": "Blue jack mackerel (Trachurus picturatus) in Subdivision 10.a.2 (Azores grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "26027",
+      "label": "lez.27.6b",
+      "description": "Megrim (Lepidorhombus spp.) in Division 6.b (Rockall)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "26024",
+      "label": "meg.27.7b-k8abd",
+      "description": "Megrim (Lepidorhombus whiffiagonis) in divisions 7.b–k, 8.a, 8.b, and 8.d (west and southwest of Ireland, Bay of Biscay)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Increased risk"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "25910",
+      "label": "mur.27.67a-ce-k89a",
+      "description": "Striped red mullet (Mullus surmuletus) in subareas 6 and 8 and in divisions 7.a–c, 7.e–k, and 9.a (North Sea, Bay of Biscay, southern Celtic Seas, Atlantic Iberian waters)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "25924",
+      "label": "nep.fu.10",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 4.a, Functional Unit 10 (northern North Sea, Noup)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "25984",
+      "label": "nep.fu.13",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 6.a, Functional Unit 13 (West of Scotland, Firth of Clyde, Sound of Jura)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Above"
+        }
+      ]
+    },
+    {
+      "key": "25985",
+      "label": "nep.fu.13",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 6.a, Functional Unit 13 (West of Scotland, Firth of Clyde, Sound of Jura)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "25945",
+      "label": "nep.fu.17",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 7.b, Functional Unit 17 (west of Ireland, Aran grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "25982",
+      "label": "nep.fu.2324",
+      "description": "Norway lobster (Nephrops norvegicus) in divisions 8.a and 8.b, functional units 23 and 24 (northern and central Bay of Biscay)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "25938",
+      "label": "nep.fu.34",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 4.b, Functional Unit 34 (central North Sea, Devil’s Hole)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "25941",
+      "label": "nep.fu.7",
+      "description": "Norway lobster (Nephrops norvegicus) in Division 4.a, Functional Unit 7 (northern North Sea, Fladen Ground)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Above"
+        }
+      ]
+    },
+    {
+      "key": "22600",
+      "label": "oal.27.8c9a",
+      "description": "Senegalese sole (Solea senegalensis) in divisions 8.c and 9.a (Cantabrian Sea and Atlantic Iberian waters)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Unknown"
+        }
+      ]
+    },
+    {
+      "key": "22470",
+      "label": "ple.27.21-32",
+      "description": "Plaice (Pleuronectes platessa) in subdivisions 21-32 (Baltic Sea)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "23690",
+      "label": "ple.27.7bc",
+      "description": "Plaice (Pleuronectes platessa) in divisions 7.b and 7.c (West of Ireland)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Unknown"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22657",
+      "label": "pok.27.1-2",
+      "description": "Saithe (Pollachius virens) in subareas 1 and 2 (Northeast Arctic)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "23709",
+      "label": "pol.27.67",
+      "description": "Pollack (Pollachius pollachius) in subareas 6 and 7 (Celtic Seas, English Channel)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Increased risk"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22659",
+      "label": "reb.27.5a14",
+      "description": "Beaked redfish (Sebastes mentella) in Subarea 14 and in Division 5.a; Icelandic slope stock (East of Greenland, Iceland grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "25860",
+      "label": "rjc.27.7afg",
+      "description": "Thornback ray (Raja clavata) in divisions 7.a, 7.f, and 7.g (Irish Sea, Bristol Channel, Celtic Sea North)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "25855",
+      "label": "rje.27.7fg",
+      "description": "Small-eyed ray (Raja microocellata) in divisions 7.f and 7.g (Bristol Channel, Celtic Sea North)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "25871",
+      "label": "rjm.27.8",
+      "description": "Spotted ray (Raja montagui) in Subarea 8 (Bay of Biscay)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "22371",
+      "label": "rng.27.3a",
+      "description": "Roundnose grenadier (Coryphaenoides rupestris) in Division 3.a (Skagerrak, Kattegat)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Decreasing"
+        }
+      ]
+    },
+    {
+      "key": "21282",
+      "label": "san.sa.3r",
+      "description": "Sandeel (Ammodytes spp.) in divisions 4.a and 4.b and in Subdivision 20, Sandeel Area 3r (Skagerrak, northern and central North Sea)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below escapement"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "21317",
+      "label": "sol.27.20-24",
+      "description": "Sole (Solea solea) in subdivisions 20–24 (Skagerrak, Kattegat, western Baltic Sea)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Below"
+        }
+      ]
+    },
+    {
+      "key": "22546",
+      "label": "sol.27.7d",
+      "description": "Sole (Solea solea) in Division 7.d (eastern English Channel)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Reduced reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Below"
+        }
+      ]
+    },
+    {
+      "key": "22607",
+      "label": "sol.27.8ab",
+      "description": "Sole (Solea solea) in divisions 8.a and 8.b (northern and central Bay of Biscay)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Below trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Increased risk"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Increased risk"
+        }
+      ]
+    },
+    {
+      "key": "21306",
+      "label": "spr.27.7de",
+      "description": "Sprat (Sprattus sprattus) in divisions 7.d and 7.e (English Channel)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Increasing"
+        }
+      ]
+    },
+    {
+      "key": "22530",
+      "label": "usk.27.5a14",
+      "description": "Tusk (Brosme brosme) in Subarea 14 and in Division 5.a (East Greenland, Iceland grounds)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Above"
+        }
+      ]
+    },
+    {
+      "key": "22488",
+      "label": "whg.27.47d",
+      "description": "Whiting (Merlangius merlangus) in Subarea 4 and in Division 7.d (North Sea, eastern English Channel)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Above trigger"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Full reproductive capacity"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        }
+      ]
+    },
+    {
+      "key": "23773",
+      "label": "whg.27.89a",
+      "description": "Whiting (Merlangius merlangus) in Subarea 8 and in Division 9.a (Bay of Biscay, Atlantic Iberian waters)",
+      "year": 2026,
+      "statuses": [
+        {
+          "mark": "Maximum sustainable yield",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Precautionary approach",
+          "size": "Undefined"
+        },
+        {
+          "mark": "Management plan",
+          "size": "Not applicable"
+        },
+        {
+          "mark": "Qualitative evaluation",
+          "size": "Decreasing"
+        }
+      ]
+    }
+  ]
+}

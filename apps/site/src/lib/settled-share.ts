@@ -196,6 +196,9 @@ const DATES: Readonly<Record<string, DateOf>> = {
   // The end of the war, and the day on which the office closed the case.
   'armed-conflicts': itsOwnDate,
   'uk-competition-cases': itsOwnDate,
+  'device-recalls': itsOwnDate,
+  'gras-notices': itsOwnDate,
+  'us-supreme-court': itsOwnDate,
   // Its table repeats what older papers found, without saying when.
   'high-entropy-ceramics': (position, fields) =>
     ceramic.parse(fields).tried === 'this paper' ? itsOwnDate(position, fields) : null,

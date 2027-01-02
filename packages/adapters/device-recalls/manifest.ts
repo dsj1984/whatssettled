@@ -1,0 +1,40 @@
+import { defineManifest } from '@whatssettled/adapter-kit';
+
+export const manifest = defineManifest({
+  id: 'device-recalls',
+  name: 'FDA medical device recalls',
+  homeUrl: 'https://open.fda.gov/apis/device/recall/',
+  role: 'registry',
+  kind: 'file',
+  state: 'live',
+  cadence: 'monthly',
+  minIntervalMs: 2_000,
+  timeoutMs: 180_000,
+  staleAfterHours: 1500,
+  upstream: null,
+  tiers: ['empirical'],
+  file: { url: 'https://api.fda.gov/device/recall.json' },
+  license: {
+    spdx: 'CC0-1.0',
+    note: 'openFDA gives its data to the public domain',
+    checkedAt: '2027-01-02',
+  },
+  access: {
+    termsUrl: 'https://open.fda.gov/terms/',
+    robotsAllowed: true,
+    checkedAt: '2027-01-02',
+  },
+  attribution: 'U.S. Food and Drug Administration, openFDA. Its results are not validated',
+  stores: [
+    'title',
+    'causes',
+    'device',
+    'ended',
+    'entries',
+    'firm',
+    'products',
+    'reason',
+    'started',
+    'status',
+  ],
+});

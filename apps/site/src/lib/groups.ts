@@ -72,6 +72,24 @@ export function materialKeys({ source, text }: Facts & { source: string }): stri
   return [score && `${kind}, ${step(score, [50, 100, 150], 'points')}`, kind, source];
 }
 
+const INGREDIENTS: readonly (readonly [string, RegExp])[] = [
+  ['enzyme', /ase\b/i],
+  ['sweetener', /rebaudioside|stevi|sweet|erythritol|brazzein|monellin|thaumatin|glycoside/i],
+  [
+    'microbe',
+    /\b(?:strain|spores?|cultures?|phages?|bacteriophages?|yeast|bacillus|lactobacillus)\b/i,
+  ],
+  [
+    'oil or fat',
+    /\b(?:oils?|fats?|acids?|sterols?|phytosterols?|\w*glycerides?|lecithin|esters?)\b/i,
+  ],
+  ['protein', /\b(?:protein|whey|milk|egg|collagen|peptides?)\b/i],
+  ['sugar or fiber', /(?:ose|an|in)\b|saccharide|fib(?:er|re)|starch|gum\b/i],
+  ['extract', /\b(?:extracts?|powder|flour|concentrate)\b/i],
+];
+const ingredientKind = (substance: string) =>
+  INGREDIENTS.find(([, words]) => words.test(substance))?.[0] ?? 'other';
+
 /** What sorts the entries of each collection, the narrowest first. */
 const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
   proteins: ({ text }) => [
@@ -218,6 +236,14 @@ const KEYS: Partial<Record<SeriesSlug, (facts: Facts) => string[]>> = {
     `${text('topic')}, ${text('decided').slice(0, 3)}`,
     text('topic'),
   ],
+  // By the month of the decision, because the Court gives no subjects.
+  'court-cases': ({ text }) => [text('decided').slice(0, 7), 'not decided'],
+  // The device, and the year in which its recall began.
+  'device-recalls': ({ text }) => [text('device').toLowerCase(), text('started').slice(0, 4)],
+  'food-ingredients': ({ text }) => [ingredientKind(text('substance'))],
+  // The fishery plan in the US, and the kind of fish in Europe.
+  'fish-stocks': ({ text }) => [text('plan') || text('species')],
+  'slow-decays': ({ text }) => [text('element')],
   'competition-cases': ({ text }) => [`${text('kind')}, ${text('sector')}`, text('kind')],
 };
 

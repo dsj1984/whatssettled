@@ -1,0 +1,716 @@
+{
+  "nuclides": [
+    {
+      "nuclide": "argon-36",
+      "symbol": "Ar-36",
+      "element": "argon",
+      "abundance": "0.3336",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "calcium-40",
+      "symbol": "Ca-40",
+      "element": "calcium",
+      "abundance": "96.941",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "calcium-46",
+      "symbol": "Ca-46",
+      "element": "calcium",
+      "abundance": "0.004",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "calcium-48",
+      "symbol": "Ca-48",
+      "element": "calcium",
+      "abundance": "0.187",
+      "half_life": "56 million trillion years",
+      "decay": []
+    },
+    {
+      "nuclide": "vanadium-50",
+      "symbol": "V-50",
+      "element": "vanadium",
+      "abundance": "0.250",
+      "half_life": "271 thousand trillion years",
+      "decay": ["beta decay or electron capture"]
+    },
+    {
+      "nuclide": "chromium-50",
+      "symbol": "Cr-50",
+      "element": "chromium",
+      "abundance": "4.345",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "iron-54",
+      "symbol": "Fe-54",
+      "element": "iron",
+      "abundance": "5.845",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "nickel-58",
+      "symbol": "Ni-58",
+      "element": "nickel",
+      "abundance": "68.0769",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "zinc-64",
+      "symbol": "Zn-64",
+      "element": "zinc",
+      "abundance": "49.17",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "zinc-70",
+      "symbol": "Zn-70",
+      "element": "zinc",
+      "abundance": "0.61",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "selenium-74",
+      "symbol": "Se-74",
+      "element": "selenium",
+      "abundance": "0.86",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "germanium-76",
+      "symbol": "Ge-76",
+      "element": "germanium",
+      "abundance": "7.75",
+      "half_life": "1.88 billion trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "krypton-78",
+      "symbol": "Kr-78",
+      "element": "krypton",
+      "abundance": "0.355",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "selenium-80",
+      "symbol": "Se-80",
+      "element": "selenium",
+      "abundance": "49.80",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "selenium-82",
+      "symbol": "Se-82",
+      "element": "selenium",
+      "abundance": "8.82",
+      "half_life": "87.6 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "strontium-84",
+      "symbol": "Sr-84",
+      "element": "strontium",
+      "abundance": "00.56",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "krypton-86",
+      "symbol": "Kr-86",
+      "element": "krypton",
+      "abundance": "17.279",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "molybdenum-92",
+      "symbol": "Mo-92",
+      "element": "molybdenum",
+      "abundance": "14.649",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "zirconium-94",
+      "symbol": "Zr-94",
+      "element": "zirconium",
+      "abundance": "17.38",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "zirconium-96",
+      "symbol": "Zr-96",
+      "element": "zirconium",
+      "abundance": "2.80",
+      "half_life": "23.4 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "ruthenium-96",
+      "symbol": "Ru-96",
+      "element": "ruthenium",
+      "abundance": "5.54",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "molybdenum-98",
+      "symbol": "Mo-98",
+      "element": "molybdenum",
+      "abundance": "24.292",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "molybdenum-100",
+      "symbol": "Mo-100",
+      "element": "molybdenum",
+      "abundance": "9.744",
+      "half_life": "7.07 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "palladium-102",
+      "symbol": "Pd-102",
+      "element": "palladium",
+      "abundance": "1.02",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "ruthenium-104",
+      "symbol": "Ru-104",
+      "element": "ruthenium",
+      "abundance": "18.62",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "cadmium-106",
+      "symbol": "Cd-106",
+      "element": "cadmium",
+      "abundance": "1.245",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "cadmium-108",
+      "symbol": "Cd-108",
+      "element": "cadmium",
+      "abundance": "0.888",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "palladium-110",
+      "symbol": "Pd-110",
+      "element": "palladium",
+      "abundance": "11.72",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "tin-112",
+      "symbol": "Sn-112",
+      "element": "tin",
+      "abundance": "0.97",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "cadmium-113",
+      "symbol": "Cd-113",
+      "element": "cadmium",
+      "abundance": "12.227",
+      "half_life": "8.04 thousand trillion years",
+      "decay": ["beta decay"]
+    },
+    {
+      "nuclide": "cadmium-114",
+      "symbol": "Cd-114",
+      "element": "cadmium",
+      "abundance": "28.754",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "indium-115",
+      "symbol": "In-115",
+      "element": "indium",
+      "abundance": "95.719",
+      "half_life": "441 trillion years",
+      "decay": ["beta decay"]
+    },
+    {
+      "nuclide": "cadmium-116",
+      "symbol": "Cd-116",
+      "element": "cadmium",
+      "abundance": "7.512",
+      "half_life": "26.9 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "tellurium-120",
+      "symbol": "Te-120",
+      "element": "tellurium",
+      "abundance": "0.09",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "tin-122",
+      "symbol": "Sn-122",
+      "element": "tin",
+      "abundance": "4.63",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "tin-124",
+      "symbol": "Sn-124",
+      "element": "tin",
+      "abundance": "5.79",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "xenon-124",
+      "symbol": "Xe-124",
+      "element": "xenon",
+      "abundance": "0.095",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "xenon-126",
+      "symbol": "Xe-126",
+      "element": "xenon",
+      "abundance": "0.089",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "tellurium-128",
+      "symbol": "Te-128",
+      "element": "tellurium",
+      "abundance": "31.74",
+      "half_life": "2.25 trillion trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "tellurium-130",
+      "symbol": "Te-130",
+      "element": "tellurium",
+      "abundance": "34.08",
+      "half_life": "791 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "barium-130",
+      "symbol": "Ba-130",
+      "element": "barium",
+      "abundance": "0.11",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "barium-132",
+      "symbol": "Ba-132",
+      "element": "barium",
+      "abundance": "0.10",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "xenon-134",
+      "symbol": "Xe-134",
+      "element": "xenon",
+      "abundance": "10.436",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "xenon-136",
+      "symbol": "Xe-136",
+      "element": "xenon",
+      "abundance": "8.857",
+      "half_life": "2.18 billion trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "cerium-136",
+      "symbol": "Ce-136",
+      "element": "cerium",
+      "abundance": "0.186",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "cerium-138",
+      "symbol": "Ce-138",
+      "element": "cerium",
+      "abundance": "0.251",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "cerium-142",
+      "symbol": "Ce-142",
+      "element": "cerium",
+      "abundance": "11.114",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "neodymium-144",
+      "symbol": "Nd-144",
+      "element": "neodymium",
+      "abundance": "23.798",
+      "half_life": "2.29 thousand trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "samarium-144",
+      "symbol": "Sm-144",
+      "element": "samarium",
+      "abundance": "3.08",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "neodymium-145",
+      "symbol": "Nd-145",
+      "element": "neodymium",
+      "abundance": "8.293",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "neodymium-146",
+      "symbol": "Nd-146",
+      "element": "neodymium",
+      "abundance": "17.189",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "neodymium-148",
+      "symbol": "Nd-148",
+      "element": "neodymium",
+      "abundance": "5.756",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "samarium-148",
+      "symbol": "Sm-148",
+      "element": "samarium",
+      "abundance": "11.25",
+      "half_life": "6.3 thousand trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "samarium-149",
+      "symbol": "Sm-149",
+      "element": "samarium",
+      "abundance": "13.82",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "neodymium-150",
+      "symbol": "Nd-150",
+      "element": "neodymium",
+      "abundance": "5.638",
+      "half_life": "9.3 million trillion years",
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "europium-151",
+      "symbol": "Eu-151",
+      "element": "europium",
+      "abundance": "47.81",
+      "half_life": "4.6 million trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "gadolinium-152",
+      "symbol": "Gd-152",
+      "element": "gadolinium",
+      "abundance": "0.20",
+      "half_life": "108 trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "samarium-154",
+      "symbol": "Sm-154",
+      "element": "samarium",
+      "abundance": "22.74",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "dysprosium-156",
+      "symbol": "Dy-156",
+      "element": "dysprosium",
+      "abundance": "0.056",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "dysprosium-158",
+      "symbol": "Dy-158",
+      "element": "dysprosium",
+      "abundance": "0.095",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "gadolinium-160",
+      "symbol": "Gd-160",
+      "element": "gadolinium",
+      "abundance": "21.86",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "erbium-162",
+      "symbol": "Er-162",
+      "element": "erbium",
+      "abundance": "0.139",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "erbium-164",
+      "symbol": "Er-164",
+      "element": "erbium",
+      "abundance": "1.601",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "ytterbium-168",
+      "symbol": "Yb-168",
+      "element": "ytterbium",
+      "abundance": "0.123",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "erbium-170",
+      "symbol": "Er-170",
+      "element": "erbium",
+      "abundance": "14.910",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "hafnium-174",
+      "symbol": "Hf-174",
+      "element": "hafnium",
+      "abundance": "0.16",
+      "half_life": "2.0 thousand trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "ytterbium-176",
+      "symbol": "Yb-176",
+      "element": "ytterbium",
+      "abundance": "12.995",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "tungsten-180",
+      "symbol": "W-180",
+      "element": "tungsten",
+      "abundance": "0.12",
+      "half_life": "1.59 million trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "tungsten-182",
+      "symbol": "W-182",
+      "element": "tungsten",
+      "abundance": "26.50",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "tungsten-183",
+      "symbol": "W-183",
+      "element": "tungsten",
+      "abundance": "14.31",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "tungsten-184",
+      "symbol": "W-184",
+      "element": "tungsten",
+      "abundance": "30.64",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-184",
+      "symbol": "Os-184",
+      "element": "osmium",
+      "abundance": "0.02",
+      "half_life": "11.2 trillion years",
+      "decay": []
+    },
+    {
+      "nuclide": "tungsten-186",
+      "symbol": "W-186",
+      "element": "tungsten",
+      "abundance": "28.43",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "osmium-186",
+      "symbol": "Os-186",
+      "element": "osmium",
+      "abundance": "1.59",
+      "half_life": "2.0 thousand trillion years",
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-187",
+      "symbol": "Os-187",
+      "element": "osmium",
+      "abundance": "1.96",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-188",
+      "symbol": "Os-188",
+      "element": "osmium",
+      "abundance": "13.24",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-189",
+      "symbol": "Os-189",
+      "element": "osmium",
+      "abundance": "16.15",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-190",
+      "symbol": "Os-190",
+      "element": "osmium",
+      "abundance": "26.26",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "osmium-192",
+      "symbol": "Os-192",
+      "element": "osmium",
+      "abundance": "40.78",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "platinum-192",
+      "symbol": "Pt-192",
+      "element": "platinum",
+      "abundance": "0.782",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "platinum-195",
+      "symbol": "Pt-195",
+      "element": "platinum",
+      "abundance": "33.775",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "mercury-196",
+      "symbol": "Hg-196",
+      "element": "mercury",
+      "abundance": "0.15",
+      "half_life": null,
+      "decay": ["double beta decay or double electron capture"]
+    },
+    {
+      "nuclide": "platinum-198",
+      "symbol": "Pt-198",
+      "element": "platinum",
+      "abundance": "7.356",
+      "half_life": null,
+      "decay": ["alpha decay", "double beta decay"]
+    },
+    {
+      "nuclide": "mercury-204",
+      "symbol": "Hg-204",
+      "element": "mercury",
+      "abundance": "6.82",
+      "half_life": null,
+      "decay": ["double beta decay"]
+    },
+    {
+      "nuclide": "lead-204",
+      "symbol": "Pb-204",
+      "element": "lead",
+      "abundance": "1.4",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "lead-206",
+      "symbol": "Pb-206",
+      "element": "lead",
+      "abundance": "24.1",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "lead-207",
+      "symbol": "Pb-207",
+      "element": "lead",
+      "abundance": "22.1",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "lead-208",
+      "symbol": "Pb-208",
+      "element": "lead",
+      "abundance": "52.4",
+      "half_life": null,
+      "decay": ["alpha decay"]
+    },
+    {
+      "nuclide": "bismuth-209",
+      "symbol": "Bi-209",
+      "element": "bismuth",
+      "abundance": "100;A=100",
+      "half_life": "20.1 million trillion years",
+      "decay": ["alpha decay"]
+    }
+  ]
+}

@@ -77,6 +77,12 @@ export const SERIES = [
   { slug: 'competition-cases', name: 'UK competition cases' },
   { slug: 'test-scores', name: 'scores of AI models on a test' },
   { slug: 'wildlife-actions', name: 'ways to protect wildlife' },
+  { slug: 'court-cases', name: 'US Supreme Court cases' },
+  { slug: 'device-recalls', name: 'recalls of medical devices' },
+  { slug: 'food-ingredients', name: 'food ingredients' },
+  { slug: 'fish-stocks', name: 'stocks of fish' },
+  { slug: 'mouse-lifespans', name: 'trials of longer life in mice' },
+  { slug: 'slow-decays', name: 'atoms that may decay very slowly' },
 ] as const;
 export type SeriesSlug = (typeof SERIES)[number]['slug'];
 
