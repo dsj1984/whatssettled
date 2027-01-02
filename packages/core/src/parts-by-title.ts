@@ -77,6 +77,17 @@ const BY_TITLE: Readonly<Record<string, readonly (readonly [part: string, words:
     ],
     ['warming', ANY],
   ],
+  metascience: [
+    [
+      'peer-review',
+      /\b(?:peer review|reviewers?|review reports|rejected|better when a statistician|editor\w*|open-access|open access|scholarly (?:ecosystem|knowledge (?:across|creation))|scientific writing|writing research reports|post-publication|open software|scholarly outputs)\b/i,
+    ],
+    [
+      'trials-and-surveys',
+      /\b(?:trials?|trialists?|questionnaires?|recruitment|retention|participants?)\b/i,
+    ],
+    ['reproducibility', ANY],
+  ],
   'hydrology/water-use': [
     ['oceanography', /\b(?:marine|offshore|oceans?|seas?)\b/i],
     ['droughts', /\bdroughts?\b/i],
@@ -961,6 +972,43 @@ const ALSO_BY_TITLE: readonly {
       'sociology/society',
     ],
   },
+  // Research about research itself. A study that repeats another stays with what it is about.
+  {
+    part: 'own:peer-review',
+    words:
+      /\b(?:peer review|publication count|scholarly publications|(?:papers?|articles?) cited|open access|journal quality|economics journals|academic editors|google scholar|links in scientific papers|(?:get|researchers who) tweet|get cited|publishing while female)\b/i,
+    from: [
+      'artificial-intelligence/ai-in-society',
+      'computer-science',
+      'decision-sciences',
+      'human-computer-interaction',
+      'social-sciences/library-and-information-sciences',
+      'sociology',
+    ],
+  },
+  {
+    part: 'own:trials-and-surveys',
+    words: /\b(?:web surveys?|surveys answered by AI|access to clinical trials)\b/i,
+    from: ['cancer/oncology', 'sociology', 'statistics/statistical-methods'],
+  },
+  {
+    part: 'own:reproducibility',
+    words:
+      /\b(?:replicability|\(non\)replicable|accept replications|p-hacking|publication bias|keep analyzing until|open data (?:badge|mean)|findings will hold up|once they are retracted|reuse the data of others|same results from the same|slips in their statistics|social scientists’ forecasts|sharing between scientists|open science|knowledge level of effect size|literacy in research methodology|research published in key journals|rigor and reproducibility)\b/i,
+    from: [
+      'arts-and-humanities',
+      'business',
+      'computer-science',
+      'decision-sciences',
+      'education',
+      'electrical-engineering',
+      'human-computer-interaction',
+      'physics/measurement',
+      'psychology',
+      'social-sciences',
+      'statistics/statistical-methods',
+    ],
+  },
   {
     // Cities and planning. Animals in cities and the health of their people stay where they are.
     part: '3322',
@@ -1001,6 +1049,7 @@ const LIFTED: Readonly<Record<string, string>> = {
   'life-beyond-earth': 'astronomy',
   'mechanical-and-manufacturing': 'engineering',
   'media-and-communication': 'social-sciences',
+  metascience: 'social-sciences',
   'particle-physics': 'physics',
   robotics: 'computer-science',
   'semiconductors-and-nanotechnology/nanotechnology': 'engineering',

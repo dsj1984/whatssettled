@@ -105,12 +105,13 @@ it('files gene regulation under genetics', () => {
   expect(placeOfCode('own:gene-regulation')).toMatchObject({ field: '13', tier: 'empirical' });
 });
 
-it('files research on research as a part of the social sciences', () => {
+it('has research on research as a field, under the name that sources use and under its own', () => {
   expect(placeOfCode('own:research-on-research')).toMatchObject({
-    field: '33',
+    field: 'metascience',
     tier: 'empirical',
-    rows: [{ parent_id: null }, { name: 'Research on Research' }],
+    rows: [{ id: 'metascience', parent_id: null }],
   });
+  expect(OPEN_FIELDS.has('metascience')).toBe(true);
 });
 
 it('files small fields about care as parts of a larger one, which keep the rules for medicine', () => {

@@ -537,6 +537,7 @@ const OWN_FIELDS: Readonly<Record<string, { name: string; tier: Tier; openalex_i
   },
   'media-and-communication': { name: 'Media and communication', tier: 'empirical' },
   'mental-health': { name: 'Mental health', tier: 'empirical', openalex_id: 'subfields/2738' },
+  metascience: { name: 'Metascience', tier: 'empirical' },
   music: { name: 'Music', tier: 'interpretive', openalex_id: 'subfields/1210' },
   'natural-hazards': { name: 'Natural hazards', tier: 'empirical' },
   oceanography: { name: 'Oceanography', tier: 'empirical', openalex_id: 'subfields/1910' },
@@ -829,7 +830,9 @@ const OWN_PARTS: Readonly<
   decisions: { name: 'Judgment and decisions', field: '18', openalex_id: 'subfields/1800' },
   optimization: { name: 'Optimization and scheduling', field: '18', tier: 'formal' },
   forecasting: { name: 'Forecasting and risk', field: '18' },
-  'research-on-research': { name: 'Research on research', field: '33' },
+  'peer-review': { name: 'Peer review and publishing', field: 'metascience' },
+  'trials-and-surveys': { name: 'Running trials and surveys', field: 'metascience' },
+  reproducibility: { name: 'Evidence and reproducibility', field: 'metascience' },
   semiconductors: {
     name: 'Semiconductors and photonics',
     field: 'semiconductors-and-nanotechnology',
@@ -1122,6 +1125,7 @@ export const OPEN_FIELDS: ReadonlySet<string> = new Set([
   'mechanical-and-manufacturing',
   'media-and-communication',
   'mental-health',
+  'metascience',
   'music',
   'natural-hazards',
   'oceanography',
@@ -1235,7 +1239,10 @@ export const ALL_CODES: readonly string[] = [
 ];
 
 /** IDs of ours that sources still use, and the field that took the part over. */
-const OLD_IDS: Readonly<Record<string, string>> = { 'climate-change': 'climate' };
+const OLD_IDS: Readonly<Record<string, string>> = {
+  'climate-change': 'climate',
+  'research-on-research': 'metascience',
+};
 
 /** Where a code of an adapter belongs: a subfield such as `3106`, or `own:` and one of our IDs. */
 export function placeOfCode(code: string): Place | null {
