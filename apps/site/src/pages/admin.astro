@@ -221,6 +221,10 @@ const LIST_COLUMNS = ['Page', 'Health', 'Missing', 'Source', 'Updated', 'Checked
               {Object.entries(KINDS).map(([id, name]) => <option value={id}>{name}</option>)}
             </select></label>
           </div>
+          <p class="burndown-says"><span class="open-jobs"><strong id="jobs-open-n"></strong> open</span> <span class="done-jobs"><strong id="jobs-done-n"></strong> done</span> <span><strong id="jobs-all-n"></strong> in all</span> <span class="dim" id="jobs-at"></span></p>
+          <div class="overtime-chart burndown" id="jobs-stacked"></div>
+          <h2>Open jobs</h2>
+          <div class="overtime-chart burndown" id="jobs-open"></div>
           <table class="stack health-table" role="table">
             <caption class="vh">Answers and finished jobs on each day, newest first</caption>
             <thead role="rowgroup"><tr role="row">{['Day', 'Answers', 'Done', 'Left'].map((name) => <th role="columnheader" scope="col">{name}</th>)}</tr></thead>

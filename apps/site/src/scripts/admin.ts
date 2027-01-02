@@ -29,6 +29,7 @@ import {
   keepInAddress,
   line,
   read,
+  roundUp,
   valuesOf,
 } from './admin-dom.ts';
 import { startJobs } from './admin-jobs.ts';
@@ -121,12 +122,6 @@ function showTab(): void {
     part.hidden = !part.dataset.tab?.split(' ').includes(open?.hash.slice(1) ?? '');
   }
   scrollTo(0, 0);
-}
-
-/** The first round number that is at least `most`, for the top of a scale of four steps. */
-function roundUp(most: number): number {
-  const unit = 10 ** Math.max(0, Math.floor(Math.log10(most)) - 1);
-  return Math.ceil(most / unit / 4) * unit * 4;
 }
 
 function startAdded(meta: HealthMeta, columns: HealthColumns): void {

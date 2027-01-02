@@ -22,6 +22,9 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
   'subfields/1313', // Molecular medicine
   'subfields/2307', // Health, toxicology and mutagenesis
   'subfields/2713', // Epidemiology
+  'subfields/2716', // Genetics (clinical)
+  'subfields/2725', // Infectious diseases
+  'subfields/2730', // Oncology
   'subfields/2738', // Psychiatry and mental health
   'subfields/2739', // Public health
   'subfields/2803', // Biological psychiatry
@@ -38,6 +41,8 @@ const MEDICAL_SUBJECTS: ReadonlySet<string> = new Set([
 const NEXT_TO_MEDICINE: ReadonlySet<string> = new Set([
   'fields/13', // Genetics and molecular biology
   'fields/28', // Neuroscience
+  'subfields/1303', // Biochemistry
+  'subfields/1304', // Biophysics
   'subfields/1307', // Cell biology
   'subfields/1309', // Developmental biology
 ]);
@@ -64,6 +69,7 @@ const ABOUT_PEOPLE: ReadonlySet<string> = new Set([
   'social-sciences',
   'sociology',
   'transportation',
+  'urban-planning',
 ]);
 const ILLNESS = new RegExp(
   [

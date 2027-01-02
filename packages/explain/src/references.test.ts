@@ -131,7 +131,7 @@ describe('createReferenceReader', () => {
   it('reads a source file at the commit that was recorded', async () => {
     const client = http('theorem');
     const reader = createReferenceReader(client);
-    expect(await reader.readSourceFile('https://github.com/a/b/blob/main/c/D.lean', 'abc')).toBe(
+    expect(await reader.readSourceFile('https://github.com/a/b/blob/main/c/D.lean#L3', 'abc')).toBe(
       'theorem',
     );
     expect(client.urls).toEqual(['https://raw.githubusercontent.com/a/b/abc/c/D.lean']);

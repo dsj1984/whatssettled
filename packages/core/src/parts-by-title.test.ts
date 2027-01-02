@@ -24,7 +24,7 @@ it.each([
 
 it('has a part for a title that says no more than the field', () => {
   expect(partOf('3304', 'Big-Fish-Little-Pond Effect')).toBe('education/achievement');
-  expect(partOf('3106', 'Do police officers in schools reduce crime?')).toMatch(/^physics\//);
+  expect(partOf('3109', 'Do police officers in schools reduce crime?')).toMatch(/^physics\//);
 });
 
 it('tells crime from the courts', () => {
@@ -40,6 +40,8 @@ it.each([
     'What are the most effective indicators for environmental status?',
     'hydrology/water-use',
   ],
+  ['3305', 'Is Nachtegal Rock, reported in 1861, really there?', 'urban-planning/phantom-islands'],
+  ['3305', 'Has the Sahara grown since 1950?', 'urban-planning/geography'],
   ['3313', 'Do red light cameras reduce crashes?', 'transportation/road-safety'],
   ['3313', 'What makes people take the train?', 'transportation/travel'],
   ['3103', 'Solar neutrino problem', 'astronomy/stars'],
@@ -55,6 +57,11 @@ function addedTo(code: string, title: string): (string | undefined)[] {
 it.each([
   ['1104', 'Is a third of marine fish stocks overfished?', ['zoology/fisheries']],
   ['1409', 'Do museum exhibitions bring visitors back?', ['art-history/museums']],
+  [
+    '2725',
+    'Do apps help people take their HIV medicine?',
+    ['medicine/health-informatics', 'immunology-and-microbiology/virology'],
+  ],
   ['1211', 'Moral luck', ['arts-and-humanities/ethics']],
   ['1211', 'May you cause one death to save five people?', ['arts-and-humanities/ethics']],
   ['1211', 'Do we owe less to people who are far away?', ['arts-and-humanities/ethics']],
@@ -101,7 +108,7 @@ it.each([
 });
 
 it.each([
-  ['2705', 'Do robots make surgery on the heart safer?', ['computer-science/robotics']],
+  ['2705', 'Do robots make surgery on the heart safer?', ['robotics']],
   ['3304', 'Does ChatGPT help students learn?', ['artificial-intelligence/ai-in-society']],
   [
     '3203',

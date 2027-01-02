@@ -106,6 +106,13 @@ export interface JobDay {
   done: number;
 }
 
+/** How many jobs were open and done at one time. Kinds with none are left out. */
+export interface JobsAt {
+  at: number;
+  open: Partial<Record<JobKind, number>>;
+  done: Partial<Record<JobKind, number>>;
+}
+
 export interface JobsOverview {
   /** When the list of jobs last came from the site. */
   synced_at: number | null;
@@ -116,4 +123,6 @@ export interface JobsOverview {
   days: JobDay[];
   /** How many jobs were left at the end of each day, by kind. Kept since 2026-12-30. */
   left: Record<string, Partial<Record<JobKind, number>>>;
+  /** One count for every six hours, the newest last. Kept since 2027-01-02. */
+  counts: JobsAt[];
 }

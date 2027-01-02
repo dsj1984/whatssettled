@@ -11,10 +11,14 @@ const PROTEINS = 'uniprot';
 const VAGUE = new Set(['alpha-1', 'hernia', 'ulcer']);
 /** The sciences whose pages can be about a disease of people. */
 const HEALTH = new Set([
+  'biochemistry-and-biophysics',
   'biology',
+  'cancer',
   'dentistry',
+  'genetic-conditions',
   'health-professions',
   'immunology-and-microbiology',
+  'infectious-diseases',
   'medicine',
   'neuroscience',
   'nursing',

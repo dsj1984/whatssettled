@@ -15,6 +15,7 @@ import {
   type JobCount,
   type JobDay,
   type JobSettings,
+  type JobsAt,
   type JobsOverview,
   type TestGrade,
   type Volunteer,
@@ -584,6 +585,7 @@ export class Desk {
       );
       this.#note('synced_at', now);
       this.#noteLeft(now);
+      this.#noteCounts(now);
       this.#store.all('DELETE FROM sessions WHERE expires_at <= ?', now);
       this.#store.all('DELETE FROM leases WHERE expires_at <= ?', now);
       return totals;
@@ -1444,6 +1446,7 @@ export class Desk {
          GROUP BY date, kind ORDER BY date, kind`,
       ) as unknown as JobDay[],
       left: this.#left(),
+      counts: this.#counts(),
     };
   }
 
@@ -1510,6 +1513,24 @@ export class Desk {
     );
     const today = Object.fromEntries(rows.map(({ kind, n }) => [kind, n]));
     this.#note('left', { ...this.#left(), [new Date(now).toISOString().slice(0, 10)]: today });
+  }
+
+  #counts(): JobsAt[] {
+    return one(this.#first("SELECT value FROM facts WHERE name = 'counts'")?.value ?? '[]');
+  }
+
+  #noteCounts(now: number) {
+    const counts = this.#counts();
+    const partOf = (at: number) => Math.floor(at / (6 * HOUR));
+    if (partOf(counts.at(-1)?.at ?? 0) === partOf(now)) return;
+    const rows = this.#store.all(
+      "SELECT kind, state, count(*) AS n FROM jobs WHERE state IN ('open', 'confirmed') GROUP BY kind, state",
+    );
+    const of = (state: string) =>
+      Object.fromEntries(
+        rows.filter((row) => row.state === state).map(({ kind, n }) => [kind, Number(n)]),
+      );
+    this.#note('counts', [...counts, { at: now, open: of('open'), done: of('confirmed') }]);
   }
 
   /** The history of one person, and which jobs were tests. */
